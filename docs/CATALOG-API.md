@@ -16,7 +16,7 @@ dumps, ROMs, ISOs or keys.** Players always bring their own copy of a game.
 |---|---|---|
 | `data/projects.json` | Curated source of truth: one entry per project, **without** a resolved release | Import script, then hand curation / PRs |
 | `data/manual-overrides.json` | Small hand-written corrections applied at resolve/build time | Humans |
-| `data/releases/<id>.json` | Per-project release cache (etag, fetched release, error state) | `resolve` script (seeded by `import`) |
+| `data/releases/<id>.json` | Per-project release cache (etag, fetched release, error state), plus a `repository_meta` block for GitHub projects (separate etag/fetched_at, refreshed at most weekly) | `resolve` script (seeded by `import`) |
 | `data/catalog.json` | **Generated** public document: projects + embedded release, sorted by `id` | `build` script only — never hand-edit |
 | `data/candidates.json` | Discovery queue of not-yet-curated repositories | `discover` script only |
 
@@ -44,9 +44,17 @@ Project fields:
 | `requires_original_game` | boolean | Heuristic at import: a `recomplauncher.json` manifest is present or setup is required. Curate via overrides when wrong. |
 | `original_game` | string \| null | Title of the original game the player must supply. |
 | `cover` | string \| null | Cover artwork URL, https only. |
+| `hero` | string \| null | Hero artwork URL as provided upstream, http or https (the only field allowed a plain http URL; everything else is https). |
+| `genres` | string[] | Genre slugs from the upstream `genre`/`genres`. May contain the upstream `other` bucket verbatim. |
+| `tags` | string[] | Display tags: the upstream `tags` list at import; at build, filled from GitHub repository topics when the curated list is empty (see precedence below). |
+| `players` | number \| null | Upstream player count, ≥ 0. |
+| `downloads` | number \| null | Upstream download count, ≥ 0. |
+| `features` | string[] | Upstream feature bullets, verbatim (non-empty strings). |
+| `credits` | string \| null | Upstream credits text, verbatim. |
+| `released` | string \| null | Upstream release date or year, kept **verbatim** — never normalised to a timestamp. |
 | `platforms` | enum[] | Subset of `windows`, `linux`, `macos`, `android`, `ios`. |
 | `release_policy` | object | `{ match: { <platform>: [glob, …] }, exclude: [glob, …] }`. Simple `*`/`?` globs, case-insensitive. |
-| `last_checked_at` | string \| null | ISO date-time of the last manual check, if any. |
+| `last_checked_at` | string \| null | ISO date-time of the last manual check, if any. At build it is advanced to the GitHub repo's `pushed_at` when that is newer (see precedence below). |
 | `source_refs` | object | Provenance: `{ upstream_id?, upstream_url? }` pointing at the RecompLauncher catalog entry this project was imported from. |
 | `manual_notes` | string \| null | Optional (absent allowed). Free-form curator notes; not shown as player text by convention. |
 | `launcher` | object \| null | The project's `recomplauncher.json` manifest passed through **verbatim** (free-form object owned by the launcher standard) so Easy Setup works from this catalog alone. |
@@ -70,6 +78,36 @@ with `{ repository, provider, query, discovered_at, confidence, reason,
 status }`, where `status` is `candidate` or `already-listed` (already in
 the curated catalog; kept for audit instead of silently dropped).
 
+### Source precedence and repository enrichment
+
+For the fields enrichment can touch, the build resolves sources in this
+order (highest first), per field:
+
+1. **Manual overrides** (`data/manual-overrides.json`) — wholesale. A field
+   named by an override is *protected*: enrichment never touches it, even
+   when the override deliberately sets it to `null`/empty.
+2. **Curated `data/projects.json`** — any non-null/non-empty value wins
+   as-is. Enrichment never overwrites a curated value.
+3. **Cached GitHub repository metadata** (`repository_meta` in
+   `data/releases/<id>.json`, from `GET /repos/{owner}/{repo}`) — fills
+   only what is still missing:
+   - `description`, `homepage`, `license` (SPDX id; `NOASSERTION`/missing
+     becomes null, and a non-https homepage is dropped): filled only when
+     the curated value is null/empty.
+   - `tags`: filled from the repo's `topics` only when the curated list is
+     empty. Topics never merge into a non-empty curated tag list.
+   - `last_checked_at`: advanced to the repo's `pushed_at` when newer.
+
+The metadata block has its **own** ETag and `fetched_at`, separate from the
+release fields in the same cache file (the cache's plain `repository`
+string keeps its historical owner/repo meaning, hence the distinct name).
+The resolver refetches it only when absent/incomplete or at least 7 days
+old; a `304` keeps the cached data and advances only its `fetched_at`. A
+failed metadata fetch for one repository never fails the run and keeps the
+previous block. Only `github` projects are enriched — other providers keep
+their import seed/curated values. `projects.json` itself is never rewritten
+by enrichment: filled values appear only in the built `catalog.json`.
+
 ## Pipeline
 
 ```
@@ -83,17 +121,25 @@ GitHub Search API ──discover──▶ data/candidates.json   (side queue, ne
 1. **import** (`scripts/import-recomplauncher.ts`) converts the
    RecompLauncher public catalog (`https://recomplauncher.com/pc-catalog.json`,
    taken from `list_url()` in the launcher's `catalog.rs`) into normalised
-   projects, de-duplicates same-repository entries (`scripts/dedupe.ts`),
-   writes `data/projects.json` and seeds `data/releases/<id>.json` from
-   upstream tag/version + known file names (`source: "upstream-import"`,
-   digests null until resolved).
+   projects — including `genres` (from `genre`/`genres`), `tags`, `players`,
+   `downloads`, `features`, `hero`, `credits` and `released` — de-duplicates
+   same-repository entries (`scripts/dedupe.ts`), writes
+   `data/projects.json` (the summary counts how many projects each new field
+   filled) and seeds `data/releases/<id>.json` from upstream tag/version +
+   known file names (`source: "upstream-import"`, digests null until
+   resolved). A cache already resolved from the GitHub API (and any fetched
+   `repository_meta`) is **preserved** across re-imports instead of being
+   reseeded away; seeds only fill in new or never-resolved projects.
 2. **manual overrides** (`data/manual-overrides.json`) correct individual
    fields (see below). Applied by both `resolve` and `build`.
 3. **resolve** (`scripts/resolve-releases.ts`) asks GitHub for each
    project's latest official release (`/releases/latest`, falling back to
    `/releases`: newest non-draft stable, else newest prerelease), selects
    assets through `release_policy` (plus default source/debug/symbols
-   exclusions) and refreshes the caches. Runs every 6 hours in CI.
+   exclusions) and refreshes the caches. In the same pass it refreshes the
+   per-project repository metadata (see *Source precedence* above) when the
+   cached block is absent/incomplete or ≥ 7 days old. Runs every 6 hours
+   in CI.
 4. **build** (`scripts/build-catalog.ts`) merges projects + overrides +
    caches into `data/catalog.json`.
 5. **validate** (`scripts/validate-catalog.ts`) checks schemas and the
@@ -156,8 +202,9 @@ import gets wrong repeatedly or that only curation knows.
 - When `digest` is present, clients **should verify** the downloaded
   file's SHA-256 against it before use. When it is absent, there is
   nothing to verify against — say so in the UI rather than pretending.
-- All URLs in the catalog are https. This catalog distributes no game
-  files and no setup/input files of any kind.
+- All URLs in the catalog are https, except `hero` artwork URLs, which
+  keep the http(s) scheme provided upstream. This catalog distributes no
+  game files and no setup/input files of any kind.
 
 ## Adding or fixing a project
 
@@ -179,7 +226,7 @@ Via issue: use the “Submit a recompilation project” form. Via PR:
 | Command | What it does |
 |---|---|
 | `npm run import -- --input <file>` / `-- --url <url>` | Re-import from the RecompLauncher catalog (`--dry-run` to preview) |
-| `npm run resolve -- [--limit N] [--ids a,b] [--dry-run]` | Refresh `data/releases/*.json` from the GitHub API |
+| `npm run resolve -- [--limit N] [--ids a,b] [--dry-run]` | Refresh `data/releases/*.json` (releases + weekly repository metadata) from the GitHub API |
 | `npm run build` | Regenerate `data/catalog.json` |
 | `npm run validate [-- --check-remote]` | Schema + semantic validation (exit 1 on errors) |
 | `npm run discover [-- --dry-run]` | Refresh `data/candidates.json` from GitHub Search |
@@ -207,6 +254,16 @@ scope forever: only official project releases are referenced.
 - The resolver stops cleanly on GitHub rate limits (403/429 with
   `x-ratelimit-remaining: 0` or `Retry-After`), keeps previous caches and
   exits 0; the partial progress is still built, validated and committed.
+  Releases and repository metadata share one session budget: a rate limit
+  in either phase stops the whole run (work already fetched for the current
+  project is kept).
+- Repository metadata costs at most one extra request per GitHub project
+  per 7 days: the first enriched run after this feature lands spends up to
+  ~1 request per project on top of the release requests (most release
+  checks are then conditional `304`s), and steady-state runs inside the
+  7-day window spend nothing on metadata. If the first run exhausts the
+  hourly budget it simply stops cleanly; the next runs continue where it
+  left off, project by project.
 - `--check-remote` costs one API request per GitHub project on top of
   the resolver's. It is therefore manual-dispatch-only in
   `validate.yml`, never part of the 6-hour update.

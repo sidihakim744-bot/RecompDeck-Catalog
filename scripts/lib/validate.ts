@@ -12,6 +12,7 @@ import path from "node:path";
 import { SCHEMA_DIR, fileExists } from "./io.js";
 import { PLATFORMS, type Project } from "./types.js";
 import {
+  isHttpOrHttpsUrl,
   isHttpsUrl,
   isValidRepositoryForProvider,
   isValidTimestamp,
@@ -137,6 +138,16 @@ function checkProjectsSemantics(projects: Project[], errors: string[]): void {
     }
     checkHttpsField(project.homepage, `${label} homepage`, errors);
     checkHttpsField(project.cover, `${label} cover`, errors);
+    // hero keeps upstream's scheme: http is allowed there only.
+    if (project.hero !== null && project.hero !== undefined && !isHttpOrHttpsUrl(project.hero)) {
+      errors.push(`${label} hero: must be an http(s) URL, got "${project.hero}"`);
+    }
+    for (const countField of ["players", "downloads"] as const) {
+      const value = project[countField];
+      if (typeof value === "number" && (!Number.isFinite(value) || value < 0)) {
+        errors.push(`${label} ${countField}: must be a number >= 0 or null, got ${value}`);
+      }
+    }
     if (project.last_checked_at !== null && !isValidTimestamp(project.last_checked_at)) {
       errors.push(`${label}: last_checked_at is not a date-time: "${project.last_checked_at}"`);
     }

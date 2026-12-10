@@ -5,10 +5,14 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
+  buildRepositoryMeta,
   chooseFallbackRelease,
   parseDigest,
   parseGithubRelease,
+  parseGithubRepository,
+  shouldFetchRepositoryMeta,
 } from "../scripts/lib/github.js";
+import type { RepositoryMetaCache } from "../scripts/lib/types.js";
 
 const HEX = "0123456789abcdef".repeat(4); // 64 hex chars
 
@@ -99,4 +103,99 @@ test("chooseFallbackRelease returns null when only drafts exist", () => {
   assert.ok(draft !== null);
   assert.equal(chooseFallbackRelease([draft]), null);
   assert.equal(chooseFallbackRelease([]), null);
+});
+
+function repositoryFixture(overrides: Record<string, unknown> = {}): Record<string, unknown> {
+  return {
+    description: "  A recompilation of Game.  ",
+    homepage: "https://example.com/game",
+    license: { key: "mit", name: "MIT License", spdx_id: "MIT", url: "https://api.github.com/licenses/mit" },
+    topics: ["n64", "decompilation", "  ", "N64", 42],
+    pushed_at: "2026-05-01T10:20:30Z",
+    ...overrides,
+  };
+}
+
+test("parseGithubRepository reads description, homepage, SPDX license, topics, pushed_at", () => {
+  const parsed = parseGithubRepository(repositoryFixture());
+  assert.ok(parsed !== null);
+  assert.equal(parsed.description, "A recompilation of Game.");
+  assert.equal(parsed.homepage, "https://example.com/game");
+  assert.equal(parsed.license, "MIT");
+  assert.deepEqual(parsed.topics, ["n64", "decompilation"]);
+  assert.equal(parsed.pushed_at, "2026-05-01T10:20:30.000Z");
+});
+
+test('parseGithubRepository maps NOASSERTION and missing licenses to null', () => {
+  assert.equal(parseGithubRepository(repositoryFixture({ license: { spdx_id: "NOASSERTION" } }))?.license, null);
+  assert.equal(parseGithubRepository(repositoryFixture({ license: null }))?.license, null);
+  assert.equal(parseGithubRepository(repositoryFixture({ license: { spdx_id: "" } }))?.license, null);
+  assert.equal(parseGithubRepository(repositoryFixture({ license: undefined }))?.license, null);
+});
+
+test("parseGithubRepository maps an empty or non-https homepage to null", () => {
+  assert.equal(parseGithubRepository(repositoryFixture({ homepage: "" }))?.homepage, null);
+  assert.equal(parseGithubRepository(repositoryFixture({ homepage: null }))?.homepage, null);
+  assert.equal(parseGithubRepository(repositoryFixture({ homepage: "http://example.com/game" }))?.homepage, null);
+});
+
+test("parseGithubRepository degrades missing fields and rejects non-objects", () => {
+  const parsed = parseGithubRepository({ topics: "n64" });
+  assert.ok(parsed !== null);
+  assert.deepEqual(parsed.topics, []);
+  assert.equal(parsed.description, null);
+  assert.equal(parsed.pushed_at, null);
+  assert.equal(parseGithubRepository(null), null);
+  assert.equal(parseGithubRepository("Owner/Game"), null);
+});
+
+function metaFixture(overrides: Partial<RepositoryMetaCache> = {}): RepositoryMetaCache {
+  return {
+    etag: 'W/"abc"',
+    fetched_at: "2026-01-01T00:00:00.000Z",
+    description: "A recompilation.",
+    homepage: null,
+    license: "MIT",
+    topics: ["n64"],
+    pushed_at: "2025-12-01T00:00:00.000Z",
+    ...overrides,
+  };
+}
+
+test("buildRepositoryMeta stores the etag and fetched_at beside the parsed fields", () => {
+  const parsed = parseGithubRepository(repositoryFixture());
+  assert.ok(parsed !== null);
+  const meta = buildRepositoryMeta(parsed, 'W/"xyz"', "2026-06-01T00:00:00.000Z");
+  assert.deepEqual(meta, {
+    etag: 'W/"xyz"',
+    fetched_at: "2026-06-01T00:00:00.000Z",
+    description: "A recompilation of Game.",
+    homepage: "https://example.com/game",
+    license: "MIT",
+    topics: ["n64", "decompilation"],
+    pushed_at: "2026-05-01T10:20:30.000Z",
+  });
+});
+
+test("shouldFetchRepositoryMeta fetches when the cache is absent or incomplete", () => {
+  assert.equal(shouldFetchRepositoryMeta(null, "2026-01-02T00:00:00.000Z"), true);
+  assert.equal(shouldFetchRepositoryMeta(undefined, "2026-01-02T00:00:00.000Z"), true);
+  const incomplete = metaFixture() as unknown as Record<string, unknown>;
+  delete incomplete.topics;
+  assert.equal(
+    shouldFetchRepositoryMeta(incomplete as unknown as RepositoryMetaCache, "2026-01-02T00:00:00.000Z"),
+    true,
+  );
+  const badDate = metaFixture({ fetched_at: "not-a-date" });
+  assert.equal(shouldFetchRepositoryMeta(badDate, "2026-01-02T00:00:00.000Z"), true);
+});
+
+test("shouldFetchRepositoryMeta waits 7 days between fetches", () => {
+  const meta = metaFixture({ fetched_at: "2026-01-01T00:00:00.000Z" });
+  assert.equal(shouldFetchRepositoryMeta(meta, "2026-01-01T00:00:00.000Z"), false);
+  assert.equal(shouldFetchRepositoryMeta(meta, "2026-01-07T23:59:59.000Z"), false);
+  assert.equal(shouldFetchRepositoryMeta(meta, "2026-01-08T00:00:00.000Z"), true);
+  assert.equal(shouldFetchRepositoryMeta(meta, "2026-02-01T00:00:00.000Z"), true);
+  // A fetched_at in the future (clock skew) counts as fresh, never negative-age.
+  assert.equal(shouldFetchRepositoryMeta(meta, "2025-12-01T00:00:00.000Z"), false);
 });

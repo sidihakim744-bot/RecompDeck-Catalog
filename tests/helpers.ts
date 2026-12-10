@@ -19,6 +19,14 @@ export function makeProject(overrides: Partial<Project> = {}): Project {
     requires_original_game: true,
     original_game: "Game (original)",
     cover: null,
+    hero: null,
+    genres: [],
+    tags: [],
+    players: null,
+    downloads: null,
+    features: [],
+    credits: null,
+    released: null,
     platforms: ["windows", "linux"],
     release_policy: {
       match: {

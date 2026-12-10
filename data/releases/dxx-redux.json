@@ -1,18 +1,49 @@
 {
   "repository": "dxx-redux/dxx-redux",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1ff529c47481bb88a9c635d5530e93c8b2d3af0cf451ed39c2baf4f58b0de268\"",
+  "fetched_at": "2026-12-10T21:43:22.320Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": null,
   "published_at": "2025-01-25T10:18:55.000Z",
   "assets": [
     {
       "name": "d1x-redux-1.1-win-32bit.zip",
-      "size": null,
+      "size": 4080331,
       "digest": null,
       "browser_download_url": "https://github.com/dxx-redux/dxx-redux/releases/download/v1.1/d1x-redux-1.1-win-32bit.zip",
       "platform": "windows"
+    },
+    {
+      "name": "d1x-redux-1.1-linux-sdl12compat.tar.gz",
+      "size": 15912474,
+      "digest": null,
+      "browser_download_url": "https://github.com/dxx-redux/dxx-redux/releases/download/v1.1/d1x-redux-1.1-linux-sdl12compat.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "d1x-redux-1.1-mac-arm.zip",
+      "size": 3614742,
+      "digest": null,
+      "browser_download_url": "https://github.com/dxx-redux/dxx-redux/releases/download/v1.1/d1x-redux-1.1-mac-arm.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2d38c35e0d51c8a8bd6908718fb6956a110650f82eebb9a861bc41df7b91d750\"",
+    "fetched_at": "2026-12-10T21:43:22.320Z",
+    "description": "Descent 1&2 source port based on DXX-Retro",
+    "homepage": "https://dxx-redux.com",
+    "license": null,
+    "topics": [
+      "descent",
+      "first-person-shooter",
+      "game",
+      "opengl",
+      "retrogaming",
+      "sdl",
+      "source-port"
+    ],
+    "pushed_at": "2026-09-15T18:12:07.000Z"
+  }
 }

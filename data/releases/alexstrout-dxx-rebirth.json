@@ -1,18 +1,41 @@
 {
   "repository": "alexstrout/dxx-rebirth",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5d09d8e10ac49433b639043817375c810a38ffe26a999f09654be097592f0645\"",
+  "fetched_at": "2026-12-10T21:43:20.616Z",
   "tag_name": "v0.0.12",
   "name": "v0.0.12",
   "published_at": "2025-09-03T02:27:35.000Z",
   "assets": [
     {
       "name": "DXX-Rebirth-Windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 41273849,
+      "digest": "sha256:607cbce8ed03196a475d08e9f711f11a96ef3d5b324e2d838380d396e0120fde",
       "browser_download_url": "https://github.com/alexstrout/dxx-rebirth/releases/download/v0.0.12/DXX-Rebirth-Windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DXX-Rebirth-Linux-AppImage-x86_64.zip",
+      "size": 19925762,
+      "digest": "sha256:eb18138254bbc573b46b4570ac4377ddd3a132394ac157e9c528f4c6bd6e6338",
+      "browser_download_url": "https://github.com/alexstrout/dxx-rebirth/releases/download/v0.0.12/DXX-Rebirth-Linux-AppImage-x86_64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "DXX-Rebirth-MacOS14-arm64.zip",
+      "size": 16179300,
+      "digest": "sha256:90e0d719645455697149f0e44c6f41fb8e59e1b940a57fde22eab1af37d907a0",
+      "browser_download_url": "https://github.com/alexstrout/dxx-rebirth/releases/download/v0.0.12/DXX-Rebirth-MacOS14-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"185d9e8e4b6323071020c6f9b47bcc019d8675029875a2d85aaa5f4351e92e6a\"",
+    "fetched_at": "2026-12-10T21:43:20.616Z",
+    "description": "Occasional rolling releases for DXX-Rebirth.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-07-06T17:45:25.000Z"
+  }
 }

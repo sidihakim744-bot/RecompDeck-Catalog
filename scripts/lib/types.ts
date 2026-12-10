@@ -38,12 +38,33 @@ export interface Release {
   assets: ReleaseAsset[];
 }
 
+/**
+ * Cached GitHub repository metadata (GET /repos/{owner}/{repo}), stored in
+ * the per-project cache under `repository_meta` so its ETag and freshness
+ * clock stay separate from the release fields above. The cache's plain
+ * `repository` string keeps its historical meaning (owner/repo), which is
+ * why the metadata block needs its own name.
+ */
+export interface RepositoryMetaCache {
+  etag: string | null;
+  fetched_at: string;
+  description: string | null;
+  /** https only (null otherwise): the catalog schema rejects http homepages. */
+  homepage: string | null;
+  /** SPDX id from the GitHub API; "NOASSERTION"/missing become null. */
+  license: string | null;
+  topics: string[];
+  pushed_at: string | null;
+}
+
 /** Per-project cache on disk (data/releases/<id>.json). */
 export interface ReleaseCache extends Release {
   repository: string;
   etag: string | null;
   fetched_at: string;
   source: "github-api" | "upstream-import";
+  /** GitHub repository metadata (github projects only), refreshed at most weekly. */
+  repository_meta?: RepositoryMetaCache;
   /** Set when the last resolve attempt failed; the last good release data is kept. */
   error?: { at: string; message: string; status?: number };
 }
@@ -63,6 +84,22 @@ export interface Project {
   requires_original_game: boolean;
   original_game: string | null;
   cover: string | null;
+  /** Hero artwork URL (http or https, as provided upstream), else null. */
+  hero: string | null;
+  /** Genre slugs (upstream `genre`/`genres`). */
+  genres: string[];
+  /** Tags: upstream `tags` at import, filled from GitHub topics at build when empty. */
+  tags: string[];
+  /** Upstream player count, else null. */
+  players: number | null;
+  /** Upstream download count, else null. */
+  downloads: number | null;
+  /** Upstream feature bullets. */
+  features: string[];
+  /** Upstream credits text as provided, else null. */
+  credits: string | null;
+  /** Upstream release date or year, kept verbatim (never normalised). */
+  released: string | null;
   platforms: Platform[];
   release_policy: ReleasePolicy;
   last_checked_at: string | null;

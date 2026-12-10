@@ -1,18 +1,27 @@
 {
   "repository": "360recomper/RumbleRosesReX",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"16c4ed925263f0503b28c778ac04bf11222d2ea14b711239d8c92bcc8361cddb\"",
+  "fetched_at": "2026-12-10T21:42:48.078Z",
   "tag_name": "v1.5.0.3",
-  "name": "v1.5.0.3",
+  "name": "Rumble Roses XX Recomp v1.5c: native renderer",
   "published_at": "2026-11-12T14:30:46.000Z",
   "assets": [
     {
       "name": "RRXX-Recomp-v1.5c.zip",
-      "size": null,
-      "digest": null,
+      "size": 90977916,
+      "digest": "sha256:9351e77af4d15c524e9bd9ad5d2cd9298a0d1061bb1b2647dca01c48041c7635",
       "browser_download_url": "https://github.com/360recomper/RumbleRosesReX/releases/download/v1.5.0.3/RRXX-Recomp-v1.5c.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"09bbbfe7675498ea5ba3a31d1807ca3276755956b6dfc939b4b91d1e844c28d3\"",
+    "fetched_at": "2026-12-10T21:42:48.078Z",
+    "description": "ReXGlue recompilation project for Rumble Roses XX",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-12T14:32:57.000Z"
+  }
 }

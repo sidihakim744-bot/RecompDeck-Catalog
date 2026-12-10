@@ -167,6 +167,16 @@ export function isHttpsUrl(value: string): boolean {
   }
 }
 
+/** True for http and https URLs (used for `hero`, which keeps upstream's scheme). */
+export function isHttpOrHttpsUrl(value: string): boolean {
+  try {
+    const protocol = new URL(value).protocol;
+    return protocol === "https:" || protocol === "http:";
+  } catch {
+    return false;
+  }
+}
+
 /** First value that is a well-formed https URL, else null. */
 export function firstHttpsUrl(...values: Array<string | null>): string | null {
   for (const value of values) {

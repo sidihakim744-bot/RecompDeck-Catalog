@@ -23,6 +23,14 @@ const PROJECT_FIELDS = new Set([
   "requires_original_game",
   "original_game",
   "cover",
+  "hero",
+  "genres",
+  "tags",
+  "players",
+  "downloads",
+  "features",
+  "credits",
+  "released",
   "platforms",
   "release_policy",
   "last_checked_at",
@@ -78,6 +86,79 @@ export function applyManualOverrides(
     return copy;
   });
   return { projects: applied, warnings };
+}
+
+function isBlankText(value: string | null | undefined): boolean {
+  return value === null || value === undefined || value.trim().length === 0;
+}
+
+/**
+ * Fill still-missing project fields from the cached GitHub repository
+ * metadata. Precedence (highest first): manual overrides, the curated
+ * projects.json value, then this enrichment — enrichment only ever fills
+ * values that are null/empty, it never overwrites a curated one.
+ *
+ * Fields present in `protectedFields` (i.e. named by a manual override for
+ * this project) are never enriched, even when the override sets them to
+ * null/empty on purpose: an override wins over everything, including the
+ * repository metadata.
+ *
+ * - description/homepage/license: filled only when null or blank.
+ * - tags: filled only when the curated list is empty; GitHub topics do not
+ *   merge into a non-empty curated tag list.
+ * - last_checked_at: advanced to the repo's pushed_at when that is newer.
+ *
+ * Only github projects with a cache for the same repository are enriched.
+ */
+export function enrichProjectFromRepository(
+  project: Project,
+  cache: ReleaseCache | undefined,
+  protectedFields: ReadonlySet<string> = new Set<string>(),
+): Project {
+  if (cache?.repository_meta === undefined || project.provider !== "github") {
+    return { ...project };
+  }
+  const meta = cache.repository_meta;
+  if (
+    cache.repository.trim().toLowerCase() !== project.repository.trim().toLowerCase()
+  ) {
+    return { ...project };
+  }
+  const enriched: Project = { ...project };
+  for (const field of ["description", "homepage", "license"] as const) {
+    if (protectedFields.has(field)) {
+      continue;
+    }
+    const value = meta[field];
+    if (isBlankText(enriched[field]) && !isBlankText(value)) {
+      enriched[field] = value;
+    }
+  }
+  if (
+    !protectedFields.has("tags") &&
+    ((enriched.tags ?? []).length === 0 || (enriched.tags ?? []).every(isBlankText)) &&
+    meta.topics.length > 0
+  ) {
+    const seen = new Set<string>();
+    const topics: string[] = [];
+    for (const topic of meta.topics) {
+      const text = topic.trim();
+      const key = text.toLowerCase();
+      if (text.length > 0 && !seen.has(key)) {
+        seen.add(key);
+        topics.push(text);
+      }
+    }
+    enriched.tags = topics;
+  }
+  if (!protectedFields.has("last_checked_at") && !isBlankText(meta.pushed_at)) {
+    const pushed = normalizeTimestamp(meta.pushed_at);
+    const current = normalizeTimestamp(enriched.last_checked_at);
+    if (pushed !== null && (current === null || Date.parse(pushed) > Date.parse(current))) {
+      enriched.last_checked_at = pushed;
+    }
+  }
+  return enriched;
 }
 
 /**
@@ -159,6 +240,14 @@ export function orderProject(project: Project, release: Release | null, includeR
     requires_original_game: project.requires_original_game,
     original_game: project.original_game,
     cover: project.cover,
+    hero: project.hero ?? null,
+    genres: [...(project.genres ?? [])],
+    tags: [...(project.tags ?? [])],
+    players: project.players ?? null,
+    downloads: project.downloads ?? null,
+    features: [...(project.features ?? [])],
+    credits: project.credits ?? null,
+    released: project.released ?? null,
     platforms: PLATFORMS.filter((platform) => project.platforms.includes(platform)),
     release_policy: {
       match: orderedMatch(project),
@@ -208,7 +297,14 @@ export function buildCatalog(
   const { projects: overridden, warnings } = applyManualOverrides(projects, overrides);
   const withReleases = overridden.map((project) => {
     const cache = cachesById.get(project.id);
-    return orderProject(project, embeddedRelease(cache), true);
+    // Fields named by an override are protected from repository enrichment,
+    // even when the override deliberately sets them null/empty.
+    const overrideFields = overrides[project.id] ?? {};
+    const protectedFields = new Set(
+      Object.keys(overrideFields).filter((field) => PROJECT_FIELDS.has(field)),
+    );
+    const enriched = enrichProjectFromRepository(project, cache, protectedFields);
+    return orderProject(enriched, embeddedRelease(cache), true);
   });
   withReleases.sort(compareProjectsById);
   return {

@@ -132,6 +132,70 @@ test("a structurally broken project yields errors instead of crashing", () => {
   assert.ok(report.errors.some((error) => error.includes("broken-game") || error.includes("projects.json")));
 });
 
+test("the richer metadata fields accept valid values", () => {
+  const project = makeProject({
+    genres: ["rpg"],
+    tags: ["Mods", "Widescreen"],
+    players: 42,
+    downloads: 123456,
+    features: ["Save states"],
+    hero: "https://example.com/hero.jpg",
+    credits: "Alice\nBob",
+    released: "2024-03-02",
+  });
+  const files = validFiles(project);
+  const report = validateData(files.projectsFile, files.catalogFile, files.candidatesFile, files.overridesFile);
+  assert.deepEqual(report.errors, []);
+});
+
+test("negative players/downloads are rejected", () => {
+  for (const field of ["players", "downloads"] as const) {
+    const project = makeProject({ [field]: -1 });
+    const files = validFiles(project);
+    const report = validateData(files.projectsFile, files.catalogFile, files.candidatesFile, files.overridesFile);
+    assert.ok(report.errors.length > 0, `${field} = -1 should be rejected`);
+  }
+});
+
+test("non-numeric players/downloads are rejected", () => {
+  const project = makeProject();
+  (project as unknown as Record<string, unknown>).players = "many";
+  const files = validFiles(project);
+  const report = validateData(files.projectsFile, files.catalogFile, files.candidatesFile, files.overridesFile);
+  assert.ok(report.errors.length > 0);
+});
+
+test("a non-http(s) hero is rejected", () => {
+  const project = makeProject({ hero: "ftp://example.com/hero.jpg" });
+  const files = validFiles(project);
+  const report = validateData(files.projectsFile, files.catalogFile, files.candidatesFile, files.overridesFile);
+  assert.ok(report.errors.some((error) => error.includes("hero")));
+});
+
+test("genres, tags and features must be arrays of non-empty strings", () => {
+  for (const field of ["genres", "tags", "features"] as const) {
+    const emptyItem = makeProject({ [field]: [""] });
+    const emptyFiles = validFiles(emptyItem);
+    const emptyReport = validateData(
+      emptyFiles.projectsFile,
+      emptyFiles.catalogFile,
+      emptyFiles.candidatesFile,
+      emptyFiles.overridesFile,
+    );
+    assert.ok(emptyReport.errors.length > 0, `${field} with an empty string should be rejected`);
+    const notArray = makeProject();
+    (notArray as unknown as Record<string, unknown>)[field] = "rpg";
+    const notArrayFiles = validFiles(notArray);
+    const notArrayReport = validateData(
+      notArrayFiles.projectsFile,
+      notArrayFiles.catalogFile,
+      notArrayFiles.candidatesFile,
+      notArrayFiles.overridesFile,
+    );
+    assert.ok(notArrayReport.errors.length > 0, `${field} as a bare string should be rejected`);
+  }
+});
+
 test("an invalid provider is rejected by the schema", () => {
   const project = makeProject();
   (project as unknown as Record<string, unknown>).provider = "sourceforge";

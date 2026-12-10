@@ -1,10 +1,36 @@
 {
   "repository": "0xd34db8/LF2-decomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-10T21:43:02.280Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"672cf3e340336f6b32163b47706b063657289b9b54b01c9ab6cec8cb46ca6717\"",
+    "fetched_at": "2026-12-10T21:43:02.280Z",
+    "description": "A true 1:1 C++20 source decompliation and modernization of the original Little Fighter 2 (lf2.exe, version 1.9c / 2.0a, x86-32 MSVC++).",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cpp20",
+      "decompilation",
+      "game-preservation",
+      "ghidra",
+      "lf2",
+      "little-fighter-2",
+      "retrogaming",
+      "reverse-engineering-tools",
+      "reverse-enginnering",
+      "sdl2",
+      "source-port"
+    ],
+    "pushed_at": "2026-12-04T16:41:27.000Z"
+  },
+  "error": {
+    "at": "2026-12-10T21:43:02.280Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

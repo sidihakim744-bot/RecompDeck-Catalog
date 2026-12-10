@@ -75,6 +75,14 @@
         "requires_original_game",
         "original_game",
         "cover",
+        "hero",
+        "genres",
+        "tags",
+        "players",
+        "downloads",
+        "features",
+        "credits",
+        "released",
         "platforms",
         "release_policy",
         "last_checked_at",
@@ -126,6 +134,34 @@
           "type": ["string", "null"],
           "pattern": "^https://\\S+$",
           "format": "uri"
+        },
+        "hero": {
+          "type": ["string", "null"],
+          "pattern": "^https?://\\S+$",
+          "format": "uri",
+          "description": "Hero artwork URL as provided upstream (http or https). Unlike cover/homepage it is not forced to https."
+        },
+        "genres": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true
+        },
+        "players": { "type": ["number", "null"], "minimum": 0 },
+        "downloads": { "type": ["number", "null"], "minimum": 0 },
+        "features": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true
+        },
+        "credits": { "type": ["string", "null"] },
+        "released": {
+          "type": ["string", "null"],
+          "description": "Release date or year as provided upstream, kept verbatim and never normalised to a timestamp."
         },
         "platforms": {
           "type": "array",

@@ -23,6 +23,14 @@
 //   requires_original_game  launcher/ours manifest present or setup_required
 //   original_game  game
 //   cover     cover (https only)
+//   hero      hero (http or https, scheme kept as provided upstream)
+//   genres    genres, else the single upstream `genre` ([genre])
+//   tags      tags (upstream tag list)
+//   players   players (finite number >= 0, floored), else null
+//   downloads downloads (finite number >= 0, floored), else null
+//   features  features (non-empty strings, de-duplicated)
+//   credits   credits as provided, empty => null
+//   released  released verbatim (date or year), empty => null
 //   platforms systems ∪ platforms with a non-empty assets pattern
 //   release_policy.match  assets.{windows,linux,macos,android,ios} string patterns
 //   status    available when assets or a tag are present, else unknown
@@ -34,6 +42,9 @@
 // Release caches are seeded from the upstream tag/version, released_at and
 // the concrete asset file names upstream lists under `files` (digests are
 // seeded null on purpose: they come from the GitHub API at resolve time).
+// Exception: a cache already resolved from the GitHub API (or carrying
+// fetched repository metadata) is preserved across re-imports — see
+// preservedCache() — seeds only fill in new or never-resolved projects.
 
 import { existsSync, readdirSync, rmSync } from "node:fs";
 import path from "node:path";
@@ -44,6 +55,7 @@ import { classifyPlatform } from "./lib/glob.js";
 import { dataPath, parseArgs, readJsonFile, writeJsonFile } from "./lib/io.js";
 import {
   firstHttpsUrl,
+  isHttpOrHttpsUrl,
   isHttpsUrl,
   nonEmptyString,
   normalizeTimestamp,
@@ -58,6 +70,7 @@ import {
   type Platform,
   type Project,
   type ReleaseCache,
+  type RepositoryMetaCache,
 } from "./lib/types.js";
 
 export const UPSTREAM_URL = "https://recomplauncher.com/pc-catalog.json";
@@ -107,6 +120,28 @@ function textList(value: unknown): string[] {
     return out;
   }
   return [];
+}
+
+/** Case-insensitive de-duplication preserving first-seen order and casing. */
+function dedupeTextList(values: string[]): string[] {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const value of values) {
+    const key = value.toLowerCase();
+    if (!seen.has(key)) {
+      seen.add(key);
+      out.push(value);
+    }
+  }
+  return out;
+}
+
+/** Upstream counts (players/downloads): finite numbers >= 0, floored; else null. */
+function countOrNull(value: unknown): number | null {
+  if (typeof value !== "number" || !Number.isFinite(value) || value < 0) {
+    return null;
+  }
+  return Math.floor(value);
 }
 
 function nonEmptyRecord(value: unknown): JsonObject | null {
@@ -218,6 +253,16 @@ export function normalizeUpstreamEntry(
   const homepage = firstHttpsUrl(nonEmptyString(entry.homepage), nonEmptyString(entry.url));
   const coverValue = nonEmptyString(entry.cover);
   const cover = coverValue !== null && isHttpsUrl(coverValue) ? coverValue : null;
+  const heroValue = nonEmptyString(entry.hero);
+  const hero = heroValue !== null && isHttpOrHttpsUrl(heroValue) ? heroValue : null;
+  const listedGenres = textList(entry.genres);
+  const genres = dedupeTextList(listedGenres.length > 0 ? listedGenres : textList(entry.genre));
+  const tags = dedupeTextList(textList(entry.tags));
+  const features = dedupeTextList(textList(entry.features));
+  const players = countOrNull(entry.players);
+  const downloads = countOrNull(entry.downloads);
+  const credits = nonEmptyString(entry.credits);
+  const released = nonEmptyString(entry.released);
 
   const assetsRecord = isRecord(entry.assets) ? entry.assets : null;
   const match: Partial<Record<Platform, string[]>> = {};
@@ -277,6 +322,14 @@ export function normalizeUpstreamEntry(
     requires_original_game: requiresOriginalGame,
     original_game: nonEmptyString(entry.game),
     cover,
+    hero,
+    genres,
+    tags,
+    players,
+    downloads,
+    features,
+    credits,
+    released,
     platforms,
     release_policy: { match, exclude: [] },
     last_checked_at: null,
@@ -292,6 +345,40 @@ export function normalizeUpstreamEntry(
   return { ok: true, project, seed };
 }
 
+/** Fields whose fill counts the import summary reports (post-dedupe projects). */
+export const FILLED_FIELDS = [
+  "genres",
+  "tags",
+  "players",
+  "downloads",
+  "features",
+  "hero",
+  "credits",
+  "released",
+] as const;
+export type FilledField = (typeof FILLED_FIELDS)[number];
+export type FilledCounts = Record<FilledField, number>;
+
+function isFilled(project: Project, field: FilledField): boolean {
+  const value = project[field];
+  return Array.isArray(value) ? value.length > 0 : value !== null;
+}
+
+export function countFilledFields(projects: Project[]): FilledCounts {
+  const counts = {} as FilledCounts;
+  for (const field of FILLED_FIELDS) {
+    counts[field] = 0;
+  }
+  for (const project of projects) {
+    for (const field of FILLED_FIELDS) {
+      if (isFilled(project, field)) {
+        counts[field] += 1;
+      }
+    }
+  }
+  return counts;
+}
+
 export interface ImportResult {
   projects: Project[];
   caches: Map<string, ReleaseCache>;
@@ -300,6 +387,8 @@ export interface ImportResult {
     normalized: number;
     skippedByReason: Map<string, number>;
     deduped: number;
+    /** Projects (after dedupe) with each new metadata field filled. */
+    filled: FilledCounts;
   };
 }
 
@@ -335,6 +424,48 @@ function compareSeedAssets(a: SeedAsset, b: SeedAsset): number {
     : a.name.toLowerCase() > b.name.toLowerCase()
       ? 1
       : 0;
+}
+
+export type PreservedKind = "resolved" | "repository-meta" | null;
+
+/**
+ * What a re-import writes for one project, given the cache already on disk.
+ * Re-importing must never destroy resolved release data: an existing
+ * `github-api` cache for the same repository is kept verbatim, and any
+ * `repository_meta` block already fetched is carried into the fresh seed.
+ * Anything else (missing, unreadable, different repository, plain seed)
+ * falls back to the seed built from upstream. Pure decision, unit-tested.
+ */
+export function preservedCache(
+  existing: unknown,
+  seeded: ReleaseCache,
+  repository: string,
+): { cache: ReleaseCache; preserved: PreservedKind } {
+  if (!isRecord(existing)) {
+    return { cache: seeded, preserved: null };
+  }
+  const existingRepository = nonEmptyString(existing.repository);
+  if (
+    existingRepository === null ||
+    existingRepository.toLowerCase() !== repository.trim().toLowerCase()
+  ) {
+    return { cache: seeded, preserved: null };
+  }
+  if (existing.source === "github-api") {
+    return { cache: existing as unknown as ReleaseCache, preserved: "resolved" };
+  }
+  const meta = existing.repository_meta;
+  if (
+    isRecord(meta) &&
+    typeof meta.fetched_at === "string" &&
+    Array.isArray(meta.topics)
+  ) {
+    return {
+      cache: { ...seeded, repository_meta: meta as unknown as RepositoryMetaCache },
+      preserved: "repository-meta",
+    };
+  }
+  return { cache: seeded, preserved: null };
 }
 
 export function convertUpstreamCatalog(payload: unknown, upstreamUrl: string): ImportResult {
@@ -402,6 +533,7 @@ export function convertUpstreamCatalog(payload: unknown, upstreamUrl: string): I
       normalized: projects.length,
       skippedByReason,
       deduped: deduped.mergedCount,
+      filled: countFilledFields(sorted),
     },
   };
 }
@@ -440,6 +572,9 @@ async function main(): Promise<void> {
   }
   console.log(`Deduplicated (merged same-repository entries): ${stats.deduped}`);
   console.log(`Projects: ${result.projects.length}`);
+  for (const field of FILLED_FIELDS) {
+    console.log(`Filled ${field}: ${stats.filled[field]}`);
+  }
 
   if (dryRun) {
     console.log("Dry run: nothing written.");
@@ -464,10 +599,33 @@ async function main(): Promise<void> {
       }
     }
   }
+  // Resolved github-api caches (and any fetched repository metadata) are
+  // preserved across re-imports: reseeding them would throw away ETags,
+  // digests and fetched metadata that only the resolver can rebuild.
+  let preservedResolved = 0;
+  let preservedMeta = 0;
   for (const [id, cache] of result.caches) {
-    writeJsonFile(path.join(releasesDir, `${id}.json`), cache);
+    const file = path.join(releasesDir, `${id}.json`);
+    let existing: unknown = null;
+    if (existsSync(file)) {
+      try {
+        existing = readJsonFile<unknown>(file);
+      } catch {
+        existing = null;
+      }
+    }
+    const { cache: finalCache, preserved } = preservedCache(existing, cache, cache.repository);
+    if (preserved === "resolved") {
+      preservedResolved += 1;
+    } else if (preserved === "repository-meta") {
+      preservedMeta += 1;
+    }
+    writeJsonFile(file, finalCache);
   }
-  console.log(`Seeded ${result.caches.size} release caches in data/releases/ (removed ${removed} stale).`);
+  console.log(
+    `Seeded ${result.caches.size} release caches in data/releases/ (removed ${removed} stale; ` +
+      `preserved ${preservedResolved} resolved caches, carried repository metadata into ${preservedMeta} seeds).`,
+  );
 
   // Overrides are curated by hand: create an empty file once, never clobber.
   const overridesPath = dataPath("manual-overrides.json");

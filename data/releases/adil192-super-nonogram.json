@@ -1,25 +1,46 @@
 {
   "repository": "adil192/super_nonogram",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"69d85cc96d4818def62ef533982788730ae2e027d26c4529f76815d016ac7e27\"",
+  "fetched_at": "2026-12-10T21:42:50.901Z",
   "tag_name": "v0.13.0",
   "name": "v0.13.0",
   "published_at": "2026-11-01T01:29:50.000Z",
   "assets": [
     {
       "name": "SuperNonogramInstaller_v0.13.0.exe",
-      "size": null,
-      "digest": null,
+      "size": 35736615,
+      "digest": "sha256:0a89605685de32572d7b38d798c058f8f104e1ecbe51be76861b84bc12578098",
       "browser_download_url": "https://github.com/adil192/super_nonogram/releases/download/v0.13.0/SuperNonogramInstaller_v0.13.0.exe",
       "platform": "windows"
     },
     {
+      "name": "SuperNonogram-0.13.0-x86_64.AppImage",
+      "size": 113207800,
+      "digest": "sha256:6811f32fcb14e92d526b3119d3aaf7f1ad1cf4f14ca491271eac788b75840ed8",
+      "browser_download_url": "https://github.com/adil192/super_nonogram/releases/download/v0.13.0/SuperNonogram-0.13.0-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
       "name": "Super_Nonogram_v0.13.0.apk",
-      "size": null,
-      "digest": null,
+      "size": 59033418,
+      "digest": "sha256:2cf7051349bc9f2dc4f405c191035de544461870a3af40893ca73e0b175606c8",
       "browser_download_url": "https://github.com/adil192/super_nonogram/releases/download/v0.13.0/Super_Nonogram_v0.13.0.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c4112f1011d861744ac9896428c1ea1f71eb587ca696fb2931d704e7ee2d1c51\"",
+    "fetched_at": "2026-12-10T21:42:50.901Z",
+    "description": null,
+    "homepage": "https://supernonogram.adil.hanney.org/",
+    "license": "AGPL-3.0",
+    "topics": [
+      "dart",
+      "flutter",
+      "nonogram",
+      "procedural-generation"
+    ],
+    "pushed_at": "2026-12-01T15:46:37.000Z"
+  }
 }

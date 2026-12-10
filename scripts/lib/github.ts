@@ -3,8 +3,20 @@
 // the network and the resolver stays a short loop over these functions.
 
 import { isDefaultExcluded, platformOrder, wildcardMatch } from "./glob.js";
-import { PLATFORMS, type Platform, type Release, type ReleaseAsset, type ReleasePolicy } from "./types.js";
-import { compareStrings, normalizeTimestamp } from "./repository.js";
+import {
+  PLATFORMS,
+  type Platform,
+  type Release,
+  type ReleaseAsset,
+  type ReleasePolicy,
+  type RepositoryMetaCache,
+} from "./types.js";
+import {
+  compareStrings,
+  isHttpsUrl,
+  nonEmptyString,
+  normalizeTimestamp,
+} from "./repository.js";
 
 export interface GithubRelease {
   tag_name: string | null;
@@ -176,6 +188,133 @@ export function buildReleaseFromGithub(release: GithubRelease, policy: ReleasePo
     published_at: release.published_at,
     assets: selectReleaseAssets(release.assets, policy),
   };
+}
+
+/** Parsed subset of GET /repos/{owner}/{repo} that enrichment may use. */
+export interface GithubRepository {
+  description: string | null;
+  /** https only: the catalog schema rejects http homepages, so drop them here. */
+  homepage: string | null;
+  /** SPDX id; "NOASSERTION" and missing licenses become null. */
+  license: string | null;
+  topics: string[];
+  pushed_at: string | null;
+}
+
+/**
+ * Parse one GitHub repository object for metadata enrichment. Returns null
+ * only when the payload is not a JSON object at all; missing or malformed
+ * individual fields degrade to null/[] instead of failing the parse.
+ * Topics keep GitHub's order with case-insensitive duplicates dropped.
+ */
+export function parseGithubRepository(payload: unknown): GithubRepository | null {
+  if (!isRecord(payload)) {
+    return null;
+  }
+  const homepageRaw = nonEmptyString(payload.homepage);
+  const licenseRaw = payload.license;
+  let license: string | null = null;
+  if (isRecord(licenseRaw)) {
+    license = nonEmptyString(licenseRaw.spdx_id);
+  } else if (typeof licenseRaw === "string") {
+    license = nonEmptyString(licenseRaw);
+  }
+  if (license === "NOASSERTION") {
+    license = null;
+  }
+  const topics: string[] = [];
+  const seenTopics = new Set<string>();
+  if (Array.isArray(payload.topics)) {
+    for (const topic of payload.topics) {
+      const text = nonEmptyString(topic);
+      if (text === null) {
+        continue;
+      }
+      const key = text.toLowerCase();
+      if (!seenTopics.has(key)) {
+        seenTopics.add(key);
+        topics.push(text);
+      }
+    }
+  }
+  return {
+    description: nonEmptyString(payload.description),
+    homepage: homepageRaw !== null && isHttpsUrl(homepageRaw) ? homepageRaw : null,
+    license,
+    topics,
+    pushed_at: normalizeTimestamp(
+      typeof payload.pushed_at === "string" ? payload.pushed_at : null,
+    ),
+  };
+}
+
+/** The cache block stored under `repository_meta`, in canonical key order. */
+export function buildRepositoryMeta(
+  parsed: GithubRepository,
+  etag: string | null,
+  fetchedAt: string,
+): RepositoryMetaCache {
+  return {
+    etag,
+    fetched_at: fetchedAt,
+    description: parsed.description,
+    homepage: parsed.homepage,
+    license: parsed.license,
+    topics: [...parsed.topics],
+    pushed_at: parsed.pushed_at,
+  };
+}
+
+/** Repository metadata is refreshed at most weekly (see resolve-releases.ts). */
+export const REPOSITORY_META_TTL_MS = 7 * 24 * 60 * 60 * 1000;
+
+/**
+ * A cached repository block is only trustworthy when every field our writer
+ * stores is present with the expected type. Hand-edited or legacy partial
+ * blocks count as absent, so the next resolve refetches them (without
+ * sending their possibly stale ETag).
+ */
+export function isRepositoryMetaComplete(
+  meta: RepositoryMetaCache | null | undefined,
+): meta is RepositoryMetaCache {
+  if (meta === null || meta === undefined || typeof meta !== "object") {
+    return false;
+  }
+  const record = meta as unknown as Record<string, unknown>;
+  if (!(typeof record.etag === "string" || record.etag === null)) {
+    return false;
+  }
+  if (typeof record.fetched_at !== "string" || Number.isNaN(Date.parse(record.fetched_at))) {
+    return false;
+  }
+  for (const field of ["description", "homepage", "license", "pushed_at"] as const) {
+    const value = record[field];
+    if (!(typeof value === "string" || value === null)) {
+      return false;
+    }
+  }
+  return Array.isArray(record.topics) && record.topics.every((topic) => typeof topic === "string");
+}
+
+/**
+ * Pure freshness decision for repository metadata: fetch when the cached
+ * block is absent or incomplete, or when its `fetched_at` is at least
+ * REPOSITORY_META_TTL_MS (7 days) old. A `fetched_at` in the future (clock
+ * skew) counts as fresh. `now` accepts an ISO string or epoch millis.
+ */
+export function shouldFetchRepositoryMeta(
+  meta: RepositoryMetaCache | null | undefined,
+  now: string | number,
+): boolean {
+  if (!isRepositoryMetaComplete(meta)) {
+    return true;
+  }
+  const nowTime = typeof now === "number" ? now : Date.parse(now);
+  if (Number.isNaN(nowTime)) {
+    return true;
+  }
+  const fetchedTime = Date.parse(meta.fetched_at);
+  return nowTime - fetchedTime >= REPOSITORY_META_TTL_MS;
 }
 
 /**

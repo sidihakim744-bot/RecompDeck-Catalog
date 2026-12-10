@@ -6,6 +6,7 @@
 // Merge rule summary (first entry in a group is canonical):
 // - scalar fields: first non-null value wins
 // - aliases: union, plus the names of merged-away entries
+// - genres / tags / features: union preserving first-seen order
 // - platforms / release_policy: union per platform
 // - requires_original_game: OR;  status: highest rank wins
 //   (available > experimental > abandoned > unknown)
@@ -79,6 +80,21 @@ function mergeAliases(members: Project[]): string[] {
   // A merged-away entry's own name is the most useful alias it leaves behind.
   for (const member of members.slice(1)) {
     push(member.name);
+  }
+  return out;
+}
+
+function mergeStringLists(members: Project[], pick: (project: Project) => string[] | undefined): string[] {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const member of members) {
+    for (const value of pick(member) ?? []) {
+      const key = value.toLowerCase();
+      if (!seen.has(key)) {
+        seen.add(key);
+        out.push(value);
+      }
+    }
   }
   return out;
 }
@@ -164,6 +180,14 @@ function mergeGroup(members: Project[]): Project {
     requires_original_game: members.some((member) => member.requires_original_game),
     original_game: firstNonNull(members.map((member) => member.original_game)),
     cover: firstNonNull(members.map((member) => member.cover)),
+    hero: firstNonNull(members.map((member) => member.hero)),
+    genres: mergeStringLists(members, (member) => member.genres),
+    tags: mergeStringLists(members, (member) => member.tags),
+    players: firstNonNull(members.map((member) => member.players)),
+    downloads: firstNonNull(members.map((member) => member.downloads)),
+    features: mergeStringLists(members, (member) => member.features),
+    credits: firstNonNull(members.map((member) => member.credits)),
+    released: firstNonNull(members.map((member) => member.released)),
     platforms: mergePlatforms(members),
     release_policy: mergeReleasePolicy(members),
     last_checked_at: latestTimestamp(members.map((member) => member.last_checked_at)),

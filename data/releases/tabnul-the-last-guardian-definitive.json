@@ -1,25 +1,39 @@
 {
   "repository": "tabnul/the-last-guardian-definitive",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"646b2887377cecf836289d2822c15191b4f91e7d0f44ec1e5c4fa9d11153b3a9\"",
+  "fetched_at": "2026-12-10T21:47:32.057Z",
   "tag_name": "v0.19.2-release",
-  "name": "v0.19.2-release",
+  "name": "v0.19.2-release (2026-12-08 · 55bd1a6)",
   "published_at": "2026-12-08T23:37:05.000Z",
   "assets": [
     {
       "name": "tlg-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 170910924,
+      "digest": "sha256:3a70a7546c3b689d5ac67da49fa311163cbd4d557e79e71488d03c21ad1d5feb",
       "browser_download_url": "https://github.com/tabnul/the-last-guardian-definitive/releases/download/v0.19.2-release/tlg-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "tlg-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 62925327,
+      "digest": "sha256:1d5acc65bdb50c4a0dae775c21b30a88fd110f0bc02983ea4338b4b0be6dba08",
       "browser_download_url": "https://github.com/tabnul/the-last-guardian-definitive/releases/download/v0.19.2-release/tlg-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b2991c4edb4822a10d5d844ed8ab46dc2551bf90207315dcdba857f08b3ca0a7\"",
+    "fetched_at": "2026-12-10T21:47:32.057Z",
+    "description": "The Last Guardian (PS4) PC port for Windows/Linux, with features the original never had: Photomode, Free camera, Trico tricks, ICO horns, level select, AI-upscaled texture packs. Quality of life improvements, Xbox controller integration. 60/unlocked FPS, any resolution, ultrawide, HDR, DLSS/FSR, DLAA, frame generation, mouse & keyboard.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "emulation",
+      "playstation-4",
+      "preservacion",
+      "preservation"
+    ],
+    "pushed_at": "2026-12-10T16:45:27.000Z"
+  }
 }

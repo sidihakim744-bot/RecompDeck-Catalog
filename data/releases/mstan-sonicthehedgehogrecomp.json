@@ -1,18 +1,27 @@
 {
   "repository": "mstan/SonicTheHedgehogRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c96bc05622404e93e65a8a9d17e6ca11f800f7f018d1804a955164b676eb2174\"",
+  "fetched_at": "2026-12-10T21:42:54.501Z",
   "tag_name": "v1.2.5",
-  "name": "v1.2.5",
+  "name": "SonicTheHedgehogRecomp v1.2.5",
   "published_at": "2026-12-05T02:00:10.000Z",
   "assets": [
     {
       "name": "SonicTheHedgehogRecomp-1.2.5-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8231446,
+      "digest": "sha256:d86c7ee3c558cd99fc17626436ac7eed53ac6339edeb8abdcd4c3cd252edb565",
       "browser_download_url": "https://github.com/mstan/SonicTheHedgehogRecomp/releases/download/v1.2.5/SonicTheHedgehogRecomp-1.2.5-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3aa55ab442a6da4d6e3a8c095813f41958a4e38d3b34439efe6f7020e835254d\"",
+    "fetched_at": "2026-12-10T21:42:54.501Z",
+    "description": "Sonic the Hedgehog recompiled for the Sega Genesis using segagenesisrecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T22:54:57.000Z"
+  }
 }

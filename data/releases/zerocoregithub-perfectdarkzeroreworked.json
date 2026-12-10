@@ -1,18 +1,27 @@
 {
   "repository": "zerocoregithub/PerfectDarkZeroReworked",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-10T21:42:55.498Z",
   "tag_name": "v0.9.0-rc1",
-  "name": "v0.9.0-rc1",
+  "name": "Perfect Dark Zero Reworked v0.9.0-rc1",
   "published_at": "2026-10-19T20:12:07.000Z",
   "assets": [
     {
       "name": "PerfectDarkZeroReworked-v0.9.0-rc1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 29647392,
+      "digest": "sha256:2bd8f81858b0b9f5f9171ced2d7f55706581fbfd1fc7b2012d176c9f430f0fdb",
       "browser_download_url": "https://github.com/zerocoregithub/PerfectDarkZeroReworked/releases/download/v0.9.0-rc1/PerfectDarkZeroReworked-v0.9.0-rc1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2fb7e99c4797c166ecd51a86e6cecb3b2b85560fc6d3d3bb5fefc515c027b02c\"",
+    "fetched_at": "2026-12-10T21:42:55.498Z",
+    "description": "Controller, gyro, gameplay and presentation enhancements for PerfectDarkZeroRecomp, with a matched modified ReXGlue SDK. No game assets; legally owned supported ISO required.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-19T22:16:16.000Z"
+  }
 }

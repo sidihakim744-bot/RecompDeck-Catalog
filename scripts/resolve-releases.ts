@@ -13,11 +13,20 @@
 // - Authorization: Bearer $GITHUB_TOKEN when set, anonymous otherwise
 //   (with a warning: 60 req/h anonymous vs 5000 authenticated).
 // - If-None-Match from the cache: a 304 keeps the cache file untouched.
+// - Same pass, per GitHub project: repository metadata
+//   (GET /repos/{owner}/{repo}: description, homepage, SPDX license,
+//   topics, pushed_at) is cached under `repository_meta` in the same cache
+//   file, with its own ETag/fetched_at separate from the release fields.
+//   It is refetched only when absent/incomplete or at least 7 days old, so
+//   steady-state runs spend no extra API budget on it. A 304 keeps the
+//   cached metadata and only advances its fetched_at. A failed metadata
+//   fetch never fails the run (the previous block, if any, is kept).
 // - Rate limited (403/429 with x-ratelimit-remaining: 0 or Retry-After):
 //   stop resolving the rest, keep every previous cache, print a clear
-//   summary, exit 0. One bad repo never fails the whole run: its cache is
-//   marked with a timestamped error (last good data preserved) and the
-//   loop continues.
+//   summary, exit 0. Releases and metadata share the same session budget:
+//   a rate limit in either stops the whole run. One bad repo never fails
+//   the whole run: its cache is marked with a timestamped error (last good
+//   data preserved) and the loop continues.
 // - Unchanged releases do not rewrite their cache (fetched_at preserved),
 //   which is what makes the update workflow's plain `git diff` meaningful.
 // - Non-GitHub providers are skipped (their seeded caches stay as-is).
@@ -27,10 +36,14 @@ import { pathToFileURL } from "node:url";
 import { applyManualOverrides } from "./lib/build.js";
 import {
   buildReleaseFromGithub,
+  buildRepositoryMeta,
   chooseFallbackRelease,
   fetchGithubJson,
   githubApiUrl,
+  isRepositoryMetaComplete,
   parseGithubRelease,
+  parseGithubRepository,
+  shouldFetchRepositoryMeta,
   type GithubRelease,
 } from "./lib/github.js";
 import { dataPath, fileExists, parseArgs, readJsonFile, writeJsonFile } from "./lib/io.js";
@@ -42,6 +55,7 @@ import type {
   ProjectsFile,
   Release,
   ReleaseCache,
+  RepositoryMetaCache,
 } from "./lib/types.js";
 
 function sameRelease(a: Release, b: Release): boolean {
@@ -75,6 +89,17 @@ function readCache(id: string): ReleaseCache | null {
   }
 }
 
+/** The previous repository block, when the cache still names this project. */
+function preservedMetaOf(previous: ReleaseCache | null, project: Project): RepositoryMetaCache | undefined {
+  if (previous === null || previous.repository_meta === undefined) {
+    return undefined;
+  }
+  if (previous.repository.trim().toLowerCase() !== project.repository.trim().toLowerCase()) {
+    return undefined;
+  }
+  return previous.repository_meta;
+}
+
 /** Write a failure-marked cache, preserving the last good release data. */
 function markError(
   ctx: ResolverContext,
@@ -103,8 +128,12 @@ function markError(
     published_at: keepPrevious ? previous.published_at : null,
     assets: keepPrevious ? previous.assets : [],
     source: keepPrevious && previous.tag_name !== null ? previous.source : "github-api",
-    error,
   };
+  const preservedMeta = preservedMetaOf(previous, project);
+  if (preservedMeta !== undefined) {
+    cache.repository_meta = preservedMeta;
+  }
+  cache.error = error;
   if (!ctx.dryRun) {
     writeJsonFile(cachePath(project.id), cache);
   }
@@ -132,6 +161,10 @@ function storeRelease(
     assets: release.assets,
     source: "github-api",
   };
+  const preservedMeta = preservedMetaOf(previous, project);
+  if (preservedMeta !== undefined) {
+    cache.repository_meta = preservedMeta;
+  }
   if (!ctx.dryRun) {
     writeJsonFile(cachePath(project.id), cache);
   }
@@ -169,11 +202,11 @@ async function fallbackRelease(
   return { release: chooseFallbackRelease(parsed), failure: null, networkError: null };
 }
 
-async function resolveProject(ctx: ResolverContext, project: Project): Promise<ResolveOutcome> {
-  const parsedRepo = ownerRepo(project.repository);
-  if (parsedRepo === null) {
-    return { kind: "error", message: `repository "${project.repository}" is not owner/repo` };
-  }
+async function resolveReleasePhase(
+  ctx: ResolverContext,
+  project: Project,
+  parsedRepo: { owner: string; repo: string },
+): Promise<ResolveOutcome> {
   const previous = readCache(project.id);
   const previousEtag =
     previous !== null &&
@@ -248,6 +281,136 @@ async function resolveProject(ctx: ResolverContext, project: Project): Promise<R
   return { kind: changed ? "updated" : "unchanged" };
 }
 
+type MetaOutcome =
+  | { kind: "updated" }
+  | { kind: "unchanged" }
+  | { kind: "not-modified" }
+  | { kind: "fresh" }
+  | { kind: "skipped" }
+  | { kind: "error"; message: string }
+  | { kind: "rate-limited"; detail: string };
+
+/** Previous cache with its repository_meta replaced, in canonical key order. */
+function withRepositoryMeta(previous: ReleaseCache, meta: RepositoryMetaCache): ReleaseCache {
+  const cache: ReleaseCache = {
+    repository: previous.repository,
+    etag: previous.etag,
+    fetched_at: previous.fetched_at,
+    tag_name: previous.tag_name,
+    name: previous.name,
+    published_at: previous.published_at,
+    assets: previous.assets,
+    source: previous.source,
+    repository_meta: meta,
+  };
+  if (previous.error !== undefined) {
+    cache.error = previous.error;
+  }
+  return cache;
+}
+
+async function resolveRepositoryMeta(
+  ctx: ResolverContext,
+  project: Project,
+  parsedRepo: { owner: string; repo: string },
+): Promise<MetaOutcome> {
+  const previous = readCache(project.id);
+  const ownedMeta = preservedMetaOf(previous, project);
+  if (!shouldFetchRepositoryMeta(ownedMeta ?? null, ctx.now)) {
+    return { kind: "fresh" };
+  }
+  // An incomplete cached block may carry a stale ETag: refetch unconditionally.
+  const etagToSend = ownedMeta !== undefined && isRepositoryMetaComplete(ownedMeta) ? ownedMeta.etag : null;
+
+  let result: GithubFetchResult;
+  try {
+    result = await fetchGithubJson(
+      githubApiUrl(
+        `/repos/${encodeURIComponent(parsedRepo.owner)}/${encodeURIComponent(parsedRepo.repo)}`,
+      ),
+      { token: ctx.token, etag: etagToSend },
+    );
+  } catch (error) {
+    return { kind: "error", message: `network error fetching repository metadata: ${errorMessageOf(error)}` };
+  }
+  if (result.rateLimited) {
+    return {
+      kind: "rate-limited",
+      detail: `GitHub API rate limit hit at ${project.id} repository metadata (HTTP ${result.status}); remaining projects keep their previous caches`,
+    };
+  }
+  if (result.status === 304) {
+    if (ownedMeta === undefined || !isRepositoryMetaComplete(ownedMeta) || previous === null) {
+      return { kind: "error", message: "GitHub returned 304 for repository metadata without a usable cache" };
+    }
+    const renewed = buildRepositoryMeta(
+      {
+        description: ownedMeta.description,
+        homepage: ownedMeta.homepage,
+        license: ownedMeta.license,
+        topics: [...ownedMeta.topics],
+        pushed_at: ownedMeta.pushed_at,
+      },
+      ownedMeta.etag,
+      ctx.now,
+    );
+    if (JSON.stringify(renewed) !== JSON.stringify(ownedMeta) && !ctx.dryRun) {
+      writeJsonFile(cachePath(project.id), withRepositoryMeta(previous, renewed));
+    }
+    return { kind: "not-modified" };
+  }
+  if (result.status !== 200) {
+    return {
+      kind: "error",
+      message: `GitHub API returned HTTP ${result.status} for repository metadata`,
+    };
+  }
+  const parsed = parseGithubRepository(result.data);
+  if (parsed === null) {
+    return { kind: "error", message: "repository metadata payload was not a JSON object" };
+  }
+  const draftMeta = buildRepositoryMeta(parsed, result.etag ?? etagToSend ?? null, ctx.now);
+  const changed = ownedMeta === undefined || JSON.stringify(draftMeta) !== JSON.stringify(ownedMeta);
+  if (!changed) {
+    return { kind: "unchanged" };
+  }
+  const base: ReleaseCache =
+    previous ??
+    {
+      repository: project.repository,
+      etag: null,
+      fetched_at: ctx.now,
+      tag_name: null,
+      name: null,
+      published_at: null,
+      assets: [],
+      source: "github-api",
+    };
+  if (!ctx.dryRun) {
+    writeJsonFile(cachePath(project.id), withRepositoryMeta(base, draftMeta));
+  }
+  return { kind: "updated" };
+}
+
+async function resolveProject(
+  ctx: ResolverContext,
+  project: Project,
+): Promise<{ release: ResolveOutcome; meta: MetaOutcome }> {
+  const parsedRepo = ownerRepo(project.repository);
+  if (parsedRepo === null) {
+    return {
+      release: { kind: "error", message: `repository "${project.repository}" is not owner/repo` },
+      meta: { kind: "skipped" },
+    };
+  }
+  const release = await resolveReleasePhase(ctx, project, parsedRepo);
+  if (release.kind === "rate-limited") {
+    return { release, meta: { kind: "skipped" } };
+  }
+  const meta = await resolveRepositoryMeta(ctx, project, parsedRepo);
+  return { release, meta };
+}
+
 function readProjectsWithOverrides(): Project[] {
   const file = readJsonFile<ProjectsFile | Project[]>(dataPath("projects.json"));
   const projects = Array.isArray(file) ? file : file.projects;
@@ -305,23 +468,40 @@ async function main(): Promise<void> {
 
   const ctx: ResolverContext = { token, dryRun, now: new Date().toISOString() };
   const counts = { updated: 0, unchanged: 0, notModified: 0, errors: 0 };
+  const metaCounts = { updated: 0, unchanged: 0, notModified: 0, fresh: 0, errors: 0 };
   let rateLimitDetail: string | null = null;
 
   for (const project of candidates) {
-    const outcome = await resolveProject(ctx, project);
+    const { release, meta } = await resolveProject(ctx, project);
     ctx.now = new Date().toISOString();
-    if (outcome.kind === "updated") {
-      counts.updated += 1;
-    } else if (outcome.kind === "unchanged") {
-      counts.unchanged += 1;
-    } else if (outcome.kind === "not-modified") {
-      counts.notModified += 1;
-    } else if (outcome.kind === "error") {
-      counts.errors += 1;
-      console.warn(`warning: ${project.id}: ${outcome.message}`);
-    } else {
-      rateLimitDetail = outcome.detail;
+    if (release.kind === "rate-limited") {
+      rateLimitDetail = release.detail;
       break;
+    }
+    if (release.kind === "updated") {
+      counts.updated += 1;
+    } else if (release.kind === "unchanged") {
+      counts.unchanged += 1;
+    } else if (release.kind === "not-modified") {
+      counts.notModified += 1;
+    } else {
+      counts.errors += 1;
+      console.warn(`warning: ${project.id}: ${release.message}`);
+    }
+    if (meta.kind === "rate-limited") {
+      rateLimitDetail = meta.detail;
+      break;
+    } else if (meta.kind === "updated") {
+      metaCounts.updated += 1;
+    } else if (meta.kind === "unchanged") {
+      metaCounts.unchanged += 1;
+    } else if (meta.kind === "not-modified") {
+      metaCounts.notModified += 1;
+    } else if (meta.kind === "fresh") {
+      metaCounts.fresh += 1;
+    } else if (meta.kind === "error") {
+      metaCounts.errors += 1;
+      console.warn(`warning: ${project.id} repository metadata: ${meta.message}`);
     }
   }
 
@@ -329,7 +509,10 @@ async function main(): Promise<void> {
   console.log(
     `Resolve summary: ${candidates.length} GitHub projects considered, ${skippedProvider} non-GitHub skipped, ` +
       `${processed} processed (updated ${counts.updated}, unchanged ${counts.unchanged}, ` +
-      `304 not-modified ${counts.notModified}, errors ${counts.errors})${dryRun ? " [dry-run: nothing written]" : ""}`,
+      `304 not-modified ${counts.notModified}, errors ${counts.errors}); ` +
+      `repository metadata (updated ${metaCounts.updated}, unchanged ${metaCounts.unchanged}, ` +
+      `304 not-modified ${metaCounts.notModified}, fresh cache skipped ${metaCounts.fresh}, ` +
+      `errors ${metaCounts.errors})${dryRun ? " [dry-run: nothing written]" : ""}`,
   );
   if (rateLimitDetail !== null) {
     console.warn(`Rate limited — stopped cleanly: ${rateLimitDetail}.`);

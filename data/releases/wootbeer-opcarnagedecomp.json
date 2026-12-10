@@ -1,32 +1,41 @@
 {
   "repository": "wootbeer/opcarnagedecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"27929355b5416e77f1d3fcfe0c40a57050f63669647bae3cba75440de0f062ce\"",
+  "fetched_at": "2026-12-10T21:43:24.284Z",
   "tag_name": "v0.3.2",
-  "name": "v0.3.2",
+  "name": "0.3.2",
   "published_at": "2026-11-28T18:35:40.000Z",
   "assets": [
     {
       "name": "opcarnage-0.3.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1338064,
+      "digest": "sha256:a329a308d2d02d4ed277f397e3e09b6228bdaa27b1159b4f15d5c68aceecae04",
       "browser_download_url": "https://github.com/wootbeer/opcarnagedecomp/releases/download/v0.3.2/opcarnage-0.3.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "opcarnage-0.3.2-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 1308068,
+      "digest": "sha256:3d1aa127acd5662b9c4feaef1a32d203304852b7531a19a97301dd8ba758575c",
       "browser_download_url": "https://github.com/wootbeer/opcarnagedecomp/releases/download/v0.3.2/opcarnage-0.3.2-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "opcarnage-0.3.2-arm64-v8a-release.apk",
-      "size": null,
-      "digest": null,
+      "size": 444976,
+      "digest": "sha256:95ce2b30ed1a318d3240bd9b51031ee82cf8ec52a47661b4370075197c54b12b",
       "browser_download_url": "https://github.com/wootbeer/opcarnagedecomp/releases/download/v0.3.2/opcarnage-0.3.2-arm64-v8a-release.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"469457c1b516fb4ea50f9149752f869e2d332ebdc845a0b3131c8d2f15307e9e\"",
+    "fetched_at": "2026-12-10T21:43:24.284Z",
+    "description": "Operation Carnage DOS Decomp and Port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-28T18:35:40.000Z"
+  }
 }
