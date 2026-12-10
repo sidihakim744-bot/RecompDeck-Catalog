@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+.DS_Store
+# data/releases/*.json ARE versioned on purpose: they are the per-project
+# release cache the catalog is built from. Do not ignore them.

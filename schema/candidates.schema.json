@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sidihakim744-bot.github.io/RecompDeck-Catalog/schema/candidates.schema.json",
+  "title": "RecompDeck Catalog discovery candidates",
+  "description": "Output of scripts/discover.ts. Kept in its own schema file (not inside catalog.schema.json) because candidates are an operations queue, never served to clients as catalog data. See docs/CATALOG-API.md.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "candidates"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "candidates": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/candidate" }
+    }
+  },
+  "$defs": {
+    "candidate": {
+      "type": "object",
+      "required": [
+        "repository",
+        "provider",
+        "query",
+        "discovered_at",
+        "confidence",
+        "reason",
+        "status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "repository": { "type": "string", "minLength": 1, "pattern": "^\\S+$" },
+        "provider": {
+          "type": "string",
+          "enum": ["github", "gitlab", "codeberg", "other"]
+        },
+        "query": { "type": "string", "minLength": 1 },
+        "discovered_at": { "type": "string", "format": "date-time" },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "reason": { "type": "string", "minLength": 1 },
+        "status": {
+          "type": "string",
+          "enum": ["candidate", "already-listed"],
+          "description": "already-listed means the repository is already in the curated catalog; the entry is kept for audit instead of being silently dropped. See docs/CATALOG-API.md."
+        }
+      }
+    }
+  }
+}

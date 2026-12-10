@@ -1,0 +1,27 @@
+{
+  "name": "recompdeck-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static JSON catalog of recompilation projects: curated metadata, resolved official releases, no game files.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "tsx scripts/validate-catalog.ts",
+    "build": "tsx scripts/build-catalog.ts",
+    "import": "tsx scripts/import-recomplauncher.ts",
+    "resolve": "tsx scripts/resolve-releases.ts",
+    "discover": "tsx scripts/discover.ts",
+    "dedupe": "tsx scripts/dedupe.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "ajv": "^8.17.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

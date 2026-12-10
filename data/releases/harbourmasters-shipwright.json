@@ -1,0 +1,32 @@
+{
+  "repository": "HarbourMasters/Shipwright",
+  "etag": "W/\"07f14c63c45dcd624903a7e5370324ec35adcf7b04803120f380bc3cc4e06f72\"",
+  "fetched_at": "2026-12-10T20:04:45.746Z",
+  "tag_name": "9.3.2",
+  "name": "Dewey Charlie 9.3.2",
+  "published_at": "2026-12-07T04:34:05.000Z",
+  "assets": [
+    {
+      "name": "SoH-Dewey-Charlie-Win64.zip",
+      "size": 72997223,
+      "digest": "sha256:25c77e30379113426a5afb9fa7b365a1584b450d2dbf36261cf40f07044c5605",
+      "browser_download_url": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.2/SoH-Dewey-Charlie-Win64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "SoH-Dewey-Charlie.appimage",
+      "size": 28043768,
+      "digest": "sha256:47fd60f9b1b50be4382c811d6943b9bd29d666e4e07250dac70926c6fd1fd38c",
+      "browser_download_url": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.2/SoH-Dewey-Charlie.appimage",
+      "platform": "linux"
+    },
+    {
+      "name": "SoH-Dewey-Charlie-Mac.zip",
+      "size": 48047471,
+      "digest": "sha256:04a66571c2acfef45785564102df4ef9249f1244df85fe4f168f11b0987728e1",
+      "browser_download_url": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.2/SoH-Dewey-Charlie-Mac.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api"
+}

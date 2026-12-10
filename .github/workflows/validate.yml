@@ -1,0 +1,38 @@
+name: Validate catalog
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      check_remote:
+        description: "Also query the GitHub API for every repository (--check-remote; spends API budget, off by default)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run typecheck
+      # Default CI validation is local and fast (schema + semantic rules).
+      # --check-remote talks to api.github.com once per project, so it is
+      # only offered on manual dispatch, never on push/PR.
+      - name: Validate catalog (local)
+        if: ${{ !inputs.check_remote }}
+        run: npm run validate
+      - name: Validate catalog (with remote repository check)
+        if: ${{ inputs.check_remote }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run validate -- --check-remote

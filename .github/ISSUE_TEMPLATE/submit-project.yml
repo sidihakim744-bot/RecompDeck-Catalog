@@ -1,0 +1,84 @@
+name: Submit a recompilation project
+description: Propose a recompiled/decompiled game project for the catalog. Metadata only — never attach original game files.
+title: "Submit project: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+      placeholder: "e.g. Ship of Harkinian"
+    validations:
+      required: true
+  - type: input
+    id: repository
+    attributes:
+      label: Repository URL
+      description: "The official source repository (GitHub, GitLab or Codeberg). Releases must be published there."
+      placeholder: "https://github.com/Owner/Game"
+    validations:
+      required: true
+  - type: input
+    id: console
+    attributes:
+      label: Original console
+      description: "Slug of the platform the original game ran on, if applicable (e.g. n64, gc, ps2, pc)."
+      placeholder: "n64"
+  - type: input
+    id: developer
+    attributes:
+      label: Developer
+      description: "The person or team behind the recompilation (not the original game's developer)."
+      placeholder: "Owner"
+  - type: textarea
+    attributes:
+      label: Description
+      description: "One or two sentences: which game it recompiles and what players get."
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: "The license of the recompilation project itself, if known (e.g. GPL-3.0, MIT)."
+      placeholder: "GPL-3.0"
+  - type: checkboxes
+    id: platforms
+    attributes:
+      label: Platforms with downloadable releases
+      options:
+        - label: Windows
+        - label: Linux
+        - label: macOS
+        - label: Android
+        - label: iOS
+  - type: dropdown
+    id: requires_original_game
+    attributes:
+      label: Does the project require the player's own copy of the original game?
+      options:
+        - "Yes — the player must supply the original game"
+        - "No — it runs standalone"
+    validations:
+      required: true
+  - type: input
+    id: cover
+    attributes:
+      label: Cover image URL
+      description: "Optional https URL of cover artwork the project itself publishes."
+      placeholder: "https://…"
+  - type: textarea
+    id: asset_patterns
+    attributes:
+      label: Release asset naming rules
+      description: >
+        How the project's release files are named, per platform, so the
+        resolver can pick the right download automatically. Use * and ?
+        wildcards, one rule per line, e.g. windows: Game-*-Windows.zip
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: "This submission contains no original game files, game assets, dumps, ROMs, ISOs or keys — metadata and links to official releases only."
+    validations:
+      required: true

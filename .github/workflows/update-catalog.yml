@@ -1,0 +1,53 @@
+name: Update catalog
+
+# Publishes through GitHub Pages, branch `main`, root folder
+# (Settings -> Pages -> Deploy from a branch -> main / (root)).
+# There is intentionally NO deploy job here: committing refreshed data to
+# main is what redeploys Pages. Do not add a Pages build step.
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # Resolves tolerate rate limits: on a GitHub API budget stop the
+      # resolver keeps every previous cache and still exits 0, so the
+      # build/validate/commit below proceed with the data collected.
+      - name: Resolve latest releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run resolve
+      - name: Build catalog.json
+        run: npm run build
+      # Local validation only: the resolver just proved the GitHub
+      # repositories exist, and --check-remote would spend the same API
+      # budget a second time within the hour.
+      - name: Validate catalog
+        run: npm run validate
+      # The build is deterministic (generated_at is derived from the data),
+      # so a plain staged diff is exactly "something changed" — no special
+      # normalisation needed before deciding to commit.
+      - name: Commit updated catalog data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "4189824+github-actions[bot]@users.noreply.github.com"
+          git add data/catalog.json data/releases data/projects.json
+          if git diff --cached --quiet; then
+            echo "No catalog changes; nothing to commit."
+            exit 0
+          fi
+          git commit -m "Catalog: resolve latest releases and rebuild catalog.json"
+          git push

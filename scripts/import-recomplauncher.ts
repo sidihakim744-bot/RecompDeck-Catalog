@@ -1,0 +1,488 @@
+// Import the RecompLauncher public catalog into this repository's curated
+// shape. Source of truth for the upstream URL: `list_url()` in the
+// launcher's src-tauri/src/catalog.rs returns `{base}/pc-catalog.json`
+// with base() = https://recomplauncher.com (src-tauri/src/net.rs), i.e.
+// https://recomplauncher.com/pc-catalog.json. That is UPSTREAM_URL below.
+//
+// Usage:
+//   npm run import -- --input <pc-catalog.json file>
+//   npm run import -- --url <url>          (default: UPSTREAM_URL)
+//   npm run import -- --dry-run            (summary only, no writes)
+//
+// Mapping (upstream apps[] entry -> project):
+//   id        slug(owner/repo) via projectIdFromRepository
+//   name      name, else game, else repo segment
+//   aliases   alias | aliases | alternate_titles (string or string[])
+//   console   origin, lower-cased slug
+//   developer author, else dev
+//   description  blurb, else about.summary
+//   provider  repository URL host, else upstream `host`, else owner/repo => github,
+//             else other with the repository kept verbatim
+//   homepage  homepage, else url — only well-formed https URLs survive
+//   license   license, empty => null
+//   requires_original_game  launcher/ours manifest present or setup_required
+//   original_game  game
+//   cover     cover (https only)
+//   platforms systems ∪ platforms with a non-empty assets pattern
+//   release_policy.match  assets.{windows,linux,macos,android,ios} string patterns
+//   status    available when assets or a tag are present, else unknown
+//   launcher  upstream `launcher` object verbatim; else `ours.profile`
+//             (the catalog-owned manifest) when only that exists
+//   source_refs { upstream_id: upstream id, upstream_url }
+// Entries without an exploitable repository (or name/id) are skipped and
+// counted by reason. Same-repository entries are merged by dedupe.ts.
+// Release caches are seeded from the upstream tag/version, released_at and
+// the concrete asset file names upstream lists under `files` (digests are
+// seeded null on purpose: they come from the GitHub API at resolve time).
+
+import { existsSync, readdirSync, rmSync } from "node:fs";
+import path from "node:path";
+import { pathToFileURL } from "node:url";
+import { dedupeProjects } from "./dedupe.js";
+import { platformOrder } from "./lib/glob.js";
+import { classifyPlatform } from "./lib/glob.js";
+import { dataPath, parseArgs, readJsonFile, writeJsonFile } from "./lib/io.js";
+import {
+  firstHttpsUrl,
+  isHttpsUrl,
+  nonEmptyString,
+  normalizeTimestamp,
+  parseRepository,
+  projectIdFromRepository,
+  repositoryKey,
+  slugify,
+} from "./lib/repository.js";
+import {
+  PLATFORMS,
+  type JsonObject,
+  type Platform,
+  type Project,
+  type ReleaseCache,
+} from "./lib/types.js";
+
+export const UPSTREAM_URL = "https://recomplauncher.com/pc-catalog.json";
+
+export interface SeedAsset {
+  name: string;
+  platform: Platform | null;
+}
+
+export interface SeedInfo {
+  tag_name: string | null;
+  published_at: string | null;
+  assets: SeedAsset[];
+}
+
+export type NormalizeResult =
+  | { ok: true; project: Project; seed: SeedInfo }
+  | { ok: false; reason: string };
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+function hasValue(value: unknown): boolean {
+  if (value === null || value === undefined || value === "") {
+    return false;
+  }
+  if (typeof value === "object") {
+    return Object.keys(value as Record<string, unknown>).length > 0;
+  }
+  return true;
+}
+
+function textList(value: unknown): string[] {
+  if (typeof value === "string") {
+    const single = nonEmptyString(value);
+    return single === null ? [] : [single];
+  }
+  if (Array.isArray(value)) {
+    const out: string[] = [];
+    for (const item of value) {
+      const text = nonEmptyString(item);
+      if (text !== null) {
+        out.push(text);
+      }
+    }
+    return out;
+  }
+  return [];
+}
+
+function nonEmptyRecord(value: unknown): JsonObject | null {
+  if (!isRecord(value) || Object.keys(value).length === 0) {
+    return null;
+  }
+  return value as JsonObject;
+}
+
+/** Rebuild the cache asset download URL where the provider scheme is known. */
+export function seedDownloadUrl(
+  provider: Project["provider"],
+  repository: string,
+  tag: string | null,
+  assetName: string,
+): string | null {
+  if (tag === null) {
+    return null;
+  }
+  const encodeSegments = (value: string): string =>
+    value.split("/").map((segment) => encodeURIComponent(segment)).join("/");
+  if (provider === "github") {
+    return `https://github.com/${repository}/releases/download/${encodeSegments(tag)}/${encodeSegments(assetName)}`;
+  }
+  if (provider === "codeberg") {
+    return `https://codeberg.org/${repository}/releases/download/${encodeSegments(tag)}/${encodeSegments(assetName)}`;
+  }
+  // gitlab instances vary (self-hosted) and "other" is unknown territory:
+  // no URL is better than a guessed one. The resolver fills real URLs in.
+  return null;
+}
+
+function seedAssetsFromFiles(entry: Record<string, unknown>): SeedAsset[] {
+  const files = entry.files;
+  if (!isRecord(files)) {
+    return [];
+  }
+  const out: SeedAsset[] = [];
+  const seen = new Set<string>();
+  for (const [platformKey, info] of Object.entries(files)) {
+    if (!isRecord(info)) {
+      continue;
+    }
+    const name = nonEmptyString(info.name);
+    if (name === null) {
+      continue;
+    }
+    const platform = (PLATFORMS as readonly string[]).includes(platformKey)
+      ? (platformKey as Platform)
+      : classifyPlatform(name);
+    const key = `${platform ?? ""}:${name.toLowerCase()}`;
+    if (seen.has(key)) {
+      continue;
+    }
+    seen.add(key);
+    out.push({ name, platform });
+  }
+  return out;
+}
+
+export function normalizeUpstreamEntry(
+  entry: unknown,
+  upstreamUrl: string,
+): NormalizeResult {
+  if (!isRecord(entry)) {
+    return { ok: false, reason: "entry is not an object" };
+  }
+  const rawRepo = nonEmptyString(entry.repo) ?? nonEmptyString(entry.repository);
+  if (rawRepo === null) {
+    return { ok: false, reason: "missing repository" };
+  }
+  const parsed = parseRepository(rawRepo, nonEmptyString(entry.host));
+  if (parsed === null) {
+    return { ok: false, reason: `malformed repository "${rawRepo}"` };
+  }
+  const id = projectIdFromRepository(parsed.provider, parsed.repository);
+  if (id.length === 0) {
+    return { ok: false, reason: `cannot derive a project id from "${parsed.repository}"` };
+  }
+  const repoSegment = parsed.repository.split("/").pop() ?? parsed.repository;
+  const name =
+    nonEmptyString(entry.name) ?? nonEmptyString(entry.game) ?? nonEmptyString(repoSegment);
+  if (name === null) {
+    return { ok: false, reason: "missing name" };
+  }
+
+  const aliases: string[] = [];
+  const seenAliases = new Set<string>();
+  const aliasSources = [
+    ...textList(entry.alias),
+    ...textList(entry.aliases),
+    ...textList(entry.alternate_titles),
+  ];
+  for (const alias of aliasSources) {
+    const key = alias.toLowerCase();
+    if (key !== name.toLowerCase() && !seenAliases.has(key)) {
+      seenAliases.add(key);
+      aliases.push(alias);
+    }
+  }
+
+  const origin = nonEmptyString(entry.origin)?.toLowerCase() ?? null;
+  const consoleSlug = origin === null ? null : (slugify(origin) || null);
+  const about = isRecord(entry.about) ? entry.about : null;
+  const description =
+    nonEmptyString(entry.blurb) ??
+    (about === null ? null : nonEmptyString(about.summary));
+  const developer = nonEmptyString(entry.author) ?? nonEmptyString(entry.dev);
+  const homepage = firstHttpsUrl(nonEmptyString(entry.homepage), nonEmptyString(entry.url));
+  const coverValue = nonEmptyString(entry.cover);
+  const cover = coverValue !== null && isHttpsUrl(coverValue) ? coverValue : null;
+
+  const assetsRecord = isRecord(entry.assets) ? entry.assets : null;
+  const match: Partial<Record<Platform, string[]>> = {};
+  let hasAssetPatterns = false;
+  if (assetsRecord !== null) {
+    for (const platform of PLATFORMS) {
+      const pattern = nonEmptyString(assetsRecord[platform]);
+      if (pattern !== null) {
+        match[platform] = [pattern];
+        hasAssetPatterns = true;
+      }
+    }
+  }
+  const hasAssetList = Array.isArray(entry.assets) && entry.assets.length > 0;
+  const tag = nonEmptyString(entry.tag);
+  const version = nonEmptyString(entry.version);
+
+  const requiresOriginalGame =
+    hasValue(entry.launcher) || hasValue(entry.ours) || entry.setup_required === true;
+
+  const platformSet = new Set<Platform>();
+  for (const system of textList(entry.systems)) {
+    const lower = system.toLowerCase();
+    if ((PLATFORMS as readonly string[]).includes(lower)) {
+      platformSet.add(lower as Platform);
+    }
+  }
+  for (const platform of Object.keys(match) as Platform[]) {
+    platformSet.add(platform);
+  }
+  const platforms = PLATFORMS.filter((platform) => platformSet.has(platform));
+
+  let launcher = nonEmptyRecord(entry.launcher);
+  if (launcher === null && isRecord(entry.ours)) {
+    launcher = nonEmptyRecord(entry.ours.profile);
+  }
+
+  const sourceRefs: Project["source_refs"] = {};
+  const upstreamId = nonEmptyString(entry.id);
+  if (upstreamId !== null) {
+    sourceRefs.upstream_id = upstreamId;
+  }
+  sourceRefs.upstream_url = upstreamUrl;
+
+  const project: Project = {
+    id,
+    name,
+    aliases,
+    console: consoleSlug,
+    developer,
+    description,
+    provider: parsed.provider,
+    repository: parsed.repository,
+    homepage,
+    license: nonEmptyString(entry.license),
+    status: hasAssetPatterns || hasAssetList || tag !== null ? "available" : "unknown",
+    requires_original_game: requiresOriginalGame,
+    original_game: nonEmptyString(entry.game),
+    cover,
+    platforms,
+    release_policy: { match, exclude: [] },
+    last_checked_at: null,
+    source_refs: sourceRefs,
+    launcher,
+  };
+
+  const seed: SeedInfo = {
+    tag_name: tag ?? version,
+    published_at: normalizeTimestamp(nonEmptyString(entry.released_at)),
+    assets: seedAssetsFromFiles(entry),
+  };
+  return { ok: true, project, seed };
+}
+
+export interface ImportResult {
+  projects: Project[];
+  caches: Map<string, ReleaseCache>;
+  stats: {
+    total: number;
+    normalized: number;
+    skippedByReason: Map<string, number>;
+    deduped: number;
+  };
+}
+
+function mergeSeeds(seeds: SeedInfo[]): SeedInfo {
+  const merged: SeedInfo = { tag_name: null, published_at: null, assets: [] };
+  const seen = new Set<string>();
+  for (const seed of seeds) {
+    if (merged.tag_name === null) {
+      merged.tag_name = seed.tag_name;
+    }
+    if (merged.published_at === null) {
+      merged.published_at = seed.published_at;
+    }
+    for (const asset of seed.assets) {
+      const key = `${asset.platform ?? ""}:${asset.name.toLowerCase()}`;
+      if (!seen.has(key)) {
+        seen.add(key);
+        merged.assets.push(asset);
+      }
+    }
+  }
+  return merged;
+}
+
+function compareSeedAssets(a: SeedAsset, b: SeedAsset): number {
+  const orderA = a.platform === null ? PLATFORMS.length : platformOrder(a.platform);
+  const orderB = b.platform === null ? PLATFORMS.length : platformOrder(b.platform);
+  if (orderA !== orderB) {
+    return orderA - orderB;
+  }
+  return a.name.toLowerCase() < b.name.toLowerCase()
+    ? -1
+    : a.name.toLowerCase() > b.name.toLowerCase()
+      ? 1
+      : 0;
+}
+
+export function convertUpstreamCatalog(payload: unknown, upstreamUrl: string): ImportResult {
+  if (!isRecord(payload) || !Array.isArray(payload.apps)) {
+    throw new Error("upstream payload has no apps[] array");
+  }
+  const fetchedAt = normalizeTimestamp(nonEmptyString(payload.updated)) ?? "1970-01-01T00:00:00.000Z";
+  const projects: Project[] = [];
+  const seedsByKey = new Map<string, SeedInfo[]>();
+  const skippedByReason = new Map<string, number>();
+
+  for (const entry of payload.apps) {
+    const normalized = normalizeUpstreamEntry(entry, upstreamUrl);
+    if (!normalized.ok) {
+      skippedByReason.set(normalized.reason, (skippedByReason.get(normalized.reason) ?? 0) + 1);
+      continue;
+    }
+    projects.push(normalized.project);
+    const key = repositoryKey(normalized.project.provider, normalized.project.repository);
+    const list = seedsByKey.get(key);
+    if (list === undefined) {
+      seedsByKey.set(key, [normalized.seed]);
+    } else {
+      list.push(normalized.seed);
+    }
+  }
+
+  const deduped = dedupeProjects(projects);
+  const sorted = [...deduped.projects].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+
+  const caches = new Map<string, ReleaseCache>();
+  for (const project of sorted) {
+    const key = repositoryKey(project.provider, project.repository);
+    const seed = mergeSeeds(seedsByKey.get(key) ?? []);
+    const assets = [...seed.assets].sort(compareSeedAssets).map((asset) => ({
+      name: asset.name,
+      size: null,
+      digest: null,
+      browser_download_url: seedDownloadUrl(
+        project.provider,
+        project.repository,
+        seed.tag_name,
+        asset.name,
+      ),
+      platform: asset.platform,
+    }));
+    const cache: ReleaseCache = {
+      repository: project.repository,
+      etag: null,
+      fetched_at: fetchedAt,
+      tag_name: seed.tag_name,
+      name: seed.tag_name,
+      published_at: seed.published_at,
+      assets,
+      source: "upstream-import",
+    };
+    caches.set(project.id, cache);
+  }
+
+  return {
+    projects: sorted,
+    caches,
+    stats: {
+      total: payload.apps.length,
+      normalized: projects.length,
+      skippedByReason,
+      deduped: deduped.mergedCount,
+    },
+  };
+}
+
+async function loadPayload(args: { input?: string; url?: string }): Promise<unknown> {
+  if (args.input !== undefined) {
+    return readJsonFile<unknown>(args.input);
+  }
+  const url = args.url ?? UPSTREAM_URL;
+  const response = await fetch(url, { signal: AbortSignal.timeout(60000) });
+  if (!response.ok) {
+    throw new Error(`failed to fetch ${url}: HTTP ${response.status}`);
+  }
+  return (await response.json()) as unknown;
+}
+
+async function main(): Promise<void> {
+  const args = parseArgs(process.argv.slice(2));
+  const input = args.options.get("input");
+  const url = args.options.get("url");
+  if (input !== undefined && url !== undefined) {
+    throw new Error("pass either --input or --url, not both");
+  }
+  const dryRun = args.flags.has("dry-run");
+  const upstreamUrl = url ?? UPSTREAM_URL;
+  const payload = await loadPayload({ input, url });
+  const result = convertUpstreamCatalog(payload, upstreamUrl);
+  const { stats } = result;
+  const skippedTotal = [...stats.skippedByReason.values()].reduce((sum, n) => sum + n, 0);
+
+  console.log(`Upstream entries (apps[]): ${stats.total}`);
+  console.log(`Normalized: ${stats.normalized}`);
+  console.log(`Skipped: ${skippedTotal}`);
+  for (const [reason, count] of [...stats.skippedByReason.entries()].sort()) {
+    console.log(`  - ${reason}: ${count}`);
+  }
+  console.log(`Deduplicated (merged same-repository entries): ${stats.deduped}`);
+  console.log(`Projects: ${result.projects.length}`);
+
+  if (dryRun) {
+    console.log("Dry run: nothing written.");
+    return;
+  }
+
+  writeJsonFile(dataPath("projects.json"), { schema_version: 1, projects: result.projects });
+
+  // Seed one cache per project, and drop cache files of projects that are
+  // no longer imported so a re-import never leaves orphans behind.
+  const releasesDir = dataPath("releases");
+  let removed = 0;
+  if (existsSync(releasesDir)) {
+    for (const file of readdirSync(releasesDir)) {
+      if (!file.endsWith(".json")) {
+        continue;
+      }
+      const id = file.slice(0, -".json".length);
+      if (!result.caches.has(id)) {
+        rmSync(path.join(releasesDir, file));
+        removed += 1;
+      }
+    }
+  }
+  for (const [id, cache] of result.caches) {
+    writeJsonFile(path.join(releasesDir, `${id}.json`), cache);
+  }
+  console.log(`Seeded ${result.caches.size} release caches in data/releases/ (removed ${removed} stale).`);
+
+  // Overrides are curated by hand: create an empty file once, never clobber.
+  const overridesPath = dataPath("manual-overrides.json");
+  if (!existsSync(overridesPath)) {
+    writeJsonFile(overridesPath, {});
+    console.log("Created empty data/manual-overrides.json.");
+  }
+}
+
+const isMain =
+  process.argv[1] !== undefined &&
+  import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+if (isMain) {
+  main().catch((error: unknown) => {
+    console.error(`import failed: ${error instanceof Error ? error.message : String(error)}`);
+    process.exitCode = 1;
+  });
+}

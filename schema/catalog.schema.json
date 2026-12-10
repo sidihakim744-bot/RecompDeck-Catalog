@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sidihakim744-bot.github.io/RecompDeck-Catalog/schema/catalog.schema.json",
+  "title": "RecompDeck Catalog",
+  "description": "Static catalog of recompilation projects with resolved official releases. No original game files are ever distributed; this file carries metadata and references to official releases only.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "projects"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "projects": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/project" }
+    }
+  },
+  "$defs": {
+    "platform": {
+      "type": "string",
+      "enum": ["windows", "linux", "macos", "android", "ios"]
+    },
+    "releaseAsset": {
+      "type": "object",
+      "required": ["name", "size", "digest", "browser_download_url", "platform"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "size": { "type": ["integer", "null"], "minimum": 0 },
+        "digest": {
+          "type": ["string", "null"],
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "browser_download_url": {
+          "type": ["string", "null"],
+          "pattern": "^https://\\S+$",
+          "format": "uri"
+        },
+        "platform": {
+          "anyOf": [
+            { "$ref": "#/$defs/platform" },
+            { "type": "null" }
+          ]
+        }
+      }
+    },
+    "release": {
+      "type": "object",
+      "required": ["tag_name", "name", "published_at", "assets"],
+      "additionalProperties": false,
+      "properties": {
+        "tag_name": { "type": ["string", "null"] },
+        "name": { "type": ["string", "null"] },
+        "published_at": { "type": ["string", "null"], "format": "date-time" },
+        "assets": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/releaseAsset" }
+        }
+      }
+    },
+    "project": {
+      "type": "object",
+      "description": "One curated project. In data/projects.json the `release` key must be absent (it is added by the build); in data/catalog.json it is always present (object or null). The validator enforces that split semantically, because additionalProperties:false cannot see sibling subschemas.",
+      "required": [
+        "id",
+        "name",
+        "aliases",
+        "console",
+        "developer",
+        "description",
+        "provider",
+        "repository",
+        "homepage",
+        "license",
+        "status",
+        "requires_original_game",
+        "original_game",
+        "cover",
+        "platforms",
+        "release_policy",
+        "last_checked_at",
+        "source_refs",
+        "launcher"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "minLength": 1
+        },
+        "name": { "type": "string", "minLength": 1 },
+        "aliases": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true
+        },
+        "console": {
+          "type": ["string", "null"],
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "developer": { "type": ["string", "null"] },
+        "description": { "type": ["string", "null"] },
+        "provider": {
+          "type": "string",
+          "enum": ["github", "gitlab", "codeberg", "other"]
+        },
+        "repository": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^\\S+$",
+          "description": "owner/repo for github, codeberg and (possibly nested) gitlab; free-form without whitespace for other. The exact per-provider shape is checked by scripts/validate-catalog.ts so error messages stay actionable."
+        },
+        "homepage": {
+          "type": ["string", "null"],
+          "pattern": "^https://\\S+$",
+          "format": "uri"
+        },
+        "license": { "type": ["string", "null"] },
+        "status": {
+          "type": "string",
+          "enum": ["available", "experimental", "abandoned", "unknown"]
+        },
+        "requires_original_game": { "type": "boolean" },
+        "original_game": { "type": ["string", "null"] },
+        "cover": {
+          "type": ["string", "null"],
+          "pattern": "^https://\\S+$",
+          "format": "uri"
+        },
+        "platforms": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/platform" },
+          "uniqueItems": true
+        },
+        "release_policy": {
+          "type": "object",
+          "required": ["match", "exclude"],
+          "additionalProperties": false,
+          "properties": {
+            "match": {
+              "type": "object",
+              "propertyNames": { "$ref": "#/$defs/platform" },
+              "additionalProperties": {
+                "type": "array",
+                "items": { "type": "string", "minLength": 1 },
+                "uniqueItems": true
+              }
+            },
+            "exclude": {
+              "type": "array",
+              "items": { "type": "string", "minLength": 1 },
+              "uniqueItems": true
+            }
+          }
+        },
+        "last_checked_at": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        },
+        "source_refs": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "upstream_id": { "type": ["string", "null"] },
+            "upstream_url": {
+              "type": ["string", "null"],
+              "pattern": "^https://\\S+$",
+              "format": "uri"
+            }
+          }
+        },
+        "manual_notes": { "type": ["string", "null"] },
+        "launcher": {
+          "type": ["object", "null"],
+          "description": "The project's recomplauncher.json manifest, passed through verbatim for Easy Setup parity. Free-form object by design: its shape is owned by the launcher standard, not by this schema."
+        },
+        "release": {
+          "anyOf": [
+            { "$ref": "#/$defs/release" },
+            { "type": "null" }
+          ]
+        }
+      }
+    },
+    "projectsFile": {
+      "type": "object",
+      "required": ["schema_version", "projects"],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": { "const": 1 },
+        "projects": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/project" }
+        }
+      }
+    }
+  }
+}

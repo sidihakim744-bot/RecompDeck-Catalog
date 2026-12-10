@@ -1,0 +1,142 @@
+// Schema + semantic validation: one explicit fixture per rule, matching
+// how scripts/lib/validate.ts is meant to be used by the CLI.
+
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { validateData } from "../scripts/lib/validate.js";
+import type { Project } from "../scripts/lib/types.js";
+import { makeProject } from "./helpers.js";
+
+const DIGEST = `sha256:${"a".repeat(64)}`;
+
+function catalogProject(project: Project): Project {
+  return {
+    ...project,
+    release: {
+      tag_name: "v1.0.0",
+      name: "v1.0.0",
+      published_at: "2026-01-01T00:00:00.000Z",
+      assets: [
+        {
+          name: "Game-v1.0.0-Windows.zip",
+          size: 1234,
+          digest: DIGEST,
+          browser_download_url: "https://github.com/Owner/Game/releases/download/v1.0.0/Game-v1.0.0-Windows.zip",
+          platform: "windows",
+        },
+      ],
+    },
+  };
+}
+
+function validFiles(project: Project = makeProject()) {
+  return {
+    projectsFile: { schema_version: 1, projects: [project] },
+    catalogFile: {
+      schema_version: 1,
+      generated_at: "2026-01-01T00:00:00.000Z",
+      projects: [catalogProject(project)],
+    },
+    candidatesFile: {
+      schema_version: 1,
+      generated_at: "2026-01-01T00:00:00.000Z",
+      candidates: [
+        {
+          repository: "Someone/NewRecomp",
+          provider: "github",
+          query: "recompilation",
+          discovered_at: "2026-01-01T00:00:00.000Z",
+          confidence: 0.8,
+          reason: 'GitHub search "recompilation" (stars 42).',
+          status: "candidate",
+        },
+      ],
+    },
+    overridesFile: {},
+  };
+}
+
+test("a fully valid projects/catalog/candidates set passes", () => {
+  const files = validFiles();
+  const report = validateData(files.projectsFile, files.catalogFile, files.candidatesFile, files.overridesFile);
+  assert.deepEqual(report.errors, []);
+});
+
+test("a malformed digest is rejected", () => {
+  const files = validFiles();
+  const project = files.catalogFile.projects[0] as Project;
+  const release = project.release as NonNullable<Project["release"]>;
+  release.assets[0] = { ...(release.assets[0] as (typeof release.assets)[number]), digest: "sha256:not-hex" };
+  const report = validateData(files.projectsFile, files.catalogFile, files.candidatesFile, files.overridesFile);
+  assert.ok(report.errors.length > 0, "expected validation errors");
+  assert.ok(report.errors.some((error) => error.includes("digest")), "error should mention the digest");
+});
+
+test("duplicate project ids are rejected", () => {
+  const project = makeProject();
+  const files = validFiles(project);
+  files.projectsFile.projects.push(project);
+  files.catalogFile.projects.push(catalogProject(project));
+  const report = validateData(files.projectsFile, files.catalogFile, files.candidatesFile, files.overridesFile);
+  assert.ok(report.errors.some((error) => error.includes("duplicate project id")));
+});
+
+test("duplicate repositories (different case) are rejected", () => {
+  const first = makeProject({ id: "owner-game", repository: "Owner/Game" });
+  const second = makeProject({ id: "other-game", repository: "owner/game" });
+  const projectsFile = { schema_version: 1, projects: [first, second] };
+  const catalogFile = {
+    schema_version: 1,
+    generated_at: "2026-01-01T00:00:00.000Z",
+    projects: [catalogProject(first), catalogProject(second)],
+  };
+  const files = validFiles();
+  const report = validateData(projectsFile, catalogFile, files.candidatesFile, {});
+  assert.ok(report.errors.some((error) => error.includes("duplicate repository")));
+});
+
+test("status available without a release or asset pattern is rejected", () => {
+  const project = makeProject({ release_policy: { match: {}, exclude: [] } });
+  const catalogFile = {
+    schema_version: 1,
+    generated_at: "2026-01-01T00:00:00.000Z",
+    projects: [{ ...project, release: null }],
+  };
+  const projectsFile = { schema_version: 1, projects: [project] };
+  const files = validFiles();
+  const report = validateData(projectsFile, catalogFile, files.candidatesFile, {});
+  assert.ok(report.errors.some((error) => error.includes('status "available"')));
+});
+
+test("a release key inside projects.json is rejected", () => {
+  const project = catalogProject(makeProject());
+  const files = validFiles();
+  const projectsFile = { schema_version: 1, projects: [project] };
+  const report = validateData(projectsFile, files.catalogFile, files.candidatesFile, {});
+  assert.ok(report.errors.some((error) => error.includes("must not carry a \"release\" key")));
+});
+
+test("a non-https homepage is rejected", () => {
+  const project = makeProject({ homepage: "http://example.com/game" });
+  const files = validFiles(project);
+  const report = validateData(files.projectsFile, files.catalogFile, files.candidatesFile, {});
+  assert.ok(report.errors.some((error) => error.includes("homepage")));
+});
+
+test("a structurally broken project yields errors instead of crashing", () => {
+  const broken = { id: "broken-game" }; // everything else missing
+  const projectsFile = { schema_version: 1, projects: [broken] };
+  const files = validFiles();
+  const report = validateData(projectsFile, files.catalogFile, files.candidatesFile, {});
+  assert.ok(report.errors.length > 0);
+  assert.ok(report.errors.some((error) => error.includes("broken-game") || error.includes("projects.json")));
+});
+
+test("an invalid provider is rejected by the schema", () => {
+  const project = makeProject();
+  (project as unknown as Record<string, unknown>).provider = "sourceforge";
+  const files = validFiles();
+  const projectsFile = { schema_version: 1, projects: [project] };
+  const report = validateData(projectsFile, files.catalogFile, files.candidatesFile, {});
+  assert.ok(report.errors.length > 0);
+});

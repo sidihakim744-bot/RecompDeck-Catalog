@@ -1,0 +1,32 @@
+{
+  "repository": "opensoldat/opensoldat",
+  "etag": null,
+  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "tag_name": "continuous",
+  "name": "continuous",
+  "published_at": "2024-04-21T15:49:38.000Z",
+  "assets": [
+    {
+      "name": "OpenSoldat-win32-x64-1.8.0.zip",
+      "size": null,
+      "digest": null,
+      "browser_download_url": "https://github.com/opensoldat/opensoldat/releases/download/continuous/OpenSoldat-win32-x64-1.8.0.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "OpenSoldat-linux-x64-1.8.0.zip",
+      "size": null,
+      "digest": null,
+      "browser_download_url": "https://github.com/opensoldat/opensoldat/releases/download/continuous/OpenSoldat-linux-x64-1.8.0.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenSoldat-macos-x64.zip",
+      "size": null,
+      "digest": null,
+      "browser_download_url": "https://github.com/opensoldat/opensoldat/releases/download/continuous/OpenSoldat-macos-x64.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "upstream-import"
+}
