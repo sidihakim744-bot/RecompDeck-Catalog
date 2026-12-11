@@ -1,18 +1,35 @@
 {
   "repository": "YAPhoa/theatrhythm-fbl-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6cda3c40bf419840e14f83c7f9ae10ed809a0db825b39d4dcccc0253be21fc0e\"",
+  "fetched_at": "2026-12-11T13:15:43.780Z",
   "tag_name": "v1.0.6",
   "name": "v1.0.6",
   "published_at": "2026-12-06T20:31:27.000Z",
   "assets": [
     {
       "name": "theatrhythm-fbl-pc-v1.0.6-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 70083534,
+      "digest": "sha256:c3b7678440ba4c595e7295c5c610ac219df9b02de382b47ebb4fa3c762a6b22e",
       "browser_download_url": "https://github.com/YAPhoa/theatrhythm-fbl-pc/releases/download/v1.0.6/theatrhythm-fbl-pc-v1.0.6-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "theatrhythm-dlcmaker.AppImage",
+      "size": 8571384,
+      "digest": "sha256:431256e44768d6df15eb83cd13ecf588739959a1a2bd6fb6f9132b8cf4304efb",
+      "browser_download_url": "https://github.com/YAPhoa/theatrhythm-fbl-pc/releases/download/v1.0.6/theatrhythm-dlcmaker.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a98c56f36c129b5c823056c1e4e3a7fec22ba75c6d906aec05263b9b1826ca50\"",
+    "fetched_at": "2026-12-11T13:15:43.780Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T09:18:58.000Z",
+    "archived": false
+  }
 }

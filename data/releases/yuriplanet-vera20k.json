@@ -1,25 +1,52 @@
 {
   "repository": "YuriPlanet/vera20k",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e8fb36332147c142cab3534e9b076b03b02b82ae839376eb6b6d3a686b014327\"",
+  "fetched_at": "2026-12-11T13:15:52.584Z",
   "tag_name": "v0.4.8",
-  "name": "v0.4.8",
+  "name": "VERA20K v0.4.8",
   "published_at": "2026-12-10T02:33:53.000Z",
   "assets": [
     {
       "name": "vera20k-0.4.8-windows-x64-setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 46015536,
+      "digest": "sha256:c15d4538ecb1a7d44b44032359c67c80de96cebac52b898b80aea61ca201f65c",
       "browser_download_url": "https://github.com/YuriPlanet/vera20k/releases/download/v0.4.8/vera20k-0.4.8-windows-x64-setup.exe",
       "platform": "windows"
     },
     {
       "name": "vera20k-0.4.8-linux-x64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 51968504,
+      "digest": "sha256:b82f6c8283e542e148d689fd51cb26a37a5e125ed784edc4874efeb690fffbc7",
       "browser_download_url": "https://github.com/YuriPlanet/vera20k/releases/download/v0.4.8/vera20k-0.4.8-linux-x64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "vera20k-0.4.8-macos-arm64.dmg",
+      "size": 54990163,
+      "digest": "sha256:ed2a455387e8b01dffc89a286c6a8842a97514d2f23c8a60c03866cd220fce90",
+      "browser_download_url": "https://github.com/YuriPlanet/vera20k/releases/download/v0.4.8/vera20k-0.4.8-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c6a5a0b3cd3e1b81af1525e1e115731b0db7edd3ce5bad27afeb99feb5d4b960\"",
+    "fetched_at": "2026-12-11T13:15:52.584Z",
+    "description": "Red Alert 2: Yuri's Revenge reimplemented in Rust / 用 Rust 重写的《红警2：尤里的复仇》",
+    "homepage": "https://vera20k.org",
+    "license": "GPL-3.0",
+    "topics": [
+      "command-and-conquer",
+      "openra",
+      "ra2",
+      "real-time-strategy",
+      "red-alert-2",
+      "redalert2",
+      "rts",
+      "yuris-revenge",
+      "yurisrevenge"
+    ],
+    "pushed_at": "2026-12-11T13:06:20.000Z",
+    "archived": false
+  }
 }

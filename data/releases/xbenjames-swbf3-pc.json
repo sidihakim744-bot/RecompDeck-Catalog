@@ -1,18 +1,28 @@
 {
   "repository": "xbenjames/SWBF3-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.5.2",
-  "name": "v0.5.2",
-  "published_at": "2026-12-08T00:23:37.000Z",
+  "etag": "W/\"1cca345898305c8921308cd0e641db103becb5526a04ff18cd72f6a8a4e57da0\"",
+  "fetched_at": "2026-12-11T13:15:34.091Z",
+  "tag_name": "v0.5.3",
+  "name": "0.5.3",
+  "published_at": "2026-12-11T07:25:08.000Z",
   "assets": [
     {
-      "name": "SWBF3_PC_v0.5.2.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/xbenjames/SWBF3-PC/releases/download/v0.5.2/SWBF3_PC_v0.5.2.zip",
+      "name": "SWBF3_PC_v0.5.3.zip",
+      "size": 147404749,
+      "digest": "sha256:2e8663bfe1a2469d9838de1f95251274f60679d76689b0fa536ab7e32eb34fcf",
+      "browser_download_url": "https://github.com/xbenjames/SWBF3-PC/releases/download/v0.5.3/SWBF3_PC_v0.5.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"99d023ab54cab5dd1752fb8033c198230cf7e974bccd56fcfa57e157e1df998f\"",
+    "fetched_at": "2026-12-11T13:15:34.091Z",
+    "description": "KadeFett's SWBF3 Recompilation of Star Wars Battlefront III Wii for the PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T01:31:24.000Z",
+    "archived": false
+  }
 }

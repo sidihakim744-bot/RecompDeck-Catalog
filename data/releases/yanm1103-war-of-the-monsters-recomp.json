@@ -1,18 +1,42 @@
 {
   "repository": "yanm1103/War_of_the_Monsters_recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"39377cff7ed59cff5192e2dbcab43a6d81819101cf75db3cc20ad3fc83f11e60\"",
+  "fetched_at": "2026-12-11T13:15:42.862Z",
   "tag_name": "v0.3.0",
   "name": "v0.3.0",
   "published_at": "2026-11-17T01:13:34.000Z",
   "assets": [
     {
       "name": "WotM-v0.3.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 92277366,
+      "digest": "sha256:6560e519668b9e729ed843d9c12cb1028630a91d4995e60e5e166fcd334a80dc",
       "browser_download_url": "https://github.com/yanm1103/War_of_the_Monsters_recomp/releases/download/v0.3.0/WotM-v0.3.0-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "WotM-v0.3.0-x86_64.AppImage",
+      "size": 16058872,
+      "digest": "sha256:3bd19fbc289f3f66c9c5fe6a5849ec283045417faab7a494771d0c73090a78c3",
+      "browser_download_url": "https://github.com/yanm1103/War_of_the_Monsters_recomp/releases/download/v0.3.0/WotM-v0.3.0-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2363cbd37f072b97f40beb973957b697cbb14e4ee07e3c8025f99d1caaf9463b\"",
+    "fetched_at": "2026-12-11T13:15:42.862Z",
+    "description": "PC port of War of the Monsters focused on QoL and new features",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "incognito-inc",
+      "pc-port",
+      "pc-ports",
+      "playstation-2",
+      "recomp",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-05T01:50:22.000Z",
+    "archived": false
+  }
 }

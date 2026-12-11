@@ -1,10 +1,55 @@
 {
   "repository": "YuutaTsubasa/ChaotixRecompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"115932189c51a55058fe28e9b6d9a3586d9380eb36a9735a7495d4c9c3cb89c7\"",
+  "fetched_at": "2026-12-11T13:15:53.837Z",
   "tag_name": "v0.16.0",
-  "name": "v0.16.0",
+  "name": "0.16.0",
   "published_at": "2026-12-08T08:53:48.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "ChaotixRecompiled-0.16.0-windows-x64.zip",
+      "size": 9995368,
+      "digest": "sha256:cbfc32ce951c05bbd4b5b56bd76ca8cfa5782d14117551a58e50fe04f9bdd729",
+      "browser_download_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.0/ChaotixRecompiled-0.16.0-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "ChaotixRecompiled-0.16.0-linux-x64.tar.gz",
+      "size": 5448651,
+      "digest": "sha256:47af5b53e2ebf8082891a6253125e0c590eb89b5276d0080cb08b83101838dc6",
+      "browser_download_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.0/ChaotixRecompiled-0.16.0-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "ChaotixRecompiled-0.16.0-macos-arm64.zip",
+      "size": 5307244,
+      "digest": "sha256:c6a8aab563ecb5808c4df526563e3235efa2314197b129663fadbd87d01548d9",
+      "browser_download_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.0/ChaotixRecompiled-0.16.0-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "ChaotixRecompiled-0.16.0-android.apk",
+      "size": 33497016,
+      "digest": "sha256:70a2640911e1edde8ec5d697344af434464d41f4667dc18f75a53df2e4be3a4a",
+      "browser_download_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.0/ChaotixRecompiled-0.16.0-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"31e4a6c03710132808cac853758bbfcef70861a13c2dce0da808ff5255a41b02\"",
+    "fetched_at": "2026-12-11T13:15:53.837Z",
+    "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "cpp17",
+      "decompilation",
+      "sdl3",
+      "sega-32x",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-08T08:53:43.000Z",
+    "archived": false
+  }
 }

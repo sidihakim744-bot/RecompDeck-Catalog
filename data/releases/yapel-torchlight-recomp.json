@@ -1,25 +1,49 @@
 {
   "repository": "YaPeL/torchlight-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9c4b9bbd8de3ab4a621f6a4ac327e0e26ccce723d2983c0aee8e98eb3afe6260\"",
+  "fetched_at": "2026-12-11T13:15:43.329Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "Torchlight Recomp v1.1.0",
   "published_at": "2026-11-21T06:21:15.000Z",
   "assets": [
     {
       "name": "Torchlight-Recomp-v1.1.0-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30369288,
+      "digest": "sha256:b17e189ae1b2e54c1a6d4881a634238c8554ea2dd981f9b0f9df5bd6de13a360",
       "browser_download_url": "https://github.com/YaPeL/torchlight-recomp/releases/download/v1.1.0/Torchlight-Recomp-v1.1.0-x86_64.zip",
       "platform": "windows"
     },
     {
+      "name": "Torchlight-Recomp-v1.1.0-x86_64.AppImage",
+      "size": 28133880,
+      "digest": "sha256:27c1ed970333c3f2f78ad55a92660a69beb7f843a0c13d9b519f1a3cd5bd573e",
+      "browser_download_url": "https://github.com/YaPeL/torchlight-recomp/releases/download/v1.1.0/Torchlight-Recomp-v1.1.0-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Torchlight-Recomp-v1.1.0-arm64.dmg",
+      "size": 34012793,
+      "digest": "sha256:49cc59e2f8b4e15f2caefa90d2f82967f0b506ea054937da3230f895f2a5ee13",
+      "browser_download_url": "https://github.com/YaPeL/torchlight-recomp/releases/download/v1.1.0/Torchlight-Recomp-v1.1.0-arm64.dmg",
+      "platform": "macos"
+    },
+    {
       "name": "Torchlight-Recomp-1.1.0-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 87626271,
+      "digest": "sha256:7e2eeb7223a145f79a487ea855269ebff7f07049badaaa25599c6a05fc9cdd7b",
       "browser_download_url": "https://github.com/YaPeL/torchlight-recomp/releases/download/v1.1.0/Torchlight-Recomp-1.1.0-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7e408325615e4cda8af347ebb562aa7e046169ae58d1d3ce468cedf9be68a0a8\"",
+    "fetched_at": "2026-12-11T13:15:43.329Z",
+    "description": "Recompilation of torchlight360 using rexglue",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-21T05:52:00.000Z",
+    "archived": false
+  }
 }

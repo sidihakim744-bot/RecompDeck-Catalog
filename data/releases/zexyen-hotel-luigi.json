@@ -1,25 +1,35 @@
 {
   "repository": "Zexyen/Hotel-Luigi",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.3.1",
-  "name": "v0.3.1",
-  "published_at": "2026-12-09T01:35:28.000Z",
+  "etag": "W/\"78e6244828638aa3cc6b3cd2252a17c557c8ff0f855aa6e618aa2099521c3b99\"",
+  "fetched_at": "2026-12-11T13:16:06.193Z",
+  "tag_name": "v0.3.2",
+  "name": "Hotel-Luigi v0.3.2",
+  "published_at": "2026-12-10T18:25:19.000Z",
   "assets": [
     {
-      "name": "Hotel-Luigi-v0.3.1-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Zexyen/Hotel-Luigi/releases/download/v0.3.1/Hotel-Luigi-v0.3.1-windows-x86_64.zip",
+      "name": "Hotel-Luigi-v0.3.2-windows-x86_64.zip",
+      "size": 92424933,
+      "digest": "sha256:862e4b9658243da632599783ce0126a7e6f398ca37d6e15c5b1be355858b4a96",
+      "browser_download_url": "https://github.com/Zexyen/Hotel-Luigi/releases/download/v0.3.2/Hotel-Luigi-v0.3.2-windows-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "Hotel-Luigi-v0.3.1-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Zexyen/Hotel-Luigi/releases/download/v0.3.1/Hotel-Luigi-v0.3.1-linux-x86_64.tar.gz",
+      "name": "Hotel-Luigi-v0.3.2-linux-x86_64.tar.gz",
+      "size": 157219678,
+      "digest": "sha256:a0f35d49d7628ba8939848d8857e07b0858c4c39202c190893de98cfc62008c5",
+      "browser_download_url": "https://github.com/Zexyen/Hotel-Luigi/releases/download/v0.3.2/Hotel-Luigi-v0.3.2-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a629b85e48e190da3b1bfb0b62d0542ab3cb39c91e72c6ae45cb5a2c747a9094\"",
+    "fetched_at": "2026-12-11T13:16:06.193Z",
+    "description": "Unofficial static recompilation of Luigi's Mansion 3. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T18:21:15.000Z",
+    "archived": false
+  }
 }

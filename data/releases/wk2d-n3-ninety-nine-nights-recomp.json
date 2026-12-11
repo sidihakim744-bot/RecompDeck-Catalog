@@ -1,18 +1,28 @@
 {
   "repository": "WK2D/N3-Ninety-Nine-Nights-Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T13:15:18.964Z",
   "tag_name": "v0.1.0-alpha.12",
-  "name": "v0.1.0-alpha.12",
+  "name": "N3 Recompiled v0.1.0-alpha.12",
   "published_at": "2026-10-22T08:43:30.000Z",
   "assets": [
     {
       "name": "N3-Recompiled-v0.1.0-alpha.12-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 14814023,
+      "digest": "sha256:728b3054f979e8c631ccebe9ef88c38bdfe2e76439e23818589d9bebedea6d41",
       "browser_download_url": "https://github.com/WK2D/N3-Ninety-Nine-Nights-Recomp/releases/download/v0.1.0-alpha.12/N3-Recompiled-v0.1.0-alpha.12-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fc288cc2bc8fc71d69ed198bab7d2934679438907ea2ad970627df857a9f19a4\"",
+    "fetched_at": "2026-12-11T13:15:18.964Z",
+    "description": "Native C/C++ recompilation for N3 - Ninety-Nine Nights (360).",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-22T08:44:34.000Z",
+    "archived": false
+  }
 }

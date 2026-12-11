@@ -1,18 +1,42 @@
 {
   "repository": "xgcModding/platinum",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"418e7a8a265fbc24b95617cdbae97c7c51bb44d2629d6e9088ba477acc8fbfb7\"",
+  "fetched_at": "2026-12-11T13:15:35.847Z",
   "tag_name": "0.3",
   "name": "0.3",
   "published_at": "2026-10-27T16:21:36.000Z",
   "assets": [
     {
       "name": "platinum-windows-0.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 43107157,
+      "digest": "sha256:8c0cde3f77cc325d8087d93c0825cf1ad2b67c31bee1c8165bae4f6eeff03d9b",
       "browser_download_url": "https://github.com/xgcModding/platinum/releases/download/0.3/platinum-windows-0.3.zip",
       "platform": "windows"
+    },
+    {
+      "name": "platinum-linux-0.3.zip",
+      "size": 105160380,
+      "digest": "sha256:42764db3948e51dde942b8c245054999e46ec5f4c444b453db6f8341c3af9536",
+      "browser_download_url": "https://github.com/xgcModding/platinum/releases/download/0.3/platinum-linux-0.3.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "platinum-osx-0.3.zip",
+      "size": 8913411,
+      "digest": "sha256:1460a5ce654411e7f4f02d2080a54d628a99291c0d6c537296b4b94ce8bd459f",
+      "browser_download_url": "https://github.com/xgcModding/platinum/releases/download/0.3/platinum-osx-0.3.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e1398102d337e67c7840f7432d410bc4e938ca28be5c5ee21fe37993a34714c3\"",
+    "fetched_at": "2026-12-11T13:15:35.847Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-27T16:21:36.000Z",
+    "archived": false
+  }
 }

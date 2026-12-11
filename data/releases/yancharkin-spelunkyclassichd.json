@@ -1,25 +1,42 @@
 {
   "repository": "yancharkin/SpelunkyClassicHD",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2a6b2d2267f61fa745962e48a5a351d4befdfd06f92f174c45e0863ca459eab4\"",
+  "fetched_at": "2026-12-11T13:15:41.956Z",
   "tag_name": "1.2.2",
   "name": "1.2.2",
   "published_at": "2025-09-03T15:37:03.000Z",
   "assets": [
     {
       "name": "spelunky_classic_hd-windows-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13058421,
+      "digest": "sha256:07f8049ea669df73f905831285ada3dfbf634ffb6ad60d959a7f8975dd58eb79",
       "browser_download_url": "https://github.com/yancharkin/SpelunkyClassicHD/releases/download/1.2.2/spelunky_classic_hd-windows-arm64.zip",
       "platform": "windows"
     },
     {
+      "name": "spelunky_classic_hd-linux-arm64.zip",
+      "size": 12302665,
+      "digest": "sha256:fea4dbe80676fef407b80b7efb47d5db3311548b8184967d9d944e9bb44894b2",
+      "browser_download_url": "https://github.com/yancharkin/SpelunkyClassicHD/releases/download/1.2.2/spelunky_classic_hd-linux-arm64.zip",
+      "platform": "linux"
+    },
+    {
       "name": "spelunky_classic_hd-android-universal.apk",
-      "size": null,
-      "digest": null,
+      "size": 53053354,
+      "digest": "sha256:d83ea688cef6d1b15b9a9e095223c4cbe00611a6f3cac55dab9ac14850d24c8f",
       "browser_download_url": "https://github.com/yancharkin/SpelunkyClassicHD/releases/download/1.2.2/spelunky_classic_hd-android-universal.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"37b593941652bfcbc12769e0b8a76266d0d06a0fa5860a937e72c6ef238170a9\"",
+    "fetched_at": "2026-12-11T13:15:41.956Z",
+    "description": "A modified version of Derek Yu's game Spelunky Classic.",
+    "homepage": "https://yancharkin.github.io/SpelunkyClassicHDhtml5/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-25T13:38:47.000Z",
+    "archived": false
+  }
 }

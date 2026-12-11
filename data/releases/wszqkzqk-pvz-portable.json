@@ -1,10 +1,42 @@
 {
   "repository": "wszqkzqk/PvZ-Portable",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"60774873f6f365e0de272de944b4f9018ccacc992535a87e72de4a09b2236d96\"",
+  "fetched_at": "2026-12-11T13:15:27.536Z",
   "tag_name": "0.3.2",
   "name": "0.3.2",
   "published_at": "2026-12-10T10:31:01.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "pvz-portable-windows-ucrt64-static.exe",
+      "size": 14650880,
+      "digest": "sha256:295116a755b03e6cd85b300d20371aaf88ec9ba554639a0888468fdabd5681e1",
+      "browser_download_url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.2/pvz-portable-windows-ucrt64-static.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "pvz-portable-macos-aarch64.zip",
+      "size": 4955606,
+      "digest": "sha256:b1b371d329c7011108c63bb27dd5429484b1524ed988534829e025b9bff767e7",
+      "browser_download_url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.2/pvz-portable-macos-aarch64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "pvz-portable-android-arm64-v8a.apk",
+      "size": 14175888,
+      "digest": "sha256:040b86972d9c777da236609fcbb7e638b21a979b01e67a499954c79e9200b069",
+      "browser_download_url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.2/pvz-portable-android-arm64-v8a.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0ec6f7ea173f06d293a08b62a761bdf756be7f7a679c40ba701aacdd97b6e330\"",
+    "fetched_at": "2026-12-11T13:15:27.536Z",
+    "description": "A cross-platform reimplementation of Plants vs. Zombies by the community. Aiming to bring 100% authentic experience of GOTY edition.",
+    "homepage": "https://wszqkzqk.github.io/PvZ-Portable/",
+    "license": "LGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T11:33:28.000Z",
+    "archived": false
+  }
 }

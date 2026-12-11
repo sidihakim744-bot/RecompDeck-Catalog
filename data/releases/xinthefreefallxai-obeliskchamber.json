@@ -1,25 +1,35 @@
 {
   "repository": "xinthefreefallxai/ObeliskChamber",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2d90cfcc8746c17f5b2227b487f218d4af2a4d1ec18c8c94fc2d0dc08c2c3edb\"",
+  "fetched_at": "2026-12-11T13:15:36.905Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "Obelisk Chamber 0.4.0",
   "published_at": "2026-12-10T02:11:05.000Z",
   "assets": [
     {
       "name": "ObeliskChamber-0.4.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 169634268,
+      "digest": "sha256:c3d83404157a6d3addfefb00984c4bf0070648c536df2d4de89ae647fae4ee2d",
       "browser_download_url": "https://github.com/xinthefreefallxai/ObeliskChamber/releases/download/v0.4.0/ObeliskChamber-0.4.0-win64.zip",
       "platform": "windows"
     },
     {
       "name": "ObeliskChamber-0.4.0-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 308201271,
+      "digest": "sha256:0dce93a146198fdfb4f8da12ad5ff91128139c9bca47764510578c024d1f24f3",
       "browser_download_url": "https://github.com/xinthefreefallxai/ObeliskChamber/releases/download/v0.4.0/ObeliskChamber-0.4.0-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9f6f7c4f663a4c5de801eaccc2d0c173b4ab5b1a2583fc4b601ca7e4cab79723\"",
+    "fetched_at": "2026-12-11T13:15:36.905Z",
+    "description": "Native Windows PC port of Fire Emblem: Fortune's Weave by static recompilation. Bring your own dump; no game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T15:22:40.000Z",
+    "archived": false
+  }
 }

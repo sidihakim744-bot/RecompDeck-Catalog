@@ -1,18 +1,41 @@
 {
   "repository": "wuzzy450/OpenRaven",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b0b3ea546ffd1923521f2cd5e698fb1de5d0889aba804f4f57fdffc54d7f5395\"",
+  "fetched_at": "2026-12-11T13:15:28.408Z",
   "tag_name": "v1.1.5",
-  "name": "v1.1.5",
+  "name": "OpenRaven v1.1.5 – 4P aim fix, Invert Y, stream resolution",
   "published_at": "2026-12-09T20:19:03.000Z",
   "assets": [
     {
       "name": "OpenRaven.zip",
-      "size": null,
-      "digest": null,
+      "size": 8509722,
+      "digest": "sha256:5373d4acfc8254914d8bb15ef6f3b3a2b16e50f1635afc094364c3627f24cb99",
       "browser_download_url": "https://github.com/wuzzy450/OpenRaven/releases/download/v1.1.5/OpenRaven.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f7ca8fac677e9ee6fb0c6986e9cde4cefadcb4efd1480be1fc64b7622de86c8c\"",
+    "fetched_at": "2026-12-11T13:15:28.408Z",
+    "description": "Play the Halo: Fireteam Raven arcade game on PC. Free, open-source, native on Windows 10/11 and Linux: one-click setup, controller + keyboard, any resolution, max-quality graphics, FSR 2, frame generation, HDR10 and an in-game settings menu.",
+    "homepage": "https://ko-fi.com/wuzzy450",
+    "license": "MIT",
+    "topics": [
+      "arcade",
+      "arcade-games",
+      "fsr2",
+      "game-preservation",
+      "halo",
+      "halo-fireteam-raven",
+      "hdr",
+      "linux",
+      "opengl",
+      "pc-port",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-09T20:31:57.000Z",
+    "archived": false
+  }
 }

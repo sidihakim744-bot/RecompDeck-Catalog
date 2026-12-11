@@ -1,18 +1,35 @@
 {
   "repository": "wootbeer/dinotale",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d0eb5d4857b9c192ea1068326637ef0679e0bfddfa60380619c4f63156f5bcd4\"",
+  "fetched_at": "2026-12-11T13:15:24.189Z",
   "tag_name": "0.1.9",
-  "name": "0.1.9",
+  "name": "DinoTale 0.1.9",
   "published_at": "2026-11-23T23:11:30.000Z",
   "assets": [
     {
       "name": "DinoTale-0.1.9-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 18142274,
+      "digest": "sha256:f6b9a8de9c88b978868c19f46db663454d4d27077f9f0bbce2d3c9c6f2d05378",
       "browser_download_url": "https://github.com/wootbeer/dinotale/releases/download/0.1.9/DinoTale-0.1.9-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DinoTale-0.1.9-linux.tar.gz",
+      "size": 7992036,
+      "digest": "sha256:312096b4e61bc36358585da5805770d575d65dd5e94a3b422806d1b03c0e09a8",
+      "browser_download_url": "https://github.com/wootbeer/dinotale/releases/download/0.1.9/DinoTale-0.1.9-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dc1e205a68c2d6fb4ed3505802b37119d2bc7db4bc20ab90d4081e844ee9ae88\"",
+    "fetched_at": "2026-12-11T13:15:24.189Z",
+    "description": "Yoshi's Story Recomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T01:02:08.000Z",
+    "archived": false
+  }
 }

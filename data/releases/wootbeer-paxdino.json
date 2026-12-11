@@ -1,18 +1,35 @@
 {
   "repository": "wootbeer/PaxDino",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"63d94977943cd2e4f1a2c620c0169143fb1901069cb0ff1265416ad1765a18fc\"",
+  "fetched_at": "2026-12-11T13:15:26.063Z",
   "tag_name": "v0.1.9",
-  "name": "v0.1.9",
+  "name": "PaxDino 0.1.9 Beta",
   "published_at": "2026-11-23T22:23:24.000Z",
   "assets": [
     {
       "name": "PaxDino-0.1.9-beta-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 18503881,
+      "digest": "sha256:192722038b0681ce8f1e4fec2ed426e8a0ced20aa9bb2376e0123c6229b18d2b",
       "browser_download_url": "https://github.com/wootbeer/PaxDino/releases/download/v0.1.9/PaxDino-0.1.9-beta-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "PaxDino-0.1.9-beta-linux.tar.gz",
+      "size": 14059507,
+      "digest": "sha256:d758441896c523ea57a6d20162ac3e77ce7dbd9cc68185a5aebd7b3afc95fcfc",
+      "browser_download_url": "https://github.com/wootbeer/PaxDino/releases/download/v0.1.9/PaxDino-0.1.9-beta-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ea14729901f737a35307a9d57abada55bae2927cc32f91139048aa31f25100d8\"",
+    "fetched_at": "2026-12-11T13:15:26.063Z",
+    "description": "Turok: Rage Wars Recomp and Modern PC Port",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-23T22:23:23.000Z",
+    "archived": false
+  }
 }

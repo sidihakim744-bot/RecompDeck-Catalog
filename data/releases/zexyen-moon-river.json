@@ -1,18 +1,35 @@
 {
   "repository": "Zexyen/Moon-River",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.10.0",
-  "name": "v0.10.0",
-  "published_at": "2026-12-08T12:22:03.000Z",
+  "etag": "W/\"9330322bf4ecbf31e37afbc7d7a5665f2f78da73fbe015ff5946253fcee911ff\"",
+  "fetched_at": "2026-12-11T13:16:06.713Z",
+  "tag_name": "v0.11.0",
+  "name": "Moon-River v0.11.0",
+  "published_at": "2026-12-10T18:24:15.000Z",
   "assets": [
     {
-      "name": "MoonRiver-v0.10.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Zexyen/Moon-River/releases/download/v0.10.0/MoonRiver-v0.10.0-windows-x86_64.zip",
+      "name": "MoonRiver-v0.11.0-windows-x86_64.zip",
+      "size": 91880171,
+      "digest": "sha256:c33c9527fda893205dc51fb5a316ff91efc2f23f0cc7e52c40cdedecd6d8c53e",
+      "browser_download_url": "https://github.com/Zexyen/Moon-River/releases/download/v0.11.0/MoonRiver-v0.11.0-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MoonRiver-v0.11.0-linux-x86_64.tar.gz",
+      "size": 156883694,
+      "digest": "sha256:e5ead5e322c35daf09caaf30c6506fa0288f367a0f5a847cc447c1fafbf6fa43",
+      "browser_download_url": "https://github.com/Zexyen/Moon-River/releases/download/v0.11.0/MoonRiver-v0.11.0-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4c7888014d28c6ba71a28875b852c5c6f71ae9417605d57a6db58528e242c649\"",
+    "fetched_at": "2026-12-11T13:16:06.713Z",
+    "description": "Unofficial static recompilation of Bayonetta 2. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T23:07:43.000Z",
+    "archived": false
+  }
 }

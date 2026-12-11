@@ -1,18 +1,35 @@
 {
   "repository": "xander-haj/Z3R",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"842d2d2c385eadb3395a0fe5186ceb072b4d0f81473e2767a2c8a81d10179aa7\"",
+  "fetched_at": "2026-12-11T13:15:30.873Z",
   "tag_name": "v0.2.4",
   "name": "v0.2.4",
   "published_at": "2026-06-16T12:51:54.000Z",
   "assets": [
     {
       "name": "Z3R-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1573323,
+      "digest": "sha256:3a44ee3688ffe4e78ed51af25b547f70428d53388394aa032a079a4d45b7ceb7",
       "browser_download_url": "https://github.com/xander-haj/Z3R/releases/download/v0.2.4/Z3R-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Z3R-linux-x64.AppImage",
+      "size": 6632640,
+      "digest": "sha256:3ea84a56fe6f09bae8580a3f38eb13c4a52d10d6548e79b5ccc52560d8506092",
+      "browser_download_url": "https://github.com/xander-haj/Z3R/releases/download/v0.2.4/Z3R-linux-x64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1a0bbaf536381c1492ba723cc1054c8cbd4c94de0029dc4cdfc1c4bf750b616c\"",
+    "fetched_at": "2026-12-11T13:15:30.873Z",
+    "description": "Zelda 3 Reborn",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-14T05:49:41.000Z",
+    "archived": false
+  }
 }

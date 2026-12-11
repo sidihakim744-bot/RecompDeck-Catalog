@@ -1,18 +1,28 @@
 {
   "repository": "yunophilia/BlackKnightRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ff1866b9d8e106f9eee0562ae5c81aa72ad1a7cd9f0bb8142c2a2963c4c15c38\"",
+  "fetched_at": "2026-12-11T13:15:51.631Z",
   "tag_name": "v1.0.1",
   "name": "v1.0.1",
   "published_at": "2026-10-23T05:05:56.000Z",
   "assets": [
     {
       "name": "BlackKnightRecomp-v1.0.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 59006720,
+      "digest": "sha256:4f335a362e9e3ab0665b67ec901300ff515bb87e6a1f3900e357984972367896",
       "browser_download_url": "https://github.com/yunophilia/BlackKnightRecomp/releases/download/v1.0.1/BlackKnightRecomp-v1.0.1-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"23eb3d84eed3fbeae50d55e5e8f9d5cbe89f75270f1c0f95eb46c94fe7bc3fac\"",
+    "fetched_at": "2026-12-11T13:15:51.631Z",
+    "description": "Static recompilation of Sonic and the Black Knight (Wii) to native Windows, with controller support",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-16T11:14:13.000Z",
+    "archived": false
+  }
 }

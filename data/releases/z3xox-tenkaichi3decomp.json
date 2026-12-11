@@ -1,25 +1,42 @@
 {
   "repository": "z3xox/Tenkaichi3Decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d54cc407a9ad3304cde6ad9234d30d05f89d35c94d7794f0be4914bb19aa7867\"",
+  "fetched_at": "2026-12-11T13:15:55.417Z",
   "tag_name": "v0.1.39.6",
   "name": "v0.1.39.6",
   "published_at": "2026-11-03T07:24:59.000Z",
   "assets": [
     {
       "name": "Tenkaichi3Decomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12652743,
+      "digest": "sha256:ea2cb924528513a3cdfe991dbb0c02b8c000701bbe8cfeb10fafc42f98efb517",
       "browser_download_url": "https://github.com/z3xox/Tenkaichi3Decomp/releases/download/v0.1.39.6/Tenkaichi3Decomp-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Tenkaichi3Decomp-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12633394,
+      "digest": "sha256:c4f56f73edc75462bd2d6ec53c7efb1349998ce2a898ec6b579acca5893b302a",
       "browser_download_url": "https://github.com/z3xox/Tenkaichi3Decomp/releases/download/v0.1.39.6/Tenkaichi3Decomp-linux-x64.zip",
       "platform": "linux"
+    },
+    {
+      "name": "Tenkaichi3Decomp-macos-arm64.zip",
+      "size": 11753165,
+      "digest": "sha256:98a53773e717eabef9594b3dc9431e9637250cff8c4d57a1db6b528d68f8901a",
+      "browser_download_url": "https://github.com/z3xox/Tenkaichi3Decomp/releases/download/v0.1.39.6/Tenkaichi3Decomp-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2e7f01f93a4f8239e8baa2b97297995eceec6ec613e7cf1dad4200809f2b4077\"",
+    "fetched_at": "2026-12-11T13:15:55.417Z",
+    "description": "PC port of Dragon Ball Z: Budokai Tenkaichi 3, built on the BT3-Decompiled project.",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-03T07:14:15.000Z",
+    "archived": false
+  }
 }

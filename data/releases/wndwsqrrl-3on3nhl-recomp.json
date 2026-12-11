@@ -1,18 +1,37 @@
 {
   "repository": "Wndwsqrrl/3on3NHL-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f565c95574e92addf25cd7ca52fc2ceb46f73bc1f113f0664123388678c6463d\"",
+  "fetched_at": "2026-12-11T13:15:20.139Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "v0.1.2 – RecompLauncher support",
   "published_at": "2026-11-30T18:40:11.000Z",
   "assets": [
     {
       "name": "3on3NHL-recomp-v0.1.2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 91954637,
+      "digest": "sha256:613acd24459f2c44048d71de8ce441dbc89658194d9e6e375ee62aa55357f852",
       "browser_download_url": "https://github.com/Wndwsqrrl/3on3NHL-recomp/releases/download/v0.1.2/3on3NHL-recomp-v0.1.2-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f3dd639606f4757dceeb366e73f06287a1a32317d12664d5f445162083b10f6b\"",
+    "fetched_at": "2026-12-11T13:15:20.139Z",
+    "description": "Native PC port of 3 on 3 NHL Arcade (Xbox 360) via static recompilation.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "hockey",
+      "nhl",
+      "recomp",
+      "rexglue",
+      "rexglue-recomp",
+      "static-recompilation",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-11-30T18:40:10.000Z",
+    "archived": false
+  }
 }

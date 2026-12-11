@@ -1,18 +1,35 @@
 {
   "repository": "ZDoom/Raze",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a5ae93fcd598e8f774e3b99ead8bb0fb107f4d810ff6a12afac8be7c378a8c50\"",
+  "fetched_at": "2026-12-11T13:15:59.385Z",
   "tag_name": "1.11.0",
   "name": "1.11.0",
   "published_at": "2025-02-22T17:47:27.000Z",
   "assets": [
     {
       "name": "Raze-1.11.0b-windows.zip",
-      "size": null,
+      "size": 18364194,
       "digest": null,
       "browser_download_url": "https://github.com/ZDoom/Raze/releases/download/1.11.0/Raze-1.11.0b-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "raze-macos-1.11.0.zip",
+      "size": 31930373,
+      "digest": null,
+      "browser_download_url": "https://github.com/ZDoom/Raze/releases/download/1.11.0/raze-macos-1.11.0.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"276803e3a3b7505839f26a786193097ed630e09cb588a780cba3964b9c574725\"",
+    "fetched_at": "2026-12-11T13:15:59.385Z",
+    "description": "Build engine port backed by GZDoom tech. Currently supports Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and Powerslave/Exhumed.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-01T14:29:24.000Z",
+    "archived": false
+  }
 }

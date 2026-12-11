@@ -1,25 +1,35 @@
 {
   "repository": "YaibaKamikaze/IzunaRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"459d3914b9bb171e0cd6793ec98acb7241394f58e3d465d569fcf39ca5788e6a\"",
+  "fetched_at": "2026-12-11T13:15:40.911Z",
   "tag_name": "v0.2.2.1",
-  "name": "v0.2.2.1",
+  "name": "v0.2.2.1 — Windows and Linux performance update",
   "published_at": "2026-11-16T14:55:46.000Z",
   "assets": [
     {
       "name": "IzunaRecomp-0.2.2.1-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 109459905,
+      "digest": "sha256:688edd8cc2d0b1752b03c8c2e795c3b57e28a88d62b2a1a114db03f24013a009",
       "browser_download_url": "https://github.com/YaibaKamikaze/IzunaRecomp/releases/download/v0.2.2.1/IzunaRecomp-0.2.2.1-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "IzunaRecomp-0.2.2-android.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/YaibaKamikaze/IzunaRecomp/releases/download/v0.2.2.1/IzunaRecomp-0.2.2-android.apk",
-      "platform": "android"
+      "name": "IzunaRecomp-0.2.2.1-x86_64.AppImage",
+      "size": 85559800,
+      "digest": "sha256:65d2b0f47e557c9f6ce717214c723041fc18f14d028841b620095076ae8ab6f3",
+      "browser_download_url": "https://github.com/YaibaKamikaze/IzunaRecomp/releases/download/v0.2.2.1/IzunaRecomp-0.2.2.1-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9bb3547efd2e0343a291f9a343eb4d6e54bc4561738c8a2eb1c93ad6af6b2817\"",
+    "fetched_at": "2026-12-11T13:15:40.911Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T14:55:46.000Z",
+    "archived": false
+  }
 }

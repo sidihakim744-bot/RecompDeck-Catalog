@@ -1,25 +1,35 @@
 {
   "repository": "Zexyen/Witch-Time",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6c86cbc1fb841c19a65accd73b3d137be2a7239f255d7e8f188f92019ef27dfa\"",
+  "fetched_at": "2026-12-11T13:16:07.742Z",
   "tag_name": "v0.23.1",
-  "name": "v0.23.1",
+  "name": "Witch Time v0.23.1",
   "published_at": "2026-12-10T12:43:45.000Z",
   "assets": [
     {
       "name": "WitchTime-v0.23.1-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 92785112,
+      "digest": "sha256:2a91a08951987a3500ed8202b2371948940a3910fdd91c6fdf66ea1ef61acf0a",
       "browser_download_url": "https://github.com/Zexyen/Witch-Time/releases/download/v0.23.1/WitchTime-v0.23.1-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "WitchTime-v0.23.1-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 157724452,
+      "digest": "sha256:9eb59a638dbaca0bcc0fd34a6b2047160f789bf80a0312aa7b1f05474dd6a525",
       "browser_download_url": "https://github.com/Zexyen/Witch-Time/releases/download/v0.23.1/WitchTime-v0.23.1-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"63d5805c7c2d835187f3859edd50143a3fa1f03bfb55c501531db56900e1d098\"",
+    "fetched_at": "2026-12-11T13:16:07.742Z",
+    "description": "Unofficial static recompilation of Bayonetta 3. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T18:53:58.000Z",
+    "archived": false
+  }
 }

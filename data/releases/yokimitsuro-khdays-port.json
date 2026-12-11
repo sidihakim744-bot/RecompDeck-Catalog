@@ -1,18 +1,44 @@
 {
   "repository": "Yokimitsuro/khdays-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b90988855447aecd3ebbadcc4adefc962c1eec269521b4b4bcfdd4dc1af91ddf\"",
+  "fetched_at": "2026-12-11T13:15:49.720Z",
   "tag_name": "v0.1.5",
-  "name": "v0.1.5",
+  "name": "KH 358/2 Days Port 0.1.5",
   "published_at": "2026-11-06T01:11:21.000Z",
   "assets": [
     {
       "name": "KH-Studio-0.1.5.zip",
-      "size": null,
-      "digest": null,
+      "size": 4287567,
+      "digest": "sha256:27e72ac6483594d87f9533d6399a3b05aa01b859459bf794a8ba3639651fe4f7",
       "browser_download_url": "https://github.com/Yokimitsuro/khdays-port/releases/download/v0.1.5/KH-Studio-0.1.5.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c202108869ac9d570cb432dafd9b0d1beb04f48ad986a043a5b0c36c8dec3668\"",
+    "fetched_at": "2026-12-11T13:15:49.720Z",
+    "description": "Experimental native PC runtime for Kingdom Hearts 358/2 Days, developed alongside the matching Nintendo DS decompilation. No copyrighted game data included.",
+    "homepage": "https://discord.gg/rVeTPhPbsx",
+    "license": "MIT",
+    "topics": [
+      "cpp17",
+      "decompilation",
+      "game-port",
+      "game-preservation",
+      "homebrew",
+      "kh-days",
+      "kingdom-hearts",
+      "kingdom-hearts-358-2-days",
+      "modding",
+      "nds",
+      "nintendo-ds",
+      "reverse-engineering",
+      "sdl3",
+      "source-port",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-10T23:05:55.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,42 @@
 {
   "repository": "zexk/portable-ops-native",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T13:16:05.462Z",
   "tag_name": "v0.1.0-rc3",
-  "name": "v0.1.0-rc3",
+  "name": "0.1.0-rc3",
   "published_at": "2026-12-10T00:43:02.000Z",
   "assets": [
     {
       "name": "PortableOpsNative-0.1.0-rc3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 118763844,
+      "digest": "sha256:3879248976cc6309834e3924440abfdfc47bc703b5e116332746beb0d48bc04a",
       "browser_download_url": "https://github.com/zexk/portable-ops-native/releases/download/v0.1.0-rc3/PortableOpsNative-0.1.0-rc3-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "portable-ops-native-0.1.0-rc3-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 137189622,
+      "digest": "sha256:9de9524bbe96b51e868dce921cb0a8a24e09031c1e268cd965772ac3c383abae",
       "browser_download_url": "https://github.com/zexk/portable-ops-native/releases/download/v0.1.0-rc3/portable-ops-native-0.1.0-rc3-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "PortableOpsPlusNative-0.1.0-rc3-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 138032015,
+      "digest": "sha256:3f669c551e22273bfa3f2ea22d6a49955f3f35f4e7b609c8b28efef1d230faca",
       "browser_download_url": "https://github.com/zexk/portable-ops-native/releases/download/v0.1.0-rc3/PortableOpsPlusNative-0.1.0-rc3-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dbf2a25219eeba8a9d3d9512c0f4b654ae6b79826a37cab0855853988746d4d7\"",
+    "fetched_at": "2026-12-11T13:16:05.462Z",
+    "description": "Metal Gear Solid: Portable Ops and Portable Ops+ as native PC programs (static recompilation, BYO disc image)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T00:39:04.000Z",
+    "archived": false
+  }
 }

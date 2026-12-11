@@ -1,25 +1,42 @@
 {
   "repository": "YesterMester/TheSimpsonsGameRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"53504cd737bd4634ec7cd7886217b383d294d2e88b0769c6d8c13398198c37a2\"",
+  "fetched_at": "2026-12-11T13:15:48.317Z",
   "tag_name": "v0.0.7.1",
-  "name": "v0.0.7.1",
+  "name": "The Simpsons Game — Recompiled v0.0.7.1",
   "published_at": "2026-11-15T12:48:24.000Z",
   "assets": [
     {
       "name": "TheSimpsonsGame-Recompiled-Windows-x64-NoAVX2.zip",
-      "size": null,
-      "digest": null,
+      "size": 396611667,
+      "digest": "sha256:d0e826576407d32a172b4c9ab5b94993aa5241f2a6693494c82082ff5077c496",
       "browser_download_url": "https://github.com/YesterMester/TheSimpsonsGameRecomp/releases/download/v0.0.7.1/TheSimpsonsGame-Recompiled-Windows-x64-NoAVX2.zip",
       "platform": "windows"
     },
     {
+      "name": "TheSimpsonsGame-Recompiled-Linux-x64-NoAVX2.tar.gz",
+      "size": 407562705,
+      "digest": "sha256:80e5eaf77b8a0d01ebf90ed024610944e36f5d1268cdfb8f0f7c26b716595d8c",
+      "browser_download_url": "https://github.com/YesterMester/TheSimpsonsGameRecomp/releases/download/v0.0.7.1/TheSimpsonsGame-Recompiled-Linux-x64-NoAVX2.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "TheSimpsonsGame-Recompiled-Android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 84072347,
+      "digest": "sha256:ebec3d41c01fbf85365a549c13f584ca0518136d9e79b4a6f0cf61c4359dfc1f",
       "browser_download_url": "https://github.com/YesterMester/TheSimpsonsGameRecomp/releases/download/v0.0.7.1/TheSimpsonsGame-Recompiled-Android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"932e878c9b98aeeab068b84be382af38867666d65a00bdd26da8771643869efd\"",
+    "fetched_at": "2026-12-11T13:15:48.317Z",
+    "description": "A work in progress recomp of the The Simpsons Game 2007 from the Xbox 360 using the RexXGlue recomping tool to get the game running",
+    "homepage": "https://discord.gg/Heag4zPJbx",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-15T12:48:24.000Z",
+    "archived": false
+  }
 }

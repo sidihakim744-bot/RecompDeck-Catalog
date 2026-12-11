@@ -1,18 +1,28 @@
 {
   "repository": "ZuanCrisp/NX2Navi-Zelda-OOT-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.10.0",
-  "name": "v0.10.0",
-  "published_at": "2026-11-16T04:19:23.000Z",
+  "etag": "W/\"15a8ed352b09dd15b7dcffb887730c3f9e84c8c4babfb86c9db5311429b186df\"",
+  "fetched_at": "2026-12-11T13:16:13.419Z",
+  "tag_name": "v0.12.0",
+  "name": "NX2navi 0.12.0",
+  "published_at": "2026-11-16T04:16:38.000Z",
   "assets": [
     {
-      "name": "NX2navi-app-0.10.0.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/ZuanCrisp/NX2Navi-Zelda-OOT-Port/releases/download/v0.10.0/NX2navi-app-0.10.0.zip",
+      "name": "NX2navi-app-0.12.0.zip",
+      "size": 3333988,
+      "digest": "sha256:45c9c50d98fa4771c6d7330e8fa2353c9db1e8b65e3b37ef14174fb4b57e1793",
+      "browser_download_url": "https://github.com/ZuanCrisp/NX2Navi-Zelda-OOT-Port/releases/download/v0.12.0/NX2navi-app-0.12.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e9f2bbd2ed3b553f670065177f45af8468f040e7b3eca85ca7c09713a3f0c87a\"",
+    "fetched_at": "2026-12-11T13:16:13.419Z",
+    "description": "NX2navi is a static recompilation of The Legend of Zelda: Ocarina of Time for Nintendo Switch 2 (game version 1.1.1) into a native x86-64 application for Windows, with a Vulkan renderer. (Tested by me 80% playable) *make sure ur device is pretty decent",
+    "homepage": "https://github.com/tangerineturtle1/NX2navi",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T04:16:13.000Z",
+    "archived": false
+  }
 }

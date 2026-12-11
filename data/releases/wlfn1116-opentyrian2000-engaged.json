@@ -1,32 +1,47 @@
 {
   "repository": "wlfn1116/OpenTyrian2000-Engaged",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"66d39b799e94b46b11fe7eac14525fd96b221d199054746f208b6025b31e3121\"",
+  "fetched_at": "2026-12-11T13:15:19.622Z",
   "tag_name": "1.5.3",
-  "name": "1.5.3",
+  "name": "v1.5.3",
   "published_at": "2026-11-03T04:05:49.000Z",
   "assets": [
     {
       "name": "OpenTyrian2000-Engaged-Windows-x86_64.7z",
-      "size": null,
-      "digest": null,
+      "size": 5148560,
+      "digest": "sha256:4c39a5d1a3f2c8681d97fcae49c7164bd57b96407f2009bdc473d7380fb8fcbc",
       "browser_download_url": "https://github.com/wlfn1116/OpenTyrian2000-Engaged/releases/download/1.5.3/OpenTyrian2000-Engaged-Windows-x86_64.7z",
       "platform": "windows"
     },
     {
       "name": "OpenTyrian2000-Engaged-Linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 5971814,
+      "digest": "sha256:4d29c9d3d77cdb5a72c96001ff5f6982b1479c1580105f6db13aa9438b0d3328",
       "browser_download_url": "https://github.com/wlfn1116/OpenTyrian2000-Engaged/releases/download/1.5.3/OpenTyrian2000-Engaged-Linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "OpenTyrian2000-Engaged-Android.apk",
-      "size": null,
-      "digest": null,
+      "size": 15813089,
+      "digest": "sha256:1b9689c482192c6c366f8b279e3edbfa60a45fd083f6150107e2815cfe887264",
       "browser_download_url": "https://github.com/wlfn1116/OpenTyrian2000-Engaged/releases/download/1.5.3/OpenTyrian2000-Engaged-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8535a67b15c070e20fe90001f7b7c16fc89aa91b0a3ad5a78be057c46e2958aa\"",
+    "fetched_at": "2026-12-11T13:15:19.622Z",
+    "description": "An open-source port of the DOS shoot-'em-up Tyrian 2000, with added 16:9 widescreen support, display-rate motion, an Endless roguelite mode and online cross-platform play available across all modes",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "shmup",
+      "shmup-game",
+      "tyrian",
+      "tyrian-2000"
+    ],
+    "pushed_at": "2026-11-03T04:05:49.000Z",
+    "archived": false
+  }
 }

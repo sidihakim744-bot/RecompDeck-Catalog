@@ -1,18 +1,35 @@
 {
   "repository": "zaps166/NFSIISE",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4c6e027837c41e3384cc23c7a8b2042e4b99916d71f4ffa2cca30b5663749f96\"",
+  "fetched_at": "2026-12-11T13:15:56.879Z",
   "tag_name": "v1.4.0",
-  "name": "v1.4.0",
+  "name": "Fifth \"stable\" release",
   "published_at": "2024-03-16T22:56:02.000Z",
   "assets": [
     {
       "name": "nfs2se-win32-v1.4.0.zip",
-      "size": null,
+      "size": 1433365,
       "digest": null,
       "browser_download_url": "https://github.com/zaps166/NFSIISE/releases/download/v1.4.0/nfs2se-win32-v1.4.0.zip",
       "platform": "windows"
+    },
+    {
+      "name": "nfs2se-linux-x86-v1.4.0.tar.gz",
+      "size": 1453397,
+      "digest": null,
+      "browser_download_url": "https://github.com/zaps166/NFSIISE/releases/download/v1.4.0/nfs2se-linux-x86-v1.4.0.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"76ec9b4821ca71bd5bfbcc08bc91497140e9bb4bec6a2da4d49a549967053187\"",
+    "fetched_at": "2026-12-11T13:15:56.879Z",
+    "description": "Need For Speed™ II SE - Cross-platform wrapper with 3D acceleration and TCP protocol!",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-05-01T20:02:23.000Z",
+    "archived": false
+  }
 }

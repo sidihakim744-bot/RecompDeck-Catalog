@@ -1,18 +1,28 @@
 {
   "repository": "xdivorex-gif/spiderman-2002-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"723cd4f245d7b3bb3571bdd5408b9a0e271621276b11132dc4a7027825251fa2\"",
+  "fetched_at": "2026-12-11T13:15:35.022Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "Spider-Man (2002) PC port v0.1.2",
   "published_at": "2026-11-05T01:16:10.000Z",
   "assets": [
     {
       "name": "SpiderManSetup.exe",
-      "size": null,
-      "digest": null,
+      "size": 220399616,
+      "digest": "sha256:589638bb68951f1e3b3fcd33bde62aabb9cad09b35d9b8216b06e54322451127",
       "browser_download_url": "https://github.com/xdivorex-gif/spiderman-2002-pc/releases/download/v0.1.2/SpiderManSetup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"381f825dd99a04af908554242dd76c2639172401a4e8b16653204d4b5cc85da9\"",
+    "fetched_at": "2026-12-11T13:15:35.022Z",
+    "description": "Unofficial native Windows port of Spider-Man (2002, Xbox) by static recompilation. Bring your own copy of the game; no game content included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-06T14:44:28.000Z",
+    "archived": false
+  }
 }

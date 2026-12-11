@@ -1,10 +1,49 @@
 {
   "repository": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"02fb8ba61d736a65f833073554a4a1fdce67ad0730082949f91dfc24a9e3ea47\"",
+  "fetched_at": "2026-12-11T13:16:00.703Z",
   "tag_name": "v0.6.2",
   "name": "v0.6.2",
   "published_at": "2026-12-10T04:29:14.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "WindWakerHD-v0.6.2-windows-x86_64.zip",
+      "size": 89685438,
+      "digest": "sha256:839946df50c00a8ad266a8e34e298c9ea82bf6044fce635597f01ee38728af34",
+      "browser_download_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/v0.6.2/WindWakerHD-v0.6.2-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "WindWakerHD-v0.6.2-linux-x86_64.AppImage",
+      "size": 372959736,
+      "digest": "sha256:403a529da66ae624054cf011b341f7b9363e607378d3b0fa4854b6be059c68f2",
+      "browser_download_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/v0.6.2/WindWakerHD-v0.6.2-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "WindWakerHD-v0.6.2-macos-arm64.zip",
+      "size": 40395749,
+      "digest": "sha256:c286da4918f5b4e9e3758360847072e2c1ce23af311acf540fd7712fcdcdee25",
+      "browser_download_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/v0.6.2/WindWakerHD-v0.6.2-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "WindWakerHD-v0.6.2-android-arm64.apk",
+      "size": 178908856,
+      "digest": "sha256:9b3edcf6fff02407b905b464852068bd2ecb991141f284fc3bc91fe0f2a08bce",
+      "browser_download_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/v0.6.2/WindWakerHD-v0.6.2-android-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e7152258a8c55849815f5f84b819c952e28fbc123665015e6d94c7ec40bdcc09\"",
+    "fetched_at": "2026-12-11T13:16:00.703Z",
+    "description": "Zelda Wind Waker HD Recomp",
+    "homepage": null,
+    "license": "MPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T12:01:51.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "wurlyfox/c1",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a33d8843dea1a061266158f29e19b45c4c64b82b536a549b3cd2cc45b88ff1f6\"",
+  "fetched_at": "2026-12-11T13:15:27.976Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "v1.2.0 - First Release",
   "published_at": "2026-11-20T03:03:10.000Z",
   "assets": [
     {
       "name": "c1-v1.2.0-windows-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 3408504,
+      "digest": "sha256:0b998c037877afc420c8c792344e968c965796cdfd43abdfee3cf4da4256fd08",
       "browser_download_url": "https://github.com/wurlyfox/c1/releases/download/v1.2.0/c1-v1.2.0-windows-x86.zip",
       "platform": "windows"
     },
     {
       "name": "c1-v1.2.0-linux-x86.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 1012333,
+      "digest": "sha256:abc81ec2a6e5f3950a3a73afee2e51bc992bb5ec10b7bbf0f7b0d02eaca2b348",
       "browser_download_url": "https://github.com/wurlyfox/c1/releases/download/v1.2.0/c1-v1.2.0-linux-x86.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f40ae21194ffff3f0dadb56a3aaa15a2f2594ce28f44073ac75e22d3217c1e64\"",
+    "fetched_at": "2026-12-11T13:15:27.976Z",
+    "description": "Port of Crash Bandicoot to C",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-20T03:03:10.000Z",
+    "archived": false
+  }
 }

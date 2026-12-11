@@ -1,18 +1,28 @@
 {
   "repository": "Xilmi/OpenXcom",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"50a177598431f371459b67addcaf6c654eb01809cabcabff2ef579c9a7e942e4\"",
+  "fetched_at": "2026-12-11T13:15:36.349Z",
   "tag_name": "v_2026_09_29",
-  "name": "v_2026_09_29",
+  "name": "Brutal-OXCE 2026-09-29",
   "published_at": "2026-09-29T11:22:24.000Z",
   "assets": [
     {
       "name": "Brutal-OXCE.2026-09-29.zip",
-      "size": null,
-      "digest": null,
+      "size": 8561314,
+      "digest": "sha256:dd09d236bb765cf8767b5197b73250e4985788db7c43db79b5a627e25c28d1bb",
       "browser_download_url": "https://github.com/Xilmi/OpenXcom/releases/download/v_2026_09_29/Brutal-OXCE.2026-09-29.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f99806dfe8dd1e29865c2d7fe1f8796d880522e3980ef0fa05f73913e74ddc59\"",
+    "fetched_at": "2026-12-11T13:15:36.349Z",
+    "description": "Open-source clone of the original X-Com",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-15T23:25:24.000Z",
+    "archived": false
+  }
 }
