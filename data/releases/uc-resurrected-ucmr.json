@@ -1,7 +1,7 @@
 {
   "repository": "UC-Resurrected/UCMR",
-  "etag": "W/\"cceb7924a391fb7a7720aec8deddcef81d3201ee42e1d6f911d478c0307374aa\"",
-  "fetched_at": "2026-12-11T13:14:56.999Z",
+  "etag": "W/\"8f73282f77fd5e628c5930328a0e3fd5304590a0d5abeffb92b4780ec3ef5c31\"",
+  "fetched_at": "2026-12-11T19:05:31.178Z",
   "tag_name": "v0.86.021",
   "name": "UCMR 0.86.021",
   "published_at": "2026-12-11T13:07:41.000Z",
@@ -19,6 +19,13 @@
       "digest": "sha256:633fb8d9047a94b17dcd1de85b499caa3faf718a9d1bda12662335c340aff961",
       "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.021/UCMR_linux_x64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "UCMR_macos_arm64.zip",
+      "size": 65390783,
+      "digest": "sha256:ec159c43428ef2b2630e76653149884ca20d4e871608a677cfa385de95289eed",
+      "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.021/UCMR_macos_arm64.zip",
+      "platform": "macos"
     }
   ],
   "source": "github-api",
