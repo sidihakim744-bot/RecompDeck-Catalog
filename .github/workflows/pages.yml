@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - 'data/catalog.json'
+      - 'data/test-source.json'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
