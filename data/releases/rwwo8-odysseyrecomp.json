@@ -1,18 +1,35 @@
 {
   "repository": "rwwo8/OdysseyRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"684cfd2dd3c171bb2955ba7932fc6749f84cb43900bac2a44a8f92c94db0aaee\"",
+  "fetched_at": "2026-12-11T07:39:11.189Z",
   "tag_name": "0.3.0",
-  "name": "0.3.0",
+  "name": "Odyssey Recomp 0.3.0",
   "published_at": "2026-12-04T03:43:44.000Z",
   "assets": [
     {
       "name": "Odyssey.Recomp-0.3.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 86395688,
+      "digest": "sha256:6fb809fe885d31cd5412c006dbb5035613258c3ca9952e47414eba3285342f26",
       "browser_download_url": "https://github.com/rwwo8/OdysseyRecomp/releases/download/0.3.0/Odyssey.Recomp-0.3.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Odyssey.Recomp-0.3.0-linux-x86_64.tar.gz",
+      "size": 162725513,
+      "digest": "sha256:70d9e2105f0b0738bcbb9d8b103d57a4f742bef557c10373c290f8313eecd38b",
+      "browser_download_url": "https://github.com/rwwo8/OdysseyRecomp/releases/download/0.3.0/Odyssey.Recomp-0.3.0-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1dbd838687fe34f44ae67e8e56256465c4b782061ef9bbc2990c8ccf113ae894\"",
+    "fetched_at": "2026-12-11T07:39:11.189Z",
+    "description": "A native PC port of Super Mario Odyssey 1.0.0 by static recompilation. Bring your own game: no game files included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T03:47:41.000Z",
+    "archived": false
+  }
 }

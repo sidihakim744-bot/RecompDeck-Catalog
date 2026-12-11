@@ -1,25 +1,35 @@
 {
   "repository": "TheOmega-hash/X-Men-2-Remastered",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"de2c08d55a0920497d2eba399d92dccc75099377f4f83c7a4ede824d6c82d15f\"",
+  "fetched_at": "2026-12-11T07:42:02.790Z",
   "tag_name": "v1.4",
-  "name": "v1.4",
+  "name": "X-Men 2 Remastered v1.4",
   "published_at": "2026-12-05T00:25:56.000Z",
   "assets": [
     {
       "name": "XMen2-Remastered-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 8693181,
+      "digest": "sha256:2f5efbe3df95fedaf949565f82ce3051047b687508347f04f1ee2640a82ccb4f",
       "browser_download_url": "https://github.com/TheOmega-hash/X-Men-2-Remastered/releases/download/v1.4/XMen2-Remastered-Windows.zip",
       "platform": "windows"
     },
     {
       "name": "XMen2-Remastered-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 21861656,
+      "digest": "sha256:dd3ebede0e60011ff8edb5bbdfb89b725b2b10f72f5c107f3bdce16e9a2390fc",
       "browser_download_url": "https://github.com/TheOmega-hash/X-Men-2-Remastered/releases/download/v1.4/XMen2-Remastered-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0cb03fea880990be729b6407049b7a8c81971dd6c3ba763979ea6e6e5576cf8c\"",
+    "fetched_at": "2026-12-11T07:42:02.790Z",
+    "description": "X-Men 2: Clone Wars (Genesis) remastered in HD: native PC and Android port with redrawn graphics, widescreen, 60 fps and up to four players",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-05T00:25:56.000Z",
+    "archived": false
+  }
 }

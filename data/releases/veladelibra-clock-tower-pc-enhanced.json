@@ -1,18 +1,28 @@
 {
   "repository": "VeladeLibra/clock-tower-pc-enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e86657e6dfb3f2a29e3f24cc27e7e97482efc06ae2d01705120427c6cb418f2f\"",
+  "fetched_at": "2026-12-11T07:43:00.851Z",
   "tag_name": "Clock_Tower",
-  "name": "Clock_Tower",
+  "name": "Clock Tower PS1 —Recomp— VeladeLibra",
   "published_at": "2026-11-17T23:20:51.000Z",
   "assets": [
     {
       "name": "ClockTower_PC_Enhanced_Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 73669261,
+      "digest": "sha256:ae48f71a05d89a69089af229090b7ef546656e419c020e945c5a01419645f155",
       "browser_download_url": "https://github.com/VeladeLibra/clock-tower-pc-enhanced/releases/download/Clock_Tower/ClockTower_PC_Enhanced_Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f9ad5dc82df1d4f8dd80b0d3390afb24f6f4d6b034e6d60ebbfb6a93c0d170d7\"",
+    "fetched_at": "2026-12-11T07:43:00.851Z",
+    "description": "Launcher independente Clock Tower PC Enhanced - Criado por VeladeLibra",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-26T01:20:33.000Z",
+    "archived": false
+  }
 }

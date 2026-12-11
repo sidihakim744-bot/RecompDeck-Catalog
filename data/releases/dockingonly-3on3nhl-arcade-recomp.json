@@ -1,18 +1,28 @@
 {
   "repository": "DockingOnly/3on3NHL-Arcade---recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bddc13716370020efc3eaad4767fdcd8ec60c075803860dde087510c778cd100\"",
+  "fetched_at": "2026-12-11T07:28:05.616Z",
   "tag_name": "v1.2.8",
-  "name": "v1.2.8",
+  "name": "3 on 3 NHL Arcade recomp 1.2.8",
   "published_at": "2026-12-08T17:58:18.000Z",
   "assets": [
     {
       "name": "nhl3on3-1.2.8-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 80324415,
+      "digest": "sha256:12311ab136a36d307dd106a07e70380bf7f804be031e327495b2b28f075da26a",
       "browser_download_url": "https://github.com/DockingOnly/3on3NHL-Arcade---recomp/releases/download/v1.2.8/nhl3on3-1.2.8-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a811dc4cd6748a39a156ad282860db6af8248edb15ff38206553f21635f3d56d\"",
+    "fetched_at": "2026-12-11T07:28:05.616Z",
+    "description": "Native PC port of 3 on 3 NHL Arcade (Xbox 360 XBLA), statically recompiled from your own copy: original 2008-09 rosters or today's 2026-27 stars, up to 4K at 60 fps, achievements, online play.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T17:58:31.000Z",
+    "archived": false
+  }
 }

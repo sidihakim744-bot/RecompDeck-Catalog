@@ -1,18 +1,35 @@
 {
   "repository": "OverkillLabs3/vice-city-stories-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ce2c62dc9d09653d6eff201b692dc3e8a1a2a6cd93bc78306664dfefe4e29c4c\"",
+  "fetched_at": "2026-12-11T07:37:16.831Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Vice City Stories Recomp v1.0.0",
   "published_at": "2026-10-05T11:52:08.000Z",
   "assets": [
     {
       "name": "VCSNative-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 20855739,
+      "digest": "sha256:eeaf4f01eb1458987119ecfc4bda0555865357a10bc59c4f2a3378a45eb56587",
       "browser_download_url": "https://github.com/OverkillLabs3/vice-city-stories-recomp/releases/download/v1.0.0/VCSNative-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "VCSNative-macOS.zip",
+      "size": 20467118,
+      "digest": "sha256:ed6bcc967fc09c7403668f38f07d609681d2b993a75643f9ed648aa9a912a2f1",
+      "browser_download_url": "https://github.com/OverkillLabs3/vice-city-stories-recomp/releases/download/v1.0.0/VCSNative-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fd3959a7f8c4969a264b80e5d2387b71dd89f18566240d361c234665f3561fee\"",
+    "fetched_at": "2026-12-11T07:37:16.831Z",
+    "description": "Vice City Stories Native on Windows and MacOS",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-27T10:47:03.000Z",
+    "archived": true
+  }
 }

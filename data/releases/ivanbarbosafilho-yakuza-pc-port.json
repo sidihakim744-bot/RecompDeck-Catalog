@@ -1,25 +1,35 @@
 {
   "repository": "IvanBarbosaFilho/Yakuza-Pc-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ba9e0ee621b758c5a5e416de38e0f6e50b8566c50966712ce070269196c90894\"",
+  "fetched_at": "2026-12-11T07:31:26.821Z",
   "tag_name": "V2.0.0",
-  "name": "V2.0.0",
+  "name": "Yazuka Recomp",
   "published_at": "2026-11-21T10:43:21.000Z",
   "assets": [
     {
       "name": "Yakuza-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 82541944,
+      "digest": "sha256:e0e7e895fd10b719718533bbc871d713fb2251ae4996e0595523ab680665825c",
       "browser_download_url": "https://github.com/IvanBarbosaFilho/Yakuza-Pc-Port/releases/download/V2.0.0/Yakuza-win64.zip",
       "platform": "windows"
     },
     {
       "name": "Yakuza-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 124832248,
+      "digest": "sha256:ec158a729723b061f2a73967cf76077aed76df4bc642202c6f501d405df6654c",
       "browser_download_url": "https://github.com/IvanBarbosaFilho/Yakuza-Pc-Port/releases/download/V2.0.0/Yakuza-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7aabf407adf0032838f42b188f66c2bfd5427d33ac775448c44008dfdf93dbc6\"",
+    "fetched_at": "2026-12-11T07:31:26.821Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-21T11:25:13.000Z",
+    "archived": false
+  }
 }

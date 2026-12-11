@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/parasite-eve-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"704c96a449cfe088f43a0a97c4c0c55fa4147012e6ca8ab619b57968ae159975\"",
+  "fetched_at": "2026-12-11T07:24:39.511Z",
   "tag_name": "v0.4.2",
-  "name": "v0.4.2",
+  "name": "Parasite Eve v0.4.2",
   "published_at": "2026-11-15T16:13:17.000Z",
   "assets": [
     {
       "name": "Parasite-Eve-Recompiled-0.4.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47975348,
+      "digest": "sha256:5415cb415145dcf9de2326e1cb1a7d076223b0e7a21c27e63785145fc369b84b",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/parasite-eve-recomp/releases/download/v0.4.2/Parasite-Eve-Recompiled-0.4.2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Parasite-Eve-Recompiled-0.4.2-linux-x64.zip",
+      "size": 45780576,
+      "digest": "sha256:17da072f24a099ca38c74d8615303261c3ad6a2e0f21287e39f5518c9028221c",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/parasite-eve-recomp/releases/download/v0.4.2/Parasite-Eve-Recompiled-0.4.2-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Parasite-Eve-Recompiled-0.4.2-macos-arm64.zip",
+      "size": 43061238,
+      "digest": "sha256:6757a4c653d7f63a9ba75aa2b8a19c1fa85c76c5136f56b6351676afdce9b1f7",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/parasite-eve-recomp/releases/download/v0.4.2/Parasite-Eve-Recompiled-0.4.2-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f6642f25d129bb4d147f68e931f41ce4291e046d9d78eb7c5c8879104d2e8971\"",
+    "fetched_at": "2026-12-11T07:24:39.511Z",
+    "description": "Owned-input PSX recompilation project for Parasite Eve",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:22:28.000Z",
+    "archived": false
+  }
 }

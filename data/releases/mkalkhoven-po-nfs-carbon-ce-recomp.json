@@ -1,18 +1,28 @@
 {
   "repository": "mkalkhoven-po/nfs-carbon-ce-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:34:49.550Z",
   "tag_name": "v0.76",
-  "name": "v0.76",
+  "name": "v0.76 - public test build",
   "published_at": "2026-11-17T16:41:14.000Z",
   "assets": [
     {
       "name": "NFS-Carbon-CE-Recompiled-v0.76.zip",
-      "size": null,
-      "digest": null,
+      "size": 22788325,
+      "digest": "sha256:8f8db2e6d0082a02d8be0bbc4ff0ab06df61d0a3cb141e31578837142ff0430e",
       "browser_download_url": "https://github.com/mkalkhoven-po/nfs-carbon-ce-recomp/releases/download/v0.76/NFS-Carbon-CE-Recompiled-v0.76.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"07e4392f6cd4631910fd2506fb62f68d03a4b5825648413f5fdd3552c32202e7\"",
+    "fetched_at": "2026-12-11T07:34:49.550Z",
+    "description": "Need for Speed: Carbon Collector's Edition (Xbox 360) statically recompiled for PC with the ReXGlue SDK. Bring your own disc image.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T23:04:26.000Z",
+    "archived": false
+  }
 }

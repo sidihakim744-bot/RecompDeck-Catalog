@@ -1,18 +1,35 @@
 {
   "repository": "rcostanza/resogun-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5718c95e87e48311cb70e6e5bf00df017577e982726ad22b1ce7db42a0c303eb\"",
+  "fetched_at": "2026-12-11T07:38:40.522Z",
   "tag_name": "v0.15",
   "name": "v0.15",
   "published_at": "2026-11-17T13:50:19.000Z",
   "assets": [
     {
       "name": "resogun-pc-v0.15-2026-11-17.zip",
-      "size": null,
-      "digest": null,
+      "size": 21546847,
+      "digest": "sha256:014158214ab6607dc9333074ac4351a0ee4d9d492ea65ddb28d58a7493c31541",
       "browser_download_url": "https://github.com/rcostanza/resogun-recomp/releases/download/v0.15/resogun-pc-v0.15-2026-11-17.zip",
       "platform": "windows"
+    },
+    {
+      "name": "resogun-pc-v0.15-2026-11-17-linux.tar.gz",
+      "size": 6194861,
+      "digest": "sha256:e909e1d45a462df1386ab6a6fd59f6e48d5123691ed9ca943146264578d02a87",
+      "browser_download_url": "https://github.com/rcostanza/resogun-recomp/releases/download/v0.15/resogun-pc-v0.15-2026-11-17-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6854270b799f62cdf5767935fc8a179e603b6964486b0f03c1225292eb5f6d97\"",
+    "fetched_at": "2026-12-11T07:38:40.522Z",
+    "description": "Resogun (PS4) - Recompiled to PC",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-20T23:34:35.000Z",
+    "archived": false
+  }
 }

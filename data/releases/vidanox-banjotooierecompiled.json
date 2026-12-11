@@ -1,18 +1,35 @@
 {
   "repository": "Vidanox/BanjoTooieRecompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a699d1cb79d2bbaac1686a8cd232a99d1ebc3adfcffa5f44ea8d4f4d5d69ed8a\"",
+  "fetched_at": "2026-12-11T07:43:07.423Z",
   "tag_name": "v1.0.1",
   "name": "v1.0.1",
   "published_at": "2026-10-25T21:36:32.000Z",
   "assets": [
     {
       "name": "BanjoTooieRecompiled-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 20697028,
+      "digest": "sha256:cc34db186c61b432505fd2ce38c0686edcc6283a5272a4eb567c85b17cdce53b",
       "browser_download_url": "https://github.com/Vidanox/BanjoTooieRecompiled/releases/download/v1.0.1/BanjoTooieRecompiled-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BanjoTooieRecompiled-linux-x64.tar.gz",
+      "size": 11386543,
+      "digest": "sha256:9b63b6304940e771d79500d0e2bac7aecca4c47dd844b1de8ab93ac950971da4",
+      "browser_download_url": "https://github.com/Vidanox/BanjoTooieRecompiled/releases/download/v1.0.1/BanjoTooieRecompiled-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"574ad318580121930067f99e331a781a33a80a7cad7a74ace9bb963ea4f5dbf1\"",
+    "fetched_at": "2026-12-11T07:43:07.423Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-25T21:36:32.000Z",
+    "archived": false
+  }
 }

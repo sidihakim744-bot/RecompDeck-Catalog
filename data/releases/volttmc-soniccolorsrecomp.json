@@ -1,18 +1,35 @@
 {
   "repository": "VoltTMC/SonicColorsRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b68f805205009443c9d801aff7f0660bb78dcb3e09483df656ad920199e19ffd\"",
+  "fetched_at": "2026-12-11T07:43:19.909Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "v0.4.0 — Shader cache, graphics fixes, opt-in Vulkan",
   "published_at": "2026-11-24T01:21:35.000Z",
   "assets": [
     {
       "name": "SonicColorsRecomp-v0.4.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 192087817,
+      "digest": "sha256:ae9c29fc00d80a6c4522b2c4335475e441cfd60d01f784f81d846e2c1089ce5a",
       "browser_download_url": "https://github.com/VoltTMC/SonicColorsRecomp/releases/download/v0.4.0/SonicColorsRecomp-v0.4.0-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SonicColorsRecomp-v0.4.0-linux-x86_64.AppImage",
+      "size": 30484984,
+      "digest": "sha256:8f87801a01817281111048953d71f5a8187ce29602491b272355d71eed22dc49",
+      "browser_download_url": "https://github.com/VoltTMC/SonicColorsRecomp/releases/download/v0.4.0/SonicColorsRecomp-v0.4.0-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d15f2c307d4a2b852a4aaf4e92dc83b599c8a1a9bb84ae4cc1eea10ce47f9790\"",
+    "fetched_at": "2026-12-11T07:43:19.909Z",
+    "description": "Native PC recompilation of Sonic Colors (Wii)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T09:00:41.000Z",
+    "archived": false
+  }
 }

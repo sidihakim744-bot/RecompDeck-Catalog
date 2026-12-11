@@ -1,18 +1,28 @@
 {
   "repository": "misterrageguy-cyber/OoT2026-PC-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"dcbc5f26cbd6c5ae25ed5f8e73272e769960f24d42401ca73582ce926c7272d8\"",
+  "fetched_at": "2026-12-11T07:34:48.675Z",
   "tag_name": "v1.1.10",
-  "name": "v1.1.10",
+  "name": "Ocarina Reborn v1.1.10",
   "published_at": "2026-12-07T02:13:27.000Z",
   "assets": [
     {
       "name": "Ocarina-Reborn-Alpha-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 213981649,
+      "digest": "sha256:acd2ab88b7cae84341402dd477cd3142b959783cbca58a27ff744ede727fcc27",
       "browser_download_url": "https://github.com/misterrageguy-cyber/OoT2026-PC-Recomp/releases/download/v1.1.10/Ocarina-Reborn-Alpha-Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"136518d4301e4568ae3f4fe88d19ed5978514bcae5188bff6e602629fdb0efbd\"",
+    "fetched_at": "2026-12-11T07:34:48.675Z",
+    "description": "Ocarina of Time — PC Native Build. Website moved to ocarina-pc-native-build.github.io. Development progress and reported test results; no playable release yet.",
+    "homepage": "https://ocarina-pc-native-build.github.io/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-07T02:11:29.000Z",
+    "archived": false
+  }
 }

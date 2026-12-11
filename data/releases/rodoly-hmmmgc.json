@@ -1,10 +1,57 @@
 {
   "repository": "RodoLy/HMMMGC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"27675ccddfcbeb8ebdfe2f6cefdfac909fb37df840d41a9636815ce4e3949129\"",
+  "fetched_at": "2026-12-11T07:39:04.175Z",
   "tag_name": "v0.5.1",
   "name": "v0.5.1",
   "published_at": "2026-12-09T20:27:18.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "HarvestMoonMM-native-v0.5.1-windows-x64.zip",
+      "size": 157781839,
+      "digest": "sha256:001e5d990a547cc053ab05db62ceed9dc8e6578a45b674b4fc665c7d0ebec291",
+      "browser_download_url": "https://github.com/RodoLy/HMMMGC/releases/download/v0.5.1/HarvestMoonMM-native-v0.5.1-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "HarvestMoonMM-native-v0.5.1-linux-x64.tar.gz",
+      "size": 152620149,
+      "digest": "sha256:d142cd5a23765f94a24204d4a983cab75441bc09b295b577a2f6553cfea0f4a4",
+      "browser_download_url": "https://github.com/RodoLy/HMMMGC/releases/download/v0.5.1/HarvestMoonMM-native-v0.5.1-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "HarvestMoonMM-native-v0.5.1-macos-arm64.zip",
+      "size": 65796713,
+      "digest": "sha256:1a51f35cb9ad71dae168660bd8766c6a43ec906f3c727c4ca0287d97d17cc920",
+      "browser_download_url": "https://github.com/RodoLy/HMMMGC/releases/download/v0.5.1/HarvestMoonMM-native-v0.5.1-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "HarvestMoonMM-native-v0.5.1-android.apk",
+      "size": 21501476,
+      "digest": "sha256:d7a894ec250690f7db115031426926359de1a1689f4383b6971c96080d2adf8a",
+      "browser_download_url": "https://github.com/RodoLy/HMMMGC/releases/download/v0.5.1/HarvestMoonMM-native-v0.5.1-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9fb6ba8b5a75371f3c700f8d08f01e4b38e4d97bc68658660dd67e917c5dcc8c\"",
+    "fetched_at": "2026-12-11T07:39:04.175Z",
+    "description": "Harvest Moon: Magical Melody – PC recompilation",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "gamecube",
+      "harvest-moon",
+      "harvest-moon-magical-melody",
+      "inverse-engineering",
+      "magical-melody",
+      "native-port",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-09T20:27:17.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "andusro5-sketch/creatures-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"29ca1230aded7350b78a0d5be15acba20e02d41ca80a0c4ccf152bc79c18b628\"",
+  "fetched_at": "2026-12-11T07:24:59.535Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Creatures 0.1.1",
   "published_at": "2026-12-10T07:57:51.000Z",
   "assets": [
     {
       "name": "Creatures-v0.1.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1008016,
+      "digest": "sha256:20cff39b1995df6992e0d01d2039719bf3f3c8f0c5e64a5753b42b72e2f84752",
       "browser_download_url": "https://github.com/andusro5-sketch/creatures-recomp/releases/download/v0.1.1/Creatures-v0.1.1-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Creatures-v0.1.1-Linux-x64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 1890808,
+      "digest": "sha256:366c9fb422d8c549c4443fd64cdc3444788c68fbab9c28939342e8b63cd4fcce",
       "browser_download_url": "https://github.com/andusro5-sketch/creatures-recomp/releases/download/v0.1.1/Creatures-v0.1.1-Linux-x64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dba897963f7299a6ae410721d91943e2ba2239bfa4ab2a84f4f09e2fe8fc530b\"",
+    "fetched_at": "2026-12-11T07:24:59.535Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T08:11:37.000Z",
+    "archived": false
+  }
 }

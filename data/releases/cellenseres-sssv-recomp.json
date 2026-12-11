@@ -1,18 +1,42 @@
 {
   "repository": "Cellenseres/SSSV_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"effcbde4cb94b8eb84d83e1e13c0ad33e623c8830e1ee8df160bcb717166f57b\"",
+  "fetched_at": "2026-12-11T07:26:36.114Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "Release Version 0.2.0",
   "published_at": "2026-03-13T13:03:41.000Z",
   "assets": [
     {
       "name": "SSSVRecompiled_v0.2.0_Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 46548721,
+      "digest": "sha256:c5111d552c8440746a846d634d36c1249e250c0b4e06912aeb6248c7001d35f2",
       "browser_download_url": "https://github.com/Cellenseres/SSSV_Recomp/releases/download/v0.2.0/SSSVRecompiled_v0.2.0_Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SSSVRecompiled_v0.2.0_Linux.tar.gz",
+      "size": 32217718,
+      "digest": "sha256:fd1dc25d490e3861ea6279a7dd2c28aa03ac7c506775be3c4817a6fe08b8201c",
+      "browser_download_url": "https://github.com/Cellenseres/SSSV_Recomp/releases/download/v0.2.0/SSSVRecompiled_v0.2.0_Linux.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "SSSVRecompiled_v0.2.0_macOS.zip",
+      "size": 66728013,
+      "digest": "sha256:e4e6a9ce61afa4058b054f38ee49884c41176f5e783d5bd4a53ef2c270d7b82b",
+      "browser_download_url": "https://github.com/Cellenseres/SSSV_Recomp/releases/download/v0.2.0/SSSVRecompiled_v0.2.0_macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0419587080961188041ccde326182fb190a2f02bf4d6fb4b44048b2f8832e260\"",
+    "fetched_at": "2026-12-11T07:26:36.114Z",
+    "description": "Space Station Silicon Valley Recompilation Project",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-04-26T09:36:28.000Z",
+    "archived": false
+  }
 }

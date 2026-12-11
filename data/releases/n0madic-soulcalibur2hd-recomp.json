@@ -1,18 +1,45 @@
 {
   "repository": "n0madic/Soulcalibur2HD-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"10037f355de98565c94196e20a4cacc67ecfa0b602a4f0cc1a73714a8d3922c7\"",
+  "fetched_at": "2026-12-11T07:35:33.579Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "0.3.0",
   "published_at": "2026-10-26T17:54:41.000Z",
   "assets": [
     {
       "name": "sc2hd-0.3.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13544633,
+      "digest": "sha256:89d777a3a7410e254e162686f27a02c41a1fdbfb8c050a47b0e3b89c21a10b9c",
       "browser_download_url": "https://github.com/n0madic/Soulcalibur2HD-recomp/releases/download/v0.3.0/sc2hd-0.3.0-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "sc2hd-0.3.0-linux-x86_64.zip",
+      "size": 8756695,
+      "digest": "sha256:9e148d63278056ada2dad7d21d9224527dc1f88d6fcc8a5f455d6c58e4a6140f",
+      "browser_download_url": "https://github.com/n0madic/Soulcalibur2HD-recomp/releases/download/v0.3.0/sc2hd-0.3.0-linux-x86_64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "sc2hd-0.3.0-macos-arm64.zip",
+      "size": 6640981,
+      "digest": "sha256:e83b9ffa25288b82d33253d8a97b37198f3bb5f8b0c48385108cb1cfc5197fb8",
+      "browser_download_url": "https://github.com/n0madic/Soulcalibur2HD-recomp/releases/download/v0.3.0/sc2hd-0.3.0-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6c8f3435c4fe288c4e451995fc229e661f8b6ba3bcb74bacc0fd8a6c82f1ca50\"",
+    "fetched_at": "2026-12-11T07:35:33.579Z",
+    "description": "Soulcalibur II HD native recompilation",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "ps3",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-23T06:31:08.000Z",
+    "archived": false
+  }
 }

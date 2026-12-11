@@ -1,10 +1,41 @@
 {
   "repository": "KaikoClanworth1/wwe-svr2011-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"99bedc5cc41f8be983803770ad0648d6b04e3d4cccf861d6c030a5b58ba6c3b7\"",
+  "fetched_at": "2026-12-11T07:32:39.333Z",
   "tag_name": "v2.2.7.1",
-  "name": "v2.2.7.1",
+  "name": "v2.2.7.1 - Hotfix: mod superstars keep your moveset and entrance edits",
   "published_at": "2026-12-08T05:12:30.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "SvR2011-PC-v2.2.7.1.zip",
+      "size": 524570694,
+      "digest": "sha256:1bac1f7087c511db59f8ef14e959e5ab5dc66c6cb60e79327d427d432217de6b",
+      "browser_download_url": "https://github.com/KaikoClanworth1/wwe-svr2011-pc/releases/download/v2.2.7.1/SvR2011-PC-v2.2.7.1.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "SvR2011-Android-v2.2.7.1.apk",
+      "size": 97659453,
+      "digest": "sha256:5c79bd4ddda0dfb384d02fce9c6dce543898368132600c61214a67d42839ea18",
+      "browser_download_url": "https://github.com/KaikoClanworth1/wwe-svr2011-pc/releases/download/v2.2.7.1/SvR2011-Android-v2.2.7.1.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e2b6f6c8a1366aed2137dfa4127e2154611228c102976b739c4d08b623be7c58\"",
+    "fetched_at": "2026-12-11T07:32:39.333Z",
+    "description": "Unofficial native PC port of WWE SmackDown vs. Raw 2011 (Xbox 360). Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "pc-port",
+      "rexglue",
+      "static-recompilation",
+      "wwe",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-08T05:10:50.000Z",
+    "archived": false
+  }
 }

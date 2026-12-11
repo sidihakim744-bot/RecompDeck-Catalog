@@ -1,18 +1,28 @@
 {
   "repository": "schombert/Project-Alice",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"98c367c2cf1d5a6886e64f57101ded1c20a64efeb6af42735106b6bc0f93f15a\"",
+  "fetched_at": "2026-12-11T07:39:36.466Z",
   "tag_name": "v1.3.0",
   "name": "v1.3.0",
   "published_at": "2025-10-26T23:43:05.000Z",
   "assets": [
     {
       "name": "1.3.0.7z",
-      "size": null,
-      "digest": null,
+      "size": 39058081,
+      "digest": "sha256:1f5eee3265b9b26e1a1fe110eb9a8287f25562ad5bb7e0650df7d6d479ce9547",
       "browser_download_url": "https://github.com/schombert/Project-Alice/releases/download/v1.3.0/1.3.0.7z",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5d998d58d5d73aaa252b3d8c10031cd344c7817ab5331f49c9025a3c3d376a4f\"",
+    "fetched_at": "2026-12-11T07:39:36.466Z",
+    "description": "An open-source game",
+    "homepage": "https://schombert.github.io/Project-Alice/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T00:26:07.000Z",
+    "archived": false
+  }
 }

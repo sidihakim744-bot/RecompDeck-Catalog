@@ -1,25 +1,49 @@
 {
   "repository": "soyjxck/dod3-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:40:23.814Z",
   "tag_name": "v0.8.0-alpha",
-  "name": "v0.8.0-alpha",
+  "name": "Drakengard 3 Recompiled 0.8.0 alpha",
   "published_at": "2026-12-07T16:00:57.000Z",
   "assets": [
     {
       "name": "dod3-recomp-v0.8.0-alpha-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 280679087,
+      "digest": "sha256:2bbd9143ec49c2ce31d0eb0cab7ea1936430a0e5d4fd3c6607df0578236c056e",
       "browser_download_url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.0-alpha/dod3-recomp-v0.8.0-alpha-win64.zip",
       "platform": "windows"
     },
     {
+      "name": "dod3-recomp-v0.8.0-alpha-linux-x86_64.tar.gz",
+      "size": 161233290,
+      "digest": "sha256:d11ab20390a22058223710f7ade2efcaead6bc4f46958f56e5d3bcacb66bd01e",
+      "browser_download_url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.0-alpha/dod3-recomp-v0.8.0-alpha-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "dod3-recomp-v0.8.0-alpha-macos-arm64.zip",
+      "size": 134787836,
+      "digest": "sha256:a17cab7519ef818ea145da82d584a8a219c84c50cecc6aa6b9cfbf9b1b919951",
+      "browser_download_url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.0-alpha/dod3-recomp-v0.8.0-alpha-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "dod3-recomp-v0.8.0-alpha-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 138119407,
+      "digest": "sha256:7fbdf20d7b94e9784f1d052fac6cae0b26901294c95aa3e500d65add931d895b",
       "browser_download_url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.0-alpha/dod3-recomp-v0.8.0-alpha-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"135924e98db90af1241ef8c76c8f4f7b39a2386895b7144a4b4e5bfc6edd6e05\"",
+    "fetched_at": "2026-12-11T07:40:23.814Z",
+    "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T02:26:10.000Z",
+    "archived": false
+  }
 }

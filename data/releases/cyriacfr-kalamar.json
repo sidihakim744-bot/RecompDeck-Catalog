@@ -1,18 +1,39 @@
 {
   "repository": "CyriacFR/Kalamar",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"fc7b03f9f8809cf130427584c453cbd67b5f1905b93bed9b423aa70478318800\"",
+  "fetched_at": "2026-12-11T07:27:17.068Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "Kalamar 0.4.0",
   "published_at": "2026-11-30T08:31:40.000Z",
   "assets": [
     {
       "name": "Kalamar.exe",
-      "size": null,
-      "digest": null,
+      "size": 24535552,
+      "digest": "sha256:fb9a2d0e6e2caec4d95c52e0d45917e6806be25695f80a397f7ae90121dc548d",
       "browser_download_url": "https://github.com/CyriacFR/Kalamar/releases/download/v0.4.0/Kalamar.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3d51656f498f841c2bd4bad2e641aa4fcb7dc39cb73d2ed360b7aa423f54182e\"",
+    "fetched_at": "2026-12-11T07:27:17.068Z",
+    "description": "Splatoon 3 on PC: launcher and engine that build a native Windows version of the game from your own copy, with online play on community servers. Ships nothing of the game. Unofficial fan project.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "fan-project",
+      "launcher",
+      "pc-port",
+      "rust",
+      "splatoon",
+      "splatoon3",
+      "static-recompilation",
+      "tauri",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-01T14:20:20.000Z",
+    "archived": false
+  }
 }

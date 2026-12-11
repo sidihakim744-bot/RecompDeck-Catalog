@@ -1,18 +1,48 @@
 {
   "repository": "MertCNOZ/ScarPort",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"01a286705455ab752e5dc740e65d5606057b763e3a541c8ca18fabc35a266183\"",
+  "fetched_at": "2026-12-11T07:34:36.741Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "ScarPort 1.0.1",
   "published_at": "2026-11-21T11:10:37.000Z",
   "assets": [
     {
       "name": "ScarPort.zip",
-      "size": null,
-      "digest": null,
+      "size": 60698094,
+      "digest": "sha256:cf0a08cc8ac71e2eab5c6c2598b32f0793ecd8a342d7c98b23ddbd06ae33bffb",
       "browser_download_url": "https://github.com/MertCNOZ/ScarPort/releases/download/v1.0.1/ScarPort.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c97ed5f9e8fb9a81886b0894ef6353dc33f1b91406506d88c160476ca1acc89c\"",
+    "fetched_at": "2026-12-11T07:34:36.741Z",
+    "description": "Unofficial native PC port of SCAR - Squadra Corse Alfa Romeo (Xbox), with the ScarPort launcher. Bring your own copy of the game.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "alfa-romeo",
+      "cpp",
+      "directx12",
+      "game-port",
+      "game-preservation",
+      "imgui",
+      "launcher",
+      "original-xbox",
+      "pc-port",
+      "racing",
+      "recompilation",
+      "retro-gaming",
+      "reverse-engineering",
+      "scar",
+      "static-recompilation",
+      "widescreen",
+      "windows",
+      "xbox",
+      "xbox-xbe-recomp"
+    ],
+    "pushed_at": "2026-11-21T11:10:36.000Z",
+    "archived": false
+  }
 }

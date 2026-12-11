@@ -1,18 +1,51 @@
 {
   "repository": "dalves408/nhlhitzpro-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b816491221e0729e7446b2034192edaa069694f52aa89ffeb76d09cb4170a809\"",
+  "fetched_at": "2026-12-11T07:27:24.202Z",
   "tag_name": "v1.1.6",
-  "name": "v1.1.6",
+  "name": "NHL Hitz Pro for PC 1.1.6",
   "published_at": "2026-12-08T18:22:48.000Z",
   "assets": [
     {
       "name": "NHLHitzPro-v1.1.6-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10949084,
+      "digest": "sha256:4da84f6ae696e642d81e4a5efb649f96e7cb12b6bf3e9c4a938ccaf12af4cb06",
       "browser_download_url": "https://github.com/dalves408/nhlhitzpro-recomp/releases/download/v1.1.6/NHLHitzPro-v1.1.6-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "NHLHitzPro-1.1.6-linux-Linux-x64.tar.gz",
+      "size": 20992487,
+      "digest": "sha256:5be3bb8a3e2bd73a1c77e248b5e3e5d52903284ab6290a3e638ab79fd4380d2e",
+      "browser_download_url": "https://github.com/dalves408/nhlhitzpro-recomp/releases/download/v1.1.6/NHLHitzPro-1.1.6-linux-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c4a61392fb5acdb6e8e5ea1b4f404cf0dec3ad2e2aba8e043888499d8faf0be2\"",
+    "fetched_at": "2026-12-11T07:27:24.202Z",
+    "description": "NHL Hitz Pro (Xbox, 2003) recompiled to run natively on Windows and Linux: widescreen, up to 5x resolution and 240 fps, 4-player controllers, 2-player online play (Windows and Linux together), optional hi-res textures and a one-step installer. Bring your own disc; no game content included.",
+    "homepage": "https://github.com/dalves408/nhlhitzpro-recomp/releases/latest",
+    "license": null,
+    "topics": [
+      "appimage",
+      "direct3d11",
+      "game-preservation",
+      "hockey",
+      "linux",
+      "netplay",
+      "nhl-hitz",
+      "online-multiplayer",
+      "opengl",
+      "original-xbox",
+      "recompilation",
+      "static-recompilation",
+      "widescreen",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-08T18:22:48.000Z",
+    "archived": false
+  }
 }

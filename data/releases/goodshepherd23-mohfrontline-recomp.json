@@ -1,18 +1,28 @@
 {
   "repository": "goodshepherd23/MOHFrontline-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1764cf8b61a786c87f777d4e7cda873a7f68e4990e7b2d5b2b9cfba13cb9234d\"",
+  "fetched_at": "2026-12-11T07:30:07.135Z",
   "tag_name": "v0.2.5",
   "name": "v0.2.5",
   "published_at": "2026-11-23T03:18:41.000Z",
   "assets": [
     {
       "name": "MOHFrontline-Recomp-v0.2.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10667505,
+      "digest": "sha256:3b7520ab0fd98a440439abaae7b4f88b365e540e7c3d097cd42033cc7e21f274",
       "browser_download_url": "https://github.com/goodshepherd23/MOHFrontline-Recomp/releases/download/v0.2.5/MOHFrontline-Recomp-v0.2.5-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"89315e437bfc40bcb7c6ff51e470166031cead4a06ebccae655d81a42091ac56\"",
+    "fetched_at": "2026-12-11T07:30:07.135Z",
+    "description": "Medal of Honor: Frontline (GameCube, USA) statically recompiled to native Windows code from your own disc — DolRecomp + ModernGekko build kit",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T03:51:34.000Z",
+    "archived": false
+  }
 }

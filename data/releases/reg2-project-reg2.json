@@ -1,25 +1,60 @@
 {
   "repository": "reG2-project/reG2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3b4dea763057d7134a810f5ad742bd87d04ce7332147e947c3b9cf9e8bac0ec4\"",
+  "fetched_at": "2026-12-11T07:38:49.592Z",
   "tag_name": "v0.9.1",
-  "name": "v0.9.1",
+  "name": "reG2 0.9.1",
   "published_at": "2026-12-08T18:56:42.000Z",
   "assets": [
     {
       "name": "reG2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8308648,
+      "digest": "sha256:3490654ba24b10d50d16200007defc8dcb88f58c9efb8f692448673d4b7cc161",
       "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.9.1/reG2-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "reG2-linux-x86_64.AppImage",
+      "size": 6236664,
+      "digest": "sha256:2e9bce5b2abfa1ea4f43f9c224147aa5a171d17af177a861b6701626901b2bf2",
+      "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.9.1/reG2-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "reG2-macos-universal.zip",
+      "size": 9611301,
+      "digest": "sha256:27ae8b64b76a99592b2fc4a06eb998fa1d14e5a7dd61af8d8ac637e276297f7f",
+      "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.9.1/reG2-macos-universal.zip",
+      "platform": "macos"
+    },
+    {
       "name": "reG2-android-arm64-v8a.apk",
-      "size": null,
-      "digest": null,
+      "size": 9055317,
+      "digest": "sha256:990e534819908e409d7a403e825248851f844b7839d6731e464d0e91fe8337ed",
       "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.9.1/reG2-android-arm64-v8a.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"475aa428332ba02155730859337b0eeaeb2bfa8d8d8ac75e6e9124019b6fecec\"",
+    "fetched_at": "2026-12-11T07:38:49.592Z",
+    "description": "The definitive way to play GTA2 (Grand Theft Auto 2): native on Windows, Linux, macOS, Android, and in your browser. Faithful by default, with carefully tuned extras: smooth frame rates, a new netcode for lag-free multiplayer, new lighting, day and night, twin stick, autosave and more.",
+    "homepage": "https://reg2-project.github.io/reG2/",
+    "license": null,
+    "topics": [
+      "android",
+      "decompilation",
+      "grand-theft-auto",
+      "grand-theft-auto-2",
+      "gta",
+      "gta2",
+      "recomp",
+      "retro-gaming",
+      "source-port",
+      "webassembly"
+    ],
+    "pushed_at": "2026-12-10T17:45:13.000Z",
+    "archived": false
+  }
 }

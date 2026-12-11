@@ -1,25 +1,56 @@
 {
   "repository": "idevslop/mass-attack-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e931b9ce63d95a5fde7ebf162ab5b22759534db884166a7bc1e179bc2feb7ffc\"",
+  "fetched_at": "2026-12-11T07:31:02.711Z",
   "tag_name": "v0.1.2",
   "name": "v0.1.2",
   "published_at": "2026-12-08T13:54:46.000Z",
   "assets": [
     {
       "name": "MassAttackRecomp-0.1.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 125740738,
+      "digest": "sha256:17f02a0274199c71990a9efd22d789aad7008e82061de0b7caa69620897e5fac",
       "browser_download_url": "https://github.com/idevslop/mass-attack-recomp/releases/download/v0.1.2/MassAttackRecomp-0.1.2-Windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "MassAttackRecomp-0.1.2-Linux-x64.tar.gz",
+      "size": 57457701,
+      "digest": "sha256:eeba04e0d3f999b8d8365dc657f92d5a4a5a793bc8e1f9664bb4fb4cb192d299",
+      "browser_download_url": "https://github.com/idevslop/mass-attack-recomp/releases/download/v0.1.2/MassAttackRecomp-0.1.2-Linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "MassAttackRecomp-0.1.2-macOS-arm64.zip",
+      "size": 83532828,
+      "digest": "sha256:a1b86d9e51d9d04072d9f316553e0db615831bf96b6ff2792471d563edcf49b6",
+      "browser_download_url": "https://github.com/idevslop/mass-attack-recomp/releases/download/v0.1.2/MassAttackRecomp-0.1.2-macOS-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "MassAttackRecomp-0.1.2-Android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 6377674,
+      "digest": "sha256:b484f9edee0458ff50768838f1f0da1299ea52d8a1470c2744b0884b67de5963",
       "browser_download_url": "https://github.com/idevslop/mass-attack-recomp/releases/download/v0.1.2/MassAttackRecomp-0.1.2-Android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9c3b0163c56e07919e4568483c46e6a9f8d00e3e856e37f7eeb6fc852364f17f\"",
+    "fetched_at": "2026-12-11T07:31:02.711Z",
+    "description": "Mass Attack Recomp: a native PC port of Kirby Mass Attack (Nintendo DS), built with static recompilation. Bring your own USA ROM. No BIOS dump required.",
+    "homepage": "https://idevslop.github.io/#repo/kirby-mass-attack-recomp",
+    "license": "MIT",
+    "topics": [
+      "kirby",
+      "ndsrecomp",
+      "nintendo-ds",
+      "pc-port",
+      "reverse-engineering",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-09T03:23:21.000Z",
+    "archived": false
+  }
 }

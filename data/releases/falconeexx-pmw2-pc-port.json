@@ -1,18 +1,28 @@
 {
   "repository": "FalconeeXX/pmw2-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"636861d56d94c6f0863261892db8b36f33248206a04910408ad709d526e0a1fe\"",
+  "fetched_at": "2026-12-11T07:29:11.441Z",
   "tag_name": "v1.2.4",
-  "name": "v1.2.4",
+  "name": "v1.2.4 — Clean RecompLauncher Build (Fix Texture Flicker + Audio/New Game Without ISO)",
   "published_at": "2026-12-08T01:05:27.000Z",
   "assets": [
     {
       "name": "PacManWorld2-PC-Port-v1.2.4-Win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 31802166,
+      "digest": "sha256:a56ea136195a80fe42b453073aaf5df4d3b2cc6f6617930d67aeb8c59156687e",
       "browser_download_url": "https://github.com/FalconeeXX/pmw2-pc-port/releases/download/v1.2.4/PacManWorld2-PC-Port-v1.2.4-Win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"78cc4f9756aaaaa4686df9232fd61eb7c5439b640285cb3a09636ab82acba3f7\"",
+    "fetched_at": "2026-12-11T07:29:11.441Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T01:05:27.000Z",
+    "archived": false
+  }
 }

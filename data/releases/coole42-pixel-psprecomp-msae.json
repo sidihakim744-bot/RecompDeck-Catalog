@@ -1,18 +1,35 @@
 {
   "repository": "coole42-pixel/PSPRecomp-MSAE",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1577e925bc6a64cf34e9ff5ddee80f968fe48eeff6872bb41a209167d4a09e07\"",
+  "fetched_at": "2026-12-11T07:26:59.657Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "MotorStorm Arctic Edge PSPRecomp v0.2.0",
   "published_at": "2026-10-09T00:50:53.000Z",
   "assets": [
     {
       "name": "MotorStorm-0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 69366084,
+      "digest": "sha256:7ebaa78e77342d528a603fa82ba98fefa0f277bb728a4f4182412df6b28b43e7",
       "browser_download_url": "https://github.com/coole42-pixel/PSPRecomp-MSAE/releases/download/v0.2.0/MotorStorm-0.2.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MotorStorm-0.2.0-android-arm64-release.apk",
+      "size": 23098094,
+      "digest": "sha256:0aa0a546158860cee06e6a1453d746bda0a157ed87e068f82f4482c3fc0c3364",
+      "browser_download_url": "https://github.com/coole42-pixel/PSPRecomp-MSAE/releases/download/v0.2.0/MotorStorm-0.2.0-android-arm64-release.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"694775c428b310f16eac615024fc69ad61b6475f7a5b25e0aacf608c59f7b0ac\"",
+    "fetched_at": "2026-12-11T07:26:59.657Z",
+    "description": "A static recompilation framework for PSP software",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-09T00:50:53.000Z",
+    "archived": false
+  }
 }

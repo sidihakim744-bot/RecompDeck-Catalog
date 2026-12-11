@@ -1,18 +1,28 @@
 {
   "repository": "Damprelli/Blasto-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c35c9ee34fdbf1228da897e569aeb4550a5824e22d20248fa1b716b215c79c4c\"",
+  "fetched_at": "2026-12-11T07:27:25.526Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Primeira Versão",
   "published_at": "2026-12-03T12:04:18.000Z",
   "assets": [
     {
       "name": "BlastoLauncher-0.1.0.exe",
-      "size": null,
-      "digest": null,
+      "size": 78189269,
+      "digest": "sha256:2811c18fb72e42cc00317d8cbff33cb6b9579cdea5c3575c887af523f248fce3",
       "browser_download_url": "https://github.com/Damprelli/Blasto-Recomp/releases/download/v0.1.0/BlastoLauncher-0.1.0.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d1dea0b123aea80d17e7b5ff010a2f8510ab35a8cc4bfe4fbe2e6d466fc14aae\"",
+    "fetched_at": "2026-12-11T07:27:25.526Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T12:04:18.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,42 @@
 {
   "repository": "Patt92/recvx-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a33c48a0be1421cc4165c155816d4dd3c6b8586e871e35d23290d557cf192516\"",
+  "fetched_at": "2026-12-11T07:37:28.734Z",
   "tag_name": "release",
-  "name": "release",
+  "name": "Build 0.7.261 (3e73e1a)",
   "published_at": "2026-11-16T11:16:36.000Z",
   "assets": [
     {
       "name": "recvx-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47456715,
+      "digest": "sha256:9dfcfc86fe5f7e2b44b3e312a97cd13ee3ca925441f46f27dec0e5a2388487aa",
       "browser_download_url": "https://github.com/Patt92/recvx-native/releases/download/release/recvx-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "recvx-linux-x64.tar.gz",
+      "size": 6388303,
+      "digest": "sha256:d6d6bc1deec61ea32f53e93dc0f4c7d1216d02b3a190e98fc31a749f21b5b7b3",
+      "browser_download_url": "https://github.com/Patt92/recvx-native/releases/download/release/recvx-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "recvx-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 8509366,
+      "digest": "sha256:4796e1ac711f5131ca95deacdca0de244a4905044495f88f0cab02edf14b3ba2",
       "browser_download_url": "https://github.com/Patt92/recvx-native/releases/download/release/recvx-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fd96a1bbc975e3ea99c42064bde9cb4b646bbec770e990c6b20d487820fee160\"",
+    "fetched_at": "2026-12-11T07:37:28.734Z",
+    "description": "native port of Resident Evil Code Veronica X decompilation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-30T06:45:56.000Z",
+    "archived": false
+  }
 }

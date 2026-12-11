@@ -1,18 +1,28 @@
 {
   "repository": "Icedomega13/StrikeHDCollection",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"31d08177d77cc4b622bd19035663a6f61f4792635d62a38cd4ec6e32c4387667\"",
+  "fetched_at": "2026-12-11T07:31:00.467Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "v1.0.0: Strike Remastered Collection HD",
   "published_at": "2026-11-12T17:07:24.000Z",
   "assets": [
     {
       "name": "StrikeCollectionHD-1.0.0-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 17061521,
+      "digest": "sha256:bd5a91cbf167cc38070c28640511c5156ebca7681abacbf638f6681bc53a5847",
       "browser_download_url": "https://github.com/Icedomega13/StrikeHDCollection/releases/download/v1.0.0/StrikeCollectionHD-1.0.0-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"840cc156a8b5933c26df61b4a4b387aec8354172b0872f77fb6afd2d63add48b\"",
+    "fetched_at": "2026-12-11T07:31:00.467Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-01T12:50:29.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,48 @@
 {
   "repository": "DCurrent/openbor",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"990817848715617a86464513b4c29ce528553fbd0143838cee95c091932fe133\"",
+  "fetched_at": "2026-12-11T07:27:43.749Z",
   "tag_name": "v7533",
-  "name": "v7533",
+  "name": "OpenBOR 4.0 Build 7533",
   "published_at": "2024-01-01T06:37:48.000Z",
   "assets": [
     {
       "name": "OpenBOR.v4.0.Build.7533.rar",
-      "size": null,
+      "size": 1330356,
       "digest": null,
       "browser_download_url": "https://github.com/DCurrent/openbor/releases/download/v7533/OpenBOR.v4.0.Build.7533.rar",
       "platform": "windows"
     },
     {
       "name": "OpenBOR-Linux-x64-v4.0.Build.7533.AppImage",
-      "size": null,
+      "size": 5043392,
       "digest": null,
       "browser_download_url": "https://github.com/DCurrent/openbor/releases/download/v7533/OpenBOR-Linux-x64-v4.0.Build.7533.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "OpenBOR-Android.v4.0.Build.7533.apk",
+      "size": 5557354,
+      "digest": "sha256:5760cdebbb6cd1541aee3e6fa1c6c6b09c531026ee60a974bbe303aa8a81f654",
+      "browser_download_url": "https://github.com/DCurrent/openbor/releases/download/v7533/OpenBOR-Android.v4.0.Build.7533.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3b851205ffab9c176bf6ccc3aa06929f2c7339a09fa2af099fc230ec151bfcb0\"",
+    "fetched_at": "2026-12-11T07:27:43.749Z",
+    "description": "OpenBOR is the ultimate 2D side scrolling engine for beat em' ups, shooters, and more!",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [
+      "engine",
+      "fighting-game",
+      "final-fight",
+      "side-scroller",
+      "streets-of-rage"
+    ],
+    "pushed_at": "2026-12-05T16:09:46.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,57 @@
 {
   "repository": "wivi514/Dead_Rising_2_Case_West_Xenon_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"02eb1ff8ea7a84d0744b04cc709b4fca4fc810c9f84d7236c60342bd8b6240db\"",
+  "fetched_at": "2026-12-11T07:43:38.109Z",
   "tag_name": "v1.1.2",
-  "name": "v1.1.2",
+  "name": "Dead Rising 2: Case West — Native PC Port v1.1.2",
   "published_at": "2026-10-14T07:58:21.000Z",
   "assets": [
     {
       "name": "CaseWestRecomp-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 24923332,
+      "digest": "sha256:be45510874c596d5f14908d176e088c196d9676181e511ef5ed91d6a9b0d1c60",
       "browser_download_url": "https://github.com/wivi514/Dead_Rising_2_Case_West_Xenon_Recomp/releases/download/v1.1.2/CaseWestRecomp-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CaseWestRecomp-linux-x86_64.AppImage",
+      "size": 30493176,
+      "digest": "sha256:bed6dcaff1a81eda9f12696f9ffbc9b53909cd7a161b21a66d26876c6f037aa7",
+      "browser_download_url": "https://github.com/wivi514/Dead_Rising_2_Case_West_Xenon_Recomp/releases/download/v1.1.2/CaseWestRecomp-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "CaseWestRecomp-macos-arm64.zip",
+      "size": 28832596,
+      "digest": "sha256:ef5262ff61d5f9bd0e99feae0a349f523dbe89d63bccd3a03665a7e26c7e33b2",
+      "browser_download_url": "https://github.com/wivi514/Dead_Rising_2_Case_West_Xenon_Recomp/releases/download/v1.1.2/CaseWestRecomp-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"769ccf6b9c462e0656f60a31a63829e2522d922b20cb26898f82a67b88f1cc6b\"",
+    "fetched_at": "2026-12-11T07:43:38.109Z",
+    "description": "Native PC port of the Xbox 360 XBLA game Dead Rising 2: Case West, by static recompilation. Windows and Linux, Vulkan, keyboard/mouse and controller. You supply your own copy of the game.",
+    "homepage": "https://github.com/wivi514/Dead_Rising_2_Case_West_Xenon_Recomp/releases/latest",
+    "license": null,
+    "topics": [
+      "case-west",
+      "dead-rising",
+      "dead-rising-2",
+      "dead-rising-2-dlc",
+      "game-preservation",
+      "pc-port",
+      "powerpc",
+      "reverse-engineering",
+      "sdl2",
+      "static-recompilation",
+      "vulkan",
+      "xbla",
+      "xbox-360",
+      "xenonrecomp"
+    ],
+    "pushed_at": "2026-10-20T04:48:00.000Z",
+    "archived": false
+  }
 }

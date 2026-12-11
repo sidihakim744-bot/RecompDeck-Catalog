@@ -1,18 +1,45 @@
 {
   "repository": "j0braun/overbright",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.8.0",
-  "name": "v0.8.0",
-  "published_at": "2026-11-30T15:43:30.000Z",
+  "etag": "W/\"ab82c50470828cfb98a4c2291bcbcf5694cce08358aecb067c6cbefdefc26050\"",
+  "fetched_at": "2026-12-11T07:31:27.980Z",
+  "tag_name": "v0.8.1",
+  "name": "Overbright 0.8.1",
+  "published_at": "2026-12-11T02:43:29.000Z",
   "assets": [
     {
-      "name": "overbright-0.8.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/j0braun/overbright/releases/download/v0.8.0/overbright-0.8.0-windows-x86_64.zip",
+      "name": "overbright-0.8.1-windows-x86_64.zip",
+      "size": 41610301,
+      "digest": "sha256:ebbca6ab95c4ae932743618fd2491ecbdbbb75f9b38dc80b967d8f7b4ae373d2",
+      "browser_download_url": "https://github.com/j0braun/overbright/releases/download/v0.8.1/overbright-0.8.1-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "overbright-0.8.1-linux-x86_64.tar.gz",
+      "size": 50481155,
+      "digest": "sha256:00eb5198a8fed7db9ac31f0abf0ba3306042968e280305512f81064e7e39add5",
+      "browser_download_url": "https://github.com/j0braun/overbright/releases/download/v0.8.1/overbright-0.8.1-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d2597df5fafee0d4daf0199257fdc3a687b53845df981762d5ba51eb53809bda\"",
+    "fetched_at": "2026-12-11T07:31:27.980Z",
+    "description": "Reimplementation of Need for Speed: Underground 2 (2004) in Rust and wgpu.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "game-engine",
+      "linux-gaming",
+      "nfsu2",
+      "racing-game",
+      "reimplementation",
+      "reverse-engineering",
+      "rust",
+      "vulkan",
+      "wgpu"
+    ],
+    "pushed_at": "2026-12-11T02:44:03.000Z",
+    "archived": false
+  }
 }

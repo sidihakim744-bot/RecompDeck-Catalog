@@ -1,18 +1,42 @@
 {
   "repository": "SlaveOfIDO/blastcorps-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8323bd9f9751bdf6b437c341ec8d8b826e2353e268a234e5e40d6967fa0ce24f\"",
+  "fetched_at": "2026-12-11T07:40:09.100Z",
   "tag_name": "1.1.1",
-  "name": "1.1.1",
+  "name": "Blast Corps: Recompiled 1.1.1",
   "published_at": "2026-10-29T19:51:54.000Z",
   "assets": [
     {
       "name": "BlastCorpsRecompiled-1.1.1-Windows-RelWithDebInfo.zip",
-      "size": null,
-      "digest": null,
+      "size": 26709495,
+      "digest": "sha256:811d2831c566b68be61e3fca67972262d9e72598de3f76f576855462c92c07eb",
       "browser_download_url": "https://github.com/SlaveOfIDO/blastcorps-recomp/releases/download/1.1.1/BlastCorpsRecompiled-1.1.1-Windows-RelWithDebInfo.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BlastCorpsRecompiled-1.1.1-Flatpak-X64-Release.zip",
+      "size": 13258727,
+      "digest": "sha256:10ccedabd6d3c6a9146631046de02ff8123d0cd7c317cf6655efaa20f65ee2f9",
+      "browser_download_url": "https://github.com/SlaveOfIDO/blastcorps-recomp/releases/download/1.1.1/BlastCorpsRecompiled-1.1.1-Flatpak-X64-Release.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "BlastCorpsRecompiled-1.1.1-macOS-Release.zip",
+      "size": 25845039,
+      "digest": "sha256:e5196cfac54a576fe2ed75d7f2650775490296de70999cd1cb577b718596a3cd",
+      "browser_download_url": "https://github.com/SlaveOfIDO/blastcorps-recomp/releases/download/1.1.1/BlastCorpsRecompiled-1.1.1-macOS-Release.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9a646d7030eb4d0100c89dd760b9f9fdfd95620d99df3de70def0d34bdb1562b\"",
+    "fetched_at": "2026-12-11T07:40:09.100Z",
+    "description": "BlastCorps for PC (Windows/Linux/MacOS)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-29T19:51:53.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,41 @@
 {
   "repository": "retronative/recarbon",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:38:52.104Z",
   "tag_name": "v0.1.6",
-  "name": "v0.1.6",
+  "name": "ReCarbon v0.1.6 (alpha)",
   "published_at": "2026-11-12T15:09:44.000Z",
   "assets": [
     {
       "name": "ReCarbon-0.1.6-macos.dmg",
-      "size": null,
-      "digest": null,
+      "size": 24135974,
+      "digest": "sha256:ade37330f1197fb85ced3af1a5f371858d71edbb5e66cc32a45dd32bbc762054",
       "browser_download_url": "https://github.com/retronative/recarbon/releases/download/v0.1.6/ReCarbon-0.1.6-macos.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"844194b66d5d6b929208f03eca340fb7ea8b7dd45db15c810229b7c7353ef294\"",
+    "fetched_at": "2026-12-11T07:38:52.104Z",
+    "description": "Unofficial native recompilation of Need for Speed: Carbon (Xbox 360) for Apple Silicon Macs. Early Development — Playable in Parts. Bring your own disc; no game files included.",
+    "homepage": "https://retronative.github.io/recarbon/",
+    "license": "GPL-3.0",
+    "topics": [
+      "apple-silicon",
+      "carbon",
+      "game-port",
+      "macos",
+      "moltenvk",
+      "need-for-speed",
+      "recompilation",
+      "retronative",
+      "static-recompilation",
+      "vulkan",
+      "xbox-360",
+      "xenonrecomp"
+    ],
+    "pushed_at": "2026-11-26T11:20:30.000Z",
+    "archived": false
+  }
 }

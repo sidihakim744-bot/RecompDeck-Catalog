@@ -1,18 +1,42 @@
 {
   "repository": "pauloalves86/alien-storm-decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e7b568f6a6dced81dce9e730d7ec5286ce5ca1aa9d3147ec1dcca3dfcb90e3b6\"",
+  "fetched_at": "2026-12-11T07:37:30.144Z",
   "tag_name": "v0.2.0",
   "name": "v0.2.0",
   "published_at": "2026-11-29T18:02:26.000Z",
   "assets": [
     {
       "name": "alien-storm-v0.2.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1260756,
+      "digest": "sha256:addd54bd9f85c82041ca57d8409bbd1670c126d21f7e113361828b5d3e20c227",
       "browser_download_url": "https://github.com/pauloalves86/alien-storm-decomp/releases/download/v0.2.0/alien-storm-v0.2.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "alien-storm-v0.2.0-Linux-x86_64.AppImage",
+      "size": 2607608,
+      "digest": "sha256:ea2a12fa5f07ef7179b3224236fe21181b9cf12c44e0c0c18518eb4a7b7142d4",
+      "browser_download_url": "https://github.com/pauloalves86/alien-storm-decomp/releases/download/v0.2.0/alien-storm-v0.2.0-Linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "alien-storm-v0.2.0-macOS-arm64.zip",
+      "size": 1226576,
+      "digest": "sha256:4325073a5a1548e6f9c80d5eaa421a7c43905de13c5743704eed069bc3b74d10",
+      "browser_download_url": "https://github.com/pauloalves86/alien-storm-decomp/releases/download/v0.2.0/alien-storm-v0.2.0-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9fa768f7a3def066e6e45133d7ff152f9eca336dce394f7d80c0b1b80425f0e2\"",
+    "fetched_at": "2026-12-11T07:37:30.144Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T18:00:25.000Z",
+    "archived": false
+  }
 }

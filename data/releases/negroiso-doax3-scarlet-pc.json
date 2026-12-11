@@ -1,18 +1,28 @@
 {
   "repository": "negroISO/doax3-scarlet-pc",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:35:51.350Z",
   "tag_name": "steamdeck-native-2026.12.04.3",
-  "name": "steamdeck-native-2026.12.04.3",
+  "name": "Native Steam Deck OLED sports candidate — 2026-12-04.3",
   "published_at": "2026-12-05T03:02:17.000Z",
   "assets": [
     {
       "name": "DOAX3-Scarlet-SteamDeck-native-linux-x86_64-candidate.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 116822618,
+      "digest": "sha256:f2a8e479d4a519a76037061d737f201f628362aeda499ad0c22140009d8887d8",
       "browser_download_url": "https://github.com/negroISO/doax3-scarlet-pc/releases/download/steamdeck-native-2026.12.04.3/DOAX3-Scarlet-SteamDeck-native-linux-x86_64-candidate.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"90b17dbcdea32305dd54fdfb2d2d0bd94fd0b51e902af8634fcfd375bc45fb66\"",
+    "fetched_at": "2026-12-11T07:35:51.350Z",
+    "description": "Experimental DOAX3 Scarlet CUSA14173 1.08 Windows/Vulkan source port. Bring your own game data; optional NR, no frame generation.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T03:02:16.000Z",
+    "archived": false
+  }
 }

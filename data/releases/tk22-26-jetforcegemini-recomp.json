@@ -1,18 +1,28 @@
 {
   "repository": "TK22-26/JetForceGemini-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"aeb4bac10538fa539899f9bdb81d918a2fa1b56773c6e2faa5bc80b19498e509\"",
+  "fetched_at": "2026-12-11T07:42:20.749Z",
   "tag_name": "v1.5.2",
-  "name": "v1.5.2",
+  "name": "Jet Force Gemini Recomp v1.5.2",
   "published_at": "2026-12-06T00:13:47.000Z",
   "assets": [
     {
       "name": "JFG-1.5.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 151584332,
+      "digest": "sha256:fe2e738a337ca3b0cbc05b6ad92fec4b72731c27edcd92e82b4d190446c4c495",
       "browser_download_url": "https://github.com/TK22-26/JetForceGemini-Recomp/releases/download/v1.5.2/JFG-1.5.2-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"26f2e381d4574918b38eb27a2cb17b85e0b411986c2f0408d478b19a777103ca\"",
+    "fetched_at": "2026-12-11T07:42:20.749Z",
+    "description": "Native Windows PC recompilation of Jet Force Gemini with modern mouse/keyboard and controller controls, high-refresh rendering, and easy setup. Playable release available. Requires your own game ROM; no game assets included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-06T00:24:02.000Z",
+    "archived": false
+  }
 }

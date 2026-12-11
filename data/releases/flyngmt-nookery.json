@@ -1,25 +1,49 @@
 {
   "repository": "flyngmt/Nookery",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b9d9ff8aef86336f7499233818c070e9d612c8b48ed8c060a9f08bfbaaef7ffe\"",
+  "fetched_at": "2026-12-11T07:29:22.382Z",
   "tag_name": "v1.0.0",
   "name": "v1.0.0",
   "published_at": "2026-11-02T19:31:17.000Z",
   "assets": [
     {
       "name": "Nookery-v1.0.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 32404132,
+      "digest": "sha256:542fe6fc9a216b209fea5a75314d7bc453ce9d91d32a098ebab06a52455d9d68",
       "browser_download_url": "https://github.com/flyngmt/Nookery/releases/download/v1.0.0/Nookery-v1.0.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
+      "name": "Nookery-v1.0.0-linux-x86_64.AppImage",
+      "size": 24492536,
+      "digest": "sha256:ef3e6fac889eae99d3472a5cb65bc5be09363280e43099d4efb82cee17d03f4d",
+      "browser_download_url": "https://github.com/flyngmt/Nookery/releases/download/v1.0.0/Nookery-v1.0.0-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Nookery-v1.0.0-macos-arm64.zip",
+      "size": 17612839,
+      "digest": "sha256:61bcb87dcd60836aa18bc062c9fe653ff3461b0c166142664c77dc3d1ab1c6c6",
+      "browser_download_url": "https://github.com/flyngmt/Nookery/releases/download/v1.0.0/Nookery-v1.0.0-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "Nookery-v1.0.0-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 45723324,
+      "digest": "sha256:a6433e7a01f50fd099953208d9c6b175469066d5ab0a1516a3e2677364d213cc",
       "browser_download_url": "https://github.com/flyngmt/Nookery/releases/download/v1.0.0/Nookery-v1.0.0-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"096535687769e0da8047b04c3e665f61048bf6133fa12cd503b3caffb3a2b94f\"",
+    "fetched_at": "2026-12-11T07:29:22.382Z",
+    "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-08T19:47:02.000Z",
+    "archived": false
+  }
 }

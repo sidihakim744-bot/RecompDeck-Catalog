@@ -1,18 +1,42 @@
 {
   "repository": "updeshxp/SF3TSOEReborn",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5247f81cc1a5cea3a107d46d3c8ae809961a89adc8889ad4263e6c40208fa493\"",
+  "fetched_at": "2026-12-11T07:42:53.268Z",
   "tag_name": "v0.2.0-beta",
-  "name": "v0.2.0-beta",
+  "name": "SF3TSOE Reborn v0.2.0-beta",
   "published_at": "2026-11-09T10:58:17.000Z",
   "assets": [
     {
       "name": "sf3tsoereborn-tu-v0.2.0-beta-win-amd64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30439943,
+      "digest": "sha256:2a99c107ac2f05c9ccaddf2104ff1c088f5d65e9ca951447d97a610c8f91b831",
       "browser_download_url": "https://github.com/updeshxp/SF3TSOEReborn/releases/download/v0.2.0-beta/sf3tsoereborn-tu-v0.2.0-beta-win-amd64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "sf3tsoereborn-tu-v0.2.0-beta-linux-arm64.tar.gz",
+      "size": 64280406,
+      "digest": "sha256:71c619ba28704f66168724445d7cc7c28d0fdc0a13b59dd37635935dc87d4fc6",
+      "browser_download_url": "https://github.com/updeshxp/SF3TSOEReborn/releases/download/v0.2.0-beta/sf3tsoereborn-tu-v0.2.0-beta-linux-arm64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "sf3tsoereborn-tu-v0.2.0-beta-mac-arm64.dmg",
+      "size": 46614551,
+      "digest": "sha256:d6cf58dcc2fc2a3be29dd02c61d153988387c37eea5a2f7d731b3154e2547978",
+      "browser_download_url": "https://github.com/updeshxp/SF3TSOEReborn/releases/download/v0.2.0-beta/sf3tsoereborn-tu-v0.2.0-beta-mac-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ce33cc4df2e1fd221732f3124a4afda7834dddee59845fcbfca9dfe123fec9ef\"",
+    "fetched_at": "2026-12-11T07:42:53.268Z",
+    "description": "Static recompilation of SFIII 3rd Strike Online Edition (XBLA) for Windows and Linux, built on the ReXGlue SDK.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-07T17:46:36.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,44 @@
 {
   "repository": "Junior-Jones/Gundam-Wing-Endless-Duel-SNES-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"891c547f47e9c1a295fab774ecd2444c4b1d5d3df5b993a3db21981bd219d673\"",
+  "fetched_at": "2026-12-11T07:32:28.872Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Gundam Wing: Endless Duel (SNES) Static Recomp v1.0.0",
   "published_at": "2026-09-06T02:43:29.000Z",
   "assets": [
     {
       "name": "Gundam-Wing-Endless-Duel-SNES-Static-Recomp-1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2202745,
+      "digest": "sha256:178379fd8dedbeb188510cb8eaa3186ed5a92058f4dd8325dc19d455b34acf08",
       "browser_download_url": "https://github.com/Junior-Jones/Gundam-Wing-Endless-Duel-SNES-Static-Recomp/releases/download/v1.0.0/Gundam-Wing-Endless-Duel-SNES-Static-Recomp-1.0.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8a1b2b24f36a3ee3a53f300072cdd18b62f9c08ed806526dae92e76043fcafaf\"",
+    "fetched_at": "2026-12-11T07:32:28.872Z",
+    "description": "Static recompilation of Gundam Wing: Endless Duel (SNES) for Windows 10 and 11. ROM not included.",
+    "homepage": null,
+    "license": "Zlib",
+    "topics": [
+      "c",
+      "cpp",
+      "game-preservation",
+      "gundam-wing-endless-duel",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "shin-kidou-senki-gundam-w-endless-duel",
+      "snes",
+      "static-recomp",
+      "static-recompilation",
+      "super-nintendo",
+      "windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "pushed_at": "2026-11-09T07:57:56.000Z",
+    "archived": false
+  }
 }

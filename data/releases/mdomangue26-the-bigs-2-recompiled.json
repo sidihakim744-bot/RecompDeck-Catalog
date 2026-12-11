@@ -1,18 +1,42 @@
 {
   "repository": "mdomangue26/The-Bigs-2-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"379c033af7246e653a8ca0faf3009b617997e6b48a3180985fea978ccd89f3d2\"",
+  "fetched_at": "2026-12-11T07:34:31.129Z",
   "tag_name": "v1.6",
-  "name": "v1.6",
+  "name": "The Bigs 2 Recompiled 1.6",
   "published_at": "2026-12-03T22:04:12.000Z",
   "assets": [
     {
       "name": "TheBigs2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 14785563,
+      "digest": "sha256:3a633d4307617610e7e17a61c9e288d4c4ba8afd339e0e1cd4b343155b7063a5",
       "browser_download_url": "https://github.com/mdomangue26/The-Bigs-2-Recompiled/releases/download/v1.6/TheBigs2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TheBigs2-x86_64.AppImage",
+      "size": 13101560,
+      "digest": "sha256:6479db28e678b3fa169234b414c2ec01593436aadf5e98870e316b6e99d01a75",
+      "browser_download_url": "https://github.com/mdomangue26/The-Bigs-2-Recompiled/releases/download/v1.6/TheBigs2-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "TheBigs2-macos-arm64.zip",
+      "size": 18810584,
+      "digest": "sha256:c9fe1d7881137a867a3975c23d8af5cd69cde3e50adc1e87a3e35847bd004608",
+      "browser_download_url": "https://github.com/mdomangue26/The-Bigs-2-Recompiled/releases/download/v1.6/TheBigs2-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b08b2f61b7e2a3239c84cfd90995ca69b05571e216f1e65855ad9ac609eb9fd9\"",
+    "fetched_at": "2026-12-11T07:34:31.129Z",
+    "description": "The Bigs 2 (Xbox 360) static recompilation with ReXGlue: native Linux, Steam Deck and Windows, with online play",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T22:04:12.000Z",
+    "archived": false
+  }
 }

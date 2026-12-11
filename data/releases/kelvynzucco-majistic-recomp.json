@@ -1,18 +1,49 @@
 {
   "repository": "kelvynzucco/majistic-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4f806a017ac355109087352097edba76043fda1f37cd65eeac5b0e24df76a60f\"",
+  "fetched_at": "2026-12-11T07:32:48.123Z",
   "tag_name": "v0.1.6",
-  "name": "v0.1.6",
+  "name": "Majistic Recomp v0.1.6 - Vulkan Performance, Visual Overhaul, HD Button Prompts & UI Redesign",
   "published_at": "2026-11-30T18:48:54.000Z",
   "assets": [
     {
       "name": "Majistic-Recomp-v0.1.6-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 131523220,
+      "digest": "sha256:79a5add1509fa8ac0d092cf003d6c4e4dfb3d98fb596f9b4868968b251d0f0aa",
       "browser_download_url": "https://github.com/kelvynzucco/majistic-recomp/releases/download/v0.1.6/Majistic-Recomp-v0.1.6-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0eb589815674327ac18508489bfce9cbeeb0172cb8215737e3789fbcef203c67\"",
+    "fetched_at": "2026-12-11T07:32:48.123Z",
+    "description": "Native PC port and static recompilation of Majin and the Forsaken Kingdom (Xbox 360) for Windows, with a focus on game preservation. Vulkan, locked 60 FPS, and 4K support.",
+    "homepage": "https://github.com/kelvynzucco/majistic-recomp/releases",
+    "license": "GPL-3.0",
+    "topics": [
+      "60fps",
+      "cpp23",
+      "direct3d12",
+      "dx12",
+      "game-port",
+      "game-preservation",
+      "majin",
+      "majin-and-the-forsaken-kingdom",
+      "native-pc-port",
+      "pc-port",
+      "powerpc",
+      "recomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "tauri",
+      "windows",
+      "x64",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-03T18:06:44.000Z",
+    "archived": false
+  }
 }

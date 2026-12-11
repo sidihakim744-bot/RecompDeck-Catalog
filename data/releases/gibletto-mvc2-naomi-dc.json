@@ -1,25 +1,35 @@
 {
   "repository": "gibletto/mvc2-naomi-dc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"36cf43ab52411d87903cc6c74c1d3138dd2437ac89e9d5d2be1ae10c96bb7524\"",
+  "fetched_at": "2026-12-11T07:29:49.466Z",
   "tag_name": "0.9.4",
   "name": "0.9.4",
   "published_at": "2026-12-10T00:05:13.000Z",
   "assets": [
     {
       "name": "mvc2-windows-0.9.4.zip",
-      "size": null,
-      "digest": null,
+      "size": 8519892,
+      "digest": "sha256:286d6a20d77bbba922d9a9de6fa03a3a7acb631f396bf79058e1411237e2fbf8",
       "browser_download_url": "https://github.com/gibletto/mvc2-naomi-dc/releases/download/0.9.4/mvc2-windows-0.9.4.zip",
       "platform": "windows"
     },
     {
       "name": "mvc2-linux-0.9.4.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 5893983,
+      "digest": "sha256:e52ea6c61124d07d1b4d85c7a3ca2ddf1ef7ba6a44fbc1c9021d75f4e42db671",
       "browser_download_url": "https://github.com/gibletto/mvc2-naomi-dc/releases/download/0.9.4/mvc2-linux-0.9.4.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"caeafb6d1194725fbdcd22736fde569094321c66a3cd6dc314f8cdb5cb68cfdd\"",
+    "fetched_at": "2026-12-11T07:29:49.466Z",
+    "description": "100% Byte Matching Decompilation and ports of NAOMI Game Marvel Vs. Capcom 2",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T19:33:16.000Z",
+    "archived": false
+  }
 }

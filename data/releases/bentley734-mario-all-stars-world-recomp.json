@@ -1,18 +1,35 @@
 {
   "repository": "Bentley734/Mario-All-Stars-World-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"58fb29a2c557a1aaf07d4d6e93e76d2154b54fb32e0ca8cde16c6a2072628a4a\"",
+  "fetched_at": "2026-12-11T07:25:43.585Z",
   "tag_name": "v0.1.4",
-  "name": "v0.1.4",
+  "name": "Mario All-Stars + World Recomp v0.1.4",
   "published_at": "2026-11-12T07:23:54.000Z",
   "assets": [
     {
       "name": "MarioAllStarsWorldRecomp-v0.1.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2869677,
+      "digest": "sha256:0bb4f2acc9552b78acf339ce961df3796c6d26869a0816437b1afe6892d36173",
       "browser_download_url": "https://github.com/Bentley734/Mario-All-Stars-World-Recomp/releases/download/v0.1.4/MarioAllStarsWorldRecomp-v0.1.4-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MarioAllStarsWorldRecomp-v0.1.4-macOS-arm64.zip",
+      "size": 1729953,
+      "digest": "sha256:acaae1b47dd21d3377d6a838f683833664eb00ae898d93ab466b092d33a495f9",
+      "browser_download_url": "https://github.com/Bentley734/Mario-All-Stars-World-Recomp/releases/download/v0.1.4/MarioAllStarsWorldRecomp-v0.1.4-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"922c154b99fb8297889b26c4d9492318cd1e4efb9a5125e7210c3eaf9b7aaf3e\"",
+    "fetched_at": "2026-12-11T07:25:43.585Z",
+    "description": "Desktop recomp of the USA Super Mario All-Stars + Super Mario World SNES combination cartridge.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-12T07:23:54.000Z",
+    "archived": false
+  }
 }

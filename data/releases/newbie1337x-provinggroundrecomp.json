@@ -1,18 +1,33 @@
 {
   "repository": "Newbie1337x/ProvingGroundRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f26f57dcdb11c8e0bd26e5c226a3aa2abdffa8efd16ce2198ca0a4696fef3f80\"",
+  "fetched_at": "2026-12-11T07:35:58.181Z",
   "tag_name": "v1.1.2",
-  "name": "v1.1.2",
+  "name": "Proving Ground Recompiled 1.1.2",
   "published_at": "2026-11-11T20:02:15.000Z",
   "assets": [
     {
       "name": "ProvingGroundRecomp-1.1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 41378760,
+      "digest": "sha256:4f9313fa5e68be91ff774df95b5986d426d6da8b2491629a1eec29d0adc4da9f",
       "browser_download_url": "https://github.com/Newbie1337x/ProvingGroundRecomp/releases/download/v1.1.2/ProvingGroundRecomp-1.1.2-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a46ca626445b3e227f1911a6303deb683c51fbdd7d98556e8e6935c5a5afa641\"",
+    "fetched_at": "2026-12-11T07:35:58.181Z",
+    "description": "Native PC port of Tony Hawk's Proving Ground, statically recompiled from the Xbox 360 version (bring your own game)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "recompilation",
+      "tony-hawk",
+      "vulkan",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-05T04:01:06.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,45 @@
 {
   "repository": "batinium/gta-stories-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.3.2",
-  "name": "v0.3.2",
-  "published_at": "2026-11-22T10:29:30.000Z",
+  "etag": "W/\"5310c89cfb3b53f7c35812ced5f1caca7ae6361dd8e7d1b425aa30fcb1294fd0\"",
+  "fetched_at": "2026-12-11T07:25:37.578Z",
+  "tag_name": "v0.3.3",
+  "name": "GTA Stories Recompiled 0.3.3",
+  "published_at": "2026-12-03T11:20:44.000Z",
   "assets": [
     {
-      "name": "GTA-Stories-Recompiled-0.3.2-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/batinium/gta-stories-recompiled/releases/download/v0.3.2/GTA-Stories-Recompiled-0.3.2-windows.zip",
-      "platform": "windows"
-    },
-    {
       "name": "GTA-Stories-Recompiled-0.3.3-android.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/batinium/gta-stories-recompiled/releases/download/v0.3.2/GTA-Stories-Recompiled-0.3.3-android.apk",
+      "size": 13118675,
+      "digest": "sha256:57f8a8f6dbb591cfbc60ec420854b7a5785a6b84b4033d67db0ddcc0cac10f96",
+      "browser_download_url": "https://github.com/batinium/gta-stories-recompiled/releases/download/v0.3.3/GTA-Stories-Recompiled-0.3.3-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8d3951e58a9b793adc7b1cade5f594ae6d5e5f2ef635b8544d8814057ef798d2\"",
+    "fetched_at": "2026-12-11T07:25:37.578Z",
+    "description": "GTA Liberty City Stories and Vice City Stories recompiled for PC (Windows, Mac) and Android, joined into one world, with a mod loader. Unofficial fan project: bring your own discs.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "grand-theft-auto",
+      "gta",
+      "gta-lcs",
+      "gta-mods",
+      "gta-vcs",
+      "liberty-city-stories",
+      "mod-loader",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "recompa",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "vice-city-stories"
+    ],
+    "pushed_at": "2026-12-09T05:18:06.000Z",
+    "archived": false
+  }
 }

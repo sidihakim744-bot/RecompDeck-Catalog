@@ -1,18 +1,28 @@
 {
   "repository": "Warden2048/swes-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d24abe5a0130c154819fae9f2dfca863a9012b86673b0c0b6a7b9a4aa5310238\"",
+  "fetched_at": "2026-12-11T07:43:26.641Z",
   "tag_name": "1.5",
   "name": "1.5",
   "published_at": "2026-11-01T14:32:12.000Z",
   "assets": [
     {
       "name": "swes-pc1.5.zip",
-      "size": null,
-      "digest": null,
+      "size": 5806249,
+      "digest": "sha256:272c77bf5bc3ed4c5d9c6c8e1ed95edcbb5a6c60c316dc4137969702f24d90ad",
       "browser_download_url": "https://github.com/Warden2048/swes-recompiled/releases/download/1.5/swes-pc1.5.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"56e1fc44f92f9e634d22e9da2743c8902e688aa016ced2827347e434fdb18a5a\"",
+    "fetched_at": "2026-12-11T07:43:26.641Z",
+    "description": "Recompilation project for Star Wars Battlefront Elite Squadron",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-01T14:42:56.000Z",
+    "archived": false
+  }
 }

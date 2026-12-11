@@ -1,18 +1,35 @@
 {
   "repository": "peanutsofdoom/supermetroidplus",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"600ebf07b0f4679379eae676d43bbd36c7dbf4416102ddf9178f4bb50f0ccaa4\"",
+  "fetched_at": "2026-12-11T07:37:32.580Z",
   "tag_name": "v253.254",
-  "name": "v253.254",
+  "name": "Super Metroid Plus 253 / 254",
   "published_at": "2026-10-17T03:06:09.000Z",
   "assets": [
     {
       "name": "Super-Metroid-Plus-Windows-x64-253-254.zip",
-      "size": null,
-      "digest": null,
+      "size": 18245021,
+      "digest": "sha256:843e84a0daa445474613120dd3cfeb2f19851849124718c687de245daae44f35",
       "browser_download_url": "https://github.com/peanutsofdoom/supermetroidplus/releases/download/v253.254/Super-Metroid-Plus-Windows-x64-253-254.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1bfcc6a2b96a6c6b3c1a56b78bbef727012bf5e7ef0d987e69e29616c8d1a7d9\"",
+    "fetched_at": "2026-12-11T07:37:32.580Z",
+    "description": "Super Metroid in widescreen for Windows and Steam Deck (Proton). Built on bsnes-hd with expanded arenas, controller support, and room-specific rendering fixes. No ROMs or game assets included. Requires your own original Super Metroid ROM. Source and setup guides included.",
+    "homepage": "https://github.com/peanutsofdoom/supermetroidplus/releases/latest",
+    "license": "GPL-3.0",
+    "topics": [
+      "bsnes-hd",
+      "emulator",
+      "snes",
+      "steam-deck",
+      "super-metroid",
+      "widescreen"
+    ],
+    "pushed_at": "2026-10-17T16:01:01.000Z",
+    "archived": false
+  }
 }

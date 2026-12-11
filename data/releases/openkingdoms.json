@@ -1,25 +1,47 @@
 {
   "repository": "OpenKingdoms/OpenKingdoms",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5379003ce0a8133718185f753e91b96242e0c083b13d8ec01ebcbd260b93f74c\"",
+  "fetched_at": "2026-12-11T07:36:54.754Z",
   "tag_name": "v0.8.1",
-  "name": "v0.8.1",
+  "name": "OpenKingdoms v0.8.1",
   "published_at": "2026-12-09T18:57:36.000Z",
   "assets": [
     {
       "name": "openkingdoms-0.8.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9783795,
+      "digest": "sha256:bf06270d8f66829ca706d7c9e4892fa2076bc17c204a7979f0be6ebe8e5c05db",
       "browser_download_url": "https://github.com/OpenKingdoms/OpenKingdoms/releases/download/v0.8.1/openkingdoms-0.8.1-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "openkingdoms-0.8.1-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 3337125,
+      "digest": "sha256:d0af25ac75cd738440e46dd0ff1721a41b96adc98b7ccddd14dab3a261349f60",
       "browser_download_url": "https://github.com/OpenKingdoms/OpenKingdoms/releases/download/v0.8.1/openkingdoms-0.8.1-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2542176592db10f46dd5275317d088975175f27368610e4d18ffaa128cb02e2b\"",
+    "fetched_at": "2026-12-11T07:36:54.754Z",
+    "description": "Open-source engine reimplementation of Total Annihilation: Kingdoms (C11, native + WebAssembly). Bring your own game files.",
+    "homepage": "https://openkingdoms.net",
+    "license": "GPL-3.0",
+    "topics": [
+      "c11",
+      "cavedog",
+      "game-engine",
+      "open-source-game",
+      "real-time-strategy",
+      "reimplementation",
+      "rts",
+      "sdl2",
+      "total-annihilation",
+      "total-annihilation-kingdoms",
+      "webassembly"
+    ],
+    "pushed_at": "2026-12-09T18:25:17.000Z",
+    "archived": false
+  }
 }

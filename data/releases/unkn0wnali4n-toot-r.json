@@ -1,18 +1,35 @@
 {
   "repository": "Unkn0wnAli4n/TOoT-R",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c0584c8bcb919d361f8ceebbfa580f71c5ccc51d89482e9acd820e8dc0f339f3\"",
+  "fetched_at": "2026-12-11T07:42:52.352Z",
   "tag_name": "v0.3.7",
   "name": "v0.3.7",
   "published_at": "2026-11-20T16:51:58.000Z",
   "assets": [
     {
       "name": "TOoT-R-Installer.exe",
-      "size": null,
-      "digest": null,
+      "size": 848384,
+      "digest": "sha256:89c791af1f36b3bc69638b9155db714fe853a2274ff804017228123bee130b1e",
       "browser_download_url": "https://github.com/Unkn0wnAli4n/TOoT-R/releases/download/v0.3.7/TOoT-R-Installer.exe",
       "platform": "windows"
+    },
+    {
+      "name": "TOoT-R-Installer-x86_64.AppImage",
+      "size": 308906488,
+      "digest": "sha256:ed19e232e8005295b2c27173571152ab3cb790aafd1e08d2fa85b14959fdcdef",
+      "browser_download_url": "https://github.com/Unkn0wnAli4n/TOoT-R/releases/download/v0.3.7/TOoT-R-Installer-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a69702d0251a5e1f2c5e3416d10aca9ed0955aeec1033e5118c2addcb4aa7163\"",
+    "fetched_at": "2026-12-11T07:42:52.352Z",
+    "description": "Native PC port of Ocarina of Time (Switch 2) by static recompilation, built from your own copy of the game",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-21T00:57:27.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "kingzmanh/aliens-comic-book-adventure-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8c2c44a2d501d0ca476f124c971d9cb1aee43f535833375eb1790014fafe5591\"",
+  "fetched_at": "2026-12-11T07:32:59.393Z",
   "tag_name": "v0.2.0",
   "name": "v0.2.0",
   "published_at": "2026-11-19T23:23:00.000Z",
   "assets": [
     {
       "name": "Aliens-PC-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 14721925,
+      "digest": "sha256:1dcfa3f397afb8ea1a2deb22c47be9f24cba4bc7306dd9e19da9435457e9d301",
       "browser_download_url": "https://github.com/kingzmanh/aliens-comic-book-adventure-pc/releases/download/v0.2.0/Aliens-PC-Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"899b9022e6e4cb3353bbe24161c25952dc5b5dfbadf4e734934b13a2bd5e36a2\"",
+    "fetched_at": "2026-12-11T07:32:59.393Z",
+    "description": "Native Windows port of Aliens: A Comic Book Adventure (1995) via static recompilation - bring your own CDs and the 1.03 update",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-19T23:23:00.000Z",
+    "archived": false
+  }
 }

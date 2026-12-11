@@ -1,10 +1,54 @@
 {
   "repository": "drizztdourden08/relic-of-the-past",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bdbdaeabd429e59e9e552166cb7b691226dfbcac8ef78e44fc6635269c97c5a2\"",
+  "fetched_at": "2026-12-11T07:28:20.692Z",
   "tag_name": "v0.22.4",
-  "name": "v0.22.4",
+  "name": "Relic of the Past v0.22.4",
   "published_at": "2026-12-10T06:39:58.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "rotp-windows-setup.exe",
+      "size": 626176,
+      "digest": "sha256:e6b4671b97d9c21007539d6cb75fb4f998703f7c880697e7fdaf83bc393ab995",
+      "browser_download_url": "https://github.com/drizztdourden08/relic-of-the-past/releases/download/v0.22.4/rotp-windows-setup.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "rotp-linux.AppImage",
+      "size": 173468152,
+      "digest": "sha256:7a03ec35071d91130d4b690afafb065d5b5c151e0c40d4af902997812fa4b1ab",
+      "browser_download_url": "https://github.com/drizztdourden08/relic-of-the-past/releases/download/v0.22.4/rotp-linux.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "rotp-macos-arm64.dmg",
+      "size": 164710838,
+      "digest": "sha256:e3a04ad9d015703bf37df298dc73492ce7a6dfaff8c1126b1eb2fe7131b409e5",
+      "browser_download_url": "https://github.com/drizztdourden08/relic-of-the-past/releases/download/v0.22.4/rotp-macos-arm64.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "rotp-android.apk",
+      "size": 22550308,
+      "digest": "sha256:16060f520f18cda5820ccfceeaa9736431b6db38343b2e4a4521952e9c05b1c2",
+      "browser_download_url": "https://github.com/drizztdourden08/relic-of-the-past/releases/download/v0.22.4/rotp-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d54b1e1bb93e3e6ed7b8e5e1c2e32aabf25ac71d52253756142ffdbb0bf80f83\"",
+    "fetched_at": "2026-12-11T07:28:20.692Z",
+    "description": "A modern, cross-platform desktop launcher for the open-source A Link to the Past PC port — polished UI, controller support, save profiles, MSU-1 audio, and randomizer tooling.",
+    "homepage": "https://relic-of-the-past.com",
+    "license": "MIT",
+    "topics": [
+      "archipelia-direct",
+      "archipelia-world",
+      "emulation",
+      "pcport"
+    ],
+    "pushed_at": "2026-12-10T06:39:54.000Z",
+    "archived": false
+  }
 }

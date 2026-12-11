@@ -1,18 +1,38 @@
 {
   "repository": "JHGuitarFreak/UQM-MegaMod",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"322ccf66cdf4a97d5dc3c80451e4351c5d0c9ae48568ba8e91c512a7b820ad1f\"",
+  "fetched_at": "2026-12-11T07:31:54.922Z",
   "tag_name": "0.8.5",
-  "name": "0.8.5",
+  "name": "The Ur-Quan Masters HD MegaMod v0.8.5",
   "published_at": "2026-06-06T08:31:05.000Z",
   "assets": [
     {
       "name": "mm-0.8.5-installer.exe",
-      "size": null,
-      "digest": null,
+      "size": 26467582,
+      "digest": "sha256:18e243b019cd99a3a8f75bfba3788b58258add4e8f6cf68f4816f577840dd667",
       "browser_download_url": "https://github.com/JHGuitarFreak/UQM-MegaMod/releases/download/0.8.5/mm-0.8.5-installer.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"998588258c889e35a66717cc07b5426f8f5eb00163e68c3ce3828b7fad44c21b\"",
+    "fetched_at": "2026-12-11T07:31:54.922Z",
+    "description": "A fork of The Ur-Quan Masters + HD-mod that remasters the HD graphics with a veritable smorgasbord of extra features, options, QoL improvements, and much more...",
+    "homepage": "https://uqm-mods.sourceforge.net",
+    "license": "GPL-2.0",
+    "topics": [
+      "hd",
+      "hd-mod",
+      "hdmod",
+      "megamod",
+      "the-ur-quan-masters",
+      "uqm",
+      "uqm-megamod",
+      "uqmhd",
+      "ur-quan-masters"
+    ],
+    "pushed_at": "2026-12-03T14:19:30.000Z",
+    "archived": false
+  }
 }

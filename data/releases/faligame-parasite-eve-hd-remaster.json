@@ -1,10 +1,25 @@
 {
   "repository": "faligame/Parasite-Eve-HD-Remaster",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:29:11.916Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bb480f74e197c49da16b9d354b9cd8b0c7043d466fe015e267d5698998f92eb7\"",
+    "fetched_at": "2026-12-11T07:29:11.916Z",
+    "description": "Native PC port of PARASITE EVE via static recompilation — true 4K rendering, 60 fps, HD Remaster Not an emulator. Work in progress.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-16T13:55:06.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:29:11.916Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

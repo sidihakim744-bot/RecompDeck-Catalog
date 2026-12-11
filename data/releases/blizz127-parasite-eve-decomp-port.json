@@ -1,18 +1,35 @@
 {
   "repository": "Blizz127/parasite-eve-decomp-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7bccd595ae8b26eb368b124304914626d06fb5839d902bb9255503dec7823144\"",
+  "fetched_at": "2026-12-11T07:25:57.050Z",
   "tag_name": "native-only-6f41d18a3",
-  "name": "native-only-6f41d18a3",
+  "name": "Parasite Eve native-only-6f41d18a3 (Linux x86-64 + Windows x64)",
   "published_at": "2026-11-27T22:11:43.000Z",
   "assets": [
     {
       "name": "parasite-eve-native-only-6f41d18a3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1811620,
+      "digest": "sha256:c981e52acd9e9d77a6a49e2ac1abc9bbeb9bbab8923cb451ef42890567d380e3",
       "browser_download_url": "https://github.com/Blizz127/parasite-eve-decomp-port/releases/download/native-only-6f41d18a3/parasite-eve-native-only-6f41d18a3-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "parasite-eve-native-only-6f41d18a3-linux-x64.tar.gz",
+      "size": 2218226,
+      "digest": "sha256:80a145f2dc5746e153e39f8abbd450709a9e4103d0f0ab823caf21eb9caadf57",
+      "browser_download_url": "https://github.com/Blizz127/parasite-eve-decomp-port/releases/download/native-only-6f41d18a3/parasite-eve-native-only-6f41d18a3-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cf7bd6bcfdcf563e88c6d2e8fa89d9a0cdc75f0e32dfebb3d81ce2e8ae0bd7d2\"",
+    "fetched_at": "2026-12-11T07:25:57.050Z",
+    "description": "A port and decompile of Parasite Ever for Linux and Windows. 1:1 Accuracy and preservation minded mods and upgrades soon too.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-30T13:17:25.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,40 @@
 {
   "repository": "samioan/rac-j2me-remastered",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f5ecb8fdc3c60c748b360e7d95dc1bcb306310f4c1349061af1b48a3fc2beb94\"",
+  "fetched_at": "2026-12-11T07:39:20.900Z",
   "tag_name": "goingmobile-v1.0.0",
-  "name": "goingmobile-v1.0.0",
+  "name": "Ratchet & Clank Going Mobile Remastered 1.0.0",
   "published_at": "2026-11-10T13:02:38.000Z",
   "assets": [
     {
       "name": "GoingMobileRemastered-goingmobile-v1.0.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4326611,
+      "digest": "sha256:d31fce49cbaaf8ad9959280a92f740e13f9be765e22f2472549c99f6a67562ab",
       "browser_download_url": "https://github.com/samioan/rac-j2me-remastered/releases/download/goingmobile-v1.0.0/GoingMobileRemastered-goingmobile-v1.0.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"74e11b1d3b49fec1d0b10bab6fe247965d2f86d8669b5890e1d7bf499f5bf1b6\"",
+    "fetched_at": "2026-12-11T07:39:20.900Z",
+    "description": "Ratchet & Clank: Going Mobile and Clone Home, remastered for Windows. Native PC ports of the J2ME phone games with widescreen, high frame rates and gamepad support. Bring your own .jar.",
+    "homepage": "https://github.com/samioan/rac-j2me-remastered/releases",
+    "license": null,
+    "topics": [
+      "cpp",
+      "decompilation",
+      "game-port",
+      "j2me",
+      "java-me",
+      "pc-port",
+      "ratchet-and-clank",
+      "remaster",
+      "reverse-engineering",
+      "widescreen",
+      "windows"
+    ],
+    "pushed_at": "2026-11-12T04:23:11.000Z",
+    "archived": false
+  }
 }

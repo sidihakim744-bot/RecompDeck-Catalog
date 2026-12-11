@@ -1,18 +1,48 @@
 {
   "repository": "NfgOdin/Shadow-Hearts-Nocturne",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5a9ffbe6a384c17397fbf0280ab70728debe72b96fb719635ef6addc0cbad4b2\"",
+  "fetched_at": "2026-12-11T07:35:59.060Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Shadow Hearts: Nocturne v1.0.0",
   "published_at": "2026-12-01T17:14:09.000Z",
   "assets": [
     {
       "name": "Nocturne-main-v1.0.0-Win.zip",
-      "size": null,
-      "digest": null,
+      "size": 18344439,
+      "digest": "sha256:6250337ef72dee85b2d86da2bd6f2caf053e66ab25141e08784542c9cd787a88",
       "browser_download_url": "https://github.com/NfgOdin/Shadow-Hearts-Nocturne/releases/download/v1.0.0/Nocturne-main-v1.0.0-Win.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b4606e791d229614c66e3921890a341be953108f8b3b7395b70150f405769a8e\"",
+    "fetched_at": "2026-12-11T07:35:59.060Z",
+    "description": "The complete Émigré Collection reborn on Windows PC: Koudelka, Shadow Hearts, Covenant & From the New World. Native PS1/PS2 static recompilation with Co-op & Mod Engine. Runs from your legally owned disc.iso backups.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "coop",
+      "emigre-collection",
+      "from-the-new-world",
+      "jrpg",
+      "koudelka",
+      "lua-modding",
+      "pc-port",
+      "ps1",
+      "ps2",
+      "shadow-hearts",
+      "shadow-hearts-2",
+      "shadow-hearts-3",
+      "shadow-hearts-covenant",
+      "shadow-hearts-from-the-new-world",
+      "shadow-hearts-ii",
+      "shadow-hearts-iii",
+      "shadow-hearts-nocturne",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T02:56:31.000Z",
+    "archived": false
+  }
 }

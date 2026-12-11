@@ -1,39 +1,55 @@
 {
   "repository": "aidrum/bookworm-enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c970db77026ededfbce2375594b517d1f46366548c356bc4fd244cec28150cab\"",
+  "fetched_at": "2026-12-11T07:24:07.765Z",
   "tag_name": "1.1.0",
   "name": "1.1.0",
   "published_at": "2026-11-09T13:01:19.000Z",
   "assets": [
     {
       "name": "Bookworm-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 57126249,
+      "digest": "sha256:b241cf3994fd0394eb6fb72ad9375656256c628df6c469b172e8e20d7d25f488",
       "browser_download_url": "https://github.com/aidrum/bookworm-enhanced/releases/download/1.1.0/Bookworm-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Bookworm-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 87887111,
+      "digest": "sha256:ef8bfcb3cd44b2ade476f6b4e3b5c13b97ed91620e314b397b3e90fd615e10f8",
       "browser_download_url": "https://github.com/aidrum/bookworm-enhanced/releases/download/1.1.0/Bookworm-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "Bookworm-macOS-osx-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 87116774,
+      "digest": "sha256:f7e4fbf7f4d4d73d36063238ba5ef7cc97182206b7cd78397ff0c30f222e852f",
       "browser_download_url": "https://github.com/aidrum/bookworm-enhanced/releases/download/1.1.0/Bookworm-macOS-osx-arm64.zip",
       "platform": "macos"
     },
     {
       "name": "Bookworm-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 84125064,
+      "digest": "sha256:438c227d8a1358b02c49a4e2f48d998896c7ecdfd861acfedb12878ee20f8224",
       "browser_download_url": "https://github.com/aidrum/bookworm-enhanced/releases/download/1.1.0/Bookworm-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"130364a8863211baa4a89339288041cb03c7f612f9b6807b28f41b5d01cca1d5\"",
+    "fetched_at": "2026-12-11T07:24:07.765Z",
+    "description": "An enhanced Bookworm iOS decompilation ported to MonoGame for Android, iOS, Windows, Linux and MacOS.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "bookworm",
+      "bookworm-enhanced",
+      "cross-platform",
+      "monogame",
+      "popcap"
+    ],
+    "pushed_at": "2026-12-06T04:33:41.000Z",
+    "archived": false
+  }
 }

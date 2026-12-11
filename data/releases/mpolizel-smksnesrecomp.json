@@ -1,18 +1,28 @@
 {
   "repository": "mpolizel/SMKSNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c17802e0992804f2cf240f73ab9df5ad361c4b15a9e657b89b40f75b16b62093\"",
+  "fetched_at": "2026-12-11T07:35:02.378Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "Super Mario Kart Recomp 0.2.1",
   "published_at": "2026-12-04T16:00:37.000Z",
   "assets": [
     {
       "name": "supermariokart-0.2.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 50802702,
+      "digest": "sha256:25cbbe4550c8fed454f2fccaf99007fb147e8a932d945f749b605f8cde5115e3",
       "browser_download_url": "https://github.com/mpolizel/SMKSNESRecomp/releases/download/v0.2.1/supermariokart-0.2.1-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d08d705622c2c57f0d78568568837c88f39540d09486203e29d5eaa13b2b34bb\"",
+    "fetched_at": "2026-12-11T07:35:02.378Z",
+    "description": "Run SMK natively on Windows",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-04T16:00:31.000Z",
+    "archived": false
+  }
 }

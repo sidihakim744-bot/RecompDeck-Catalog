@@ -1,10 +1,49 @@
 {
   "repository": "kirby-letsgo/oracles-decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"702b02d7462c31b5298d6752405a3e4cc285edc857e9c5643d91baba64e6e1cd\"",
+  "fetched_at": "2026-12-11T07:33:00.755Z",
   "tag_name": "v1.0.15",
-  "name": "v1.0.15",
+  "name": "Oracles 1.0.15",
   "published_at": "2026-12-03T10:48:58.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "Oracles-v1.0.15-windows-x64.zip",
+      "size": 11014393,
+      "digest": "sha256:59d6172f091adb971279bf59320f7e4feaea35708d9e39bf97c3b53a6e945337",
+      "browser_download_url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.15/Oracles-v1.0.15-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "Oracles-v1.0.15-linux-x86_64.AppImage",
+      "size": 10320376,
+      "digest": "sha256:6dbd75cbdf12301214618b999f6387e7a473f29eb853cb3ca61f39c0963c0413",
+      "browser_download_url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.15/Oracles-v1.0.15-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Oracles-v1.0.15-macOS.dmg",
+      "size": 20232403,
+      "digest": "sha256:f61539e4f0d8b66294252b853450414357b26fe25850521dfe7baf358178f207",
+      "browser_download_url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.15/Oracles-v1.0.15-macOS.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "Oracles-v1.0.15-android.apk",
+      "size": 27856968,
+      "digest": "sha256:63f38548302431191fa74ade7e97f670391089633ee5a0fa949fb555cecf3a08",
+      "browser_download_url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.15/Oracles-v1.0.15-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"da8167ad193ff997a814e3c1c5010134f49e467a853ca106febfb2946d6375cd\"",
+    "fetched_at": "2026-12-11T07:33:00.755Z",
+    "description": "Native app for the GBC zelda oracle games",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-03T10:48:58.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "thobbsinteractive/magic-carpet-2-hd",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"75d5fadd35f197c346292dcc1512cc142e9afe3c995bed8dedff4760b8000a5e\"",
+  "fetched_at": "2026-12-11T07:42:12.638Z",
   "tag_name": "0.9.20.0-beta-stable-vr-support",
-  "name": "0.9.20.0-beta-stable-vr-support",
+  "name": "Magic Carpet 2 HD 0.9.20.0-beta-stable-vr-support",
   "published_at": "2026-12-02T00:03:22.000Z",
   "assets": [
     {
       "name": "Magic.Carpet.2.HD.x64.msi",
-      "size": null,
-      "digest": null,
+      "size": 349369036,
+      "digest": "sha256:eab0251c39bc571856def39512d6ad5a5c80c2270cdad4b358f047aba56edd11",
       "browser_download_url": "https://github.com/thobbsinteractive/magic-carpet-2-hd/releases/download/0.9.20.0-beta-stable-vr-support/Magic.Carpet.2.HD.x64.msi",
       "platform": "windows"
+    },
+    {
+      "name": "remc2-linux-arm64.tar.gz",
+      "size": 4707784,
+      "digest": "sha256:1280208859d95bfb6c7463b7a699f48ac0b363c1a53f555136c248b534ff3299",
+      "browser_download_url": "https://github.com/thobbsinteractive/magic-carpet-2-hd/releases/download/0.9.20.0-beta-stable-vr-support/remc2-linux-arm64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2835fe385e1413cf2c8568a72fbfdb2a20a8e8b9b6f66489eeffdac5df65f974\"",
+    "fetched_at": "2026-12-11T07:42:12.638Z",
+    "description": "Recode Binary code of game Magic Carpet2 to C/C++ language(remake MC2 for any platform)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T00:05:55.000Z",
+    "archived": false
+  }
 }

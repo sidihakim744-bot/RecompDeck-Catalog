@@ -1,18 +1,44 @@
 {
   "repository": "aoxzh/digimon-super-xros-wars-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"defb5c313b4f50e72cb26f047a8213f27a584af40650aa2691bf626d13542821\"",
+  "fetched_at": "2026-12-11T07:25:07.039Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "Digimon Super Xros Wars Recomp v0.1.2",
   "published_at": "2026-12-05T20:15:53.000Z",
   "assets": [
     {
       "name": "DigimonSuperXrosWarsRecomp-win64-0.1.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 157833994,
+      "digest": "sha256:f579d1a83b3e62c613ea3f383aeff9552525219e5e839397226bf267ce229bc0",
       "browser_download_url": "https://github.com/aoxzh/digimon-super-xros-wars-recomp/releases/download/v0.1.2/DigimonSuperXrosWarsRecomp-win64-0.1.2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ec265e1c0948d914b4f3b06f171dd3a9178d12db3334c4267f77efa5d4ed0363\"",
+    "fetched_at": "2026-12-11T07:25:07.039Z",
+    "description": "Native PC port of Digimon Story: Super Xros Wars Red (Nintendo DS) by static recompilation — not an emulator. Bring your own ROM; the game builds on your PC on first start. デジモンストーリー スーパークロスウォーズ レッド PC移植 / 数码宝贝物语 超级合体战争 红 PC 移植",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "decompilation",
+      "digimon",
+      "digimon-story",
+      "game-port",
+      "native-port",
+      "nds",
+      "nintendo-ds",
+      "pc-port",
+      "recompilation",
+      "retro-gaming",
+      "reverse-engineering",
+      "static-recompilation",
+      "super-xros-wars",
+      "windows",
+      "xros-wars"
+    ],
+    "pushed_at": "2026-12-05T20:11:17.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,27 @@
 {
   "repository": "bipinkrish/sf2recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.2.0",
-  "name": "v0.2.0",
-  "published_at": "2026-11-05T04:36:08.000Z",
-  "assets": [
-    {
-      "name": "sf2recomp-0.2.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/bipinkrish/sf2recomp/releases/download/v0.2.0/sf2recomp-0.2.0-windows-x86_64.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "sf2recomp-0.2.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/bipinkrish/sf2recomp/releases/download/v0.2.0/sf2recomp-0.2.0-linux-x86_64.tar.gz",
-      "platform": "linux"
-    }
-  ],
-  "source": "upstream-import"
+  "etag": "W/\"eacfe3f89941354549243c64ce72fa2da53a1f95190240ac1c402e1486657cdc\"",
+  "fetched_at": "2026-12-11T07:25:51.028Z",
+  "tag_name": "v0.3.0",
+  "name": "SF2Recomp 0.3.0 - In-game settings and native launchers",
+  "published_at": "2026-11-13T13:11:10.000Z",
+  "assets": [],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5da7b28206a1395e16de614b7034b0ed5f9a393648923ae55ab27cfd1b8d0692\"",
+    "fetched_at": "2026-12-11T07:25:51.028Z",
+    "description": "Static recompilation of Shadow Fight 2 (Switch) to native Linux, Windows, macOS and Andorid",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "decomp",
+      "decompilation",
+      "recomp",
+      "recompilation",
+      "shadowfight2",
+      "switch"
+    ],
+    "pushed_at": "2026-11-13T13:11:10.000Z",
+    "archived": false
+  }
 }

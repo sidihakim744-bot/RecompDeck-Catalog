@@ -1,18 +1,35 @@
 {
   "repository": "drakenabarion/tombraider_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"440ab13c500ebdfcf3deab8acf12c9b9f30a5fd5679ba88a00a2c7ccada50e45\"",
+  "fetched_at": "2026-12-11T07:28:16.171Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "Tomb Raider DE v0.3.0",
   "published_at": "2026-10-25T01:32:14.000Z",
   "assets": [
     {
       "name": "tombraider-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 78741059,
+      "digest": "sha256:2fb4f355888588bfde8bb19954602b0f1020ef42799005f07f87fb06e719fed2",
       "browser_download_url": "https://github.com/drakenabarion/tombraider_pc/releases/download/v0.3.0/tombraider-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Tomb-Raider-DE-x86_64.AppImage",
+      "size": 167475704,
+      "digest": "sha256:f7c31219d73ce8ca3b63591fbb71648fdda98e966f1e6c144671785bfa5686bc",
+      "browser_download_url": "https://github.com/drakenabarion/tombraider_pc/releases/download/v0.3.0/Tomb-Raider-DE-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9dfa0a70e6d2bd4bc2d841da1cbb80854f523dfe004fa1fc4f1d771c15b10236\"",
+    "fetched_at": "2026-12-11T07:28:16.171Z",
+    "description": "PC implementation of Tomb Raider: Definitive Edition (PS4)",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-25T11:59:03.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "psxrestore/Condemned2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0adf39a3c69d5b97e21e6332fde8cf290e47b36f6b0cbb0c38d8e17b64eddada\"",
+  "fetched_at": "2026-12-11T07:38:07.594Z",
   "tag_name": "0.6.1",
   "name": "0.6.1",
   "published_at": "2026-11-16T09:46:59.000Z",
   "assets": [
     {
       "name": "condemned2recompV0.6.1_windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 24703683,
+      "digest": "sha256:ce81c2d2cde6568a0a9515a2935e1551b045c60a58721a5790b734c856d1f151",
       "browser_download_url": "https://github.com/psxrestore/Condemned2Recomp/releases/download/0.6.1/condemned2recompV0.6.1_windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3ed2be7fd23ae0b2b9ce329abafc41baa5bded79ef6b91fecab48bc606a444e1\"",
+    "fetched_at": "2026-12-11T07:38:07.594Z",
+    "description": "A static recompilation of Condemned 2: Bloodshot done with RexGlue.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [
+      "pc-port",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "windows",
+      "xbox360"
+    ],
+    "pushed_at": "2026-11-16T09:46:59.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,25 @@
 {
   "repository": "LeandroSSB/moh-vanguard-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:33:19.329Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2cbb313d3462afd494f0cf0eadfd0a430103fc24b7309c550defad36b62bd74e\"",
+    "fetched_at": "2026-12-11T07:33:19.329Z",
+    "description": "Native PC port of Medal of Honor: Vanguard (PS2) via static recompilation with PS2Recomp - mouse+keyboard FPS controls, faithful 59.94 NTSC clock, and the full bring-up research diary",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-03T05:21:43.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:33:19.329Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

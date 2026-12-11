@@ -1,18 +1,28 @@
 {
   "repository": "Neguchads/ccod-xbox-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9c909841c475f62bac8ec102b636c0822158bee9009359af6ee3115531637364\"",
+  "fetched_at": "2026-12-11T07:35:52.074Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Castlevania: Curse of Darkness Recomp v0.1.0",
   "published_at": "2026-11-03T23:04:32.000Z",
   "assets": [
     {
       "name": "Castlevania-COD-Recomp-v0.1.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 68667023,
+      "digest": "sha256:c14e6b02ffbaabb02cdeef47700b848c8ca6a51b0429af128470980818d30887",
       "browser_download_url": "https://github.com/Neguchads/ccod-xbox-recomp/releases/download/v0.1.0/Castlevania-COD-Recomp-v0.1.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4f5396d93d23b4a1715cbc9466e7a2ce869a3e0651c861c17dc7f1198fb93a03\"",
+    "fetched_at": "2026-12-11T07:35:52.074Z",
+    "description": "Experimental Windows port of Castlevania: Curse of Darkness (Xbox) by static recompilation. Bring your own copy. | Port experimental para Windows de Castlevania: Curse of Darkness (Xbox) por recompilação estática. Use a sua cópia.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-09T14:56:07.000Z",
+    "archived": false
+  }
 }

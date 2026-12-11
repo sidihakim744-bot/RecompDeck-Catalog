@@ -1,32 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/armored-core-master-of-arena-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"aa7d0de538cf54f12706620e7a3fa30e30895693aad187df6badc13cda466831\"",
+  "fetched_at": "2026-12-11T07:24:25.817Z",
   "tag_name": "v0.1.3",
   "name": "v0.1.3",
   "published_at": "2026-11-15T16:47:11.000Z",
   "assets": [
     {
       "name": "armoredcoremasterofarena-0.1.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47746006,
+      "digest": "sha256:7271543fb61f996104a07d9f672adb3d870020941e9f933ea1f75faf289fd3d6",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/armored-core-master-of-arena-recomp/releases/download/v0.1.3/armoredcoremasterofarena-0.1.3-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "armoredcoremasterofarena-0.1.3-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 45632856,
+      "digest": "sha256:736cd9bb43a53ce3e3f79857a5f39e5501c695e259a79a87b34767feecdb5bc8",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/armored-core-master-of-arena-recomp/releases/download/v0.1.3/armoredcoremasterofarena-0.1.3-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "armoredcoremasterofarena-0.1.3-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43990891,
+      "digest": "sha256:0194b31c3876c877090cba0ade8333de4b688cf5f490cd009990b26e8650512b",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/armored-core-master-of-arena-recomp/releases/download/v0.1.3/armoredcoremasterofarena-0.1.3-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"443f5aa9dd2aa0b36c0b082b683f48554c0bf9d53f9ad2ac83832f7c227f10e1\"",
+    "fetched_at": "2026-12-11T07:24:25.817Z",
+    "description": "Static recompilation of Armored Core: Master of Arena (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:18:48.000Z",
+    "archived": false
+  }
 }

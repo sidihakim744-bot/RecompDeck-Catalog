@@ -1,18 +1,28 @@
 {
   "repository": "crazyriddler/FinestHourRemastered",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b45ef27f3a5a550edc4bc6c8745ac4bf3ef11e1c35b1d338d9191c4760dbcc24\"",
+  "fetched_at": "2026-12-11T07:27:09.362Z",
   "tag_name": "update",
-  "name": "update",
+  "name": "Latest update (2026-11-23)",
   "published_at": "2026-11-23T14:31:03.000Z",
   "assets": [
     {
       "name": "FinestHourRemasteredUpdate.exe",
-      "size": null,
-      "digest": null,
+      "size": 271019539,
+      "digest": "sha256:bb68060610cb79be20cc86ae7578b0d5e0e2af23c67c7a7f4b7ef68b1a6e356b",
       "browser_download_url": "https://github.com/crazyriddler/FinestHourRemastered/releases/download/update/FinestHourRemasteredUpdate.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b94235d09ac95f87ffefc084deaf5f03a05a36bffc2be4e0901dece9c1c89f0e\"",
+    "fetched_at": "2026-12-11T07:27:09.362Z",
+    "description": "A native PC port of Call of Duty: Finest Hour (original Xbox) with a remastered renderer",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-23T14:31:02.000Z",
+    "archived": false
+  }
 }

@@ -1,39 +1,49 @@
 {
   "repository": "projectsawgod/sawgod",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"730d4fc61d6d769ed4abd7224104e454923414adb5a25c95924e3285d0a0c746\"",
+  "fetched_at": "2026-12-11T07:38:04.358Z",
   "tag_name": "v1.1.4",
-  "name": "v1.1.4",
+  "name": "SawGod 1.1.4",
   "published_at": "2026-11-27T23:22:22.000Z",
   "assets": [
     {
       "name": "sawgod-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 40779428,
+      "digest": "sha256:19f72abb2a4e5d6273d595a2df15bc4179cf88f9389e65f14d4bd5ce4fc8f1e4",
       "browser_download_url": "https://github.com/projectsawgod/sawgod/releases/download/v1.1.4/sawgod-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "sawgod-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 40500057,
+      "digest": "sha256:7f7c03431755ac769f0c7598772c376bd53540474fd7a76f39eb3ecb4b6d70f9",
       "browser_download_url": "https://github.com/projectsawgod/sawgod/releases/download/v1.1.4/sawgod-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "sawgod-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 39457147,
+      "digest": "sha256:c920016ba6f31fc59a58db7ea3d5716a40ed28cdbe9c4a04252ac77a6623729d",
       "browser_download_url": "https://github.com/projectsawgod/sawgod/releases/download/v1.1.4/sawgod-macos-arm64.zip",
       "platform": "macos"
     },
     {
       "name": "sawgod-android-arm64-v8a-release.apk",
-      "size": null,
-      "digest": null,
+      "size": 39249250,
+      "digest": "sha256:11a4d9fe51902ababf2e81078b7e9126834b9a89d014cea63e1a10c500693ef7",
       "browser_download_url": "https://github.com/projectsawgod/sawgod/releases/download/v1.1.4/sawgod-android-arm64-v8a-release.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dced4f1a8d3577084531738a02d3d262d0bed3c29a599fd8df9db1917d32a2d8\"",
+    "fetched_at": "2026-12-11T07:38:04.358Z",
+    "description": "Native port of the WonderSwan Color Makai Toushi SaGa (The Final Fantasy Legend), built on a cleaned static recomp",
+    "homepage": "https://sawgod.ws",
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-12-01T01:52:14.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "AmarilloNL/ssx-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"cd69b351a279c15b6a9fbd9c13170507f01f0d1fdff1f86f8ca2ea367c132153\"",
+  "fetched_at": "2026-12-11T07:24:52.843Z",
   "tag_name": "v2.1.0",
-  "name": "v2.1.0",
+  "name": "SSX PC Port — 2.1.0",
   "published_at": "2026-12-04T12:57:14.000Z",
   "assets": [
     {
       "name": "ssx-recomp-v2.1.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 52260,
+      "digest": "sha256:c067d9513d052766bfb7794ef23f2fe3b579346f497d3e303f37f430f183645a",
       "browser_download_url": "https://github.com/AmarilloNL/ssx-recomp/releases/download/v2.1.0/ssx-recomp-v2.1.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3936e536dcd03818145c16935e4fe3678b1abcdf3a24781000c7fb912b1f28a9\"",
+    "fetched_at": "2026-12-11T07:24:52.843Z",
+    "description": "Native PC port of SSX (2012) via Xbox 360 static recompilation. Bring your own ISO.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "direct3d12",
+      "pc-port",
+      "recompilation",
+      "ssx",
+      "static-recompilation",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-04T12:45:26.000Z",
+    "archived": false
+  }
 }

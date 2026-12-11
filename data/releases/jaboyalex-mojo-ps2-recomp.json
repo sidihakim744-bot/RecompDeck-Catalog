@@ -1,18 +1,33 @@
 {
   "repository": "JaBoyAlex/mojo-ps2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"195c6aefab6fb43c781d10c71937757f1eea4b48c8185de81c3b71636bd456ff\"",
+  "fetched_at": "2026-12-11T07:31:28.961Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "MOJO! Recomp v1.1.0",
   "published_at": "2026-11-14T09:16:44.000Z",
   "assets": [
     {
       "name": "MOJO-Recomp-v1.1.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 381355,
+      "digest": "sha256:bc4ce3a561b9a40e818d02d9d6ecc9714bf95c7c7569b6c676e7e834ad8f1107",
       "browser_download_url": "https://github.com/JaBoyAlex/mojo-ps2-recomp/releases/download/v1.1.0/MOJO-Recomp-v1.1.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1ca7464eaf9673df4c39170dc205827444e0e5c225a9fe78771e3d73f775fabc\"",
+    "fetched_at": "2026-12-11T07:31:28.961Z",
+    "description": "Build MOJO! USA PS2 from your own verified disc: stable Windows, experimental native Linux/macOS, standalone setup and optional RecompLauncher Level 3 integration.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "ps2",
+      "recompilation",
+      "recomplauncher",
+      "windows"
+    ],
+    "pushed_at": "2026-12-01T10:08:23.000Z",
+    "archived": false
+  }
 }

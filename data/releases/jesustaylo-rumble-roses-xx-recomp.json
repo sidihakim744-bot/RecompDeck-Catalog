@@ -1,18 +1,28 @@
 {
   "repository": "JesusTaylo/rumble-roses-xx-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"45f886314047d0278f7275da0b19ea424a5a49ae980c144ca41cf1500fb27447\"",
+  "fetched_at": "2026-12-11T07:31:52.638Z",
   "tag_name": "v0.2",
-  "name": "v0.2",
+  "name": "Launcher v0.2",
   "published_at": "2026-10-26T21:09:28.000Z",
   "assets": [
     {
       "name": "rrxx-launcher.exe",
-      "size": null,
-      "digest": null,
+      "size": 2780160,
+      "digest": "sha256:96d01eaf17487b0417a3c84e96620c5b90d45dde495b631354c3103bae1f3002",
       "browser_download_url": "https://github.com/JesusTaylo/rumble-roses-xx-recomp/releases/download/v0.2/rrxx-launcher.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"febea2d0fb3089b64ba2e4fdeaf9c1d6c34937ea9178a3508441417be49e2437\"",
+    "fetched_at": "2026-12-11T07:31:52.638Z",
+    "description": "Recomp de Rumble Roses duh",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-26T21:09:28.000Z",
+    "archived": false
+  }
 }

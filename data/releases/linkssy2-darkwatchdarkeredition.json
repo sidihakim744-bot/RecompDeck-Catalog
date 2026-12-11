@@ -1,25 +1,35 @@
 {
   "repository": "linkssy2/DarkwatchDarkerEdition",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3b82b4561831c6442dcf3482622582bd9ac2e1b66cf50c725ea98d16535b08b1\"",
+  "fetched_at": "2026-12-11T07:33:31.075Z",
   "tag_name": "v0.8.4",
-  "name": "v0.8.4",
+  "name": "Darkwatch: Darker Edition 0.8.4 — Early Experimental Online Multiplayer",
   "published_at": "2026-12-10T01:51:18.000Z",
   "assets": [
     {
       "name": "Darkwatch-Darker-Edition-0.8.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 165379073,
+      "digest": "sha256:3ddfe51bf691c2015bcedc9c15a71e20a8459a4dd28845795f2e2df02324a3b8",
       "browser_download_url": "https://github.com/linkssy2/DarkwatchDarkerEdition/releases/download/v0.8.4/Darkwatch-Darker-Edition-0.8.4-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Darkwatch-Darker-Edition-0.8.4-Linux-Proton-Experimental.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 165383592,
+      "digest": "sha256:c99efea911f396314dd96e365bd3ea2f3293bf6aa31d871d4fcc50be21e8a05c",
       "browser_download_url": "https://github.com/linkssy2/DarkwatchDarkerEdition/releases/download/v0.8.4/Darkwatch-Darker-Edition-0.8.4-Linux-Proton-Experimental.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"23b37ad973d38bc8a55aca1fc8f68dd74af06bdb57c66463417f4c7d5b605e5c\"",
+    "fetched_at": "2026-12-11T07:33:31.075Z",
+    "description": "Darkwatch: Darker Edition — PC port powered by XboxXBERecomp. Bring your own Xbox ISO.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T01:49:37.000Z",
+    "archived": false
+  }
 }

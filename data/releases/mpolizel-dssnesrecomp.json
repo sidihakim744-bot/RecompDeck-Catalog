@@ -1,18 +1,28 @@
 {
   "repository": "mpolizel/DSSNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"32c6a5c5f4352d3ad3d4fdead911f3dbc8a2e7ab0326398a7414d6b881ad2d16\"",
+  "fetched_at": "2026-12-11T07:35:00.050Z",
   "tag_name": "v0.1.9",
-  "name": "v0.1.9",
+  "name": "Desert Strike Recomp 0.1.9",
   "published_at": "2026-12-04T15:59:32.000Z",
   "assets": [
     {
       "name": "desertstrike-0.1.9-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 52502250,
+      "digest": "sha256:f2b6c15de9dda090fe3043e626c9f820ace0ea931426a5975be845f6927060b2",
       "browser_download_url": "https://github.com/mpolizel/DSSNESRecomp/releases/download/v0.1.9/desertstrike-0.1.9-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d28b17872ee1a148ae2d3f003552604c356cedf5fb084cc44a40787eb76e8477\"",
+    "fetched_at": "2026-12-11T07:35:00.050Z",
+    "description": "Desert Strike SNES Recomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-04T15:59:25.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "blocker-3/HWDER",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ba5b72dff41e03864a2f95809f7fa0d2340e19a9e7748ebdaaa8fafe796aa5f9\"",
+  "fetched_at": "2026-12-11T07:25:57.878Z",
   "tag_name": "v0.3.6",
-  "name": "v0.3.6",
+  "name": "HWDER v0.3.6",
   "published_at": "2026-11-21T21:09:51.000Z",
   "assets": [
     {
       "name": "HWDER-setup-v0.3.6.zip",
-      "size": null,
-      "digest": null,
+      "size": 13962253,
+      "digest": "sha256:0ecc54a222d08e22d8ce08efa8f76d25642a4a282bf850e00090a60d19770eda",
       "browser_download_url": "https://github.com/blocker-3/HWDER/releases/download/v0.3.6/HWDER-setup-v0.3.6.zip",
       "platform": "windows"
+    },
+    {
+      "name": "HWDER-linux-x86_64-v0.3.6.tar.gz",
+      "size": 31502920,
+      "digest": "sha256:2406f10bb7b10aa85e7f8fc131dcf85e2f423523def8ae18cfd2c42529c7126f",
+      "browser_download_url": "https://github.com/blocker-3/HWDER/releases/download/v0.3.6/HWDER-linux-x86_64-v0.3.6.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"906bf19f083bb701ed4bd193e11d115c0333c24b0142f7a945f040b912505c6e\"",
+    "fetched_at": "2026-12-11T07:25:57.878Z",
+    "description": "Hyrule Warriors: Definitive Edition Recomp (HWDE) - static recompilation of the Switch game to a native Windows executable",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-21T20:27:33.000Z",
+    "archived": false
+  }
 }

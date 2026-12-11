@@ -1,18 +1,36 @@
 {
   "repository": "MaouAnimus/p3d-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ea4326587a2f55f16cacc43afe56b6f7e0db381c842f6bb198db95066383ce10\"",
+  "fetched_at": "2026-12-11T07:34:04.094Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Persona 3 Dancing in Moonlight PC Port",
   "published_at": "2026-10-18T06:29:16.000Z",
   "assets": [
     {
       "name": "Persona3Dancing-v1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7264681,
+      "digest": "sha256:96cc874f3d8fa263783682f3a7c921f772fca3a0ba36f3d52bbdd2089b420b8a",
       "browser_download_url": "https://github.com/MaouAnimus/p3d-pc/releases/download/v1.0.0/Persona3Dancing-v1.0.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4b314e97cb47c2cb7404227ede874388895f55bae0ec6db89747c706e5c5077e\"",
+    "fetched_at": "2026-12-11T07:34:04.094Z",
+    "description": "Experimental Windows x64 compatibility runtime for Persona 3: Dancing in Moonlight (CUSA12636), with PS4 code execution, host-side system service implementations and GNM-to-Vulkan graphics translation. Requires user-provided game files.",
+    "homepage": "https://ko-fi.com/unsainted_corpse",
+    "license": "GPL-2.0",
+    "topics": [
+      "compatibility-layer",
+      "game-preservation",
+      "persona-3",
+      "persona-3-dancing-in-moonlight",
+      "ps4",
+      "reverse-engineering-",
+      "windows"
+    ],
+    "pushed_at": "2026-11-15T04:22:39.000Z",
+    "archived": false
+  }
 }

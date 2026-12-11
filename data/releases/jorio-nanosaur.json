@@ -1,18 +1,42 @@
 {
   "repository": "jorio/Nanosaur",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"99c4b932b46b307b2116a14bd1878a0ee19cd2e6d3af0cc317a18dab1962df4e\"",
+  "fetched_at": "2026-12-11T07:32:12.124Z",
   "tag_name": "v1.4.4",
-  "name": "v1.4.4",
+  "name": "Nanosaur 1.4.4",
   "published_at": "2023-02-05T11:09:00.000Z",
   "assets": [
     {
       "name": "Nanosaur-1.4.4-windows-x64.zip",
-      "size": null,
+      "size": 15194703,
       "digest": null,
       "browser_download_url": "https://github.com/jorio/Nanosaur/releases/download/v1.4.4/Nanosaur-1.4.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Nanosaur-1.4.4-linux-aarch64.AppImage",
+      "size": 16630976,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/Nanosaur/releases/download/v1.4.4/Nanosaur-1.4.4-linux-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Nanosaur-1.4.4-mac.dmg",
+      "size": 16465036,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/Nanosaur/releases/download/v1.4.4/Nanosaur-1.4.4-mac.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e75998c1a80129d8275f077d8c9b156f2af14bc0e9194eff0eb84ba4fd3020b5\"",
+    "fetched_at": "2026-12-11T07:32:12.124Z",
+    "description": "Nanosaur source port 🦖",
+    "homepage": "https://pangeasoft.net/nano",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-04-27T19:56:03.000Z",
+    "archived": false
+  }
 }

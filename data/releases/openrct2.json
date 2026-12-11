@@ -1,10 +1,68 @@
 {
   "repository": "OpenRCT2/OpenRCT2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"658100ca7db56c4cda119ae2354853c6c807e6d56259a069e181d0a25bdb0ab5\"",
+  "fetched_at": "2026-12-11T07:37:01.958Z",
   "tag_name": "v0.5.8",
-  "name": "v0.5.8",
+  "name": "v0.5.8 - “What Penguins Eat”",
   "published_at": "2026-12-06T11:51:39.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "OpenRCT2-v0.5.8-windows-portable-win32.zip",
+      "size": 80761461,
+      "digest": "sha256:e9145d2d880ceea9dac3026ce2d7732a5dad1d4a510f6d10bfc14c61507ba5a5",
+      "browser_download_url": "https://github.com/OpenRCT2/OpenRCT2/releases/download/v0.5.8/OpenRCT2-v0.5.8-windows-portable-win32.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "OpenRCT2-v0.5.8-linux-x86_64.AppImage",
+      "size": 113478136,
+      "digest": "sha256:a9ce1c440fd80e13465148dab659fea23153542afade29780b7394c19381e2ef",
+      "browser_download_url": "https://github.com/OpenRCT2/OpenRCT2/releases/download/v0.5.8/OpenRCT2-v0.5.8-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenRCT2-v0.5.8-macos-universal.zip",
+      "size": 116188700,
+      "digest": "sha256:c453d708c6c6c5306a0e5ad48bb87846de36c37643037cd0a4c41e96273d6401",
+      "browser_download_url": "https://github.com/OpenRCT2/OpenRCT2/releases/download/v0.5.8/OpenRCT2-v0.5.8-macos-universal.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "OpenRCT2-v0.5.8-android.apk",
+      "size": 218186890,
+      "digest": "sha256:1221fb71b4cd0c81bff8292278b5ced17bb1a9db360261f2314dfef96c6c66ef",
+      "browser_download_url": "https://github.com/OpenRCT2/OpenRCT2/releases/download/v0.5.8/OpenRCT2-v0.5.8-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b90bc57caab4412fd258e6254d2e2217a0ff7277f83f21fad6138ee1db00f3e4\"",
+    "fetched_at": "2026-12-11T07:37:01.958Z",
+    "description": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
+    "homepage": "https://openrct2.io",
+    "license": "GPL-3.0",
+    "topics": [
+      "c-plus-plus",
+      "cmake",
+      "cpp",
+      "discord",
+      "game",
+      "hacktoberfest",
+      "linux",
+      "msbuild",
+      "multiplayer",
+      "opengl",
+      "openrct2",
+      "roller-coaster",
+      "roller-coaster-tycoon",
+      "sdl2",
+      "server",
+      "simulation",
+      "visual-studio",
+      "windows"
+    ],
+    "pushed_at": "2026-12-09T11:07:14.000Z",
+    "archived": false
+  }
 }

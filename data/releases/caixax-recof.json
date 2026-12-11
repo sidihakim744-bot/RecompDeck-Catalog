@@ -1,18 +1,35 @@
 {
   "repository": "caixax/ReCoF",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"87f040180d4e9f4cbbf10230059db5aa93ca185f7aa228c1a9885544734d22ee\"",
+  "fetched_at": "2026-12-11T07:26:25.602Z",
   "tag_name": "v0.2.3",
-  "name": "v0.2.3",
+  "name": "ReCoF v0.2.3",
   "published_at": "2026-11-24T14:22:55.000Z",
   "assets": [
     {
+      "name": "recof-0.2.3.zip",
+      "size": 5791482,
+      "digest": "sha256:263531f81c18eeaa23e713824fab99afe86ceffe537b311c04a9544c9a63dc6a",
+      "browser_download_url": "https://github.com/caixax/ReCoF/releases/download/v0.2.3/recof-0.2.3.zip",
+      "platform": "windows"
+    },
+    {
       "name": "ReCoF-v0.2.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 6718453,
+      "digest": "sha256:3fc6993445b79b53647b05602ec9f33364d093bcd1253e7d88ed6d5bb611a3f5",
       "browser_download_url": "https://github.com/caixax/ReCoF/releases/download/v0.2.3/ReCoF-v0.2.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9289909fb2f175ef159825172b86ab41ed2ed9e5adfda52bcd8b6128191c7e86\"",
+    "fetched_at": "2026-12-11T07:26:25.602Z",
+    "description": "Cry of Fear improved version.",
+    "homepage": "https://recof.dev/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T05:49:49.000Z",
+    "archived": false
+  }
 }

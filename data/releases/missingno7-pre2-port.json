@@ -1,25 +1,35 @@
 {
   "repository": "missingno7/pre2_port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"62d75d1e51688fc77b7291b633abd231bd41737904ebf4aa9e43eea775839115\"",
+  "fetched_at": "2026-12-11T07:34:47.671Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "v0.4.0 — bridge-free product: the workbench is now a detachable plug-in",
   "published_at": "2026-07-12T21:08:26.000Z",
   "assets": [
     {
       "name": "pre2native-v0.4.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 31119008,
+      "digest": "sha256:ce374b67548b1d32232a4fbb92941ed84f5f3bca25ab28a800fe296d8555f1a8",
       "browser_download_url": "https://github.com/missingno7/pre2_port/releases/download/v0.4.0/pre2native-v0.4.0-win64.zip",
       "platform": "windows"
     },
     {
       "name": "pre2-v0.4.0-arm64-v8a.apk",
-      "size": null,
-      "digest": null,
+      "size": 26156796,
+      "digest": "sha256:0af9f3f4e2ec780ce781bc5d2722a4a28f51a7a910bda9e6ac4e26794091b89c",
       "browser_download_url": "https://github.com/missingno7/pre2_port/releases/download/v0.4.0/pre2-v0.4.0-arm64-v8a.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2086c29b0f09a997e7517221a570cde28e4134bfca44d6460f1429ad5727a476\"",
+    "fetched_at": "2026-12-11T07:34:47.671Z",
+    "description": "Prehistorik 2 DOS_RE Source-Port Workbench",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T00:23:00.000Z",
+    "archived": false
+  }
 }

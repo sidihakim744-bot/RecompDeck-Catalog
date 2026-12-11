@@ -1,18 +1,35 @@
 {
   "repository": "TekRantGaming/south-park-tower-defense-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"29bd0aed12a195e23c125c80cfaf0c7bf1ef4dc241c154c45efd5875e33750c4\"",
+  "fetched_at": "2026-12-11T07:41:31.815Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "South Park: Let's Go Tower Defense Play! Recompiled v2.0.0",
   "published_at": "2026-12-03T15:04:03.000Z",
   "assets": [
     {
       "name": "SouthParkTD-v2.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 18244026,
+      "digest": "sha256:71b5d12d350c77a938a860d29705b88911cce724b7786df113e095486ea89dc6",
       "browser_download_url": "https://github.com/TekRantGaming/south-park-tower-defense-recompiled/releases/download/v2.0.0/SouthParkTD-v2.0.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SouthParkTD-v2.0.0-linux-x86_64.AppImage",
+      "size": 18569720,
+      "digest": "sha256:d868e78077c7024e7fa568ac6b81e3434483c706ea5de73ea0354f168e82321f",
+      "browser_download_url": "https://github.com/TekRantGaming/south-park-tower-defense-recompiled/releases/download/v2.0.0/SouthParkTD-v2.0.0-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"96287322ae0f9c26e5763abaad295afca13c2c5b106469cdcb7269aad60d4883\"",
+    "fetched_at": "2026-12-11T07:41:31.815Z",
+    "description": "South Park: Let's Go Tower Defense Play! (Xbox 360 XBLA) running natively on Windows and Linux: static recompilation with ReXGlue and the TRG launcher. Bring your own game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-03T21:12:08.000Z",
+    "archived": false
+  }
 }

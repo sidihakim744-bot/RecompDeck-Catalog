@@ -1,18 +1,35 @@
 {
   "repository": "abilliontokens/bustinout-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f3daf0209562a5a9c65828ecd6b87c4288672537667530fb958d6b940936314b\"",
+  "fetched_at": "2026-12-11T07:23:57.356Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "v0.1.0 - playable on Linux, first Windows binary",
   "published_at": "2026-10-19T23:59:36.000Z",
   "assets": [
     {
       "name": "SimsBustinOut-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6111790,
+      "digest": "sha256:557476dacbd53422fb9320b2f43959d43d65b1a489bac478528f3c2dc9dfa426",
       "browser_download_url": "https://github.com/abilliontokens/bustinout-recomp/releases/download/v0.1.0/SimsBustinOut-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SimsBustinOut-linux-x64.tar.zst",
+      "size": 10542678,
+      "digest": "sha256:76f898c2d9e4fa1100b2d868a508081d73dcc857c26f88320d021684d096c9aa",
+      "browser_download_url": "https://github.com/abilliontokens/bustinout-recomp/releases/download/v0.1.0/SimsBustinOut-linux-x64.tar.zst",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a192b0704d59858583d848169617ebfbe88b60a215ca943721d4254cd6b7539e\"",
+    "fetched_at": "2026-12-11T07:23:57.356Z",
+    "description": "An unofficial native PC port of the original Xbox release of The Sims: Bustin' Out (USA), produced by statically recompiling the game's x86 XBE with the XboxXBERecomp SDK. Windows uses Direct3D 12 and XAudio2; Linux is a native Vulkan and SDL3 build, no Wine. No game code or assets: bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-19T23:59:35.000Z",
+    "archived": false
+  }
 }

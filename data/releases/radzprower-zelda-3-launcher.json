@@ -1,18 +1,28 @@
 {
   "repository": "RadzPrower/Zelda-3-Launcher",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"cd09bb91d4b8a5c091b1b61fb1da22e8c221c52679d40e301eebac6f740842eb\"",
+  "fetched_at": "2026-12-11T07:38:24.155Z",
   "tag_name": "v1.3.7.0",
-  "name": "v1.3.7.0",
+  "name": "v1.3.7.0 Release - .NET Modernization",
   "published_at": "2026-10-20T14:45:10.000Z",
   "assets": [
     {
       "name": "Zelda_3_Launcher_v1.3.7.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 3792896,
+      "digest": "sha256:2a92fc4e636b8ac008a3a1b31d8bbe7866bcdbc85622152bf36f9ea28d1c2cfc",
       "browser_download_url": "https://github.com/RadzPrower/Zelda-3-Launcher/releases/download/v1.3.7.0/Zelda_3_Launcher_v1.3.7.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b027cb29389bda297b830754294d0e6b019bcb13b626f5964d4717fc359e26e0\"",
+    "fetched_at": "2026-12-11T07:38:24.155Z",
+    "description": "An all-purpose GUI tool to download, extract, compile, and launch Zelda 3 on PC.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-20T14:45:09.000Z",
+    "archived": false
+  }
 }

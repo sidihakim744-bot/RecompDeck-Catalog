@@ -1,18 +1,49 @@
 {
   "repository": "isledecomp/isle-portable",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9e382f7ce39a069fd56096f6dcaca254fbe70fc639b6552164f9053c5a0fcb5f\"",
+  "fetched_at": "2026-12-11T07:31:21.204Z",
   "tag_name": "continuous",
-  "name": "continuous",
+  "name": "Continuous build",
   "published_at": "2026-12-10T08:38:46.000Z",
   "assets": [
     {
       "name": "isle-0.1-Windows-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2235646,
+      "digest": "sha256:467ae869bb7c67750fa62c6f2ac2097e5a844148c1ef4cf7d19ce0081a6a78bd",
       "browser_download_url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "isle-0.1-DOS-x86.tar.gz",
+      "size": 2392137,
+      "digest": "sha256:ca4cfea72f8ad983d47b1a2acc8544e11f48476eb8d74b46863a027a81502ea6",
+      "browser_download_url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "isle-0.1-Darwin-arm64.dmg",
+      "size": 23612292,
+      "digest": "sha256:39158e50a2cb01ee0054bd8632ff9ff743723c402f592dfcc5b75f872a07589b",
+      "browser_download_url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "app-release.apk",
+      "size": 12608253,
+      "digest": "sha256:7d9efb24ee6977ddba3fd4b712a711194b19d937f83dca146fe509df9531c620",
+      "browser_download_url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8c6578141787a7f9e884864b13f90eb76f20b59d676927485c5fba11669a33ea\"",
+    "fetched_at": "2026-12-11T07:31:21.204Z",
+    "description": "A portable version of LEGO Island (1997)",
+    "homepage": null,
+    "license": "LGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T20:53:21.000Z",
+    "archived": false
+  }
 }

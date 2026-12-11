@@ -1,18 +1,42 @@
 {
   "repository": "victor-takai/dragon-valor-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:43:05.932Z",
   "tag_name": "v0.8.0",
-  "name": "v0.8.0",
+  "name": "Dragon Valor Recompiled v0.8.0",
   "published_at": "2026-11-30T16:55:20.000Z",
   "assets": [
     {
       "name": "DragonValorRecompiled-0.8.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 32249590,
+      "digest": "sha256:44be0a3ee8f1fe4573fa2bfba0c0663cb4314fad5a5b7569f0a6d2d08adc59b0",
       "browser_download_url": "https://github.com/victor-takai/dragon-valor-recomp/releases/download/v0.8.0/DragonValorRecompiled-0.8.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DragonValorRecompiled-0.8.0-linux-x64.zip",
+      "size": 53728557,
+      "digest": "sha256:53fee4a8817cb8ba31a1a3cfacc8d5040b82defc402dcd724c49eb009ecf0ef2",
+      "browser_download_url": "https://github.com/victor-takai/dragon-valor-recomp/releases/download/v0.8.0/DragonValorRecompiled-0.8.0-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "DragonValorRecompiled-0.8.0-macos-arm64.zip",
+      "size": 28926549,
+      "digest": "sha256:fd65195e307712ca599be2ab652caaa8a7c9311ca29e97a604285bca1d2bd8fb",
+      "browser_download_url": "https://github.com/victor-takai/dragon-valor-recomp/releases/download/v0.8.0/DragonValorRecompiled-0.8.0-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bef0fd53153045342b5c395cc5a27a5bd8e5c67b4c9a0ef2304992e33ce703ce\"",
+    "fetched_at": "2026-12-11T07:43:05.932Z",
+    "description": "Unofficial fan project: Dragon Valor (PS1, USA) statically recompiled to run natively on PC. Not affiliated with or endorsed by Bandai Namco or Sony. Contains no game assets; requires your own discs.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-30T17:03:05.000Z",
+    "archived": false
+  }
 }

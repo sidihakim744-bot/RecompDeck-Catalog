@@ -1,18 +1,28 @@
 {
   "repository": "SomeoneIsWorking/lf2-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"edde2cf3cb337a96fdbaaf78f78dc3519801c472d43b0903a22308dbeba43c06\"",
+  "fetched_at": "2026-12-11T07:40:19.607Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "LF2 Port v0.1.2",
   "published_at": "2026-08-30T05:12:40.000Z",
   "assets": [
     {
       "name": "LF2-Port-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 14641656,
+      "digest": "sha256:39f328e34df2220d151ff1e807f3315509ec6b2ceaace2f8fe40ef98302da731",
       "browser_download_url": "https://github.com/SomeoneIsWorking/lf2-port/releases/download/v0.1.2/LF2-Port-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3897a68fe3a3e14f82e9d6951fde56406a233da2e13fe51e4ec71ac06c90ceac\"",
+    "fetched_at": "2026-12-11T07:40:19.607Z",
+    "description": "Native Linux/macOS port of Little Fighter 2 v2.0a by static recompilation. Plays the game: menus, character select, VS matches, sound and music. Controller hotswap and borderless windowed. No game content redistributed.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T18:51:17.000Z",
+    "archived": false
+  }
 }

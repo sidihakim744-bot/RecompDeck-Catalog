@@ -1,18 +1,35 @@
 {
   "repository": "FrightWorks/FrightWorks-no100f",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"dc06ca01ac464598c10c69ae169164a8353543a26c934bb9ee1c5c071ec00d23\"",
+  "fetched_at": "2026-12-11T07:29:29.713Z",
   "tag_name": "v1.3.0",
   "name": "v1.3.0",
   "published_at": "2026-12-07T16:44:34.000Z",
   "assets": [
     {
       "name": "FrightWorks-1.3.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 62042672,
+      "digest": "sha256:0a9533fc94e9cc120948700aaa91a24656e7b6da20196e7247cf60dada24910e",
       "browser_download_url": "https://github.com/FrightWorks/FrightWorks-no100f/releases/download/v1.3.0/FrightWorks-1.3.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "FrightWorks-1.3.0-Linux-x64.tar.gz",
+      "size": 54059508,
+      "digest": "sha256:bbbc73a6e52b6936f11c73620c1e889cbcc98dc817e110c2a7f52c6718c5b604",
+      "browser_download_url": "https://github.com/FrightWorks/FrightWorks-no100f/releases/download/v1.3.0/FrightWorks-1.3.0-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fcdd19e5731a3102bc6905f76796e63cdf47bde3db0e3b0b5407d2433f6f55c2\"",
+    "fetched_at": "2026-12-11T07:29:29.713Z",
+    "description": "PC port of Scooby-Doo! Night of 100 Frights (GameCube)",
+    "homepage": "https://frightworks.dev/games/no100f/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T03:15:05.000Z",
+    "archived": false
+  }
 }

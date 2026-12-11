@@ -1,18 +1,42 @@
 {
   "repository": "cheviman/tmnt-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v1.1.2",
-  "name": "v1.1.2",
-  "published_at": "2026-11-24T17:25:24.000Z",
+  "etag": "W/\"31e4e284e30b61b40a6b454de72e488defd5cfa2c37a614d5357b6e8299a758f\"",
+  "fetched_at": "2026-12-11T07:26:41.896Z",
+  "tag_name": "v1.1.3",
+  "name": "TMNT v1.1.3",
+  "published_at": "2026-12-10T23:58:57.000Z",
   "assets": [
     {
       "name": "tmnt-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/cheviman/tmnt-port/releases/download/v1.1.2/tmnt-windows-x64.zip",
+      "size": 3989140,
+      "digest": "sha256:e89db2079837d6a83cfbeb40d21b8a0b4935206386b48faeaeb46ed0f1792a31",
+      "browser_download_url": "https://github.com/cheviman/tmnt-port/releases/download/v1.1.3/tmnt-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "tmnt-linux-x64.tar.gz",
+      "size": 5941812,
+      "digest": "sha256:03f77169d31597d9589cc7e19fb3a838632fd5e9c60c6891629ea29796da7980",
+      "browser_download_url": "https://github.com/cheviman/tmnt-port/releases/download/v1.1.3/tmnt-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "tmnt-macos-universal.zip",
+      "size": 5411820,
+      "digest": "sha256:aa3daf04f7f2cbb847882a806902937e570965bb549a5e906251eec74fa099dd",
+      "browser_download_url": "https://github.com/cheviman/tmnt-port/releases/download/v1.1.3/tmnt-macos-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e2f6a466e7d7bdc8024f1f93b6a4a7b0b31ca5d83bf29772ee3f9ea0c297c77c\"",
+    "fetched_at": "2026-12-11T07:26:41.896Z",
+    "description": "A native port of Konami's Teenage Mutant Ninja Turtles (1989 arcade), built on the verified decompilation tmntarcade-decomp: TMNT Arcade, the arcade game 1:1, and Splinter Way, made for home. Windows, Linux, macOS, Android, Nintendo Switch and Anbernic. Bring your own ROM set.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-12-10T23:50:41.000Z",
+    "archived": false
+  }
 }

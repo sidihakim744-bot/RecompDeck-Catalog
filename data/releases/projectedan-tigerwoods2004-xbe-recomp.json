@@ -1,18 +1,32 @@
 {
   "repository": "projectedan/TigerWoods2004-XBE-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"71807c747a8bf362fde5e77f03d59d896c439009457253454bc43140713ab431\"",
+  "fetched_at": "2026-12-11T07:38:03.431Z",
   "tag_name": "v0.7.2-beta",
-  "name": "v0.7.2-beta",
+  "name": "0.7.2 beta",
   "published_at": "2026-11-05T00:17:19.000Z",
   "assets": [
     {
       "name": "TW2004.zip",
-      "size": null,
-      "digest": null,
+      "size": 79841644,
+      "digest": "sha256:89b43f7a95e095fde5b0ba5ecbe9ee0e3496e2fce94d75eae9b7ed4dfe344c98",
       "browser_download_url": "https://github.com/projectedan/TigerWoods2004-XBE-Recomp/releases/download/v0.7.2-beta/TW2004.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"16dbea3a90ac62d8dee3d10226833bc935ae9a25045dcc5bcc112fcf9abd9efd\"",
+    "fetched_at": "2026-12-11T07:38:03.431Z",
+    "description": "Tiger Woods PGA Tour 2004 Xbox Native Port",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "decompilation",
+      "tiger-woods-04",
+      "xbox"
+    ],
+    "pushed_at": "2026-11-05T00:17:18.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Maxilure/MindOver-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c0ce3a8034d28f87d3440862ebf1bbc99d449eb1d634fbd581e64297c045ee9a\"",
+  "fetched_at": "2026-12-11T07:34:25.969Z",
   "tag_name": "v0.2.2-alpha.5",
-  "name": "v0.2.2-alpha.5",
+  "name": "Mind over Recomp 0.2.2-alpha.5",
   "published_at": "2026-11-12T08:05:43.000Z",
   "assets": [
     {
       "name": "MindOverRecomp-0.2.2-alpha.5-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 63764472,
+      "digest": "sha256:773ac0a974ad06726d1c2068da1fc6e916a8adaf2d236b09845545d4ded687b1",
       "browser_download_url": "https://github.com/Maxilure/MindOver-Recomp/releases/download/v0.2.2-alpha.5/MindOverRecomp-0.2.2-alpha.5-windows-x86_64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9280accaea45bcdbfdc49f5f4a583720a8a50b3d6442eb68c155af2b8cdc3c8a\"",
+    "fetched_at": "2026-12-11T07:34:25.969Z",
+    "description": "An unofficial port of Crash Mind Over Mutant (Xbox 360) into a Native PC Game",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T15:53:35.000Z",
+    "archived": false
+  }
 }

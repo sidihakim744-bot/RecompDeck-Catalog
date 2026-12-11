@@ -1,25 +1,49 @@
 {
   "repository": "Tokatta007/OpenTM2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d7a0852fd13a7366f13383810a7601f897bf73fe36239700e6f4b03beb8300ea\"",
+  "fetched_at": "2026-12-11T07:42:23.774Z",
   "tag_name": "v1.1.19",
-  "name": "v1.1.19",
+  "name": "OpenTM2 v1.1.19",
   "published_at": "2026-12-10T02:26:10.000Z",
   "assets": [
     {
       "name": "OpenTM2-v1.1.19-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 18911283,
+      "digest": "sha256:3a86fa147b9f10d1aaeedbe1e5a75cc1c934da2c8a842be64dd40596d689c25d",
       "browser_download_url": "https://github.com/Tokatta007/OpenTM2/releases/download/v1.1.19/OpenTM2-v1.1.19-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "OpenTM2-Linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 5532152,
+      "digest": "sha256:66e7ca35656b4a3fcaf9a04b61a6a798f076df5f77ff5ce6a11df326e137eb03",
       "browser_download_url": "https://github.com/Tokatta007/OpenTM2/releases/download/v1.1.19/OpenTM2-Linux-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "OpenTM2-v1.1.19-macOS.dmg",
+      "size": 12522269,
+      "digest": "sha256:04520ef1a18aa67cbe32c33fc781ad0fe547a0d4eb015a1c669d9bba0088d5d1",
+      "browser_download_url": "https://github.com/Tokatta007/OpenTM2/releases/download/v1.1.19/OpenTM2-v1.1.19-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9f88956a602212866f3d5c8cef94d3cd09c73a9dc82b8eda6749b15e7ef82143\"",
+    "fetched_at": "2026-12-11T07:42:23.774Z",
+    "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
+    "homepage": "https://opentm2.pages.dev",
+    "license": null,
+    "topics": [
+      "decompilation",
+      "pc-port",
+      "playstation",
+      "recompilation",
+      "twisted-metal",
+      "twisted-metal-2"
+    ],
+    "pushed_at": "2026-12-10T02:26:09.000Z",
+    "archived": false
+  }
 }

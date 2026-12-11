@@ -1,18 +1,35 @@
 {
   "repository": "n64hub/rayman-2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.1.22",
-  "name": "v0.1.22",
-  "published_at": "2026-11-23T08:25:55.000Z",
+  "etag": "W/\"680be6a8447f27cd1ff0c293b47f453aa21f6a9ffd4480717573584558a041d8\"",
+  "fetched_at": "2026-12-11T07:35:38.203Z",
+  "tag_name": "v0.1.23",
+  "name": "Rayman 2: Recompiled v0.1.23",
+  "published_at": "2026-12-11T02:44:02.000Z",
   "assets": [
     {
-      "name": "Rayman2Recompiled-v0.1.22-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/n64hub/rayman-2-recomp/releases/download/v0.1.22/Rayman2Recompiled-v0.1.22-windows-x64.zip",
+      "name": "Rayman2Recompiled-v0.1.23-windows-x64.zip",
+      "size": 22599254,
+      "digest": "sha256:9c41357f026c7de2f1e6a3798e43c52f6a379cef71f1aedb1f82ad748b07b9e9",
+      "browser_download_url": "https://github.com/n64hub/rayman-2-recomp/releases/download/v0.1.23/Rayman2Recompiled-v0.1.23-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Rayman2Recompiled-v0.1.23-linux-x64.tar.gz",
+      "size": 14014839,
+      "digest": "sha256:3f50fe6a853304dd7c1540eb259242141087bc9c28e90fc02e74ee6d0cc28074",
+      "browser_download_url": "https://github.com/n64hub/rayman-2-recomp/releases/download/v0.1.23/Rayman2Recompiled-v0.1.23-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fd3e5f41277d18fcbe815d77a80ebeac3728447a4621cac0ac84ff944cb3c2ff\"",
+    "fetched_at": "2026-12-11T07:35:38.203Z",
+    "description": "AI-written static recompilation of Rayman 2: The Great Escape (N64, USA) for PC and the web. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T02:57:57.000Z",
+    "archived": false
+  }
 }

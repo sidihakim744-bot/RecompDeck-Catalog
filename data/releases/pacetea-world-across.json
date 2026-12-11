@@ -1,25 +1,35 @@
 {
   "repository": "PaceTea/world-across",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b9cb357092a2bee628d4e8dfaf8cd14e6dba1f73387ac24099710b2abe7c4d55\"",
+  "fetched_at": "2026-12-11T07:37:19.930Z",
   "tag_name": "v0.1.5",
-  "name": "v0.1.5",
+  "name": "World Across 0.1.5",
   "published_at": "2026-11-23T22:24:45.000Z",
   "assets": [
     {
       "name": "World-Across-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 32644554,
+      "digest": "sha256:9de92a9d42d03fc537682a1db6d0102cd153d737d78b1ac92e980b826c83ff58",
       "browser_download_url": "https://github.com/PaceTea/world-across/releases/download/v0.1.5/World-Across-Windows.zip",
       "platform": "windows"
     },
     {
       "name": "World-Across-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 42904056,
+      "digest": "sha256:d5f59a85cc9eb646b3168fb9ea970dee4a5daa139f57da7ed9642f9834740585",
       "browser_download_url": "https://github.com/PaceTea/world-across/releases/download/v0.1.5/World-Across-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0e4b2a96f82c77edd2fd48f72669f4bdb55ab89d2c6cc7939afa23c9cd73553f\"",
+    "fetched_at": "2026-12-11T07:37:19.930Z",
+    "description": "Native PC port of A Link Between Worlds (3DS) by static recompilation, with a GPU renderer. No game data included: bring your own dump.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-23T22:39:53.000Z",
+    "archived": false
+  }
 }

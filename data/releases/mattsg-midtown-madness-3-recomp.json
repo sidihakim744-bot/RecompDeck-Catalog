@@ -1,18 +1,49 @@
 {
   "repository": "MattSG/midtown-madness-3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6d60b758f593f59a022ac3a5d933cb8b42e763a2ad43eb059851d38f672d2ece\"",
+  "fetched_at": "2026-12-11T07:34:18.697Z",
   "tag_name": "v2026.11.21.27.1",
-  "name": "v2026.11.21.27.1",
+  "name": "Builder 2026.11.21.27.1",
   "published_at": "2026-11-21T23:57:23.000Z",
   "assets": [
     {
       "name": "mm3-builder-windows.exe",
-      "size": null,
-      "digest": null,
+      "size": 11864312,
+      "digest": "sha256:38377507c162867ff2ccf2458fdf7fc1eeacd22d6e92d8a7027a3a381e4d72a4",
       "browser_download_url": "https://github.com/MattSG/midtown-madness-3-recomp/releases/download/v2026.11.21.27.1/mm3-builder-windows.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c6905e0a234db9ca4608df9a4f0a10148ba4eb09ce0e7c525d062995deef030c\"",
+    "fetched_at": "2026-12-11T07:34:18.697Z",
+    "description": "Native PC port of Midtown Madness 3 (Xbox) via static recompilation. Windows x64 playable, Linux x64 in testing. Bring your own disc. Experimental, AI-assisted.",
+    "homepage": "https://github.com/MattSG/midtown-madness-3-recomp/releases/latest",
+    "license": "GPL-3.0",
+    "topics": [
+      "decompilation",
+      "direct3d12",
+      "game-port",
+      "game-preservation",
+      "linux",
+      "midtown-madness",
+      "midtown-madness-3",
+      "mods",
+      "native-port",
+      "original-xbox",
+      "pc-port",
+      "racing-game",
+      "recompilation",
+      "reverse-engineering",
+      "sdl3",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "xbox",
+      "xboxrecomp"
+    ],
+    "pushed_at": "2026-11-22T22:49:01.000Z",
+    "archived": false
+  }
 }

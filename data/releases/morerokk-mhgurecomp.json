@@ -1,10 +1,42 @@
 {
   "repository": "morerokk/MHGURecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f0abd29436c89e71b9f1e61a482d5f6b0da05be57b7a6d4bec880d54a29d4994\"",
+  "fetched_at": "2026-12-11T07:34:53.104Z",
   "tag_name": "0.22.1",
-  "name": "0.22.1",
+  "name": "0.22.1 - Online Features, Bugfixes",
   "published_at": "2026-12-10T14:58:02.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "Windows-MHGURecomp.0.22.1.zip",
+      "size": 49925128,
+      "digest": "sha256:5c8f6013e293fd857df68999c9cb3cc9de4fc60451a39619f90fa28019bbc879",
+      "browser_download_url": "https://github.com/morerokk/MHGURecomp/releases/download/0.22.1/Windows-MHGURecomp.0.22.1.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "Linux-MHGURecomp.0.22.1.tar.gz",
+      "size": 50533309,
+      "digest": "sha256:2f77647f8d7006ef123591e42cfabd655093135d0c61866a8dbb153d3d7b999d",
+      "browser_download_url": "https://github.com/morerokk/MHGURecomp/releases/download/0.22.1/Linux-MHGURecomp.0.22.1.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Android-MHGURecomp.0.22.1.apk",
+      "size": 148137660,
+      "digest": "sha256:85eb7fd51c2d1ac1524b59c5e6915076d05ea0438c60a2323ec83528a3d6e252",
+      "browser_download_url": "https://github.com/morerokk/MHGURecomp/releases/download/0.22.1/Android-MHGURecomp.0.22.1.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6ca5803a37001f1c700bec1f55285737c48aa25681429d6163ece24e79c47917\"",
+    "fetched_at": "2026-12-11T07:34:53.104Z",
+    "description": "A native PC port of Monster Hunter Generations Ultimate. Requires the game's files to play or build.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T19:07:05.000Z",
+    "archived": false
+  }
 }

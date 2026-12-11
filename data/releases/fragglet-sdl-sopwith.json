@@ -1,18 +1,53 @@
 {
   "repository": "fragglet/sdl-sopwith",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"90e2e15dc1dfa363954801342a98a9aa9db9557f81f066ca9df5d133dfe6e479\"",
+  "fetched_at": "2026-12-11T07:29:24.304Z",
   "tag_name": "sdl-sopwith-2.9.0",
-  "name": "sdl-sopwith-2.9.0",
+  "name": "SDL Sopwith v2.9.0",
   "published_at": "2025-12-06T23:10:53.000Z",
   "assets": [
     {
       "name": "sdl-sopwith-2.9.0-win32.zip",
-      "size": null,
-      "digest": null,
+      "size": 1136982,
+      "digest": "sha256:f3fe19e6db133af873fa26a2e6cbf145e81e4f67c8d09da1aec9c48d4c1ddd6f",
       "browser_download_url": "https://github.com/fragglet/sdl-sopwith/releases/download/sdl-sopwith-2.9.0/sdl-sopwith-2.9.0-win32.zip",
       "platform": "windows"
+    },
+    {
+      "name": "sdl-sopwith-2.9.0.tar.gz",
+      "size": 1092379,
+      "digest": "sha256:93550d0cfddbdf19ef05c54e0b455999ba63da87f66d0cc371c89612ac04a0bb",
+      "browser_download_url": "https://github.com/fragglet/sdl-sopwith/releases/download/sdl-sopwith-2.9.0/sdl-sopwith-2.9.0.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "sdl-sopwith-2.9.0-macos-arm64.zip",
+      "size": 1419232,
+      "digest": "sha256:302581085ee325a3b1d412850a15cb13580cfa845dc10b4e37389bc613f95930",
+      "browser_download_url": "https://github.com/fragglet/sdl-sopwith/releases/download/sdl-sopwith-2.9.0/sdl-sopwith-2.9.0-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2fadccd7d9995289c735bf5a4bc24f38efbe24bb5566dc74940834ebc138aa66\"",
+    "fetched_at": "2026-12-11T07:29:24.304Z",
+    "description": "Classic bi-plane shoot-'em up",
+    "homepage": "https://fragglet.github.io/sdl-sopwith",
+    "license": "GPL-2.0",
+    "topics": [
+      "biplane",
+      "camel",
+      "flight",
+      "game",
+      "gplv2",
+      "libsdl",
+      "plane",
+      "sdl",
+      "shoot-em-up",
+      "sopwith"
+    ],
+    "pushed_at": "2026-11-13T04:56:45.000Z",
+    "archived": false
+  }
 }

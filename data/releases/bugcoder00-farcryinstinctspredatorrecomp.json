@@ -1,18 +1,28 @@
 {
   "repository": "bugcoder00/FarCryInstinctsPredatorRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c1f14019db7432c9ead17be66013ec3af791129e8529dfc74bb73c43afd0a99a\"",
+  "fetched_at": "2026-12-11T07:26:12.930Z",
   "tag_name": "v1.0.2",
-  "name": "v1.0.2",
+  "name": "1.0.2",
   "published_at": "2026-12-03T14:05:49.000Z",
   "assets": [
     {
       "name": "FarCryPredatorRecompLauncher_1.0.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 49942809,
+      "digest": "sha256:3ecf27972292528106bff27e3db5207491f7baf4e60c7234db318405da6665e5",
       "browser_download_url": "https://github.com/bugcoder00/FarCryInstinctsPredatorRecomp/releases/download/v1.0.2/FarCryPredatorRecompLauncher_1.0.2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3ff541d62295a27ac775907044f9ffa3cdc4d6e8f2981a171e3146e72d1e5001\"",
+    "fetched_at": "2026-12-11T07:26:12.930Z",
+    "description": "PC port of Far Cry Instincts Predator (Xbox 360) by static recompilation. Fan project. No game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-03T14:05:49.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "allisonpelton/byo-pop-rocketmania",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c8e91b269f51d3b7a2b18084b45f68d5ee17d18c945483065f9360fa23cecd48\"",
+  "fetched_at": "2026-12-11T07:24:47.520Z",
   "tag_name": "2026-11-15",
-  "name": "2026-11-15",
+  "name": "Rocket Mania Deluxe for Windows, 2026-11-15",
   "published_at": "2026-11-15T16:31:00.000Z",
   "assets": [
     {
       "name": "byo-pop-rocketmania-2026-11-15.zip",
-      "size": null,
-      "digest": null,
+      "size": 1003329,
+      "digest": "sha256:44efe32cbe1c00bb991865b5470114deaab45d8e202288ee4b6fe5a7dd1c62fa",
       "browser_download_url": "https://github.com/allisonpelton/byo-pop-rocketmania/releases/download/2026-11-15/byo-pop-rocketmania-2026-11-15.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3e263d114bd49be87d12324d97f5a6eb636915de7334a86d8c53f74ad8667d03\"",
+    "fetched_at": "2026-12-11T07:24:47.520Z",
+    "description": "Rocket Mania Deluxe decompilation and port. Generated from byo-pop; read-only.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T21:49:42.000Z",
+    "archived": false
+  }
 }

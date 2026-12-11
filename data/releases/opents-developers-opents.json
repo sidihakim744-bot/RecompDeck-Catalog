@@ -1,18 +1,34 @@
 {
   "repository": "OpenTS-Developers/OpenTS",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"56125abdd7d1a615abd961a15326359711dd8d2f50b19db19061490239b42453\"",
+  "fetched_at": "2026-12-11T07:37:07.050Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-08-27T12:32:41.000Z",
   "assets": [
     {
       "name": "OpenTS-v0.1.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 15209271,
+      "digest": "sha256:27869609c63db5b243da375b5ce26b9432e78d4fbb7bf84bf7a53a8a7f2436f4",
       "browser_download_url": "https://github.com/OpenTS-Developers/OpenTS/releases/download/v0.1.0/OpenTS-v0.1.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"230dd91390ca61e8acebe3b9c82868de6e2cb258eb924fcb86c4adf3d1b147fb\"",
+    "fetched_at": "2026-12-11T07:37:07.050Z",
+    "description": "A modern and faithful open source rebuild of the Tiberian Sun engine.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cnc",
+      "command-and-conquer",
+      "modding",
+      "tiberian-sun",
+      "westwood-studios"
+    ],
+    "pushed_at": "2026-12-09T19:29:14.000Z",
+    "archived": false
+  }
 }

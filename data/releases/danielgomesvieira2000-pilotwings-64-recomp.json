@@ -1,18 +1,35 @@
 {
   "repository": "danielgomesvieira2000/pilotwings-64-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"281ad0ecf33eda1cc5a81d75a5d538e0c9bacbc449a250cad4ac58846b4406a8\"",
+  "fetched_at": "2026-12-11T07:27:30.267Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "0.1.1",
   "published_at": "2026-09-17T17:14:55.000Z",
   "assets": [
     {
       "name": "Pilotwings64Recomp-0.1.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 17036917,
+      "digest": "sha256:94453fb09ca4ef2a98f5f5addfa03385c3de96d89d2cecb21591f44c741b31e8",
       "browser_download_url": "https://github.com/danielgomesvieira2000/pilotwings-64-recomp/releases/download/v0.1.1/Pilotwings64Recomp-0.1.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Pilotwings64Recomp-0.1.1-linux-x86_64.tar.gz",
+      "size": 6057519,
+      "digest": "sha256:b4849feb348f68918daaaefd226cb1824f4512eaf5140095e28e765807749492",
+      "browser_download_url": "https://github.com/danielgomesvieira2000/pilotwings-64-recomp/releases/download/v0.1.1/Pilotwings64Recomp-0.1.1-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5185bb09256200d5c3caeb9b07078005a01f04911f490c1bde8ced525321849c\"",
+    "fetched_at": "2026-12-11T07:27:30.267Z",
+    "description": "An AI-coded PC port of the Nintendo 64 game 'Pilotwings 64', statically recompiled with N64Recomp. Widescreen and high frame rate.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-17T17:12:05.000Z",
+    "archived": false
+  }
 }

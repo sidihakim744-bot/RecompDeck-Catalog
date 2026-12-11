@@ -1,18 +1,28 @@
 {
   "repository": "itsbybanshee/wwe12-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"103edc15110e9f2ea2fe8f8afcbbc3f82df12110648d1536b60554c80d66aa23\"",
+  "fetched_at": "2026-12-11T07:31:22.637Z",
   "tag_name": "v0.4.0-beta",
-  "name": "v0.4.0-beta",
+  "name": "WWE '12 PC v0.4.0 (Beta) [By Banshee]",
   "published_at": "2026-10-12T03:25:47.000Z",
   "assets": [
     {
       "name": "WWE.12.v0.4.0.Beta.By.Banshee.zip",
-      "size": null,
-      "digest": null,
+      "size": 33781654,
+      "digest": "sha256:262363f21ad8bbcdfd68a46c6d06e01ba1e697b093e3bbb3a61405110b0ea36c",
       "browser_download_url": "https://github.com/itsbybanshee/wwe12-pc/releases/download/v0.4.0-beta/WWE.12.v0.4.0.Beta.By.Banshee.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dc8460bd05ad0ec115400222eb8b62f1e5a6f5c09f481594ba0af3c3c8a941ea\"",
+    "fetched_at": "2026-12-11T07:31:22.637Z",
+    "description": "WWE '12 PC - DLC Support Added",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-12T03:56:27.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "enrique363/voldorium",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d2193af8c0b1f9dae4ce07d591e7d7069d45a83ad0928aec090b2bd7ac9d7d2e\"",
+  "fetched_at": "2026-12-11T07:28:57.941Z",
   "tag_name": "v1.2.4",
-  "name": "v1.2.4",
+  "name": "Voldorium 1.2.4",
   "published_at": "2026-11-30T20:42:03.000Z",
   "assets": [
     {
       "name": "Voldorium-1.2.4-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 1925987,
+      "digest": "sha256:8287c009bbccf6bb81dfd31a6f763819e87acaf2d47fa2e10676c12f9e718d6d",
       "browser_download_url": "https://github.com/enrique363/voldorium/releases/download/v1.2.4/Voldorium-1.2.4-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Voldorium-1.2.4-linux.tar.gz",
+      "size": 581521,
+      "digest": "sha256:d988afb4fbe912536d9578c13daff396baaf0859ad5c946a9f4f5b6335989cbe",
+      "browser_download_url": "https://github.com/enrique363/voldorium/releases/download/v1.2.4/Voldorium-1.2.4-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"199f9cc3e7206734b68745b45721ed34322914689b19e60815bda04b1fba0981\"",
+    "fetched_at": "2026-12-11T07:28:57.941Z",
+    "description": "Native Windows and Linux port of SoulCalibur (Dreamcast) by static recompilation: 16:9, online versus with rollback netcode (Windows and Linux play together). Requires your own legal disc dump; no game files included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-30T20:40:46.000Z",
+    "archived": false
+  }
 }

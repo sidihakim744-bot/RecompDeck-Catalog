@@ -1,18 +1,34 @@
 {
   "repository": "DuckyNerdball/BioShock2360ProductRelease",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c97792db1b8c17a94d9935dd8d04454b4af3c95f23c1058bc137b1defdbd2e4f\"",
+  "fetched_at": "2026-12-11T07:28:24.616Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "BioShock 2 Recomp v0.2.2",
   "published_at": "2026-11-25T04:17:26.000Z",
   "assets": [
     {
       "name": "bioshock2-recomp-v0.2.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 266899,
+      "digest": "sha256:1ce8df1c3833787bce92987c1d4a32cb87a106d51ce660f9aa310091e6cd8ce8",
       "browser_download_url": "https://github.com/DuckyNerdball/BioShock2360ProductRelease/releases/download/v0.2.2/bioshock2-recomp-v0.2.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d395e9cae16fde4f264b4a1ac6a11c7d7b59fb577162b5edc66cdb73f1caa561\"",
+    "fetched_at": "2026-12-11T07:28:24.616Z",
+    "description": "BioShock 2 (Xbox 360) recompiled to native Windows: 60 fps, offline multiplayer with AI bots, campaign cheat menu. Build it from your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "bioshock",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "xbox360"
+    ],
+    "pushed_at": "2026-11-25T04:17:26.000Z",
+    "archived": false
+  }
 }

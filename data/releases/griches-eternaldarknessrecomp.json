@@ -1,18 +1,54 @@
 {
   "repository": "griches/EternalDarknessRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a3e71d8f9226e53e0b7e9763fbb0635f4aeb26db08ad193d12256986c447bd85\"",
+  "fetched_at": "2026-12-11T07:30:12.249Z",
   "tag_name": "v0.9.6",
-  "name": "v0.9.6",
+  "name": "Eternal Darkness Recomp 0.9.6",
   "published_at": "2026-10-24T20:35:29.000Z",
   "assets": [
     {
       "name": "EternalDarkness-windows-x64-202610200024-1cb3fe6.zip",
-      "size": null,
-      "digest": null,
+      "size": 46900147,
+      "digest": "sha256:010020309969752c50da8affb323d0e5e55fd1ba85bc738074423de092d7e331",
       "browser_download_url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.9.6/EternalDarkness-windows-x64-202610200024-1cb3fe6.zip",
       "platform": "windows"
+    },
+    {
+      "name": "EternalDarkness-linux-x86_64-202610242126-e9ff8d6.tar.gz",
+      "size": 110838232,
+      "digest": "sha256:553b9ab78a65d56f00b702438fc7f1c925d5e9c0dbe9baf86dbc91c4ee482b48",
+      "browser_download_url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.9.6/EternalDarkness-linux-x86_64-202610242126-e9ff8d6.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "EternalDarkness-mac-202610200024-1cb3fe6.zip",
+      "size": 80444470,
+      "digest": "sha256:09b96848c33f7475b8055562d5f77454bdff7ad87ee5b130aaf8fdf7f8ae632c",
+      "browser_download_url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.9.6/EternalDarkness-mac-202610200024-1cb3fe6.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1debcf7d00018ea81112de9ac5b6584c51633e6b34a58969c0d3d77975f3f160\"",
+    "fetched_at": "2026-12-11T07:30:12.249Z",
+    "description": "Eternal Darkness: Sanity's Requiem static recompilation (DolRecomp + GXRuntime) for Mac, Windows and Linux / Steam Deck. Bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "dawn",
+      "eternal-darkness",
+      "gamecube",
+      "linux",
+      "macos",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "steam-deck",
+      "webgpu",
+      "windows"
+    ],
+    "pushed_at": "2026-11-06T21:34:15.000Z",
+    "archived": false
+  }
 }

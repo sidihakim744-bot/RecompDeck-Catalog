@@ -1,32 +1,42 @@
 {
   "repository": "dpjudas/SurrealEngine",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b2c1f95c47bde76e40e43d5d44f3f2f9ff96e9ddb92a3327a96ea62e4069c639\"",
+  "fetched_at": "2026-12-11T07:28:14.130Z",
   "tag_name": "nightly",
-  "name": "nightly",
+  "name": "Latest successful build",
   "published_at": "2025-08-14T21:37:03.000Z",
   "assets": [
     {
       "name": "SurrealEngine-windows-prerelease.zip",
-      "size": null,
-      "digest": null,
+      "size": 24261795,
+      "digest": "sha256:82a02887b99a5eccfe4b91747b61752c9e15e77f55d02d2545fbb916bef44d2a",
       "browser_download_url": "https://github.com/dpjudas/SurrealEngine/releases/download/nightly/SurrealEngine-windows-prerelease.zip",
       "platform": "windows"
     },
     {
       "name": "SurrealEngine-linux-prerelease.zip",
-      "size": null,
-      "digest": null,
+      "size": 16060474,
+      "digest": "sha256:e58d92e03ca8c421dedb2879c329be4590b54d7b91da676b17ee96dd57c9f986",
       "browser_download_url": "https://github.com/dpjudas/SurrealEngine/releases/download/nightly/SurrealEngine-linux-prerelease.zip",
       "platform": "linux"
     },
     {
       "name": "SurrealEngine-macos-prerelease.zip",
-      "size": null,
-      "digest": null,
+      "size": 9497375,
+      "digest": "sha256:f3ed0e2eeb8602303ba3434543a1699a532888985bbfe40bb3531034b8edb262",
       "browser_download_url": "https://github.com/dpjudas/SurrealEngine/releases/download/nightly/SurrealEngine-macos-prerelease.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"650e9cd9c8d506ed44ade356e5a5f653a2f30de612d86da108c8cfc1a924426c\"",
+    "fetched_at": "2026-12-11T07:28:14.130Z",
+    "description": "Unreal Engine 1 Reimplementation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T04:57:33.000Z",
+    "archived": false
+  }
 }

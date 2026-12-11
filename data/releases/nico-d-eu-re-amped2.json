@@ -1,18 +1,46 @@
 {
   "repository": "Nico-D-eu/RE-Amped2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c378c035b85365c754559db66dc444387fdac666b099ba96296b416e3688285b\"",
+  "fetched_at": "2026-12-11T07:36:00.463Z",
   "tag_name": "v0.6.4",
-  "name": "v0.6.4",
+  "name": "RE-Amped2 v0.6.4 (Early Access)",
   "published_at": "2026-12-05T18:23:44.000Z",
   "assets": [
     {
       "name": "RE-Amped2-v0.6.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 18299460,
+      "digest": "sha256:c2611c97e35047160fca527ade1ad32f4ec81eec47677f726755bedd6ac4b0ce",
       "browser_download_url": "https://github.com/Nico-D-eu/RE-Amped2/releases/download/v0.6.4/RE-Amped2-v0.6.4-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "RE-Amped2-v0.6.4-Linux-x64.tar.gz",
+      "size": 17576386,
+      "digest": "sha256:13385c8dee8421abfd213dd6577250c9a2763902a4a09fff383992ff0e277b24",
+      "browser_download_url": "https://github.com/Nico-D-eu/RE-Amped2/releases/download/v0.6.4/RE-Amped2-v0.6.4-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d44972576b6a2be53581dd9a9f457a7ae5bb7a94e4711f8f4290a7489b3d9e5f\"",
+    "fetched_at": "2026-12-11T07:36:00.463Z",
+    "description": "Amped 2 (Xbox, 2003) as a native Windows, Linux and Android/arm64 game: a static recompilation built from your own disc. Unofficial fan project.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "amped-2",
+      "android",
+      "directx11",
+      "game-preservation",
+      "linux",
+      "original-xbox",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-05T18:18:39.000Z",
+    "archived": false
+  }
 }

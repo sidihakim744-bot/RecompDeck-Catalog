@@ -1,10 +1,49 @@
 {
   "repository": "bryanthaboi/gen1recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6fbc7cffa849d381684fa3671d3dccad0f40787f23d1107422d716ad995e48e5\"",
+  "fetched_at": "2026-12-11T07:26:10.050Z",
   "tag_name": "v0.4.10",
-  "name": "v0.4.10",
+  "name": "0.4.10",
   "published_at": "2026-12-07T18:09:14.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "gen1recomp-0.4.10-windows.zip",
+      "size": 39787727,
+      "digest": "sha256:e4bee94a0a268178c3b90bd399c7d21d58ec4466aa3363e08c93fab769012057",
+      "browser_download_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-windows.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "gen1recomp-0.4.10-linux-x86_64.AppImage",
+      "size": 39564480,
+      "digest": "sha256:07a08ccbc4153f298e8bfc944c6b3473c52fe365c445dc51bccd7436e207ceac",
+      "browser_download_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "gen1recomp-0.4.10-macos.zip",
+      "size": 49836827,
+      "digest": "sha256:619386ad7e768cccee2d80211e552dcc1307a5571d0499c494fa4fd93e23779d",
+      "browser_download_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-macos.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "gen1recomp-0.4.10-android.apk",
+      "size": 46590211,
+      "digest": "sha256:e391df66804c0a6786dba3f801f23e6aab946dcf650f024cc69f67cbe1595991",
+      "browser_download_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b37034eb567567fe5fe37b9663f48e2002c05e8d25e16b38d58750b4ee327954\"",
+    "fetched_at": "2026-12-11T07:26:10.050Z",
+    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T18:09:17.000Z",
+    "archived": false
+  }
 }

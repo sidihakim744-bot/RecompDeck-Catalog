@@ -1,32 +1,25 @@
 {
   "repository": "kvark/vange-rs",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.4.0",
-  "name": "v0.4.0",
-  "published_at": "2026-04-15T04:21:57.000Z",
-  "assets": [
-    {
-      "name": "vangers-windows-latest.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/kvark/vange-rs/releases/download/v0.4.0/vangers-windows-latest.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "vangers-ubuntu-latest.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/kvark/vange-rs/releases/download/v0.4.0/vangers-ubuntu-latest.zip",
-      "platform": "linux"
-    },
-    {
-      "name": "vangers-macos-latest.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/kvark/vange-rs/releases/download/v0.4.0/vangers-macos-latest.zip",
-      "platform": "macos"
-    }
-  ],
-  "source": "upstream-import"
+  "etag": "W/\"d3eca88345c18d308c3d613d81cead9991a84cf804909cb8fb65bce7e835fa68\"",
+  "fetched_at": "2026-12-11T07:33:12.217Z",
+  "tag_name": "terrain-paper",
+  "name": "Meshing renderer",
+  "published_at": "2026-08-26T05:37:33.000Z",
+  "assets": [],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e44bdfeb83e8735c646a78f277e6890a49f009634c29e0cabaeb4c1fb6b8ee6b\"",
+    "fetched_at": "2026-12-11T07:33:12.217Z",
+    "description": "Rusty Vangers clone",
+    "homepage": "https://vange.rs",
+    "license": "Apache-2.0",
+    "topics": [
+      "game",
+      "graphics",
+      "rust",
+      "wgpu"
+    ],
+    "pushed_at": "2026-12-08T17:41:04.000Z",
+    "archived": false
+  }
 }

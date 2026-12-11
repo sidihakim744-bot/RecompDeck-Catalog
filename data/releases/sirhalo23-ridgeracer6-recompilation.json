@@ -1,18 +1,28 @@
 {
   "repository": "Sirhalo23/RidgeRacer6-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"788e2b79dc4b9016023c48ef8568adef6de1d668c40eb0111496abbb3f9efe58\"",
+  "fetched_at": "2026-12-11T07:40:06.371Z",
   "tag_name": "v0.1.5",
-  "name": "v0.1.5",
+  "name": "Ridge Racer 6 Recomp v0.1.5",
   "published_at": "2026-10-09T18:25:28.000Z",
   "assets": [
     {
       "name": "RidgeRacer6-PC-v0.1.5.zip",
-      "size": null,
-      "digest": null,
+      "size": 10507501,
+      "digest": "sha256:19d160e2db310eeadb4143b3182565031dd72ccd59957718a82f12488bd77881",
       "browser_download_url": "https://github.com/Sirhalo23/RidgeRacer6-Recompilation/releases/download/v0.1.5/RidgeRacer6-PC-v0.1.5.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"da9365dd8c6456ae8cca409e8ccba8ba80574594074706783838e1b68ca31503\"",
+    "fetched_at": "2026-12-11T07:40:06.371Z",
+    "description": "A recompilation of the Xbox 360 release for Ridge Racer 6 on PC",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-10-30T19:40:19.000Z",
+    "archived": false
+  }
 }

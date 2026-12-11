@@ -1,10 +1,49 @@
 {
   "repository": "OTPR26/Ocarina-ReTuned",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:37:13.662Z",
   "tag_name": "v0.9.2",
-  "name": "v0.9.2",
+  "name": "Ocarina ReTuned Preview 0.9.2",
   "published_at": "2026-12-07T21:55:27.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "Ocarina-ReTuned-0.9.0-Windows-x64.zip",
+      "size": 227583421,
+      "digest": "sha256:30c4fc1d6701b50f0c732f0f3fa04bc4dae18600ec13dca09def0ab53b9346dd",
+      "browser_download_url": "https://github.com/OTPR26/Ocarina-ReTuned/releases/download/v0.9.2/Ocarina-ReTuned-0.9.0-Windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "Ocarina-ReTuned-0.9.0-Linux-x86_64.tar.gz",
+      "size": 353555316,
+      "digest": "sha256:ae1a2d30fca270813a54ca318d73f3076f1019f012ebaaa07781988fbd473a23",
+      "browser_download_url": "https://github.com/OTPR26/Ocarina-ReTuned/releases/download/v0.9.2/Ocarina-ReTuned-0.9.0-Linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Ocarina-ReTuned-0.9.0-Mac.zip",
+      "size": 88053410,
+      "digest": "sha256:a32d094b7535ef5768e19f73dc97ee1da82bae23ce7bb476ba4905ee99cc1124",
+      "browser_download_url": "https://github.com/OTPR26/Ocarina-ReTuned/releases/download/v0.9.2/Ocarina-ReTuned-0.9.0-Mac.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "Ocarina-ReTuned-0.9.2-Android-arm64.apk",
+      "size": 144476751,
+      "digest": "sha256:19760deef5fac21133340bed1cfddd3e7128f0488891724efffa4d54e00986c6",
+      "browser_download_url": "https://github.com/OTPR26/Ocarina-ReTuned/releases/download/v0.9.2/Ocarina-ReTuned-0.9.2-Android-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"67fd0f38c544918b7d2963ada6f258d287ea961ecf3e6f5de24c9bad5124bb66\"",
+    "fetched_at": "2026-12-11T07:37:13.662Z",
+    "description": "OOT3D, recompiled for Windows, Mac, Linux, Android, iOS and Apple TV. A substantially modified TriAevum fork with the Ocarina ReFramed single-screen HUD, and HD dialogue fonts.",
+    "homepage": "https://github.com/OTPR26/Ocarina-ReTuned/releases/tag/v0.1.0-preview",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T22:42:00.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,56 @@
 {
   "repository": "OpenGP-dev/OpenGP",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0b2ac1b8a8e7e154bb994cba1bd99c004059660370362bb624ea9938072d7e5b\"",
+  "fetched_at": "2026-12-11T07:36:53.798Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "OpenGP 1.1.0",
   "published_at": "2026-12-06T15:58:28.000Z",
   "assets": [
     {
       "name": "OpenGP-1.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43328341,
+      "digest": "sha256:f00b701973dd439cb23e0a8e1d10b43af576e5f10f7a95ea6fc0341e112c7f54",
       "browser_download_url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.0/OpenGP-1.1.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenGP-1.1.0-linux-x64.tar.gz",
+      "size": 48272848,
+      "digest": "sha256:faac4f3e13a3d1741752b473d817046f8f56f774b41d5b3e17cee25a6cfd48c7",
+      "browser_download_url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.0/OpenGP-1.1.0-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"efd5b832dd210a95b2d6215aa4b7fb74b4aaff865a21ecaee1098160c47ff7ef\"",
+    "fetched_at": "2026-12-11T07:36:53.798Z",
+    "description": "A native PC port of Mario Kart Arcade GP and GP 2 by static recompilation. Builds the games from your own disc images.",
+    "homepage": "https://opengp.officiallysp.net",
+    "license": "GPL-3.0",
+    "topics": [
+      "arcade",
+      "cpp",
+      "emulation",
+      "game-port",
+      "gamecube",
+      "linux",
+      "macos",
+      "mario-kart",
+      "mario-kart-arcade-gp",
+      "mario-kart-arcade-gp-2",
+      "namco",
+      "native-port",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "retro-gaming",
+      "sdl3",
+      "static-recompilation",
+      "triforce",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T23:15:33.000Z",
+    "archived": false
+  }
 }

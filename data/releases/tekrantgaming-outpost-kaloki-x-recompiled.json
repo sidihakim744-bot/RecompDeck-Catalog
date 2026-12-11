@@ -1,18 +1,35 @@
 {
   "repository": "TekRantGaming/outpost-kaloki-x-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"339fc0283b3115ed3f44de1aad314387010431695e5a685b02dcdeed9ba6c36b\"",
+  "fetched_at": "2026-12-11T07:41:30.013Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "Outpost Kaloki X Recompiled v2.0.0",
   "published_at": "2026-12-03T12:08:37.000Z",
   "assets": [
     {
       "name": "OutpostKalokiX-v2.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13244247,
+      "digest": "sha256:7b0effb1cffaa787689bba02e6b50ea13b75a71ec5f6ecc2c0c730638e8d376b",
       "browser_download_url": "https://github.com/TekRantGaming/outpost-kaloki-x-recompiled/releases/download/v2.0.0/OutpostKalokiX-v2.0.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OutpostKalokiX-v2.0.0-linux-x86_64.AppImage",
+      "size": 13859320,
+      "digest": "sha256:673d423f1cdc93d0abe3eb645d0cfbce2ab785da2347ca2a15a4a8dd7afdb7f4",
+      "browser_download_url": "https://github.com/TekRantGaming/outpost-kaloki-x-recompiled/releases/download/v2.0.0/OutpostKalokiX-v2.0.0-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e1a6d0c211876bdf69d47686feab34688502a646812f1969186f04ea03c19105\"",
+    "fetched_at": "2026-12-11T07:41:30.013Z",
+    "description": "Native PC port of the XBLA game Outpost Kaloki X via static recompilation (ReXGlue). Bring your own game files.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-03T12:38:29.000Z",
+    "archived": false
+  }
 }

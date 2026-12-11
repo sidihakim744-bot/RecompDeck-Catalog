@@ -1,25 +1,50 @@
 {
   "repository": "againrom/againrom-engine",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.169.0",
-  "name": "v0.169.0",
-  "published_at": "2026-12-09T23:20:33.000Z",
+  "etag": "W/\"8e7c66fcbd533a2416e1644d8870bc513312b8fd02f07bdedb84983bd68ca1dc\"",
+  "fetched_at": "2026-12-11T07:24:05.611Z",
+  "tag_name": "v0.170.0",
+  "name": "Againrom 0.170.0",
+  "published_at": "2026-12-11T04:19:18.000Z",
   "assets": [
     {
-      "name": "againrom-0.169.0-windows-amd64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/againrom/againrom-engine/releases/download/v0.169.0/againrom-0.169.0-windows-amd64.zip",
+      "name": "againrom-0.170.0-windows-amd64.zip",
+      "size": 29608381,
+      "digest": "sha256:cd5b999d72c7fc19e38f3a283c0c593894f46607be306a337196b7b38bebb3fe",
+      "browser_download_url": "https://github.com/againrom/againrom-engine/releases/download/v0.170.0/againrom-0.170.0-windows-amd64.zip",
       "platform": "windows"
     },
     {
-      "name": "againrom-0.169.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/againrom/againrom-engine/releases/download/v0.169.0/againrom-0.169.0-linux-x86_64.tar.gz",
+      "name": "againrom-0.170.0-linux-x86_64.tar.gz",
+      "size": 28043636,
+      "digest": "sha256:1964de5c5ac0a68033b450a29d4561dee2b968a059abc4a6d3a72a981a3fe1e1",
+      "browser_download_url": "https://github.com/againrom/againrom-engine/releases/download/v0.170.0/againrom-0.170.0-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9e3c776077ae2153aaf9da403ed3741ca71f4e05bb426e8acc5e948d60178f49\"",
+    "fetched_at": "2026-12-11T07:24:05.611Z",
+    "description": "Open source Rage of Mages engine implementation",
+    "homepage": "https://againrom.com/",
+    "license": "GPL-3.0",
+    "topics": [
+      "ai-assisted-development",
+      "allods",
+      "cross-platform",
+      "ebitengine",
+      "game-engine",
+      "game-preservation",
+      "game-reimplementation",
+      "golang",
+      "map-editor",
+      "modding",
+      "rage-of-mages",
+      "retro-gaming",
+      "reverse-engineering",
+      "rpg"
+    ],
+    "pushed_at": "2026-12-11T04:32:11.000Z",
+    "archived": false
+  }
 }

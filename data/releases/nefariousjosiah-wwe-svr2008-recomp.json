@@ -1,18 +1,28 @@
 {
   "repository": "nefariousjosiah/WWE-SVR2008-RECOMP",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bd1389f068cabe7c2f07de9c4ee1414243eff27132ad175332742b1067d608ff\"",
+  "fetched_at": "2026-12-11T07:35:49.130Z",
   "tag_name": "v3.1",
   "name": "v3.1",
   "published_at": "2026-12-05T20:46:22.000Z",
   "assets": [
     {
       "name": "SVR2008-NATIVE.zip",
-      "size": null,
-      "digest": null,
+      "size": 49398770,
+      "digest": "sha256:9dca55d957325a2b1cdd5064951e3918bcdb42d0fe1df98d9a6433b078e32ef1",
       "browser_download_url": "https://github.com/nefariousjosiah/WWE-SVR2008-RECOMP/releases/download/v3.1/SVR2008-NATIVE.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ab142d04c7f8752dc785ee601e351a667274d423314754012244b44b68e61ae8\"",
+    "fetched_at": "2026-12-11T07:35:49.130Z",
+    "description": "A native PC port of WWE SmackDown vs. Raw 2008, working on Windows & Linux.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T20:51:23.000Z",
+    "archived": false
+  }
 }

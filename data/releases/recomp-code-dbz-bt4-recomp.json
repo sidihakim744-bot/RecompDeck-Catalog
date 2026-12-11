@@ -1,32 +1,35 @@
 {
   "repository": "recomp-code/dbz-bt4-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"52da9313f0548aa3e1726eafe06db144f86ddfc74d72c92203a949adf63561d0\"",
+  "fetched_at": "2026-12-11T07:38:45.962Z",
   "tag_name": "v2.5.6",
-  "name": "v2.5.6",
+  "name": "DBZ BT4 Recomp 2.5.6",
   "published_at": "2026-10-25T21:33:54.000Z",
   "assets": [
     {
       "name": "DBZ_BT4_Windows_Recomp.zip",
-      "size": null,
-      "digest": null,
+      "size": 86651907,
+      "digest": "sha256:2c6bf65c52d185c196c74fc3c13996ffd2e3d3f590bb80b0ce5698732a88ecf9",
       "browser_download_url": "https://github.com/recomp-code/dbz-bt4-recomp/releases/download/v2.5.6/DBZ_BT4_Windows_Recomp.zip",
       "platform": "windows"
     },
     {
       "name": "DBZ_BT4_Mac.zip",
-      "size": null,
-      "digest": null,
+      "size": 33758134,
+      "digest": "sha256:2c0926d7232dfd8dea31db833a9af70a182e6b800f54cf5dd2dc482cb618acc3",
       "browser_download_url": "https://github.com/recomp-code/dbz-bt4-recomp/releases/download/v2.5.6/DBZ_BT4_Mac.zip",
       "platform": "macos"
-    },
-    {
-      "name": "DBZ_BT4_Android.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/recomp-code/dbz-bt4-recomp/releases/download/v2.5.6/DBZ_BT4_Android.apk",
-      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a980e405eb92af8330319cd88dc74052a93bd1f4ca33df6aec6a2510a924192d\"",
+    "fetched_at": "2026-12-11T07:38:45.962Z",
+    "description": "DBZ Budokai Tenkaichi 4 (BT3 mod) static recompilation with PS2Recomp: native macOS (PCSX2 GS) and browser. No game files: bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-28T01:41:08.000Z",
+    "archived": false
+  }
 }

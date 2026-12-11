@@ -1,25 +1,64 @@
 {
   "repository": "LLCOOLT/paper-cut",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f226fa61b7001733fbe93d55471e587e86c1c6ca89423a03e6d47dae315e6305\"",
+  "fetched_at": "2026-12-11T07:33:35.009Z",
   "tag_name": "v0.6.0",
-  "name": "v0.6.0",
+  "name": "Paper Cut 0.6.0",
   "published_at": "2026-11-28T18:23:10.000Z",
   "assets": [
     {
+      "name": "papercut-0.6.0-windows-x64.zip",
+      "size": 91703796,
+      "digest": "sha256:842242cb35079a82fd173aab958bc36cf2e91c1aeff904e4c355c8ad6e2b98d5",
+      "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.6.0/papercut-0.6.0-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
       "name": "papercut-0.6.0-linux-x64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 107350520,
+      "digest": "sha256:c5df8e6010e59664541f76b311e07b4d1c32c5ba0540bfb3c794f7fb7842b6aa",
       "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.6.0/papercut-0.6.0-linux-x64.AppImage",
       "platform": "linux"
     },
     {
+      "name": "papercut-0.6.0-macos-arm64.zip",
+      "size": 164390374,
+      "digest": "sha256:56f3c542933711564c87a01fbaeb499c85dd104a041c8f76ed4b3f40cb0bc711",
+      "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.6.0/papercut-0.6.0-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "papercut-0.6.0-us-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 110934319,
+      "digest": "sha256:bcddb5b7c44d6c94fb9b459ae30ec11ec03f6ddc2e65b78fab81e6da7135ac16",
       "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.6.0/papercut-0.6.0-us-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fb29102cfb261a1cdff0a7fa0740eef577159eb9cf859a2c2a0086918bea976b\"",
+    "fetched_at": "2026-12-11T07:33:35.009Z",
+    "description": "Paper Cut brings a paper adventure to PC and mobile platforms with a variety of fixes and improvements (AI-assisted)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "android",
+      "aurora",
+      "c",
+      "dawn",
+      "decompilation",
+      "gamecube",
+      "ios",
+      "linux",
+      "macos",
+      "modding",
+      "sdl3",
+      "speedrun",
+      "webgpu",
+      "windows"
+    ],
+    "pushed_at": "2026-11-28T18:23:10.000Z",
+    "archived": false
+  }
 }

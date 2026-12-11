@@ -1,18 +1,47 @@
 {
   "repository": "dorPXP/driftdroid",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"69e62b28e1ef2570ec044576f0a0ad285f8734263f1fb3d095eac73ebd9d0e27\"",
+  "fetched_at": "2026-12-11T07:28:09.705Z",
   "tag_name": "v1.4.0",
-  "name": "v1.4.0",
+  "name": "DriftDroid 1.4.0: a new settings menu, 14 languages, Retro Rewind 6.13.4, your own Switch icon",
   "published_at": "2026-11-02T23:46:46.000Z",
   "assets": [
     {
       "name": "DriftDroid-Builder-1.4.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 142344122,
+      "digest": "sha256:83b77848af72ccbcf9361915df9807b879682d9607a9e5cc041394a28e39f160",
       "browser_download_url": "https://github.com/dorPXP/driftdroid/releases/download/v1.4.0/DriftDroid-Builder-1.4.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DriftDroid-Builder-1.4.0-linux.zip",
+      "size": 139281065,
+      "digest": "sha256:50618576179ed04a7562b1bd0417a9d993098ebf38277e096b01695b57fe515b",
+      "browser_download_url": "https://github.com/dorPXP/driftdroid/releases/download/v1.4.0/DriftDroid-Builder-1.4.0-linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "DriftDroid-v1.4.0.apk",
+      "size": 200101529,
+      "digest": "sha256:fc94c57b2de8c6ec798e60496ddd95969b7867465aa2f9ef5e629995f67a8946",
+      "browser_download_url": "https://github.com/dorPXP/driftdroid/releases/download/v1.4.0/DriftDroid-v1.4.0.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"23cc0711fb3e0637b5a9997835c4fdb974e4ecd5abbe184c5593df2b28a85ff3\"",
+    "fetched_at": "2026-12-11T07:28:09.705Z",
+    "description": "A feature rich Android Port of Mario Kart Wii and Retro Rewind, fast and cool.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "game",
+      "port",
+      "recompilation"
+    ],
+    "pushed_at": "2026-11-29T04:41:29.000Z",
+    "archived": false
+  }
 }

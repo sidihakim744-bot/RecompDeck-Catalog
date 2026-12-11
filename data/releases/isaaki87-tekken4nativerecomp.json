@@ -1,18 +1,28 @@
 {
   "repository": "Isaaki87/Tekken4NativeRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1d0f6116e14a3b9b001de4d35dd0607b7f052919cee53f09736f08a58b9c587c\"",
+  "fetched_at": "2026-12-11T07:31:20.306Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Tekken 4 Native Recomp v0.1.1 — Steel Shield",
   "published_at": "2026-12-09T23:42:29.000Z",
   "assets": [
     {
       "name": "Tekken4NativeRecomp-v0.1.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7738782,
+      "digest": "sha256:f0797ee048617d6f257d194072874fb9ebdedee128bd3f567b8fd04c7a1c8dc7",
       "browser_download_url": "https://github.com/Isaaki87/Tekken4NativeRecomp/releases/download/v0.1.1/Tekken4NativeRecomp-v0.1.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8e9df2c33d950ddf8056c65721ab14ebabc8a811e057274e0a726518b26a4ac3\"",
+    "fetched_at": "2026-12-11T07:31:20.306Z",
+    "description": "Native static recompilation of Tekken 4 PAL (SCES-50878), powered by IronGS and Vulkan.",
+    "homepage": null,
+    "license": "Apache-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T23:42:28.000Z",
+    "archived": false
+  }
 }

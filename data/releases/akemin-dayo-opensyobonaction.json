@@ -1,18 +1,35 @@
 {
   "repository": "akemin-dayo/OpenSyobonAction",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b7725b3922678ca496fbd0c52673d4965d44fab2aadff4419a2c788e3c4e14a1\"",
+  "fetched_at": "2026-12-11T07:24:13.411Z",
   "tag_name": "RC3",
-  "name": "RC3",
+  "name": "RC 3",
   "published_at": "2017-07-06T18:06:57.000Z",
   "assets": [
     {
       "name": "OpenSyobonAction-rc3-win32-bin.zip",
-      "size": null,
+      "size": 7067962,
       "digest": null,
       "browser_download_url": "https://github.com/akemin-dayo/OpenSyobonAction/releases/download/RC3/OpenSyobonAction-rc3-win32-bin.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenSyobonAction-rc3-linux32-bin.tar.gz",
+      "size": 6286634,
+      "digest": null,
+      "browser_download_url": "https://github.com/akemin-dayo/OpenSyobonAction/releases/download/RC3/OpenSyobonAction-rc3-linux32-bin.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a909f28e5b09a4f512aae4a249059d772419cd975cbf661893e2081048fd9c75\"",
+    "fetched_at": "2026-12-11T07:24:13.411Z",
+    "description": "Open Syobon Action (オープンしょぼんのアクション) is an open-source cross-platform port of the unforgiving Japanese platformer using SDL.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2020-02-09T10:13:17.000Z",
+    "archived": false
+  }
 }

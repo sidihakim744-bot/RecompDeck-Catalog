@@ -1,18 +1,36 @@
 {
   "repository": "nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3aca7b01f29b8556b1f580adcb7aba3b2645e734edf121b02f15f78ea27f2559\"",
+  "fetched_at": "2026-12-11T07:35:42.758Z",
   "tag_name": "v1.18.1",
-  "name": "v1.18.1",
+  "name": "1.18.1: bracket fix",
   "published_at": "2026-11-27T21:54:23.000Z",
   "assets": [
     {
       "name": "CrimsonSkiesRecomp-1.18.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 76849996,
+      "digest": "sha256:efcc48cafc5c819f9863fb42fb3aac13993eb812a883c3cf2657293740a9b73a",
       "browser_download_url": "https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo/releases/download/v1.18.1/CrimsonSkiesRecomp-1.18.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"31c9823967f2683aad77c5cff413677204ce6b127c8155f13d4b5556f60fb4ae\"",
+    "fetched_at": "2026-12-11T07:35:42.758Z",
+    "description": "Native Windows port of Crimson Skies: High Road to Revenge (original Xbox) via static recompilation with Xbox XBE Recomp. 30-240 fps, launcher, FXAA. No emulator, no game data: bring your own disc.",
+    "homepage": "https://recomplauncher.com/game/crimson-skies-high-road-to-revenge-repo",
+    "license": "MIT",
+    "topics": [
+      "crimson-skies",
+      "direct3d12",
+      "original-xbox",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-07T22:06:03.000Z",
+    "archived": false
+  }
 }

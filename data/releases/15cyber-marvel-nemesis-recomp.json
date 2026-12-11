@@ -1,18 +1,28 @@
 {
   "repository": "15Cyber/marvel-nemesis-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:23:42.599Z",
   "tag_name": "v0.1.0-alpha.4",
-  "name": "v0.1.0-alpha.4",
+  "name": "Alpha 0.1.0-alpha.4 — Survival",
   "published_at": "2026-10-29T21:56:31.000Z",
   "assets": [
     {
       "name": "MarvelNemesis-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 78679954,
+      "digest": "sha256:5597d763847410d3aaed94d696b86fe40af0e932ea54f54da844bbed31900713",
       "browser_download_url": "https://github.com/15Cyber/marvel-nemesis-recomp/releases/download/v0.1.0-alpha.4/MarvelNemesis-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6f4587b29880dfd97418e646dcc382a55cd6b6be9f1ef0002f90e8308dff9ecd\"",
+    "fetched_at": "2026-12-11T07:23:42.599Z",
+    "description": "My unofficial Windows port of Marvel Nemesis: Rise of the Imperfects: Survival, 21:9, PC Settings and local Versus. Prebuilt EXE; bring your own game. Built on XboxXBERecomp with OpenAI Codex and Anthropic Claude AI assistance.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-29T21:46:54.000Z",
+    "archived": false
+  }
 }

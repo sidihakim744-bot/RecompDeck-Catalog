@@ -1,25 +1,42 @@
 {
   "repository": "peiikai/ReTri",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c38599f8fc781140f41b66b6101fd43d20da928522d65a9c8c2acf048156ccb2\"",
+  "fetched_at": "2026-12-11T07:37:34.560Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "Beta 2.1 - v0.2.1",
   "published_at": "2026-12-07T22:51:13.000Z",
   "assets": [
     {
       "name": "ReTri-v0.2.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 80393103,
+      "digest": "sha256:4bb6b4451e25b01f574bbb0c8c9c72412663bfe8ef893d1cb7834686e1909c0e",
       "browser_download_url": "https://github.com/peiikai/ReTri/releases/download/v0.2.1/ReTri-v0.2.1-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "ReTri-nightly-202612100030-e319e85-android.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/peiikai/ReTri/releases/download/v0.2.1/ReTri-nightly-202612100030-e319e85-android.apk",
-      "platform": "android"
+      "name": "ReTri-v0.2.1-linux-x64.tar.gz",
+      "size": 88240141,
+      "digest": "sha256:58930a0c1ceda22d5fd65fe2c7a03d30d838a9646833b9bbc6d41b3b4b2158a6",
+      "browser_download_url": "https://github.com/peiikai/ReTri/releases/download/v0.2.1/ReTri-v0.2.1-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "ReTri-v0.2.1-macOS.dmg",
+      "size": 76863872,
+      "digest": "sha256:15a5f590fb4920102034cc95b3f355607d1aa88d515f69535c167a5ac0de8eba",
+      "browser_download_url": "https://github.com/peiikai/ReTri/releases/download/v0.2.1/ReTri-v0.2.1-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b8c055e3f2264b4bb66e6c905accd339fcf98b59a0bba4faa97eaf5d2025a489\"",
+    "fetched_at": "2026-12-11T07:37:34.560Z",
+    "description": "Static recompilation of Echoes of Wisdom (Switch) to native macOS, Windows, Linux, iOS and Android.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T02:59:28.000Z",
+    "archived": false
+  }
 }

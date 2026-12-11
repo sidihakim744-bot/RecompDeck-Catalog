@@ -1,32 +1,42 @@
 {
   "repository": "Gabriel-TwoBits/crash2-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1f87431bcff4b3ad8724b79777a1b3c09588a1672b9056e90d8e3464c252b771\"",
+  "fetched_at": "2026-12-11T07:29:38.452Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "crash2-pc 0.5.0",
   "published_at": "2026-10-24T21:00:06.000Z",
   "assets": [
     {
       "name": "crash2-pc-0.5.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1662279,
+      "digest": "sha256:0e0a7df9b3f438faf9c6edd3e28a782ec3dbc84fd94b4b9fd93b62736a982fa9",
       "browser_download_url": "https://github.com/Gabriel-TwoBits/crash2-pc/releases/download/v0.5.0/crash2-pc-0.5.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "crash2-pc-0.5.0-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 13945336,
+      "digest": "sha256:60d2122104cc78bced11a9da487fd864e86d1cb751edf9ca4fa412da50b90bb4",
       "browser_download_url": "https://github.com/Gabriel-TwoBits/crash2-pc/releases/download/v0.5.0/crash2-pc-0.5.0-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "crash2-pc-0.5.0-macos.zip",
-      "size": null,
-      "digest": null,
+      "size": 2637766,
+      "digest": "sha256:bdeb887c076febcec1a7254029f2248f605a2019c79c2b7d3ec3c510415baf42",
       "browser_download_url": "https://github.com/Gabriel-TwoBits/crash2-pc/releases/download/v0.5.0/crash2-pc-0.5.0-macos.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2cc464eadd62b611462e3222d715d989ca8309e44414d97a7b8b8f282611e10a\"",
+    "fetched_at": "2026-12-11T07:29:38.452Z",
+    "description": "native pc port of crash bandicoot 2, built from the crash2-decomp C; bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-25T14:44:48.000Z",
+    "archived": false
+  }
 }

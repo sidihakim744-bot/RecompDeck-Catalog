@@ -1,18 +1,41 @@
 {
   "repository": "voodatari/Dogs-of-War-Atari-ST-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v1.3.0",
-  "name": "v1.3.0",
-  "published_at": "2026-11-02T23:42:01.000Z",
+  "etag": "W/\"1a24990f0c09a8e0773e1d033f8623b2583b0996aa0741df6fd1d7427e107193\"",
+  "fetched_at": "2026-12-11T07:43:20.876Z",
+  "tag_name": "v1.4.1",
+  "name": "v1.4.1 – Windows, Linux and macOS",
+  "published_at": "2026-12-10T19:31:10.000Z",
   "assets": [
     {
       "name": "Dogs-of-War-Atari-ST-Recomp-for-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/voodatari/Dogs-of-War-Atari-ST-Recomp/releases/download/v1.3.0/Dogs-of-War-Atari-ST-Recomp-for-Windows-x64.zip",
+      "size": 20480556,
+      "digest": "sha256:870c6bf5503c8a378a93093da0c6299827894978aa28c57222bb59bfec31e5eb",
+      "browser_download_url": "https://github.com/voodatari/Dogs-of-War-Atari-ST-Recomp/releases/download/v1.4.1/Dogs-of-War-Atari-ST-Recomp-for-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Dogs-of-War-Atari-ST-Recomp-for-Linux-x64.appimage",
+      "size": 22092280,
+      "digest": "sha256:6754890d912cd0df41b6ec291e9411d889556a44c65c67b9554902838aadee1e",
+      "browser_download_url": "https://github.com/voodatari/Dogs-of-War-Atari-ST-Recomp/releases/download/v1.4.1/Dogs-of-War-Atari-ST-Recomp-for-Linux-x64.appimage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"247aee387abe1a3bc14ab3e5e8114c8529db9ddc14c2d94498edb5f12b26c8bc\"",
+    "fetched_at": "2026-12-11T07:43:20.876Z",
+    "description": "Dogs of War (Atari ST) recompilation project: native Windows and Linux x86-64 ports with OpenGL CRT, shaders, audio and graphics packs.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "atari-st",
+      "dogs-of-war",
+      "retro-gaming",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T19:34:16.000Z",
+    "archived": false
+  }
 }

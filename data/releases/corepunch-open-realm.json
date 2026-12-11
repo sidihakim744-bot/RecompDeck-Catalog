@@ -1,32 +1,45 @@
 {
   "repository": "corepunch/open-realm",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.0.11-alpha",
-  "name": "v0.0.11-alpha",
-  "published_at": "2026-10-04T09:27:04.000Z",
+  "etag": "W/\"a63daada6a1ee32e4edc9d676d1dda6683692cbac2238d4fc8a36b7e7ec856da\"",
+  "fetched_at": "2026-12-11T07:27:00.647Z",
+  "tag_name": "v0.0.12-alpha",
+  "name": "OpenRealm v0.0.12-alpha — Warcraft III custom games, LAN rejoining and WoW progression",
+  "published_at": "2026-12-11T04:50:09.000Z",
   "assets": [
     {
       "name": "openwarcraft3-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/corepunch/open-realm/releases/download/v0.0.11-alpha/openwarcraft3-windows-x64.zip",
+      "size": 70667051,
+      "digest": "sha256:01a9068731a7ea762edfa1cbb0ba36525269d9707facfab4cf9d7c036f5c71dd",
+      "browser_download_url": "https://github.com/corepunch/open-realm/releases/download/v0.0.12-alpha/openwarcraft3-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "openwarcraft3-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/corepunch/open-realm/releases/download/v0.0.11-alpha/openwarcraft3-linux-x64.tar.gz",
+      "size": 79362309,
+      "digest": "sha256:fe4119f9ab24a7295e3ee77a98791d70ff4649a57c3f1c1f89253e1015ac6c50",
+      "browser_download_url": "https://github.com/corepunch/open-realm/releases/download/v0.0.12-alpha/openwarcraft3-linux-x64.tar.gz",
       "platform": "linux"
-    },
-    {
-      "name": "openwarcraft3-macos-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/corepunch/open-realm/releases/download/v0.0.11-alpha/openwarcraft3-macos-x64.tar.gz",
-      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3a42251d1b844e0421aeefb6c43405097c75f4c5ca6b6968e834c39d0da0e7a8\"",
+    "fetched_at": "2026-12-11T07:27:00.647Z",
+    "description": "Open-source reimplementation of the Warcraft III (as well as World of Warcraft and Starcraft II) game engine, written in C. Loads and renders original game assets directly from MPQ files, targeting Linux and macOS.",
+    "homepage": "https://corepunch.github.io/open-realm/",
+    "license": "MIT",
+    "topics": [
+      "classic-wow",
+      "mpq",
+      "opengl",
+      "starcraft-ii",
+      "starcraft2",
+      "warcraft-iii",
+      "warcraft3",
+      "world-of-warcraft",
+      "wow-client"
+    ],
+    "pushed_at": "2026-12-11T04:50:09.000Z",
+    "archived": false
+  }
 }

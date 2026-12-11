@@ -1,18 +1,43 @@
 {
   "repository": "Junior-Jones/Mega-Man-6-NES-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8b6d63a183e13f11369dfd461c04416fc7bbd6b7fdb088ecada98b08512d4b4d\"",
+  "fetched_at": "2026-12-11T07:32:30.232Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "Mega Man 6 (NES) Static Recomp v1.2.0",
   "published_at": "2026-08-29T10:35:36.000Z",
   "assets": [
     {
       "name": "Mega-Man-6-NES-Static-Recomp-1.2.0-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 1927706,
+      "digest": "sha256:622feeebc013edf6dfc0598e913b344b934029a8e847b38d72e76cf266f81e87",
       "browser_download_url": "https://github.com/Junior-Jones/Mega-Man-6-NES-Static-Recomp/releases/download/v1.2.0/Mega-Man-6-NES-Static-Recomp-1.2.0-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e4fb55def7a4f4465ea87cce94abae512bd49ba9b35c3382c647cf0be6109df2\"",
+    "fetched_at": "2026-12-11T07:32:30.232Z",
+    "description": "Static recompilation of Mega Man 6 (NES) for Windows 10 and 11. ROM not included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "c",
+      "cpp",
+      "game-preservation",
+      "mega-man-6",
+      "nes",
+      "nintendo-entertainment-system",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "static-recomp",
+      "static-recompilation",
+      "windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "pushed_at": "2026-11-09T07:57:30.000Z",
+    "archived": false
+  }
 }

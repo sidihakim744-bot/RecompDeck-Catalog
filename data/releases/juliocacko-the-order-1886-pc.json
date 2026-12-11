@@ -1,25 +1,45 @@
 {
   "repository": "JulioCacko/The-Order-1886_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"86fe4a727473e838878a310ce2f538d36ae5d05b9b19fd847501c5d72edad51b\"",
+  "fetched_at": "2026-12-11T07:32:25.939Z",
   "tag_name": "v0.2.7",
-  "name": "v0.2.7",
+  "name": "The Order: 1886 — v0.2.7",
   "published_at": "2026-11-01T12:14:49.000Z",
   "assets": [
     {
       "name": "order1886-go-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 145973499,
+      "digest": "sha256:ea5629eecab403f00ce0b9348ed49d66b6f971413114373a9feb3a9b1cf4f2ef",
       "browser_download_url": "https://github.com/JulioCacko/The-Order-1886_pc/releases/download/v0.2.7/order1886-go-windows.zip",
       "platform": "windows"
     },
     {
       "name": "order1886-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 187282101,
+      "digest": "sha256:50d8c0d55886c78ebde7439e38cfa84fc51f4663c0834c81afdd4b919d1eba08",
       "browser_download_url": "https://github.com/JulioCacko/The-Order-1886_pc/releases/download/v0.2.7/order1886-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fc7a0bbe96860a554fffda898b0d51489b93f99019c3386de5cf17bd7493e305\"",
+    "fetched_at": "2026-12-11T07:32:25.939Z",
+    "description": "Native PC compatibility project for The Order: 1886 (PS4, CUSA00076). Windows launcher, Vulkan graphics. In development: 3D cinematics observed; gameplay validation ongoing. Uses your own dump; no game files included. | Projeto para PC em desenvolvimento; usa seu próprio dump.",
+    "homepage": "https://github.com/JulioCacko/The-Order-1886_pc#readme",
+    "license": "GPL-2.0",
+    "topics": [
+      "cpp",
+      "emulation",
+      "game-compatibility",
+      "ps4",
+      "python",
+      "shadps4",
+      "the-order-1886",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-11-18T22:42:19.000Z",
+    "archived": false
+  }
 }

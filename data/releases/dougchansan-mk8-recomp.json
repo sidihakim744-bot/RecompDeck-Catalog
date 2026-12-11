@@ -1,10 +1,25 @@
 {
   "repository": "dougchansan/mk8-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:28:11.891Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"af1939872f0faf27ecb4903e138fec751d3372294888077e65ee134e960b8fde\"",
+    "fetched_at": "2026-12-11T07:28:11.891Z",
+    "description": "Static recompilation of AArch64 CPU code to native x86-64, on top of suyu's AOT recompiler and HLE stack.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T20:05:13.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:28:11.891Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

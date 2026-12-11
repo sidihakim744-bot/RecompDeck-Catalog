@@ -1,18 +1,35 @@
 {
   "repository": "rob646464/luigis-mansion-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"70a6c5c090db01f006d1cdecbcc763209d59b218464f53c91582e394e8d19986\"",
+  "fetched_at": "2026-12-11T07:39:01.472Z",
   "tag_name": "v1.1.7",
-  "name": "v1.1.7",
+  "name": "Luigi's Mansion Recompiled 1.1.7",
   "published_at": "2026-12-02T00:11:02.000Z",
   "assets": [
     {
       "name": "LuigisMansionRecompiled-1.1.7-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 88493577,
+      "digest": "sha256:7ace9781fdf7b20f356a3e5a923a5dfc26adf1378d05c3b16abb7ee5aacd830e",
       "browser_download_url": "https://github.com/rob646464/luigis-mansion-recompiled/releases/download/v1.1.7/LuigisMansionRecompiled-1.1.7-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "LuigisMansionRecompiled-1.1.7-linux-x86_64.tar.gz",
+      "size": 167862254,
+      "digest": "sha256:2ea064a8e98c21c70ad8745aaf9a2096411fa03acfbc656af813f71ce2af70d4",
+      "browser_download_url": "https://github.com/rob646464/luigis-mansion-recompiled/releases/download/v1.1.7/LuigisMansionRecompiled-1.1.7-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"357440fb8fece73c01512d6db61bd409344b5aa7068743e767d5a6dd3b274793\"",
+    "fetched_at": "2026-12-11T07:39:01.472Z",
+    "description": "Luigi's Mansion Recompiled: a PC port of Luigi's Mansion (GameCube) built from your own disc",
+    "homepage": "https://discord.gg/fjvfqwpNtQ",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T15:30:20.000Z",
+    "archived": false
+  }
 }

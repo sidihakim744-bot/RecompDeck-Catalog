@@ -1,18 +1,44 @@
 {
   "repository": "TekRantGaming/muppet-racemania-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"15bce817bf0e3a90a9fbca290c728710340e827a57ea144e92d009a45097b355\"",
+  "fetched_at": "2026-12-11T07:41:29.556Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Muppet RaceMania Recompiled v1.0.0",
   "published_at": "2026-10-30T16:44:37.000Z",
   "assets": [
     {
       "name": "MuppetRaceManiaRecompiled-v1.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28176122,
+      "digest": "sha256:7fb65ea220bd9237e14654dd60dc4533e3e06065f947c4cf0cbf9f7c8f850a31",
       "browser_download_url": "https://github.com/TekRantGaming/muppet-racemania-recompiled/releases/download/v1.0.0/MuppetRaceManiaRecompiled-v1.0.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MuppetRaceManiaRecompiled-v1.0.0-linux-x86_64.AppImage",
+      "size": 26835448,
+      "digest": "sha256:cd601da460c5c7a28ab3133c5361619d0089bf897de822ff579043dc85db720b",
+      "browser_download_url": "https://github.com/TekRantGaming/muppet-racemania-recompiled/releases/download/v1.0.0/MuppetRaceManiaRecompiled-v1.0.0-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"edd0715d922bab1f0831e0351cb68796ce34df78284c6a61d3a37b03bb30240c\"",
+    "fetched_at": "2026-12-11T07:41:29.556Z",
+    "description": "Native PC port of Muppet RaceMania (PlayStation) via static recompilation: 16:9, 60 FPS, Windows and Linux",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "kart-racer",
+      "muppet-racemania",
+      "muppets",
+      "pc-port",
+      "playstation",
+      "ps1",
+      "psxrecomp",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-03T21:19:06.000Z",
+    "archived": false
+  }
 }

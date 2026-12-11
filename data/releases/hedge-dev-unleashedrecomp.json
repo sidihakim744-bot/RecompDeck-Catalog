@@ -1,18 +1,35 @@
 {
   "repository": "hedge-dev/UnleashedRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d92041108ac81940e3e9139adc7dc085cff29bf9280833b111c2b5c3e7475853\"",
+  "fetched_at": "2026-12-11T07:30:37.799Z",
   "tag_name": "v1.0.3",
   "name": "v1.0.3",
   "published_at": "2025-04-03T22:04:45.000Z",
   "assets": [
     {
       "name": "UnleashedRecomp-Windows.zip",
-      "size": null,
+      "size": 53386467,
       "digest": null,
       "browser_download_url": "https://github.com/hedge-dev/UnleashedRecomp/releases/download/v1.0.3/UnleashedRecomp-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "UnleashedRecomp-Flatpak.zip",
+      "size": 36827696,
+      "digest": null,
+      "browser_download_url": "https://github.com/hedge-dev/UnleashedRecomp/releases/download/v1.0.3/UnleashedRecomp-Flatpak.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8ad0a0af71bf54d7521af05be6e9eb9071dd33a432c78279ad7bf3ca46f77744\"",
+    "fetched_at": "2026-12-11T07:30:37.799Z",
+    "description": "An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-28T12:01:17.000Z",
+    "archived": false
+  }
 }

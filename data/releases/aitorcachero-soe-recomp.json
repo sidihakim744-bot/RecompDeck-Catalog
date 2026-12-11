@@ -1,18 +1,28 @@
 {
   "repository": "aitorcachero/SoE-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"128113acfdedb4a3d3c24aae5f00291ddc7fdd2a5bfde75c9daadb32c150d901\"",
+  "fetched_at": "2026-12-11T07:24:11.980Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "Secret of Evermore Recompiled v1.1.0 (Soporte 16:10 Steam Deck & FOV Panorámico)",
   "published_at": "2026-11-11T13:03:22.000Z",
   "assets": [
     {
       "name": "Secret_of_Evermore_Recompiled_v1.1_Windows_x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3519155,
+      "digest": "sha256:8682c06e5c8e7d82d476ee926dc213f899b875d8bd1565e85ce83ffb2b02ac48",
       "browser_download_url": "https://github.com/aitorcachero/SoE-Recomp/releases/download/v1.1.0/Secret_of_Evermore_Recompiled_v1.1_Windows_x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"61dd01fa3ab0a963e1c61f41a269d01bfac890427aa2e3770a3e0cb9fe8c0fad\"",
+    "fetched_at": "2026-12-11T07:24:11.980Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-11T22:00:14.000Z",
+    "archived": false
+  }
 }

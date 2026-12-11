@@ -1,18 +1,42 @@
 {
   "repository": "goodshepherd23/Galerians-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"92758ad854cf88766c1ce42d967f7e33abcb735b4f0cb4991acd1484958dab5b\"",
+  "fetched_at": "2026-12-11T07:30:05.704Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Galerians Recompiled 0.1.1",
   "published_at": "2026-10-21T06:27:19.000Z",
   "assets": [
     {
       "name": "galerians-0.1.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26495492,
+      "digest": "sha256:6cb33669e3edec85342f8c06b2b667cd701085f8255a29acfd2665924b31e5a0",
       "browser_download_url": "https://github.com/goodshepherd23/Galerians-Recompiled/releases/download/v0.1.1/galerians-0.1.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "galerians-0.1.1-linux-x64.zip",
+      "size": 24466175,
+      "digest": "sha256:6c8babe044f4964c2b0008a5c6f782416c6fac88f2ff71617a67f0ccde7cab75",
+      "browser_download_url": "https://github.com/goodshepherd23/Galerians-Recompiled/releases/download/v0.1.1/galerians-0.1.1-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "galerians-0.1.1-macos-arm64.zip",
+      "size": 23276869,
+      "digest": "sha256:197d2153d9a7ba648295b9e8bf9e4ee8093c6a6d8b0dfa9f7791ff1906a1ab4c",
+      "browser_download_url": "https://github.com/goodshepherd23/Galerians-Recompiled/releases/download/v0.1.1/galerians-0.1.1-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9b9a0f9a0c3f66fd01f3e9b123a55d95c06fd5dc4dce71fb52b49b292734e208\"",
+    "fetched_at": "2026-12-11T07:30:05.704Z",
+    "description": "Native PC build of Galerians (PS1, USA) via the PSXRecomp static recompiler. Bring your own discs.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-19T21:49:45.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "Dittobyte/Zonith",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"925a81f2cf84c8b09f92901436263d3b96c6ae905bb1ed4acdd51699df9b23bb\"",
+  "fetched_at": "2026-12-11T07:27:59.894Z",
   "tag_name": "v0.7.0",
-  "name": "v0.7.0",
+  "name": "Zonith 0.7.0",
   "published_at": "2026-12-08T19:00:38.000Z",
   "assets": [
     {
       "name": "TotK-Setup-0.7.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 160944288,
+      "digest": "sha256:8942b0ec6f74186439fac18a85cd81c60f99db95e1a95cd12317bab3db2b5e36",
       "browser_download_url": "https://github.com/Dittobyte/Zonith/releases/download/v0.7.0/TotK-Setup-0.7.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TotK-Setup-x86_64.AppImage",
+      "size": 243182072,
+      "digest": "sha256:a89317bfe25e502dd2cf3b710a32df8b5dd9ddf512b6ebb6fd6abafb67a2171d",
+      "browser_download_url": "https://github.com/Dittobyte/Zonith/releases/download/v0.7.0/TotK-Setup-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"094918dc05862fc78a2008fe69829c91b50a3849b6d2a59d20cc431ae8e2cc2a\"",
+    "fetched_at": "2026-12-11T07:27:59.894Z",
+    "description": "Zonith: a native Windows and Linux recompilation of Tears of the Kingdom, aiming for a stable 60 fps. No game files.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "linux",
+      "native",
+      "recomp",
+      "recompilation",
+      "tears-of-the-kingdom",
+      "windows"
+    ],
+    "pushed_at": "2026-12-08T19:00:38.000Z",
+    "archived": false
+  }
 }

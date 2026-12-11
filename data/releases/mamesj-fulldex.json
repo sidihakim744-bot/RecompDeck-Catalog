@@ -1,10 +1,67 @@
 {
   "repository": "mamesj/fulldex",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0178d28b35112d578a3a7a1280d815c24c47edcca23898495b10683eea5e29ee\"",
+  "fetched_at": "2026-12-11T07:34:02.531Z",
   "tag_name": "v1.9.1",
-  "name": "v1.9.1",
+  "name": "FullDex 1.9.1",
   "published_at": "2026-12-09T22:55:03.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "pokemon-ds-wide-pc-windows-x86_64.zip",
+      "size": 102971765,
+      "digest": "sha256:93eb6077a062fc06e6a2e570bf6ac870492653283d31cab7b758db79cb17d2fe",
+      "browser_download_url": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "pokemon-ds-wide-pc-linux-aarch64.AppImage",
+      "size": 17037832,
+      "digest": "sha256:c27b50445507799c173f0ff26a861c41f03353c1cb7a45ab04b8f7e435d31e82",
+      "browser_download_url": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "pokemon-ds-wide-pc-macos-arm64.zip",
+      "size": 133077808,
+      "digest": "sha256:aa588c73b3d680aa440ed15f7c1266fb9ee5ecb4eeceafd8dd4c5b7fdafae86f",
+      "browser_download_url": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "pokemon-ds-wide-android.apk",
+      "size": 116658304,
+      "digest": "sha256:eb8572615a21ebb20a0dd6efcd773c4d57e05fcaf1bad79c2da2b33904fe2e84",
+      "browser_download_url": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0b89cdabfbc57e50a01cdc026419bc2741fb0c9b23008b126196ed5a6dd6a766\"",
+    "fetched_at": "2026-12-11T07:34:02.531Z",
+    "description": "FullDex: an all-in-one launcher for DS, GBA and 3DS games on PC, Mac, Steam Deck, Android, iPhone and Switch. Widescreen, 60 fps. Bring your own ROMs.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "60fps",
+      "android",
+      "gba",
+      "homebrew",
+      "ios",
+      "iphone",
+      "linux",
+      "macos",
+      "melonds",
+      "mgba",
+      "nds",
+      "nintendo-switch",
+      "pc",
+      "retroachievements",
+      "steam-deck",
+      "widescreen",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T02:48:38.000Z",
+    "archived": false
+  }
 }

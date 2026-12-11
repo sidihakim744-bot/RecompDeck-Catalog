@@ -1,18 +1,42 @@
 {
   "repository": "chasem-dev/sms-launcher",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ba6ccb8a4f8f0e7e0ac4252c4e30f858815686512feef7fefa991507e3875be6\"",
+  "fetched_at": "2026-12-11T07:26:39.672Z",
   "tag_name": "v1.2.0",
   "name": "v1.2.0",
   "published_at": "2026-11-22T18:37:29.000Z",
   "assets": [
     {
       "name": "SMS-Launcher-Setup-1.2.0.exe",
-      "size": null,
-      "digest": null,
+      "size": 126103256,
+      "digest": "sha256:fffd2f047c7fc6d7b9eadde0a853af55dfd7389a581ff3aee232daad7a7144b9",
       "browser_download_url": "https://github.com/chasem-dev/sms-launcher/releases/download/v1.2.0/SMS-Launcher-Setup-1.2.0.exe",
       "platform": "windows"
+    },
+    {
+      "name": "SMS-Launcher.AppImage",
+      "size": 123410946,
+      "digest": "sha256:044b357ece22d1e026869cee48a801f026a5dc9ec2fd1be3e42f4389a0b0fc09",
+      "browser_download_url": "https://github.com/chasem-dev/sms-launcher/releases/download/v1.2.0/SMS-Launcher.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "SMS-Launcher-1.2.0-mac-universal.zip",
+      "size": 229587453,
+      "digest": "sha256:8a6b1482ef0bc3a4471a5a66d418789f39c5abcb863e5e5179f1d483d50a8e8f",
+      "browser_download_url": "https://github.com/chasem-dev/sms-launcher/releases/download/v1.2.0/SMS-Launcher-1.2.0-mac-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"60a81e2ea4c4dc78f21384105da0e096057b131be73a2880a4fb997fa030ef30\"",
+    "fetched_at": "2026-12-11T07:26:39.672Z",
+    "description": "Super Mario Sunshine Native PC Port Launcher",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-04T03:04:32.000Z",
+    "archived": false
+  }
 }

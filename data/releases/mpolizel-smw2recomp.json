@@ -1,18 +1,28 @@
 {
   "repository": "mpolizel/SMW2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"87e2e8a5e74dc1347edce0a2040e87ce7dc50cc83e5c35c890daa14d5f867c83\"",
+  "fetched_at": "2026-12-11T07:35:02.855Z",
   "tag_name": "v0.2.5",
-  "name": "v0.2.5",
+  "name": "Yoshi's Island Recomp 0.2.5",
   "published_at": "2026-12-08T12:15:56.000Z",
   "assets": [
     {
       "name": "yoshisisland-0.2.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 52759389,
+      "digest": "sha256:2651ea7ce0f5423a591c3e5756a911ca7527ad7546d925f78e8bfcec17d420e3",
       "browser_download_url": "https://github.com/mpolizel/SMW2Recomp/releases/download/v0.2.5/yoshisisland-0.2.5-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"af146bf2963a2703124bb6b01782a8b404d649926fe6d87d2792ad920ecbe1a6\"",
+    "fetched_at": "2026-12-11T07:35:02.855Z",
+    "description": "Super Mario World 2: Yoshi's Island",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T12:15:50.000Z",
+    "archived": false
+  }
 }

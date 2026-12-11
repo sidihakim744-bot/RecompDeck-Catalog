@@ -1,18 +1,28 @@
 {
   "repository": "ErasedSin/WARRIORS-OF-ROCK-Erased-Reboot-Version",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3856f4ff8e7edb2896c4a26b74e4575909f25271884c99ebbc10a7e62b405dad\"",
+  "fetched_at": "2026-12-11T07:28:58.388Z",
   "tag_name": "v3.1",
-  "name": "v3.1",
+  "name": "Erased Reboot Version 3.1",
   "published_at": "2026-11-21T12:40:55.000Z",
   "assets": [
     {
       "name": "Erased-Reboot-Version-v3.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 145425007,
+      "digest": "sha256:bb1acb874e457744636deef4bf9419d3efb7d77fe9328d53e12ae2b9e990d419",
       "browser_download_url": "https://github.com/ErasedSin/WARRIORS-OF-ROCK-Erased-Reboot-Version/releases/download/v3.1/Erased-Reboot-Version-v3.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e8311c15c83a4916d4b591b7dc00d1222790c8cd2e6a7695d7bd03fe025a8e7f\"",
+    "fetched_at": "2026-12-11T07:28:58.388Z",
+    "description": "Native recompilation of Guitar Hero: Warriors of Rock (Xbox 360) for PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-27T10:12:04.000Z",
+    "archived": false
+  }
 }

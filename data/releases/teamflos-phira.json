@@ -1,32 +1,42 @@
 {
   "repository": "TeamFlos/phira",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3ce95e57145b0c4fe4b36d1b52510855e59da3d9f1d1ef93fb1e00c3d7f9154e\"",
+  "fetched_at": "2026-12-11T07:41:17.758Z",
   "tag_name": "v0.8.3",
   "name": "v0.8.3",
   "published_at": "2026-11-04T06:22:05.000Z",
   "assets": [
     {
       "name": "Phira-windows-x86_64-v0.8.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 45195167,
+      "digest": "sha256:50e67cdfa31d3b6acbe53b5098f1e0b1754f834b7841652a6f61bfb1d4f16e9d",
       "browser_download_url": "https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-windows-x86_64-v0.8.3.zip",
       "platform": "windows"
     },
     {
       "name": "Phira-linux-x86_64-v0.8.3.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 42378063,
+      "digest": "sha256:46f1b010a865bfd21c2d225e83fde5fd5bc7d00582819f3424be19d936a4b209",
       "browser_download_url": "https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-linux-x86_64-v0.8.3.tar.gz",
       "platform": "linux"
     },
     {
       "name": "Phira-android-arm64-v8a-v0.8.3.apk",
-      "size": null,
-      "digest": null,
+      "size": 43835616,
+      "digest": "sha256:20f40f0ba7193f0033fcb3403e9ae75a85250036d21a04af45a9a802f317b283",
       "browser_download_url": "https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-android-arm64-v8a-v0.8.3.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4c14a363d0a033a0d9061ec1525754481dc25c61eb6d92a4a4f9b2e3ee8408c4\"",
+    "fetched_at": "2026-12-11T07:41:17.758Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-02T05:47:16.000Z",
+    "archived": false
+  }
 }

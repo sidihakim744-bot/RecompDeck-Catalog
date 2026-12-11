@@ -1,18 +1,35 @@
 {
   "repository": "linuxopt/mp4-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"772777aa86d78ea96889894c4071fa140e0daf2cd46d8476224792cf3d56ad8e\"",
+  "fetched_at": "2026-12-11T07:33:32.335Z",
   "tag_name": "v2026.11.23",
-  "name": "v2026.11.23",
+  "name": "Metroid Prime 4 Recomp — Linux AppImage and Windows (2026-11-23)",
   "published_at": "2026-11-23T02:55:57.000Z",
   "assets": [
     {
       "name": "MetroidPrime4Recomp-PC-v2026.11.23.0256.zip",
-      "size": null,
-      "digest": null,
+      "size": 79066195,
+      "digest": "sha256:e541497f1202a86a73ee17816a2b16fc48dc5c2d2c6682c28faa2455d7349fb6",
       "browser_download_url": "https://github.com/linuxopt/mp4-recomp/releases/download/v2026.11.23/MetroidPrime4Recomp-PC-v2026.11.23.0256.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Metroid_Prime_4_Recomp-x86_64.AppImage",
+      "size": 70822392,
+      "digest": "sha256:83063cbc46849ad77ff496aa6e4f6a40fcb980b1a12fedeb92ba4fb2f2effb01",
+      "browser_download_url": "https://github.com/linuxopt/mp4-recomp/releases/download/v2026.11.23/Metroid_Prime_4_Recomp-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fc76114006e21dbcb6b902c0b2942b58ca5b7b46a1cb3807deca72f9d184fc91\"",
+    "fetched_at": "2026-12-11T07:33:32.335Z",
+    "description": "Metroid Prime 4 Beyond for Linux as a self-contained AppImage —  MP4 Recomp's static recompilation, built from your own game files. No game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-23T02:55:57.000Z",
+    "archived": false
+  }
 }

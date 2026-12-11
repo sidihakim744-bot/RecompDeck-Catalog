@@ -1,18 +1,28 @@
 {
   "repository": "BioRhythmicStudios/Maximo-GTG",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ec231086e8b7998070930a4de022603336081f2a5c4f9e67f49681935287c174\"",
+  "fetched_at": "2026-12-11T07:25:49.977Z",
   "tag_name": "1.0.3",
-  "name": "1.0.3",
+  "name": "Maximo-GTG 1.0.3",
   "published_at": "2026-11-11T22:32:04.000Z",
   "assets": [
     {
       "name": "MaximoLauncher-1.0.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 2498288,
+      "digest": "sha256:42417812c0b723b70e1ec1ff6a2e96b13b296af937a1e30122e76e7483c2df6a",
       "browser_download_url": "https://github.com/BioRhythmicStudios/Maximo-GTG/releases/download/1.0.3/MaximoLauncher-1.0.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1b15f65d06bc2a8495a761e8749572e6adf2ab4d30d0993e07ea0c6f58dc25fa\"",
+    "fetched_at": "2026-12-11T07:25:49.977Z",
+    "description": "Static Recompilation of Maximo Ghosts To Glory",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-11T22:32:04.000Z",
+    "archived": false
+  }
 }

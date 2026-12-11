@@ -1,32 +1,42 @@
 {
   "repository": "phobos665/turok-evolution-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"233481c0a3cd3197212eb10f9e7dafd43a12ab61afbe2a57a873bd028476a750\"",
+  "fetched_at": "2026-12-11T07:37:41.504Z",
   "tag_name": "v0.3.1",
   "name": "v0.3.1",
   "published_at": "2026-10-27T12:15:05.000Z",
   "assets": [
     {
       "name": "turok-v0.3.1-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 157414429,
+      "digest": "sha256:0cedd1dd3fa54cac6e4d5466b674be7fc5aad05ecf3db6c6716fcab146a225bd",
       "browser_download_url": "https://github.com/phobos665/turok-evolution-recomp/releases/download/v0.3.1/turok-v0.3.1-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "turok-v0.3.1-linux-x86_64.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 122738652,
+      "digest": "sha256:d2f6c086bbd0881d6566b979cc68bed29c5af6d6c4948363b9b2f39400fc3cb9",
       "browser_download_url": "https://github.com/phobos665/turok-evolution-recomp/releases/download/v0.3.1/turok-v0.3.1-linux-x86_64.tar.xz",
       "platform": "linux"
     },
     {
       "name": "turok-v0.3.1-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 89126175,
+      "digest": "sha256:68fb99380dc1ca315eda48cca432b51863958d26fb8fa0d7620f5c566359aa85",
       "browser_download_url": "https://github.com/phobos665/turok-evolution-recomp/releases/download/v0.3.1/turok-v0.3.1-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e73b533c4d69534142a13490112143f8105427ce31de119e8c5b6a34f312bc05\"",
+    "fetched_at": "2026-12-11T07:37:41.504Z",
+    "description": "Static Recompilation of Turok Evolution from Original Xbox",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-02T20:40:15.000Z",
+    "archived": false
+  }
 }

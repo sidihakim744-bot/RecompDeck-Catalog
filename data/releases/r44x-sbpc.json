@@ -1,25 +1,35 @@
 {
   "repository": "r44x/sbpc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4e5c0b8ac9ff11986d58741608263519b3f8ea88110cd8cfb1b3b8a9e13072bd\"",
+  "fetched_at": "2026-12-11T07:38:15.273Z",
   "tag_name": "v0.4.2",
-  "name": "v0.4.2",
+  "name": "SBPC 0.4.2",
   "published_at": "2026-12-09T23:42:27.000Z",
   "assets": [
     {
       "name": "SBPC-0.4.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3720418,
+      "digest": "sha256:b06da4af1fca898db4e56f6e264f1cf0f689aae40b405ce76f29d1b16f5137ad",
       "browser_download_url": "https://github.com/r44x/sbpc/releases/download/v0.4.2/SBPC-0.4.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "SBPC-0.4.2-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 3123704,
+      "digest": "sha256:f4477eec05d7e6e61f10a16062be6e759f34431cbca4815488350b4c314dd4ec",
       "browser_download_url": "https://github.com/r44x/sbpc/releases/download/v0.4.2/SBPC-0.4.2-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b7bd02d5053122ad99721f884964cc07cd7eed19a187e5d16dfb3fbae407bde9\"",
+    "fetched_at": "2026-12-11T07:38:15.273Z",
+    "description": "A native PC port of Saturn Bomberman (Sega Saturn), built from your own game dump.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-09T23:42:26.000Z",
+    "archived": false
+  }
 }

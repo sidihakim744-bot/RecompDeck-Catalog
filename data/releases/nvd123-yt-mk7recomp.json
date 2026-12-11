@@ -1,25 +1,42 @@
 {
   "repository": "nvd123-YT/MK7Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v1.2.2",
-  "name": "v1.2.2",
-  "published_at": "2026-12-09T18:16:42.000Z",
+  "etag": "W/\"55de393a60bd8fd2c7803167c8594cc0f5476bade812b9ad6e95674ae2b770d7\"",
+  "fetched_at": "2026-12-11T07:36:20.280Z",
+  "tag_name": "v1.2.3",
+  "name": "Mario Kart 7 Recompiled v1.2.3",
+  "published_at": "2026-12-10T21:36:34.000Z",
   "assets": [
     {
       "name": "mario-kart-7-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/nvd123-YT/MK7Recomp/releases/download/v1.2.2/mario-kart-7-windows-x86_64.zip",
+      "size": 81472158,
+      "digest": "sha256:a9173a8fe7917e7f578a383a16ecce66f5428d3dd65b878fd36ab619b8f3ddf7",
+      "browser_download_url": "https://github.com/nvd123-YT/MK7Recomp/releases/download/v1.2.3/mario-kart-7-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "mario-kart-7-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/nvd123-YT/MK7Recomp/releases/download/v1.2.2/mario-kart-7-linux-x86_64.tar.gz",
+      "size": 86571268,
+      "digest": "sha256:c70a26b5c0cec0784bd0971c757a60becad7d8dc471d5d7a5850bd232cab9efe",
+      "browser_download_url": "https://github.com/nvd123-YT/MK7Recomp/releases/download/v1.2.3/mario-kart-7-linux-x86_64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "mario-kart-7-macos-arm64.zip",
+      "size": 43750359,
+      "digest": "sha256:30b511f96c80fc3a06974190e789b4ce4e4f4d33904b14ae96855d9e9d9d3781",
+      "browser_download_url": "https://github.com/nvd123-YT/MK7Recomp/releases/download/v1.2.3/mario-kart-7-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4b8f97fa5393ceaa8b3d1ae03f8e2a6a623e3845a4b8d9b19de5513f04499f60\"",
+    "fetched_at": "2026-12-11T07:36:20.280Z",
+    "description": "MARIO KART 7 RECOMPILED (includes mod support, CTGP 7 support not confirmed)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T21:23:29.000Z",
+    "archived": false
+  }
 }

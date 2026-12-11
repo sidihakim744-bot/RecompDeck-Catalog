@@ -1,18 +1,28 @@
 {
   "repository": "Dooder64/wave-race-64-vr",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2140c4c7ee8b23707f4f0675b5a30eb47fde83a454308eef8ccecf4c00f806f4\"",
+  "fetched_at": "2026-12-11T07:28:07.887Z",
   "tag_name": "v1.4.0-vr",
-  "name": "v1.4.0-vr",
+  "name": "Wave Race 64: Recompiled, PC VR edition 1.4.0 (the final update)",
   "published_at": "2026-11-08T03:21:35.000Z",
   "assets": [
     {
       "name": "WaveRace64Recomp-1.4.0-vr-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 413777170,
+      "digest": "sha256:1cc2716c99f3fea3e413b87c90e651a8117c6d559690fdaf0950e5ef7fc30681",
       "browser_download_url": "https://github.com/Dooder64/wave-race-64-vr/releases/download/v1.4.0-vr/WaveRace64Recomp-1.4.0-vr-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f34fe79a409ce7237bef56b39f8ef614e57566f39b3e05258ef195b64650d7f6\"",
+    "fetched_at": "2026-12-11T07:28:07.887Z",
+    "description": "Wave Race 64: Recompiled in PC VR. Seated stereo VR through OpenXR, first person, Free Roam and course options.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-08T03:13:29.000Z",
+    "archived": false
+  }
 }

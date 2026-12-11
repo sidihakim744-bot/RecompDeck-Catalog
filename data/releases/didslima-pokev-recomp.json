@@ -1,25 +1,35 @@
 {
   "repository": "didslima/PokeV-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1de9f8c101590860c1e418289e43fcb861bcb52751bc4470f4ad42cfc3db5837\"",
+  "fetched_at": "2026-12-11T07:27:56.301Z",
   "tag_name": "v0.16.0",
-  "name": "v0.16.0",
+  "name": "PokeV-Recomp v0.16.0",
   "published_at": "2026-12-10T11:08:12.000Z",
   "assets": [
     {
       "name": "PokeV-Recomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 278279285,
+      "digest": "sha256:237aa9b70dc736fbe108b9c32927e07465adb1ac331e56b0a27188e4d7ad83ff",
       "browser_download_url": "https://github.com/didslima/PokeV-Recomp/releases/download/v0.16.0/PokeV-Recomp-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "PokeV-Recomp-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 159574520,
+      "digest": "sha256:98d7dedc677855ca3629aaab9e5514b7493a19a3484ae66f5fbe089da4248abc",
       "browser_download_url": "https://github.com/didslima/PokeV-Recomp/releases/download/v0.16.0/PokeV-Recomp-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"18a598a55d733069d75ebef49a38c118040117f43051f9e5eda15e57d100de3b\"",
+    "fetched_at": "2026-12-11T07:27:56.301Z",
+    "description": "Native PC port and static recompiler for Pokémon Violet & Scarlet (Vulkan) — multi-game launcher, cheats, shared mods, independent saves",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T07:14:58.000Z",
+    "archived": false
+  }
 }

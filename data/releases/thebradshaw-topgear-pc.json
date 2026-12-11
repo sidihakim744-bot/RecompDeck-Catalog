@@ -1,25 +1,35 @@
 {
   "repository": "thebradshaw/topgear-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"17aeb1a51cfd523db96ad87fa1dbedb2dd9ec69a2c4313ecae9e2fb1c4661c70\"",
+  "fetched_at": "2026-12-11T07:41:50.928Z",
   "tag_name": "v2.2.0",
-  "name": "v2.2.0",
+  "name": "Top Gear PC v2.2.0",
   "published_at": "2026-12-09T19:20:42.000Z",
   "assets": [
     {
       "name": "topgear-pc-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4146757,
+      "digest": "sha256:78e9763aba943e8ee45a18e4afab6321fa5e98a3f3d8834ac6ade23bfc4715ee",
       "browser_download_url": "https://github.com/thebradshaw/topgear-pc/releases/download/v2.2.0/topgear-pc-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "topgear-pc-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 3293702,
+      "digest": "sha256:2ecdc2f6f25959bca52e7589f5667034624951f03d47ac4cc62cb8137386cae6",
       "browser_download_url": "https://github.com/thebradshaw/topgear-pc/releases/download/v2.2.0/topgear-pc-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b5fdf30fd2089b85dde082f990c5abf6ce194b3bb327a829dd38a5268fdf0997\"",
+    "fetched_at": "2026-12-11T07:41:50.928Z",
+    "description": "Top Gear SNES Port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T18:08:01.000Z",
+    "archived": false
+  }
 }

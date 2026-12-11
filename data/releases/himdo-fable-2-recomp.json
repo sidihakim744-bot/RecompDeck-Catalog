@@ -1,18 +1,28 @@
 {
   "repository": "himdo/Fable-2-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1fd8efed05aaa4979d648019ecdfde8447ad6e22b6ca0c46c8add6c31467dfcb\"",
+  "fetched_at": "2026-12-11T07:30:47.556Z",
   "tag_name": "1.6.1",
-  "name": "1.6.1",
+  "name": "1.6.1 Hotfix 1",
   "published_at": "2026-11-15T20:38:46.000Z",
   "assets": [
     {
       "name": "Fable_2_recomp_v1.6.1_windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 106865707,
+      "digest": "sha256:b7d573bbfae5ca6d547f694b37573d2fc50424cf9432bffe6ef7dae202ca6ebc",
       "browser_download_url": "https://github.com/himdo/Fable-2-Recomp/releases/download/1.6.1/Fable_2_recomp_v1.6.1_windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8916ae76db8f1e3120558864f936b3c9cfe89bf91eef2454a5bb10b018a5aacc\"",
+    "fetched_at": "2026-12-11T07:30:47.556Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T05:03:56.000Z",
+    "archived": false
+  }
 }

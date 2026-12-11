@@ -1,18 +1,35 @@
 {
   "repository": "Grunttanamo/KarPur",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7d85d275896af51b2cc28413d6c882d714b0303f41d4b5b12707b8adcc71fb09\"",
+  "fetched_at": "2026-12-11T07:30:15.083Z",
   "tag_name": "v0.4.6.10",
-  "name": "v0.4.6.10",
+  "name": "Launcher 0.4.6.10",
   "published_at": "2026-12-04T22:16:53.000Z",
   "assets": [
     {
       "name": "KarPur-Launcher.exe",
-      "size": null,
-      "digest": null,
+      "size": 84889714,
+      "digest": "sha256:1b4138f6e54f798e42169a95945ba2ac54310e45e6ba2b7058ab585cf5f71d46",
       "browser_download_url": "https://github.com/Grunttanamo/KarPur/releases/download/v0.4.6.10/KarPur-Launcher.exe",
       "platform": "windows"
+    },
+    {
+      "name": "KarPur-Linux-Launcher.AppImage",
+      "size": 279882232,
+      "digest": "sha256:99494b0725763efeee50c4bf7d1fa2261d8268cae11e7c983c5f9580dc8c9177",
+      "browser_download_url": "https://github.com/Grunttanamo/KarPur/releases/download/v0.4.6.10/KarPur-Linux-Launcher.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"26ca2d7c2e5a0091d6e6daa81f09fba7ffa9ec0e31911a0cfb88a072ba270760\"",
+    "fetched_at": "2026-12-11T07:30:15.083Z",
+    "description": "Native Windows port of Pokémon Scarlet/Violet (Switch), static recompilation, built on LAS Recomp and TotK Recomp. No game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-05T14:02:25.000Z",
+    "archived": false
+  }
 }

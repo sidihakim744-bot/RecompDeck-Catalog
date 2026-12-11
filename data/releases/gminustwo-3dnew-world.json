@@ -1,32 +1,42 @@
 {
   "repository": "gminustwo/3dnew-world",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v1.3.3",
-  "name": "v1.3.3",
-  "published_at": "2026-12-10T04:53:33.000Z",
+  "etag": "W/\"a269987b2977de0519b0810ca49dada230a389dcf5347c6b10e3acf84a8d2093\"",
+  "fetched_at": "2026-12-11T07:29:53.183Z",
+  "tag_name": "v1.3.4",
+  "name": "3DNewWorld v1.3.4",
+  "published_at": "2026-12-11T02:38:22.000Z",
   "assets": [
     {
-      "name": "3DNewWorld-v1.3.3-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/gminustwo/3dnew-world/releases/download/v1.3.3/3DNewWorld-v1.3.3-windows.zip",
+      "name": "3DNewWorld-v1.3.4-windows.zip",
+      "size": 122888076,
+      "digest": "sha256:1d1ae7024c4b396fb23c15336bf23cf768679ece6f9341f0de0129f8a35f2b53",
+      "browser_download_url": "https://github.com/gminustwo/3dnew-world/releases/download/v1.3.4/3DNewWorld-v1.3.4-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "3DNewWorld-v1.3.3-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/gminustwo/3dnew-world/releases/download/v1.3.3/3DNewWorld-v1.3.3-linux-x86_64.AppImage",
+      "name": "3DNewWorld-v1.3.4-linux-x86_64.AppImage",
+      "size": 86895096,
+      "digest": "sha256:91e44fc7501c265d3dffe6914902f0d880ba8dd078b5ddf5eb9f536156ce1aee",
+      "browser_download_url": "https://github.com/gminustwo/3dnew-world/releases/download/v1.3.4/3DNewWorld-v1.3.4-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "3DWorldRecomp-v1.3.0-android.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/gminustwo/3dnew-world/releases/download/v1.3.3/3DWorldRecomp-v1.3.0-android.apk",
-      "platform": "android"
+      "name": "3DNewWorld-v1.3.4-macOS.dmg",
+      "size": 93886270,
+      "digest": "sha256:c93f7dc27bdd6d10e10d52e8af158d8a660931e059a271d3ffcb054a73ffb918",
+      "browser_download_url": "https://github.com/gminustwo/3dnew-world/releases/download/v1.3.4/3DNewWorld-v1.3.4-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fd92bee808e8a8882cafeb41f75e373b07b506d3185b48e73e69f1cbcf8174f6\"",
+    "fetched_at": "2026-12-11T07:29:53.183Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T02:38:21.000Z",
+    "archived": false
+  }
 }

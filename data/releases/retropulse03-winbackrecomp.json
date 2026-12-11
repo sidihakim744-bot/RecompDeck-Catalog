@@ -1,18 +1,28 @@
 {
   "repository": "RetroPulse03/WinBackRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"973a8c214ed4ff8bb927622a99a1c49c8b5f97b3179582676bccff67a897b0f5\"",
+  "fetched_at": "2026-12-11T07:38:53.349Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "WinBack Recompiled v0.3.0",
   "published_at": "2026-11-07T22:45:22.000Z",
   "assets": [
     {
       "name": "WinBackRecompiled-v0.3.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16708850,
+      "digest": "sha256:9da55ae09d3414d6bd137562f8a3ae3072b5d5075b6eab29c72f69763823def3",
       "browser_download_url": "https://github.com/RetroPulse03/WinBackRecomp/releases/download/v0.3.0/WinBackRecompiled-v0.3.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a8a19a7b560306cbe286db62972a89a46c88709502291d1313aae1ba02795dcb\"",
+    "fetched_at": "2026-12-11T07:38:53.349Z",
+    "description": "Native PC port of WinBack: Covert Operations (N64) via static recompilation. ROM not included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-09T17:09:22.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Stormy1701/dd2enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"882f82523877846a01bc8f4988da2ffd5d3f04f37c450ec285a7d5e7e4ea6f1f\"",
+  "fetched_at": "2026-12-11T07:40:50.884Z",
   "tag_name": "v0.1.6",
-  "name": "v0.1.6",
+  "name": "Destruction Derby 2 - Recompiled 0.1.6",
   "published_at": "2026-12-03T19:38:31.000Z",
   "assets": [
     {
       "name": "dd2recomp-0.1.6-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 89182915,
+      "digest": "sha256:a6c7e81db3be317ab402023acb992bd53d29470488005663d9ab47b26ab29d59",
       "browser_download_url": "https://github.com/Stormy1701/dd2enhanced/releases/download/v0.1.6/dd2recomp-0.1.6-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d1e34daa4606d4e7b30b27727afa76cd37efc3bf5de6dd57c1fb843583b803ed\"",
+    "fetched_at": "2026-12-11T07:40:50.884Z",
+    "description": "Destruction Derby 2 (PS1) statically recompiled for Windows: 1440p widescreen, HD HUD and menus, modern controllers. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T19:38:31.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,48 @@
 {
   "repository": "bibendovsky/bstone",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6dc89513f0e4d0aea8d797442b7fe9d7025537e0ee42e100e8cc248c34cdb8ac\"",
+  "fetched_at": "2026-12-11T07:25:46.940Z",
   "tag_name": "v1.3.4",
   "name": "v1.3.4",
   "published_at": "2026-05-27T17:55:04.000Z",
   "assets": [
     {
       "name": "bstone-1.3.4+e65a6b40-win32.zip",
-      "size": null,
-      "digest": null,
+      "size": 2064343,
+      "digest": "sha256:322d2a9621a3308f18f16ece3bb643e4f33d7ec6ca0f05481a55defef791992e",
       "browser_download_url": "https://github.com/bibendovsky/bstone/releases/download/v1.3.4/bstone-1.3.4%2Be65a6b40-win32.zip",
       "platform": "windows"
+    },
+    {
+      "name": "bstone-1.3.4+e65a6b40-Linux.zip",
+      "size": 2242517,
+      "digest": "sha256:a3f5d6dac7125e35226c7eb483d33cbf57fe77b474b052538b18d349536efbbf",
+      "browser_download_url": "https://github.com/bibendovsky/bstone/releases/download/v1.3.4/bstone-1.3.4%2Be65a6b40-Linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "bstone-1.3.4+e65a6b40-Darwin.zip",
+      "size": 1557149,
+      "digest": "sha256:0c12f5b0ef1b0bde07d600fdaf778cdab8efab089603406408fc7a7d7b3b8337",
+      "browser_download_url": "https://github.com/bibendovsky/bstone/releases/download/v1.3.4/bstone-1.3.4%2Be65a6b40-Darwin.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"363c07e49b2854d6fcf1a9355808d3200686e2d6ea56fcde31d14970622152e6\"",
+    "fetched_at": "2026-12-11T07:25:46.940Z",
+    "description": "Unofficial source port for Blake Stone series",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "blake-stone",
+      "c-plus-plus-14",
+      "sdl2",
+      "source-port",
+      "unofficial"
+    ],
+    "pushed_at": "2026-08-08T20:23:29.000Z",
+    "archived": false
+  }
 }

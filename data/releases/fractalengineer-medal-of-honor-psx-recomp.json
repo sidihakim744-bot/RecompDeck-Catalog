@@ -1,18 +1,28 @@
 {
   "repository": "FractalEngineer/Medal-Of-Honor-PSX-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"59cf24dd946aea273d88824b2836406a1c7699eebb04a595f14f80953c33eae9\"",
+  "fetched_at": "2026-12-11T07:29:23.363Z",
   "tag_name": "v0.1.7",
-  "name": "v0.1.7",
+  "name": "Medal of Honor Recompiled + Full 6dof VR + Mouse/Keyboard - v0.1.7 Alpha",
   "published_at": "2026-11-09T00:04:07.000Z",
   "assets": [
     {
       "name": "moh-0.1.7-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 27346765,
+      "digest": "sha256:316444fb1bc2afe710a0feb5adae5434776ba6a6e43894ddeb1fe21080b1ef71",
       "browser_download_url": "https://github.com/FractalEngineer/Medal-Of-Honor-PSX-Recomp/releases/download/v0.1.7/moh-0.1.7-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e8c963efe391b065fcb70b1d24f4144a39633054ff940170c02671a0b56dbd58\"",
+    "fetched_at": "2026-12-11T07:29:23.363Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T12:21:47.000Z",
+    "archived": false
+  }
 }

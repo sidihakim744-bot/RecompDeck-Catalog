@@ -1,18 +1,35 @@
 {
   "repository": "djultra64/ClayFighter64",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"85379b4e47a855ec427fdff92afa276052c35fde849379bb493522d5035936a8\"",
+  "fetched_at": "2026-12-11T07:28:02.568Z",
   "tag_name": "v2.1.1",
-  "name": "v2.1.1",
+  "name": "ClayFighter 64 2.1.1",
   "published_at": "2026-10-27T23:10:04.000Z",
   "assets": [
     {
       "name": "clayfighter64-2.1.1-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28647470,
+      "digest": "sha256:3a73c8f549d416040848ce8aa14b3d9af3f7d02980fdb26be4303d26e1037748",
       "browser_download_url": "https://github.com/djultra64/ClayFighter64/releases/download/v2.1.1/clayfighter64-2.1.1-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "clayfighter64-2.1.1-linux-x86_64.tar.gz",
+      "size": 30811067,
+      "digest": "sha256:400cd84a5dc10dcb2a67e5b84adcce74a0180c57496141a6bbfe368ce786f0d2",
+      "browser_download_url": "https://github.com/djultra64/ClayFighter64/releases/download/v2.1.1/clayfighter64-2.1.1-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8c26b54561109c4be2eb5f45754d7bd845ee98b118be27b73fec84bb353a2a3a\"",
+    "fetched_at": "2026-12-11T07:28:02.568Z",
+    "description": "ClayFighter 64: native Linux and Windows fusion of ClayFighter 63⅓ gameplay and Sculptor's Cut characters, by djultra64",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-27T23:10:03.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,46 @@
 {
   "repository": "alondero/kirbysdreamcourse-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2843e860e55d7330b4aec4864628183ff7e74b6ec5c507b869893a94f555161d\"",
+  "fetched_at": "2026-12-11T07:24:51.050Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "Kirby's Dream Course Recompiled v0.5.0 (Windows, Linux & Android)",
   "published_at": "2026-12-08T13:02:21.000Z",
   "assets": [
     {
       "name": "kirbysdreamcourse-recomp-v0.5.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6515097,
+      "digest": "sha256:e92bcc0c37c9950c117049ffc54be26b46b65d2667f51c36fa929fe415a10ec5",
       "browser_download_url": "https://github.com/alondero/kirbysdreamcourse-recomp/releases/download/v0.5.0/kirbysdreamcourse-recomp-v0.5.0-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "kirbysdreamcourse-recomp-v0.5.0-linux-x64.tar.gz",
+      "size": 5730444,
+      "digest": "sha256:1df2fdde89efde37dcc30478b6dcc604dd3c22eded3fc2fff9a4424c6b6dd316",
+      "browser_download_url": "https://github.com/alondero/kirbysdreamcourse-recomp/releases/download/v0.5.0/kirbysdreamcourse-recomp-v0.5.0-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "kirbysdreamcourse-recomp-v0.5.0-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 14459135,
+      "digest": "sha256:6da53f15d4910bf862217d55ba8de0502d8ebb011ba4c3006466d9502f0e1520",
       "browser_download_url": "https://github.com/alondero/kirbysdreamcourse-recomp/releases/download/v0.5.0/kirbysdreamcourse-recomp-v0.5.0-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"13d0fc0c117f6c1920e4d1170a16855ea63836974473b518296f632acd81ce8e\"",
+    "fetched_at": "2026-12-11T07:24:51.050Z",
+    "description": "Feature-enhanced static Recompilation of Kirby's Dream Course, made with SNESRecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "kirby",
+      "snes",
+      "snesrecomp"
+    ],
+    "pushed_at": "2026-12-09T21:32:20.000Z",
+    "archived": false
+  }
 }

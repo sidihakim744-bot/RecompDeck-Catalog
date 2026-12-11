@@ -1,18 +1,42 @@
 {
   "repository": "TechnicallyComputers/Metal-Slug-X-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"69b8764c7b86883ee18a263090a03c5a0524a54581383e39e3ffa425e87d8a9a\"",
+  "fetched_at": "2026-12-11T07:41:22.098Z",
   "tag_name": "v0.1.21",
-  "name": "v0.1.21",
+  "name": "Metal Slug X Recompiled v0.1.21",
   "published_at": "2026-10-01T06:29:18.000Z",
   "assets": [
     {
       "name": "msx-0.1.21-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 31392339,
+      "digest": "sha256:b1f8561e3be0194462abb4d779b575287beba67c29bd1cded67f03d4cf6f3363",
       "browser_download_url": "https://github.com/TechnicallyComputers/Metal-Slug-X-Recomp/releases/download/v0.1.21/msx-0.1.21-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "msx-0.1.21-linux-x64.zip",
+      "size": 54022610,
+      "digest": "sha256:dfcd42f8e285fd5bc4d7d04bd14124ada073ba1fea137ef9fa17b4727e887027",
+      "browser_download_url": "https://github.com/TechnicallyComputers/Metal-Slug-X-Recomp/releases/download/v0.1.21/msx-0.1.21-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "msx-0.1.21-macos-arm64.zip",
+      "size": 29301763,
+      "digest": "sha256:8c88f0f3c83543901bac8193c50ef0562515012ec3a013cd9125742ed6794872",
+      "browser_download_url": "https://github.com/TechnicallyComputers/Metal-Slug-X-Recomp/releases/download/v0.1.21/msx-0.1.21-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c3d43c02b8f450cdd1547ddbf70ddf442d4f806e7a35ff70e8c5a332e14adf2a\"",
+    "fetched_at": "2026-12-11T07:41:22.098Z",
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-10T07:57:28.000Z",
+    "archived": false
+  }
 }

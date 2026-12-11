@@ -1,18 +1,28 @@
 {
   "repository": "cesarboss2022/CourierCrisisRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a526b752c4f681597cab67fe9883411497cc4c85f0cdcd85fbac558f5cdf7daa\"",
+  "fetched_at": "2026-12-11T07:26:36.998Z",
   "tag_name": "v0.2.1",
   "name": "v0.2.1",
   "published_at": "2026-11-10T00:57:18.000Z",
   "assets": [
     {
       "name": "CourierCrisisRecomp-win-Portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 31030518,
+      "digest": "sha256:bcc5d427929a7e3bff9b817d3e1a4703e6feb98884a8ab17f63f0a961620e3bc",
       "browser_download_url": "https://github.com/cesarboss2022/CourierCrisisRecomp/releases/download/v0.2.1/CourierCrisisRecomp-win-Portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f793cad42e62e4a65aa8de55c2d98d04f3f6697ce258503ebfff46768860529c\"",
+    "fetched_at": "2026-12-11T07:26:36.998Z",
+    "description": "Courier Crisis (PlayStation, 1997) recompiled for Windows: widescreen, 60 FPS, increased resolution and gamepad support",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-30T03:57:07.000Z",
+    "archived": false
+  }
 }

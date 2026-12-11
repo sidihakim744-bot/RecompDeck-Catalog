@@ -1,18 +1,28 @@
 {
   "repository": "bangmcpe3321/sp2recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"26985b1e546e9ce474ce9126ffc321f55e126ac601420f4ed74c01788119c77c\"",
+  "fetched_at": "2026-12-11T07:25:32.995Z",
   "tag_name": "v1.0.5",
   "name": "v1.0.5",
   "published_at": "2026-12-04T17:41:22.000Z",
   "assets": [
     {
       "name": "sp2recomp-v1.0.5-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 217926654,
+      "digest": "sha256:7de7e7c4567ad29e967d5cb5a5f3aa3177408ff29a4433bf5cb8b2f5b433b3b9",
       "browser_download_url": "https://github.com/bangmcpe3321/sp2recomp/releases/download/v1.0.5/sp2recomp-v1.0.5-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2ce3c9b6726b359f41f64c3015bffedba857a46fbfb3e0c09304718bd71560da\"",
+    "fetched_at": "2026-12-11T07:25:32.995Z",
+    "description": "An unofficial, experimental attempt to port Splatoon 2 to PC using AI. This project explores the game’s code, assets, and functionality for research and educational purposes. It is not affiliated with or endorsed by Nintendo.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T17:41:22.000Z",
+    "archived": false
+  }
 }

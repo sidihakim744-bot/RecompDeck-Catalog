@@ -1,18 +1,28 @@
 {
   "repository": "BigSnek9/wario-world-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"84ade810b1e9d127149826f764d96bbabb550a6241dc6cbb3dc63c56de9a9294\"",
+  "fetched_at": "2026-12-11T07:25:49.566Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "Wario World Recomp v1.1",
   "published_at": "2026-11-30T07:53:39.000Z",
   "assets": [
     {
       "name": "WarioWorldRecomp-v1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 56577880,
+      "digest": "sha256:0ee753ae8c6f1d5c8c684c57844399ee69f44c89fe67d1dad186223be23d6225",
       "browser_download_url": "https://github.com/BigSnek9/wario-world-recomp/releases/download/v1.1/WarioWorldRecomp-v1.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7bb4b738aa60d35a72d8d948272da99b9bcaba6b3020e182469a53ce7eaa61d7\"",
+    "fetched_at": "2026-12-11T07:25:49.566Z",
+    "description": "Native Windows static recompilation of Wario World (GameCube) - made entirely by Claude. Bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-30T07:53:43.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "speedydevil007/road-sdl2-rash",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a7b1d88fce05cc1d04420211c284a4c4bc29143225fa7d1bd6a071cf2548be26\"",
+  "fetched_at": "2026-12-11T07:40:36.715Z",
   "tag_name": "v1.3.1",
-  "name": "v1.3.1",
+  "name": "v1.3.1 — Sound Mix",
   "published_at": "2026-12-07T13:26:10.000Z",
   "assets": [
     {
       "name": "road-sdl2-rash-v1.3.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 31830558,
+      "digest": "sha256:a6cfc89397246c281dfef906028b9244a0133bf6aef44d30c3db79146333658b",
       "browser_download_url": "https://github.com/speedydevil007/road-sdl2-rash/releases/download/v1.3.1/road-sdl2-rash-v1.3.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "road-sdl2-rash-v1.3.1-linux-x64.tar.gz",
+      "size": 36853808,
+      "digest": "sha256:cd282587018636be23dbe89af6e8eb2fc2ae712f3496f75af5082fc81261465f",
+      "browser_download_url": "https://github.com/speedydevil007/road-sdl2-rash/releases/download/v1.3.1/road-sdl2-rash-v1.3.1-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e2509e76a8decf682f44b5e72f8f1ed49288d45959ab4db3f4433d679a1f4793\"",
+    "fetched_at": "2026-12-11T07:40:36.715Z",
+    "description": "Modern native 64-bit C port and WebAssembly release of Road Rash (1996 PC). Runs natively on Windows 10/11, Linux, Steam Deck, and Web Browsers via SDL2. Features gamepad support,   1280x960 high-res rendering, SoundFont audio, in-game options overlay, and real-time physics/AI modding",
+    "homepage": "https://speedydevil007.github.io/road-sdl2-rash/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T13:25:38.000Z",
+    "archived": false
+  }
 }

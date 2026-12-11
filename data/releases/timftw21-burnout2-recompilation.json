@@ -1,18 +1,42 @@
 {
   "repository": "timftw21/burnout2-recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7e3c8cd980e3e0d1070456f6f3603b533a89b38ca2a0509a82a4fb020271e9c1\"",
+  "fetched_at": "2026-12-11T07:42:18.833Z",
   "tag_name": "v1.16.0",
-  "name": "v1.16.0",
+  "name": "1.16.0 — European release, HUD outlines and 60 Hz timing",
   "published_at": "2026-12-01T01:42:54.000Z",
   "assets": [
     {
       "name": "Installation.zip",
-      "size": null,
-      "digest": null,
+      "size": 1318409,
+      "digest": "sha256:c37c991ee13060c67018ad86a1cd3703f5db9ff10824b500fc6ed57067a1c1c5",
       "browser_download_url": "https://github.com/timftw21/burnout2-recompilation/releases/download/v1.16.0/Installation.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Burnout2-x86_64.AppImage",
+      "size": 27847160,
+      "digest": "sha256:36ac1ffa8f11f0141b3e32405841d8b4f04b43cdcbb6d4782d4e668e52025696",
+      "browser_download_url": "https://github.com/timftw21/burnout2-recompilation/releases/download/v1.16.0/Burnout2-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Burnout2-macOS-AppleSilicon.dmg",
+      "size": 43620182,
+      "digest": "sha256:030aed62724149753c50fa237caae4647bc14c18e4fe3931f18edc50b1ccee82",
+      "browser_download_url": "https://github.com/timftw21/burnout2-recompilation/releases/download/v1.16.0/Burnout2-macOS-AppleSilicon.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"037e299126d6b64ab7f12ebc0246fe4a538bf65dd08ef032f7877d6d8939657e\"",
+    "fetched_at": "2026-12-11T07:42:18.833Z",
+    "description": "A static recompilation of Burnout 2: Point of Impact for the original Xbox.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T01:31:44.000Z",
+    "archived": false
+  }
 }

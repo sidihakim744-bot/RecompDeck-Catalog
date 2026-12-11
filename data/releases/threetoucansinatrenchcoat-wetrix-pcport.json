@@ -1,18 +1,28 @@
 {
   "repository": "ThreeToucansInATrenchcoat/Wetrix-PCPort",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"25fa54e7e9bf8b5beacd2cba73f7d57d4f125e5d469da061aa701552069bd921\"",
+  "fetched_at": "2026-12-11T07:42:16.056Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Wetrix Recompiled 0.1.1",
   "published_at": "2026-11-03T11:15:03.000Z",
   "assets": [
     {
       "name": "WetrixRecompiled-0.1.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 49717710,
+      "digest": "sha256:b4973b2babe77fd47a2b79f3ab2c9bd9605c30985bdf3678f02e0d9241483910",
       "browser_download_url": "https://github.com/ThreeToucansInATrenchcoat/Wetrix-PCPort/releases/download/v0.1.1/WetrixRecompiled-0.1.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7f1cab3603ad8853ef042aade30118e784c1459e86fa5e5562963f57464af321\"",
+    "fetched_at": "2026-12-11T07:42:16.056Z",
+    "description": "Wetrix N64 static recompilation with native controls, high frame-rate rendering and optional HD artwork.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-08T15:29:29.000Z",
+    "archived": false
+  }
 }

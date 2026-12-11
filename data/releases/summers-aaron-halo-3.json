@@ -1,32 +1,42 @@
 {
   "repository": "summers-aaron/halo-3",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c9c1dcf2e389e49188a9fd912003a4042a69eeeb0f5f3ef0d2f415788d93e624\"",
+  "fetched_at": "2026-12-11T07:40:57.716Z",
   "tag_name": "v0.11.2",
-  "name": "v0.11.2",
+  "name": "Halo 3 v0.11.2",
   "published_at": "2026-12-09T19:59:55.000Z",
   "assets": [
     {
       "name": "Halo3-Windows-Portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 19200818,
+      "digest": "sha256:d90f3ed09b7a4a04977ed6c9215b384176c78786048b0f02da1dfb26d8d56380",
       "browser_download_url": "https://github.com/summers-aaron/halo-3/releases/download/v0.11.2/Halo3-Windows-Portable.zip",
       "platform": "windows"
     },
     {
       "name": "Halo3-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 19102200,
+      "digest": "sha256:771b3500caafc7f961667f17f1425b1305d7f783593295082388f872c3648338",
       "browser_download_url": "https://github.com/summers-aaron/halo-3/releases/download/v0.11.2/Halo3-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "Halo3-Android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 49769613,
+      "digest": "sha256:eff6d4af167d674beb6ad1f31623f5086a0c0f7a4d2a3c27e2cdecce2e8f5fa1",
       "browser_download_url": "https://github.com/summers-aaron/halo-3/releases/download/v0.11.2/Halo3-Android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"539a37b04f7ad39267a5d25da006cb8bd3cc6f79c620116c1de37b79303a5e71\"",
+    "fetched_at": "2026-12-11T07:40:57.716Z",
+    "description": "Halo 3 PC Port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T04:21:29.000Z",
+    "archived": false
+  }
 }

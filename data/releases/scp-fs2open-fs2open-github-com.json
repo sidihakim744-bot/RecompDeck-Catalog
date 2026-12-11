@@ -1,32 +1,37 @@
 {
   "repository": "scp-fs2open/fs2open.github.com",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5fd275f9e545a3d95e151e17e3e876d2a3ecaf4910f80f29664c9d2cfd4b88e1\"",
+  "fetched_at": "2026-12-11T07:39:37.993Z",
   "tag_name": "release_26_2_0",
-  "name": "release_26_2_0",
+  "name": "Release release_26_2_0",
   "published_at": "2026-11-03T01:27:56.000Z",
   "assets": [
     {
       "name": "fs2_open_26_2_0-builds-x64-SSE2.zip",
-      "size": null,
-      "digest": null,
+      "size": 78450899,
+      "digest": "sha256:8ac33c8a8312e4966b55326e7073876d6aa771a1eef576adde8f22d6176ba63f",
       "browser_download_url": "https://github.com/scp-fs2open/fs2open.github.com/releases/download/release_26_2_0/fs2_open_26_2_0-builds-x64-SSE2.zip",
       "platform": "windows"
     },
     {
       "name": "fs2_open_26_2_0-builds-Linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 111023549,
+      "digest": "sha256:a5c862bd8aa15b433daf17b242720d0574b3f21ee57edcb277dc83546c048ee4",
       "browser_download_url": "https://github.com/scp-fs2open/fs2open.github.com/releases/download/release_26_2_0/fs2_open_26_2_0-builds-Linux-x86_64.tar.gz",
       "platform": "linux"
-    },
-    {
-      "name": "fs2_open_26_2_0-builds-Mac-arm64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/scp-fs2open/fs2open.github.com/releases/download/release_26_2_0/fs2_open_26_2_0-builds-Mac-arm64.tar.gz",
-      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a2c595072e2365463a131751c8fd012b5be474149ae9a05a62653bf625a3e5cb\"",
+    "fetched_at": "2026-12-11T07:39:37.993Z",
+    "description": "Origin Repository for SCP FreeSpace 2 Open",
+    "homepage": "https://www.hard-light.net/",
+    "license": null,
+    "topics": [
+      "freespace"
+    ],
+    "pushed_at": "2026-12-11T00:22:32.000Z",
+    "archived": false
+  }
 }

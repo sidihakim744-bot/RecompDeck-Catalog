@@ -1,18 +1,42 @@
 {
   "repository": "gascarcella/dw2003recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b1b0672757a3d3f2ea80a77c7e15afd0052285c87bbd61c1e7fa2186183b55f9\"",
+  "fetched_at": "2026-12-11T07:29:43.003Z",
   "tag_name": "v0.6.1",
-  "name": "v0.6.1",
+  "name": "dw2003recomp v0.6.1",
   "published_at": "2026-10-29T18:21:08.000Z",
   "assets": [
     {
       "name": "dw2003-0.6.1-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6011962,
+      "digest": "sha256:0c599126a070e41d4cc2b3aedbd5fdacf0a03dad5f331d96515c922d616a1944",
       "browser_download_url": "https://github.com/gascarcella/dw2003recomp/releases/download/v0.6.1/dw2003-0.6.1-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "dw2003-0.6.1-x86_64.AppImage",
+      "size": 7100920,
+      "digest": "sha256:56d38dccbec455b061c6aa9510ffb8d13586311370368a1d17177fc6efc085f0",
+      "browser_download_url": "https://github.com/gascarcella/dw2003recomp/releases/download/v0.6.1/dw2003-0.6.1-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d46c49f4b38a617a0df569da504a70d4745863de082f5403f56c6527c99ce60c\"",
+    "fetched_at": "2026-12-11T07:29:43.003Z",
+    "description": "PC Port of Digimon World 2003 (PS1, EU)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "decompilation",
+      "digimon",
+      "playstation",
+      "port",
+      "psx",
+      "reverse-engineering"
+    ],
+    "pushed_at": "2026-10-29T20:25:14.000Z",
+    "archived": false
+  }
 }

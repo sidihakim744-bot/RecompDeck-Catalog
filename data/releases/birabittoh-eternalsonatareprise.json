@@ -1,10 +1,49 @@
 {
   "repository": "birabittoh/EternalSonataReprise",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d25d6258d3c93039f7ab20ac9d2a856bfb8d3b73e36e33ff58964f09888bf1e7\"",
+  "fetched_at": "2026-12-11T07:25:51.898Z",
   "tag_name": "v1.4.0",
-  "name": "v1.4.0",
+  "name": "Eternal Sonata: Reprise v1.4.0",
   "published_at": "2026-12-03T20:34:38.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "eternalsonata-v1.4.0-win-amd64.zip",
+      "size": 26883133,
+      "digest": "sha256:96cfa2330cd087bae577de06dc962aea0f2b326af9d59e51d6b33ab397e02c25",
+      "browser_download_url": "https://github.com/birabittoh/EternalSonataReprise/releases/download/v1.4.0/eternalsonata-v1.4.0-win-amd64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "eternalsonata-v1.4.0-linux-amd64.tar.gz",
+      "size": 30473337,
+      "digest": "sha256:1b367e35f5343177af7581ba12ac656e164df769494092f715edb07f803f52c9",
+      "browser_download_url": "https://github.com/birabittoh/EternalSonataReprise/releases/download/v1.4.0/eternalsonata-v1.4.0-linux-amd64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "eternalsonata-v1.4.0-mac-arm64.dmg",
+      "size": 30084768,
+      "digest": "sha256:d35b340d32440a9e083d8882c6e74af78f71c3385a54f92138bc0b018608814b",
+      "browser_download_url": "https://github.com/birabittoh/EternalSonataReprise/releases/download/v1.4.0/eternalsonata-v1.4.0-mac-arm64.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "eternalsonata-v1.4.0-android-arm64.apk",
+      "size": 40149896,
+      "digest": "sha256:83d361aede67973a5a35a9741fd2fccdfe6f0cbec66188e6147605bb97c1a4a2",
+      "browser_download_url": "https://github.com/birabittoh/EternalSonataReprise/releases/download/v1.4.0/eternalsonata-v1.4.0-android-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"16d1df579e1d473fee1bd1554810a4f63072ba46f84ac6be78f110e740dea829\"",
+    "fetched_at": "2026-12-11T07:25:51.898Z",
+    "description": "Eternal Sonata, recompiled for PC.",
+    "homepage": "https://goopie.xyz/#/library/eternalsonata",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-03T20:21:41.000Z",
+    "archived": false
+  }
 }

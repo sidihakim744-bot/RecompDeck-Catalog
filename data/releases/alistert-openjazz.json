@@ -1,18 +1,35 @@
 {
   "repository": "AlisterT/openjazz",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"057e4b90517e149f0ed6754c52c388fc170cfbf3500b51e1ec4229ddfacb76aa\"",
+  "fetched_at": "2026-12-11T07:24:46.094Z",
   "tag_name": "20260301",
   "name": "20260301",
   "published_at": "2026-03-01T00:47:44.000Z",
   "assets": [
     {
       "name": "openjazz-windows-mingw-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3674608,
+      "digest": "sha256:554761696456a20c1bfc5ebe43bad8537a439d5a00150e4d0bcf9ebcba64a2f5",
       "browser_download_url": "https://github.com/AlisterT/openjazz/releases/download/20260301/openjazz-windows-mingw-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "openjazz-20260301.tar.gz",
+      "size": 569764,
+      "digest": "sha256:d7630650f67a1b2d9eb9823005f1efc8876b54f3757e68d88384d917155d8a2a",
+      "browser_download_url": "https://github.com/AlisterT/openjazz/releases/download/20260301/openjazz-20260301.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"63bfa150caf619cfba6784731c3fc628ec6d02fd7b26767e4cb2b9932ef94f17\"",
+    "fetched_at": "2026-12-11T07:24:46.094Z",
+    "description": "OpenJazz",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-09-01T10:44:44.000Z",
+    "archived": false
+  }
 }

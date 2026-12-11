@@ -1,18 +1,57 @@
 {
   "repository": "fleetingheart/ksre",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a1e8dd386cb8b6de968030e9b7c04cb55217c9745ed008d673e297dc21a3c5c0\"",
+  "fetched_at": "2026-12-11T07:29:19.008Z",
   "tag_name": "v2.0.5",
   "name": "v2.0.5",
   "published_at": "2026-09-26T18:19:54.000Z",
   "assets": [
     {
       "name": "KSRE-win.zip",
-      "size": null,
-      "digest": null,
+      "size": 1472512914,
+      "digest": "sha256:e0caaf8d831872540a63738053a99f2e80ed4c4fc849065bcd4cfbe876c8b723",
       "browser_download_url": "https://github.com/fleetingheart/ksre/releases/download/v2.0.5/KSRE-win.zip",
       "platform": "windows"
+    },
+    {
+      "name": "sh.fhs.ksre-aarch64.AppImage",
+      "size": 1478482440,
+      "digest": "sha256:f78341fb3572477a07ce34a6056bd1f4ab39f425c3289c6400a171944916721e",
+      "browser_download_url": "https://github.com/fleetingheart/ksre/releases/download/v2.0.5/sh.fhs.ksre-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "KSRE-mac.zip",
+      "size": 1482132854,
+      "digest": "sha256:d2cb4da87fb593a4c17a2623e10af1d7f13464dbe394bb18d0f05b8f76a8a870",
+      "browser_download_url": "https://github.com/fleetingheart/ksre/releases/download/v2.0.5/KSRE-mac.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "sh.fhs.ksre-release.apk",
+      "size": 1503083460,
+      "digest": "sha256:a095860d39316fa1e4cc44f5d29a913503184b7d4d995111c40b0465be8df2e3",
+      "browser_download_url": "https://github.com/fleetingheart/ksre/releases/download/v2.0.5/sh.fhs.ksre-release.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"af67f2a946cc76f7a6e4e0d094621c7b0e6b5716d28ed422c5b623d94d07c6d1\"",
+    "fetched_at": "2026-12-11T07:29:19.008Z",
+    "description": "Mirror of the KSRE repo. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please visit repo's website",
+    "homepage": "https://codeberg.org/fhs",
+    "license": "MPL-2.0",
+    "topics": [
+      "katawa-shoujo",
+      "katawa-shoujo-hd-patch",
+      "katawa-shoujo-re-engineered",
+      "ksre",
+      "python",
+      "renpy",
+      "visual-novel"
+    ],
+    "pushed_at": "2026-11-28T15:16:35.000Z",
+    "archived": false
+  }
 }

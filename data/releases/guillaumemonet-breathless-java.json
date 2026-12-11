@@ -1,25 +1,45 @@
 {
   "repository": "guillaumemonet/breathless-java",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"39bd7368efb28de4b22fbd077146bab42ef8f3f8f8a1bc7ee1bd1ea9d04d8d72\"",
+  "fetched_at": "2026-12-11T07:30:21.038Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "v0.2.2 — Android",
   "published_at": "2026-11-22T14:05:10.000Z",
   "assets": [
     {
       "name": "breathless-0.2.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 32426957,
+      "digest": "sha256:35493ef426aff8bc2a9e8bb13b64c8ba11e3caf19c712713c35a6eb1bedcdff4",
       "browser_download_url": "https://github.com/guillaumemonet/breathless-java/releases/download/v0.2.2/breathless-0.2.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "breathless-0.2.2-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 12464546,
+      "digest": "sha256:48b24138718698fc36a0cf64f621092912c6de803234863cab7d4d3f4033199b",
       "browser_download_url": "https://github.com/guillaumemonet/breathless-java/releases/download/v0.2.2/breathless-0.2.2-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c35a7ed725589affe33cc9c97ba37af2bdcded01bbbc16bde4a40f237b9a0db7\"",
+    "fetched_at": "2026-12-11T07:30:21.038Z",
+    "description": "Portage en Java / jMonkeyEngine de Breathless (Fields of Vision, 1995), FPS Amiga AGA : raycaster, IA, effets, son et menus reecrits depuis l'assembleur 68k, et verifies contre les donnees d'origine.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "amiga",
+      "breathless",
+      "fps",
+      "game-port",
+      "java",
+      "jmonkeyengine",
+      "m68k",
+      "raycaster",
+      "retro-gaming"
+    ],
+    "pushed_at": "2026-11-24T16:06:31.000Z",
+    "archived": false
+  }
 }

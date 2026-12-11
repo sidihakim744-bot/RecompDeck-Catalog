@@ -1,39 +1,49 @@
 {
   "repository": "VoidPassenger/HarvestMoonNativeEdition",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"44a97801f44c47588a0c2061f84977e4250092392dfe2d5f8c5fdd7d25ba58b8\"",
+  "fetched_at": "2026-12-11T07:43:19.385Z",
   "tag_name": "v2.3.1",
-  "name": "v2.3.1",
+  "name": "Harvest Moon: Native Edition v2.3.1",
   "published_at": "2026-12-09T17:45:34.000Z",
   "assets": [
     {
       "name": "HarvestMoon-2.3.1-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 6471063,
+      "digest": "sha256:03481109a34a9ab23763f891c6a2e673dd032990c9584b0427c860d5aa6c6b79",
       "browser_download_url": "https://github.com/VoidPassenger/HarvestMoonNativeEdition/releases/download/v2.3.1/HarvestMoon-2.3.1-Windows.zip",
       "platform": "windows"
     },
     {
       "name": "HarvestMoon-2.3.1-Linux.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 6057292,
+      "digest": "sha256:ad04f7b0d3a1aa0c8136c6b5e7cb9ecb7fe43216de0729f47794c2e2912a297d",
       "browser_download_url": "https://github.com/VoidPassenger/HarvestMoonNativeEdition/releases/download/v2.3.1/HarvestMoon-2.3.1-Linux.tar.gz",
       "platform": "linux"
     },
     {
       "name": "HarvestMoon-2.3.1-Mac.zip",
-      "size": null,
-      "digest": null,
+      "size": 7472892,
+      "digest": "sha256:bb2a68b068e19f77a438fd36c43fffdf5b3af596198c0e523cc00593a294a652",
       "browser_download_url": "https://github.com/VoidPassenger/HarvestMoonNativeEdition/releases/download/v2.3.1/HarvestMoon-2.3.1-Mac.zip",
       "platform": "macos"
     },
     {
       "name": "HarvestMoon-2.3.1-Android.apk",
-      "size": null,
-      "digest": null,
+      "size": 13348068,
+      "digest": "sha256:b3ac0445321cb32b182a691a40454bb510fbb7e6c8532d752c0794ee835bf834",
       "browser_download_url": "https://github.com/VoidPassenger/HarvestMoonNativeEdition/releases/download/v2.3.1/HarvestMoon-2.3.1-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2d71acb376af71fee13406fdc824c6521c4a9b7b7fdb1f55bf2b11bd379f42f7\"",
+    "fetched_at": "2026-12-11T07:43:19.385Z",
+    "description": "Harvest Moon (SNES) decompiled to readable C, verified byte by byte — and playable natively from that C: launcher, widescreen 16:9, HM64-style pause menu, endless game, cheats, save states. ROM not included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T18:31:49.000Z",
+    "archived": false
+  }
 }

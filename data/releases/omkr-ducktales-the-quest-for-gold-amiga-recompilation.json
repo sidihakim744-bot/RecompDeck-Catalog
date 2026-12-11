@@ -1,18 +1,28 @@
 {
   "repository": "OMKR/DuckTales-The-Quest-for-Gold-Amiga-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f871b0cc0fdf32ee8b40bc2126b566eb440e341418eb8ff26cd84efb37d3c864\"",
+  "fetched_at": "2026-12-11T07:36:43.108Z",
   "tag_name": "v.0.90",
-  "name": "v.0.90",
+  "name": "DuckTales-The-Quest-for-Gold-Amiga-Recompilation v.0.90",
   "published_at": "2026-10-13T08:25:31.000Z",
   "assets": [
     {
       "name": "DuckTalesPort_v0.90.zip",
-      "size": null,
-      "digest": null,
+      "size": 1660516,
+      "digest": "sha256:fc0e7d8f5aeb5394a3874037cc194815a151f8abaf968dab831f427ea88fe8d4",
       "browser_download_url": "https://github.com/OMKR/DuckTales-The-Quest-for-Gold-Amiga-Recompilation/releases/download/v.0.90/DuckTalesPort_v0.90.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"626f0826b794b2ee218015b277dec994c3409333eb92bd15362dd13095b6ef76\"",
+    "fetched_at": "2026-12-11T07:36:43.108Z",
+    "description": "Simply try to recompile Amiga ducktales game to modern platform using Claude",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-13T08:25:31.000Z",
+    "archived": false
+  }
 }

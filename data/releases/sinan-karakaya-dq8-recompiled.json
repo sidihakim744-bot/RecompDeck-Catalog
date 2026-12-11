@@ -1,18 +1,42 @@
 {
   "repository": "Sinan-Karakaya/DQ8-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ae82db100667876bef3d33ee6810d6df03876ab5468f17f6157c8a5e0e8a16b5\"",
+  "fetched_at": "2026-12-11T07:40:03.943Z",
   "tag_name": "9042b5c",
-  "name": "9042b5c",
+  "name": "DQ8Recomp 9042b5c",
   "published_at": "2026-12-07T06:21:46.000Z",
   "assets": [
     {
       "name": "DQ8Recomp-9042b5c-Windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 53904885,
+      "digest": "sha256:8674aa50eb55b545ad4c5444e866d6802771a47a755883a8a42bc2fbfe6d365b",
       "browser_download_url": "https://github.com/Sinan-Karakaya/DQ8-Recompiled/releases/download/9042b5c/DQ8Recomp-9042b5c-Windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DQ8Recomp-9042b5c-Linux-x86_64.tar.gz",
+      "size": 69117138,
+      "digest": "sha256:20a71e1dc829ae7f26b55f32a8099660754b0f00024bb03cb7fcbb7836f2bea0",
+      "browser_download_url": "https://github.com/Sinan-Karakaya/DQ8-Recompiled/releases/download/9042b5c/DQ8Recomp-9042b5c-Linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "DQ8Recomp-9042b5c-macOS-arm64.zip",
+      "size": 73632331,
+      "digest": "sha256:e9473e757756a224fb1d777f16d18ebf2d61cc74fa6c81c9371a0c70b2a7ae1e",
+      "browser_download_url": "https://github.com/Sinan-Karakaya/DQ8-Recompiled/releases/download/9042b5c/DQ8Recomp-9042b5c-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"73a2fd4af7e0e28ba63f344df55d5a68ef93e1bb98cde5082fc0177461ffda85\"",
+    "fetched_at": "2026-12-11T07:40:03.943Z",
+    "description": "Recompilation of Dragon Quest VIII (PS2) to run natively on PC and Mac.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-07T06:21:46.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,44 @@
 {
   "repository": "petarov/alleycat.exe",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"24e9607efcd060210b24fdc2344221e274c4aee3954a16031944f4401c96954e\"",
+  "fetched_at": "2026-12-11T07:37:37.923Z",
   "tag_name": "1.3",
-  "name": "1.3",
+  "name": "Alley Cat v1.3",
   "published_at": "2026-10-16T19:59:25.000Z",
   "assets": [
     {
       "name": "alleycat-1.3-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 826365,
+      "digest": "sha256:18a4139d918bdcc2789033381287359aa80035c5d29f394b36b3513307a148ad",
       "browser_download_url": "https://github.com/petarov/alleycat.exe/releases/download/1.3/alleycat-1.3-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "alleycat-1.3-linux-x86_64.tar.gz",
+      "size": 115990,
+      "digest": "sha256:48d39c487a794ba12557f0b8684e136e878fa9e92dc9c4645e7d0d66c5aeacaf",
+      "browser_download_url": "https://github.com/petarov/alleycat.exe/releases/download/1.3/alleycat-1.3-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"68489c782e42fe6a5b883d7053431e5323f2356cef15c5e6504031e42dfd84ac\"",
+    "fetched_at": "2026-12-11T07:37:37.923Z",
+    "description": "x86_64 recompilation of Alley Cat - a video game by Bill Williams for Atari (1983) and IBM PC (1984)",
+    "homepage": "https://petarov.github.io/alleycat.exe",
+    "license": "Unlicense",
+    "topics": [
+      "dosgame",
+      "pc-port",
+      "pcrecomp",
+      "recomp",
+      "recompilation",
+      "retrogame",
+      "retrogaming",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-10-18T10:49:04.000Z",
+    "archived": false
+  }
 }

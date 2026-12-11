@@ -1,25 +1,35 @@
 {
   "repository": "STS78721/YATMB",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"686982c8f1e0d4cf731cb02cfcbd8728b7effb774131f8ba5b398f246e9d7533\"",
+  "fetched_at": "2026-12-11T07:40:53.593Z",
   "tag_name": "0.3.4",
-  "name": "0.3.4",
+  "name": "SteelTemple YATMB 0.3.4 — Linux / Steam Deck GPU Hang Fix, Wave64 Shaders & SSA Optimizer",
   "published_at": "2026-12-10T13:44:53.000Z",
   "assets": [
     {
       "name": "SteelTemple-YATMB-0.3.4-Portable-StandAlone.zip",
-      "size": null,
-      "digest": null,
+      "size": 108105133,
+      "digest": "sha256:7421c142b43aec15d05abc24d6c34eff3e1878d226efbaba19b3f6e842821146",
       "browser_download_url": "https://github.com/STS78721/YATMB/releases/download/0.3.4/SteelTemple-YATMB-0.3.4-Portable-StandAlone.zip",
       "platform": "windows"
     },
     {
       "name": "SteelTemple-YATMB-0.3.4-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 187955704,
+      "digest": "sha256:9bdcbc39e4ecae61a4b428c15b5715b5e395a3097975b6d6bb5aec91935ed532",
       "browser_download_url": "https://github.com/STS78721/YATMB/releases/download/0.3.4/SteelTemple-YATMB-0.3.4-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e0df30397808819c4a2fca8f9e6342ad9bcc8e6ad8e135e1eb9e08b7a2092541\"",
+    "fetched_at": "2026-12-11T07:40:53.593Z",
+    "description": "Yoshi and the Mysterious Book running natively on Windows PC — 100% Pure-Rust static recompilation, SM86 Vulkan 1.3 shader compiler & Storybook F1 menu. No game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T13:44:53.000Z",
+    "archived": false
+  }
 }

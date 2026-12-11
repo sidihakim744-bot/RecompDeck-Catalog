@@ -1,18 +1,47 @@
 {
   "repository": "phobos665/split2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c06a09b7dfb4894c0d5fcd7546ad14506acc5ece26df0de80591230cea730acc\"",
+  "fetched_at": "2026-12-11T07:37:41.026Z",
   "tag_name": "v0.5.2",
-  "name": "v0.5.2",
+  "name": "v0.5.2 - Fixes for Windows & Android Performance",
   "published_at": "2026-10-27T21:04:07.000Z",
   "assets": [
     {
       "name": "split2-v0.5.2-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 157509199,
+      "digest": "sha256:283a2a8e741e0440fc0bbb4baf8ac6f062147205da73b551504e8daa1c18fdf9",
       "browser_download_url": "https://github.com/phobos665/split2-recomp/releases/download/v0.5.2/split2-v0.5.2-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "split2-v0.5.2-linux-x86_64.tar.xz",
+      "size": 122761432,
+      "digest": "sha256:02d7b18a8b014eed17647161304b8d4b5579dfa1442ff82e028c0a23781f4d7a",
+      "browser_download_url": "https://github.com/phobos665/split2-recomp/releases/download/v0.5.2/split2-v0.5.2-linux-x86_64.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "split2-v0.5.2-android-arm64.apk",
+      "size": 89376105,
+      "digest": "sha256:b9d362cf6d685efe34ef972128f4126bed65a91b1d8e5adf9e9dc1cdcd5bdcdd",
+      "browser_download_url": "https://github.com/phobos665/split2-recomp/releases/download/v0.5.2/split2-v0.5.2-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8cb7a3bd5d38eea864f0fd7619314f747d52344e2dc9f11ae1c60296807a6390\"",
+    "fetched_at": "2026-12-11T07:37:41.026Z",
+    "description": "Recompilation Project for Timesplitters 2",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "recompilation",
+      "reverse-enginnering",
+      "timesplitters",
+      "video-game"
+    ],
+    "pushed_at": "2026-11-02T20:55:06.000Z",
+    "archived": false
+  }
 }

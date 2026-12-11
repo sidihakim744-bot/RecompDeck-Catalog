@@ -1,18 +1,28 @@
 {
   "repository": "tanihad/Sly-2-Native-Pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"496cb6e43bee9331eed3e3e4db05b1ae89bcfa3f7a8f8aac44fa2e48466774ea\"",
+  "fetched_at": "2026-12-11T07:41:13.138Z",
   "tag_name": "v0.1.1247",
-  "name": "v0.1.1247",
+  "name": "Sly 2 PC 1.1.1",
   "published_at": "2026-11-11T18:43:13.000Z",
   "assets": [
     {
       "name": "Sly2-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 65937956,
+      "digest": "sha256:c8c37307d90119aa15f90ca60377722cb6dd32bb0e781931a4176d4642b640d5",
       "browser_download_url": "https://github.com/tanihad/Sly-2-Native-Pc-port/releases/download/v0.1.1247/Sly2-Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2c9387767c66373a0fa4c9bc8cda8319bc3ed1c3668ce059eafdf8dd62141517\"",
+    "fetched_at": "2026-12-11T07:41:13.138Z",
+    "description": "Sly 2: Band of Thieves as a native Windows game. Unofficial fan port, bring your own disc.",
+    "homepage": "https://tanihad.github.io/Sly-2-Native-Pc-port/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T11:30:54.000Z",
+    "archived": false
+  }
 }

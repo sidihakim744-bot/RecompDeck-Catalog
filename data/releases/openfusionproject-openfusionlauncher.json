@@ -1,18 +1,42 @@
 {
   "repository": "OpenFusionProject/OpenFusionLauncher",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4a52e8dfdb4c7d32a52127336f192e932aa574d4fdbf74835dc0189ceea3394d\"",
+  "fetched_at": "2026-12-11T07:36:53.359Z",
   "tag_name": "2.4.1",
-  "name": "2.4.1",
+  "name": "OpenFusionLauncher v2.4.1",
   "published_at": "2026-11-02T17:00:49.000Z",
   "assets": [
     {
       "name": "OpenFusionLauncher-Windows-Installer.exe",
-      "size": null,
-      "digest": null,
+      "size": 21396184,
+      "digest": "sha256:9be05895c2283088ddadf2f65108ddfa7051dc05b677052034195195dcdbcb84",
       "browser_download_url": "https://github.com/OpenFusionProject/OpenFusionLauncher/releases/download/2.4.1/OpenFusionLauncher-Windows-Installer.exe",
       "platform": "windows"
+    },
+    {
+      "name": "OpenFusionLauncher-Linux.zip",
+      "size": 29956276,
+      "digest": "sha256:07bfe4114c219db9293f202d2502976b648309ff85871fcaf8d194c1fcf8a389",
+      "browser_download_url": "https://github.com/OpenFusionProject/OpenFusionLauncher/releases/download/2.4.1/OpenFusionLauncher-Linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenFusionLauncher-MacOS-Universal.dmg",
+      "size": 39272914,
+      "digest": "sha256:8cb0b6889c4ce085464a078c96f8c17ac32f643bacd25e3fe18a6621568ef67b",
+      "browser_download_url": "https://github.com/OpenFusionProject/OpenFusionLauncher/releases/download/2.4.1/OpenFusionLauncher-MacOS-Universal.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c214a2d9a875629864788c2f7c89e7287b9a23e6bbb874c347d36db3536eb482\"",
+    "fetched_at": "2026-12-11T07:36:53.359Z",
+    "description": "OpenFusionClient rewrite with Tauri, Next.js and React.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-24T19:21:30.000Z",
+    "archived": false
+  }
 }

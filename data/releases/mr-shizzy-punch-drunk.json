@@ -1,25 +1,35 @@
 {
   "repository": "Mr-Shizzy/Punch-Drunk",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8d4dc0d76f6090cb9f9a844bae5b06f24b5242585ce0603e06bcd995d38e942d\"",
+  "fetched_at": "2026-12-11T07:35:06.308Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "Punch-Drunk 1.1.0",
   "published_at": "2026-11-27T01:30:03.000Z",
   "assets": [
     {
       "name": "Punch-Drunk-1.1.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 526868698,
+      "digest": "sha256:57f0d149b6f3b82cff47c0fbbf6eca89caaa8dec36774f3e970d6f3315476d7d",
       "browser_download_url": "https://github.com/Mr-Shizzy/Punch-Drunk/releases/download/v1.1.0/Punch-Drunk-1.1.0-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Punch-Drunk.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 124249072,
+      "digest": "sha256:e05ce660a2de142ab747fecab23436def8df41f9dcf7f36df38f761deca8dd7f",
       "browser_download_url": "https://github.com/Mr-Shizzy/Punch-Drunk/releases/download/v1.1.0/Punch-Drunk.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"474ce447230d54af698f02943629b6399bf6b74c3c2a575b3017702bc08f6543\"",
+    "fetched_at": "2026-12-11T07:35:06.308Z",
+    "description": "Punch-Out!! and Doc Louis's Punch-Out!! (Wii) recompiled for Windows, Linux and Steam Deck. Unofficial fan project; no game files.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-27T01:30:03.000Z",
+    "archived": false
+  }
 }

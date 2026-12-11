@@ -1,18 +1,28 @@
 {
   "repository": "cassnadra/initialdpsponpc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"53009c756e6eaad93b8d73ec06caf277a8a3d1972681f595df5f6b7f5b898c53\"",
+  "fetched_at": "2026-12-11T07:26:30.709Z",
   "tag_name": "v0.99.0",
-  "name": "v0.99.0",
+  "name": "v0.99.0: battles vs the CPU, more controllers",
   "published_at": "2026-11-28T21:19:45.000Z",
   "assets": [
     {
       "name": "InitialD_port_v0.99.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 113508536,
+      "digest": "sha256:c164e73e6627beaa42292ab9cb3cf9c0ebaa3238b1b55990cbffaa508073c34b",
       "browser_download_url": "https://github.com/cassnadra/initialdpsponpc/releases/download/v0.99.0/InitialD_port_v0.99.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0aa3a644b9228cd44c8504caa1c03b159469992b6df94b39d475616f42711b5f\"",
+    "fetched_at": "2026-12-11T07:26:30.709Z",
+    "description": "initial d psp but it runs on ur pc requires initial d psp iso i wont provide u with it pls dont nuke me sega",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T03:16:14.000Z",
+    "archived": false
+  }
 }

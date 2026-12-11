@@ -1,25 +1,35 @@
 {
   "repository": "privacymatters42069-del/PokiNative",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4ad8692d525efd4784034b8e946e38d05ad37bf76b07049ccf5e73a2ad501b49\"",
+  "fetched_at": "2026-12-11T07:38:00.986Z",
   "tag_name": "0.6",
-  "name": "0.6",
+  "name": "0.6 Gotta Glo Up One Day",
   "published_at": "2026-12-09T23:00:22.000Z",
   "assets": [
     {
       "name": "PokiNative-0.6.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 78842776,
+      "digest": "sha256:60512dbab01321fa26759e942f15e020f64d1a6e64ab2ea5d5e09fc30a276f22",
       "browser_download_url": "https://github.com/privacymatters42069-del/PokiNative/releases/download/0.6/PokiNative-0.6.0-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "PokiNative-0.6.0-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 280062456,
+      "digest": "sha256:49d0f8754245dafeec060e39fe831af9749abac51a2a56c1915a1c78966142ae",
       "browser_download_url": "https://github.com/privacymatters42069-del/PokiNative/releases/download/0.6/PokiNative-0.6.0-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3979e577e028e2054aff4ae949b34cc72f56e1cdf7d99405209dcdec20d5354d\"",
+    "fetched_at": "2026-12-11T07:38:00.986Z",
+    "description": "A fork of KarPur by Grunttanamo, A Native Windows port of Pokémon Scarlet/Violet (Switch) Aiming to fix AMD and Intel gpus, static recompilation, built on LAS Recomp and TotK Recomp. No game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T23:26:54.000Z",
+    "archived": false
+  }
 }

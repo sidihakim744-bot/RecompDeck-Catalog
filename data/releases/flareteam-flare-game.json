@@ -1,25 +1,53 @@
 {
   "repository": "flareteam/flare-game",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1daae7b7d730ac48695fab603244701446b3db194e491eebd19acf5522e72851\"",
+  "fetched_at": "2026-12-11T07:29:18.474Z",
   "tag_name": "v1.15",
   "name": "v1.15",
   "published_at": "2026-05-08T18:08:21.000Z",
   "assets": [
     {
       "name": "flare-engine-win-v1.15.zip",
-      "size": null,
-      "digest": null,
+      "size": 41335724,
+      "digest": "sha256:a092d36d5c861d70bec163b9ce16a04c65b9996fad494b5022bc22623e90b7c3",
       "browser_download_url": "https://github.com/flareteam/flare-game/releases/download/v1.15/flare-engine-win-v1.15.zip",
       "platform": "windows"
     },
     {
+      "name": "flare-engine-v1.15.tar.gz",
+      "size": 8468037,
+      "digest": "sha256:fe298ea0aec8ebe94b4b86daa5e963911bdaaddc73335a7f5f840d0d8fca57b1",
+      "browser_download_url": "https://github.com/flareteam/flare-game/releases/download/v1.15/flare-engine-v1.15.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "flare-mac-v1.15.dmg",
+      "size": 613645376,
+      "digest": "sha256:98bd0627d816fe525750537d7c8481932e9891aa17f7876bc0d29fcfc0bce6df",
+      "browser_download_url": "https://github.com/flareteam/flare-game/releases/download/v1.15/flare-mac-v1.15.dmg",
+      "platform": "macos"
+    },
+    {
       "name": "flare-engine-android-v1.15.apk",
-      "size": null,
-      "digest": null,
+      "size": 10907429,
+      "digest": "sha256:062fb7c054d74b576bc509fe7d57053f76e60a16f79597b620a67c4b2a0f3bdf",
       "browser_download_url": "https://github.com/flareteam/flare-game/releases/download/v1.15/flare-engine-android-v1.15.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"89d5d2979a59afc5f03949a356e89839e31f68420cbe166ad6ce528e815306da\"",
+    "fetched_at": "2026-12-11T07:29:18.474Z",
+    "description": "Fantasy action RPG using the FLARE engine",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "2d-game",
+      "action-rpg",
+      "rpg"
+    ],
+    "pushed_at": "2026-11-16T15:09:16.000Z",
+    "archived": false
+  }
 }

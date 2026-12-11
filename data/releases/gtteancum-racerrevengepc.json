@@ -1,25 +1,28 @@
 {
   "repository": "GTTeancum/RacerRevengePC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d9fff18ea48bd769e437e9fa887ac51b5223cf33f86cad8dd703b675652711cb\"",
+  "fetched_at": "2026-12-11T07:30:16.512Z",
   "tag_name": "v0.9.3",
-  "name": "v0.9.3",
+  "name": "Racer Revenge PC 0.9.3",
   "published_at": "2026-12-02T17:52:01.000Z",
   "assets": [
     {
       "name": "RacerRevengePC-0.9.3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 82114261,
+      "digest": "sha256:4899a51ba72275a9898680b27776ecfea71df7d508e73311c0913602407021a3",
       "browser_download_url": "https://github.com/GTTeancum/RacerRevengePC/releases/download/v0.9.3/RacerRevengePC-0.9.3-Windows-x64.zip",
       "platform": "windows"
-    },
-    {
-      "name": "ffmpeg-7.1.5.tar.xz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/GTTeancum/RacerRevengePC/releases/download/v0.9.3/ffmpeg-7.1.5.tar.xz",
-      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7f53ed5acb46a2948abcb3750ff3f65438116bceedf33b70119cd1f6b464ee4d\"",
+    "fetched_at": "2026-12-11T07:30:16.512Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-02T17:51:41.000Z",
+    "archived": false
+  }
 }

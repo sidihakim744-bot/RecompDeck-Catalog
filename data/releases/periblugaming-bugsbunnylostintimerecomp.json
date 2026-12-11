@@ -1,32 +1,42 @@
 {
   "repository": "PeriBluGaming/BugsBunnyLostinTimeRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9f169dfca7e738f06a43a2c99bda7221dabb37cbb63bebfe46b77f0b21211ab0\"",
+  "fetched_at": "2026-12-11T07:37:35.521Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "BugsBunnyLostinTime v0.2.0",
   "published_at": "2026-11-09T18:44:26.000Z",
   "assets": [
     {
       "name": "bblt-0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 27063248,
+      "digest": "sha256:ef2e5010f03ae06a747e78c10b033b2dfc41cefba75fbd849db55ded35c7cff8",
       "browser_download_url": "https://github.com/PeriBluGaming/BugsBunnyLostinTimeRecomp/releases/download/v0.2.0/bblt-0.2.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "bblt-0.2.0-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 49335814,
+      "digest": "sha256:a8b8d435c976edb5c4f9b54cfce6cf46e73b8743dfefd8f2c029ffeff9dce073",
       "browser_download_url": "https://github.com/PeriBluGaming/BugsBunnyLostinTimeRecomp/releases/download/v0.2.0/bblt-0.2.0-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "bblt-0.2.0-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 25715338,
+      "digest": "sha256:da59a890d1b1507d3214f8cfcc669887b97a527e3b68ab71045381e8c98ea9cb",
       "browser_download_url": "https://github.com/PeriBluGaming/BugsBunnyLostinTimeRecomp/releases/download/v0.2.0/bblt-0.2.0-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"35caee268202bbba6760d785fc1e659a2c37df95000b3f0328a98106e5f7904a\"",
+    "fetched_at": "2026-12-11T07:37:35.521Z",
+    "description": "Bugs Bunny: Lost in Time (USA, SLUS-00838) statically recompiled to a native PC executable with PSXRecomp.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-10T11:23:10.000Z",
+    "archived": false
+  }
 }

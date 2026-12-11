@@ -1,18 +1,28 @@
 {
   "repository": "lmaogoodcodenotreally/DOA4-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"32fc3357d7a44a62c197e8d1ca116dd14aaf6f4e4c60fc6c692e180c5c7c41f0\"",
+  "fetched_at": "2026-12-11T07:33:35.500Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "DOA4-recomp-v0.3.0",
   "published_at": "2026-11-14T06:33:30.000Z",
   "assets": [
     {
       "name": "DOA4-recomp-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 199580323,
+      "digest": "sha256:6c7d4be4639360c678cded02a459fa6356a2daccce4949179205b892732e1a37",
       "browser_download_url": "https://github.com/lmaogoodcodenotreally/DOA4-recomp/releases/download/v0.3.0/DOA4-recomp-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5ea974f39ebdfc063a3da531ba480ad2f34d5ed643036e22a5df32b2b15d014f\"",
+    "fetched_at": "2026-12-11T07:33:35.500Z",
+    "description": "Dead Or Alive 4 (Xbox360) native recompilation for Win64 targets",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-14T06:33:30.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,39 @@
 {
   "repository": "anishchandra24/Juiced2-Recompiled",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:25:01.489Z",
   "tag_name": "v0.1.0-preview",
-  "name": "v0.1.0-preview",
+  "name": "Early preview 0.1.0",
   "published_at": "2026-10-28T01:28:33.000Z",
   "assets": [
     {
       "name": "Juiced2-Recompiled-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 44544,
+      "digest": "sha256:a4455e4d416689b8c6b780881dbe51df8bb9716a2a8c713b2adb7ae7f627300a",
       "browser_download_url": "https://github.com/anishchandra24/Juiced2-Recompiled/releases/download/v0.1.0-preview/Juiced2-Recompiled-Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"32823112ba4676ca3dd511221cc8aaff2e0cbdc9eb8396b09e297f4a980c8a80\"",
+    "fetched_at": "2026-12-11T07:25:01.489Z",
+    "description": "Unofficial native Windows port of Juiced 2: Hot Import Nights for the Xbox 360, made with static recompilation via the ReXGlue SDK. Early preview. Contains no game files.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "directx12",
+      "juiced",
+      "juiced-2",
+      "juiced-2-windows",
+      "pc-port",
+      "recompilation",
+      "rexglue",
+      "rexglue-recomp",
+      "static-recompilation",
+      "xbox360"
+    ],
+    "pushed_at": "2026-10-28T01:28:32.000Z",
+    "archived": false
+  }
 }

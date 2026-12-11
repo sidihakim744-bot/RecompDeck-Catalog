@@ -1,18 +1,35 @@
 {
   "repository": "TekRantGaming/south-park-tenormans-revenge-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"777e6aef4cec8a846052162b7b310c8a3e654aa02bd4f98e8851e28fe2854f13\"",
+  "fetched_at": "2026-12-11T07:41:31.354Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "South Park: Tenorman's Revenge Recompiled v2.0.0",
   "published_at": "2026-12-03T20:46:52.000Z",
   "assets": [
     {
       "name": "SouthParkTR-v2.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 20807206,
+      "digest": "sha256:26271dd043676279d23defe334942799e8778f5753c922c1d95687955acb2676",
       "browser_download_url": "https://github.com/TekRantGaming/south-park-tenormans-revenge-recompiled/releases/download/v2.0.0/SouthParkTR-v2.0.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SouthParkTR-v2.0.0-linux-x86_64.AppImage",
+      "size": 21461496,
+      "digest": "sha256:89334dbd16a8726d924d99c2b7031fc04c2bd827608dffd189d92d3d0767e05e",
+      "browser_download_url": "https://github.com/TekRantGaming/south-park-tenormans-revenge-recompiled/releases/download/v2.0.0/SouthParkTR-v2.0.0-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"363609410b0e3000ba436d9a823ac2c8dc78c77901c59b14886d6590bea2ca26\"",
+    "fetched_at": "2026-12-11T07:41:31.354Z",
+    "description": "South Park: Tenorman's Revenge (Xbox 360 XBLA) running natively on Windows and Linux: static recompilation with ReXGlue and the TRG launcher. Bring your own game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-03T21:12:03.000Z",
+    "archived": false
+  }
 }

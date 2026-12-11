@@ -1,18 +1,42 @@
 {
   "repository": "jorio/Bugdom2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"66815916886b0970d720f634605eea8b9d5d704bc9fc01eb4cdd7ae8f402529f\"",
+  "fetched_at": "2026-12-11T07:32:10.728Z",
   "tag_name": "v4.0.0",
-  "name": "v4.0.0",
+  "name": "Bugdom 2 v4.0.0",
   "published_at": "2023-10-08T20:40:40.000Z",
   "assets": [
     {
       "name": "Bugdom2-4.0.0-windows-x64.zip",
-      "size": null,
+      "size": 140902899,
       "digest": null,
       "browser_download_url": "https://github.com/jorio/Bugdom2/releases/download/v4.0.0/Bugdom2-4.0.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Bugdom2-4.0.0-linux-aarch64.AppImage",
+      "size": 134923456,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/Bugdom2/releases/download/v4.0.0/Bugdom2-4.0.0-linux-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Bugdom2-4.0.0-mac.dmg",
+      "size": 144924222,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/Bugdom2/releases/download/v4.0.0/Bugdom2-4.0.0-mac.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7f0b1bc10012cf517ce039caaf481099a429eab44250abbbd4e208715c7d39e8\"",
+    "fetched_at": "2026-12-11T07:32:10.728Z",
+    "description": "Pangea Software’s Bugdom 2 for modern systems 🦗",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2025-03-08T11:37:29.000Z",
+    "archived": false
+  }
 }

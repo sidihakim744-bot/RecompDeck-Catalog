@@ -1,18 +1,28 @@
 {
   "repository": "Razoc/DemonsSoulsPC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9cee30f49fe78cb7e436f9ab5b66334a3fa65d805c2c69177bdc5b34b943cf09\"",
+  "fetched_at": "2026-12-11T07:38:38.740Z",
   "tag_name": "v0.2.7",
-  "name": "v0.2.7",
+  "name": "Demon's Souls PC 0.2.7",
   "published_at": "2026-11-27T13:08:11.000Z",
   "assets": [
     {
       "name": "DemonsSoulsPC-v0.2.7-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 174170,
+      "digest": "sha256:6fd03e8efe443e22a8a2bbd8f9602e3a380ac3fe98fae9adede6dfacd7d3b3dd",
       "browser_download_url": "https://github.com/Razoc/DemonsSoulsPC/releases/download/v0.2.7/DemonsSoulsPC-v0.2.7-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"893857b3275592c899cc6cc1ad4c5712ab3f42fc7cde2b81db61a691551b5626\"",
+    "fetched_at": "2026-12-11T07:38:38.740Z",
+    "description": "Portage PC natif de Demon's Souls (PS5) depuis ton propre dump : lanceur compatible RecompLauncher",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-27T13:08:11.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,44 @@
 {
   "repository": "ElGuslml/TBRBRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b4b9594cd2f242742094dcf7690f9e3fcafcd7e6fd5a45df3da8923c2211769c\"",
+  "fetched_at": "2026-12-11T07:28:44.283Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "TBRBRecomp v0.1.2",
   "published_at": "2026-12-07T07:14:59.000Z",
   "assets": [
     {
       "name": "TBRBRecomp-v0.1.2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 27414495,
+      "digest": "sha256:bbeb79c5be6a8fdc760aac53f313cd87b0b96ebe6c156f5218a0bfeb6c0748ee",
       "browser_download_url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3ec2e2a9bb8cedbde8b300b4a65c35e7045459633329b28b24f52ab5e08f5966\"",
+    "fetched_at": "2026-12-11T07:28:44.283Z",
+    "description": "🎸 The Beatles: Rock Band (Xbox 360, 2009) as a native Windows port. A static recompilation with Vulkan graphics, ultrawide, up to 240 FPS, guitar/drums/mic support and a launcher. No emulator. Requires your own game ISO.",
+    "homepage": "https://github.com/ElGuslml/ElGusRecomps",
+    "license": null,
+    "topics": [
+      "beatles-rock-band",
+      "game-preservation",
+      "music-game",
+      "native-port",
+      "pc-port",
+      "recompilation",
+      "rexglue",
+      "rock-band",
+      "rythm-game",
+      "static-recompilation",
+      "the-beatles",
+      "vulkan",
+      "windows",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-08T21:24:17.000Z",
+    "archived": false
+  }
 }

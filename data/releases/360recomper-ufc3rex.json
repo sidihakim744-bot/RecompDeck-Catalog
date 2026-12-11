@@ -1,18 +1,28 @@
 {
   "repository": "360recomper/UFC3ReX",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"687db3fbbfaf77ab6880fce0e494f04e6bb5d68586c0fa8839fc1342d1890a79\"",
+  "fetched_at": "2026-12-11T07:23:48.260Z",
   "tag_name": "v1.3.1",
-  "name": "v1.3.1",
+  "name": "v1.3.1 (roster career fix)",
   "published_at": "2026-12-08T15:15:45.000Z",
   "assets": [
     {
       "name": "UFC3-Recomp-v1.3.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 114797398,
+      "digest": "sha256:c514272b5cb9dade25d9f0c211cb05f5a7332113b66ca25bf016e36b5f68c0d4",
       "browser_download_url": "https://github.com/360recomper/UFC3ReX/releases/download/v1.3.1/UFC3-Recomp-v1.3.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"38752f6593903ba28a5da57af5712d4422444b86da2c139fb0adf7d6d1f6cb6b\"",
+    "fetched_at": "2026-12-11T07:23:48.260Z",
+    "description": "Ultimate Dream Battle: native PC recomp (ReXGlue) of a 2012 Xbox 360 MMA game. No game files.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T15:15:29.000Z",
+    "archived": false
+  }
 }

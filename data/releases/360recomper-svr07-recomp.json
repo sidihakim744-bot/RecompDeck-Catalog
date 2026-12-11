@@ -1,18 +1,28 @@
 {
   "repository": "360recomper/SVR07-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"79d2c6a7235f665656e3d531f26cd585296eb3a2d2a6395aaa5596babfbfe5c3\"",
+  "fetched_at": "2026-12-11T07:23:47.727Z",
   "tag_name": "v1.3",
-  "name": "v1.3",
+  "name": "SvR07 Recomp v1.3 (native renderer)",
   "published_at": "2026-11-14T21:31:23.000Z",
   "assets": [
     {
       "name": "SVR07-Recomp-v1.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 108024825,
+      "digest": "sha256:b11be886d39aad69016be2bc63712ac9725c45ee189808394db3f82afa171cf7",
       "browser_download_url": "https://github.com/360recomper/SVR07-Recomp/releases/download/v1.3/SVR07-Recomp-v1.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7886711495042962adff730dc3f3f9a139cebc94305a0496a895a0d52bd4e23b\"",
+    "fetched_at": "2026-12-11T07:23:47.727Z",
+    "description": "Using rexglue. Programs runs",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-14T21:31:23.000Z",
+    "archived": false
+  }
 }

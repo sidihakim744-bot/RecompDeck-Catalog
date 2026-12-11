@@ -1,18 +1,42 @@
 {
   "repository": "b0realis/ShandalarGodot",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"28957949dbe586c0f0755588a0b5a16576e0003d0d94923e8a6bb0ab48008b26\"",
+  "fetched_at": "2026-12-11T07:25:32.135Z",
   "tag_name": "v0.70.20",
-  "name": "v0.70.20",
+  "name": "ShandalarGodot 0.70.20 - the 1997 icons and robustness 3",
   "published_at": "2026-12-05T05:36:33.000Z",
   "assets": [
     {
       "name": "original_skin_realesrgan-anime_2x.zip",
-      "size": null,
-      "digest": null,
+      "size": 237270251,
+      "digest": "sha256:ec2d58f076e2c32920dbb24249417549dfe7c9e2556c9ce8ef135fe9dae2af6c",
       "browser_download_url": "https://github.com/b0realis/ShandalarGodot/releases/download/v0.70.20/original_skin_realesrgan-anime_2x.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Shandalar-0.70.20-steam-deck.zip",
+      "size": 58033228,
+      "digest": "sha256:fad750110b81119ba615be08eda9219f9bb53f4b63a9359b17934c58f8627518",
+      "browser_download_url": "https://github.com/b0realis/ShandalarGodot/releases/download/v0.70.20/Shandalar-0.70.20-steam-deck.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Shandalar-0.70.20-macos-arm64-with-skin.zip",
+      "size": 170353046,
+      "digest": "sha256:cd9bf64f9704484575055503bb5c70e578df015e6ba53e0cbe488f3beea4eb82",
+      "browser_download_url": "https://github.com/b0realis/ShandalarGodot/releases/download/v0.70.20/Shandalar-0.70.20-macos-arm64-with-skin.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cffaced56410635f4cf31cbec77e15b30f5052729339e8a97e2c85a27a88f2fb\"",
+    "fetched_at": "2026-12-11T07:25:32.135Z",
+    "description": "An open-source, from-scratch remake of MicroProse's 1997 Magic: The Gathering (Shandalar) in GDScript on Godot 4.7",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T21:24:14.000Z",
+    "archived": false
+  }
 }

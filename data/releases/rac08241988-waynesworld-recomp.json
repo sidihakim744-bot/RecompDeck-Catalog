@@ -1,18 +1,28 @@
 {
   "repository": "rac08241988/WaynesWorld-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e8d2897409d995b3c2554ca1dff21530161eef12e215afe69b8db4d36ce4bbad\"",
+  "fetched_at": "2026-12-11T07:38:18.431Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Wayne's World SNES Recomp v1.0.0",
   "published_at": "2026-11-10T03:57:06.000Z",
   "assets": [
     {
       "name": "WaynesWorld-SNESRecomp-windows-x64-v1.0.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 43483861,
+      "digest": "sha256:9e5f78beb47fd05eb776a1299eac7b40e14bc4b1ac95206e9f908df2b67eb9b2",
       "browser_download_url": "https://github.com/rac08241988/WaynesWorld-Recomp/releases/download/v1.0.0/WaynesWorld-SNESRecomp-windows-x64-v1.0.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d8bda76c4c86a5b1865397aa0dcf4146a78de05cdcde6666955a788559bb6b9a\"",
+    "fetched_at": "2026-12-11T07:38:18.431Z",
+    "description": "Unofficial Windows PC port of Wayne's World (SNES). You supply your own ROM.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-10T03:57:06.000Z",
+    "archived": false
+  }
 }

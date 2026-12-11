@@ -1,18 +1,35 @@
 {
   "repository": "kevinfoley/Herculan",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"86db5088c90968ec810b240cd8e4a16faccfcf03bdc972eecb23124f093d30d8\"",
+  "fetched_at": "2026-12-11T07:32:52.118Z",
   "tag_name": "v1.1.2",
-  "name": "v1.1.2",
+  "name": "HERCULAN 1.1.2",
   "published_at": "2026-11-07T16:46:03.000Z",
   "assets": [
     {
       "name": "HERCULAN-1.1.2-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 35207604,
+      "digest": "sha256:4f276cf7495af24239ab04d0a848219e1d789e41b905ea7a55c36e8397d9214c",
       "browser_download_url": "https://github.com/kevinfoley/Herculan/releases/download/v1.1.2/HERCULAN-1.1.2-win-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "HERCULAN-1.1.2-linux-x64.tar.gz",
+      "size": 33915293,
+      "digest": "sha256:c0259154934072db9d96a0ac4f241ac74bc2d91ff4844669dd85c99b0d8ec629",
+      "browser_download_url": "https://github.com/kevinfoley/Herculan/releases/download/v1.1.2/HERCULAN-1.1.2-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e1b01c8e9fae42f081b253dd8a514696373084c2d1aca7eafea6be00589242fb\"",
+    "fetched_at": "2026-12-11T07:32:52.118Z",
+    "description": "Reverse engineering Earthsiege 2; ported from herc-works-mdk.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T20:29:21.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,48 @@
 {
   "repository": "Hyant4/Knack-II-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"dfd8d7955f9bfcd6552b6bffe76b48f9f27d97d3dbebe3c5c2ffe2c458beddad\"",
+  "fetched_at": "2026-12-11T07:30:57.336Z",
   "tag_name": "knack2-Version-0.18.7",
-  "name": "knack2-Version-0.18.7",
+  "name": "Knack II PC 0.18.7",
   "published_at": "2026-11-23T11:01:01.000Z",
   "assets": [
     {
       "name": "Knack-II-Windows-x64-V0.18.7.zip",
-      "size": null,
-      "digest": null,
+      "size": 302264413,
+      "digest": "sha256:a597c6bca4ae004183fe8628e4839153446ac0568fdc896fd45d66365a729f99",
       "browser_download_url": "https://github.com/Hyant4/Knack-II-pc-port/releases/download/knack2-Version-0.18.7/Knack-II-Windows-x64-V0.18.7.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Knack-II-x86_64-0.18.7.AppImage",
+      "size": 276773368,
+      "digest": "sha256:dd7d0af6d6d69ebc726ab218d6c9594a2621cfd16609a10cfc1d68f717295c0b",
+      "browser_download_url": "https://github.com/Hyant4/Knack-II-pc-port/releases/download/knack2-Version-0.18.7/Knack-II-x86_64-0.18.7.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"96a782c9636eb5ac15e38e7f13b0d1a9fe30026ca6487216ab76f3f31a19e8e6\"",
+    "fetched_at": "2026-12-11T07:30:57.336Z",
+    "description": "Unofficial Knack II (Knack 2) PC port for Windows. Experimental Vulkan alpha, launcher and local co-op; requires your own PS4 game dump.",
+    "homepage": "https://hyant4.github.io/Knack-II-pc-port/",
+    "license": null,
+    "topics": [
+      "fan-project",
+      "knack",
+      "knack-2",
+      "knack-ii",
+      "knack2",
+      "local-coop",
+      "pc-port",
+      "playstation-4",
+      "ps4",
+      "ps4port",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-11-24T08:36:28.000Z",
+    "archived": false
+  }
 }

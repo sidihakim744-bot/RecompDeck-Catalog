@@ -1,25 +1,42 @@
 {
   "repository": "CameronStorer/MKDSrust",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v2.5.2",
-  "name": "v2.5.2",
-  "published_at": "2026-12-10T15:58:11.000Z",
+  "etag": "W/\"dddb9b17cb17480baaf460a1bf4c6b4d3cddc2556fc0ee674afa17a847fd32a8\"",
+  "fetched_at": "2026-12-11T07:26:26.880Z",
+  "tag_name": "v2.5.4",
+  "name": "MKDSrust v2.5.4",
+  "published_at": "2026-12-10T20:12:06.000Z",
   "assets": [
     {
       "name": "MKDSrust-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/CameronStorer/MKDSrust/releases/download/v2.5.2/MKDSrust-windows-x64.zip",
+      "size": 8326061,
+      "digest": "sha256:0b25029d9749f42d6160e0f024adb4f77a397a94ed101b580f9418578ec6d1d1",
+      "browser_download_url": "https://github.com/CameronStorer/MKDSrust/releases/download/v2.5.4/MKDSrust-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "MKDSrust-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/CameronStorer/MKDSrust/releases/download/v2.5.2/MKDSrust-linux-x64.tar.gz",
+      "size": 12981617,
+      "digest": "sha256:69c2632a6c0b29581526cb3cce58d8c7c6928e7dec66fad36f09189d5eb33b7e",
+      "browser_download_url": "https://github.com/CameronStorer/MKDSrust/releases/download/v2.5.4/MKDSrust-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cc1593ecb6e7be01e4171deebb6f7f58ff8cc25ca2b21e6258bfc40a89e80b17\"",
+    "fetched_at": "2026-12-11T07:26:26.880Z",
+    "description": "Mario Kart DS native PC and Android port: a static recompilation and decompilation in Rust, with widescreen and mods. Bring your own ROM.",
+    "homepage": "https://mkdsrust.com",
+    "license": "GPL-3.0",
+    "topics": [
+      "decompilation",
+      "mario-kart-ds",
+      "pc-port",
+      "rust",
+      "static-recompilation",
+      "widescreen"
+    ],
+    "pushed_at": "2026-12-10T21:37:52.000Z",
+    "archived": false
+  }
 }

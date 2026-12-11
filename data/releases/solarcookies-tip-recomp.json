@@ -1,25 +1,28 @@
 {
   "repository": "SolarCookies/TiP-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"062dd5a43caaf9ffbfefcb6c439b435b49739d5dfd40a70a39051b9fbb84e05a\"",
+  "fetched_at": "2026-12-11T07:40:17.859Z",
   "tag_name": "1.15.0",
-  "name": "1.15.0",
+  "name": "ReTiP 1.15.0",
   "published_at": "2026-11-10T04:15:12.000Z",
   "assets": [
     {
       "name": "retip-1.15-win-amd64.zip",
-      "size": null,
-      "digest": null,
+      "size": 69928442,
+      "digest": "sha256:ea59bf5d7d82f74eaa18a4b2008e7e7cd3dba70377648740583dddab8db4c318",
       "browser_download_url": "https://github.com/SolarCookies/TiP-Recomp/releases/download/1.15.0/retip-1.15-win-amd64.zip",
       "platform": "windows"
-    },
-    {
-      "name": "retip_1.14.0_linux_amd64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/SolarCookies/TiP-Recomp/releases/download/1.15.0/retip_1.14.0_linux_amd64.tar.gz",
-      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0f061205780933ad99bf4ae8fc736f36c0a3513e087c420288c69db0ccf22333\"",
+    "fetched_at": "2026-12-11T07:40:17.859Z",
+    "description": "A Recompilation of Viva Pinata: Trouble In Paradise",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-11T08:45:43.000Z",
+    "archived": false
+  }
 }

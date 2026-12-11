@@ -1,25 +1,42 @@
 {
   "repository": "IceReaper/OpenKrush",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d7743296c3e1d4095461bb488ed726812516b8dab833782fcb5e07ce602c80e9\"",
+  "fetched_at": "2026-12-11T07:31:00.894Z",
   "tag_name": "playtest-20261208-2",
   "name": "playtest-20261208-2",
   "published_at": "2026-12-08T21:17:27.000Z",
   "assets": [
     {
       "name": "OpenKrush-playtest-20261208-2-x64-winportable.zip",
-      "size": null,
-      "digest": null,
+      "size": 65707991,
+      "digest": "sha256:bb037beb345dcfaac3a1e70f303d06e85e49d00a06991d0371ee5dabc03f86eb",
       "browser_download_url": "https://github.com/IceReaper/OpenKrush/releases/download/playtest-20261208-2/OpenKrush-playtest-20261208-2-x64-winportable.zip",
       "platform": "windows"
     },
     {
       "name": "OpenKrush-playtest-20261208-2-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 61741560,
+      "digest": "sha256:29580708bbba15e3bac3a30125cb76769a325940cb0af5430efbc4503b408b53",
       "browser_download_url": "https://github.com/IceReaper/OpenKrush/releases/download/playtest-20261208-2/OpenKrush-playtest-20261208-2-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "OpenKrush-playtest-20261208-2.dmg",
+      "size": 102950779,
+      "digest": "sha256:05cd6eadca3915ff9e6998b65e53c2cd3a8ccfdc5e68dd3a6de60f855e207e7b",
+      "browser_download_url": "https://github.com/IceReaper/OpenKrush/releases/download/playtest-20261208-2/OpenKrush-playtest-20261208-2.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c9cfdefc629f7f4150be99d1fd25970a1d93bc7a101d74c79847d88ae6767480\"",
+    "fetched_at": "2026-12-11T07:31:00.894Z",
+    "description": "A KKnD and KKnD2 mod on OpenRA engine.",
+    "homepage": "https://kknd-game.com",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T06:46:04.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "eliasm4r/AgeOfCalamityRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0dff6cd0996215ec19e01413ca82f5b74a77f2a309e0a59d4de7f4a0b1231ff4\"",
+  "fetched_at": "2026-12-11T07:28:44.818Z",
   "tag_name": "v0.5.13-alpha",
   "name": "v0.5.13-alpha",
   "published_at": "2026-12-10T15:37:06.000Z",
   "assets": [
     {
       "name": "AgeOfCalamityRecomp-v0.5.13-alpha-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 72872900,
+      "digest": "sha256:9678d492b11243a25eaec269f039c4a2166b3ca0ebb6b3cdbb973ab20ff64a6c",
       "browser_download_url": "https://github.com/eliasm4r/AgeOfCalamityRecomp/releases/download/v0.5.13-alpha/AgeOfCalamityRecomp-v0.5.13-alpha-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "AgeOfCalamityRecomp-v0.5.13-alpha-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 6206285,
+      "digest": "sha256:d5e89a155b34263796741025314ead2e3fae31010379c381928c380861d16d33",
       "browser_download_url": "https://github.com/eliasm4r/AgeOfCalamityRecomp/releases/download/v0.5.13-alpha/AgeOfCalamityRecomp-v0.5.13-alpha-Linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ab821ad35669d0f31b8200055b9eff5f34822700dcc04f7dc56c78c1fb930a75\"",
+    "fetched_at": "2026-12-11T07:28:44.818Z",
+    "description": "Static recompilation of Hyrule Warriors: Age of Calamity 1.3.0 for PC (Vulkan)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T15:37:06.000Z",
+    "archived": false
+  }
 }

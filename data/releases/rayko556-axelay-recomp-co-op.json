@@ -1,18 +1,28 @@
 {
   "repository": "Rayko556/Axelay-RECOMP_CO-OP",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"86fdef79af7141852507f6e3eb7ccb6ebf40b84df5e9f33ea97776f315d50400\"",
+  "fetched_at": "2026-12-11T07:38:37.700Z",
   "tag_name": "Axelay",
-  "name": "Axelay",
+  "name": "Axelay Co-op Recomp V1.3",
   "published_at": "2026-12-06T18:15:14.000Z",
   "assets": [
     {
       "name": "AxelayCoop.zip",
-      "size": null,
-      "digest": null,
+      "size": 106484380,
+      "digest": "sha256:2cadb74d409b70a716f250074b5c9e80f9ca967fc0390809531c7671a4643b48",
       "browser_download_url": "https://github.com/Rayko556/Axelay-RECOMP_CO-OP/releases/download/Axelay/AxelayCoop.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5aa6aced574347747834a2291c159b3b9b26f42b01ccaca9bd7ae577462e9500\"",
+    "fetched_at": "2026-12-11T07:38:37.700Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T04:15:58.000Z",
+    "archived": false
+  }
 }

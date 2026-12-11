@@ -1,25 +1,43 @@
 {
   "repository": "tsapZ/SkylandersCoreOfLight",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:42:35.773Z",
   "tag_name": "v0.7.0-beta.1",
-  "name": "v0.7.0-beta.1",
+  "name": "Core of Light 0.7.0-beta.1",
   "published_at": "2026-12-10T11:30:29.000Z",
   "assets": [
     {
       "name": "CoreOfLightPortable-0.7.0-beta.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 3189008,
+      "digest": "sha256:16e1e9c53c4d9040e8b03b2bf4d022caff16eec0dc7911ac1a3f0350d463f60f",
       "browser_download_url": "https://github.com/tsapZ/SkylandersCoreOfLight/releases/download/v0.7.0-beta.1/CoreOfLightPortable-0.7.0-beta.1.zip",
       "platform": "windows"
     },
     {
       "name": "CoreOfLight-0.7.0-beta.1-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 4684280,
+      "digest": "sha256:86db281357cb65accc2d2ab5c477ec9af48235023777d916fb5f0933c08279fd",
       "browser_download_url": "https://github.com/tsapZ/SkylandersCoreOfLight/releases/download/v0.7.0-beta.1/CoreOfLight-0.7.0-beta.1-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"495a99662136fdeab3bc866ba5746c96238e564ae8ee18d2bd8fe895cb48d266\"",
+    "fetched_at": "2026-12-11T07:42:35.773Z",
+    "description": "Skylanders: Core of Light - the launcher for the six recompiled Skylanders games and the five 3DS ones: sets them up from your own discs, works with your real Portal of Power or none, keeps your figures and saves.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "launcher",
+      "pc-port",
+      "portal-of-power",
+      "rexglue",
+      "skylanders",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-10T11:30:28.000Z",
+    "archived": false
+  }
 }

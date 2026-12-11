@@ -1,18 +1,44 @@
 {
   "repository": "arelkair/wiiparty-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"79378460d1a300475df526833aaddf3eb657aac3da10caa72c2c5790c98095ca\"",
+  "fetched_at": "2026-12-11T07:25:10.902Z",
   "tag_name": "v0.1.29-alpha",
   "name": "v0.1.29-alpha",
   "published_at": "2026-12-07T01:27:42.000Z",
   "assets": [
     {
       "name": "wiipartyrecomp-offline-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 185297831,
+      "digest": "sha256:6c2d1332baf5271cbe31501933605db2f54a5eb720984d7a7de352b177fa9996",
       "browser_download_url": "https://github.com/arelkair/wiiparty-recomp/releases/download/v0.1.29-alpha/wiipartyrecomp-offline-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "wiipartyrecomp-launcher-x86_64.AppImage",
+      "size": 3987960,
+      "digest": "sha256:d4673cd147a1f50d541cb4797df6caf34e82cf18e1d959c1d125315b8c6baf87",
+      "browser_download_url": "https://github.com/arelkair/wiiparty-recomp/releases/download/v0.1.29-alpha/wiipartyrecomp-launcher-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6d6143f65a606797f39bcce67127be91dbaa20b414e38427a3c06b32b149eed5\"",
+    "fetched_at": "2026-12-11T07:25:10.902Z",
+    "description": "Static recompilation of Wii Party for native PC. Requires your own legally obtained copy of the game; no copyrighted assets included.",
+    "homepage": "https://wiipartyrecomp.arelkair.dev",
+    "license": "GPL-3.0",
+    "topics": [
+      "cpp",
+      "pc-port",
+      "powerpc",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "wii",
+      "wii-party"
+    ],
+    "pushed_at": "2026-12-07T02:58:56.000Z",
+    "archived": false
+  }
 }

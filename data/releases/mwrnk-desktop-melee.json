@@ -1,32 +1,51 @@
 {
   "repository": "Mwrnk/desktop-melee",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2ac8ea90181249d6acddcab388d126456e3688243db77493a2ebcb3e31fe4914\"",
+  "fetched_at": "2026-12-11T07:35:32.284Z",
   "tag_name": "v0.1.3",
-  "name": "v0.1.3",
+  "name": "Desktop Melee 0.1.3 (beta)",
   "published_at": "2026-11-08T18:48:10.000Z",
   "assets": [
     {
       "name": "Desktop-Melee-0.1.3-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28520970,
+      "digest": "sha256:caa6b5b6e4a9d3bacd7a36a83daaa92567bef52c4c834e8599c5b7951e448a19",
       "browser_download_url": "https://github.com/Mwrnk/desktop-melee/releases/download/v0.1.3/Desktop-Melee-0.1.3-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "Desktop-Melee-0.1.3-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 22252024,
+      "digest": "sha256:c5bec6a7d08f736c14d6ec2770867856c7f64b2e44adf278b10a6213659ce369",
       "browser_download_url": "https://github.com/Mwrnk/desktop-melee/releases/download/v0.1.3/Desktop-Melee-0.1.3-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "Desktop-Melee-0.1.3-macOS-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 20126207,
+      "digest": "sha256:85c89c2b02db6a416a0a29f29810bd290721528845cf38ebb08b1efa8b3a8b92",
       "browser_download_url": "https://github.com/Mwrnk/desktop-melee/releases/download/v0.1.3/Desktop-Melee-0.1.3-macOS-arm64.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"196edfa50ca711da3c9b8fbd75f5db97bf3cd431dfce67209057a0bc3253eaa0\"",
+    "fetched_at": "2026-12-11T07:35:32.284Z",
+    "description": "Super Smash Bros. Melee on your Mac's desktop: fighters on the Dock, screen edges as blastzones. Built on the Melee decompilation via melee-pc. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "decompilation",
+      "desktop-overlay",
+      "gamecube",
+      "macos",
+      "melee",
+      "ssbm",
+      "super-smash-bros-melee",
+      "swiftui"
+    ],
+    "pushed_at": "2026-11-09T04:13:40.000Z",
+    "archived": false
+  }
 }

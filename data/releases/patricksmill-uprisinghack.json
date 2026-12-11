@@ -1,25 +1,44 @@
 {
   "repository": "patricksmill/UprisingHack",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9272f873dba29dc935fa9496b7f7cf7dff8d847bea8803c26d259b55f51a9292\"",
+  "fetched_at": "2026-12-11T07:37:28.166Z",
   "tag_name": "v0.5.0",
   "name": "v0.5.0",
   "published_at": "2026-12-09T19:59:14.000Z",
   "assets": [
     {
       "name": "UprisingHack-v0.5.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11462047,
+      "digest": "sha256:949c93cf4302f693ef32e16a54a6341be9993bc6961d088312c801ff2b72ee01",
       "browser_download_url": "https://github.com/patricksmill/UprisingHack/releases/download/v0.5.0/UprisingHack-v0.5.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "UprisingHack-v0.5.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 13250930,
+      "digest": "sha256:8f4353b198f47a8907196a711232f67c8577469d31ab84e88d6ec6aeb08e9c4d",
       "browser_download_url": "https://github.com/patricksmill/UprisingHack/releases/download/v0.5.0/UprisingHack-v0.5.0-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"39304ba4e7add176f773d8618684853e42698cebc09814fe4ed53fe35569dff7\"",
+    "fetched_at": "2026-12-11T07:37:28.166Z",
+    "description": "Kid Icarus: Uprising running natively on PC, with mouse aim, widescreen single-screen play and high refresh rates. USA, Europe and Japan.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "3ds",
+      "kid-icarus",
+      "kid-icarus-uprising",
+      "mouse-aim",
+      "nintendo-3ds",
+      "pc-port",
+      "recompilation",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-10T22:17:43.000Z",
+    "archived": false
+  }
 }

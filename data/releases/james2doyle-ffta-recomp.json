@@ -1,10 +1,46 @@
 {
   "repository": "james2doyle/ffta-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"88000ffe732e1e2277e684613ebfdb66f753bde29dbf421456400039386023af\"",
+  "fetched_at": "2026-12-11T07:31:35.840Z",
   "tag_name": "v2.3",
-  "name": "v2.3",
+  "name": "FFTARecomp v2.3",
   "published_at": "2026-12-02T23:43:03.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "FFTARecomp-v2.3-windows-x64.zip",
+      "size": 41010510,
+      "digest": "sha256:9a81ce40becd90204426f8b0a1689c67137ea6c5ddc90cc8cef7782617c23c62",
+      "browser_download_url": "https://github.com/james2doyle/ffta-recomp/releases/download/v2.3/FFTARecomp-v2.3-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "FFTARecomp-v2.3-linux-x64.zip",
+      "size": 41532828,
+      "digest": "sha256:686af1e376c84d1cd1c96f92cef0ed7aaa8e2efbfd5aa820c24fcc5c1be96870",
+      "browser_download_url": "https://github.com/james2doyle/ffta-recomp/releases/download/v2.3/FFTARecomp-v2.3-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "FFTARecomp-v2.3-android-arm64-v8a.apk",
+      "size": 34321265,
+      "digest": "sha256:f4790cf18ff7a7bdb9cca227ada9e14957099ec07cf5f05056f859c1b64a69c0",
+      "browser_download_url": "https://github.com/james2doyle/ffta-recomp/releases/download/v2.3/FFTARecomp-v2.3-android-arm64-v8a.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7ef48d7cbd9adb8dcb8f6e7c9d99482db5ba4ff93e18106707cd60c1302cdc23\"",
+    "fetched_at": "2026-12-11T07:31:35.840Z",
+    "description": "Native recompilation of Final Fantasy Tactics Advance with shaders, post-processing, haptics/rumble, and native Android support",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "android",
+      "gba",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-02T23:41:56.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Supermedo/uncharted_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bdccf2b35b76d66c6b3c71dfb92ab03f832aafd9a92ef4a483cf9fe892f6bda0\"",
+  "fetched_at": "2026-12-11T07:41:00.949Z",
   "tag_name": "v0.3.16",
-  "name": "v0.3.16",
+  "name": "Uncharted for Windows 0.3.16",
   "published_at": "2026-11-28T21:12:08.000Z",
   "assets": [
     {
       "name": "uncharted-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 122988406,
+      "digest": "sha256:c41762d689742adfc8b542368ec4c684ffca997746cdb31f17b99904dc3928ce",
       "browser_download_url": "https://github.com/Supermedo/uncharted_pc/releases/download/v0.3.16/uncharted-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5e7f903ca0bbd44cc91116b2570ad0dd454dae02c526ec0ce524fdf4061e82e8\"",
+    "fetched_at": "2026-12-11T07:41:00.949Z",
+    "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-28T21:11:53.000Z",
+    "archived": false
+  }
 }

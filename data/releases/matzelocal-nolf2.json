@@ -1,18 +1,28 @@
 {
   "repository": "MatzeLoCal/NOLF2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7754cac6574c594ad72cef7aff396628b1754e7346221eab0c0cd936fc007be1\"",
+  "fetched_at": "2026-12-11T07:34:20.970Z",
   "tag_name": "0.7.5",
-  "name": "0.7.5",
+  "name": "NOLF2 for Mac Version 0.7.5",
   "published_at": "2026-12-04T17:17:02.000Z",
   "assets": [
     {
       "name": "NOLF2Launcher.zip",
-      "size": null,
-      "digest": null,
+      "size": 9212296,
+      "digest": "sha256:96b6e11108668d05855fa03b034816f66c0057ead2aac81af5623d853c5e566b",
       "browser_download_url": "https://github.com/MatzeLoCal/NOLF2/releases/download/0.7.5/NOLF2Launcher.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"82468c3ce8990c7f5ed47e1d55b0ebf7fc7d54fd49e8d07ad5524a6b28e5647f\"",
+    "fetched_at": "2026-12-11T07:34:20.970Z",
+    "description": "NOLF2 compiled for macOS 26 / Apple Silicon",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T17:17:02.000Z",
+    "archived": false
+  }
 }

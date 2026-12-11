@@ -1,25 +1,48 @@
 {
   "repository": "almost-drowned-rat/God-of-War-2-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4e8897fb651489e5f023fc326960ccca4bb4383b209eb13128c6dd0941464fac\"",
+  "fetched_at": "2026-12-11T07:24:47.941Z",
   "tag_name": "v0.4.1",
-  "name": "v0.4.1",
+  "name": "v0.4.1 - Open Beta",
   "published_at": "2026-12-06T21:17:26.000Z",
   "assets": [
     {
       "name": "GoW2-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 98238649,
+      "digest": "sha256:4cff2291ffd9319a11efebf65fe2ed392286c39924c2e77787f4943677d23513",
       "browser_download_url": "https://github.com/almost-drowned-rat/God-of-War-2-Recompiled/releases/download/v0.4.1/GoW2-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "GoW2-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 134186599,
+      "digest": "sha256:ee28516738f96d0bc01e74182e9b1e40b641567f7f52dfafa9a3827385ed4b4e",
       "browser_download_url": "https://github.com/almost-drowned-rat/God-of-War-2-Recompiled/releases/download/v0.4.1/GoW2-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"87fa24c9fe969b1861a4e01ef5556513c6de6fdb3686d8918b90732b2ed8c4d9\"",
+    "fetched_at": "2026-12-11T07:24:47.941Z",
+    "description": "Static recompilation of God of War II (PS2, Europe/PAL) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "god-of-war",
+      "god-of-war-2",
+      "linux",
+      "playstation-2",
+      "ps2",
+      "recomp",
+      "retro-gaming",
+      "sdl3",
+      "source-port",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-07T12:30:58.000Z",
+    "archived": false
+  }
 }

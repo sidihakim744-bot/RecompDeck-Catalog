@@ -1,18 +1,28 @@
 {
   "repository": "tangerineturtle1/NX2navi",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"64ca6375d4e44a7b7281ebb35afa1a6fdd2097953c3c5f7dd10f5f81be732c44\"",
+  "fetched_at": "2026-12-11T07:41:12.676Z",
   "tag_name": "v0.12.0",
-  "name": "v0.12.0",
+  "name": "NX2navi 0.12.0",
   "published_at": "2026-11-15T04:53:06.000Z",
   "assets": [
     {
       "name": "NX2navi-app-0.12.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 3333988,
+      "digest": "sha256:45c9c50d98fa4771c6d7330e8fa2353c9db1e8b65e3b37ef14174fb4b57e1793",
       "browser_download_url": "https://github.com/tangerineturtle1/NX2navi/releases/download/v0.12.0/NX2navi-app-0.12.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"25d4e7f5490083c7c7a6a697f050d619dae04c236b7e8fbfffa87ccd99c83b67\"",
+    "fetched_at": "2026-12-11T07:41:12.676Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T02:02:29.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Matt-code-d/TheWarriorsRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3ae2a987310930cdaaef90ff8bd9557690037a9425000f69ee998393df625d79\"",
+  "fetched_at": "2026-12-11T07:34:15.548Z",
   "tag_name": "v0.1.5-alpha",
-  "name": "v0.1.5-alpha",
+  "name": "v0.1.5-alpha — initial keyboard and mouse support",
   "published_at": "2026-11-09T13:40:16.000Z",
   "assets": [
     {
       "name": "TheWarriorsRecomp-v0.1.5-alpha-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 72647019,
+      "digest": "sha256:a758bdfe11a784ed49db8ade77280789557e84d0061f96a1a1c908e6f7f0f5d3",
       "browser_download_url": "https://github.com/Matt-code-d/TheWarriorsRecomp/releases/download/v0.1.5-alpha/TheWarriorsRecomp-v0.1.5-alpha-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"73b3808d6ad9a7aac0b2b9b0eda54c70a4b3ee031f078a2f1d807640c8571176\"",
+    "fetched_at": "2026-12-11T07:34:15.548Z",
+    "description": "Unofficial EUR The Warriors (Xbox) XBE recomp — bring your own dump",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-09T13:40:16.000Z",
+    "archived": false
+  }
 }

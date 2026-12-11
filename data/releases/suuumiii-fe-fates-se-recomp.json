@@ -1,18 +1,28 @@
 {
   "repository": "Suuumiii/FE-Fates-SE-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"52c6f3d4e33d6495e96ff5aa3924bc3e0a462d7bdfd2f5a4dfccfcfc11f31f36\"",
+  "fetched_at": "2026-12-11T07:41:03.056Z",
   "tag_name": "Release",
-  "name": "Release",
+  "name": "Release 1.0",
   "published_at": "2026-11-12T05:23:44.000Z",
   "assets": [
     {
       "name": "FE-Fates-SE-Recomp-Release.zip",
-      "size": null,
-      "digest": null,
+      "size": 58540137,
+      "digest": "sha256:c0a2a962498c04d6af2ccdc102b5fbf68d09d3b0c82285a4613f4ea08c2cddd6",
       "browser_download_url": "https://github.com/Suuumiii/FE-Fates-SE-recomp/releases/download/Release/FE-Fates-SE-Recomp-Release.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"842dd7308080a93b76b525a8c149578492b6a1331d09f5a74e40acb5d9457419\"",
+    "fetched_at": "2026-12-11T07:41:03.056Z",
+    "description": "A recomp project for Fire Emblem Fates Special Edition. No game files are present, everything is built from your game files.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-12T05:35:39.000Z",
+    "archived": false
+  }
 }

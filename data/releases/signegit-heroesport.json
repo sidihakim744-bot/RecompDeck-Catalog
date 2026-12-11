@@ -1,18 +1,28 @@
 {
   "repository": "SigneGit/HeroesPort",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9ecdbb95c03da86ac39b0d565afab196875de6c234ec1ef07be49ee1fe2ed302\"",
+  "fetched_at": "2026-12-11T07:39:59.330Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "v0.4.0 — Xemu Save Manager & Save Compatibility",
   "published_at": "2026-12-08T02:40:32.000Z",
   "assets": [
     {
       "name": "Heroes-PC-v0.4.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 96134921,
+      "digest": "sha256:c1acefebc9bba6488a7adad1645e750f3b4b18782528fb8ac8ee27a8659937d1",
       "browser_download_url": "https://github.com/SigneGit/HeroesPort/releases/download/v0.4.0/Heroes-PC-v0.4.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5e23597be69dd78ccb0b912bda75d9d787cc7f7f86f5a298f513d02ee3e2d9f3\"",
+    "fetched_at": "2026-12-11T07:39:59.330Z",
+    "description": "A recomp of Dungeons and Dragons Heroes for the original Xbox",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T03:50:50.000Z",
+    "archived": false
+  }
 }

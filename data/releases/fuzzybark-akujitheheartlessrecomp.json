@@ -1,18 +1,28 @@
 {
   "repository": "fuzzybark/AkujiTheHeartlessRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"cdb3b6bc830039fe38133f65adb395b36a6ffa83d8178f3742db104cfa4da987\"",
+  "fetched_at": "2026-12-11T07:29:35.322Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Akuji the Heartless Recompiled v0.1.0 (Windows x64)",
   "published_at": "2026-11-07T08:48:45.000Z",
   "assets": [
     {
       "name": "akuji-recomp-v0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13599772,
+      "digest": "sha256:b22afb5b57ca3037ca7e1278b4b82d6c9c166af8e9add2733550917a524a4276",
       "browser_download_url": "https://github.com/fuzzybark/AkujiTheHeartlessRecomp/releases/download/v0.1.0/akuji-recomp-v0.1.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cd7446cf9f3817b7c536a8d60cd6467e9502d97870048c8a5a7be6d9868776b1\"",
+    "fetched_at": "2026-12-11T07:29:35.322Z",
+    "description": "An open-source native PC recompilation of Akuji: The Heartless, bringing the classic PlayStation game to Windows.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-07T09:57:00.000Z",
+    "archived": false
+  }
 }

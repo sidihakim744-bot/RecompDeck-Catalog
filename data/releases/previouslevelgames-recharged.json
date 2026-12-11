@@ -1,25 +1,55 @@
 {
   "repository": "previouslevelgames/recharged",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e63238feaf9754a50de060a6da333c01c29ed7ae2184144777a10d470219e533\"",
+  "fetched_at": "2026-12-11T07:37:59.176Z",
   "tag_name": "v1.2.8",
-  "name": "v1.2.8",
+  "name": "1.2.8 – Native Switch graphics",
   "published_at": "2026-12-10T07:35:10.000Z",
   "assets": [
     {
       "name": "recharged-1.2.8+g6ab666d226a7-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 51053685,
+      "digest": "sha256:e0289eb6566b1c1f9c6db74d5188c595cb7416bbd76d9f1f8a651d17a63cf4bd",
       "browser_download_url": "https://github.com/previouslevelgames/recharged/releases/download/v1.2.8/recharged-1.2.8%2Bg6ab666d226a7-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "recharged-1.2.8+g6ab666d226a7-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 39828397,
+      "digest": "sha256:c8ed6d9f27f4a371329b15f75d0c7c9208b5267b15d998c01893a24d72f17b0f",
       "browser_download_url": "https://github.com/previouslevelgames/recharged/releases/download/v1.2.8/recharged-1.2.8%2Bg6ab666d226a7-linux-x86_64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "recharged-1.2.8+g6ab666d226a7-macos-universal.dmg",
+      "size": 62239207,
+      "digest": "sha256:0697f2ba351bf3a47c22d40343854277876873bc681732bd3f9c96ad23aeef69",
+      "browser_download_url": "https://github.com/previouslevelgames/recharged/releases/download/v1.2.8/recharged-1.2.8%2Bg6ab666d226a7-macos-universal.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"196ff3dcc4bc8e734eb602a572970c70f3305497e850590afa3f54bd26c227b3\"",
+    "fetched_at": "2026-12-11T07:37:59.176Z",
+    "description": "Mario Strikers Charged for PC, Mac & Linux. Ported from decompiled code. Not a recompilation.",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [
+      "linux",
+      "linux-app",
+      "mac-app",
+      "macos",
+      "mario-strikers-charged",
+      "nintendo",
+      "nintendo-port",
+      "port",
+      "steam-game",
+      "steam-os",
+      "wii",
+      "windows-app"
+    ],
+    "pushed_at": "2026-12-10T23:38:30.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,40 @@
 {
   "repository": "itskenny0/titanic-godot",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"93d416c485b64446c597d372f8f54bf530e07da5066ec4b131e7f0ff31b7549a\"",
+  "fetched_at": "2026-12-11T07:31:24.821Z",
   "tag_name": "v0.8.0",
-  "name": "v0.8.0",
+  "name": "titanic-godot 0.8.0 - what should I do next?",
   "published_at": "2026-11-23T02:54:36.000Z",
   "assets": [
     {
       "name": "titanic-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 21453304,
+      "digest": "sha256:b0e42a15f13b18563d935a46817f4dd5dd66ea24908e5358979c7f16026048bc",
       "browser_download_url": "https://github.com/itskenny0/titanic-godot/releases/download/v0.8.0/titanic-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "titanic-android-arm64-release.apk",
-      "size": null,
-      "digest": null,
+      "size": 18078674,
+      "digest": "sha256:c4c8552e134ee6074d9bd95aa126e3655e66545eb564faf628a93ce560f28b18",
       "browser_download_url": "https://github.com/itskenny0/titanic-godot/releases/download/v0.8.0/titanic-android-arm64-release.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e33829c2505283f32ed24441e55395e1e593304cd02edc4651f687f490dd1101\"",
+    "fetched_at": "2026-12-11T07:31:24.821Z",
+    "description": "Unofficial Godot engine for Titanic: Adventure Out of Time, port of dreamREfactory. Bring your own game files.",
+    "homepage": "https://archive.org/details/Titanic_Adventure_Out_of_Time",
+    "license": "GPL-3.0",
+    "topics": [
+      "godot",
+      "portmaster",
+      "retrogaming",
+      "titanic"
+    ],
+    "pushed_at": "2026-11-23T02:54:35.000Z",
+    "archived": false
+  }
 }

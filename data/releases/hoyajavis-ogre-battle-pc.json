@@ -1,18 +1,35 @@
 {
   "repository": "hoyajavis/ogre-battle-pc",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:30:56.051Z",
   "tag_name": "preview",
-  "name": "preview",
+  "name": "Latest Preview (main)",
   "published_at": "2026-11-23T19:16:32.000Z",
   "assets": [
     {
       "name": "ogre-battle-pc-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 586957,
+      "digest": "sha256:046b73c49bc43bd018f69bcaf874c12d153c4f66c68384307eb7bb435f9b12bb",
       "browser_download_url": "https://github.com/hoyajavis/ogre-battle-pc/releases/download/preview/ogre-battle-pc-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ogre-battle-pc-linux-x64.tar.gz",
+      "size": 505449,
+      "digest": "sha256:b8b37aba689b18764f1aa4f30b9c305fd380d506847f05337b2de2fc41ba062b",
+      "browser_download_url": "https://github.com/hoyajavis/ogre-battle-pc/releases/download/preview/ogre-battle-pc-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"41539d1282ce9798406b69a07298f22bcd6c31c4cff3ddb5e0ccfa0cbc290226\"",
+    "fetched_at": "2026-12-11T07:30:56.051Z",
+    "description": "1:1 Native PC port of Ogre Battle: The March of the Black Queen (SNES) via 65816 static recompilation and LakeSnes runtime.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-03T07:13:38.000Z",
+    "archived": false
+  }
 }

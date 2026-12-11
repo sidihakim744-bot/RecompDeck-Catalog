@@ -1,18 +1,28 @@
 {
   "repository": "Heromachine/Tenchu-SA-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"997b9ba5d1ee6e28b5169f0e1b75dd7168355d2c8a11dbaa6ffa63939b6278e4\"",
+  "fetched_at": "2026-12-11T07:30:43.269Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "v0.1.0 — first release",
   "published_at": "2026-08-24T03:47:50.000Z",
   "assets": [
     {
       "name": "TenchuSARecomp-v0.1.0-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 48326837,
+      "digest": "sha256:c223d58a0104d11dae3692d1dcab4264db1c2fc62416c73a3dac9b395eea7576",
       "browser_download_url": "https://github.com/Heromachine/Tenchu-SA-Recomp/releases/download/v0.1.0/TenchuSARecomp-v0.1.0-linux-x64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"39f1ec3e4336e10f3801cfdabcf62c0c0064d14e427b545ec3c882abac29efb5\"",
+    "fetched_at": "2026-12-11T07:30:43.269Z",
+    "description": "Static recompilation of Tenchu: Stealth Assassins (PS1) to C#. Ships the tool, not the game -- bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-24T03:47:02.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "BTr-RJ/RedBaron_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"20620be6558e40ec95eca272f7cdd1175df98e14119ffb4db6c5848e3c3b237a\"",
+  "fetched_at": "2026-12-11T07:26:11.583Z",
   "tag_name": "v0.30",
-  "name": "v0.30",
+  "name": "v0.30 - Public Test (gameplay audio fix)",
   "published_at": "2026-11-15T04:22:05.000Z",
   "assets": [
     {
       "name": "RedBaron_Recomp-v0.30-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 365843266,
+      "digest": "sha256:2628f7e92ac37188bcefc78b1fbc82eb3dc8dc84cd04be5da1225de194f7da83",
       "browser_download_url": "https://github.com/BTr-RJ/RedBaron_Recomp/releases/download/v0.30/RedBaron_Recomp-v0.30-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"407429172b682bfafcb931e6a0e70c8ee77998b8aa249cd7c2597aa26c3b17ec\"",
+    "fetched_at": "2026-12-11T07:26:11.583Z",
+    "description": "Native Windows x64 recompilation of Snoopy Flying Ace with a local-build launcher, modern video options and EOS online integration.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "epic-online-services",
+      "recompilation",
+      "rexglue",
+      "snoopy-flying-ace",
+      "windows",
+      "xbox360"
+    ],
+    "pushed_at": "2026-11-15T04:20:19.000Z",
+    "archived": false
+  }
 }

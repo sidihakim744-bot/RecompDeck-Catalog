@@ -1,10 +1,53 @@
 {
   "repository": "gamboozino/ngbrecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ad9c7df72ed1ad6a459f9fa1c92bbba192213e91920c0525457fbc100ee170f8\"",
+  "fetched_at": "2026-12-11T07:29:41.256Z",
   "tag_name": "v1.1.5",
-  "name": "v1.1.5",
+  "name": "1.1.5",
   "published_at": "2026-12-10T14:07:48.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "NinjaGaidenBlack-windows-x64.zip",
+      "size": 21060666,
+      "digest": "sha256:7ae205969190cbbd54cec2d3554429e931f1bd6b931758ae3514c66ffba24421",
+      "browser_download_url": "https://github.com/gamboozino/ngbrecomp/releases/download/v1.1.5/NinjaGaidenBlack-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "NinjaGaidenBlack-x86_64.AppImage",
+      "size": 42207736,
+      "digest": "sha256:25773045678668a3451f63e69275375b82b5f9ad62c66660582e30e7ee61ad1a",
+      "browser_download_url": "https://github.com/gamboozino/ngbrecomp/releases/download/v1.1.5/NinjaGaidenBlack-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "NinjaGaidenBlack-android-arm64.apk",
+      "size": 23828780,
+      "digest": "sha256:5ced3b1977d32dfcdb54df6dd81db6e217d9f2dd0ca37871f2225f87376c7e0c",
+      "browser_download_url": "https://github.com/gamboozino/ngbrecomp/releases/download/v1.1.5/NinjaGaidenBlack-android-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8c921d5d90ed48d85250a47493b934979089ebc23553e658305ea302b1f3b85b\"",
+    "fetched_at": "2026-12-11T07:29:41.256Z",
+    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "linux",
+      "ninja-gaiden",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-10T14:07:23.000Z",
+    "archived": false
+  }
 }

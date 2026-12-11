@@ -1,18 +1,32 @@
 {
   "repository": "DallasXC/red-dead-recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5b46ba3e1bf54754b8e2c512a57782e94b1821e8d14f96706c447ae256ad659b\"",
+  "fetched_at": "2026-12-11T07:27:20.599Z",
   "tag_name": "v1.2.1",
-  "name": "v1.2.1",
+  "name": "Red Dead Recompilation 1.2.1",
   "published_at": "2026-11-14T00:17:09.000Z",
   "assets": [
     {
       "name": "Red-Dead-Recompilation-1.2.1-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 2417683,
+      "digest": "sha256:1dbce7116553d17fdf61c850ad3755aa3c85010d032ed216223a15cef0d706e2",
       "browser_download_url": "https://github.com/DallasXC/red-dead-recompilation/releases/download/v1.2.1/Red-Dead-Recompilation-1.2.1-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bc0ca2e63771f71b73e809081a0c5b1b1974765675568a2afbc887ad6419a02c\"",
+    "fetched_at": "2026-12-11T07:27:20.599Z",
+    "description": "Red Dead Revolver (Xbox, USA) recompiled to run natively on PC with extra features",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "recompilation",
+      "red-dead-revolver",
+      "xbox"
+    ],
+    "pushed_at": "2026-11-18T01:55:39.000Z",
+    "archived": false
+  }
 }

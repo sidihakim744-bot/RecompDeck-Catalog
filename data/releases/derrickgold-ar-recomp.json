@@ -1,25 +1,49 @@
 {
   "repository": "DerrickGold/ar-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0960",
-  "name": "v0960",
-  "published_at": "2026-12-04T22:53:08.000Z",
+  "fetched_at": "2026-12-11T07:27:48.525Z",
+  "tag_name": "v0970",
+  "name": "Pre-Release 0.970",
+  "published_at": "2026-12-10T19:12:51.000Z",
   "assets": [
     {
-      "name": "ActRaiserRecompBuilder-v0960-windows-x64-portable.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/DerrickGold/ar-recomp/releases/download/v0960/ActRaiserRecompBuilder-v0960-windows-x64-portable.zip",
+      "name": "ActRaiserRecompBuilder-v0970-windows-x64-portable.zip",
+      "size": 133779738,
+      "digest": "sha256:3a7d0ae48968658aad7d8568a1c15f1586ff59b2d98c854422ae7ba312c01deb",
+      "browser_download_url": "https://github.com/DerrickGold/ar-recomp/releases/download/v0970/ActRaiserRecompBuilder-v0970-windows-x64-portable.zip",
       "platform": "windows"
     },
     {
-      "name": "ActRaiserRecompBuilder-v0960-android-arm64.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/DerrickGold/ar-recomp/releases/download/v0960/ActRaiserRecompBuilder-v0960-android-arm64.apk",
+      "name": "ActRaiserRecompBuilder-v0970-linux-x64.AppImage",
+      "size": 226191864,
+      "digest": "sha256:f7c5b9e083c08277a68edb2106b37e52793ce59ddb30d87b49d76ab5f004d123",
+      "browser_download_url": "https://github.com/DerrickGold/ar-recomp/releases/download/v0970/ActRaiserRecompBuilder-v0970-linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "ActRaiserRecompBuilder-v0970-macos-arm64-portable.zip",
+      "size": 109394707,
+      "digest": "sha256:1caac67f888ee361531f9f28e61b4c0ed5533c89cba4c6084bd9c372d1005e34",
+      "browser_download_url": "https://github.com/DerrickGold/ar-recomp/releases/download/v0970/ActRaiserRecompBuilder-v0970-macos-arm64-portable.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "ActRaiserRecompBuilder-v0970-android-arm64.apk",
+      "size": 185226280,
+      "digest": "sha256:17dfed2e856fb16407ca153bbd87d6aacdc8897b5047d093be643294e00bfc8c",
+      "browser_download_url": "https://github.com/DerrickGold/ar-recomp/releases/download/v0970/ActRaiserRecompBuilder-v0970-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d87ada306342f88683c67ab64d1991d41505729f10e011b34c338a9ff5d7e300\"",
+    "fetched_at": "2026-12-11T07:27:48.525Z",
+    "description": "ActRaiser (SNES) Recompilation Project",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T19:02:59.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "SDW-Community/Sheep-Dog-n-Wolf-Rewooled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"32a78454b355eba275a40695326e3d8ff1feac026d7d34d523bab233f8850b4e\"",
+  "fetched_at": "2026-12-11T07:39:39.042Z",
   "tag_name": "v1.1.5",
   "name": "v1.1.5",
   "published_at": "2026-12-05T22:19:29.000Z",
   "assets": [
     {
       "name": "Rewooled-Windows-x64-1.1.5.zip",
-      "size": null,
-      "digest": null,
+      "size": 4061489,
+      "digest": "sha256:e95bd49c8bba2c3059450c74d0aeb24cf6a2fde158393fe059c26c311f8d8c11",
       "browser_download_url": "https://github.com/SDW-Community/Sheep-Dog-n-Wolf-Rewooled/releases/download/v1.1.5/Rewooled-Windows-x64-1.1.5.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Rewooled-Linux-x86_64-1.1.5.zip",
+      "size": 4674292,
+      "digest": "sha256:b9a98d31d2b4d8206ef55f9f2178ea80c10acc052b89f4ed68f89d3c993d2b23",
+      "browser_download_url": "https://github.com/SDW-Community/Sheep-Dog-n-Wolf-Rewooled/releases/download/v1.1.5/Rewooled-Linux-x86_64-1.1.5.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Rewooled-macOS-arm64-1.1.5.zip",
+      "size": 4586778,
+      "digest": "sha256:972dc79295333094cbbb5f07616167f2a66a6b406d7dd567cb9fd7e8ef6ace91",
+      "browser_download_url": "https://github.com/SDW-Community/Sheep-Dog-n-Wolf-Rewooled/releases/download/v1.1.5/Rewooled-macOS-arm64-1.1.5.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"84224db99e90c4f208e0d9ba085e84e4e9cdb3461e2f6f6d2b95a02ea51cc4ab\"",
+    "fetched_at": "2026-12-11T07:39:39.042Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-05T22:19:28.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "EXOK/Celeste64",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"62cd33a484bc63f460865251d6aa82dad5522fa8b1fa7791f753fa56dab7fbd3\"",
+  "fetched_at": "2026-12-11T07:29:05.886Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "Release v1.1.1",
   "published_at": "2024-02-06T01:31:03.000Z",
   "assets": [
     {
       "name": "Celeste64-v1.1.1-Windows-x64.zip",
-      "size": null,
+      "size": 29725810,
       "digest": null,
       "browser_download_url": "https://github.com/EXOK/Celeste64/releases/download/v1.1.1/Celeste64-v1.1.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Celeste64-v1.1.1-Linux-arm.zip",
+      "size": 30597814,
+      "digest": null,
+      "browser_download_url": "https://github.com/EXOK/Celeste64/releases/download/v1.1.1/Celeste64-v1.1.1-Linux-arm.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Celeste64-v1.1.1-macOS-arm64.zip",
+      "size": 30840249,
+      "digest": null,
+      "browser_download_url": "https://github.com/EXOK/Celeste64/releases/download/v1.1.1/Celeste64-v1.1.1-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e3556be93389ea0ac40ab917bca5d113f3d109a226e86b5a81401de0f87e8191\"",
+    "fetched_at": "2026-12-11T07:29:05.886Z",
+    "description": "A game made by the Celeste developers in a week(ish, closer to 2)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-07T06:19:47.000Z",
+    "archived": false
+  }
 }

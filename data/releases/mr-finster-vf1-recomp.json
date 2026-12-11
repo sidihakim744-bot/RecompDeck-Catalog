@@ -1,18 +1,53 @@
 {
   "repository": "mr-finster/vf1-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"af4cfba0083a18da4401c4873e588cf97e73513d3d7deb2d03478ac1baa0c3d5\"",
+  "fetched_at": "2026-12-11T07:35:04.469Z",
   "tag_name": "v1.9.0",
-  "name": "v1.9.0",
+  "name": "Virtua Fighter Recomp v1.9.0: Rooms 2, the winner stays on",
   "published_at": "2026-11-29T07:46:33.000Z",
   "assets": [
     {
       "name": "VirtuaFighterRecomp-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 8088019,
+      "digest": "sha256:479090774f16648ac12a778f65c95a854ef403f74e57a6c414190453312854ea",
       "browser_download_url": "https://github.com/mr-finster/vf1-recomp/releases/download/v1.9.0/VirtuaFighterRecomp-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "VirtuaFighterRecomp-deck.tar.gz",
+      "size": 7926616,
+      "digest": "sha256:f9f6b8d22dc564171cdeb7efc85488e926803c3545cf019e671bca3e4fd20d7d",
+      "browser_download_url": "https://github.com/mr-finster/vf1-recomp/releases/download/v1.9.0/VirtuaFighterRecomp-deck.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "VirtuaFighterRecomp-mac.zip",
+      "size": 11063441,
+      "digest": "sha256:4ba618b5b114c57a1aa6ddabffc5b5ff04f8dfa077e684b2adaa8075aa85e03a",
+      "browser_download_url": "https://github.com/mr-finster/vf1-recomp/releases/download/v1.9.0/VirtuaFighterRecomp-mac.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c9aae45db1e4cfd2e9d7ee0d103af79b47fd75e5c5b61be265c388a58325b3af\"",
+    "fetched_at": "2026-12-11T07:35:04.469Z",
+    "description": "Virtua Fighter (Sega Model 1, 1993) statically recompiled for Mac, Windows and Steam Deck: up to 6x, widescreen, smooth 120 fps. Bring your own vf.zip.",
+    "homepage": "https://vf1-recomp.pages.dev",
+    "license": null,
+    "topics": [
+      "arcade",
+      "fighting-game",
+      "recompilation",
+      "sdl3",
+      "sega",
+      "sega-model-1",
+      "static-recompilation",
+      "steam-deck",
+      "virtua-fighter",
+      "widescreen"
+    ],
+    "pushed_at": "2026-12-11T07:05:51.000Z",
+    "archived": false
+  }
 }

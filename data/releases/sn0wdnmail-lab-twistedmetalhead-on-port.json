@@ -1,32 +1,42 @@
 {
   "repository": "sn0wdnmail-lab/TwistedMetalHead-On-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bf458ffc8117728cb51a2c16128361e64c4bcba2fa13dccb881cc99fd7aef2bd\"",
+  "fetched_at": "2026-12-11T07:40:14.806Z",
   "tag_name": "v9.1",
-  "name": "v9.1",
+  "name": "THMO Version 9.1",
   "published_at": "2026-11-25T17:08:19.000Z",
   "assets": [
     {
       "name": "TMHO-Port-V9.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 18246777,
+      "digest": "sha256:736dc59384832ca8d6390ad37e5d786c559a7aac506db170348b339b75dce4ac",
       "browser_download_url": "https://github.com/sn0wdnmail-lab/TwistedMetalHead-On-Port/releases/download/v9.1/TMHO-Port-V9.1-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "TMHO-Port-V9.1-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 18204532,
+      "digest": "sha256:64861fa39a572f4f305182bec2ae235afaaf34ee4b857a992b0df94b21b81f98",
       "browser_download_url": "https://github.com/sn0wdnmail-lab/TwistedMetalHead-On-Port/releases/download/v9.1/TMHO-Port-V9.1-Linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "TMHO-Port-V9.1.apk",
-      "size": null,
-      "digest": null,
+      "size": 17355528,
+      "digest": "sha256:4c7c70d90f58a1e0c4e04536308d89e310360b6f5409dae7bc4b902882273a78",
       "browser_download_url": "https://github.com/sn0wdnmail-lab/TwistedMetalHead-On-Port/releases/download/v9.1/TMHO-Port-V9.1.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"51998a7b41a0e5e594b4c429aff61950a35ca55d234a886f84e6d0854836149f\"",
+    "fetched_at": "2026-12-11T07:40:14.806Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-26T03:14:35.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,49 @@
 {
   "repository": "Matteo842/CrashBandicoot-Launcher",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"223f484472215236d83691a3cf92fe32b595e8d660ad12787d28f0195bddfc23\"",
+  "fetched_at": "2026-12-11T07:34:16.998Z",
   "tag_name": "2.9",
   "name": "2.9",
   "published_at": "2026-11-30T23:28:52.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "CrashBandicoot-2.9-Windows-x64.zip",
+      "size": 62679352,
+      "digest": "sha256:b6c099afecf7d1c92e57d2e627327b8b2c22a68f02359133756853a401c52084",
+      "browser_download_url": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/2.9/CrashBandicoot-2.9-Windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "CrashBandicoot-2.9-Linux-x64.tar.gz",
+      "size": 56560310,
+      "digest": "sha256:50539ba7b91acac45132c5d3dfa5767ab4f28d22c0d30a0d88ba33819e2d53c4",
+      "browser_download_url": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/2.9/CrashBandicoot-2.9-Linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "CrashBandicoot-2.9-macOS-arm64.zip",
+      "size": 58606627,
+      "digest": "sha256:5fabb51ca56c4b6683bd886a4efe73caf888e5e3dbde3589af98d95f55e8eecb",
+      "browser_download_url": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/2.9/CrashBandicoot-2.9-macOS-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "CrashBandicoot-2.9.apk",
+      "size": 118325057,
+      "digest": "sha256:3a8166982dc18f182a6aad0959695e8f9a2d16778a3691b48ac9cae268c5c9fd",
+      "browser_download_url": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/2.9/CrashBandicoot-2.9.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"eb64e81779ea2200597adc80f43d6573c1e922a74c681f4a657ac5ce92c156ad\"",
+    "fetched_at": "2026-12-11T07:34:16.998Z",
+    "description": "CrashBandicoot native pc port",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-06T11:02:57.000Z",
+    "archived": false
+  }
 }

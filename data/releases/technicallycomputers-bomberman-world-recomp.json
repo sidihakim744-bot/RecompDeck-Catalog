@@ -1,18 +1,42 @@
 {
   "repository": "TechnicallyComputers/Bomberman-World-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"af1de52bb9ab967bb4a36cb592b58e01bced42c5666a0e73b243882ae8434c7f\"",
+  "fetched_at": "2026-12-11T07:41:19.083Z",
   "tag_name": "v0.1.21",
-  "name": "v0.1.21",
+  "name": "Bomberman World Recompiled v0.1.21",
   "published_at": "2026-10-01T06:17:22.000Z",
   "assets": [
     {
       "name": "bombermanworld-0.1.21-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 29262154,
+      "digest": "sha256:3749224ad949f0ebb376470dcd16ea736242a291a354ec43a8b0192fa48bee5a",
       "browser_download_url": "https://github.com/TechnicallyComputers/Bomberman-World-Recomp/releases/download/v0.1.21/bombermanworld-0.1.21-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "bombermanworld-0.1.21-linux-x64.zip",
+      "size": 51812349,
+      "digest": "sha256:604013d5cdd56c12e0f05fcde778784563f958f8e72f7bd4c477536edd5f3e77",
+      "browser_download_url": "https://github.com/TechnicallyComputers/Bomberman-World-Recomp/releases/download/v0.1.21/bombermanworld-0.1.21-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "bombermanworld-0.1.21-macos-arm64.zip",
+      "size": 27488646,
+      "digest": "sha256:b6b6c3aa773eca608b7702d9e98862e332b000482f08098495a2ef5f9cbbf4f3",
+      "browser_download_url": "https://github.com/TechnicallyComputers/Bomberman-World-Recomp/releases/download/v0.1.21/bombermanworld-0.1.21-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dfb5b1f7a863b0ce9c57b59abdceaa94ef7bf91417ee23ef6fae0caeb60e3389\"",
+    "fetched_at": "2026-12-11T07:41:19.083Z",
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-10T07:57:07.000Z",
+    "archived": false
+  }
 }

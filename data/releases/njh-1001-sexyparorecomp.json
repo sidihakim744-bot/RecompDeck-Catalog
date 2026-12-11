@@ -1,18 +1,42 @@
 {
   "repository": "NJH-1001/SexyParoRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"167c88d67e8ca1ea42a6f9d2c84be383374b8a26c5d21a842a8d7d38b601fa55\"",
+  "fetched_at": "2026-12-11T07:36:06.281Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "SexyParoRecomp v0.2.0",
   "published_at": "2026-09-03T23:55:35.000Z",
   "assets": [
     {
       "name": "sexyparo-0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 29814869,
+      "digest": "sha256:baea9d43fc65de9f135e2ea831a245e47a5032d169290c3b877dc2052a9cb940",
       "browser_download_url": "https://github.com/NJH-1001/SexyParoRecomp/releases/download/v0.2.0/sexyparo-0.2.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "sexyparo-0.2.0-linux-x64.zip",
+      "size": 28225815,
+      "digest": "sha256:1fb6d6a2e00ab97551d1fd02e9ed0a7e8ddd86b6a75308e7ccdfa68b63b037f5",
+      "browser_download_url": "https://github.com/NJH-1001/SexyParoRecomp/releases/download/v0.2.0/sexyparo-0.2.0-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "sexyparo-0.2.0-macos-arm64.zip",
+      "size": 25807792,
+      "digest": "sha256:4136ac5779efc0efbfe6f66a54acdc593963e2af115814b682bed67882871d53",
+      "browser_download_url": "https://github.com/NJH-1001/SexyParoRecomp/releases/download/v0.2.0/sexyparo-0.2.0-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1833cbae161d883d58a665f9e28d91fde9fc10c399467062797d351235560a16\"",
+    "fetched_at": "2026-12-11T07:36:06.281Z",
+    "description": "Owned-input Windows x86-64 PSXRecomp project for Sexy Parodius (Japan, SLPM-86009)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-04T00:10:26.000Z",
+    "archived": false
+  }
 }

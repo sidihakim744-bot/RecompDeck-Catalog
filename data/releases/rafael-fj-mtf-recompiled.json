@@ -1,18 +1,35 @@
 {
   "repository": "rafael-fj/mtf-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5afe97646378805af897d417eabc81268f68524c80016426d3f56575819e8804\"",
+  "fetched_at": "2026-12-11T07:38:24.688Z",
   "tag_name": "v1.0.2",
   "name": "v1.0.2",
   "published_at": "2026-11-29T00:58:06.000Z",
   "assets": [
     {
       "name": "MTF-Recomp-v1.0.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 208808698,
+      "digest": "sha256:c3c10c75dd7070350c744bbf4ab2fdc08d6926d04e6a926cdf0147afd3040e5f",
       "browser_download_url": "https://github.com/rafael-fj/mtf-recompiled/releases/download/v1.0.2/MTF-Recomp-v1.0.2-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MTF-Recomp-v1.0.2-Linux-x64-Experimental.tar.gz",
+      "size": 201325157,
+      "digest": "sha256:699de509ecab0768bbf67c41d7b34d31256dd475ca69eebc7818725e8c5c1ab7",
+      "browser_download_url": "https://github.com/rafael-fj/mtf-recompiled/releases/download/v1.0.2/MTF-Recomp-v1.0.2-Linux-x64-Experimental.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"33562c830fa386fa62cc641351e60aff178437766ef7313e3fc02dafd2f98d1d\"",
+    "fetched_at": "2026-12-11T07:38:24.688Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T15:03:43.000Z",
+    "archived": false
+  }
 }

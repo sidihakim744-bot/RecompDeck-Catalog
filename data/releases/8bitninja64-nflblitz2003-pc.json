@@ -1,25 +1,35 @@
 {
   "repository": "8bitninja64/NFLBlitz2003-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4c913a1e5b568bea8937a319c5b8e07803abb56cdde7120d2c469c04474ca717\"",
+  "fetched_at": "2026-12-11T07:23:52.006Z",
   "tag_name": "v1.4",
-  "name": "v1.4",
+  "name": "NFL Blitz 2003 PC v1.4",
   "published_at": "2026-12-10T13:18:30.000Z",
   "assets": [
     {
       "name": "NFLBlitz2003-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 18326093,
+      "digest": "sha256:c127d989db36c5ffaca66c6d19a8c8e928c616e414a6f1d7959a471cacbea910",
       "browser_download_url": "https://github.com/8bitninja64/NFLBlitz2003-PC/releases/download/v1.4/NFLBlitz2003-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "NFLBlitz2003-linux-x64.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 51694916,
+      "digest": "sha256:07d77b82a2de0fb5ab2257903e37561701a608503919f96636ee808fd3300a0d",
       "browser_download_url": "https://github.com/8bitninja64/NFLBlitz2003-PC/releases/download/v1.4/NFLBlitz2003-linux-x64.tar.xz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8ed573f9bfa57cc5136a6b1f1dfcd86e03c2ec1a70c830e17d7ed720b9973cc0\"",
+    "fetched_at": "2026-12-11T07:23:52.006Z",
+    "description": "Native Windows/Linux PC port of NFL Blitz 2003 (GameCube) by static recompilation. Bring your own disc; no game data included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T13:14:36.000Z",
+    "archived": false
+  }
 }

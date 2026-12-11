@@ -1,32 +1,44 @@
 {
   "repository": "michidk/cyrus",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"51e0c8d26f64a03758afe11b5683dba64eec1dd1a6d7fe50dceb5e5cc66e8514\"",
+  "fetched_at": "2026-12-11T07:34:39.188Z",
   "tag_name": "v1.12.0",
-  "name": "v1.12.0",
+  "name": "1.12.0",
   "published_at": "2026-11-29T12:06:50.000Z",
   "assets": [
     {
       "name": "cyrus-raytracing-x86_64-pc-windows-msvc.zip",
-      "size": null,
-      "digest": null,
+      "size": 64244174,
+      "digest": "sha256:d713e13e300ae0932035d001738f805fc83148470c10ebacf5c410d19896b3c3",
       "browser_download_url": "https://github.com/michidk/cyrus/releases/download/v1.12.0/cyrus-raytracing-x86_64-pc-windows-msvc.zip",
       "platform": "windows"
     },
     {
       "name": "cyrus-raytracing-x86_64-unknown-linux-gnu.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 85637027,
+      "digest": "sha256:f71a2d688e56f4104d35ab2706c46010932b27917a691f343f7f7165b6da6072",
       "browser_download_url": "https://github.com/michidk/cyrus/releases/download/v1.12.0/cyrus-raytracing-x86_64-unknown-linux-gnu.tar.gz",
       "platform": "linux"
-    },
-    {
-      "name": "cyrus-with-mods-x86_64-apple-darwin.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/michidk/cyrus/releases/download/v1.12.0/cyrus-with-mods-x86_64-apple-darwin.tar.gz",
-      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0026efbe3cba72fa09c60498265df3aa4cb41371c26b7a1ffea92fec99f180ea\"",
+    "fetched_at": "2026-12-11T07:34:39.188Z",
+    "description": "The Elder Scrolls Adventures: Redguard (1998), rebuilt in Rust and Bevy.",
+    "homepage": "https://michidk.github.io/cyrus/",
+    "license": "MIT",
+    "topics": [
+      "bevy",
+      "game",
+      "gamedev",
+      "preservation",
+      "redguard",
+      "reverse-engineering",
+      "rust",
+      "the-elder-scrolls"
+    ],
+    "pushed_at": "2026-12-11T05:51:02.000Z",
+    "archived": false
+  }
 }

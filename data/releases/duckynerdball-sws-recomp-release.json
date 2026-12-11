@@ -1,18 +1,28 @@
 {
   "repository": "DuckyNerdball/sws-recomp-release",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bf3b71de5f96aeb0842ff9d28496a3ba79e5c095619c1500cb04c329eae32ec5\"",
+  "fetched_at": "2026-12-11T07:28:26.477Z",
   "tag_name": "v0.1.1",
   "name": "v0.1.1",
   "published_at": "2026-12-09T04:12:14.000Z",
   "assets": [
     {
       "name": "SWS-Recomp-v0.1.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9539,
+      "digest": "sha256:6d6a8754c3096db76ae6b430ca70991e3e3b36999d7cb0901f1c35f91d899cb9",
       "browser_download_url": "https://github.com/DuckyNerdball/sws-recomp-release/releases/download/v0.1.1/SWS-Recomp-v0.1.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bc788193c36c2b9c9ba32c1638323aeeb55e1b4777d3c3ec3ffaef5f2d1d812f\"",
+    "fetched_at": "2026-12-11T07:28:26.477Z",
+    "description": "Shaun White Snowboarding (Xbox 360) PC recompilation: build scripts and RecompLauncher setup. No game files.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T04:12:11.000Z",
+    "archived": false
+  }
 }

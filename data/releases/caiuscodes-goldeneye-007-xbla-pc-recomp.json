@@ -1,18 +1,49 @@
 {
   "repository": "CaiusCodes/GoldenEye-007-XBLA-PC-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b3e8ecc4ce799f3091010870527dae16c87f0851ef12a7c53b63b9f897fc8cfc\"",
+  "fetched_at": "2026-12-11T07:26:23.446Z",
   "tag_name": "v0.9.8c",
-  "name": "v0.9.8c",
+  "name": "GoldenEye 007 XBLA PC Recomp v0.9.8c",
   "published_at": "2026-12-08T04:15:03.000Z",
   "assets": [
     {
       "name": "GoldenEye-007-XBLA-PC-Recomp-v0.9.8c.zip",
-      "size": null,
-      "digest": null,
+      "size": 26183076,
+      "digest": "sha256:ae98a723d0be7f23b39d4f876a563fb878ac13ff5ec2f7b44125744ceae38f17",
       "browser_download_url": "https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp/releases/download/v0.9.8c/GoldenEye-007-XBLA-PC-Recomp-v0.9.8c.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GoldenEye-007-XBLA-PC-Recomp-v0.9.8c-linux-x86_64.tar.gz",
+      "size": 37989130,
+      "digest": "sha256:e4872a96e86b5631945526e5064ea86b043a769a7938a57e9f27ea7ba9f89e59",
+      "browser_download_url": "https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp/releases/download/v0.9.8c/GoldenEye-007-XBLA-PC-Recomp-v0.9.8c-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ee09d14b9156b40dbee18bda7a2edd567fe0b1e1be075f914814d3cbb383b97b\"",
+    "fetched_at": "2026-12-11T07:26:23.446Z",
+    "description": "Native Windows PC recompilation of the unreleased GoldenEye 007 Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "fps",
+      "game-preservation",
+      "goldeneye",
+      "goldeneye-007",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rexglue-recomp",
+      "static-recompilation",
+      "windows",
+      "xbla",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-09T09:27:09.000Z",
+    "archived": false
+  }
 }

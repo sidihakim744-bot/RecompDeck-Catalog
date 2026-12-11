@@ -1,18 +1,35 @@
 {
   "repository": "jorjbarbosa/broken-bond-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"131b77fa0a44ce8b9aa7a3ffbed8c98a73b3a43f08588e723744f27f34a179fb\"",
+  "fetched_at": "2026-12-11T07:32:13.537Z",
   "tag_name": "v0.2.0-beta",
   "name": "v0.2.0-beta",
   "published_at": "2026-11-02T05:51:22.000Z",
   "assets": [
     {
       "name": "broken-bond-recomp-win-amd64.zip",
-      "size": null,
-      "digest": null,
+      "size": 64201503,
+      "digest": "sha256:39d17750c86315978c04f7757176e61038b57d1bdb8a41ba9b35f20304a7dd2c",
       "browser_download_url": "https://github.com/jorjbarbosa/broken-bond-recomp/releases/download/v0.2.0-beta/broken-bond-recomp-win-amd64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "broken-bond-recomp-linux-x86_64.AppImage",
+      "size": 64518648,
+      "digest": "sha256:e8d83309a8998bb5c818d3f5e57db4dd4b4a10057c486e6832bb0cbae07fdec0",
+      "browser_download_url": "https://github.com/jorjbarbosa/broken-bond-recomp/releases/download/v0.2.0-beta/broken-bond-recomp-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2ed37283be1cbe135cd3a5fbc02dccf44959f2cc9370432136165446df763904\"",
+    "fetched_at": "2026-12-11T07:32:13.537Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-02T18:02:01.000Z",
+    "archived": false
+  }
 }

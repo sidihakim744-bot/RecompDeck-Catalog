@@ -1,18 +1,49 @@
 {
   "repository": "freefrank/LostOdysseyRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"72c0bd6ec06e00fb1ae3781d9e27148928ef6734d1782c8adb39b42f7a0c0ed6\"",
+  "fetched_at": "2026-12-11T07:29:27.670Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": null,
   "published_at": "2026-11-25T11:29:34.000Z",
   "assets": [
     {
       "name": "LostOdysseyRecomp-windows-x64-v1.2.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 154716116,
+      "digest": "sha256:31ac7b54544cfa4ecc39c303eb1d47199f72e94f2f3d95751080d9496c1d4a17",
       "browser_download_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.0/LostOdysseyRecomp-windows-x64-v1.2.0.zip",
       "platform": "windows"
+    },
+    {
+      "name": "LostOdysseyRecomp-linux-x64-v1.2.0.AppImage",
+      "size": 89106936,
+      "digest": "sha256:7eeafe106d84affe3a472c055f0a8c6bd75c97d0d8b324ba07729a7e9bbf88e2",
+      "browser_download_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.0/LostOdysseyRecomp-linux-x64-v1.2.0.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "LostOdysseyRecomp-macos-arm64-v1.2.0.dmg",
+      "size": 65694632,
+      "digest": "sha256:fbdec80e8f8ea23586718dbf60167012d14abd40037a3dcbf72bf79618cd55a7",
+      "browser_download_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.0/LostOdysseyRecomp-macos-arm64-v1.2.0.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "LostOdysseyRecomp-android-arm64-v1.2.0.apk",
+      "size": 47682927,
+      "digest": "sha256:7c9f6a1ea366c94947e83cbe1f9461a790647ba8d14e875fb691de77b9cfcbfc",
+      "browser_download_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.0/LostOdysseyRecomp-android-arm64-v1.2.0.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"79716d5c303a5e5069f4578185a6f4f7de2c01f6426f69436fca0f85f334784d\"",
+    "fetched_at": "2026-12-11T07:29:27.670Z",
+    "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-25T11:33:07.000Z",
+    "archived": false
+  }
 }

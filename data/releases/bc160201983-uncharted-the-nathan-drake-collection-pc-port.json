@@ -1,18 +1,28 @@
 {
   "repository": "bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c8f620ca78606efe00e291e57b669d91a10c0292da7e9aca29e93f49c6353439\"",
+  "fetched_at": "2026-12-11T07:25:40.214Z",
   "tag_name": "v0.8.6",
-  "name": "v0.8.6",
+  "name": "Uncharted: The Nathan Drake Collection PC port 0.8.6 (beta)",
   "published_at": "2026-11-14T16:53:57.000Z",
   "assets": [
     {
       "name": "Uncharted-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 121477657,
+      "digest": "sha256:21c17b9ad267b1e4ccc808da4556ebd96c28f04f8b07a3b529a4ce85703516b6",
       "browser_download_url": "https://github.com/bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port/releases/download/v0.8.6/Uncharted-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5ecc0d529732d13a4e00730c7272b3f02a0852200d41c57e75db03648842d11c\"",
+    "fetched_at": "2026-12-11T07:25:40.214Z",
+    "description": "Uncharted: The Nathan Drake Collection PC port (no game files)",
+    "homepage": "https://www.patreon.com/cw/bilalreloaded",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-14T16:44:10.000Z",
+    "archived": false
+  }
 }

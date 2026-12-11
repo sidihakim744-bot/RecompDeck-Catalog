@@ -1,18 +1,35 @@
 {
   "repository": "FulGerNet/rePOP",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4abe840a924ca66b120ad859e04580af852a6c8b50bc82b806fe2878d6d85b76\"",
+  "fetched_at": "2026-12-11T07:29:33.844Z",
   "tag_name": "reSOTv0.5.0",
-  "name": "reSOTv0.5.0",
+  "name": "reSOT v0.5.0",
   "published_at": "2026-11-03T10:45:26.000Z",
   "assets": [
     {
       "name": "sot-xbox-retail.exe",
-      "size": null,
-      "digest": null,
+      "size": 52115968,
+      "digest": "sha256:97388478c6190d3db7a24f4efd5bb6a2ece779fdb3b8a537faff6306642e2bea",
       "browser_download_url": "https://github.com/FulGerNet/rePOP/releases/download/reSOTv0.5.0/sot-xbox-retail.exe",
       "platform": "windows"
+    },
+    {
+      "name": "reSOT-android.apk",
+      "size": 32475289,
+      "digest": "sha256:6f04bb927ab70d899860cc2512ef3c1a205edc383b022dcec4ed079df6762cdd",
+      "browser_download_url": "https://github.com/FulGerNet/rePOP/releases/download/reSOTv0.5.0/reSOT-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"61d8abdce9b90948725bef953f86aa0e0197c93dfe4bce5f91d704d8b3cadc04\"",
+    "fetched_at": "2026-12-11T07:29:33.844Z",
+    "description": "Static recompilation project bringing the original Xbox Prince of Persia trilogy natively to PC and Android with modern enhancements and unlocked performance.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-06T10:16:33.000Z",
+    "archived": false
+  }
 }

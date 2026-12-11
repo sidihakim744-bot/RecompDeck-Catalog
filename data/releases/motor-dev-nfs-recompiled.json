@@ -1,18 +1,28 @@
 {
   "repository": "motor-dev/nfs-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3c874a97faebc1a3fe4eb098da9920f5c7dd5ff4d8ef4e07ed3167237cd776bc\"",
+  "fetched_at": "2026-12-11T07:34:56.009Z",
   "tag_name": "v1.0.1",
   "name": "v1.0.1",
   "published_at": "2026-03-04T22:30:00.000Z",
   "assets": [
     {
       "name": "nfs_recompiled.zip",
-      "size": null,
-      "digest": null,
+      "size": 7222876,
+      "digest": "sha256:3211fda1a12bde27430b22446f4618e46dd841d6cee307f127cfe00a647e798b",
       "browser_download_url": "https://github.com/motor-dev/nfs-recompiled/releases/download/v1.0.1/nfs_recompiled.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1be51d82e6eb5b234aedf272543c66f751cd3ea9ce49308262fcb34857e2cf5f\"",
+    "fetched_at": "2026-12-11T07:34:56.009Z",
+    "description": null,
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-12-06T20:05:47.000Z",
+    "archived": false
+  }
 }

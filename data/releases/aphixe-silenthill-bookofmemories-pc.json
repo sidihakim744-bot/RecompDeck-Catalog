@@ -1,18 +1,28 @@
 {
   "repository": "aphixe/SilentHill-BookOfMemories-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1431a18400cbbbdb4aa0fed0cd01eba7f740bf4dd80459db228360ad517d70e5\"",
+  "fetched_at": "2026-12-11T07:25:08.502Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "v0.3.1 – Character naming fix",
   "published_at": "2026-11-28T18:07:29.000Z",
   "assets": [
     {
       "name": "SilentHillBoM-PC-Setup-v0.3.1.exe",
-      "size": null,
-      "digest": null,
+      "size": 189731445,
+      "digest": "sha256:d558ba56120f782ff9496007b20c88d523fdd6570a3a26411cf8af0f7eefa8d7",
       "browser_download_url": "https://github.com/aphixe/SilentHill-BookOfMemories-PC/releases/download/v0.3.1/SilentHillBoM-PC-Setup-v0.3.1.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ae54c2289ad4a22b5a6fbdf9b28ba35f0919fcaf1baaf3c251ff974c36aca9bd\"",
+    "fetched_at": "2026-12-11T07:25:08.502Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-28T18:03:38.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "adamlbunch/rac-rs-multiplayer",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"846192b4d857c18d8ad0913cf7f7cd2a9ee389aea1fe2dd2a564f766b0997b7e\"",
+  "fetched_at": "2026-12-11T07:23:59.608Z",
   "tag_name": "v0.5.1.2",
-  "name": "v0.5.1.2",
+  "name": "rac-rs-multiplayer 0.5.1.2",
   "published_at": "2026-11-16T14:25:45.000Z",
   "assets": [
     {
       "name": "rac-rs-multiplayer-0.5.1.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 26053571,
+      "digest": "sha256:621a4e8a185e6cbf655104a7e325f736e878d02cfef394012389c6579ac2d7ac",
       "browser_download_url": "https://github.com/adamlbunch/rac-rs-multiplayer/releases/download/v0.5.1.2/rac-rs-multiplayer-0.5.1.2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8c71db0ea46b3957f3d5bc6e59824a93b1298aea611c6e7ab2c6035f49a5ff5f\"",
+    "fetched_at": "2026-12-11T07:23:59.608Z",
+    "description": "Online multiplayer for rac-rs, the Rust PC port of Ratchet & Clank (PS2). Based on AsobiCodes/rac-rs.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-16T14:25:41.000Z",
+    "archived": false
+  }
 }

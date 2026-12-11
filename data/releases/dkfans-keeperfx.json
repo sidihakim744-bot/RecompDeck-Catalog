@@ -1,18 +1,36 @@
 {
   "repository": "dkfans/keeperfx",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9b3801d5dd3d988807139fa0ef29ab5a5b4c0ff813d89ef39170f264d70d348c\"",
+  "fetched_at": "2026-12-11T07:28:04.448Z",
   "tag_name": "v1.4.0",
-  "name": "v1.4.0",
+  "name": "KeeperFX 1.4.0",
   "published_at": "2026-07-04T20:55:01.000Z",
   "assets": [
     {
       "name": "keeperfx_1_4_0_complete.7z",
-      "size": null,
-      "digest": null,
+      "size": 374587275,
+      "digest": "sha256:82d9d5634e8ea6cabb8f62fbd4830b758919893863cd313517af256a3040a279",
       "browser_download_url": "https://github.com/dkfans/keeperfx/releases/download/v1.4.0/keeperfx_1_4_0_complete.7z",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6b70d1245231df31a4cc92f07ab3a9de2b52796eeb03d64dfcb5d5157d2d16b5\"",
+    "fetched_at": "2026-12-11T07:28:04.448Z",
+    "description": "Open source remake and Fan Expansion of Dungeon Keeper.",
+    "homepage": "https://keeperfx.net/",
+    "license": "GPL-2.0",
+    "topics": [
+      "dungeon",
+      "dungeon-keeper",
+      "fan-expansion",
+      "game-development",
+      "open",
+      "rts",
+      "simulation"
+    ],
+    "pushed_at": "2026-12-08T19:35:56.000Z",
+    "archived": false
+  }
 }

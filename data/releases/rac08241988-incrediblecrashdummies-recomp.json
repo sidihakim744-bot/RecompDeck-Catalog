@@ -1,18 +1,28 @@
 {
   "repository": "rac08241988/IncredibleCrashDummies-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"991db67b2d8d133ed5c908ad4e3431f47923e2867556b5d562fe150071629395\"",
+  "fetched_at": "2026-12-11T07:38:16.693Z",
   "tag_name": "v0.2.0",
   "name": "v0.2.0",
   "published_at": "2026-11-10T00:06:22.000Z",
   "assets": [
     {
       "name": "IncredibleCrashDummies-SNESRecomp-windows-x64-v0.2.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 32779755,
+      "digest": "sha256:27487aecad70e5517471eb71768e7c9a2dfed9126d20a91490b29c0439541c1c",
       "browser_download_url": "https://github.com/rac08241988/IncredibleCrashDummies-Recomp/releases/download/v0.2.0/IncredibleCrashDummies-SNESRecomp-windows-x64-v0.2.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"80895c31f7a2655fab783bfaecfe51001ef33988735585c8759ecd9ac03549ba\"",
+    "fetched_at": "2026-12-11T07:38:16.693Z",
+    "description": "Unofficial Windows PC port of The Incredible Crash Dummies (SNES) via snesrecomp. Bring your own ROM; no game code included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-10T00:06:07.000Z",
+    "archived": false
+  }
 }

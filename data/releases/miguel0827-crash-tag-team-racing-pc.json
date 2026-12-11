@@ -1,18 +1,35 @@
 {
   "repository": "Miguel0827/Crash-Tag-Team-Racing-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f68e28131c5ae818918b0a7fbd03e6443766234c3b28a3d56caabede17e3b798\"",
+  "fetched_at": "2026-12-11T07:34:41.563Z",
   "tag_name": "v1.4.1",
-  "name": "v1.4.1",
+  "name": "Crash Tag Team Racing PC Port v1.4.1",
   "published_at": "2026-11-14T06:41:05.000Z",
   "assets": [
     {
       "name": "CTTR-PC-Port-v1.4.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 2332751,
+      "digest": "sha256:bf9af3c1af89f7f0be77c5951f123fa05d521de53586271b7dc734dc64184b32",
       "browser_download_url": "https://github.com/Miguel0827/Crash-Tag-Team-Racing-PC/releases/download/v1.4.1/CTTR-PC-Port-v1.4.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CTTR-PC-Port-v1.4.1-Linux.tar.gz",
+      "size": 1791429,
+      "digest": "sha256:4cb21c75aa9a1a8e21fa73fbeab2ef8468ec98e0d637c8eeab4a6351f9fd84ee",
+      "browser_download_url": "https://github.com/Miguel0827/Crash-Tag-Team-Racing-PC/releases/download/v1.4.1/CTTR-PC-Port-v1.4.1-Linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2093f1832a5bcc133c299b03f00437aeb00547754a3b8fb627c4a4d43aaeaf27\"",
+    "fetched_at": "2026-12-11T07:34:41.563Z",
+    "description": "Native PC port of Crash Tag Team Racing (PS2) built with ps2-native-recomp. Bring your own disc. By NyxBorn.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-14T06:41:05.000Z",
+    "archived": false
+  }
 }

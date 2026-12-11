@@ -1,18 +1,35 @@
 {
   "repository": "sp00nznet/saintsrow",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"87ea65ab90fd535d321630919eed5d03b2d228ca2e4e7bd2a3240a5f5367b5c0\"",
+  "fetched_at": "2026-12-11T07:40:27.796Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "v0.1.0 — Saints Row on ReXGlue 0.10",
   "published_at": "2026-11-02T12:58:26.000Z",
   "assets": [
     {
       "name": "SaintsRow-Installer-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 19238912,
+      "digest": "sha256:374f6724314ab97c72e8504634fc62638e9e845ec46860a0da1344ac43885e1c",
       "browser_download_url": "https://github.com/sp00nznet/saintsrow/releases/download/v0.1.0/SaintsRow-Installer-windows-x64.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7121b8ec0b20dd67d5b7001fda3abdd8d22ffcab7b7508143bd30e0adad32d68\"",
+    "fetched_at": "2026-12-11T07:40:27.796Z",
+    "description": "Saints Row (Xbox 360, 2006) - Static Recompilation",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "powerpc",
+      "recompilation",
+      "rexglue",
+      "saints-row",
+      "static-recompilation",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-02T12:56:43.000Z",
+    "archived": false
+  }
 }

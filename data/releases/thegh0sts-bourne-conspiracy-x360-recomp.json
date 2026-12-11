@@ -1,18 +1,28 @@
 {
   "repository": "thegh0sts/bourne-conspiracy-x360-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.3.10",
-  "name": "v0.3.10",
-  "published_at": "2026-12-02T07:15:58.000Z",
+  "etag": "W/\"0a9616e0b4e9cb1990b3e3c89cb89f9e03603a08dce9a39db14841bfb1d41d0d\"",
+  "fetched_at": "2026-12-11T07:41:57.504Z",
+  "tag_name": "v0.3.16",
+  "name": "v0.3.16 - More GPU Diag for RTX 50 series cards",
+  "published_at": "2026-12-11T06:14:55.000Z",
   "assets": [
     {
       "name": "BourneConspiracy.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/thegh0sts/bourne-conspiracy-x360-recomp/releases/download/v0.3.10/BourneConspiracy.exe",
+      "size": 48567775,
+      "digest": "sha256:051002821c197e29eda5e7d788bdc3344b2aec7b1631bafb532bc711fb293873",
+      "browser_download_url": "https://github.com/thegh0sts/bourne-conspiracy-x360-recomp/releases/download/v0.3.16/BourneConspiracy.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fbc3fef9a40a166cb3bde3ad71a8b46a01268f8d9c1f9c0aa6dff269608fcfbb\"",
+    "fetched_at": "2026-12-11T07:41:57.504Z",
+    "description": "A Windows compatible recomp of The Robert Ludlam's The Bourne Conspiracy (X360)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T06:01:42.000Z",
+    "archived": false
+  }
 }

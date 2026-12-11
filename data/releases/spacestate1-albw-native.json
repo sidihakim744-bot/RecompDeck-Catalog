@@ -1,25 +1,35 @@
 {
   "repository": "spacestate1/albw-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ec1600593f77df632d3c1b1743b99779ab6f3c6553b64c64ec0c5c2125a82fb1\"",
+  "fetched_at": "2026-12-11T07:40:33.685Z",
   "tag_name": "v0.4.1",
   "name": "v0.4.1",
   "published_at": "2026-12-08T16:57:18.000Z",
   "assets": [
     {
       "name": "ALBW-windows-v0.4.1-experimental.zip",
-      "size": null,
-      "digest": null,
+      "size": 20802130,
+      "digest": "sha256:02e9a2488c09c9786f894779c2bfa9ab6f08f668d8cb3c3ed7e13816014ecf26",
       "browser_download_url": "https://github.com/spacestate1/albw-native/releases/download/v0.4.1/ALBW-windows-v0.4.1-experimental.zip",
       "platform": "windows"
     },
     {
-      "name": "ALBW-native-v0.2.32-armeabi-v7a.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/spacestate1/albw-native/releases/download/v0.4.1/ALBW-native-v0.2.32-armeabi-v7a.apk",
-      "platform": "android"
+      "name": "ALBW-native-v0.4.1-x86_64.AppImage",
+      "size": 17287672,
+      "digest": "sha256:b4d6303ccc498818b1992ee07355a05d88bbfc91034fc3bdc777f94d28a23352",
+      "browser_download_url": "https://github.com/spacestate1/albw-native/releases/download/v0.4.1/ALBW-native-v0.4.1-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7044378b72e0b00ae7f3d3bb5a85ae2c5274624195befc7289043026fa21a89d\"",
+    "fetched_at": "2026-12-11T07:40:33.685Z",
+    "description": "Native Linux port of A Link Between Worlds built from decompiled code (bring your own ROM; no game data included)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T02:42:11.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,37 @@
 {
   "repository": "jessetbh/VPW64Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:31:48.430Z",
   "tag_name": "v0.3.2",
-  "name": "v0.3.2",
+  "name": "Virtual Pro Wrestling 64: Recompiled v0.3.2",
   "published_at": "2026-11-15T14:55:32.000Z",
   "assets": [
     {
       "name": "Vpw64Recompiled-v0.3.2-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 23100157,
+      "digest": "sha256:71bad5632916c5725f1d143207aeba36cd6889cf6c9072f1429a8e20e0492e82",
       "browser_download_url": "https://github.com/jessetbh/VPW64Recomp/releases/download/v0.3.2/Vpw64Recompiled-v0.3.2-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ec400560bd0837bd85661c1d38a9ccc704766668a94d162cbebddb21a87dbcb6\"",
+    "fetched_at": "2026-12-11T07:31:48.430Z",
+    "description": "Native PC port of Virtual Pro Wrestling 64 (N64) via static recompilation. No game assets included - bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "aki",
+      "game-preservation",
+      "n64",
+      "n64recomp",
+      "rt64",
+      "static-recompilation",
+      "windows",
+      "wrestling"
+    ],
+    "pushed_at": "2026-11-24T22:18:58.000Z",
+    "archived": false
+  }
 }

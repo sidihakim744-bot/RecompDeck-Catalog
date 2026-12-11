@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/resident-evil-3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e7929ea1260103eb8fff1e2837d9dda9659e245e65d7a37abf606fcc80dc2edf\"",
+  "fetched_at": "2026-12-11T07:24:39.949Z",
   "tag_name": "v0.1.4",
   "name": "v0.1.4",
   "published_at": "2026-11-15T17:25:48.000Z",
   "assets": [
     {
       "name": "resident-evil-3-0.1.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47850901,
+      "digest": "sha256:5e5a8c5eb2f6fc260eb83e479fc6489aad95ec09518a045c1cd007e64f279e91",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/resident-evil-3-recomp/releases/download/v0.1.4/resident-evil-3-0.1.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "resident-evil-3-0.1.4-linux-x64.zip",
+      "size": 45780658,
+      "digest": "sha256:546ab993819e4157edadc8b99d3454420036678c0d6433e20e63217efaf62408",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/resident-evil-3-recomp/releases/download/v0.1.4/resident-evil-3-0.1.4-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "resident-evil-3-0.1.4-macos-arm64.zip",
+      "size": 44132556,
+      "digest": "sha256:35d79ea36e8ffa34a6aaaa221b9fd80feea70bac3689e46c84563db9c2dea6d0",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/resident-evil-3-recomp/releases/download/v0.1.4/resident-evil-3-0.1.4-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3fa2a6328f457d62c99c1d33b6a3fd291f11811b8859a466dab4328b71ec4d5b\"",
+    "fetched_at": "2026-12-11T07:24:39.949Z",
+    "description": "Resident Evil 3: Nemesis: source for the standalone setup release candidate",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:22:45.000Z",
+    "archived": false
+  }
 }

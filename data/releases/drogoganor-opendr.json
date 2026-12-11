@@ -1,18 +1,42 @@
 {
   "repository": "drogoganor/OpenDR",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"369f836a66effb35f7c3cd9c40702792d0ed1d470f55e93d809861b738c9821e\"",
+  "fetched_at": "2026-12-11T07:28:21.171Z",
   "tag_name": "devtest-20221110",
-  "name": "devtest-20221110",
+  "name": null,
   "published_at": "2022-11-10T08:30:50.000Z",
   "assets": [
     {
       "name": "OpenDR-devtest-20221110-x64-winportable.zip",
-      "size": null,
+      "size": 55913794,
       "digest": null,
       "browser_download_url": "https://github.com/drogoganor/OpenDR/releases/download/devtest-20221110/OpenDR-devtest-20221110-x64-winportable.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenDR-devtest-20221110-x86_64.AppImage",
+      "size": 54105280,
+      "digest": null,
+      "browser_download_url": "https://github.com/drogoganor/OpenDR/releases/download/devtest-20221110/OpenDR-devtest-20221110-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenDR-devtest-20221110-mono.dmg",
+      "size": 20808747,
+      "digest": null,
+      "browser_download_url": "https://github.com/drogoganor/OpenDR/releases/download/devtest-20221110/OpenDR-devtest-20221110-mono.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5e5bc0bebf52d9f02b54af79da69df252eb9dade473bc0cbe205525859845e2b\"",
+    "fetched_at": "2026-12-11T07:28:21.171Z",
+    "description": "A work-in-progress recreation of the Auran RTS classic for the OpenRA strategy game engine.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-07-16T10:14:01.000Z",
+    "archived": false
+  }
 }

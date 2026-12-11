@@ -1,18 +1,35 @@
 {
   "repository": "riseio/TWIPE_00Sheven",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ecd3bf82f5fa2385d7403c22831d22bbdc5f4bde41d23db09da65c4f98be0d30\"",
+  "fetched_at": "2026-12-11T07:39:00.053Z",
   "tag_name": "ICHGYTW_0.1.96",
   "name": "ICHGYTW_0.1.96",
   "published_at": "2026-10-17T06:57:51.000Z",
   "assets": [
     {
       "name": "ICHGYTW-Portable.exe",
-      "size": null,
-      "digest": null,
+      "size": 99857920,
+      "digest": "sha256:c409afc085fcbd5346e794ca30e13c4421e5f4a367481f2c02001355e5cb0707",
       "browser_download_url": "https://github.com/riseio/TWIPE_00Sheven/releases/download/ICHGYTW_0.1.96/ICHGYTW-Portable.exe",
       "platform": "windows"
+    },
+    {
+      "name": "ICHGYTW-SteamDeck-x86_64.AppImage",
+      "size": 100067832,
+      "digest": "sha256:6e4c3f12baa3cfe817bc13cb7cec39649925859b4d68f5b2fc17038f93786cef",
+      "browser_download_url": "https://github.com/riseio/TWIPE_00Sheven/releases/download/ICHGYTW_0.1.96/ICHGYTW-SteamDeck-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"77e9582aab12894d6879a9701fbdcd120dc59a2dbe99d8299ef80594eee8aa7b\"",
+    "fetched_at": "2026-12-11T07:39:00.053Z",
+    "description": "A static recompilation project of the N64 game The World Is Not Enough",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T08:53:39.000Z",
+    "archived": false
+  }
 }

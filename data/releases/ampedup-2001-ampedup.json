@@ -1,18 +1,28 @@
 {
   "repository": "AMPEDUP-2001/AMPEDUP",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"46be105f94d60e92a4900f41c842a4e1c2ff79b9fadff7da1d210b00f500cfb7\"",
+  "fetched_at": "2026-12-11T07:24:54.251Z",
   "tag_name": "v0.9",
-  "name": "v0.9",
+  "name": "AMPEDUP! 0.9",
   "published_at": "2026-12-09T14:38:36.000Z",
   "assets": [
     {
       "name": "AMPEDUP-0.9-RecompLauncher-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26459613,
+      "digest": "sha256:83bb03c5f4ee3c8129de23ce1fb4e09b257c4ef9dd91132fd3b209b20a771921",
       "browser_download_url": "https://github.com/AMPEDUP-2001/AMPEDUP/releases/download/v0.9/AMPEDUP-0.9-RecompLauncher-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fa5a6e3f3e0e96880a6653902b1d798ae87d7796ab132249e74938af1d2bbb1c\"",
+    "fetched_at": "2026-12-11T07:24:54.251Z",
+    "description": "Unofficial Windows Xbox static recompilation of Amped: Freestyle Snowboarding",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T14:38:35.000Z",
+    "archived": false
+  }
 }

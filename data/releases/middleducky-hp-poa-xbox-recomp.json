@@ -1,18 +1,28 @@
 {
   "repository": "MiddleDucky/HP-POA-Xbox-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e0af2719c6a351745439b38768236a9d93f2a4074abdbac359fcb87bfcd08857\"",
+  "fetched_at": "2026-12-11T07:34:40.221Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "v0.2.1 release",
   "published_at": "2026-11-18T21:23:30.000Z",
   "assets": [
     {
       "name": "hppoa_v0.2.1_windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 54876363,
+      "digest": "sha256:aa7c30e054a29fbed71dc9fa4a62e68ebed0e94a146d6426cd083bd7c866f419",
       "browser_download_url": "https://github.com/MiddleDucky/HP-POA-Xbox-Recomp/releases/download/v0.2.1/hppoa_v0.2.1_windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3c86c2cf1d5b6ac9f9bc18a31eb5d8fadd0cf6af6979ab725eb4a4c480d28310\"",
+    "fetched_at": "2026-12-11T07:34:40.221Z",
+    "description": "Recompilation of Harry Potter and the Prisoner of Azkaban (Xbox) for PC",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-07T23:35:10.000Z",
+    "archived": false
+  }
 }

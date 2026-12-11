@@ -1,25 +1,35 @@
 {
   "repository": "ECWolfEngine/ECWolf",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e6d0253ad45ec7bb7f6d1b1173571f549e3b645388563cfbb86a5e8b4ab3637b\"",
+  "fetched_at": "2026-12-11T07:28:37.650Z",
   "tag_name": "1.4.2",
-  "name": "1.4.2",
+  "name": "ECWolf 1.4.2",
   "published_at": "2026-11-10T22:50:13.000Z",
   "assets": [
     {
       "name": "ecwolf-1.4.2_x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2200699,
+      "digest": "sha256:61bd6bf62d2e44975e46f86ca57fdabd8a3937da04750a842a970d7a8b56a58a",
       "browser_download_url": "https://github.com/ECWolfEngine/ECWolf/releases/download/1.4.2/ecwolf-1.4.2_x64.zip",
       "platform": "windows"
     },
     {
       "name": "ecwolf-1.4.2_arm64-v8a.apk",
-      "size": null,
-      "digest": null,
+      "size": 6808053,
+      "digest": "sha256:fef7f04fb035c0bc0b3ec91c7b8c1c376366660b02442a11a8c0e4377c6d66b0",
       "browser_download_url": "https://github.com/ECWolfEngine/ECWolf/releases/download/1.4.2/ecwolf-1.4.2_arm64-v8a.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"abf57771c0e033e71658e54d691d5cefac33f1759e158a1c8b1380a6ba42a328\"",
+    "fetched_at": "2026-12-11T07:28:37.650Z",
+    "description": "Advanced port of Wolfenstein 3D based off of Wolf4SDL. Intends to back port some of the moding features of ZDoom to Wolfenstein 3D.",
+    "homepage": "https://maniacsvault.net/ecwolf/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T22:54:07.000Z",
+    "archived": false
+  }
 }

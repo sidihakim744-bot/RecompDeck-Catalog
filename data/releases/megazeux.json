@@ -1,25 +1,49 @@
 {
   "repository": "MegaZeux/megazeux",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a5019a22c6287e4933330108598c5d6d9ae7d52296284f83057a8d11fc8d9664\"",
+  "fetched_at": "2026-12-11T07:34:34.407Z",
   "tag_name": "v2.93d",
-  "name": "v2.93d",
+  "name": "MegaZeux 2.93d",
   "published_at": "2025-06-09T20:28:41.000Z",
   "assets": [
     {
       "name": "mzx293d-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4475928,
+      "digest": "sha256:48872f89ed1859f08d576ac1b87b3194a7cff54ec0f4edf31cd04e9f753cc396",
       "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "mzx293dsrc.tar.xz",
+      "size": 4543612,
+      "digest": "sha256:33dd6bced55dcbe5dcaf89e640191ee4c70e7a63fd5b66a6150a59740f20bc29",
+      "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293dsrc.tar.xz",
+      "platform": "linux"
+    },
+    {
       "name": "mzx293d-compat.dmg",
-      "size": null,
-      "digest": null,
+      "size": 19167502,
+      "digest": "sha256:7b0eb19a6040ff57ea2623f0243987255074ea2db3ce031e1cd91309a5bbaf85",
       "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-compat.dmg",
       "platform": "macos"
+    },
+    {
+      "name": "mzx293d-android.apk",
+      "size": 6213771,
+      "digest": "sha256:439d92641cdcc9bad27456b311c4e95822d50567c7acc41f2e64f7e094345b70",
+      "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"306be51b78ab63bec37ec92b1da24c4623deb925b44fe3678ae98f61ee11fc38\"",
+    "fetched_at": "2026-12-11T07:34:34.407Z",
+    "description": "Official MegaZeux git repository",
+    "homepage": "https://www.digitalmzx.com/",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T07:01:38.000Z",
+    "archived": false
+  }
 }

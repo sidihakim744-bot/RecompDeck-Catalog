@@ -1,18 +1,55 @@
 {
   "repository": "erreib/pure-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0bf0dce040e37fccdb4aea58790c4124df543a857a49fab736e8a8630421e54a\"",
+  "fetched_at": "2026-12-11T07:29:03.094Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "Wipeout Pure 0.3.0",
   "published_at": "2026-12-04T22:28:13.000Z",
   "assets": [
     {
       "name": "pure-recomp-0.3.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43573496,
+      "digest": "sha256:79472477cac8342c30f9a8cb76a4788e9b43d37f6dc902702b1cdd6cbeafb421",
       "browser_download_url": "https://github.com/erreib/pure-recomp/releases/download/v0.3.0/pure-recomp-0.3.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ffmpeg-7.1.5.tar.xz",
+      "size": 11050340,
+      "digest": "sha256:de668509caf9e35e3cd162473441fdb29538c6d96ed080292b3cf9e6fc5d558f",
+      "browser_download_url": "https://github.com/erreib/pure-recomp/releases/download/v0.3.0/ffmpeg-7.1.5.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "pure-recomp-0.3.0-macos-arm64.zip",
+      "size": 29680501,
+      "digest": "sha256:fe15bf1b4c9d696752832197b324b2acd97460f88689421c964ee6ff64f803c1",
+      "browser_download_url": "https://github.com/erreib/pure-recomp/releases/download/v0.3.0/pure-recomp-0.3.0-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b6a88c5216b396e295a81a7fe350704d2c7503569d1aae2e106875ae75c5ab7a\"",
+    "fetched_at": "2026-12-11T07:29:03.094Z",
+    "description": "Wipeout Pure (PSP, 2005) as a native program for Apple Silicon Macs and Windows, by static recompilation. No game data included: you play it from your own disc image.",
+    "homepage": "https://github.com/erreib/pure-recomp/releases",
+    "license": "GPL-2.0",
+    "topics": [
+      "apple-silicon",
+      "game-port",
+      "macos",
+      "metal",
+      "psp",
+      "racing-game",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "wipeout",
+      "wipeout-pure"
+    ],
+    "pushed_at": "2026-12-04T22:15:59.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,49 @@
 {
   "repository": "PlayingKarrde/NBAShowtime-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"828ba50757526d8cd22834c4e2e4c990117626676fcf9dd09332782bf3611bc8\"",
+  "fetched_at": "2026-12-11T07:37:49.121Z",
   "tag_name": "v0.4.1",
-  "name": "v0.4.1",
+  "name": "NBA Showtime Recomp v0.4.1",
   "published_at": "2026-12-08T21:40:19.000Z",
   "assets": [
     {
       "name": "NBAShowtime-Recomp-v0.4.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 102032421,
+      "digest": "sha256:d5bd3066e597a76a25df65492353b1c990329115f73a6adacc636fd6a3e25a45",
       "browser_download_url": "https://github.com/PlayingKarrde/NBAShowtime-Recomp/releases/download/v0.4.1/NBAShowtime-Recomp-v0.4.1-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "NBAShowtime-Recomp-v0.4.1-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 93811229,
+      "digest": "sha256:0ccc1213823fbdeed8f01a9d1da1d6a5da4ea4737683c86edf1d7857fdfca109",
       "browser_download_url": "https://github.com/PlayingKarrde/NBAShowtime-Recomp/releases/download/v0.4.1/NBAShowtime-Recomp-v0.4.1-Linux-x64.tar.gz",
       "platform": "linux"
     },
     {
+      "name": "NBAShowtime-Recomp-v0.4.1-macOS-arm64.zip",
+      "size": 105367193,
+      "digest": "sha256:352a012023f32fbc72333854b3f90001551e2f4805f7db385e1351987715308a",
+      "browser_download_url": "https://github.com/PlayingKarrde/NBAShowtime-Recomp/releases/download/v0.4.1/NBAShowtime-Recomp-v0.4.1-macOS-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "NBAShowtime-Recomp-v0.4.1-Android.apk",
-      "size": null,
-      "digest": null,
+      "size": 67403228,
+      "digest": "sha256:d48eb53589e40cc18f683b86b688c4cc749ca0ba21d42d949d2387dcbb8c67f8",
       "browser_download_url": "https://github.com/PlayingKarrde/NBAShowtime-Recomp/releases/download/v0.4.1/NBAShowtime-Recomp-v0.4.1-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"747ef0b283ebc518118523ed67ae61aa6221f87b72adbf4d3f7b4ce6b79030f6\"",
+    "fetched_at": "2026-12-11T07:37:49.121Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T21:34:09.000Z",
+    "archived": false
+  }
 }

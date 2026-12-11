@@ -1,18 +1,42 @@
 {
   "repository": "openmoh/openmohaa",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8d09c6b344eb86e3d81d043028900fe1996b672fce157419cefa46a8a93365a8\"",
+  "fetched_at": "2026-12-11T07:36:56.179Z",
   "tag_name": "v0.82.1",
-  "name": "v0.82.1",
+  "name": "v0.82.1-beta",
   "published_at": "2025-08-05T17:01:23.000Z",
   "assets": [
     {
       "name": "openmohaa-v0.82.1-windows-arm64.msi",
-      "size": null,
-      "digest": null,
+      "size": 7438336,
+      "digest": "sha256:b601dfa784920aabfcb91dd59f33ce6d3539a60be8458296e2fa5da97598b6d4",
       "browser_download_url": "https://github.com/openmoh/openmohaa/releases/download/v0.82.1/openmohaa-v0.82.1-windows-arm64.msi",
       "platform": "windows"
+    },
+    {
+      "name": "openmohaa-v0.82.1-linux-amd64.zip",
+      "size": 16999314,
+      "digest": "sha256:57692d057a684afb7f7e91a61fcd8c062b29ab1b639f27453830084a88cd653c",
+      "browser_download_url": "https://github.com/openmoh/openmohaa/releases/download/v0.82.1/openmohaa-v0.82.1-linux-amd64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "openmohaa-v0.82.1-macos-multiarch-arm64-x86_64.zip",
+      "size": 10588420,
+      "digest": "sha256:dd590e887078912e0bd80ad3e9d414ef7611faada064e7e49b4c3eafa59e579a",
+      "browser_download_url": "https://github.com/openmoh/openmohaa/releases/download/v0.82.1/openmohaa-v0.82.1-macos-multiarch-arm64-x86_64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b53b4378eb92d9150e2be6e9c533d041469fab63b1512799e311e330d050cb35\"",
+    "fetched_at": "2026-12-11T07:36:56.179Z",
+    "description": "Open re-implementation of Medal of Honor: Allied Assault including Spearhead and Breakthrough expansions with modern features and bugfixes from ioquake3 with cross-platform support",
+    "homepage": "https://docs.openmohaa.org/",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-04-23T22:07:14.000Z",
+    "archived": false
+  }
 }

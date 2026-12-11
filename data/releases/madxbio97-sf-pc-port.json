@@ -1,18 +1,28 @@
 {
   "repository": "Madxbio97/SF-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"77302f68893b8c01ebb4b91f5031f03228a56b09abdbdb5724e9f0fe0bfe6384\"",
+  "fetched_at": "2026-12-11T07:34:01.598Z",
   "tag_name": "0.2.0-beta.4",
-  "name": "0.2.0-beta.4",
+  "name": "SyphonFilterPC-0.2.0-beta.4-win64",
   "published_at": "2026-11-18T13:45:19.000Z",
   "assets": [
     {
       "name": "SyphonFilterPC-0.2.0-beta.4-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16436317,
+      "digest": "sha256:7a4ebeade2d10314c74b18d99e4264d6fe20789975f752d02ac9a1a66650d9f4",
       "browser_download_url": "https://github.com/Madxbio97/SF-pc-port/releases/download/0.2.0-beta.4/SyphonFilterPC-0.2.0-beta.4-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9d95f2f9536166d4964eb4bedecadabb95763f3a778f933e7595e006af9243af\"",
+    "fetched_at": "2026-12-11T07:34:01.598Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-18T13:45:19.000Z",
+    "archived": false
+  }
 }

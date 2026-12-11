@@ -1,18 +1,28 @@
 {
   "repository": "GregorioRuiz98/fefw-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:30:11.444Z",
   "tag_name": "v0.1.0-preview.16",
-  "name": "v0.1.0-preview.16",
+  "name": "FEFW Recomp v0.1.0-preview.16 - Lightweight Windows launcher",
   "published_at": "2026-11-23T18:22:11.000Z",
   "assets": [
     {
       "name": "FEFW-Recomp-Windows-x64-v0.1.0-preview.16.zip",
-      "size": null,
-      "digest": null,
+      "size": 4735737,
+      "digest": "sha256:e1722f538647deb1248df3fa5c4e4226d529fcba58e7024faffb842ceaef094a",
       "browser_download_url": "https://github.com/GregorioRuiz98/fefw-recomp/releases/download/v0.1.0-preview.16/FEFW-Recomp-Windows-x64-v0.1.0-preview.16.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8063a694e68a77ba6f4de048a7f9b1ae3e1c4e9d4395b39fb4cff4718509b9bf\"",
+    "fetched_at": "2026-12-11T07:30:11.444Z",
+    "description": "Experimental local recompilation tools; source, patches and configurator only. Game files not included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-23T18:29:35.000Z",
+    "archived": false
+  }
 }

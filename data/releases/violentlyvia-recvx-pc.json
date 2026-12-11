@@ -1,18 +1,28 @@
 {
   "repository": "ViolentlyVia/recvx-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4fba97b32eab61307f3aa24f014f73b93f29576becc51f72eedeaa485921a1db\"",
+  "fetched_at": "2026-12-11T07:43:09.320Z",
   "tag_name": "v1.1.3",
-  "name": "v1.1.3",
+  "name": "recvx-pc v1.1.3",
   "published_at": "2026-11-11T21:25:38.000Z",
   "assets": [
     {
       "name": "recvx-cvx-pc-v1.1.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 62250361,
+      "digest": "sha256:a4e7729372a5dfa305ad419d6ea3c5123929e11b63baa163fd9596278379b2f2",
       "browser_download_url": "https://github.com/ViolentlyVia/recvx-pc/releases/download/v1.1.3/recvx-cvx-pc-v1.1.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"650519d26c6ccf209b9c420dcafd41012743de129329942b6a5373bf8ee717f1\"",
+    "fetched_at": "2026-12-11T07:43:09.320Z",
+    "description": "Resident Evil Code: Veronica X decomp - native Windows PC port (requires your own disc)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-11T21:23:30.000Z",
+    "archived": false
+  }
 }

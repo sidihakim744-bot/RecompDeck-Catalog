@@ -1,18 +1,35 @@
 {
   "repository": "SerenityG4K/SpaceAnimalsRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6d0a2187206d990b6552df71974f2024b181100d38c20fae01aaf86137fb755b\"",
+  "fetched_at": "2026-12-11T07:39:43.857Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "1.2.0 — Linux, mouse mode, in-game menu, smoother loading",
   "published_at": "2026-11-21T18:02:07.000Z",
   "assets": [
     {
       "name": "SpaceAnimalsRecomp-1.2.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 288489468,
+      "digest": "sha256:a868641fbf69267194e0083502dc62273bd5d74cf119eedfdef50799ad676143",
       "browser_download_url": "https://github.com/SerenityG4K/SpaceAnimalsRecomp/releases/download/v1.2.0/SpaceAnimalsRecomp-1.2.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SpaceAnimalsRecomp-1.2.0-x86_64.AppImage",
+      "size": 155326968,
+      "digest": "sha256:0f134d297dbff3f38981ce0a70756a0d0ff94f321503469800ab66f413e22f09",
+      "browser_download_url": "https://github.com/SerenityG4K/SpaceAnimalsRecomp/releases/download/v1.2.0/SpaceAnimalsRecomp-1.2.0-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9a7bbaa25cb619e070324c996f1119da1afd7d8fad592ea310557b1da4bc6d8f\"",
+    "fetched_at": "2026-12-11T07:39:43.857Z",
+    "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T10:00:38.000Z",
+    "archived": false
+  }
 }

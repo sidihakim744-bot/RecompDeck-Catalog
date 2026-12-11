@@ -1,18 +1,28 @@
 {
   "repository": "GTTeancum/xmen-mutant-academy-2-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f4426f1e39a6f4f7938e8ef7a126fd8af8a7580fc7ce827c88f625d842dad8cb\"",
+  "fetched_at": "2026-12-11T07:30:18.556Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "v1.1 — widescreen support and splash replacement",
   "published_at": "2026-09-08T19:40:41.000Z",
   "assets": [
     {
       "name": "XMenMA2-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 195403142,
+      "digest": "sha256:547ac5204095dd546234d2e4fc4b9ce29c3fde41ec15dabaa3e5f6e30313747f",
       "browser_download_url": "https://github.com/GTTeancum/xmen-mutant-academy-2-pc/releases/download/v1.1/XMenMA2-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c9cee0205d788be77fd8dcc018206dc7e1df523a21f8ea52aa6749ccab8ef66f\"",
+    "fetched_at": "2026-12-11T07:30:18.556Z",
+    "description": "PC port of the PS1 game X-Men: Mutant Academy 2, via static recompilation with RecompOne — plus tooling for a 4x texture pack built from the disc's own art",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-08T19:40:41.000Z",
+    "archived": false
+  }
 }

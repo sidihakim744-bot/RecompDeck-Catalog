@@ -1,25 +1,35 @@
 {
   "repository": "jbalcomb/ReMoM",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4854025a83649a01d2ab2515f3aabc22e2868cefc7e0a3072549c83419b2d4ef\"",
+  "fetched_at": "2026-12-11T07:31:41.120Z",
   "tag_name": "v0.99.2",
   "name": "v0.99.2",
   "published_at": "2026-11-28T13:18:20.000Z",
   "assets": [
     {
       "name": "ReMoM-0.99.2-Windows-AMD64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5889946,
+      "digest": "sha256:2aa5bf415f5ddcbf6b5ae34282472f461f38250440b385da5e6d357fb54645df",
       "browser_download_url": "https://github.com/jbalcomb/ReMoM/releases/download/v0.99.2/ReMoM-0.99.2-Windows-AMD64.zip",
       "platform": "windows"
     },
     {
       "name": "ReMoM-0.99.2-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 9255416,
+      "digest": "sha256:7724e61b5a4e6fff899a68edfee44b23ddd0d7a6e4196a3161de4f95d59f2d4e",
       "browser_download_url": "https://github.com/jbalcomb/ReMoM/releases/download/v0.99.2/ReMoM-0.99.2-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1036c2c45bea12bad9b2860459234755457a9c53bcac91b10195c414bf60eaf1\"",
+    "fetched_at": "2026-12-11T07:31:41.120Z",
+    "description": "Re-assembly of Master of Magic v1.31 - SimTex Universe (STU)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-03T04:16:06.000Z",
+    "archived": false
+  }
 }

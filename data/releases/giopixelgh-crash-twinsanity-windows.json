@@ -1,18 +1,46 @@
 {
   "repository": "GioPixelGH/Crash-Twinsanity-Windows",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5bf28018def562ae50f03f7e5a85b37ee2adf21d0247caca91af682b104dde84\"",
+  "fetched_at": "2026-12-11T07:29:49.996Z",
   "tag_name": "v1.4.1",
-  "name": "v1.4.1",
+  "name": "Crash Twinsanity for Windows 1.4.1",
   "published_at": "2026-12-04T16:42:42.000Z",
   "assets": [
     {
       "name": "Crash-Twinsanity-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 16328167,
+      "digest": "sha256:a024afd6d3b21ac6e891b4159d73ad3299c3df7f200cfa2ecd85ee43893e0be1",
       "browser_download_url": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/releases/download/v1.4.1/Crash-Twinsanity-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Crash-Twinsanity-Linux-x86_64.AppImage",
+      "size": 15141368,
+      "digest": "sha256:e545db881e56fb9de7954060059c056cd30b36e42611fc8a1936c75d2c235210",
+      "browser_download_url": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/releases/download/v1.4.1/Crash-Twinsanity-Linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"08e23400dc1aaf4fe8007868df643eb3904c637893b22f0956ae51dc79b6fd5c\"",
+    "fetched_at": "2026-12-11T07:29:49.996Z",
+    "description": "Crash Twinsanity (PS2, PAL and North American v2.00) running natively on Windows and Linux, played through to the credits: a port of HAB3X's Mac port of Smartkin's C++ decompilation. No game data included: bring your own disc image.",
+    "homepage": "https://github.com/GioPixelGH/Crash-Twinsanity-Windows/releases/latest",
+    "license": null,
+    "topics": [
+      "crash-bandicoot",
+      "crash-twinsanity",
+      "decompilation",
+      "linux",
+      "native-port",
+      "pc-port",
+      "ps2",
+      "reverse-engineering",
+      "steam-deck",
+      "windows"
+    ],
+    "pushed_at": "2026-12-04T16:42:42.000Z",
+    "archived": false
+  }
 }

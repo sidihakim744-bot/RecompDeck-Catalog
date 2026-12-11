@@ -1,18 +1,28 @@
 {
   "repository": "geno55/kigold-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"aad18c1e6b340941ba41ae0b75ae4fce128d147eef2cbfc9ba33b8804841ce67\"",
+  "fetched_at": "2026-12-11T07:29:44.733Z",
   "tag_name": "v0.4.1",
   "name": "v0.4.1",
   "published_at": "2026-11-15T18:19:54.000Z",
   "assets": [
     {
       "name": "kigold-recomp-v0.4.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 18252980,
+      "digest": "sha256:61a54abb55abd3daa9af97bc85283d9d7edc325961e8a0eed735c6af01a67d07",
       "browser_download_url": "https://github.com/geno55/kigold-recomp/releases/download/v0.4.1/kigold-recomp-v0.4.1-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2fa2a924993550c8417854f5747d9606668dd6d862d0c0916819ccc19301c19f\"",
+    "fetched_at": "2026-12-11T07:29:44.733Z",
+    "description": "Static recompilation of Killer Instinct Gold (N64) for Windows, built on N64Recomp, N64ModernRuntime and RT64",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-17T00:05:42.000Z",
+    "archived": false
+  }
 }

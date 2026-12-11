@@ -1,18 +1,28 @@
 {
   "repository": "tazzkiller/PGR4_2026",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v1.80",
-  "name": "v1.80",
-  "published_at": "2026-12-08T20:13:10.000Z",
+  "etag": "W/\"9e4b5a0a0e176101bbd1828453695d8ea79b52109625af0277ca5bcdd81f010b\"",
+  "fetched_at": "2026-12-11T07:41:15.575Z",
+  "tag_name": "v1.81",
+  "name": "PGR4 2026 v1.81",
+  "published_at": "2026-12-10T20:33:06.000Z",
   "assets": [
     {
-      "name": "PGR4_v1.80.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/tazzkiller/PGR4_2026/releases/download/v1.80/PGR4_v1.80.zip",
+      "name": "PGR4_v1.81.zip",
+      "size": 144526583,
+      "digest": "sha256:ec3976bc4237f726b38a327f781545a4e08d1d0aaf90d1e8d52f0da350f3ad28",
+      "browser_download_url": "https://github.com/tazzkiller/PGR4_2026/releases/download/v1.81/PGR4_v1.81.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"46f3bdfc7b1b062c0e6e8e02b8843fea9f336c26cfd7f2a22504945cf30fc188\"",
+    "fetched_at": "2026-12-11T07:41:15.575Z",
+    "description": "Project Gotham Racing 4 recompiled for PC (Windows)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T20:33:31.000Z",
+    "archived": false
+  }
 }

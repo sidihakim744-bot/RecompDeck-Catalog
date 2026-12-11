@@ -1,18 +1,42 @@
 {
   "repository": "blue-nebula/base",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"dfb4105f5af600522787c91d4d9a7774953b1bc6e4b81569bd3b414b0d73b026\"",
+  "fetched_at": "2026-12-11T07:25:59.875Z",
   "tag_name": "v1.6.1",
-  "name": "v1.6.1",
+  "name": "Release v1.6.1",
   "published_at": "2025-12-31T22:06:00.000Z",
   "assets": [
     {
       "name": "blue-nebula-v1.6.1-win64.exe",
-      "size": null,
-      "digest": null,
+      "size": 883341736,
+      "digest": "sha256:c8c15a62e957922f9ff0bcd22a6f9d5eb02d2a22595c82d0fbef39961a474e30",
       "browser_download_url": "https://github.com/blue-nebula/base/releases/download/v1.6.1/blue-nebula-v1.6.1-win64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "Blue_Nebula-v1.6.1-aarch64.AppImage",
+      "size": 893721096,
+      "digest": "sha256:96cb3043f75ea65825c4def14c410efed0f27225f91f7d1fed3e78ff1eefd7b6",
+      "browser_download_url": "https://github.com/blue-nebula/base/releases/download/v1.6.1/Blue_Nebula-v1.6.1-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "blue-nebula-v1.6.1-macos-arm64.zip",
+      "size": 909579319,
+      "digest": "sha256:0688acede5fd5cfeffaeadc93886280913d7626ee559c7f5c5377644b3df6e4b",
+      "browser_download_url": "https://github.com/blue-nebula/base/releases/download/v1.6.1/blue-nebula-v1.6.1-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"44ae4b517de7ea01935ba83e49db204f01bd2c21ac67c1746d5b2617971e9bcb\"",
+    "fetched_at": "2026-12-11T07:25:59.875Z",
+    "description": "Main repository of Blue Nebula, a fast-paced shooter with a unique parkour system. It is a fork of Red Eclipse and is free software.",
+    "homepage": "https://blue-nebula.org",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T17:15:40.000Z",
+    "archived": false
+  }
 }

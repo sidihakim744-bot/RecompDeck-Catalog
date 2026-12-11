@@ -1,18 +1,35 @@
 {
   "repository": "rodrigojacarei/grr_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"dddb24f2d11133d964217d451202664a6a9ad8c69e8f182cdafd5f3eb8caf384\"",
+  "fetched_at": "2026-12-11T07:39:05.110Z",
   "tag_name": "v2026.10.30-1856116",
-  "name": "v2026.10.30-1856116",
+  "name": "v2026.10.30-1856116 (2026-10-30 · 1856116)",
   "published_at": "2026-10-30T15:31:03.000Z",
   "assets": [
     {
       "name": "grr-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 115785712,
+      "digest": "sha256:f3e4a72d63adcd4a3a3509ea624c986916c196a9d9814b6b19f7ab5bec5109d5",
       "browser_download_url": "https://github.com/rodrigojacarei/grr_pc/releases/download/v2026.10.30-1856116/grr-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GravityRushRemastered-x86_64.AppImage",
+      "size": 80235000,
+      "digest": "sha256:318afe11746dccecf9f0ac431102a0270372d666d5081c4219ad074ae05ffb87",
+      "browser_download_url": "https://github.com/rodrigojacarei/grr_pc/releases/download/v2026.10.30-1856116/GravityRushRemastered-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"80b63a373a27b0eb016607ada48f8b1e61afeb3487bb4704e263fbc076a9bbdd\"",
+    "fetched_at": "2026-12-11T07:39:05.110Z",
+    "description": "Native PC port of Gravity Rush Remastered (CUSA01130) for Linux and Windows",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-30T15:31:02.000Z",
+    "archived": false
+  }
 }

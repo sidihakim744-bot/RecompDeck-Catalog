@@ -1,25 +1,42 @@
 {
   "repository": "obaidr1/hercules-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"aa4b08f6e246803a070468c2c95761ed83a9115ac9c0ec3f0140faf7b7cc7a53\"",
+  "fetched_at": "2026-12-11T07:36:27.138Z",
   "tag_name": "v0.5.9",
-  "name": "v0.5.9",
+  "name": "Hercules Recompiled 0.5.9",
   "published_at": "2026-12-01T23:40:30.000Z",
   "assets": [
     {
       "name": "hercules-recompiled-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 122069529,
+      "digest": "sha256:63768d8fc1210eb2c51b47cd0007d60de67aed04047e9777f0c2debb0fe71a59",
       "browser_download_url": "https://github.com/obaidr1/hercules-recompiled/releases/download/v0.5.9/hercules-recompiled-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "hercules-recompiled-linux-x64.zip",
+      "size": 100366546,
+      "digest": "sha256:97e81434383f493dc77e56ca99aa94560beef7b8967d8b6f3f1e26ac6b8b1cc1",
+      "browser_download_url": "https://github.com/obaidr1/hercules-recompiled/releases/download/v0.5.9/hercules-recompiled-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
       "name": "hercules-recompiled-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 46429037,
+      "digest": "sha256:83d8e9e895ed76bf201b8f2d9986f122aa1fdc27a42ca574b184d9ff5c03a2e7",
       "browser_download_url": "https://github.com/obaidr1/hercules-recompiled/releases/download/v0.5.9/hercules-recompiled-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ece424c0d5402913b89076db55315ca7f404d2fa5f76a09518b3c20b555b923d\"",
+    "fetched_at": "2026-12-11T07:36:27.138Z",
+    "description": "Native PC port of the 1997 PlayStation game Disney's Hercules (SCES-00893) plus its decompilation. No game data included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-01T23:40:30.000Z",
+    "archived": false
+  }
 }

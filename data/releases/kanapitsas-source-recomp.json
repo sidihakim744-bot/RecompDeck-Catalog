@@ -1,25 +1,35 @@
 {
   "repository": "kanapitsas/source-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c5ed075d8ab7cadaa498d2c69e45cd1f778d990cd58d3036d83c6572129b6455\"",
+  "fetched_at": "2026-12-11T07:32:41.593Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "v0.5.0: Portal Stories: Mel, and a faster Metal renderer",
   "published_at": "2026-12-10T17:43:04.000Z",
   "assets": [
     {
       "name": "Natif-Installer-v0.5.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 1544668,
+      "digest": "sha256:4da0f5201270a4b91d64408fab3603e4e06f479635681c06aca6fbbf72e072ae",
       "browser_download_url": "https://github.com/kanapitsas/source-recomp/releases/download/v0.5.0/Natif-Installer-v0.5.0.zip",
       "platform": "windows"
-    },
-    {
-      "name": "Natif-Installer-v0.5.0.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/kanapitsas/source-recomp/releases/download/v0.5.0/Natif-Installer-v0.5.0.zip",
-      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1a7383199d9fc84f5533185bc8b9fb58b1a20d62e38bc290c48a003fbe66c3e2\"",
+    "fetched_at": "2026-12-11T07:32:41.593Z",
+    "description": "Portal 1 & 2 and Half-Life 2 statically recompiled from their Linux x86 binaries to native ARM64: playable on macOS and iPhone. Bring your own copy of the games.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "apple-silicon",
+      "half-life-2",
+      "ios",
+      "macos",
+      "portal-2",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-10T17:43:04.000Z",
+    "archived": false
+  }
 }

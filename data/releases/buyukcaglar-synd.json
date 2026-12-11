@@ -1,18 +1,35 @@
 {
   "repository": "Buyukcaglar/synd",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"993617fb9a9548b5474eb9f733667bf4a13d051be088896cdc0bbc25205312d1\"",
+  "fetched_at": "2026-12-11T07:26:18.084Z",
   "tag_name": "v1.2",
-  "name": "v1.2",
+  "name": "Syndicate Plus 64bit 1.2",
   "published_at": "2026-12-07T07:37:30.000Z",
   "assets": [
     {
       "name": "Syndicate64-1.2-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 11103818,
+      "digest": "sha256:bcda3f8632b57f96be7adb09a1798bc370f241a6f98b2cb32b50aa8abfceb7bf",
       "browser_download_url": "https://github.com/Buyukcaglar/synd/releases/download/v1.2/Syndicate64-1.2-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Syndicate64-1.2-macOS.zip",
+      "size": 19820232,
+      "digest": "sha256:ab57969d45c120b9f0f883b354d0ac48cca4d0a53551327a9769b856682e40d4",
+      "browser_download_url": "https://github.com/Buyukcaglar/synd/releases/download/v1.2/Syndicate64-1.2-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d6998f94e48351f7e8cfa708dba5517abc756fda386250dd738757db0f4063e8\"",
+    "fetched_at": "2026-12-11T07:26:18.084Z",
+    "description": "Syndicate Plus (1993) recompiled from DOS to native 64-bit Windows and macOS. Needs your own copy of the game.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T22:20:51.000Z",
+    "archived": false
+  }
 }

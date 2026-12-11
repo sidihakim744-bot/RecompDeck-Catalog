@@ -1,25 +1,42 @@
 {
   "repository": "sumeriangod/goodjobrecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7e3af26fcaa5f74550188f5b4abe182a45376962ca394bf93a45989bb843196d\"",
+  "fetched_at": "2026-12-11T07:40:56.760Z",
   "tag_name": "v0.1.2",
   "name": "v0.1.2",
   "published_at": "2026-12-09T09:00:08.000Z",
   "assets": [
     {
       "name": "GoodJobRecomp-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 113494844,
+      "digest": "sha256:01205556074abe45bb08cacbd9610f0e5777dfacd38c23be25c5f259bff04c1f",
       "browser_download_url": "https://github.com/sumeriangod/goodjobrecomp/releases/download/v0.1.2/GoodJobRecomp-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "GoodJobRecomp-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 116399970,
+      "digest": "sha256:0386bd141508aa2460c6648bd4d87c6691a9cf38b4169dffb796c1c47a2bc2a4",
       "browser_download_url": "https://github.com/sumeriangod/goodjobrecomp/releases/download/v0.1.2/GoodJobRecomp-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e40bc0aae3c7eb2baef4157e2aeb5258dccc890eeb0b2afb0be07396f3a176d3\"",
+    "fetched_at": "2026-12-11T07:40:56.760Z",
+    "description": "Native Windows port (Linux in testing) of Good Job! (v1.0.0) by static recompilation. Bring your own NSP / XCI or extracted game files: no game code or assets included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "il2cpp",
+      "nintendo-switch",
+      "pc-port",
+      "static-recompilation",
+      "unity",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-09T08:59:53.000Z",
+    "archived": false
+  }
 }

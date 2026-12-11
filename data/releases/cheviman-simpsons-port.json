@@ -1,18 +1,42 @@
 {
   "repository": "cheviman/simpsons-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3d74f07b226b78b17fd36af00014cd28e38beabb950a29f76c6efe810970db04\"",
+  "fetched_at": "2026-12-11T07:26:41.463Z",
   "tag_name": "v1.0.5",
-  "name": "v1.0.5",
+  "name": "The Simpsons v1.0.5",
   "published_at": "2026-12-07T16:53:39.000Z",
   "assets": [
     {
       "name": "simpsons-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3446070,
+      "digest": "sha256:73bf8cc23a7516d040ad38b80afe4eed553f6a42dcc81055c8d75fd9e1a23505",
       "browser_download_url": "https://github.com/cheviman/simpsons-port/releases/download/v1.0.5/simpsons-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "simpsons-linux-x64.tar.gz",
+      "size": 4310781,
+      "digest": "sha256:dc3725c5fd08ce836bafa25c047823768c97a9ade254b9892fa923e6e1a6e905",
+      "browser_download_url": "https://github.com/cheviman/simpsons-port/releases/download/v1.0.5/simpsons-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "simpsons-macos-universal.zip",
+      "size": 4759990,
+      "digest": "sha256:b87a93bc621a4eb2fdac98c89cafe1f8892db8f625604689d20c3e1445233fec",
+      "browser_download_url": "https://github.com/cheviman/simpsons-port/releases/download/v1.0.5/simpsons-macos-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d1084f9d5c6d785ea36eaab0ac197df346cdb8ed3d40b5cccb02753ce87e1412\"",
+    "fetched_at": "2026-12-11T07:26:41.463Z",
+    "description": "The port: both games from the player's ROM set on Windows, Linux, macOS, the Switch, Android, iOS and the Anbernic, and The Simpsons' console: the Konami presentation, the menu on the TV, the character choice, WIDE, the Konami code, STEREO and Bart's orange shirt",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-12-07T16:33:41.000Z",
+    "archived": false
+  }
 }

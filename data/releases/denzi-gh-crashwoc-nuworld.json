@@ -1,18 +1,45 @@
 {
   "repository": "denzi-gh/crashwoc-nuworld",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.11.2",
-  "name": "v0.11.2",
-  "published_at": "2026-12-06T12:59:41.000Z",
+  "etag": "W/\"bdeaa3caa097dedc6abbc6a715775a45ba1f721bd59bac77fb3afdfbe54758fa\"",
+  "fetched_at": "2026-12-11T07:27:47.607Z",
+  "tag_name": "v0.11.3",
+  "name": "CrashWOC: NuWorld v0.11.3 BETA",
+  "published_at": "2026-12-11T07:09:18.000Z",
   "assets": [
     {
-      "name": "CrashWOC-NuWorld-v0.11.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/denzi-gh/crashwoc-nuworld/releases/download/v0.11.2/CrashWOC-NuWorld-v0.11.2-windows-x64.zip",
+      "name": "CrashWOC-NuWorld-v0.11.3-windows-x64.zip",
+      "size": 6384255,
+      "digest": "sha256:041fec58f9c8fe1f6926cd4f3591f0b7325cf99541cf54b77d85f55bfe81ec00",
+      "browser_download_url": "https://github.com/denzi-gh/crashwoc-nuworld/releases/download/v0.11.3/CrashWOC-NuWorld-v0.11.3-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CrashWOC-NuWorld-v0.11.3-linux-x86_64.tar.gz",
+      "size": 7340747,
+      "digest": "sha256:486e66da3605bd2ed2f1f7f18da10e65e9fd836e0744dbc88f08bb006b6ba11c",
+      "browser_download_url": "https://github.com/denzi-gh/crashwoc-nuworld/releases/download/v0.11.3/CrashWOC-NuWorld-v0.11.3-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"34ad4da949e949aaff042ec97c4a22450245983990a5bdd2efb8252953ef388f\"",
+    "fetched_at": "2026-12-11T07:27:47.607Z",
+    "description": "Native PC port of Crash Bandicoot: The Wrath of Cortex, built on its decompilation",
+    "homepage": "https://discord.gg/kmCPpW4KvJ",
+    "license": "GPL-3.0",
+    "topics": [
+      "crash-bandicoot",
+      "decompilation",
+      "linux",
+      "opengl",
+      "pc-port",
+      "ps2",
+      "sdl3",
+      "windows",
+      "wrath-of-cortex"
+    ],
+    "pushed_at": "2026-12-11T06:51:40.000Z",
+    "archived": false
+  }
 }

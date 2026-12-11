@@ -1,18 +1,28 @@
 {
   "repository": "pacific-city-recompiled/crackdown-2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"05c32de5a29f7316d3e312989fafa6915868dc6e29eda33ca2ef3a159e2deeb0\"",
+  "fetched_at": "2026-12-11T07:37:20.355Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "Crackdown 2 Recomp 1.0.1",
   "published_at": "2026-11-01T09:52:58.000Z",
   "assets": [
     {
       "name": "Crackdown2-Windows-1.0.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 33092476,
+      "digest": "sha256:fced20debf9e26d2d83dc8fcf732e5e7b6a3bffa060bb55110da763af24cdb8a",
       "browser_download_url": "https://github.com/pacific-city-recompiled/crackdown-2-recomp/releases/download/v1.0.1/Crackdown2-Windows-1.0.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1e04991a9755012c3b846c601a07a1dced15dfdb151d485de46e75588ab04ec8\"",
+    "fetched_at": "2026-12-11T07:37:20.355Z",
+    "description": null,
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-11-01T09:52:52.000Z",
+    "archived": false
+  }
 }

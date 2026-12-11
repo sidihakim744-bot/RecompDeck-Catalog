@@ -1,32 +1,56 @@
 {
   "repository": "vVKamiVv/persona-psp-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.1.2",
-  "name": "v0.1.2",
-  "published_at": "2026-12-09T19:34:05.000Z",
+  "etag": "W/\"12904c8d1b0e16d5d8409fe748b7bc37da7d2a5f061392bfe31ff78f2253e40c\"",
+  "fetched_at": "2026-12-11T07:43:23.281Z",
+  "tag_name": "v0.2.2",
+  "name": "v0.2.2",
+  "published_at": "2026-12-10T19:44:39.000Z",
   "assets": [
     {
-      "name": "Persona-0.1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/vVKamiVv/persona-psp-recomp/releases/download/v0.1.2/Persona-0.1.2-windows-x64.zip",
+      "name": "Persona-0.2.2-windows-x64.zip",
+      "size": 88518843,
+      "digest": "sha256:0b9e06b4a742ac61fb9528dc20de9a555cb278479ca32e5bb0cc74d9ca4de652",
+      "browser_download_url": "https://github.com/vVKamiVv/persona-psp-recomp/releases/download/v0.2.2/Persona-0.2.2-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "Persona-0.1.2-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/vVKamiVv/persona-psp-recomp/releases/download/v0.1.2/Persona-0.1.2-linux-x86_64.tar.gz",
+      "name": "Persona-0.2.2-linux-x86_64.tar.gz",
+      "size": 174915017,
+      "digest": "sha256:0b7c3d6bc1887b008a6882469e1d0b31dc84d429387ce8c44a55aa8a7991ce7a",
+      "browser_download_url": "https://github.com/vVKamiVv/persona-psp-recomp/releases/download/v0.2.2/Persona-0.2.2-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "Persona-0.1.2-macos-arm64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/vVKamiVv/persona-psp-recomp/releases/download/v0.1.2/Persona-0.1.2-macos-arm64.zip",
+      "name": "Persona-0.2.2-macos-arm64.zip",
+      "size": 76989239,
+      "digest": "sha256:81f40d41ac659adef47e189aeb49421b21309d76f351d0e18e65ef3b62e1357b",
+      "browser_download_url": "https://github.com/vVKamiVv/persona-psp-recomp/releases/download/v0.2.2/Persona-0.2.2-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a90e26edc402d2ad8c8d4951086ee5a11032c0da36e1856b835dcd9463b71ddf\"",
+    "fetched_at": "2026-12-11T07:43:23.281Z",
+    "description": "Static recompilation of Shin Megami Tensei: Persona (PSP) to native Windows. No game data included.",
+    "homepage": "https://vvkamivv.github.io/persona-psp-recomp/",
+    "license": "MIT",
+    "topics": [
+      "c",
+      "game-port",
+      "linux",
+      "macos",
+      "pc-port",
+      "persona",
+      "psp",
+      "recompilation",
+      "reverse-engineering",
+      "rust",
+      "shin-megami-tensei",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T00:09:20.000Z",
+    "archived": false
+  }
 }

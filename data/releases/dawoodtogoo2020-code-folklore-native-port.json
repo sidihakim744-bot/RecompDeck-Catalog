@@ -1,18 +1,28 @@
 {
   "repository": "dawoodtogoo2020-code/folklore-native-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3415af1a056ca670e41097b5c7001b45ff3ad87f93c9173e26fb5c5eefd9c6ef\"",
+  "fetched_at": "2026-12-11T07:27:40.519Z",
   "tag_name": "owner-build-preview-2026.10.20",
-  "name": "owner-build-preview-2026.10.20",
+  "name": "Experimental Windows Owner Build Kit, 20 October 2026",
   "published_at": "2026-10-20T11:12:24.000Z",
   "assets": [
     {
       "name": "Folklore-Owner-Build-Kit-2026.10.20.zip",
-      "size": null,
-      "digest": null,
+      "size": 5524905,
+      "digest": "sha256:dd8c3734ef56e0d8757f55eee564c0fba2ae8d6f6ba35499194c09b8a28e0163",
       "browser_download_url": "https://github.com/dawoodtogoo2020-code/folklore-native-port/releases/download/owner-build-preview-2026.10.20/Folklore-Owner-Build-Kit-2026.10.20.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8ad0c324abeb9b030c06f59330298a027f3517d2993f11245ecb2a633589a251\"",
+    "fetched_at": "2026-12-11T07:27:40.519Z",
+    "description": "Experimental Folklore native port. Renderer, motion-control and owner-local texture source preview. Playable installer still in development.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-05T17:28:32.000Z",
+    "archived": false
+  }
 }

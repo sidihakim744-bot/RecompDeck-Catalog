@@ -1,25 +1,43 @@
 {
   "repository": "omegakatana92/Street-Fighter-Alpha-Recomp-",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1ab699565b7317c3eeb0168321bd425d45164b57264427a289118bc20042cf72\"",
+  "fetched_at": "2026-12-11T07:36:40.041Z",
   "tag_name": "v0.1.0-beta.2",
-  "name": "v0.1.0-beta.2",
+  "name": "Street Fighter Alpha Recomp v0.1.0-beta.2",
   "published_at": "2026-10-17T00:33:56.000Z",
   "assets": [
     {
       "name": "Street-Fighter-Alpha-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6503906,
+      "digest": "sha256:464fe657373a9528293651f4c1c1d899167b2d645a22a4fa4a2d35970da2cb86",
       "browser_download_url": "https://github.com/omegakatana92/Street-Fighter-Alpha-Recomp-/releases/download/v0.1.0-beta.2/Street-Fighter-Alpha-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Street-Fighter-Alpha-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 7150072,
+      "digest": "sha256:ee5c800427be3b0822e197e05be292c5579d7174fb7f3fd7605124b0c216b85d",
       "browser_download_url": "https://github.com/omegakatana92/Street-Fighter-Alpha-Recomp-/releases/download/v0.1.0-beta.2/Street-Fighter-Alpha-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d981ee079971066a077e371dfd7d53fcb3b18cf924d6841e4fc9a0b72a507902\"",
+    "fetched_at": "2026-12-11T07:36:40.041Z",
+    "description": "A native PC port of Street Fighter Alpha: Warriors' Dreams (CPS-2), recompiled from the arcade board's code with cps2recomp - no emulator. Bring your own sfa ROM set.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "arcade",
+      "capcom",
+      "cps2",
+      "recomp",
+      "static-recompilation",
+      "steam-deck",
+      "street-fighter-alpha"
+    ],
+    "pushed_at": "2026-10-17T00:33:16.000Z",
+    "archived": false
+  }
 }

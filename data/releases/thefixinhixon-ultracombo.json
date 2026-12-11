@@ -1,18 +1,35 @@
 {
   "repository": "thefixinhixon/UltraCombo",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"cb48e044b320c0ad9796fad3e60e09513853af0c5dd2ee3fd61edf31eaa96bfa\"",
+  "fetched_at": "2026-12-11T07:41:55.544Z",
   "tag_name": "v1.2.8",
-  "name": "v1.2.8",
+  "name": "UltraCombo v1.2.8",
   "published_at": "2026-11-19T04:11:01.000Z",
   "assets": [
     {
       "name": "UltraCombo-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 79069790,
+      "digest": "sha256:131c2cc342c65f7e82bffe205e0e8490744b2948ac8170ccc038a072ef8a0472",
       "browser_download_url": "https://github.com/thefixinhixon/UltraCombo/releases/download/v1.2.8/UltraCombo-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "UltraCombo-x86_64.AppImage",
+      "size": 55331320,
+      "digest": "sha256:f3255859bf9fab8d9e345f6cdbfd317006f0418d0d426e6a1e8efa1e05cf8f4b",
+      "browser_download_url": "https://github.com/thefixinhixon/UltraCombo/releases/download/v1.2.8/UltraCombo-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8f533972ea1e1c281edb04456412c5a5f595369c0c85977ad1d18256534357b9\"",
+    "fetched_at": "2026-12-11T07:41:55.544Z",
+    "description": "Native PC ports of the Killer Instinct arcade games - bring your own game files",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-19T04:31:33.000Z",
+    "archived": false
+  }
 }

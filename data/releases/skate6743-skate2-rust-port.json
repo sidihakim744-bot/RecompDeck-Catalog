@@ -1,18 +1,35 @@
 {
   "repository": "skate6743/skate2-rust-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"637aeb6244ea23df072a3bf0cf93db8aba97742333ae03cfe9e7761d8f218c6f\"",
+  "fetched_at": "2026-12-11T07:40:07.622Z",
   "tag_name": "v0.3.7",
-  "name": "v0.3.7",
+  "name": "0.3.7",
   "published_at": "2026-12-06T19:01:25.000Z",
   "assets": [
     {
       "name": "skate2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 27562879,
+      "digest": "sha256:70951d6e621500fbfa424eb2a71e6e386d0d48a12cc94829554af1bf8be2a87c",
       "browser_download_url": "https://github.com/skate6743/skate2-rust-port/releases/download/v0.3.7/skate2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "skate2-linux-x64.zip",
+      "size": 32127611,
+      "digest": "sha256:64ea6ee1578d2f49b32b1d11bb7505c375d8ee8da80c80436b3e900f3281e78e",
+      "browser_download_url": "https://github.com/skate6743/skate2-rust-port/releases/download/v0.3.7/skate2-linux-x64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e49569f953c479478277f1435745aeffe1d4d306d2a5e4cd184baeeb15575ae0\"",
+    "fetched_at": "2026-12-11T07:40:07.622Z",
+    "description": "Port of Skate 2 rewritten in Rust natively for PC.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T19:01:25.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,54 @@
 {
   "repository": "rages4calm/earthbound-companion",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d95c220746ef4d458810d5bfa0804feeeafb9cb74180069fd868660a8c3ae813\"",
+  "fetched_at": "2026-12-11T07:38:27.014Z",
   "tag_name": "v1.0.44",
-  "name": "v1.0.44",
+  "name": "EarthBound Companion 1.0.44 - For Sale Sign buyers",
   "published_at": "2026-12-07T20:22:48.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "EarthBound-Companion-Windows-v1.0.44.zip",
+      "size": 128776748,
+      "digest": "sha256:4d199d8e5da8f5a45d2dcbf6d484f2720ed2020d59a3ae32b3b1e2cf9f3f8927",
+      "browser_download_url": "https://github.com/rages4calm/earthbound-companion/releases/download/v1.0.44/EarthBound-Companion-Windows-v1.0.44.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "EarthBound-Companion-Linux-x64.tar.gz",
+      "size": 125595156,
+      "digest": "sha256:f48356e418c8ede9029a99025212596f267d6dd7813539d8f92454b552a7d64c",
+      "browser_download_url": "https://github.com/rages4calm/earthbound-companion/releases/download/v1.0.44/EarthBound-Companion-Linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "EarthBound-Companion-macOS-arm64.zip",
+      "size": 87935509,
+      "digest": "sha256:5481fc17f366a83d09fc646c8ca13db82b46df21ee6fcf1cce0ed4d611f66e56",
+      "browser_download_url": "https://github.com/rages4calm/earthbound-companion/releases/download/v1.0.44/EarthBound-Companion-macOS-arm64.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"870198041871c0e4ae5e47a6542ddaf6782a0e737adb86a7be41561829b4a385\"",
+    "fetched_at": "2026-12-11T07:38:27.014Z",
+    "description": "EarthBound Companion 1.0: native Windows port with Original and MaternalBound Redux, widescreen/4K, MSU music, controllers, Story Shuffle and 46 offline achievements. Linux, macOS and Android community previews. Bring your own clean USA ROM.",
+    "homepage": "https://youtu.be/RZ5UdAxyqdY",
+    "license": null,
+    "topics": [
+      "android",
+      "decompilation",
+      "earthbound",
+      "linux",
+      "macos",
+      "msu1",
+      "native-port",
+      "randomizer",
+      "romhacking",
+      "sdl2",
+      "windows"
+    ],
+    "pushed_at": "2026-12-07T20:24:04.000Z",
+    "archived": false
+  }
 }

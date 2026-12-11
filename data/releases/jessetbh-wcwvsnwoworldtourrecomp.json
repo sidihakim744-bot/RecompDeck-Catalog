@@ -1,18 +1,39 @@
 {
   "repository": "jessetbh/WCWvsNWOWorldTourRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:31:49.837Z",
   "tag_name": "v0.3.2",
-  "name": "v0.3.2",
+  "name": "WCW vs. nWo World Tour: Recompiled v0.3.2",
   "published_at": "2026-11-15T14:54:58.000Z",
   "assets": [
     {
       "name": "WCWRecompiled-v0.3.2-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 22857035,
+      "digest": "sha256:69bc8d0bc6e288bafde838c4dcbf43543fa5c1850308aba605008523b282f284",
       "browser_download_url": "https://github.com/jessetbh/WCWvsNWOWorldTourRecomp/releases/download/v0.3.2/WCWRecompiled-v0.3.2-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e2fc0cc4d79d1f5bafe8b93c6cc77cb815068b8658c82bae0534f9b2ca0c1737\"",
+    "fetched_at": "2026-12-11T07:31:49.837Z",
+    "description": "Native PC port of WCW vs. nWo World Tour (N64) via static recompilation. No game assets included — bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "game-preservation",
+      "n64",
+      "n64recomp",
+      "port",
+      "recompilation",
+      "rt64",
+      "static-recompilation",
+      "wcw",
+      "windows",
+      "wrestling"
+    ],
+    "pushed_at": "2026-11-24T22:19:00.000Z",
+    "archived": false
+  }
 }

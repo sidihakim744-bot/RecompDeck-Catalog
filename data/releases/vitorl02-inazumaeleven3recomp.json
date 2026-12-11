@@ -1,18 +1,28 @@
 {
   "repository": "VitorL02/inazumaEleven3Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"91b345079cdb866d15c234428643fd65d69c1cca7f3f5eb0909caaba91d224c9\"",
+  "fetched_at": "2026-12-11T07:43:15.134Z",
   "tag_name": "v0.3",
-  "name": "v0.3",
+  "name": "v0.3 (testes): o launcher gera o jogo no seu PC",
   "published_at": "2026-11-26T02:56:14.000Z",
   "assets": [
     {
       "name": "IE3Recomp-v0.3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 95876307,
+      "digest": "sha256:1185d54c8faa3b15d050d95ba3ec26c558aea3b68ec8657bb128f8c285911195",
       "browser_download_url": "https://github.com/VitorL02/inazumaEleven3Recomp/releases/download/v0.3/IE3Recomp-v0.3-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"060b5a24d3e66c8ee7b016a398ea9ab5172efc535a04cc6607bae8bf3d0aab87\"",
+    "fetched_at": "2026-12-11T07:43:15.134Z",
+    "description": "A recomp project inazuma eleven 3 , NDS for PC , first recomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-26T02:56:13.000Z",
+    "archived": false
+  }
 }

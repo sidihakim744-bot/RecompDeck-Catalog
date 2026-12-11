@@ -1,18 +1,28 @@
 {
   "repository": "kilnan/DarkRiftRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"17069b875e122b8a48325512d21c86980e0702c0bc420dc25becbce91e2842bf\"",
+  "fetched_at": "2026-12-11T07:32:58.419Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Dark Rift: Recompiled 0.1.1 (macOS)",
   "published_at": "2026-10-18T18:56:18.000Z",
   "assets": [
     {
       "name": "DarkRiftRecompiled-macOS-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13574939,
+      "digest": "sha256:8b71d217691bc0ba7cb50b37c1c83377c07c639f2100b338e8248935c2cad512",
       "browser_download_url": "https://github.com/kilnan/DarkRiftRecomp/releases/download/v0.1.1/DarkRiftRecompiled-macOS-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"033d284d9fc05bbe39a13a1f59f46fad89268abe01c019fa076e8fabe93eb441\"",
+    "fetched_at": "2026-12-11T07:32:58.419Z",
+    "description": "Native port of Dark Rift (N64) via static recompilation (N64Recomp + RT64). Work in progress. No game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-18T19:10:34.000Z",
+    "archived": false
+  }
 }

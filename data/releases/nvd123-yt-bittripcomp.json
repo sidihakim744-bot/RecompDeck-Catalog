@@ -1,32 +1,42 @@
 {
   "repository": "nvd123-YT/BitTripComp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8d8c27888da47196506ffd413d0d0c9070f129476cedbd9fb671b23e6426f405\"",
+  "fetched_at": "2026-12-11T07:36:17.577Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "BIT.TRIP SAGA Recompiled v1.0.0",
   "published_at": "2026-12-06T05:38:05.000Z",
   "assets": [
     {
       "name": "bit-trip-saga-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11551725,
+      "digest": "sha256:ca8a7735afc04189be44af54f6c9d3b07ef6908325443c22c93fc45ab10eaa71",
       "browser_download_url": "https://github.com/nvd123-YT/BitTripComp/releases/download/v1.0.0/bit-trip-saga-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "bit-trip-saga-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 45779448,
+      "digest": "sha256:dbbcea7bfb8810a8fe46f0b93dd24d64e381c58d7730b9665ee57517b2592805",
       "browser_download_url": "https://github.com/nvd123-YT/BitTripComp/releases/download/v1.0.0/bit-trip-saga-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "bit-trip-saga-macos-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 15940470,
+      "digest": "sha256:605c70ead13292c2d902f2b08ec9de6af5dbadab34268199d816e05be7d1e87d",
       "browser_download_url": "https://github.com/nvd123-YT/BitTripComp/releases/download/v1.0.0/bit-trip-saga-macos-arm64.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e0872dfb1fcd8071e1ae0c4676a6bb71cbb730d1cd98703b0779ba0ab534cfcd\"",
+    "fetched_at": "2026-12-11T07:36:17.577Z",
+    "description": "Recomp of Bit.Trip Saga for 3DS (LONG LIVE COMMANDER VIDEO)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T05:38:01.000Z",
+    "archived": false
+  }
 }

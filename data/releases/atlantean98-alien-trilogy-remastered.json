@@ -1,18 +1,37 @@
 {
   "repository": "Atlantean98/Alien-Trilogy-Remastered",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:25:24.442Z",
   "tag_name": "v0.9.7.1-beta",
-  "name": "v0.9.7.1-beta",
+  "name": "Alien Trilogy: Atlantean98 Enhanced Version v0.9.7.1-beta",
   "published_at": "2026-12-10T16:31:02.000Z",
   "assets": [
     {
       "name": "Alien_Trilogy_Remastered_v0.9.7.1-beta.zip",
-      "size": null,
-      "digest": null,
+      "size": 262760564,
+      "digest": "sha256:c44190b3c47a82f7116e0c7a6cc145535af50312654d4f0574c12c036277a204",
       "browser_download_url": "https://github.com/Atlantean98/Alien-Trilogy-Remastered/releases/download/v0.9.7.1-beta/Alien_Trilogy_Remastered_v0.9.7.1-beta.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"61cb9622365fdda288baf8c0266daf16a2e6c4dd572177ea66bbb37a4c56dacb\"",
+    "fetched_at": "2026-12-11T07:25:24.442Z",
+    "description": "Alien Trilogy: Remastered - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "ai-assisted",
+      "ai-decompilation",
+      "alien-trilogy",
+      "decompilation",
+      "fps",
+      "playstation",
+      "source-port",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T03:18:31.000Z",
+    "archived": false
+  }
 }

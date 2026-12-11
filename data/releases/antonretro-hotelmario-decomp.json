@@ -1,18 +1,36 @@
 {
   "repository": "antonretro/HotelMario-Decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3c92a5bcffb0987fbeaadc253e954a4eb420491ee635597224209c917a5d55c3\"",
+  "fetched_at": "2026-12-11T07:25:06.021Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Hotel Mario port 0.1.1 (PC, 3DS, Wii U)",
   "published_at": "2026-11-15T08:10:29.000Z",
   "assets": [
     {
       "name": "HotelMario-0.1.1-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 2042059,
+      "digest": "sha256:70171db629e7ae5c5ad015b8c7daa3efd37e1ca40aa605daae18252b9b91e5f7",
       "browser_download_url": "https://github.com/antonretro/HotelMario-Decomp/releases/download/v0.1.1/HotelMario-0.1.1-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e24c1be2cebf583d47f1b17ceef433a6b99570198fb5de27841e56d4a56dff28\"",
+    "fetched_at": "2026-12-11T07:25:06.021Z",
+    "description": "Hotel Mario (Philips CD-i, 1994): a static recompilation port, playable start to finish on PC and 3DS without a CD-i BIOS, plus a decompilation in progress. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "3ds",
+      "cd-i",
+      "decompilation",
+      "hotel-mario",
+      "port",
+      "retro-games",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-15T08:10:28.000Z",
+    "archived": false
+  }
 }

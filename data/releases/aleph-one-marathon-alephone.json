@@ -1,32 +1,42 @@
 {
   "repository": "Aleph-One-Marathon/alephone",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ecd82822966897ba5a6e131002a15be7827363f85c50d240acf57bf56d82969a\"",
+  "fetched_at": "2026-12-11T07:24:20.646Z",
   "tag_name": "release-20260930",
-  "name": "release-20260930",
+  "name": "Aleph One 1.11.1",
   "published_at": "2026-10-01T01:46:14.000Z",
   "assets": [
     {
       "name": "MarathonInfinity-20260930-Win.zip",
-      "size": null,
-      "digest": null,
+      "size": 39183079,
+      "digest": "sha256:83561068c281a9cdc0596473eb14bad9712152114afa7339e21c735e9798872c",
       "browser_download_url": "https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/MarathonInfinity-20260930-Win.zip",
       "platform": "windows"
     },
     {
       "name": "MarathonInfinity-20260930.flatpak",
-      "size": null,
-      "digest": null,
+      "size": 27350256,
+      "digest": "sha256:136e1aff8ed7d8cc4caf6e57a6202d492511bc2c20210a3d44913ce1573073cf",
       "browser_download_url": "https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/MarathonInfinity-20260930.flatpak",
       "platform": "linux"
     },
     {
       "name": "MarathonInfinity-20260930-Mac.dmg",
-      "size": null,
-      "digest": null,
+      "size": 45562048,
+      "digest": "sha256:5feafec20d974b25f89b515006ba5c6d73e95de1c8f6725b6d4f44b375a8015e",
       "browser_download_url": "https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/MarathonInfinity-20260930-Mac.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e7409ae3833990a66e6edf38d38ab44af10272db2f44eff7e09cfb684492f89b\"",
+    "fetched_at": "2026-12-11T07:24:20.646Z",
+    "description": "Aleph One is the open source continuation of Bungie’s Marathon 2 game engine.",
+    "homepage": "https://alephone.lhowon.org/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-26T22:40:08.000Z",
+    "archived": false
+  }
 }

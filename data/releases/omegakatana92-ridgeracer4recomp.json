@@ -1,25 +1,35 @@
 {
   "repository": "omegakatana92/RidgeRacer4Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"88a3f6b2b76aa6216d110c5cf64317ba609291fbb561c46500d4c29220f0ab4a\"",
+  "fetched_at": "2026-12-11T07:36:39.541Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Ridge Racer Type 4 Recomp v1.0.0",
   "published_at": "2026-09-03T12:51:02.000Z",
   "assets": [
     {
       "name": "Ridge_Racer_4_Recomp_Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 10590606,
+      "digest": "sha256:15716728126c87e01d47f24aa7b166b9dbfc80d487974a443997b7b6a89987b3",
       "browser_download_url": "https://github.com/omegakatana92/RidgeRacer4Recomp/releases/download/v1.0.0/Ridge_Racer_4_Recomp_Windows.zip",
       "platform": "windows"
     },
     {
       "name": "Ridge_Racer_4_Recomp-v1.0.0-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 11155960,
+      "digest": "sha256:3b2645ea9a8dbac0381b08322018a23ef37d68b04800ca016df51b2619e3a88b",
       "browser_download_url": "https://github.com/omegakatana92/RidgeRacer4Recomp/releases/download/v1.0.0/Ridge_Racer_4_Recomp-v1.0.0-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"650b6d64ce57db2f502e6853e1c7f58efaee085e27173a603ce23c709efd34dd\"",
+    "fetched_at": "2026-12-11T07:36:39.541Z",
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-01T00:18:33.000Z",
+    "archived": false
+  }
 }

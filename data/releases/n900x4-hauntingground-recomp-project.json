@@ -1,18 +1,35 @@
 {
   "repository": "N900x4/HauntingGround-Recomp-Project",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7be2bbb17de9f49668869a45c4db9355a4f8f71eda33d4ceeec2e76bf3086982\"",
+  "fetched_at": "2026-12-11T07:35:41.394Z",
   "tag_name": "v0.2",
-  "name": "v0.2",
+  "name": "Haunting Ground Recomp 0.2 (test release)",
   "published_at": "2026-10-31T23:51:18.000Z",
   "assets": [
     {
       "name": "HauntingGround-Recomp-0.2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1592495737,
+      "digest": "sha256:dc27e11b36147025160401f8d79fd0dd34013a318f9b6675c2a5f310434a19e5",
       "browser_download_url": "https://github.com/N900x4/HauntingGround-Recomp-Project/releases/download/v0.2/HauntingGround-Recomp-0.2-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "HauntingGround-Recomp-0.2-linux-x64.tar.gz",
+      "size": 1651405938,
+      "digest": "sha256:261a7d9f53b40eabc5c319da606b1dd27874948d7c058730fed626f0c507ba5d",
+      "browser_download_url": "https://github.com/N900x4/HauntingGround-Recomp-Project/releases/download/v0.2/HauntingGround-Recomp-0.2-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cc61c13fac94979ac4a49100c9a781eaf8f0613ae48e553ab2ae4ed2c44a51dc\"",
+    "fetched_at": "2026-12-11T07:35:41.394Z",
+    "description": "This project aims to create a Natively running Windows & Linux port of Haunting Ground (PS2) by static recompilation: it will support up to 4K resolution with HD textures i upscaled myself and 60 fps . Requires an US ISO of Haunting Ground",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-31T23:18:56.000Z",
+    "archived": false
+  }
 }

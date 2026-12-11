@@ -1,18 +1,42 @@
 {
   "repository": "Dzierzan/OpenSA",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3e6048fdb5e6ec63382959ff4828e9a0a976e32d51412a85843a9ab3a83bbcde\"",
+  "fetched_at": "2026-12-11T07:28:35.309Z",
   "tag_name": "20230905",
-  "name": "20230905",
+  "name": "Version 20230905",
   "published_at": "2023-10-01T19:43:34.000Z",
   "assets": [
     {
       "name": "OpenSA-20230905-x64-winportable.zip",
-      "size": null,
+      "size": 59626002,
       "digest": null,
       "browser_download_url": "https://github.com/Dzierzan/OpenSA/releases/download/20230905/OpenSA-20230905-x64-winportable.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenSA-20230905-x86_64.AppImage",
+      "size": 54461632,
+      "digest": null,
+      "browser_download_url": "https://github.com/Dzierzan/OpenSA/releases/download/20230905/OpenSA-20230905-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenSA-20230905.dmg",
+      "size": 95603629,
+      "digest": null,
+      "browser_download_url": "https://github.com/Dzierzan/OpenSA/releases/download/20230905/OpenSA-20230905.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f5d519116b99e4fec84d5d6fe5d3e92689b2940d3dd673e72d33f10ce3d3896d\"",
+    "fetched_at": "2026-12-11T07:28:35.309Z",
+    "description": "This repository contains Swarm Assault remake project based on the OpenRA Mod SDK.",
+    "homepage": "https://www.moddb.com/mods/opensa",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T21:50:53.000Z",
+    "archived": false
+  }
 }

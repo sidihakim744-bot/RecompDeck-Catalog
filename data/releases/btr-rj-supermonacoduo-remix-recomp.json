@@ -1,18 +1,34 @@
 {
   "repository": "BTr-RJ/SuperMonacoDuo-Remix_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b023ba94a0c58c7ea132fea910f95289066852812a59d5bf877a077b0ddef693\"",
+  "fetched_at": "2026-12-11T07:26:12.441Z",
   "tag_name": "v0.60.1",
-  "name": "v0.60.1",
+  "name": "Super Monaco Duo-Remix Recomp 0.60.1 - Public Test",
   "published_at": "2026-11-13T18:16:36.000Z",
   "assets": [
     {
       "name": "SuperMonacoDuoRecomp-0.60.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 148466211,
+      "digest": "sha256:1d9695fdcb83118698c9c26a9513a4fcd4bdb38b48443fa9705c1bae5f3bf7a8",
       "browser_download_url": "https://github.com/BTr-RJ/SuperMonacoDuo-Remix_Recomp/releases/download/v0.60.1/SuperMonacoDuoRecomp-0.60.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f6055baf20373bcc3882239bb6f7272b2f1785a2bb40c6bc644a994d54e6dc4d\"",
+    "fetched_at": "2026-12-11T07:26:12.441Z",
+    "description": "Native Windows x64 launcher and ROM-free local-build installer for Super Monaco GP and Ayrton Senna's Super Monaco GP II with continuous zoom, arcade version sound effects and art, team colours and analog control. Original game files required; initial public test 0.50.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "mega-drive",
+      "recompilation",
+      "sega-genesis",
+      "super-monaco-gp",
+      "windows"
+    ],
+    "pushed_at": "2026-11-13T18:18:48.000Z",
+    "archived": false
+  }
 }

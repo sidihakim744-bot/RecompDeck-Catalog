@@ -1,10 +1,69 @@
 {
   "repository": "BigRedReport/bigredreport",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"66d5a304a98afa760126ee7973617903dce6de80b22364e5f20c84c2483d79f9\"",
+  "fetched_at": "2026-12-11T07:25:49.146Z",
   "tag_name": "v1.2.14",
-  "name": "v1.2.14",
+  "name": "Big Red Report 1.2.14",
   "published_at": "2026-12-08T11:12:32.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "BigRedReport-Windows.zip",
+      "size": 170964249,
+      "digest": "sha256:ab977c32982e656a5f46f054ee9cea4344500e3e93d57c5e1d37fb577a84caf3",
+      "browser_download_url": "https://github.com/BigRedReport/bigredreport/releases/download/v1.2.14/BigRedReport-Windows.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "BigRedReport-Linux.tar.gz",
+      "size": 158834554,
+      "digest": "sha256:f1622fc2cd0de89249ce864049a50cbb9f6c17f903a65b43660a114ce079517f",
+      "browser_download_url": "https://github.com/BigRedReport/bigredreport/releases/download/v1.2.14/BigRedReport-Linux.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "BigRedReport-Mac.zip",
+      "size": 233732842,
+      "digest": "sha256:1defb98ed22b0db4afef53eddcaa90d7c87db7984cdf8964d92716a31a9dc4d8",
+      "browser_download_url": "https://github.com/BigRedReport/bigredreport/releases/download/v1.2.14/BigRedReport-Mac.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "BigRedReport-Android.apk",
+      "size": 52660140,
+      "digest": "sha256:faba9be767b93d31c6d929f9d92d0e09c95895e72b18685deffe40bcf0dbcc37",
+      "browser_download_url": "https://github.com/BigRedReport/bigredreport/releases/download/v1.2.14/BigRedReport-Android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8888611dcc34236a642c592f777704eba6615e92fa3d39cd8bb9c505a9728229\"",
+    "fetched_at": "2026-12-11T07:25:49.146Z",
+    "description": "Big Red Racing PC Port",
+    "homepage": "https://bigredreport.github.io/bigredreport/",
+    "license": null,
+    "topics": [
+      "big-red-racing",
+      "dos-games",
+      "msdos",
+      "msdos-game",
+      "pc",
+      "pc-port",
+      "pcport",
+      "port",
+      "ported",
+      "racing",
+      "racing-game",
+      "racing-games",
+      "retro-game",
+      "retro-gaming",
+      "retro-port",
+      "retrocomputing",
+      "retrogaming",
+      "webgame",
+      "webgl"
+    ],
+    "pushed_at": "2026-12-09T01:56:18.000Z",
+    "archived": false
+  }
 }

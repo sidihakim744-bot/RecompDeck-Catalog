@@ -1,25 +1,44 @@
 {
   "repository": "Arkana-Mechanika-Studios/dark-sun-shattered-lands-enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"dd789702d6f151b519c3ee841c1c7785cde6c826cb40b2295e8d851b6d4cc673\"",
+  "fetched_at": "2026-12-11T07:25:13.271Z",
   "tag_name": "v0.9.4",
-  "name": "v0.9.4",
+  "name": "Dark Sun Shattered Lands Enhanced 0.9.4",
   "published_at": "2026-12-09T21:21:05.000Z",
   "assets": [
     {
       "name": "DarkSunShatteredLandsEnhanced-0.9.4-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 35593354,
+      "digest": "sha256:2ad647c516b1b66155f5a66d1da6c59c757b5acdf2c8fc47e08e12e969aff346",
       "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/dark-sun-shattered-lands-enhanced/releases/download/v0.9.4/DarkSunShatteredLandsEnhanced-0.9.4-win-x64.zip",
       "platform": "windows"
     },
     {
       "name": "DarkSunShatteredLandsEnhanced-0.9.4-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 35628292,
+      "digest": "sha256:0de3b035019dfe007d09b7e3ba33c9197fcfda63edcd1e734708f8a951e63de3",
       "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/dark-sun-shattered-lands-enhanced/releases/download/v0.9.4/DarkSunShatteredLandsEnhanced-0.9.4-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"006a02825caf4cd6cbd388a5b38c1d3ca817e0b59fe1252d64429267fb547253\"",
+    "fetched_at": "2026-12-11T07:25:13.271Z",
+    "description": "Dark Sun: Shattered Lands (SSI, 1993) rebuilt in C# to run natively on Windows and Linux, without DOSBox, exactly like the original. Requires your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "csharp",
+      "dark-sun",
+      "dotnet",
+      "game-restoration",
+      "reimplementation",
+      "rpg",
+      "sdl3",
+      "ssi"
+    ],
+    "pushed_at": "2026-12-10T20:23:16.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,51 @@
 {
   "repository": "NoRain211/doaxvb-re",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0ebbf34494112e9add67debe7188e57ed6ddbeadbd905354141ed147a7b29e3a\"",
+  "fetched_at": "2026-12-11T07:36:12.552Z",
   "tag_name": "v0.8.1",
-  "name": "v0.8.1",
+  "name": "0.8.1 Beta",
   "published_at": "2026-11-28T07:54:03.000Z",
   "assets": [
     {
-      "name": "DOAXBV-0.8.1.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/NoRain211/doaxvb-re/releases/download/v0.8.1/DOAXBV-0.8.1.zip",
+      "name": "DOAXBV-0.8.1-Linux.zip",
+      "size": 3996266,
+      "digest": "sha256:7bb61539acf3931fb43cde958602eaca92dbca0ffd43277328d3fe30203fd76b",
+      "browser_download_url": "https://github.com/NoRain211/ShizzoX/releases/download/v0.8.1/DOAXBV-0.8.1-Linux.zip",
       "platform": "windows"
     },
     {
-      "name": "DOAXBV-0.8.1-Linux.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/NoRain211/doaxvb-re/releases/download/v0.8.1/DOAXBV-0.8.1-Linux.zip",
-      "platform": "linux"
+      "name": "DOAXBV-0.8.1-macOS.zip",
+      "size": 2012990,
+      "digest": "sha256:3929175ac6cf46f7f1534315e88e8ef228093cf7f3be813b7b506b70aa2e74cb",
+      "browser_download_url": "https://github.com/NoRain211/ShizzoX/releases/download/v0.8.1/DOAXBV-0.8.1-macOS.zip",
+      "platform": "windows"
     },
     {
-      "name": "DOAXBV-0.8.1-macOS.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/NoRain211/doaxvb-re/releases/download/v0.8.1/DOAXBV-0.8.1-macOS.zip",
-      "platform": "macos"
+      "name": "DOAXBV-0.8.1.zip",
+      "size": 109865026,
+      "digest": "sha256:a9c603b7e59113cf547f9968de6423fa31ece8f693228754618ceb3c6e03c693",
+      "browser_download_url": "https://github.com/NoRain211/ShizzoX/releases/download/v0.8.1/DOAXBV-0.8.1.zip",
+      "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c594e12344cda50e01dcdced0fd57f913722758c97077ef9352fc58195207ccc\"",
+    "fetched_at": "2026-12-11T07:36:12.552Z",
+    "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
+    "homepage": "https://github.com/NoRain211/ShizzoX/releases/latest",
+    "license": "GPL-3.0",
+    "topics": [
+      "direct3d11",
+      "game-port",
+      "pc-port",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-10T18:39:07.000Z",
+    "archived": false
+  }
 }

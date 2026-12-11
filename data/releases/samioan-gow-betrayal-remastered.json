@@ -1,18 +1,40 @@
 {
   "repository": "samioan/gow-betrayal-remastered",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5c333247d8e7ab628d6adf4e4f95adc79dd4cb305dcc181467f72ccd507f4e27\"",
+  "fetched_at": "2026-12-11T07:39:20.441Z",
   "tag_name": "gow-v1.0.1",
-  "name": "gow-v1.0.1",
+  "name": "God of War: Betrayal Remastered 1.0.1",
   "published_at": "2026-11-12T10:12:38.000Z",
   "assets": [
     {
       "name": "GodOfWarBetrayalRemastered-gow-v1.0.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3940680,
+      "digest": "sha256:fc4996b04e0dce2f566dd4ce26c93a2166484194c8b9542cf272aa8996f73de7",
       "browser_download_url": "https://github.com/samioan/gow-betrayal-remastered/releases/download/gow-v1.0.1/GodOfWarBetrayalRemastered-gow-v1.0.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8afda4b3338020c2fa15573b508639038358763b3845fb27abb97238b1db7e3f\"",
+    "fetched_at": "2026-12-11T07:39:20.441Z",
+    "description": "God of War: Betrayal, remastered for Windows. A native PC port of the 2007 J2ME phone game with widescreen, high frame rates and gamepad support. Bring your own .jar.",
+    "homepage": "https://github.com/samioan/gow-betrayal-remastered/releases",
+    "license": null,
+    "topics": [
+      "cpp",
+      "decompilation",
+      "game-port",
+      "god-of-war",
+      "j2me",
+      "java-me",
+      "pc-port",
+      "remaster",
+      "reverse-engineering",
+      "widescreen",
+      "windows"
+    ],
+    "pushed_at": "2026-11-12T10:30:01.000Z",
+    "archived": false
+  }
 }

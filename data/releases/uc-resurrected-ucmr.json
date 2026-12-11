@@ -1,25 +1,42 @@
 {
   "repository": "UC-Resurrected/UCMR",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.86.016",
-  "name": "v0.86.016",
-  "published_at": "2026-12-10T16:07:38.000Z",
+  "etag": "W/\"0ada8a83a41e2038585b194313f8bd53af3a5c1541303b82d142a5e6534fce4d\"",
+  "fetched_at": "2026-12-11T07:42:47.325Z",
+  "tag_name": "v0.86.019",
+  "name": "UCMR 0.86.019",
+  "published_at": "2026-12-11T00:07:50.000Z",
   "assets": [
     {
       "name": "UCMR_windows_x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.016/UCMR_windows_x64.zip",
+      "size": 105435998,
+      "digest": "sha256:ecb97b1edeaced622b7d4a579971f669a41d3738bfee8a3b6c704cce8be8a0aa",
+      "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.019/UCMR_windows_x64.zip",
       "platform": "windows"
     },
     {
       "name": "UCMR_linux_x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.016/UCMR_linux_x64.tar.gz",
+      "size": 74635121,
+      "digest": "sha256:15010b63e91ab3b8059b6c473907893421bf02f0135dacfe0392b47f1c018c58",
+      "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.019/UCMR_linux_x64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "UCMR_macos_arm64.zip",
+      "size": 65303899,
+      "digest": "sha256:a3acc499365b0bb704af0d2970ad2c98609ee034f8cfb3db113b1fb76001a045",
+      "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.019/UCMR_macos_arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ace83e10eac936a0ca9dfc45cbb1f684bbc508779f1071dc3e1fc6efb5cd7297\"",
+    "fetched_at": "2026-12-11T07:42:47.325Z",
+    "description": "UCMR - Multiplayer restoration for the Uncharted Collection",
+    "homepage": "https://discord.com/invite/T545xWcpSw",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T07:38:07.000Z",
+    "archived": false
+  }
 }

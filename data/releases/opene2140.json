@@ -1,18 +1,51 @@
 {
   "repository": "OpenE2140/OpenE2140",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"aa744c6d8fcfae70ae2146a13608d320655199116dc2a553d5cf59634643a03c\"",
+  "fetched_at": "2026-12-11T07:36:51.661Z",
   "tag_name": "release-20261122",
   "name": "release-20261122",
   "published_at": "2026-11-22T21:56:09.000Z",
   "assets": [
     {
       "name": "OpenE2140-release-20261122-x64-winportable.zip",
-      "size": null,
-      "digest": null,
+      "size": 73439557,
+      "digest": "sha256:8f79ca7fcd655cef3c100793724d4d3218348c6ca18a9fea5997d7fa0dbde841",
       "browser_download_url": "https://github.com/OpenE2140/OpenE2140/releases/download/release-20261122/OpenE2140-release-20261122-x64-winportable.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenE2140-release-20261122-x86_64.AppImage",
+      "size": 71105016,
+      "digest": "sha256:4aa82487376de3ac132c4531a26b5352a7fefd3a91010c44c4f7835074c4aa61",
+      "browser_download_url": "https://github.com/OpenE2140/OpenE2140/releases/download/release-20261122/OpenE2140-release-20261122-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenE2140-release-20261122.dmg",
+      "size": 112950829,
+      "digest": "sha256:a71a402dcbb696fa254be98e073b0d47e576f874232b9bc3de8bb948b41e2db2",
+      "browser_download_url": "https://github.com/OpenE2140/OpenE2140/releases/download/release-20261122/OpenE2140-release-20261122.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8788592567200834b1f3759cc270e2112941ff543f7f51bfe3eca3a496641dbd\"",
+    "fetched_at": "2026-12-11T07:36:51.661Z",
+    "description": "Remake of Earth 2140 using OpenRA.",
+    "homepage": "https://opene2140.net",
+    "license": "GPL-3.0",
+    "topics": [
+      "cross-platform",
+      "csharp",
+      "dotnet",
+      "earth2140",
+      "game",
+      "openra",
+      "remake",
+      "rts"
+    ],
+    "pushed_at": "2026-12-05T22:51:53.000Z",
+    "archived": false
+  }
 }

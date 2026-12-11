@@ -1,32 +1,20 @@
 {
   "repository": "mstan/MegaManXSNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "snes-unify-20261205",
-  "name": "snes-unify-20261205",
-  "published_at": "2026-12-05T21:28:26.000Z",
-  "assets": [
-    {
-      "name": "mmx-2.4.13-snes-unify-windows-x86_64-complete-notices.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/MegaManXSNESRecomp/releases/download/snes-unify-20261205/mmx-2.4.13-snes-unify-windows-x86_64-complete-notices.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "MegaManXSNESRecomp-linux-2.4.13-x86_64.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/MegaManXSNESRecomp/releases/download/snes-unify-20261205/MegaManXSNESRecomp-linux-2.4.13-x86_64.AppImage",
-      "platform": "linux"
-    },
-    {
-      "name": "MegaManXSNESRecomp-android-2.3.13.1.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/MegaManXSNESRecomp/releases/download/snes-unify-20261205/MegaManXSNESRecomp-android-2.3.13.1.apk",
-      "platform": "android"
-    }
-  ],
-  "source": "upstream-import"
+  "etag": "W/\"7ca92f231441c1dc390f0f9b7c50f7a44681cda0965b45ab8b38511a54770be7\"",
+  "fetched_at": "2026-12-11T07:35:17.767Z",
+  "tag_name": "v2.4.17",
+  "name": "v2.4.17",
+  "published_at": "2026-12-09T18:23:56.000Z",
+  "assets": [],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"09454789d2565d50ee7f8cfa21b8a42efff44f394bf6bb3c62481af980398b3f\"",
+    "fetched_at": "2026-12-11T07:35:17.767Z",
+    "description": "Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T18:23:56.000Z",
+    "archived": false
+  }
 }

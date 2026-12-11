@@ -1,32 +1,42 @@
 {
   "repository": "vita-recomps/utakata",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b6d60a5d13162e04e08744da475c8f2ba7cc4284b2a08bf8b2e1e4a6ac048b4b\"",
+  "fetched_at": "2026-12-11T07:43:13.734Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "utakata v0.4.0",
   "published_at": "2026-12-03T18:55:25.000Z",
   "assets": [
     {
       "name": "utakata-v0.4.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 234004493,
+      "digest": "sha256:0de22022186978b6ed1f2fcfeb3fb422a91f800343467c14375db5c3e77c6ea3",
       "browser_download_url": "https://github.com/vita-recomps/utakata/releases/download/v0.4.0/utakata-v0.4.0-windows.zip",
       "platform": "windows"
     },
     {
       "name": "utakata-v0.4.0-linux.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 275285849,
+      "digest": "sha256:bf39943ce2f8b83e2ee1a82f7de13523b9bac8a4a46e46d9bddde9b9ba023834",
       "browser_download_url": "https://github.com/vita-recomps/utakata/releases/download/v0.4.0/utakata-v0.4.0-linux.tar.gz",
       "platform": "linux"
     },
     {
       "name": "utakata-v0.4.0-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 100173238,
+      "digest": "sha256:60443d5adb822ab63992836c51b225bf7e4c8f65abd3933fe3a6cec3f61de911",
       "browser_download_url": "https://github.com/vita-recomps/utakata/releases/download/v0.4.0/utakata-v0.4.0-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d990a96d2019d6c1bad2d65bdfc257d86d806c4ccad83f110f12d6dc780b4ab4\"",
+    "fetched_at": "2026-12-11T07:43:13.734Z",
+    "description": "A native port of Shinobido 2: Revenge of Zen",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T12:45:21.000Z",
+    "archived": false
+  }
 }

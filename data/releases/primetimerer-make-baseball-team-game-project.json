@@ -1,18 +1,28 @@
 {
   "repository": "PrimeTimerer/Make-Baseball-Team-Game-Project",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"34cd2accac52fe7162cacc4b435d32db77d6e4ed7e1df77ab6c90c01d4409704\"",
+  "fetched_at": "2026-12-11T07:37:59.661Z",
   "tag_name": "yktk3-2026.11.16",
-  "name": "yktk3-2026.11.16",
+  "name": "YKTK3 PC 포트 2026.11.16",
   "published_at": "2026-11-16T14:03:44.000Z",
   "assets": [
     {
       "name": "YKTK3-PC-2026.11.16.zip",
-      "size": null,
-      "digest": null,
+      "size": 182949420,
+      "digest": "sha256:db4e4fbd09d17a95d982aaee511288341da78db60720d1dd1148c0a10c6aa8c9",
       "browser_download_url": "https://github.com/PrimeTimerer/Make-Baseball-Team-Game-Project/releases/download/yktk3-2026.11.16/YKTK3-PC-2026.11.16.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"902f5b2c447f1e04ab7011c77396897de8ed005d45f55fedbd57ed08d42d5fa4\"",
+    "fetched_at": "2026-12-11T07:37:59.661Z",
+    "description": "Native PC port of Pro Yakyuu Team wo Tsukurou! 3 (PS2, SLPM-65853) by static recompilation. No game data included: bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-16T14:14:32.000Z",
+    "archived": false
+  }
 }

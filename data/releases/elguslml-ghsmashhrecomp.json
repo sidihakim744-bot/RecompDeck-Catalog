@@ -1,18 +1,44 @@
 {
   "repository": "ElGuslml/GHSmashHRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0b743b3b044efe0b9f88e61bca9a68161aa422c673295e51f1c6e016ac946295\"",
+  "fetched_at": "2026-12-11T07:28:42.340Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "GHSmashHRecomp v1.0.0",
   "published_at": "2026-11-28T05:51:03.000Z",
   "assets": [
     {
       "name": "GHSmashHRecomp-v1.0.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26402530,
+      "digest": "sha256:946f8d9863e545d7d6d08364d283637f8481e69ee9d74c03c828f0a5207955cc",
       "browser_download_url": "https://github.com/ElGuslml/GHSmashHRecomp/releases/download/v1.0.0/GHSmashHRecomp-v1.0.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"84e723b441b5da5877b5864693315d508d32a7c2d9710f8566c6ae9e75dad75b\"",
+    "fetched_at": "2026-12-11T07:28:42.340Z",
+    "description": "Guitar Hero: Smash Hits (Xbox 360) recompiled to run natively on PC. 60+ FPS, widescreen and ultrawide, online play with your Steam friends, achievements, and a launcher that installs the game from your own ISO.",
+    "homepage": "https://github.com/ElGuslml/ElGusRecomps",
+    "license": null,
+    "topics": [
+      "game-preservation",
+      "greatest-hits",
+      "guitar-hero",
+      "guitar-hero-greatest-hits",
+      "guitar-hero-smash-hits",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rhythm-game",
+      "smash-hits",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-28T05:50:17.000Z",
+    "archived": false
+  }
 }

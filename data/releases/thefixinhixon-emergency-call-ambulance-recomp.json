@@ -1,18 +1,35 @@
 {
   "repository": "thefixinhixon/emergency-call-ambulance-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"cacadd8baf12b295b7d0a985f47d44b6044c13f46a5e6b19acb2295a2a614ba7\"",
+  "fetched_at": "2026-12-11T07:41:53.766Z",
   "tag_name": "v0.2.1",
   "name": "v0.2.1",
   "published_at": "2026-12-05T14:57:28.000Z",
   "assets": [
     {
       "name": "eca-v0.2.1-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4361570,
+      "digest": "sha256:da2724e434fc8907c962712d0082a762c4bad1cb487baf5f04c4fb308de8bbab",
       "browser_download_url": "https://github.com/thefixinhixon/emergency-call-ambulance-recomp/releases/download/v0.2.1/eca-v0.2.1-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "eca-v0.2.1-linux-x86_64.tar.gz",
+      "size": 2763966,
+      "digest": "sha256:5f662cb817e91e12c0f9df527a6de81a8d0f1f338e38260c09cb9d715fd80ddd",
+      "browser_download_url": "https://github.com/thefixinhixon/emergency-call-ambulance-recomp/releases/download/v0.2.1/eca-v0.2.1-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"137174a0a12251920d95439639279a38e07c92ca8e340422eb897a7e033697e0\"",
+    "fetched_at": "2026-12-11T07:41:53.766Z",
+    "description": "Static recompilation of Sega's Emergency Call Ambulance (Model 3, 1999) to native x86-64 for Linux and Windows, built on Supermodel",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T14:52:34.000Z",
+    "archived": false
+  }
 }

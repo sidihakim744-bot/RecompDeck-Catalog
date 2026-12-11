@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/incredible-crisis-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2dea3791846687f3fff912776554a09cc04ac9cfb926e18df9090c020b167f7e\"",
+  "fetched_at": "2026-12-11T07:24:35.975Z",
   "tag_name": "v0.1.2",
   "name": "v0.1.2",
   "published_at": "2026-11-15T16:31:01.000Z",
   "assets": [
     {
       "name": "incrediblecrisis-0.1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47746437,
+      "digest": "sha256:358ca8f3e76bdbe1758c0bf101cb8ff2798f5a6c038e1555dd6eb32b98bd1359",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/incredible-crisis-recomp/releases/download/v0.1.2/incrediblecrisis-0.1.2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "incrediblecrisis-0.1.2-linux-x64.zip",
+      "size": 45633771,
+      "digest": "sha256:fb9202b01fd34226622abbf639c7b7fe734da67b26d0e284080ffdc649c09a9b",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/incredible-crisis-recomp/releases/download/v0.1.2/incrediblecrisis-0.1.2-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "incrediblecrisis-0.1.2-macos-arm64.zip",
+      "size": 43990762,
+      "digest": "sha256:4739a3568b437d9c9876ab6cc53fa82f52543e5b6decf52f588cbca0ffa79677",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/incredible-crisis-recomp/releases/download/v0.1.2/incrediblecrisis-0.1.2-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bc2f62337b44bc6c0a06e7d1f225b94f796063681d20d0350aaa2c8908083bc4\"",
+    "fetched_at": "2026-12-11T07:24:35.975Z",
+    "description": "Static recompilation of Incredible Crisis (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:21:11.000Z",
+    "archived": false
+  }
 }

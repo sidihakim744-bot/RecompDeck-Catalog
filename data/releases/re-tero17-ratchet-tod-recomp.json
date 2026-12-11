@@ -1,18 +1,44 @@
 {
   "repository": "Re-TeRo17/ratchet-tod-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c93a149d612907ef7beb0cd3af8cb7db2c6b569d52e95324a1950b5623d016ce\"",
+  "fetched_at": "2026-12-11T07:38:42.243Z",
   "tag_name": "v1.3.0",
-  "name": "v1.3.0",
+  "name": "Ratchet & Clank: Tools of Destruction Recompiled 1.3.0",
   "published_at": "2026-11-16T14:59:42.000Z",
   "assets": [
     {
       "name": "tod-recomp-1.3.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 75464876,
+      "digest": "sha256:f016d2e018a13aea8fb753fc9263179057742b46334c2e8af8e2fce8c88e2b64",
       "browser_download_url": "https://github.com/Re-TeRo17/ratchet-tod-recomp/releases/download/v1.3.0/tod-recomp-1.3.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b9920d7f3dd6ddab09a5c205a9e5c8c4d6a2969ab8f048b14813792284eab52a\"",
+    "fetched_at": "2026-12-11T07:38:42.243Z",
+    "description": "Ratchet & Clank: Tools of Destruction native PC port (PS3 static recompilation) – 4K, 60 fps, DualSense, Windows",
+    "homepage": "https://re-tero17.github.io/ratchet-tod-recomp/",
+    "license": null,
+    "topics": [
+      "directx12",
+      "dualsense",
+      "game-port",
+      "insomniac-games",
+      "pc-port",
+      "playstation-3",
+      "ps3",
+      "ps3recomp",
+      "ratchet",
+      "ratchet-and-clank",
+      "ratchet-and-clank-future",
+      "recompilation",
+      "static-recompilation",
+      "tools-of-destruction",
+      "windows"
+    ],
+    "pushed_at": "2026-11-16T15:07:21.000Z",
+    "archived": false
+  }
 }

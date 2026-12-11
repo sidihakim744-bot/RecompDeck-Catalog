@@ -1,18 +1,35 @@
 {
   "repository": "dvilelaf/battlestadium-don",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"41462e3b8acc2e86bf2df5518be509a690b4919f6391f08e9e212182c1e360b3\"",
+  "fetched_at": "2026-12-11T07:28:30.362Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "Battle Stadium D.O.N for PC 1.1",
   "published_at": "2026-11-16T15:39:32.000Z",
   "assets": [
     {
       "name": "don-windows-1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 86174726,
+      "digest": "sha256:497bf75740aa0c61916fa335f403ddb344c2a6984b7a91bf2d553b4d33bbcc2d",
       "browser_download_url": "https://github.com/dvilelaf/battlestadium-don/releases/download/v1.1/don-windows-1.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BattleStadiumDON-1.1-x86_64.AppImage",
+      "size": 108034552,
+      "digest": "sha256:e0557d03c07672c7eb3a6c45b0a082bba7870ee4958fe7a79d0ca22ce07052cc",
+      "browser_download_url": "https://github.com/dvilelaf/battlestadium-don/releases/download/v1.1/BattleStadiumDON-1.1-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"68a2a7134cbb09e4662f5682e7720a7dfb49638b09011b4420614d878f0a4661\"",
+    "fetched_at": "2026-12-11T07:28:30.362Z",
+    "description": "PC port (Linux, Windows) of Battle Stadium D.O.N (PS2) by static recompilation. No game material included: bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-16T15:39:14.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Mazillion/MechAssault2-PC-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4fffb770a5481641300ddf7890c05da30b589ee2b4425fbcd4b97dbce8152c94\"",
+  "fetched_at": "2026-12-11T07:34:28.494Z",
   "tag_name": "v1.2.5",
-  "name": "v1.2.5",
+  "name": "MechAssault 2: Lone Wolf Expanded 1.2.5",
   "published_at": "2026-12-08T12:15:34.000Z",
   "assets": [
     {
       "name": "MechAssault2-PC-Recomp-v1.2.5-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 21632242,
+      "digest": "sha256:5e6d23448514434a5410c34d7908f6c6ad4ce7a674abd3fdd7a8420835c363a3",
       "browser_download_url": "https://github.com/Mazillion/MechAssault2-PC-Recomp/releases/download/v1.2.5/MechAssault2-PC-Recomp-v1.2.5-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"67608f6845442b191efb34c81101ca18660f8d6556c76df0826abd03ccc5bca8\"",
+    "fetched_at": "2026-12-11T07:34:28.494Z",
+    "description": "Unofficial PC port of MechAssault 2: Lone Wolf (Xbox, 2004), built from your own disc. Bot matches and a scenario editor included. No game files.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T12:15:24.000Z",
+    "archived": false
+  }
 }

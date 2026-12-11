@@ -1,18 +1,36 @@
 {
   "repository": "glKarin/com.n0n3m4.diii4a",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v1.1.0harmattan70",
-  "name": "v1.1.0harmattan70",
-  "published_at": "2026-02-10T08:57:23.000Z",
+  "etag": "W/\"d4866832abbd9d8cbc5e6b91c8b3bf8ba0590755895608d0e04eb1e45a4231f5\"",
+  "fetched_at": "2026-12-11T07:29:51.560Z",
+  "tag_name": "v1.1.0harmattan73",
+  "name": "v73: ETQW support",
+  "published_at": "2026-09-30T05:15:53.000Z",
   "assets": [
     {
-      "name": "idTech4A++_1.1.0harmattan70-win_x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/download/v1.1.0harmattan70/idTech4A%2B%2B_1.1.0harmattan70-win_x64.zip",
-      "platform": "windows"
+      "name": "idTech4A++_1.1.0harmattan73_arm64.apk",
+      "size": 342959716,
+      "digest": "sha256:34d9383bb6ccf641c9e6f09bc009e0d1c80bb27ae0207cefe5c46ba7e86a8dcd",
+      "browser_download_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/download/v1.1.0harmattan73/idTech4A%2B%2B_1.1.0harmattan73_arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ecc91c489cc19362563250eeabc03fa23c9b68b1a38117fbe05ee6268cd2bf2f\"",
+    "fetched_at": "2026-12-11T07:29:51.560Z",
+    "description": "DOOM III/Quake 4/Prey(2006)/ETQW GLES on Android/Windows/Linux, DOOM 3 BFG/The Dark Mod/RTCW/Quake 1 2 3/GZDOOM/ETW/RealRTCW/OpenJK/Skin Deep/Quadrilateral Cowboy/Icarus Starship Command Simulator on Android",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "diii4a",
+      "doom3",
+      "etqw",
+      "idtech4",
+      "prey",
+      "quake4"
+    ],
+    "pushed_at": "2026-12-11T07:00:39.000Z",
+    "archived": false
+  }
 }

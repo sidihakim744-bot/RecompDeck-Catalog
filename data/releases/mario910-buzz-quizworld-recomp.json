@@ -1,25 +1,49 @@
 {
   "repository": "mario910/buzz-quizworld-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a46be8a4b96fc5582a26c5bea2c715b6a6d2d11fdd56f74a771bc610d3a6331e\"",
+  "fetched_at": "2026-12-11T07:34:07.391Z",
   "tag_name": "v0.3.25",
-  "name": "v0.3.25",
+  "name": "BuzzSetup v0.3.25",
   "published_at": "2026-12-08T12:27:14.000Z",
   "assets": [
     {
       "name": "BuzzPrepare-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 196150625,
+      "digest": "sha256:6a89a656db6a6fa6ca9a9cb7da57132da9900cf23d3f62dd16cb20007d85ea87",
       "browser_download_url": "https://github.com/mario910/buzz-quizworld-recomp/releases/download/v0.3.25/BuzzPrepare-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "BuzzPrepare-linux-x86_64.tar.gz",
+      "size": 96486218,
+      "digest": "sha256:70f0807696db22b41a6bcba3d97a1344560420087b02f9eb69f3220e1acd1810",
+      "browser_download_url": "https://github.com/mario910/buzz-quizworld-recomp/releases/download/v0.3.25/BuzzPrepare-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "BuzzPrepare-macos-arm64.zip",
+      "size": 55794320,
+      "digest": "sha256:b4d0cfb83d1ba5b8e782710ccb3a64d56a7e7503431108ee59c5bc796068a3e6",
+      "browser_download_url": "https://github.com/mario910/buzz-quizworld-recomp/releases/download/v0.3.25/BuzzPrepare-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "BuzzSetup-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 81917752,
+      "digest": "sha256:ecdc753b8c3bddab4dc62f9b9c8e49f3f091ce8f1a3b689dc6ebc6a66ddb5232",
       "browser_download_url": "https://github.com/mario910/buzz-quizworld-recomp/releases/download/v0.3.25/BuzzSetup-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b97311080bd078c47c11dc0431a4a9fa8b87ce7706e3ab8e70d6ee72ce9343c5\"",
+    "fetched_at": "2026-12-11T07:34:07.391Z",
+    "description": "Recompilation project for Buzz Quiz World game",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-09T22:49:03.000Z",
+    "archived": false
+  }
 }

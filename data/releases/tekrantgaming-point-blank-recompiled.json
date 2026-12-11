@@ -1,18 +1,38 @@
 {
   "repository": "TekRantGaming/point-blank-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9d7e01e9296a64ee9d8ac3ad49b1ba46a78f00f212da6ba93dbdf2a180a918c5\"",
+  "fetched_at": "2026-12-11T07:41:30.479Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "Point Blank PC Port v1.1.0",
   "published_at": "2026-10-04T14:34:05.000Z",
   "assets": [
     {
       "name": "PointBlank-PC-Port-v1.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 39604462,
+      "digest": "sha256:e2ee9f377e64795d4c6424e96af72784beffb35c20ed8bd2cab3b992f1ae6a10",
       "browser_download_url": "https://github.com/TekRantGaming/point-blank-recompiled/releases/download/v1.1.0/PointBlank-PC-Port-v1.1.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2313beaee200b59e50c808a9d4f34c8a572ba0398c5babda8428492f2a557e5a\"",
+    "fetched_at": "2026-12-11T07:41:30.479Z",
+    "description": "Native PC port of Namco's Point Blank (PlayStation) via static recompilation (PSXRecomp). Aim with your mouse or a controller, no light gun needed. Bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "guncon",
+      "light-gun",
+      "namco",
+      "pc-port",
+      "playstation",
+      "point-blank",
+      "ps1",
+      "psxrecomp",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-03T21:19:08.000Z",
+    "archived": false
+  }
 }

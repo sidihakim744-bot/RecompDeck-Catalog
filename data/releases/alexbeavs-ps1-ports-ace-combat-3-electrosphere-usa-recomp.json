@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ca2c092e0221c9d114d7db183420dce1e0c7dc24d90cc11514fba4c3fc429571\"",
+  "fetched_at": "2026-12-11T07:24:22.987Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "ace-combat-3-electrosphere-usa- Recompiled v0.3.8",
   "published_at": "2026-11-15T16:11:36.000Z",
   "assets": [
     {
       "name": "Ace-Combat-3-Electrosphere-USA-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47970360,
+      "digest": "sha256:21b6581380d805c2336d2ce587e02a81ca8d181aed7bb368a00fb85bcee76107",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp/releases/download/v0.3.8/Ace-Combat-3-Electrosphere-USA-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Ace-Combat-3-Electrosphere-USA-Recomp-0.3.8-linux-x64.zip",
+      "size": 45775228,
+      "digest": "sha256:74dcd59fb45155d96a7ad516fd1757a33018756cf384235c9ff4869d1b62d871",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp/releases/download/v0.3.8/Ace-Combat-3-Electrosphere-USA-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Ace-Combat-3-Electrosphere-USA-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43055876,
+      "digest": "sha256:6ceaee720eabfa67fa015d3d32ded2e782d0a2a495377b09dac1cd3f7b3316a6",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-usa-recomp/releases/download/v0.3.8/Ace-Combat-3-Electrosphere-USA-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"24b21b17e79fa6d86e21b302f669193c06785360df303bef3a788184d3eb4459\"",
+    "fetched_at": "2026-12-11T07:24:22.987Z",
+    "description": "Source-only Windows setup host for Ace Combat 3: Electrosphere (USA); Wave 2 release draft.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:18:32.000Z",
+    "archived": false
+  }
 }

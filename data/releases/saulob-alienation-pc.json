@@ -1,18 +1,55 @@
 {
   "repository": "saulob/alienation-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5cd340e082264c8c01bb5d8a7d4afebfacd6a334de3b3a951ad02e33f48e8dd8\"",
+  "fetched_at": "2026-12-11T07:39:28.709Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "Alienation PC v0.2.2",
   "published_at": "2026-12-02T03:12:14.000Z",
   "assets": [
     {
       "name": "AlienationPC-v0.2.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 20968517,
+      "digest": "sha256:22ed0e64a8c47280cd0e686fb553a7a3bce36441d64c2de666f19586430d6a85",
       "browser_download_url": "https://github.com/saulob/alienation-pc/releases/download/v0.2.2/AlienationPC-v0.2.2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "AlienationPC-v0.2.2-x86_64.AppImage",
+      "size": 20805952,
+      "digest": "sha256:c16633a4de734fc99296048b224f959bf250c4dd66668e8e48b9f762dbc479b1",
+      "browser_download_url": "https://github.com/saulob/alienation-pc/releases/download/v0.2.2/AlienationPC-v0.2.2-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"da409e6128561369c4a0083da84dddbd9dc6b41cf6c17f7e7db7d75595e08d17\"",
+    "fetched_at": "2026-12-11T07:39:28.709Z",
+    "description": "Alienation PS4 running natively on Windows and Linux/Steam Deck with Vulkan, 4K, True Ultrawide, high-refresh presentation, local and online co-op for up to 4 players",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "alienation",
+      "appimage",
+      "coop",
+      "cooperative",
+      "housemarque",
+      "linux",
+      "local-coop",
+      "multiplayer",
+      "native-port",
+      "online-coop",
+      "online-cooperative",
+      "pc-port",
+      "ps4",
+      "recomp",
+      "recompilation",
+      "shadps4",
+      "steam-deck",
+      "ultrawide",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-02T03:11:48.000Z",
+    "archived": false
+  }
 }

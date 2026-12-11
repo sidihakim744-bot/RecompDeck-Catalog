@@ -1,18 +1,46 @@
 {
   "repository": "CaiusCodes/MechAssault-Xbox-PC-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e2735484fd5dcca38a067610e113f1bc5050db0c2d0d2f036aae4ebaa6355079\"",
+  "fetched_at": "2026-12-11T07:26:24.293Z",
   "tag_name": "v0.7.2",
-  "name": "v0.7.2",
+  "name": "MechAssault Xbox PC Recomp v0.7.2",
   "published_at": "2026-12-07T12:44:48.000Z",
   "assets": [
     {
       "name": "MechAssault.zip",
-      "size": null,
-      "digest": null,
+      "size": 61566185,
+      "digest": "sha256:0741b36bf5c205d8c83faca98e003103df98723ee259db62fe1b9faca3f80cf3",
       "browser_download_url": "https://github.com/CaiusCodes/MechAssault-Xbox-PC-Recomp/releases/download/v0.7.2/MechAssault.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MechAssault-linux.tar.gz",
+      "size": 144541881,
+      "digest": "sha256:f98524a5c28d65e119792f5835ff30f501b8c80a898fd67ef9c4cf26dc753adb",
+      "browser_download_url": "https://github.com/CaiusCodes/MechAssault-Xbox-PC-Recomp/releases/download/v0.7.2/MechAssault-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5e5ef1edb0f4c46eb8a4d1c289ad5c6527a883948ac74d13236bdcab69a83bb9\"",
+    "fetched_at": "2026-12-11T07:26:24.293Z",
+    "description": "Native Windows PC recompilation of MechAssault (original Xbox, 2002) using XboxXBE-Recomp. Requires your own copy.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "battletech",
+      "game-preservation",
+      "mechassault",
+      "original-xbox",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-07T12:44:02.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "jaigner-hub/metroid-prime-4-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"53f16d6826b26ad5ffe569dd392325f7f70c4291ef28a9426fb57525a334b490\"",
+  "fetched_at": "2026-12-11T07:31:33.940Z",
   "tag_name": "v0.4.23",
-  "name": "v0.4.23",
+  "name": "Metroid Prime 4 Recomp 0.4.23",
   "published_at": "2026-11-16T02:09:59.000Z",
   "assets": [
     {
       "name": "MP4-Setup-0.4.23-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 130873039,
+      "digest": "sha256:439bceb651f047d977fac9007bf198523274f596393352eeaec27732cda08a44",
       "browser_download_url": "https://github.com/jaigner-hub/metroid-prime-4-recomp/releases/download/v0.4.23/MP4-Setup-0.4.23-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ba63b0d5945fc08f26e583e7bce51a252fed751c6e519508c58b4ed13f6b12f6\"",
+    "fetched_at": "2026-12-11T07:31:33.940Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T02:09:59.000Z",
+    "archived": false
+  }
 }

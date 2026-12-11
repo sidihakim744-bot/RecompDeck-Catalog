@@ -1,18 +1,28 @@
 {
   "repository": "neuviemeporte/f15se2-re",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1f1d9244dd820e71317a477a4ae753ac1017f48430008fc5b76ba2695f82f862\"",
+  "fetched_at": "2026-12-11T07:35:56.301Z",
   "tag_name": "v0.9.3",
-  "name": "v0.9.3",
+  "name": "F-15 SE2 16bit DOS binaries v0.9.3",
   "published_at": "2026-06-22T23:31:34.000Z",
   "assets": [
     {
       "name": "f15_se2-v0.9.3_noasm.zip",
-      "size": null,
-      "digest": null,
+      "size": 108419,
+      "digest": "sha256:1075a9b6438a9e97edba6f1e7a2d515632430a2d743fa8a5d02464f0ca042700",
       "browser_download_url": "https://github.com/neuviemeporte/f15se2-re/releases/download/v0.9.3/f15_se2-v0.9.3_noasm.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1a64fe129da7e5070558f7e215681b7f8ef22d6a7326429a650c36b360e1fa3c\"",
+    "fetched_at": "2026-12-11T07:35:56.301Z",
+    "description": "Reconstructed source code for the Microprose game F-15 Strike Eagle 2 for MS-DOS",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-09-06T15:33:19.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,41 @@
 {
   "repository": "ObeseCatLord/Galaxy-Angel-II-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2ea86b8d0568493ebe8c2c154132ef71abf80d8c608be955d58410c8af6cf841\"",
+  "fetched_at": "2026-12-11T07:36:27.543Z",
   "tag_name": "v0.14.0",
-  "name": "v0.14.0",
+  "name": "Galaxy Angel II PC v0.14.0",
   "published_at": "2026-12-08T05:47:17.000Z",
   "assets": [
     {
       "name": "galaxy-angel-2-pc-v0.14.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 249766394,
+      "digest": "sha256:0eb40edf0dd736e8729c855262e2d8c4a616c5d65a67be98b0a995f9ccb9df73",
       "browser_download_url": "https://github.com/ObeseCatLord/Galaxy-Angel-II-PC/releases/download/v0.14.0/galaxy-angel-2-pc-v0.14.0-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "galaxy-angel-2-pc-v0.14.0-linux-x86_64.tar.xz",
+      "size": 140384824,
+      "digest": "sha256:d11569ef01b7448586eb1140750c17770c62f45c1aa09a133524f8cc3db33616",
+      "browser_download_url": "https://github.com/ObeseCatLord/Galaxy-Angel-II-PC/releases/download/v0.14.0/galaxy-angel-2-pc-v0.14.0-linux-x86_64.tar.xz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5ac6bddc902acc0e1ee9668e29fcab3b66901e57de50f86825c5c55a5bfcda9f\"",
+    "fetched_at": "2026-12-11T07:36:27.543Z",
+    "description": "Galaxy Angel 2 PC: a native PC port of the Galaxy Angel II PS2 trilogy, built with PS2Recomp static recompilation",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "galaxy-angel",
+      "pc-port",
+      "ps2",
+      "recompilation",
+      "vr"
+    ],
+    "pushed_at": "2026-12-08T06:08:06.000Z",
+    "archived": false
+  }
 }

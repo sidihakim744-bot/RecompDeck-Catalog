@@ -1,25 +1,35 @@
 {
   "repository": "djanice1980/VF4-Final-Tuned-Rev-B-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.5.42",
-  "name": "v0.5.42",
-  "published_at": "2026-12-10T05:00:50.000Z",
+  "etag": "W/\"98fc8104ced2353bf339ef3654534a0fbb10ee299233b137ff64a8ec734ff01c\"",
+  "fetched_at": "2026-12-11T07:28:01.315Z",
+  "tag_name": "v0.5.46",
+  "name": "VF4 Final Tuned recomp 0.5.46",
+  "published_at": "2026-12-11T06:54:58.000Z",
   "assets": [
     {
-      "name": "vf4ft-0.5.42-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp/releases/download/v0.5.42/vf4ft-0.5.42-windows.zip",
+      "name": "vf4ft-0.5.46-windows.zip",
+      "size": 18714372,
+      "digest": "sha256:9e89f69c2adc25dd6ad0e5b869d3f2402cd9c7e2d255fb062ee97e92cd765994",
+      "browser_download_url": "https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp/releases/download/v0.5.46/vf4ft-0.5.46-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "vf4ft-0.5.42-linux.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp/releases/download/v0.5.42/vf4ft-0.5.42-linux.zip",
+      "name": "vf4ft-0.5.46-linux.zip",
+      "size": 6279121,
+      "digest": "sha256:293cae8c2ff0c80bdf33c0df690c7b931e9e14fc4ec9525d344b661e5b91af52",
+      "browser_download_url": "https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp/releases/download/v0.5.46/vf4ft-0.5.46-linux.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e76306d3a72f51cf457539765cf15c87f3f5b3095bc60ed7b1b22dc98463addb\"",
+    "fetched_at": "2026-12-11T07:28:01.315Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T06:55:12.000Z",
+    "archived": false
+  }
 }

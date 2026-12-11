@@ -1,18 +1,48 @@
 {
   "repository": "HayatoG/iss_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3e1ba5ecaefa4c9cd7af28ed0acabb092c687b0e2b165c32db6ee5bbb913ac83\"",
+  "fetched_at": "2026-12-11T07:30:35.672Z",
   "tag_name": "v2026.12.05-6eeab66",
-  "name": "v2026.12.05-6eeab66",
+  "name": "1.5 - SunnyD and Hayato's Returns",
   "published_at": "2026-12-05T07:48:23.000Z",
   "assets": [
     {
       "name": "infamous-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 161840530,
+      "digest": "sha256:804ba7f5d85e543d9cb357d55abb5414b73a73c8f71c28e25464bb22d63369ac",
       "browser_download_url": "https://github.com/HayatoG/iss_pc/releases/download/v2026.12.05-6eeab66/infamous-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "infamous-linux-x86_64.tar.gz",
+      "size": 168781910,
+      "digest": "sha256:0ead4de1396d301e1b3fb38b841b60467ad0996c9649756140bc02e12abeff12",
+      "browser_download_url": "https://github.com/HayatoG/iss_pc/releases/download/v2026.12.05-6eeab66/infamous-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"50aa0a399326efd59436a30e55e9c50ecb1052dd5b82dd24a36da6bfe7decf47\"",
+    "fetched_at": "2026-12-11T07:30:35.672Z",
+    "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump.",
+    "homepage": "https://www.youtube.com/@hayatog-dev",
+    "license": null,
+    "topics": [
+      "game-preservation",
+      "homebrew",
+      "infamous-second-son",
+      "linux",
+      "native-port",
+      "pc-port",
+      "playstation-4",
+      "ps4",
+      "shadps4",
+      "sucker-punch-productions",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T03:42:38.000Z",
+    "archived": false
+  }
 }

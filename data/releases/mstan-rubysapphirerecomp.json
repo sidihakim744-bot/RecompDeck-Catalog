@@ -1,18 +1,28 @@
 {
   "repository": "mstan/RubySapphireRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"375760228952480cd50ced08c1f73d66cd705892a4752cd57c3a95144d5e2213\"",
+  "fetched_at": "2026-12-11T07:35:20.088Z",
   "tag_name": "v0.0.12",
-  "name": "v0.0.12",
+  "name": "Pokémon Ruby and Sapphire v0.0.12 - Windows x64",
   "published_at": "2026-12-05T18:39:43.000Z",
   "assets": [
     {
       "name": "RubyRecomp-ruby-windows-x64-v0.0.12.zip",
-      "size": null,
-      "digest": null,
+      "size": 77779072,
+      "digest": "sha256:5b753a34243b7c8a1b14ebb9220e7b9f9f4d3cd4a72fec30143a6f51c6f9fcd7",
       "browser_download_url": "https://github.com/mstan/RubySapphireRecomp/releases/download/v0.0.12/RubyRecomp-ruby-windows-x64-v0.0.12.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"deb92ffa814087a09575cc7e05ccef18c3da846a5e85467c878808df5ee377f9\"",
+    "fetched_at": "2026-12-11T07:35:20.088Z",
+    "description": "Pokémon Ruby & Sapphire recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T07:11:43.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,57 @@
 {
   "repository": "wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a95d5affe021290c8b7a508ec0797f2077a9c370ca2c2f93933107405a538a44\"",
+  "fetched_at": "2026-12-11T07:43:38.533Z",
   "tag_name": "v1.1.3",
   "name": "v1.1.3",
   "published_at": "2026-10-14T05:12:20.000Z",
   "assets": [
     {
       "name": "CaseZeroRecomp-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 24956419,
+      "digest": "sha256:f821dd717c08baa83b06ae11ece1963835bbe07816b43a52792f3040cfd99a28",
       "browser_download_url": "https://github.com/wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp/releases/download/v1.1.3/CaseZeroRecomp-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CaseZeroRecomp-linux-x86_64.AppImage",
+      "size": 30480888,
+      "digest": "sha256:6ec1d521258201b22ff373b384caec35bb85d100540e7150cb3f11c73230aacf",
+      "browser_download_url": "https://github.com/wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp/releases/download/v1.1.3/CaseZeroRecomp-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "CaseZeroRecomp-macos-arm64.zip",
+      "size": 28194151,
+      "digest": "sha256:79cf10630afca24d5443cb91adcc9aad793fde8986a7e3baa4c630b9e86f62db",
+      "browser_download_url": "https://github.com/wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp/releases/download/v1.1.3/CaseZeroRecomp-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"353da03df51b448e0071a18317d03d62ec909b61ad4a5cf217c0d3863a6aabab\"",
+    "fetched_at": "2026-12-11T07:43:38.533Z",
+    "description": "Native PC port of the Xbox 360 XBLA game Dead Rising 2: Case Zero, by static recompilation. Windows and Linux, Vulkan, keyboard/mouse and controller. You supply your own copy of the game.",
+    "homepage": "https://github.com/wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp/releases/latest",
+    "license": null,
+    "topics": [
+      "case-zero",
+      "dead-rising",
+      "dead-rising-2",
+      "dead-rising-2-dlc",
+      "game-preservation",
+      "pc-port",
+      "powerpc",
+      "reverse-engineering",
+      "sdl2",
+      "static-recompilation",
+      "vulkan",
+      "xbla",
+      "xbox-360",
+      "xenonrecomp"
+    ],
+    "pushed_at": "2026-10-20T04:48:12.000Z",
+    "archived": false
+  }
 }

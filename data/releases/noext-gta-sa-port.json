@@ -1,10 +1,32 @@
 {
   "repository": "Noext/gta-sa-port",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:36:09.128Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6ada2d7fc76fd9c021ae9a28159222788e8d2d970b0ee21ae17f2ad2245ac5ad\"",
+    "fetched_at": "2026-12-11T07:36:09.128Z",
+    "description": "Grand Theft Auto: San Andreas (PS3, BLES02219): unofficial PC port by static recompilation. Bring your own disc.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "gta-san-andreas",
+      "linux",
+      "ps3",
+      "recomp",
+      "static-recompilation",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-01T07:05:30.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:36:09.128Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

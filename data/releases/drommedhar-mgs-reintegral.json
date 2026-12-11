@@ -1,18 +1,35 @@
 {
   "repository": "Drommedhar/mgs-reintegral",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e725b0abb846039f1cad8966f5df76c3866807165fd05a76db18be249e3978f3\"",
+  "fetched_at": "2026-12-11T07:28:21.639Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "RE:INTEGRAL 0.3.1",
   "published_at": "2026-11-07T09:40:18.000Z",
   "assets": [
     {
+      "name": "reintegral-0.3.1-windows-x86.zip",
+      "size": 16239697,
+      "digest": "sha256:153fab6595255b94bd32858cee9a957cd78eca37f1e007346e4c6447fa2887dd",
+      "browser_download_url": "https://github.com/Drommedhar/mgs-reintegral/releases/download/v0.3.1/reintegral-0.3.1-windows-x86.zip",
+      "platform": "windows"
+    },
+    {
       "name": "reintegral-sdk-0.3.1-windows-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 16362683,
+      "digest": "sha256:bb888c7b842c356c1b3ca75f39cf2622bfa804f42c5a97edaca2d46b4e7e839f",
       "browser_download_url": "https://github.com/Drommedhar/mgs-reintegral/releases/download/v0.3.1/reintegral-sdk-0.3.1-windows-x86.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7ce679c4073f62277d58390d6e433d5715046d23de5006baca067eb59adfb4cc\"",
+    "fetched_at": "2026-12-11T07:28:21.639Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-07T09:44:13.000Z",
+    "archived": true
+  }
 }

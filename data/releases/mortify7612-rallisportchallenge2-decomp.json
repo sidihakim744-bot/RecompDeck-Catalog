@@ -1,18 +1,28 @@
 {
   "repository": "Mortify7612/RallisportChallenge2-decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2bf19d525966a429375b9108ae9c9601ea2e3563fba307e796c3b92f0d5b2b90\"",
+  "fetched_at": "2026-12-11T07:34:54.478Z",
   "tag_name": "v0.7.0",
-  "name": "v0.7.0",
+  "name": "v0.7.0 — Linux",
   "published_at": "2026-10-22T18:25:54.000Z",
   "assets": [
     {
       "name": "rsc2-v0.7.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 48124965,
+      "digest": "sha256:a702c096c2fd73000e00c688270e0c13ec3e83f67d3ef0761f16d7f4d254980d",
       "browser_download_url": "https://github.com/Mortify7612/RallisportChallenge2-decomp/releases/download/v0.7.0/rsc2-v0.7.0-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6941c0d3b5ebf38b0361c8b79abaaf65d96bb7fb406df840182ee228c55f3a0d\"",
+    "fetched_at": "2026-12-11T07:34:54.478Z",
+    "description": "Recompilation of DICE's 2004 Rallisport Challenge 2 for Linux and Windows.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-28T08:38:40.000Z",
+    "archived": false
+  }
 }

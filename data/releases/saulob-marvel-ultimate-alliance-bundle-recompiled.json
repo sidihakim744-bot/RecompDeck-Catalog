@@ -1,18 +1,44 @@
 {
   "repository": "saulob/marvel-ultimate-alliance-bundle-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"89c556409435d505fc87263a311a2141837a65f7f21525617f4fbbc4262e85cf\"",
+  "fetched_at": "2026-12-11T07:39:32.710Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "Marvel Ultimate Alliance PC Port v0.2.0",
   "published_at": "2026-10-29T03:38:46.000Z",
   "assets": [
     {
       "name": "MarvelUltimateAlliance-v0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 88102875,
+      "digest": "sha256:2bcab1cee6afedcfd5ebaf366a81a798c454792742d9fae9f0c2fa4065adb8a6",
       "browser_download_url": "https://github.com/saulob/marvel-ultimate-alliance-bundle-recompiled/releases/download/v0.2.0/MarvelUltimateAlliance-v0.2.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MarvelUltimateAlliance-v0.2.0-x86_64.AppImage",
+      "size": 54675776,
+      "digest": "sha256:d3aa486c227aafa6067b9b9c2137bcbac760225bcbfaf77f1e8edc4b01ee2256",
+      "browser_download_url": "https://github.com/saulob/marvel-ultimate-alliance-bundle-recompiled/releases/download/v0.2.0/MarvelUltimateAlliance-v0.2.0-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"178d6db184c908be179e2432735b834f95168326d0bbb8f3131fe38436a4143d\"",
+    "fetched_at": "2026-12-11T07:39:32.710Z",
+    "description": "Marvel Ultimate Alliance 1, Gold Edition and 2 native PC ports via static recompilation, in one bundle with high frame rates, 4K rendering, ultrawide, HD Text, TRG launcher, and experimental Linux/Steam Deck support",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "marvel",
+      "marvel-ultimate-alliance",
+      "marvel-ultimate-alliance2",
+      "recompilation",
+      "rexglue-recomp",
+      "xbox",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-10-29T03:45:19.000Z",
+    "archived": false
+  }
 }

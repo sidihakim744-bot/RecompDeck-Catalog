@@ -1,18 +1,28 @@
 {
   "repository": "uzir1127/AC-Xi-Windows-Native-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9c3af275bde29e8b3ff15082f552e3c1624676c720065a15cd71dc890d66424c\"",
+  "fetched_at": "2026-12-11T07:42:55.274Z",
   "tag_name": "v0.1.0-preview",
-  "name": "v0.1.0-preview",
+  "name": "ACXi Windows Release",
   "published_at": "2026-10-29T16:40:13.000Z",
   "assets": [
     {
       "name": "ACXi-Windows-Setup.zip",
-      "size": null,
-      "digest": null,
+      "size": 683100987,
+      "digest": "sha256:c0fbad13dae5f298692c4e1118ee4407776e58eed1920b2b557384b6cb65a71e",
       "browser_download_url": "https://github.com/uzir1127/AC-Xi-Windows-Native-Recompilation/releases/download/v0.1.0-preview/ACXi-Windows-Setup.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d062a757bffefb31ce93df3d8ca43f37e87efab7d0a1e947aa06a9aaa95c38de\"",
+    "fetched_at": "2026-12-11T07:42:55.274Z",
+    "description": "Windows x64 native recompilation project for Ace Combat Xi: Skies of Incursion 1.1.3, using adapted touchHLE services and ANGLE/Vulkan. Build from your own matching IPA; no game files included.",
+    "homepage": null,
+    "license": "MPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-29T16:40:45.000Z",
+    "archived": false
+  }
 }

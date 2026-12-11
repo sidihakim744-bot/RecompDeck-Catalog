@@ -1,18 +1,28 @@
 {
   "repository": "josiahg2502-glitch/Kirby-Redream",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"30b98a9d6c769becafa3cad4a129167618daeb0a5c8df5d168bf395447944e0e\"",
+  "fetched_at": "2026-12-11T07:32:15.837Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Kirby: Redream 1.0.0",
   "published_at": "2026-11-07T04:00:52.000Z",
   "assets": [
     {
       "name": "Kirby-Redream-PC-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 5032448,
+      "digest": "sha256:2aeceacacc7b4a6429c21bd76fce731a86e1d313f7fddd5452f380599019d0ee",
       "browser_download_url": "https://github.com/josiahg2502-glitch/Kirby-Redream/releases/download/v1.0.0/Kirby-Redream-PC-Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e6b95a4e06559c6e9677e187931a7bb3c49614408ad5b55a3abae54ba939d966\"",
+    "fetched_at": "2026-12-11T07:32:15.837Z",
+    "description": "Unofficial native PC port of Kirby's Return to Dream Land Deluxe, built on your PC from your own copy of the game",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-07T04:00:44.000Z",
+    "archived": false
+  }
 }

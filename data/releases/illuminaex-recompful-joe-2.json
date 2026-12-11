@@ -1,18 +1,28 @@
 {
   "repository": "IlluminaeX/Recompful-Joe-2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"efba623481cdb266d2a05962091d46905973e9bde1ce7e3d43f16c6808d2a0d0\"",
+  "fetched_at": "2026-12-11T07:31:07.321Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "Recompful Joe 2 1.0",
   "published_at": "2026-12-07T08:33:39.000Z",
   "assets": [
     {
       "name": "RecompfulJoe2-1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 101151547,
+      "digest": "sha256:686249839c948572b170d9722130cfa122b796edd9269b71e6f8c400fc305334",
       "browser_download_url": "https://github.com/IlluminaeX/Recompful-Joe-2/releases/download/v1.0/RecompfulJoe2-1.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"85fec339d0cac450ff056aeed92e0e5aaab8189e7e0ea29e8104f065395ba48a\"",
+    "fetched_at": "2026-12-11T07:31:07.321Z",
+    "description": "Recompful Joe 2: Viewtiful Joe 2 (GameCube) PC port by static recompilation. Bring your own disc.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-07T08:33:39.000Z",
+    "archived": false
+  }
 }

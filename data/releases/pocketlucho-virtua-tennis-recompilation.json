@@ -1,18 +1,35 @@
 {
   "repository": "PocketLucho/Virtua-Tennis---Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1df7ba5d78bc88787eaeb67cec14a0ad3f2a8703716bebafbc7883c79c05e109\"",
+  "fetched_at": "2026-12-11T07:37:51.998Z",
   "tag_name": "2026.11.23",
-  "name": "2026.11.23",
+  "name": "VIRTUA TENNIS - RECOMP 2026.11.23",
   "published_at": "2026-11-23T09:56:00.000Z",
   "assets": [
     {
       "name": "VirtuaTennis-Recomp-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8236728,
+      "digest": "sha256:88a26d194b3bca2d57e966934bc26cd5beb279ab96e3cadac1a2cb94b502d8a4",
       "browser_download_url": "https://github.com/PocketLucho/Virtua-Tennis---Recompilation/releases/download/2026.11.23/VirtuaTennis-Recomp-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "VirtuaTennis-Recomp-linux-x64.tar.gz",
+      "size": 9356122,
+      "digest": "sha256:27f293cb3b70a8e9a02b270eb263504ac69b6dbf4b047264b279ec7e6759f305",
+      "browser_download_url": "https://github.com/PocketLucho/Virtua-Tennis---Recompilation/releases/download/2026.11.23/VirtuaTennis-Recomp-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"61eb834d3bdd3e82bc7798431dd96f1034761ba39f8b80daefa8dbc69c64e2a9\"",
+    "fetched_at": "2026-12-11T07:37:51.998Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-23T09:55:59.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,25 @@
 {
   "repository": "SirSymo/SM2-Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:40:06.847Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"881f21503567e938b29ea9aa3f2bad6d73bdcd22b2dd8a57195386b14dfd4373\"",
+    "fetched_at": "2026-12-11T07:40:06.847Z",
+    "description": "An experimental native recompilation of Spider-Man 2 for the original Xbox, bringing the classic open-world adventure to modern Windows through an evolving native implementation.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T10:52:13.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:40:06.847Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

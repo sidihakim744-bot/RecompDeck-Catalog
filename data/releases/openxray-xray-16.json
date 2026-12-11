@@ -1,18 +1,49 @@
 {
   "repository": "OpenXRay/xray-16",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8b6f590b02fd7a0a7b03b8fe13bbebf7b70caf2cb59bbefd3b2d462bbd6ec37c\"",
+  "fetched_at": "2026-12-11T07:37:07.994Z",
   "tag_name": "822-december-preview",
-  "name": "822-december-preview",
+  "name": "December 2020 Preview",
   "published_at": "2020-12-21T17:20:12.000Z",
   "assets": [
     {
       "name": "OpenXRay.Rx64.7z",
-      "size": null,
+      "size": 12421217,
       "digest": null,
       "browser_download_url": "https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4250e1457bd0535ee555f9ee4e3f1d85107417819baba42e7fd0485e7c73de74\"",
+    "fetched_at": "2026-12-11T07:37:07.994Z",
+    "description": "Improved version of the X-Ray Engine, the game engine used in the world-famous S.T.A.L.K.E.R. game series by GSC Game World. Join OpenXRay! ;)",
+    "homepage": "https://discord.gg/sjRMQwv",
+    "license": null,
+    "topics": [
+      "3d-engine",
+      "arm64",
+      "cmake",
+      "cplusplus",
+      "cpp17",
+      "d3d11",
+      "directx",
+      "directx11",
+      "engine",
+      "game",
+      "game-engine",
+      "gamedev",
+      "mod",
+      "opengl",
+      "opensource",
+      "sdl",
+      "sdl2",
+      "stalker",
+      "x64",
+      "xray-engine"
+    ],
+    "pushed_at": "2026-12-11T06:18:58.000Z",
+    "archived": false
+  }
 }

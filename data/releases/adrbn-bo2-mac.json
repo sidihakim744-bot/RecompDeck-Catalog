@@ -1,18 +1,37 @@
 {
   "repository": "adrbn/bo2-mac",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2d2d6a3b179fd6a61618869af0bd62367d909032c4347df4d8be471524c0ffb7\"",
+  "fetched_at": "2026-12-11T07:24:03.215Z",
   "tag_name": "v0.3.2",
-  "name": "v0.3.2",
+  "name": "0.3.2",
   "published_at": "2026-12-10T09:37:49.000Z",
   "assets": [
     {
       "name": "bo2-mac.zip",
-      "size": null,
-      "digest": null,
+      "size": 111390275,
+      "digest": "sha256:d3c3b47011079888b6a62e5cd3e7baff06eca1045725959c6a58c82ff622d488",
       "browser_download_url": "https://github.com/adrbn/bo2-mac/releases/download/v0.3.2/bo2-mac.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"61940ec7d13d70cbcd4eca79c42edaa8cdc1bfd25f854a2823d2e229e7847030\"",
+    "fetched_at": "2026-12-11T07:24:03.215Z",
+    "description": "Call of Duty: Black Ops II statically recompiled from 32-bit x86 Windows to native ARM64 macOS: Remill → LLVM IR, a hand-written Win32 runtime, Direct3D 11 drawn by Metal. No Wine, no game files.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "apple-silicon",
+      "black-ops-2",
+      "call-of-duty",
+      "llvm",
+      "macos",
+      "metal",
+      "remill",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-10T11:32:43.000Z",
+    "archived": false
+  }
 }

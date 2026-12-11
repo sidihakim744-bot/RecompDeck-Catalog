@@ -1,18 +1,28 @@
 {
   "repository": "puckhead73/nhl-legacy-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e2d09b9c841a5bac6af8f57332a5b58ed5a3c994c9edae0bc4127fca09989fe6\"",
+  "fetched_at": "2026-12-11T07:38:08.475Z",
   "tag_name": "v0.6.0",
-  "name": "v0.6.0",
+  "name": "v0.6.0 — VP6 movie fix + supersampling audio & equipment fixes",
   "published_at": "2026-07-22T05:30:53.000Z",
   "assets": [
     {
       "name": "nhl-legacy-recomp-0.6.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 105586398,
+      "digest": "sha256:ac41a4e27cbd7fc167340f291869e8d347839d0c91d5653090debd9b65682d28",
       "browser_download_url": "https://github.com/puckhead73/nhl-legacy-recomp/releases/download/v0.6.0/nhl-legacy-recomp-0.6.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ec7f3849dc4ee2f122050b9ecefc530f296a08a769f62231178b179c7fe13fb2\"",
+    "fetched_at": "2026-12-11T07:38:08.475Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-07-22T05:30:53.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,42 @@
 {
   "repository": "PeriBluGaming/SledStormPSXRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"be51c3bea26f299166cbd7c2e0238a525a604166809e07291cd239420fe07cde\"",
+  "fetched_at": "2026-12-11T07:37:36.448Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "SledStorm Recompiled v0.2.0 – Native Widescreen Update",
   "published_at": "2026-11-05T17:52:23.000Z",
   "assets": [
     {
       "name": "sledstorm-0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30119242,
+      "digest": "sha256:f1359a4fcdd883885adfb272bd12cfb3b601a27e92ec6b0fc7921aea443dc3f9",
       "browser_download_url": "https://github.com/PeriBluGaming/SledStormPSXRecomp/releases/download/v0.2.0/sledstorm-0.2.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "sledstorm-0.2.0-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 52439784,
+      "digest": "sha256:3021bea2f676f0ae12b9f31494656954f55bd51789d51425be38ae13985ce99a",
       "browser_download_url": "https://github.com/PeriBluGaming/SledStormPSXRecomp/releases/download/v0.2.0/sledstorm-0.2.0-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "sledstorm-0.2.0-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28162811,
+      "digest": "sha256:b124f7edfd71d7152afe8bf0e3014e1d443cee64678a1280af62da7bf0ba7ca8",
       "browser_download_url": "https://github.com/PeriBluGaming/SledStormPSXRecomp/releases/download/v0.2.0/sledstorm-0.2.0-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9a820c81450124b3a76e7c958b1ce3448e6c8829bba6f8b2bd86cedfa42f6c91\"",
+    "fetched_at": "2026-12-11T07:37:36.448Z",
+    "description": "SledStormPSXRecomp is an unofficial, noncommercial static recompilation of the PlayStation game Sled Storm, built on psxrecomp and recomp-ui. It runs the game as a native executable. You need your own legally obtained copy of the game to play.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-05T17:52:17.000Z",
+    "archived": false
+  }
 }

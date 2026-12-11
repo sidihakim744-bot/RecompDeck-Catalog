@@ -1,18 +1,43 @@
 {
   "repository": "G30vamv/MH3U-NativePC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"691ff6e4bf4f626166c3f3b7fe09583b529199d0c44bb603e9f536cb1b1cfa01\"",
+  "fetched_at": "2026-12-11T07:29:37.033Z",
   "tag_name": "v0.9.20",
-  "name": "v0.9.20",
+  "name": "v0.9.20 - A damage meter that shows the real damage",
   "published_at": "2026-11-16T04:08:05.000Z",
   "assets": [
     {
       "name": "MH3U_Port_Launcher_v0.9.20.zip",
-      "size": null,
-      "digest": null,
+      "size": 63249028,
+      "digest": "sha256:537e4308c89a48bad49fded0b766be96020f2e7ac7e9d042ba0e9b3c365b1f99",
       "browser_download_url": "https://github.com/G30vamv/MH3U-NativePC/releases/download/v0.9.20/MH3U_Port_Launcher_v0.9.20.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0ad7d6de7d0d33906862bd7ecfc1eb498124fc2925f0519cb8e703d917bd0aa4\"",
+    "fetched_at": "2026-12-11T07:29:37.033Z",
+    "description": "MH3U NativePC: Monster Hunter 3 Ultimate native PC port with online multiplayer, controller support and better performance. Unofficial, built on glinesbdev/mh3u-port.",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [
+      "controller-support",
+      "fan-project",
+      "fsr",
+      "game-launcher",
+      "mh3u",
+      "monster-hunter",
+      "monster-hunter-3-ultimate",
+      "online-multiplayer",
+      "pc-port",
+      "performance",
+      "pyside6",
+      "static-recompilation",
+      "vulkan",
+      "wii-u"
+    ],
+    "pushed_at": "2026-11-16T04:08:05.000Z",
+    "archived": false
+  }
 }

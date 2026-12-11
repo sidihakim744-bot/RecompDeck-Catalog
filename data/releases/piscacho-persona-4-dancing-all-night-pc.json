@@ -1,18 +1,35 @@
 {
   "repository": "Piscacho/Persona-4-Dancing-All-Night-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"46cdc1a55ddde6a79f3857bbfa8542cec63ba58dc33a4d9fda986f0fe778a0f6\"",
+  "fetched_at": "2026-12-11T07:37:46.846Z",
   "tag_name": "windows-v1.1.3",
-  "name": "windows-v1.1.3",
+  "name": "v1.1.3 — Muchos DLC",
   "published_at": "2026-11-07T21:45:23.000Z",
   "assets": [
     {
       "name": "Persona-4-Dancing-All-Night-PC-v1.1.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 70670989,
+      "digest": "sha256:93fcba3e19ac985f0b1361c13d9bb7c4f069f5bc099c229a2ada3cfae33c4a8b",
       "browser_download_url": "https://github.com/Piscacho/Persona-4-Dancing-All-Night-PC/releases/download/windows-v1.1.3/Persona-4-Dancing-All-Night-PC-v1.1.3.zip",
       "platform": "windows"
+    },
+    {
+      "name": "p4d-x86_64.AppImage",
+      "size": 136141304,
+      "digest": "sha256:70e498811c1bbe60f65aae90bb5bbdf8106c8324e12502871dfe0e5bbb7ff609",
+      "browser_download_url": "https://github.com/Piscacho/Persona-4-Dancing-All-Night-PC/releases/download/windows-v1.1.3/p4d-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7b08f1e9171a8689ee651b0b32abda1e143d3a1d10451d037d8dd294d8649001\"",
+    "fetched_at": "2026-12-11T07:37:46.846Z",
+    "description": "Persona 4 Dancing All Night (PS4) for Windows (experimental AppImage). No game files included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-09T02:08:07.000Z",
+    "archived": false
+  }
 }

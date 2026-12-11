@@ -1,18 +1,48 @@
 {
   "repository": "saulob/hard-corps-uprising-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"563c1ce1f9b10a8afe19f86cd55b33059f017e9cecc1aecd87f8975f12a7f4d7\"",
+  "fetched_at": "2026-12-11T07:39:31.764Z",
   "tag_name": "v0.7.1",
-  "name": "v0.7.1",
+  "name": "Hard Corps: Uprising v0.7.1",
   "published_at": "2026-10-25T22:17:04.000Z",
   "assets": [
     {
       "name": "HardCorpsUprising-v0.7.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 20592714,
+      "digest": "sha256:197e5e2b9f75525f39e5db32a6d6294097b7b280e65cea804e899462129c4710",
       "browser_download_url": "https://github.com/saulob/hard-corps-uprising-recompiled/releases/download/v0.7.1/HardCorpsUprising-v0.7.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "HardCorpsUprisingRecompiled-v0.7.1-x86_64.AppImage",
+      "size": 22063424,
+      "digest": "sha256:98842755d58e1e313fbc012b51dc8752fa9f45aac27ec13a2e39266f6e406112",
+      "browser_download_url": "https://github.com/saulob/hard-corps-uprising-recompiled/releases/download/v0.7.1/HardCorpsUprisingRecompiled-v0.7.1-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1f035e32d9123c8e7ebc4a89a8816f4942bf9b447337b1459182ec51023bd327\"",
+    "fetched_at": "2026-12-11T07:39:31.764Z",
+    "description": "Hard Corps: Uprising native PC port via static recompilation, the Xbox 360 XBLA Contra spin-off, with TRG launcher",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "game",
+      "konami",
+      "linux",
+      "linux-game",
+      "pc-port",
+      "recompilation",
+      "rexglue",
+      "rexglue-recomp",
+      "static-recompilation",
+      "windows",
+      "xbla",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-10-26T23:52:48.000Z",
+    "archived": false
+  }
 }

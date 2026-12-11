@@ -1,18 +1,39 @@
 {
   "repository": "MormonFTP-hub/gt5-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.1.218",
-  "name": "v0.1.218",
-  "published_at": "2026-12-09T23:03:25.000Z",
+  "etag": "W/\"09f1ed9e49f24225d1eea25a4e37b5dd981a7d8d60986fd26b474b63656c03f3\"",
+  "fetched_at": "2026-12-11T07:34:53.539Z",
+  "tag_name": "v0.1.222",
+  "name": "v0.1.222: The PC check catches processors that calculate wrongly; no false freeze report in a slow start; car shadows for the cars you see first; a benchmark line; smaller logs; the README split into pages",
+  "published_at": "2026-12-11T05:48:08.000Z",
   "assets": [
     {
-      "name": "GT5-Recomp-v0.1.218-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/download/v0.1.218/GT5-Recomp-v0.1.218-Windows-x64.zip",
+      "name": "GT5-Recomp-v0.1.222-Windows-x64.zip",
+      "size": 5827045,
+      "digest": "sha256:9922a50c99e61b6331cc48804186841e4f94495bbafcd7613207745f2849fa51",
+      "browser_download_url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/download/v0.1.222/GT5-Recomp-v0.1.222-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6debcb592aced2ff4961c26319c6f512716887ef1404c9eaadc61c193bc80656\"",
+    "fetched_at": "2026-12-11T07:34:53.539Z",
+    "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "directx12",
+      "gran-turismo",
+      "gran-turismo-5",
+      "modding",
+      "ps3",
+      "ps3recomp",
+      "racing-game",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-11T05:47:59.000Z",
+    "archived": false
+  }
 }

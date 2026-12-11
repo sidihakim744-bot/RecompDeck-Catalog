@@ -1,18 +1,28 @@
 {
   "repository": "lesca-191204/killzone-shadowfall-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a9619585cc13ccd508d08defc4b92d2c317447b6fd084aaa777174dbde21c842\"",
+  "fetched_at": "2026-12-11T07:33:25.115Z",
   "tag_name": "v0.8.1",
-  "name": "v0.8.1",
+  "name": "v0.8.1 — Smooth frame generation & fixes",
   "published_at": "2026-10-31T21:21:52.000Z",
   "assets": [
     {
       "name": "KillzoneShadowFall-v0.8.1-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 120431879,
+      "digest": "sha256:5aa6133e964cc2db133d24645d1291339753603bae8b18097aec08de0b00907b",
       "browser_download_url": "https://github.com/lesca-191204/killzone-shadowfall-pc/releases/download/v0.8.1/KillzoneShadowFall-v0.8.1-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"34dcc1b09e19188ff3abf008349726f7f856d603e8ab535157a0152fc58f5892\"",
+    "fetched_at": "2026-12-11T07:33:25.115Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-05T21:24:50.000Z",
+    "archived": false
+  }
 }

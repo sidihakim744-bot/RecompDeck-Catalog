@@ -1,32 +1,42 @@
 {
   "repository": "sergiou87/open-supaplex",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"03132313a86bb20c80d7bed222d38d9f70e057f264f1a0d628d734c99b1d1898\"",
+  "fetched_at": "2026-12-11T07:39:48.059Z",
   "tag_name": "v7.2.2",
-  "name": "v7.2.2",
+  "name": "OpenSupaplex v7.2.2",
   "published_at": "2026-03-30T23:08:13.000Z",
   "assets": [
     {
       "name": "OpenSupaplex-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6698270,
+      "digest": "sha256:101d05ecc902d63e693486b1e34a2922a2796be71dc2bd95da77c0047ed265d4",
       "browser_download_url": "https://github.com/sergiou87/open-supaplex/releases/download/v7.2.2/OpenSupaplex-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "OpenSupaplex-linux.zip",
-      "size": null,
-      "digest": null,
+      "size": 4025185,
+      "digest": "sha256:255b64c8aaf040615b649228394beb6b15ce83e3cfa8ab72b6475e9803b40ec1",
       "browser_download_url": "https://github.com/sergiou87/open-supaplex/releases/download/v7.2.2/OpenSupaplex-linux.zip",
       "platform": "linux"
     },
     {
       "name": "OpenSupaplex-macOS.zip",
-      "size": null,
-      "digest": null,
+      "size": 8974450,
+      "digest": "sha256:2b8bf3b647d56796e28b5a89c117c358cef714534b255566ebae5301f9eda026",
       "browser_download_url": "https://github.com/sergiou87/open-supaplex/releases/download/v7.2.2/OpenSupaplex-macOS.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e801193625a1aa81c5f9a25a776320ea51f4d1007e1445de77b12af7e8becb76\"",
+    "fetched_at": "2026-12-11T07:39:48.059Z",
+    "description": "Reverse engineering Supaplex",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-23T08:25:55.000Z",
+    "archived": false
+  }
 }

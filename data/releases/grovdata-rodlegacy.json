@@ -1,18 +1,42 @@
 {
   "repository": "grovdata/RodLegacy",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d38be59eafe77a87b92bc7144a7b1ba6c4b188e5e664a0e3ea4c7419306cfc5a\"",
+  "fetched_at": "2026-12-11T07:30:14.566Z",
   "tag_name": "v0.7.1",
   "name": "v0.7.1",
   "published_at": "2026-11-30T18:58:50.000Z",
   "assets": [
     {
       "name": "rodlegacy-0.7.1-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 2456653,
+      "digest": "sha256:f70041a86060d2f801fc9583fe8822247a3e28d39e6d8a9d5120e9073fa79150",
       "browser_download_url": "https://github.com/grovdata/RodLegacy/releases/download/v0.7.1/rodlegacy-0.7.1-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "rodlegacy-0.7.1.AppImage",
+      "size": 9898488,
+      "digest": "sha256:e11d1e743bca4cd9820d5c26f88bea1a869248d259a113d3a20b8897c0d141cf",
+      "browser_download_url": "https://github.com/grovdata/RodLegacy/releases/download/v0.7.1/rodlegacy-0.7.1.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "RodLegacy-0.7.1.dmg",
+      "size": 4509602,
+      "digest": "sha256:a3479cc87a8d2e084adccffa23ad7794e670d5f5f149c3a1aa37c8253351e56c",
+      "browser_download_url": "https://github.com/grovdata/RodLegacy/releases/download/v0.7.1/RodLegacy-0.7.1.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6c1ae60d4d9ba317cc4a4f3188856d46aa37d941967ea41b827bc275dbe313c6\"",
+    "fetched_at": "2026-12-11T07:30:14.566Z",
+    "description": "A modern reimplementation of Street Rod 1&2",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-30T18:56:50.000Z",
+    "archived": false
+  }
 }

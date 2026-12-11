@@ -1,18 +1,35 @@
 {
   "repository": "darkuni/cruisn-blast-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6a4c9a446a32ec911ae5debe7a38e44ad6a51e9c9eabd5bbca51757053f106ea\"",
+  "fetched_at": "2026-12-11T07:27:37.433Z",
   "tag_name": "v1.4",
-  "name": "v1.4",
+  "name": "Cruis'n Blast v1.4",
   "published_at": "2026-11-16T01:55:25.000Z",
   "assets": [
     {
       "name": "CruisnBlast-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 119309296,
+      "digest": "sha256:037b0adeb0dc4ecaaec62297220117e76326a41ed4363ad7b83474643b49be82",
       "browser_download_url": "https://github.com/darkuni/cruisn-blast-recomp/releases/download/v1.4/CruisnBlast-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CruisnBlast-linux.tar.xz",
+      "size": 72679716,
+      "digest": "sha256:22150eb27eef3e517f25bd049eec292ff5f5f499e7b643878e5765be49189d4a",
+      "browser_download_url": "https://github.com/darkuni/cruisn-blast-recomp/releases/download/v1.4/CruisnBlast-linux.tar.xz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3c74a86347241ffc7da91d1c9e93e379cf04c4418d7c779d977406f26f30cae9\"",
+    "fetched_at": "2026-12-11T07:27:37.433Z",
+    "description": "A Nintendo Switch recompile of a delisted game.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-16T01:55:25.000Z",
+    "archived": false
+  }
 }

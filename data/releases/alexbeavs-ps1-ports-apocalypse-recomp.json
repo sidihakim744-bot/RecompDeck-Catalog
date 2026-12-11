@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/apocalypse-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e4a915f72415cebabdbf3ffb5d13877a336a4cfaf6db0295c4bbf71e2b894324\"",
+  "fetched_at": "2026-12-11T07:24:25.362Z",
   "tag_name": "v0.1.4",
   "name": "v0.1.4",
   "published_at": "2026-11-15T16:43:28.000Z",
   "assets": [
     {
       "name": "apocalypse-0.1.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47852027,
+      "digest": "sha256:fa00a1bb734266c74b3826ff5ad8beac6b76e29902baceddf71d73fa7c01acca",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/apocalypse-recomp/releases/download/v0.1.4/apocalypse-0.1.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "apocalypse-0.1.4-linux-x64.zip",
+      "size": 45781687,
+      "digest": "sha256:89834dd587047f14929386b15f573849541f600ac5da4a9a8d0c209233c787ea",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/apocalypse-recomp/releases/download/v0.1.4/apocalypse-0.1.4-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "apocalypse-0.1.4-macos-arm64.zip",
+      "size": 44133284,
+      "digest": "sha256:127a28e70833f3ab3cafb79944cc35d1e59b25eeda09e102be8afb03c8ea32fe",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/apocalypse-recomp/releases/download/v0.1.4/apocalypse-0.1.4-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"13b2ee049e03d300b44b2f6d0946913b61f89918403e848d6d95a094e237e054\"",
+    "fetched_at": "2026-12-11T07:24:25.362Z",
+    "description": "apocalypse: source for the standalone setup release candidate",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:18:45.000Z",
+    "archived": false
+  }
 }

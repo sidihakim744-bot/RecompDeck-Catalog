@@ -1,18 +1,35 @@
 {
   "repository": "djultra64/Fight-Night-Round-3-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a29053180905c3a6a1ef5ee8bc46c4196dca3ea1d4dc22a49f099c3d5b9fde8b\"",
+  "fetched_at": "2026-12-11T07:28:03.023Z",
   "tag_name": "v1.0.5",
-  "name": "v1.0.5",
+  "name": "v1.0.5 — Dodge / Mickey Ward career crash fix",
   "published_at": "2026-11-02T04:00:52.000Z",
   "assets": [
     {
       "name": "fight-night-round-3-recomp-v1.0.5-win-amd64.zip",
-      "size": null,
-      "digest": null,
+      "size": 17637757,
+      "digest": "sha256:3912916e8640a8b75b314df9c58597eebe75b7e984a5a9cced470e3a8e6d5b95",
       "browser_download_url": "https://github.com/djultra64/Fight-Night-Round-3-Recomp/releases/download/v1.0.5/fight-night-round-3-recomp-v1.0.5-win-amd64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "fight-night-round-3-recomp-v1.0.5-linux-amd64.tar.gz",
+      "size": 30171203,
+      "digest": "sha256:3490a65ae1dde3d96501537e38b9bbfa0f625848bb0941c722c0bce6a27a26a1",
+      "browser_download_url": "https://github.com/djultra64/Fight-Night-Round-3-Recomp/releases/download/v1.0.5/fight-night-round-3-recomp-v1.0.5-linux-amd64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d18b804ed09a1925a63f56e07d99bea8a2121f8a3c8799421bd54847a9c55954\"",
+    "fetched_at": "2026-12-11T07:28:03.023Z",
+    "description": "Fight Night Round 3 Recomp by DJ Ultra 64. Linux beta with native graphics options and local ISO setup; Windows source support.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-02T03:57:07.000Z",
+    "archived": false
+  }
 }

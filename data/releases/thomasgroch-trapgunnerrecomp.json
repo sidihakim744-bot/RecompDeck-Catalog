@@ -1,25 +1,35 @@
 {
   "repository": "thomasgroch/TrapGunnerRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"306ea94f8498eed518927b958b5323437dbfd8d02c8755740f277909d30e8b46\"",
+  "fetched_at": "2026-12-11T07:42:13.159Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "Trap Gunner Recompiled v1.1.0",
   "published_at": "2026-11-29T02:58:39.000Z",
   "assets": [
     {
       "name": "TrapGunner_Recompiled-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1364834,
+      "digest": "sha256:f577670ff9e327c34676dfeb70913c9e36215c183b25189f445f3def56be211b",
       "browser_download_url": "https://github.com/thomasgroch/TrapGunnerRecomp/releases/download/v1.1.0/TrapGunner_Recompiled-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "TrapGunner_Recompiled-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1928633,
+      "digest": "sha256:7edf9a1ecb42297f3a12dd73e9fc881a4b244906c6fe59122f169d521e2be946",
       "browser_download_url": "https://github.com/thomasgroch/TrapGunnerRecomp/releases/download/v1.1.0/TrapGunner_Recompiled-linux-x64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3b1f0dbcace481c237c48b6bbdf9eb79c209ffec2447ea1eebab2e5d70831a00\"",
+    "fetched_at": "2026-12-11T07:42:13.159Z",
+    "description": "🔫 Static recompilation of Trap Gunner (PS1, SLUS-00679) to native, built on psxrecomp + Zig tooling",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-29T02:54:36.000Z",
+    "archived": false
+  }
 }

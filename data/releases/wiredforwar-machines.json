@@ -1,25 +1,35 @@
 {
   "repository": "WiredForWar/machines",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e0f6f2cf11992c24e13258de7699101df79c2148148ebcc849da46027a13a822\"",
+  "fetched_at": "2026-12-11T07:43:36.716Z",
   "tag_name": "v1.7.5",
   "name": "v1.7.5",
   "published_at": "2026-09-02T19:29:51.000Z",
   "assets": [
     {
       "name": "machines-win64-wfw-20260902.7z",
-      "size": null,
-      "digest": null,
+      "size": 10843317,
+      "digest": "sha256:1e034c0c36d75955a4686960bb685e774a6cf51d00a51fbc3eeda39173c2f0bc",
       "browser_download_url": "https://github.com/WiredForWar/machines/releases/download/v1.7.5/machines-win64-wfw-20260902.7z",
       "platform": "windows"
     },
     {
       "name": "machines-wfw-20260902.flatpak",
-      "size": null,
-      "digest": null,
+      "size": 8604208,
+      "digest": "sha256:5f90d9bc0408de647c011519d70ef4ab1d97196ba0da5fc456ed389215c17876",
       "browser_download_url": "https://github.com/WiredForWar/machines/releases/download/v1.7.5/machines-wfw-20260902.flatpak",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"90b428f29cdb732e5c867dcf6f2c146fde3fb34f6bc92beb9a45ae65852a9201\"",
+    "fetched_at": "2026-12-11T07:43:36.716Z",
+    "description": "Community fork of Machines: Wired for War",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T20:33:26.000Z",
+    "archived": false
+  }
 }

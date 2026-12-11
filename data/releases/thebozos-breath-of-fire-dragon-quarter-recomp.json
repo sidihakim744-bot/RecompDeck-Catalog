@@ -1,25 +1,55 @@
 {
   "repository": "TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.2.5",
-  "name": "v0.2.5",
-  "published_at": "2026-12-09T21:59:04.000Z",
+  "etag": "W/\"cead381666208d4c7f077d3bc23c39da6b4d506719f98e498cdbced9c2ad6104\"",
+  "fetched_at": "2026-12-11T07:41:44.335Z",
+  "tag_name": "v0.2.7",
+  "name": "Breath_Of_Fire_Dragon_Quarter_Recomp 0.2.7",
+  "published_at": "2026-12-10T23:29:41.000Z",
   "assets": [
     {
-      "name": "Breath_Of_Fire_Dragon_Quarter_Recomp-0.2.5-bozo.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/releases/download/v0.2.5/Breath_Of_Fire_Dragon_Quarter_Recomp-0.2.5-bozo.zip",
+      "name": "Breath_Of_Fire_Dragon_Quarter_Recomp-0.2.7-bozo.zip",
+      "size": 227799047,
+      "digest": "sha256:cb49da008f661afc861d6b886f178b5bdbc70ce2f4ba181b46af99e96fe952a8",
+      "browser_download_url": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/releases/download/v0.2.7/Breath_Of_Fire_Dragon_Quarter_Recomp-0.2.7-bozo.zip",
       "platform": "windows"
     },
     {
-      "name": "Breath_Of_Fire_Dragon_Quarter_Recomp-0.2.5-linux.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/releases/download/v0.2.5/Breath_Of_Fire_Dragon_Quarter_Recomp-0.2.5-linux.tar.gz",
+      "name": "Breath_Of_Fire_Dragon_Quarter_Recomp-0.2.7-linux.tar.gz",
+      "size": 114609439,
+      "digest": "sha256:1b2a7b5d8dd428b26a033c00f0536b8d9c4ca7a3904d6465190df71d6e8ed255",
+      "browser_download_url": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/releases/download/v0.2.7/Breath_Of_Fire_Dragon_Quarter_Recomp-0.2.7-linux.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3d62f8f615eecdf9b786a8741d76d158de16b9b2695f4f5b706b236b7b25a84e\"",
+    "fetched_at": "2026-12-11T07:41:44.335Z",
+    "description": "Native PC port of Breath of Fire: Dragon Quarter (PS2, SLUS-20499), statically recompiled on BozoEngine: no PS2 emulation, built from your own disc (no game data)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "bozoengine",
+      "breath-of-fire",
+      "breath-of-fire-dragon-quarter",
+      "capcom",
+      "cpp",
+      "game-preservation",
+      "mips",
+      "native-port",
+      "opengl",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "r5900",
+      "recompilation",
+      "reverse-engineering",
+      "sdl3",
+      "static-recompilation",
+      "the-bozos",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T23:17:35.000Z",
+    "archived": false
+  }
 }

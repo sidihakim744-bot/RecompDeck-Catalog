@@ -1,32 +1,42 @@
 {
   "repository": "LBALab/lba2-classic-community",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e29ec186a594c83cc37d8d345edf8df3ef1c4a203897a25c7ee26eb7374f29e0\"",
+  "fetched_at": "2026-12-11T07:33:18.450Z",
   "tag_name": "v0.13.2",
   "name": "v0.13.2",
   "published_at": "2026-10-22T12:41:34.000Z",
   "assets": [
     {
       "name": "lba2cc-0.13.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3808369,
+      "digest": "sha256:8887e00fee46a4c9c5b92b57e64ecbfed18c6499ccc71b41cca2dfed4d4e3157",
       "browser_download_url": "https://github.com/LBALab/lba2-classic-community/releases/download/v0.13.2/lba2cc-0.13.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "lba2cc-0.13.2-anylinux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 19312327,
+      "digest": "sha256:53b36f90c917d11bf77a96a5903f25c1b5ebe3314a69a51dcd876a6cab2b9e25",
       "browser_download_url": "https://github.com/LBALab/lba2-classic-community/releases/download/v0.13.2/lba2cc-0.13.2-anylinux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "lba2cc-0.13.2-android-arm64-v8a.apk",
-      "size": null,
-      "digest": null,
+      "size": 6595255,
+      "digest": "sha256:443c6d9eb49f1f61ab055f8ac3af2d7acd17792ee33571cac63991e3d4024077",
       "browser_download_url": "https://github.com/LBALab/lba2-classic-community/releases/download/v0.13.2/lba2cc-0.13.2-android-arm64-v8a.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"62ec18e2169032423d906743b55a6270f71b6c564d9caab8c42a630abd86762b\"",
+    "fetched_at": "2026-12-11T07:33:18.450Z",
+    "description": "Community-maintained source port of the original Little Big Adventure 2 (Twinsen’s Odyssey) engine.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T13:15:52.000Z",
+    "archived": false
+  }
 }

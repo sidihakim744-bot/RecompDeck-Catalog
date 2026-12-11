@@ -1,18 +1,53 @@
 {
   "repository": "sdlpal/sdlpal",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ea421bb962be81efedebe054c5503e73e2e4a0ad6ad0f6983de30a682550b00e\"",
+  "fetched_at": "2026-12-11T07:39:38.550Z",
   "tag_name": "v3.0.2025.0616",
   "name": "v3.0.2025.0616",
   "published_at": "2025-06-15T20:16:16.000Z",
   "assets": [
     {
       "name": "sdlpal-win32-mingw.zip",
-      "size": null,
-      "digest": null,
+      "size": 2683645,
+      "digest": "sha256:375f04ebe1f3c68080dc3827254b41bc85d9475b4f3b38c3e913fcfaddabed0d",
       "browser_download_url": "https://github.com/sdlpal/sdlpal/releases/download/v3.0.2025.0616/sdlpal-win32-mingw.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SDLPal-366bc36-x86_64.AppImage",
+      "size": 10900672,
+      "digest": "sha256:089796f9eddc032da280505fd2a2aca5f9f4d823a84499eb7693064d123dc5fe",
+      "browser_download_url": "https://github.com/sdlpal/sdlpal/releases/download/v3.0.2025.0616/SDLPal-366bc36-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "sdlpal-macos.dmg",
+      "size": 7842359,
+      "digest": "sha256:fcb74fb5290a52a6291b3fc855cd44ae147a54dd1d679a0db90c55faddeaa268",
+      "browser_download_url": "https://github.com/sdlpal/sdlpal/releases/download/v3.0.2025.0616/sdlpal-macos.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "sdlpal.apk",
+      "size": 10974245,
+      "digest": "sha256:e231033c3de51c07e33c98c4cd15825a912487879f9a414857651afc3f1ec8b4",
+      "browser_download_url": "https://github.com/sdlpal/sdlpal/releases/download/v3.0.2025.0616/sdlpal.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"421adfb74db09081049247097b1aba16dc8869f1cadc4fa71763842211e16370\"",
+    "fetched_at": "2026-12-11T07:39:38.550Z",
+    "description": "SDL-based reimplementation of the classic Chinese-language RPG known as PAL.",
+    "homepage": "https://sdlpal.github.io/sdlpal",
+    "license": "GPL-3.0",
+    "topics": [
+      "c",
+      "game",
+      "rpg"
+    ],
+    "pushed_at": "2026-12-10T11:06:23.000Z",
+    "archived": false
+  }
 }

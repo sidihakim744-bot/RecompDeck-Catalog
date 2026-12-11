@@ -1,18 +1,35 @@
 {
   "repository": "Bentley734/Blackthorne-SNES-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9dff6a4767db594308cc81b91fe4828dc2e7bfb15fa15676eaa24f02a9dc2cfc\"",
+  "fetched_at": "2026-12-11T07:25:42.079Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "Blackthorne Recomp v0.3.1",
   "published_at": "2026-11-12T02:57:46.000Z",
   "assets": [
     {
       "name": "BlackthorneRecomp-v0.3.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7314098,
+      "digest": "sha256:faf6b29d1f03f754eed06f486ac5a53c8eceaa378fa77d3d7b501bf61456070e",
       "browser_download_url": "https://github.com/Bentley734/Blackthorne-SNES-Recomp/releases/download/v0.3.1/BlackthorneRecomp-v0.3.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BlackthorneRecomp-v0.3.1-macOS-arm64.zip",
+      "size": 4142430,
+      "digest": "sha256:c3aa6967d643a2a2c426f160c368aee0533767b1885df7542e21b4b675b37ffb",
+      "browser_download_url": "https://github.com/Bentley734/Blackthorne-SNES-Recomp/releases/download/v0.3.1/BlackthorneRecomp-v0.3.1-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2a8268cd5f56488cce1b831297ddb580e993d76b7978914266ded2afecb8d761\"",
+    "fetched_at": "2026-12-11T07:25:42.079Z",
+    "description": "PC Port/Recomp of Blackthorne for SNES",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-12T05:04:12.000Z",
+    "archived": false
+  }
 }

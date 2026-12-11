@@ -1,18 +1,28 @@
 {
   "repository": "mercurialw0rld/greendayrockband-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5d3a849199d001fc6184cc5ba4d91df927981bc2387a7f33c224770ca343890f\"",
+  "fetched_at": "2026-12-11T07:34:35.408Z",
   "tag_name": "v0.2.0-preview",
-  "name": "v0.2.0-preview",
+  "name": "Green Day: Rock Band for Windows v0.2.0-preview",
   "published_at": "2026-11-10T04:36:58.000Z",
   "assets": [
     {
       "name": "GreenDayRockBand-v0.2.0-preview-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 18905323,
+      "digest": "sha256:e8efa761f4dfe973e88491461d08d682690a65eddb8a5024b23929ef4539c85a",
       "browser_download_url": "https://github.com/mercurialw0rld/greendayrockband-recomp/releases/download/v0.2.0-preview/GreenDayRockBand-v0.2.0-preview-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7ec91ac3cf317b652eca146265e585509392dbfff47979d6d158b84e71493a64\"",
+    "fetched_at": "2026-12-11T07:34:35.408Z",
+    "description": "A PC recompilation for Green Day: Rock Band from Xbox 360",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-10T04:39:47.000Z",
+    "archived": false
+  }
 }

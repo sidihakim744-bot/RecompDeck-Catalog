@@ -1,18 +1,62 @@
 {
   "repository": "Mhatxotic/Diggers",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5dcd74578298cd26b1ccebc2de925518adeea7bce9d0163da9331a92bda13afd\"",
+  "fetched_at": "2026-12-11T07:34:38.689Z",
   "tag_name": "Diggers-R64",
-  "name": "Diggers-R64",
+  "name": "Diggers (R64)",
   "published_at": "2026-12-01T14:22:58.000Z",
   "assets": [
     {
       "name": "Diggers-R64-Windows-X64.7z",
-      "size": null,
-      "digest": null,
+      "size": 30467946,
+      "digest": "sha256:ab32798770c0be9d83205e8c0d75c5d1eb6457e53660cb9224fbf6290880626b",
       "browser_download_url": "https://github.com/Mhatxotic/Diggers/releases/download/Diggers-R64/Diggers-R64-Windows-X64.7z",
       "platform": "windows"
+    },
+    {
+      "name": "Diggers-R64-Ubuntu-X64.7z",
+      "size": 29233087,
+      "digest": "sha256:e8e1737b8c188e15cd54f5555f3e93a34e35086abc4901364a30649ff2d0d156",
+      "browser_download_url": "https://github.com/Mhatxotic/Diggers/releases/download/Diggers-R64/Diggers-R64-Ubuntu-X64.7z",
+      "platform": "linux"
+    },
+    {
+      "name": "Diggers-R64-MacOS-Universal.dmg",
+      "size": 35364874,
+      "digest": "sha256:571934e3b8db3912513f738b4fc99f25df6ac817b7e7f958ebc10eef354310ec",
+      "browser_download_url": "https://github.com/Mhatxotic/Diggers/releases/download/Diggers-R64/Diggers-R64-MacOS-Universal.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d8e1ae99b76a3085903be548bc5829411e5fb7527055d86130875fb4bd2923bb\"",
+    "fetched_at": "2026-12-11T07:34:38.689Z",
+    "description": "A fan-remake of the classic strategy and platform game for MS-DOS and the Commodore Amiga remade for Microsoft Windows, Apple MacOS and Debian based Linux using Mhatxotic Engine.",
+    "homepage": "https://Mhatxotic.GitHub.IO/Diggers",
+    "license": null,
+    "topics": [
+      "amiga",
+      "arm64",
+      "cd32",
+      "diggers",
+      "dos",
+      "game",
+      "linux",
+      "mac",
+      "macos",
+      "mhatxotic",
+      "msdos",
+      "opengl",
+      "platform",
+      "strategy",
+      "ubuntu",
+      "win32",
+      "windows",
+      "x86",
+      "x86-64"
+    ],
+    "pushed_at": "2026-12-01T13:43:04.000Z",
+    "archived": false
+  }
 }

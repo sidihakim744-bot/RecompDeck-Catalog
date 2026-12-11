@@ -1,25 +1,42 @@
 {
   "repository": "florinp93/hells-gate-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"cbc8be79f3e5a17384a0c7bd98e5a7469de92f1a8c934d594919614ba65b6018\"",
+  "fetched_at": "2026-12-11T07:29:20.485Z",
   "tag_name": "v0.8.8-beta",
   "name": "v0.8.8-beta",
   "published_at": "2026-12-07T11:47:03.000Z",
   "assets": [
     {
       "name": "DantesInferno-0.8.8-beta-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 34347580,
+      "digest": "sha256:40983d67d759096277461ab12858d590ae842764a40d63a349ab2d7787fb6f72",
       "browser_download_url": "https://github.com/florinp93/hells-gate-recomp/releases/download/v0.8.8-beta/DantesInferno-0.8.8-beta-portable.zip",
       "platform": "windows"
     },
     {
+      "name": "HellsGate-0.8.8-beta-linux-x86_64.tar.gz",
+      "size": 31015612,
+      "digest": "sha256:b7687fd27136b38b69eb7c5d62cbe6d2a9e98ec2e8f6d32ee41230facda54063",
+      "browser_download_url": "https://github.com/florinp93/hells-gate-recomp/releases/download/v0.8.8-beta/HellsGate-0.8.8-beta-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "HellsGate-0.8.8-beta-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 24456424,
+      "digest": "sha256:8ec881a349371e1408525ba4a98bd77d5da46df6f1c2c6f3e606f2aa9703c460",
       "browser_download_url": "https://github.com/florinp93/hells-gate-recomp/releases/download/v0.8.8-beta/HellsGate-0.8.8-beta-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cef4e9b791e21ad85401c7ad81c040f4e66c7fbc752978f96322796cc1c6da37\"",
+    "fetched_at": "2026-12-11T07:29:20.485Z",
+    "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T11:47:02.000Z",
+    "archived": false
+  }
 }

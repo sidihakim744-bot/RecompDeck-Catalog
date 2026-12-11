@@ -1,18 +1,53 @@
 {
   "repository": "TheBozos/Onimusha_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"77eee3aa404ac52fd88747f4b0d7029d59cc10f0cd28bf4ec5a0031e53027cd1\"",
+  "fetched_at": "2026-12-11T07:41:46.274Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "Onimusha_Recomp 0.5.0",
   "published_at": "2026-12-03T15:28:31.000Z",
   "assets": [
     {
       "name": "Onimusha_Recomp-0.5.0-bozo.zip",
-      "size": null,
-      "digest": null,
+      "size": 188361028,
+      "digest": "sha256:20f06b6338ae4799581fa71b5b634f5af8b9efeb0e054639d8f2c86cff4eb060",
       "browser_download_url": "https://github.com/TheBozos/Onimusha_Recomp/releases/download/v0.5.0/Onimusha_Recomp-0.5.0-bozo.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Onimusha_Recomp-0.5.0-linux.tar.gz",
+      "size": 75414243,
+      "digest": "sha256:1d0bd6a3f344af7385b9f4b041c354ff489829292b0996db321ac6f0aaf820fd",
+      "browser_download_url": "https://github.com/TheBozos/Onimusha_Recomp/releases/download/v0.5.0/Onimusha_Recomp-0.5.0-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4622474834781c85dd31c789561440207fcbd06fba22fd812a03ccf544fa7b88\"",
+    "fetched_at": "2026-12-11T07:41:46.274Z",
+    "description": "Native PC port of Onimusha: Warlords (PS2, SLUS-20018), statically recompiled on BozoEngine",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "bozo-engine",
+      "capcom",
+      "cpp",
+      "game-preservation",
+      "native-port",
+      "onimusha",
+      "onimusha-warlords",
+      "opengl",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "recompilation",
+      "reverse-engineering",
+      "sdl3",
+      "static-recompilation",
+      "the-bozos",
+      "windows"
+    ],
+    "pushed_at": "2026-12-06T18:10:56.000Z",
+    "archived": false
+  }
 }

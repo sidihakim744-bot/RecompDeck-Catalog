@@ -1,18 +1,34 @@
 {
   "repository": "nfroggy/openmadoola",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0160d0641a1ec646daf6ec44141a99817e4d4d48a676cab8d1b0d15ddcbc815f\"",
+  "fetched_at": "2026-12-11T07:35:59.499Z",
   "tag_name": "v1.26",
   "name": "v1.26",
   "published_at": "2026-01-11T20:14:37.000Z",
   "assets": [
     {
       "name": "openmadoola-1.26-windows-amd64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1303320,
+      "digest": "sha256:355714aede5fcd79567b9b7302ea76d371e1b4edc98a74673b7de5588b6ba9f2",
       "browser_download_url": "https://github.com/nfroggy/openmadoola/releases/download/v1.26/openmadoola-1.26-windows-amd64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"361076546ba0990bb6eb18f2af12a5ffdc3962234467bc45f8ca52dc9da52743\"",
+    "fetched_at": "2026-12-11T07:35:59.499Z",
+    "description": "Free software reimplementation of \"The Wing of Madoola\" (マドゥーラの翼)",
+    "homepage": "https://www.infochunk.com/madoola/openmadoola.html",
+    "license": "GPL-2.0",
+    "topics": [
+      "game",
+      "nes",
+      "remake",
+      "sdl2",
+      "sdl3"
+    ],
+    "pushed_at": "2026-11-30T03:01:31.000Z",
+    "archived": false
+  }
 }

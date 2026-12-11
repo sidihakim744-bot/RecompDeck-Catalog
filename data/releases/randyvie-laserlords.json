@@ -1,18 +1,42 @@
 {
   "repository": "RandyVie/Laserlords",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:38:34.064Z",
   "tag_name": "v0.8.1",
-  "name": "v0.8.1",
+  "name": "v0.8.1 (preview)",
   "published_at": "2026-10-24T12:07:32.000Z",
   "assets": [
     {
       "name": "LaserLords-0.8.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4178878,
+      "digest": "sha256:a39a523188f2d217db402362eb6ec0673f649dee4ab40e70a8859d465daf0065",
       "browser_download_url": "https://github.com/RandyVie/Laserlords/releases/download/v0.8.1/LaserLords-0.8.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "LaserLords-0.8.1-linux-x86_64.tar.gz",
+      "size": 2460750,
+      "digest": "sha256:99a547fe5941d717625c28ef6e2756d56050056f170e3b309560c5822a7db521",
+      "browser_download_url": "https://github.com/RandyVie/Laserlords/releases/download/v0.8.1/LaserLords-0.8.1-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "LaserLords-0.8.1-macOS.dmg",
+      "size": 4437465,
+      "digest": "sha256:eb2fca7a37bec51ec739be39eb4729a4581f3aa2c1a7d0786a7db75c33401ec8",
+      "browser_download_url": "https://github.com/RandyVie/Laserlords/releases/download/v0.8.1/LaserLords-0.8.1-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3393bfe7118b42538ca94e91812054cb5f3ea2ed942d9735a9572a7bb1fb0aeb\"",
+    "fetched_at": "2026-12-11T07:38:34.064Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-24T12:07:16.000Z",
+    "archived": false
+  }
 }

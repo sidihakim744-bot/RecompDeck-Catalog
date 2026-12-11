@@ -1,18 +1,35 @@
 {
   "repository": "TheEelYT/Nitrogen-Squared",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"48851ed340ec420cfe436858427248ea0642ad91f17f74698dcada9c32df0e95\"",
+  "fetched_at": "2026-12-11T07:41:52.803Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "Nitrogen Squared 0.2.2 — Windows and Linux launchers",
   "published_at": "2026-11-11T21:31:08.000Z",
   "assets": [
     {
       "name": "Nitrogen-Squared-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 21371321,
+      "digest": "sha256:d96e5ad03722f8254beebc907741eb8c4006627350a35664f5b98550f0aec7c7",
       "browser_download_url": "https://github.com/TheEelYT/Nitrogen-Squared/releases/download/v0.2.2/Nitrogen-Squared-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Nitrogen-Squared-Linux-x64.zip",
+      "size": 6941986,
+      "digest": "sha256:e364bf1e5bcbe2303a06f2d7e7f4bd7073b103f9f4643e31f79a15528cc19809",
+      "browser_download_url": "https://github.com/TheEelYT/Nitrogen-Squared/releases/download/v0.2.2/Nitrogen-Squared-Linux-x64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fe2240392cdfebd8ce72e03fdf9a922f4672bf0bdb7375be1e9d7f52c72a35c3\"",
+    "fetched_at": "2026-12-11T07:41:52.803Z",
+    "description": "Nitrogen-Squared is native recomp w/ enhancements of N2O - Nitrous Oxide for Windows and other devices.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-11T21:31:09.000Z",
+    "archived": false
+  }
 }

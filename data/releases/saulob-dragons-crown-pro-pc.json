@@ -1,18 +1,42 @@
 {
   "repository": "saulob/dragons-crown-pro-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"658edcdae38f8af7101672d4a74d952ce725327e8c0525bb04eff88aaffce6c1\"",
+  "fetched_at": "2026-12-11T07:39:29.705Z",
   "tag_name": "v1.7.0",
-  "name": "v1.7.0",
+  "name": "Dragon's Crown Pro PC v1.7.0",
   "published_at": "2026-12-03T18:59:16.000Z",
   "assets": [
     {
       "name": "DragonsCrownProPC-v1.7.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 42359195,
+      "digest": "sha256:63bc04cf7c4aa22d2b0268d3ccc3125ada4269de2d3a7bc6c44c2f274b9d97f2",
       "browser_download_url": "https://github.com/saulob/dragons-crown-pro-pc/releases/download/v1.7.0/DragonsCrownProPC-v1.7.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DragonsCrownProPC-v1.7.0-x86_64.AppImage",
+      "size": 37435712,
+      "digest": "sha256:49253034f0a435e300c758b1ea691dcedc5d7cf85de07c1093127639e7b7990d",
+      "browser_download_url": "https://github.com/saulob/dragons-crown-pro-pc/releases/download/v1.7.0/DragonsCrownProPC-v1.7.0-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"366551d36d005b30df1303609ed92465feadaa1bff123041b627bd61c3384f03\"",
+    "fetched_at": "2026-12-11T07:39:29.705Z",
+    "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "dragons-crown",
+      "dragons-crown-pro",
+      "native-port",
+      "pc-port",
+      "playstation-4",
+      "ps4"
+    ],
+    "pushed_at": "2026-12-03T18:59:10.000Z",
+    "archived": false
+  }
 }

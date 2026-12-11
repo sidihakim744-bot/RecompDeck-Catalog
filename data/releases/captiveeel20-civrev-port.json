@@ -1,18 +1,35 @@
 {
   "repository": "CapTiveEel20/civrev-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8794d7f577e032cf159d9a02e8f01d55228634142730b20f75c41678fbce88b9\"",
+  "fetched_at": "2026-12-11T07:26:29.459Z",
   "tag_name": "v1.2",
-  "name": "v1.2",
+  "name": "Civilization Revolution PC port 1.2",
   "published_at": "2026-11-14T03:19:40.000Z",
   "assets": [
     {
+      "name": "CivRevPC-1.2-game1.0.zip",
+      "size": 48234,
+      "digest": "sha256:281933b3021b9ca955c940b83560612fcc9a9eb0493baaf0fb37ffda0deb51d6",
+      "browser_download_url": "https://github.com/CapTiveEel20/civrev-port/releases/download/v1.2/CivRevPC-1.2-game1.0.zip",
+      "platform": "windows"
+    },
+    {
       "name": "CivRevPC-1.2-game1.30.zip",
-      "size": null,
-      "digest": null,
+      "size": 48235,
+      "digest": "sha256:ccf02c1e8fbddfe1792f7d9cb8ad601753b335fe040255753733d7e460b8fb32",
       "browser_download_url": "https://github.com/CapTiveEel20/civrev-port/releases/download/v1.2/CivRevPC-1.2-game1.30.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fea4aa51dab15a1560686df6e8130900d4e9cc9621de97ce6734970bc89a01f0\"",
+    "fetched_at": "2026-12-11T07:26:29.459Z",
+    "description": "Play Sid Meier's Civilization Revolution (PS3) on Windows as a native PC game, not an emulator. A small build kit turns your own copy of the game (European disc BLES00238) into a PC program on your computer, using ps3recomp. Contains no game files, code or keys. Fan project, not affiliated with Firaxis, 2K, Take-Two or Sony.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-14T03:19:39.000Z",
+    "archived": false
+  }
 }

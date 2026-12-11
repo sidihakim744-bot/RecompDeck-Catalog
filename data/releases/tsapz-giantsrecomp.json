@@ -1,25 +1,44 @@
 {
   "repository": "tsapZ/GiantsRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.9.0-beta.2",
-  "name": "v0.9.0-beta.2",
-  "published_at": "2026-12-07T19:17:34.000Z",
+  "fetched_at": "2026-12-11T07:42:33.808Z",
+  "tag_name": "v0.9.0-beta.5",
+  "name": "Giants Recompiled 0.9.0-beta.5",
+  "published_at": "2026-12-10T09:02:41.000Z",
   "assets": [
     {
-      "name": "GiantsRecompSetup-0.9.0-beta.2.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.9.0-beta.2/GiantsRecompSetup-0.9.0-beta.2.exe",
+      "name": "GiantsRecompSetup-0.9.0-beta.5.exe",
+      "size": 15622577,
+      "digest": "sha256:13d2754958ee270e9b7331b751e5a2e797066facb928877af5c89cb99a460f1c",
+      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.9.0-beta.5/GiantsRecompSetup-0.9.0-beta.5.exe",
       "platform": "windows"
     },
     {
       "name": "GiantsRecomp-linux-amd64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.9.0-beta.2/GiantsRecomp-linux-amd64.tar.gz",
+      "size": 27650428,
+      "digest": "sha256:01efaa159e044c106a1f4709e2b3ea1fb8c7cc7ebd241c1c7da22919ad22729a",
+      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.9.0-beta.5/GiantsRecomp-linux-amd64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b82f8fabf81373667811fe4dc57fa21e0e1fc90003cf683c5d135e65041a276f\"",
+    "fetched_at": "2026-12-11T07:42:33.808Z",
+    "description": "Unofficial native Windows port of Skylanders: Giants (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "pc-port",
+      "portal-of-power",
+      "recompilation",
+      "rexglue",
+      "skylanders",
+      "static-recompilation",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-10T09:02:41.000Z",
+    "archived": false
+  }
 }

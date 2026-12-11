@@ -1,18 +1,32 @@
 {
   "repository": "BlashtedPC/Uno-2006-Xbox-360-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"28d460c4227342f868bbd822bd3f4b8b6e9a3858be97d73c23dac0a9be81ebc3\"",
+  "fetched_at": "2026-12-11T07:25:55.741Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Uno (2006) Xbox 360 Recompilation v1.0.0",
   "published_at": "2026-12-10T06:11:58.000Z",
   "assets": [
     {
       "name": "UnoRecomp-v1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15492135,
+      "digest": "sha256:e3e96ae080675e2b84e18b4b3c842762373098e66be93961c23de389c0a34efa",
       "browser_download_url": "https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/releases/download/v1.0.0/UnoRecomp-v1.0.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a56e71ede870890a2c155f20c680a88d473d67b4c0e9884ed3bd864148425ff3\"",
+    "fetched_at": "2026-12-11T07:25:55.741Z",
+    "description": "Originally developed by Carbonated Games, the Xbox Live Arcade classic UNO (2006) returns as a native PC experience. Play online or locally and relive the Xbox 360 social experience with the RexLiveless Guide.",
+    "homepage": "https://recomplauncher.com/dev/blashtedpc",
+    "license": null,
+    "topics": [
+      "gaming",
+      "recompilation",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-10T22:30:20.000Z",
+    "archived": false
+  }
 }

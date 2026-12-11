@@ -1,18 +1,35 @@
 {
   "repository": "DreaXer/40WinksRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:28:17.896Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "40 Winks : Dreamcompiled v0.4.0",
   "published_at": "2026-11-08T17:41:05.000Z",
   "assets": [
     {
       "name": "40WinksRecompiled-v0.4.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 20928534,
+      "digest": "sha256:4dd6fef419e8e26fffa2f3a79c39906fe314a8769ba461b9e87b6be3465411f2",
       "browser_download_url": "https://github.com/DreaXer/40WinksRecomp/releases/download/v0.4.0/40WinksRecompiled-v0.4.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "40WinksRecompiled-v0.4.0-linux.tar.gz",
+      "size": 10735414,
+      "digest": "sha256:712400ea1c16fd414623fbe4d412f4f4b598fa632362f47386ea8f5cba3820ea",
+      "browser_download_url": "https://github.com/DreaXer/40WinksRecomp/releases/download/v0.4.0/40WinksRecompiled-v0.4.0-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b9278570f8ba454df3cc51b3c8ab142c702e843b2c3809453cdc13415e6803c3\"",
+    "fetched_at": "2026-12-11T07:28:17.896Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-08T17:47:49.000Z",
+    "archived": false
+  }
 }

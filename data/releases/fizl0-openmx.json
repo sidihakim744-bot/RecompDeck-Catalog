@@ -1,10 +1,64 @@
 {
   "repository": "FIZL0/openmx",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"efef7c090d32aa3142db9cf54b804b669d2f6356823142c314bcbc667cf81c2b\"",
+  "fetched_at": "2026-12-11T07:29:17.602Z",
   "tag_name": "v0.29.0",
-  "name": "v0.29.0",
+  "name": "openMX 0.29.0",
   "published_at": "2026-12-08T21:50:40.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "openmx-windows-x86_64.exe",
+      "size": 50514944,
+      "digest": "sha256:c72c1cff4af61e3c0e053da319ce53c683dafe497d3a196f40372f54df664d59",
+      "browser_download_url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-windows-x86_64.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "openmx-linux-x86_64.tar.gz",
+      "size": 21254381,
+      "digest": "sha256:2dae3fd073411708ceffca0ac8c5013b93e4c93ea4afcb5c7443f75cfeca3e2a",
+      "browser_download_url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "openmx-macos-arm64.dmg",
+      "size": 15828969,
+      "digest": "sha256:cad3289ec705c62189b45bebf207311e2342f200243c00da373bd9aa0cbfe77c",
+      "browser_download_url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-macos-arm64.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "openmx-android.apk",
+      "size": 37071340,
+      "digest": "sha256:4952cb1bd69f1293b04557045002e6346e4d2faec0bdcac0aa26613c3a6a52bf",
+      "browser_download_url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"be6950ae9a72e607e83f699b8f06d685ce70293f7bfa7a72f4fc4bbd86cf2b4a\"",
+    "fetched_at": "2026-12-11T07:29:17.602Z",
+    "description": "openMX: a remaster and rewrite of MX Unleashed (PS2 motocross) for PC, Steam Deck and the browser, with online play and mods (MX vs. ATV Unleashed tracks too)",
+    "homepage": "https://openmx.dev/",
+    "license": "GPL-3.0",
+    "topics": [
+      "dirt-bike",
+      "game",
+      "motocross",
+      "mx-unleashed",
+      "mx-vs-atv",
+      "mx-vs-atv-unleashed",
+      "ps2",
+      "ps2-decomp",
+      "racing-game",
+      "remaster",
+      "reverse-engineering",
+      "rewrite",
+      "rust",
+      "wasm"
+    ],
+    "pushed_at": "2026-12-11T07:20:44.000Z",
+    "archived": false
+  }
 }

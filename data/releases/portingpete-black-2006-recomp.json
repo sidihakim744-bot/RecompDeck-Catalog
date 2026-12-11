@@ -1,25 +1,35 @@
 {
   "repository": "portingpete/Black-2006-Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:37:54.244Z",
   "tag_name": "v0.1.0-alpha.5",
-  "name": "v0.1.0-alpha.5",
+  "name": "BLACK v0.1.0-alpha.5 - Import, build and play with BLACK Launcher",
   "published_at": "2026-10-22T14:54:57.000Z",
   "assets": [
     {
       "name": "BLACK-0.1.0-alpha.5-starter.zip",
-      "size": null,
-      "digest": null,
+      "size": 9970560,
+      "digest": "sha256:df31bcf6f34f62266ad38a19737b355d13a5ba21d51b895cb4836e4717d5db3d",
       "browser_download_url": "https://github.com/portingpete/Black-2006-Recomp/releases/download/v0.1.0-alpha.5/BLACK-0.1.0-alpha.5-starter.zip",
       "platform": "windows"
     },
     {
       "name": "BLACK-0.1.0-alpha.5-starter.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9384903,
+      "digest": "sha256:d7527c791f8fcb7d33fd68deb8343a1081d924f2410fdc6791c185d623e8b920",
       "browser_download_url": "https://github.com/portingpete/Black-2006-Recomp/releases/download/v0.1.0-alpha.5/BLACK-0.1.0-alpha.5-starter.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"50f1b831bff05568e7da01932a0bd419ea90f09c0fc9dfcc9945fa1e88ced915\"",
+    "fetched_at": "2026-12-11T07:37:54.244Z",
+    "description": "Native Windows recompilation of BLACK (2006) for original Xbox. Bring your own game files.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T03:47:55.000Z",
+    "archived": false
+  }
 }

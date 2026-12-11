@@ -1,18 +1,41 @@
 {
   "repository": "Egerion/open-atomic-bomberman-97",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"382237aad4f4ea7594b6485b7fb031c26b9ea069d5dbc1164c3e974c3e94b832\"",
+  "fetched_at": "2026-12-11T07:28:39.484Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Open Bomberman v1.0.0",
   "published_at": "2026-08-01T20:24:25.000Z",
   "assets": [
     {
       "name": "OPEN-BM95.exe",
-      "size": null,
-      "digest": null,
+      "size": 4975616,
+      "digest": "sha256:9f1cbb1b956e4656d695223319c067fb514244dc3f0c967bda11979349aefd05",
       "browser_download_url": "https://github.com/Egerion/open-atomic-bomberman-97/releases/download/v1.0.0/OPEN-BM95.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f73d3be26e4b611e11ae1d79c6e01d1b9fd42064446f953d21879486ba604a9e\"",
+    "fetched_at": "2026-12-11T07:28:39.484Z",
+    "description": "A clean-room reimplementation of Interplay's Atomic Bomberman (1997) in modern C++20. Loads the original game assets at runtime and reproduces the gameplay faithfully from reverse-engineering the 1997 binary, with a deterministic lockstep simulation core (integer-only, fully hashable state) cleanly separated from an SDL3 presentation layer.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "bomberman",
+      "clean-room",
+      "cmake",
+      "cpp",
+      "cpp20",
+      "deterministic-simulation",
+      "game",
+      "game-development",
+      "retro-gaming",
+      "retrogaming",
+      "reverse-engineering",
+      "sdl3"
+    ],
+    "pushed_at": "2026-09-30T13:32:18.000Z",
+    "archived": false
+  }
 }

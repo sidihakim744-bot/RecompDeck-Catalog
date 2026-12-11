@@ -1,18 +1,42 @@
 {
   "repository": "sergiomanzur/issd-native",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:39:45.279Z",
   "tag_name": "v0.7.0-beta.1",
-  "name": "v0.7.0-beta.1",
+  "name": "v0.7.0-beta.1 - Full ROM hack support via cartridge packs",
   "published_at": "2026-11-20T03:03:54.000Z",
   "assets": [
     {
       "name": "ISSDModStudio-v0.7.0-beta.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30287408,
+      "digest": "sha256:1f0355a59e71b2160d99a528d5a3af00addb3aaeccf5087ce9318e72afcca8de",
       "browser_download_url": "https://github.com/sergiomanzur/issd-native/releases/download/v0.7.0-beta.1/ISSDModStudio-v0.7.0-beta.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ISSDNative-v0.7.0-beta.1-linux-x64.tar.gz",
+      "size": 5044536,
+      "digest": "sha256:46cbb5ad4ff285f5671032f819f7ac35f28d66af0c0dc59e51a3b2032fb31b16",
+      "browser_download_url": "https://github.com/sergiomanzur/issd-native/releases/download/v0.7.0-beta.1/ISSDNative-v0.7.0-beta.1-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "ISSDNative-v0.7.0-beta.1-android.apk",
+      "size": 9745441,
+      "digest": "sha256:65848dca8d7c6e13b6c5dbf8864814b05b0491bf245938fdbd883f3275083063",
+      "browser_download_url": "https://github.com/sergiomanzur/issd-native/releases/download/v0.7.0-beta.1/ISSDNative-v0.7.0-beta.1-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e748bf157e8412a46ad670bf760ae9646feda0c130d6ad14849c900bc3ffb0b3\"",
+    "fetched_at": "2026-12-11T07:39:45.279Z",
+    "description": "AI-driven native recompilation project for ISS Deluxe on SNES",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-20T20:46:52.000Z",
+    "archived": false
+  }
 }

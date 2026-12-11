@@ -1,18 +1,28 @@
 {
   "repository": "Azrapha3l/trirod",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b01cfbfd45771dc9772f7e0d35f3d56951dc410d54a1dd522c89f8748f55d08e\"",
+  "fetched_at": "2026-12-11T07:25:30.722Z",
   "tag_name": "v0.5.1",
-  "name": "v0.5.1",
+  "name": "TriRod v0.5.1",
   "published_at": "2026-12-02T17:17:41.000Z",
   "assets": [
     {
       "name": "TriRod-v0.5.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 211421320,
+      "digest": "sha256:d73a75613605c8965dbcf6c2dc86ee0ff764d80f9e6ed40228f4d3fec88cfa21",
       "browser_download_url": "https://github.com/Azrapha3l/trirod/releases/download/v0.5.1/TriRod-v0.5.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1af21e83871ddaf9233c77c866b8932dd01687cdf414a5914dbae0afefc607dd\"",
+    "fetched_at": "2026-12-11T07:25:30.722Z",
+    "description": "Echoes of Wisdom PC Port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-02T17:11:50.000Z",
+    "archived": false
+  }
 }

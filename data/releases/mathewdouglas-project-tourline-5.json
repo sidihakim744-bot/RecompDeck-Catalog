@@ -1,18 +1,28 @@
 {
   "repository": "mathewdouglas/Project-Tourline-5",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.4.2",
-  "name": "v0.4.2",
-  "published_at": "2026-12-10T06:36:26.000Z",
+  "etag": "W/\"37e06d868a45ce1537a75e883c5fb37bcc1c85d06010414ab62c013f107da7ce\"",
+  "fetched_at": "2026-12-11T07:34:13.730Z",
+  "tag_name": "v0.5.0",
+  "name": "Project Tourline 5 v0.5.0",
+  "published_at": "2026-12-10T19:38:31.000Z",
   "assets": [
     {
-      "name": "project-tourline-5-v0.4.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mathewdouglas/Project-Tourline-5/releases/download/v0.4.2/project-tourline-5-v0.4.2-windows-x64.zip",
+      "name": "project-tourline-5-v0.5.0-windows-x64.zip",
+      "size": 228735368,
+      "digest": "sha256:ff41a26bde84903e016fda995fc8c69d8c4d258d2e153db4388c2178c0216a7a",
+      "browser_download_url": "https://github.com/mathewdouglas/Project-Tourline-5/releases/download/v0.5.0/project-tourline-5-v0.5.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1a3a884d5babdb4ccd235fb7d147526bcd18e0fbe45adb2e80177957888f4712\"",
+    "fetched_at": "2026-12-11T07:34:13.730Z",
+    "description": "Gran Turismo 5: unofficial PC port (static recompilation), split from the GT5P repo gt5 branch",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T06:35:29.000Z",
+    "archived": false
+  }
 }

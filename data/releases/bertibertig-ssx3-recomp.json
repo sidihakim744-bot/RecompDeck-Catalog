@@ -1,18 +1,35 @@
 {
   "repository": "bertibertig/SSX3-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e8d8a911ecdba302fb05dcdea9cad216239cc731b00ed3691280286508f0a4b8\"",
+  "fetched_at": "2026-12-11T07:25:45.910Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "SSX3-Recomp v0.3.0",
   "published_at": "2026-10-26T14:50:00.000Z",
   "assets": [
     {
       "name": "SSX3-Recomp-v0.3.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8000255,
+      "digest": "sha256:ee3f69496a955211cb15f0810f1f77ad3bc62eb68cf905df699ed11d117abf31",
       "browser_download_url": "https://github.com/bertibertig/SSX3-Recomp/releases/download/v0.3.0/SSX3-Recomp-v0.3.0-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SSX3-Recomp-v0.3.0-linux-x86_64.tar.gz",
+      "size": 9411794,
+      "digest": "sha256:f60f810820d134d2147b9b46340ca235ca24fd05f9de86bc31a885ae14073566",
+      "browser_download_url": "https://github.com/bertibertig/SSX3-Recomp/releases/download/v0.3.0/SSX3-Recomp-v0.3.0-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6835d65ac74b192664883ad3b3605d9d3aa64fa757820e60ab35636b7d3de7e2\"",
+    "fetched_at": "2026-12-11T07:25:45.910Z",
+    "description": "Static recompilation of SSX 3 (Xbox) to a native PC port with xboxrecomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-26T23:49:22.000Z",
+    "archived": false
+  }
 }

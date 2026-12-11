@@ -1,18 +1,28 @@
 {
   "repository": "STS78721/MKW-THWOMP",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f6f47c8e49a5d5d6f99ed9ab107fe078727336c13000addd964c69b3e458cf92\"",
+  "fetched_at": "2026-12-11T07:40:53.177Z",
   "tag_name": "0.3.1",
-  "name": "0.3.1",
+  "name": "MKW-THWOMP 0.3.1",
   "published_at": "2026-12-10T14:23:29.000Z",
   "assets": [
     {
       "name": "SteelTemple-MKW-THWOMP-0.3.1-Full-Setup-Wizard.exe",
-      "size": null,
-      "digest": null,
+      "size": 156612412,
+      "digest": "sha256:e67ce5865d08f30f9319daa9c48178e32c6f224e60247d306ba6cc31810566cd",
       "browser_download_url": "https://github.com/STS78721/MKW-THWOMP/releases/download/0.3.1/SteelTemple-MKW-THWOMP-0.3.1-Full-Setup-Wizard.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ed08e5d7c93da38746f9b338fa535ba05b23b763b2d4ccbe30629ea8ef708d14\"",
+    "fetched_at": "2026-12-11T07:40:53.177Z",
+    "description": "Mario Kart World (Switch 2) running natively on Windows PC: a static recompilation, not an emulator. Races at 60 fps, a Switch-2-style settings menu and a one-step Setup. Built on mkw-recomp. No game files included.",
+    "homepage": "https://github.com/STS78721/MKW-THWOMP/releases/latest",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T14:23:07.000Z",
+    "archived": false
+  }
 }

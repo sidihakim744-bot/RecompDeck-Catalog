@@ -1,18 +1,35 @@
 {
   "repository": "novapowers0/DBZ-Budokai-3-HD-Collection",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"852a543982edab262707d22161c648110484ca9ab86e082858c30841837aeb6e\"",
+  "fetched_at": "2026-12-11T07:36:13.879Z",
   "tag_name": "v1.5.7.2",
-  "name": "v1.5.7.2",
+  "name": "DBZ Budokai 3 HD Collection 1.5.7.2",
   "published_at": "2026-11-30T01:13:32.000Z",
   "assets": [
     {
       "name": "DBZ-Budokai-3-HD-Collection-v1.5.7.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 226155033,
+      "digest": "sha256:6ae227085dbf18470be70eaf5011b11ac071779226d4628f7adab91c3ba4a397",
       "browser_download_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases/download/v1.5.7.2/DBZ-Budokai-3-HD-Collection-v1.5.7.2.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DBZ-Budokai-3-HD-Collection-v1.5.7.2-linux-amd64.tar.gz",
+      "size": 27922204,
+      "digest": "sha256:c383f31b015d06d0a7331a65990b9c998792900499ad35ba11c2db2d6aeb3f58",
+      "browser_download_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases/download/v1.5.7.2/DBZ-Budokai-3-HD-Collection-v1.5.7.2-linux-amd64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ddeb58470b31b50aae63ba12530b78abce47a0a0e8b61505b55c5ae2244c9a49\"",
+    "fetched_at": "2026-12-11T07:36:13.879Z",
+    "description": "Recompilacion estatica (ReXGlue) de Dragon Ball Z: Budokai 3 HD Collection (Xbox 360) para Windows con launcher, sistema de mods y herramientas. No incluye datos del juego.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-30T07:28:14.000Z",
+    "archived": false
+  }
 }

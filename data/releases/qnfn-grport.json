@@ -1,18 +1,35 @@
 {
   "repository": "qnfn/GRport",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"be095e0c6f5c6d84b296501798040e33fcec3ed3e7394bb7baadb5f2011d5db6\"",
+  "fetched_at": "2026-12-11T07:38:11.264Z",
   "tag_name": "v0.5.3",
-  "name": "v0.5.3",
+  "name": "GRport 0.5.3",
   "published_at": "2026-11-20T18:23:48.000Z",
   "assets": [
     {
       "name": "GRport-0.5.3-windows-fsr.zip",
-      "size": null,
-      "digest": null,
+      "size": 204131093,
+      "digest": "sha256:0ca35049f8924fb2a50c8db808b47849c13113a8df7a09ded2cf0de8377ffebc",
       "browser_download_url": "https://github.com/qnfn/GRport/releases/download/v0.5.3/GRport-0.5.3-windows-fsr.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GRport-x86_64.AppImage",
+      "size": 651553312,
+      "digest": "sha256:78963e05e34c7112b87c00ccebdea57e17a820289860c2240031c5d18154889d",
+      "browser_download_url": "https://github.com/qnfn/GRport/releases/download/v0.5.3/GRport-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c138c78bd77644fad1e93df61a89f7dc019df637a227d8041950154cde1a46a0\"",
+    "fetched_at": "2026-12-11T07:38:11.264Z",
+    "description": "Gravity Rush Remastered and Gravity Rush 2 on Windows and Linux: PS4 compatibility runtime (game code runs natively, graphics translated to Vulkan), FSR 4.1.2 / DLSS, GR2 up to 120 FPS. Unofficial; bring your own dump.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-24T03:51:15.000Z",
+    "archived": false
+  }
 }

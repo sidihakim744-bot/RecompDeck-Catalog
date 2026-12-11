@@ -1,18 +1,28 @@
 {
   "repository": "KawaiiBunga/MKVDCU-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2dace0a968eb9240b6444d79160e7286ab125245dbd2a4811e2110bd41dbf598\"",
+  "fetched_at": "2026-12-11T07:32:46.160Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "MKVDCU-Recomp 0.2.1",
   "published_at": "2026-09-23T18:31:09.000Z",
   "assets": [
     {
       "name": "MKVDCU-Recomp.exe",
-      "size": null,
-      "digest": null,
+      "size": 145144134,
+      "digest": "sha256:7774a4aeb21c49971eaf75b6b9233f2c681195363164a4ec92e1a937573d2e2a",
       "browser_download_url": "https://github.com/KawaiiBunga/MKVDCU-Recomp/releases/download/v0.2.1/MKVDCU-Recomp.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"37159446ee213d6a31fa467fec99675ea8f1c3cefa60e3ff40c4333adb4e761d\"",
+    "fetched_at": "2026-12-11T07:32:46.160Z",
+    "description": "An unofficial port of Mortal Kombat vs. DC Universe to PC (More platforms coming)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-07T18:07:02.000Z",
+    "archived": false
+  }
 }

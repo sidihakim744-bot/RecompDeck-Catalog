@@ -1,18 +1,47 @@
 {
   "repository": "MaximLopez/HeartOfDarkness-SDL",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"34073bd1ee0211de9c070dcb7c5e4c0206396b40df5831cab088fb8425cba6e8\"",
+  "fetched_at": "2026-12-11T07:34:26.458Z",
   "tag_name": "0.2.9",
   "name": "0.2.9",
   "published_at": "2020-08-03T08:21:38.000Z",
   "assets": [
     {
       "name": "HeartOfDarkness_SDL-Windows-0.2.9.zip",
-      "size": null,
+      "size": 234685,
       "digest": null,
       "browser_download_url": "https://github.com/MaximLopez/HeartOfDarkness-SDL/releases/download/0.2.9/HeartOfDarkness_SDL-Windows-0.2.9.zip",
       "platform": "windows"
+    },
+    {
+      "name": "HeartOfDarkness_SDL-Linux-0.2.9.zip",
+      "size": 836125,
+      "digest": null,
+      "browser_download_url": "https://github.com/MaximLopez/HeartOfDarkness-SDL/releases/download/0.2.9/HeartOfDarkness_SDL-Linux-0.2.9.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"45cba9c886e95f6212b52366237d7a6ec61c346090c1a286d54a259e7dec4d37\"",
+    "fetched_at": "2026-12-11T07:34:26.458Z",
+    "description": "Game port of \"Heart of Darkness\" using SDL2",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "game",
+      "game-2d",
+      "game-development",
+      "game-engine",
+      "heartofdarkness-sdl",
+      "psvita",
+      "psvita-homebrew",
+      "sdl2",
+      "switch",
+      "switch-homebrew",
+      "windows"
+    ],
+    "pushed_at": "2025-10-19T17:50:48.000Z",
+    "archived": false
+  }
 }

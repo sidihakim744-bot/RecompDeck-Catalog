@@ -1,18 +1,42 @@
 {
   "repository": "PeriBluGaming/ToyStory2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"643d761d2d231217458ec7856b943f98c7c2f01d683f241b02cbd55ea4576fd5\"",
+  "fetched_at": "2026-12-11T07:37:37.010Z",
   "tag_name": "v0.6.1",
-  "name": "v0.6.1",
+  "name": "ToyStory2Recomp v0.6.1 – Widescreen Fixes & Polish",
   "published_at": "2026-11-07T17:46:07.000Z",
   "assets": [
     {
       "name": "toystory2-0.6.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28922176,
+      "digest": "sha256:6be2b4e28ad87f87f1286ab3b00a0132e390f82636ecb2936a43418ad891199a",
       "browser_download_url": "https://github.com/PeriBluGaming/ToyStory2Recomp/releases/download/v0.6.1/toystory2-0.6.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "toystory2-0.6.1-linux-x64.zip",
+      "size": 51201438,
+      "digest": "sha256:758c6e253532c0e2de1bbdfec0d42f230a486062e7594e95c416df9a480d8160",
+      "browser_download_url": "https://github.com/PeriBluGaming/ToyStory2Recomp/releases/download/v0.6.1/toystory2-0.6.1-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "toystory2-0.6.1-macos-arm64.zip",
+      "size": 26971981,
+      "digest": "sha256:77a6d185359ee5d8ec9c073b126bb6d00ca10351391aee8a175db0e04af69c62",
+      "browser_download_url": "https://github.com/PeriBluGaming/ToyStory2Recomp/releases/download/v0.6.1/toystory2-0.6.1-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9de12c11890d0a2f231ea88d9a7aa2bd447a82bf4b7ff44b8f02df0fd55a8804\"",
+    "fetched_at": "2026-12-11T07:37:37.010Z",
+    "description": "Toy Story 2 - Buzz Lightyear so the Rescue (USA)! recompiled for the Sony PlayStation using psxrecomp · Part of the R.A.I.D. community",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-20T14:44:10.000Z",
+    "archived": false
+  }
 }

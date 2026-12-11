@@ -1,18 +1,35 @@
 {
   "repository": "VitoMiguelF/crashott-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ea86214262f6627271ef3a7ab466f61c22a47e465584f384883b128d66b981cd\"",
+  "fetched_at": "2026-12-11T07:43:14.624Z",
   "tag_name": "v1.07",
-  "name": "v1.07",
+  "name": "CrashRecomp v1.07: Linux / Steam Deck installer, colour subtitles",
   "published_at": "2026-10-26T16:02:58.000Z",
   "assets": [
     {
       "name": "CrashSetup-v1.07.exe",
-      "size": null,
-      "digest": null,
+      "size": 217360350,
+      "digest": "sha256:4d8c27a3ad0e69d8f6e11b43d3cbda3d0946e93f93cf233e590334ea8d0ccd5f",
       "browser_download_url": "https://github.com/VitoMiguelF/crashott-pc/releases/download/v1.07/CrashSetup-v1.07.exe",
       "platform": "windows"
+    },
+    {
+      "name": "CrashSetup-v1.07-x86_64.AppImage",
+      "size": 219052536,
+      "digest": "sha256:bd9d54d8a1ac673526ede7119425fa83dc02951b9e9e3a6e8e9164b246208ec0",
+      "browser_download_url": "https://github.com/VitoMiguelF/crashott-pc/releases/download/v1.07/CrashSetup-v1.07-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"37846c61d58d3ba662b9a1773f4fb45a604e588171978500cdb14020f0cc2753\"",
+    "fetched_at": "2026-12-11T07:43:14.624Z",
+    "description": "Crash of the Titans (Xbox 360) statically recompiled for Windows: DLSS/FSR, PC controls, PT-BR, subtitles, mods. Bring your own copy of the game.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-31T20:37:57.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "lilsy372/SpongeBob-The-Movie-Rehydrated",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e414c06983c5a6f41b1b8bbe38b9269e1462e88d8c387aa64bed43beed4f64a2\"",
+  "fetched_at": "2026-12-11T07:33:29.638Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "SpongeBob: The Movie Rehydrated v1.1.0",
   "published_at": "2026-11-30T21:18:37.000Z",
   "assets": [
     {
       "name": "SpongeBob.The.Movie.Rehydrated.zip",
-      "size": null,
-      "digest": null,
+      "size": 14533780,
+      "digest": "sha256:a7704e076418d12e9a067e0ef33319973257908db6f8fc3d4f4e1348b33f7ddf",
       "browser_download_url": "https://github.com/lilsy372/SpongeBob-The-Movie-Rehydrated/releases/download/v1.1.0/SpongeBob.The.Movie.Rehydrated.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d275a2dc13cb1c50b5ff4b58e6ab3b29af5c85b1567d56487faa7285eb39aa06\"",
+    "fetched_at": "2026-12-11T07:33:29.638Z",
+    "description": "Official documentation repository for SpongeBob: The Movie Rehydrated.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-30T21:18:37.000Z",
+    "archived": false
+  }
 }

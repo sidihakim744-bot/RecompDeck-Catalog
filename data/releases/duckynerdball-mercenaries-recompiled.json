@@ -1,18 +1,28 @@
 {
   "repository": "DuckyNerdball/Mercenaries-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3020d335f497fc960c6919eedc8b5f13eaea444687226a0f09ec30da2c4978c4\"",
+  "fetched_at": "2026-12-11T07:28:25.555Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Cheat-Menu Build v0.1.1 - installer (bring your own ISO)",
   "published_at": "2026-11-22T17:55:59.000Z",
   "assets": [
     {
       "name": "MercenariesCheatBuild-v0.1.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11136,
+      "digest": "sha256:c63bc7809baa07bb6f41168e4ec2767cf44cbd2073d17b6363174556a4cf69b2",
       "browser_download_url": "https://github.com/DuckyNerdball/Mercenaries-Recompiled/releases/download/v0.1.1/MercenariesCheatBuild-v0.1.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3349485e23aa5117019d42eb0405d7260de216e574ac1610ccf54e1098ef4651\"",
+    "fetched_at": "2026-12-11T07:28:25.555Z",
+    "description": "A recompilation project for Mercenaries: Playground of Destruction",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-22T18:00:05.000Z",
+    "archived": false
+  }
 }

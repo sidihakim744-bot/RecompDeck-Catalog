@@ -1,18 +1,41 @@
 {
   "repository": "1oom-fork/1oom",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "vanilla-RC5",
-  "name": "vanilla-RC5",
-  "published_at": "2026-08-27T10:51:19.000Z",
-  "assets": [
-    {
-      "name": "1oom-vanilla-beta-RC5-testing.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/1oom-fork/1oom/releases/download/vanilla-RC5/1oom-vanilla-beta-RC5-testing.zip",
-      "platform": "windows"
-    }
-  ],
-  "source": "upstream-import"
+  "etag": "W/\"c7415560f426d5959cdc785f4e9954f7530bc578355b5eaa87859cd3d3c56011\"",
+  "fetched_at": "2026-12-11T07:23:44.678Z",
+  "tag_name": "v1.11.9",
+  "name": "1oom-v1.11.9",
+  "published_at": "2026-08-12T15:56:52.000Z",
+  "assets": [],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a2a3ec848ec039ee3fa32b5bf12e8c1b38c7d6842cbbeba97d861b53e9e4dd1a\"",
+    "fetched_at": "2026-12-11T07:23:44.678Z",
+    "description": "1oom is a Master of Orion Classic (1993) game engine recreation that requires the original files to run.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "1oom",
+      "allegro4",
+      "classic-games",
+      "cmdline",
+      "cmdline-linux",
+      "command-line-game",
+      "dosbox",
+      "game",
+      "game-engine",
+      "master-of-orion",
+      "msdos",
+      "msdos-game",
+      "remaster",
+      "retro-game",
+      "retro-games",
+      "sdl2",
+      "strategy",
+      "strategy-game",
+      "turn-based",
+      "turn-based-strategy"
+    ],
+    "pushed_at": "2026-12-03T13:04:46.000Z",
+    "archived": false
+  }
 }

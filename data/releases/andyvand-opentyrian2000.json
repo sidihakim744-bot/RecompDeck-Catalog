@@ -1,18 +1,37 @@
 {
   "repository": "andyvand/opentyrian2000",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"eeaa28ad2ede44e5066cba867ba3528f4d5029c04c00ffeb85a207ddbf0a7ab7\"",
+  "fetched_at": "2026-12-11T07:25:00.472Z",
   "tag_name": "3.0.0-SDL3",
   "name": "3.0.0-SDL3",
   "published_at": "2025-01-28T21:52:57.000Z",
   "assets": [
     {
       "name": "opentyrian2000-MinGW-X86_64.zip",
-      "size": null,
+      "size": 6074395,
       "digest": null,
       "browser_download_url": "https://github.com/andyvand/opentyrian2000/releases/download/3.0.0-SDL3/opentyrian2000-MinGW-X86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "opentyrian2000-macOS.zip",
+      "size": 6337025,
+      "digest": null,
+      "browser_download_url": "https://github.com/andyvand/opentyrian2000/releases/download/3.0.0-SDL3/opentyrian2000-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"83543e7bc955d5d0d851d2083b09a810389a19f21fe8be392f08a79b085e9944\"",
+    "fetched_at": "2026-12-11T07:25:00.472Z",
+    "description": "An open-source port of the DOS shoot-em-up Tyrian. Also for the ESP32(-S3)",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "opentyrian2000"
+    ],
+    "pushed_at": "2026-11-13T08:22:57.000Z",
+    "archived": false
+  }
 }

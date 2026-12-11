@@ -1,18 +1,28 @@
 {
   "repository": "mstan/SuperMarioAdvance2Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:35:21.944Z",
   "tag_name": "v0.0.9",
-  "name": "v0.0.9",
+  "name": "Super Mario Advance 2: Super Mario World v0.0.9 - Windows x64",
   "published_at": "2026-12-05T18:39:48.000Z",
   "assets": [
     {
       "name": "SuperMarioWorldRecomp-usa-windows-x64-v0.0.9.zip",
-      "size": null,
-      "digest": null,
+      "size": 37919872,
+      "digest": "sha256:bf2bcd581cbfe6fa3093ea69eeeba42eea6b398be2605b8a5500f7740f7c2044",
       "browser_download_url": "https://github.com/mstan/SuperMarioAdvance2Recomp/releases/download/v0.0.9/SuperMarioWorldRecomp-usa-windows-x64-v0.0.9.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a148c32fc22c94d18bf5cdfa44bef372624cfbb164cf98a0fc30ad025603b558\"",
+    "fetched_at": "2026-12-11T07:35:21.944Z",
+    "description": "Static recompilation of Super Mario Advance 2: Super Mario World · Part of the R.A.I.D. community",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T07:11:53.000Z",
+    "archived": false
+  }
 }

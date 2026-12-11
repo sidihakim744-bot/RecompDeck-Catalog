@@ -1,18 +1,35 @@
 {
   "repository": "i2kiselev/fm4-static-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"acb17224f84e0be1b7607e989382fd0503bd42b4d1331c33113ea47bccf8d097\"",
+  "fetched_at": "2026-12-11T07:30:57.802Z",
   "tag_name": "v0.3.3",
-  "name": "v0.3.3",
+  "name": "FM4 Static Recomp v0.3.3",
   "published_at": "2026-11-15T15:01:59.000Z",
   "assets": [
     {
       "name": "FM4StaticRecomp-Launcher.zip",
-      "size": null,
-      "digest": null,
+      "size": 41379318,
+      "digest": "sha256:7f222aa8eb1a9ac8165a03ca7d5eeb37b85e1a5ddf913d3e8e713d0423a882cc",
       "browser_download_url": "https://github.com/i2kiselev/fm4-static-recomp/releases/download/v0.3.3/FM4StaticRecomp-Launcher.zip",
       "platform": "windows"
+    },
+    {
+      "name": "FM4StaticRecomp-Launcher-macos-arm64.zip",
+      "size": 41557908,
+      "digest": "sha256:4213813ff1334f3573c1a4f1265a82e483474e12e9fbf11ba565e7f974154d8a",
+      "browser_download_url": "https://github.com/i2kiselev/fm4-static-recomp/releases/download/v0.3.3/FM4StaticRecomp-Launcher-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a02867b36c60b90383da29d37b9a04bb066de151e092ab0aa4db178b4569d879\"",
+    "fetched_at": "2026-12-11T07:30:57.802Z",
+    "description": "Forza Motorsport 4 recompilation based on ShiftGlue",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-12-05T21:21:36.000Z",
+    "archived": false
+  }
 }

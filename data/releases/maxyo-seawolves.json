@@ -1,18 +1,44 @@
 {
   "repository": "maxyo/seawolves",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"331afac0e345ceb9a91eee7d31edb55bb60b0b2ce0b013a9d7a79cdfea126f9e\"",
+  "fetched_at": "2026-12-11T07:34:27.981Z",
   "tag_name": "v1.0.0-alpha.3",
-  "name": "v1.0.0-alpha.3",
+  "name": "1.0.0-alpha.3",
   "published_at": "2026-12-06T07:20:37.000Z",
   "assets": [
     {
+      "name": "seawolves-1.0.0-alpha.3-linux-x86_64.tar.gz",
+      "size": 34565099,
+      "digest": "sha256:7e6b46d9affe0b2fb1b75d398367d4845ea14c9facc777fe0c779435500cde53",
+      "browser_download_url": "https://github.com/maxyo/seawolves/releases/download/v1.0.0-alpha.3/seawolves-1.0.0-alpha.3-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "seawolves-1.0.0-alpha.3-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 40891819,
+      "digest": "sha256:39c1f1ad4254f0497d9d3cd8d3239ab41b889a270542cdb85cd0afdaec8f5b3b",
       "browser_download_url": "https://github.com/maxyo/seawolves/releases/download/v1.0.0-alpha.3/seawolves-1.0.0-alpha.3-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"afed6c3aefac6eee853f042bd867d959a2919f3aa494de2cda1a44dafe02abf7\"",
+    "fetched_at": "2026-12-11T07:34:27.981Z",
+    "description": "Seawolves: an unofficial Android port of Sea Dogs: To Each His Own (Корсары: Каждому своё) on a fork of Storm Engine. Needs your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "bgfx",
+      "corsairs",
+      "cpp",
+      "game-engine",
+      "sea-dogs",
+      "source-port",
+      "storm-engine"
+    ],
+    "pushed_at": "2026-12-07T02:23:11.000Z",
+    "archived": false
+  }
 }

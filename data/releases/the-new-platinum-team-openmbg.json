@@ -1,32 +1,42 @@
 {
   "repository": "The-New-Platinum-Team/OpenMBG",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0f16d31abbd2c450ae673c4400669ae88041db1c8f6b5da2665976d2154117ec\"",
+  "fetched_at": "2026-12-11T07:41:40.348Z",
   "tag_name": "2.2.1",
-  "name": "2.2.1",
+  "name": "OpenMBG - Modern Edition - 2.2.1",
   "published_at": "2026-04-25T15:58:15.000Z",
   "assets": [
     {
       "name": "OpenMBG-Win.zip",
-      "size": null,
-      "digest": null,
+      "size": 47209830,
+      "digest": "sha256:ca6a4926aab3546404dbec9f2f011c316c3f5efc167a76d034fce98fb5aebd7a",
       "browser_download_url": "https://github.com/The-New-Platinum-Team/OpenMBG/releases/download/2.2.1/OpenMBG-Win.zip",
       "platform": "windows"
     },
     {
       "name": "OpenMBG-Linux.zip",
-      "size": null,
-      "digest": null,
+      "size": 49238306,
+      "digest": "sha256:2c7f5726ba92bf1a7b3e538e6de50b2c1d36e25034f0f0c5a23f1f6950ae840c",
       "browser_download_url": "https://github.com/The-New-Platinum-Team/OpenMBG/releases/download/2.2.1/OpenMBG-Linux.zip",
       "platform": "linux"
     },
     {
       "name": "OpenMBG-Mac.zip",
-      "size": null,
-      "digest": null,
+      "size": 49834913,
+      "digest": "sha256:6c05327b5a1c00b6befe38fb367d49e27e1d79adfb02b61a957bce2d36f63e97",
       "browser_download_url": "https://github.com/The-New-Platinum-Team/OpenMBG/releases/download/2.2.1/OpenMBG-Mac.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2d89756bce290a62d2fbde49407fe6ec23b6308b5460589f6df8a92699144d1f\"",
+    "fetched_at": "2026-12-11T07:41:40.348Z",
+    "description": "MBG but reverse engineered",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-04-25T15:58:15.000Z",
+    "archived": false
+  }
 }

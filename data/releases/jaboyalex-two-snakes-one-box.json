@@ -1,18 +1,28 @@
 {
   "repository": "JaBoyAlex/two-snakes-one-box",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d73456fe5dca37c69402eae136cc07d860a359a55bc4bb8bc28b83c6bdc4c8ca\"",
+  "fetched_at": "2026-12-11T07:31:29.480Z",
   "tag_name": "v0.1.0-dev.77-setup-display",
-  "name": "v0.1.0-dev.77-setup-display",
+  "name": "Two Snakes, One Box dev.77 for Windows (Setup and Display)",
   "published_at": "2026-12-03T19:02:36.000Z",
   "assets": [
     {
       "name": "Two-Snakes-One-Box-v0.1.0-dev.77-setup-display-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 220574444,
+      "digest": "sha256:c07edef900dc2752280996c5d4163f2bf1789bef79d948d1cb5b751739659cfc",
       "browser_download_url": "https://github.com/JaBoyAlex/two-snakes-one-box/releases/download/v0.1.0-dev.77-setup-display/Two-Snakes-One-Box-v0.1.0-dev.77-setup-display-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8ea84dd2ef8ae712d99b39ef81ebe59ba0574a5ee80747f86b61f12b640b1af8\"",
+    "fetched_at": "2026-12-11T07:31:29.480Z",
+    "description": "Experimental Twin Snakes native recomp with local-disc setup and RecompLauncher integration. Gameplay compatibility under development.",
+    "homepage": "https://recomplauncher.com/game/two-snakes-one-box",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T22:13:18.000Z",
+    "archived": false
+  }
 }

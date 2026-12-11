@@ -1,18 +1,28 @@
 {
   "repository": "mercurialw0rld/thebeatlesrockband-pcport",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"342ca11c850baca10824b6c4e09c51a3cda6e9528dee8e84c56a87b0330f02c0\"",
+  "fetched_at": "2026-12-11T07:34:35.843Z",
   "tag_name": "v0.7.3",
-  "name": "v0.7.3",
+  "name": "v0.7.3 - DLC import fixes",
   "published_at": "2026-11-05T00:03:30.000Z",
   "assets": [
     {
       "name": "BeatlesRockBand-PC-v0.7.3-preview-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 18755207,
+      "digest": "sha256:87af48607883dbad4eeacb78e3a11da03c166c0d926b6b78622793da230a7f21",
       "browser_download_url": "https://github.com/mercurialw0rld/thebeatlesrockband-pcport/releases/download/v0.7.3/BeatlesRockBand-PC-v0.7.3-preview-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f2601b225372f6357c2ac6cf9fca9e698264636ced8ac7fe85e7d286ea1bcc84\"",
+    "fetched_at": "2026-12-11T07:34:35.843Z",
+    "description": "A PC port from the Xbox 360 TBRB version using RexGlue",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-10T05:30:32.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "AiODillen/SkyPC",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:24:09.740Z",
   "tag_name": "v0.6.9-3-alpha",
-  "name": "v0.6.9-3-alpha",
+  "name": "SkyPC 0.6.9-3-alpha",
   "published_at": "2026-12-08T15:32:02.000Z",
   "assets": [
     {
       "name": "SkyPC-0.6.9-3-alpha-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 94366836,
+      "digest": "sha256:ce293bc3bc7a499102fd170c16c23331d1d899add3beb01364f61727cbdb9c82",
       "browser_download_url": "https://github.com/AiODillen/SkyPC/releases/download/v0.6.9-3-alpha/SkyPC-0.6.9-3-alpha-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SkyPC-0.6.9-3-alpha-Linux-x64.AppImage",
+      "size": 227813880,
+      "digest": "sha256:3d3e84f65b40c5e0030dd9c81f1f3c3a4b293f41c2f5542496c3f7f01e0c9b9c",
+      "browser_download_url": "https://github.com/AiODillen/SkyPC/releases/download/v0.6.9-3-alpha/SkyPC-0.6.9-3-alpha-Linux-x64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c504d53e2a660953446e215c959ea900807874bb126d9620b350240ebddbb3d0\"",
+    "fetched_at": "2026-12-11T07:24:09.740Z",
+    "description": "Native PC port of Pokemon Mystery Dungeon: Explorers of Sky (recompilation + melonDS). Contains no game data.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T22:11:30.000Z",
+    "archived": false
+  }
 }

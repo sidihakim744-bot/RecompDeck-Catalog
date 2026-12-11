@@ -1,18 +1,28 @@
 {
   "repository": "guilhermehanti/BLACK-XBERecomp-HD-Textures",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7dd5d47d1bec3ad28f6fc09fde1f750e194f387af87e345cb6ad1aa82209e1e2\"",
+  "fetched_at": "2026-12-11T07:30:20.456Z",
   "tag_name": "v1.3",
-  "name": "v1.3",
+  "name": "v1.3 - Universal PS2 Alpha Fix (Mesh, Netting, Grates & Foliage)",
   "published_at": "2026-12-03T01:04:59.000Z",
   "assets": [
     {
       "name": "BLACK-XBERecomp-HD-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 76775695,
+      "digest": "sha256:3bd8cd36a0859cacaefb71603460e969fb8af6abadeaa24561ba31e8ad4a114e",
       "browser_download_url": "https://github.com/guilhermehanti/BLACK-XBERecomp-HD-Textures/releases/download/v1.3/BLACK-XBERecomp-HD-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b6e48143f15ccdbc34d1eab7c4b81917d5f96f25d1b737ff24bc17a631b4e4d2\"",
+    "fetched_at": "2026-12-11T07:30:20.456Z",
+    "description": "Modified fork of TGP482/BLACK-XBERecomp adding automated BLACK HD Reimagined texture pack support (adapting portingpete/Black-2006-Recomp's texture map) + Windows GUI Launcher.",
+    "homepage": "https://discord.gg/8dAn4ZSsap",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T01:04:59.000Z",
+    "archived": false
+  }
 }

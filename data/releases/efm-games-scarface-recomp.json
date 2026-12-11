@@ -1,18 +1,28 @@
 {
   "repository": "efm-games/scarface-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"29614fe86178e1929688535422ffe319695ca05f301c661f2bb0c08c19903b41\"",
+  "fetched_at": "2026-12-11T07:28:39.003Z",
   "tag_name": "v1.3.2",
-  "name": "v1.3.2",
+  "name": "v1.3.2 - RecompLauncher setup step and XISO check",
   "published_at": "2026-11-21T22:52:30.000Z",
   "assets": [
     {
       "name": "Scarface-v1.3.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 68256919,
+      "digest": "sha256:d216cd1a42aac969e28c0cac70749313bf163ef335a064d089f8555c6b27acc0",
       "browser_download_url": "https://github.com/efm-games/scarface-recomp/releases/download/v1.3.2/Scarface-v1.3.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"189674d38af54dda31983cd85e51e33629402c5168b3ede2a809dde4b74feec4\"",
+    "fetched_at": "2026-12-11T07:28:39.003Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-21T22:52:05.000Z",
+    "archived": false
+  }
 }

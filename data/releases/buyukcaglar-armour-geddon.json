@@ -1,18 +1,35 @@
 {
   "repository": "Buyukcaglar/armour-geddon",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8b3be7b68efc55f30cd56dc6902f49ab3cb79340aae02333d66adb4e12380c03\"",
+  "fetched_at": "2026-12-11T07:26:14.393Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "Armour-Geddon 64bit 1.0",
   "published_at": "2026-11-28T07:36:23.000Z",
   "assets": [
     {
       "name": "armour-geddon-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 4803161,
+      "digest": "sha256:d5ba38752baf3d1914e93d2a83d88a940e946d1414e7b3803dbf4aabf9587f38",
       "browser_download_url": "https://github.com/Buyukcaglar/armour-geddon/releases/download/v1.0/armour-geddon-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "armour-geddon-macOS.zip",
+      "size": 13248370,
+      "digest": "sha256:6ee35441a48d493314f5041cbba12f7985c26a404b811165a17a24a248432fa4",
+      "browser_download_url": "https://github.com/Buyukcaglar/armour-geddon/releases/download/v1.0/armour-geddon-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e5c4710c42ddccbf1c1a03f9631e3bc160e47dc89bdb0598b167da0ac389326f\"",
+    "fetched_at": "2026-12-11T07:26:14.393Z",
+    "description": "Armour-Geddon (Psygnosis, 1992) recompiled from DOS to a native 64-bit Windows program, with an enhanced 3D mode and live VGA/EGA switching. Needs your own copy of the game.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-30T07:02:16.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "nvd123-YT/MarioKartWiiCompiled-Enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5096698bea536c4215c9aff195e9db2adc776f434df0fb143be57bf27ef991a0\"",
+  "fetched_at": "2026-12-11T07:36:19.745Z",
   "tag_name": "v1.01",
-  "name": "v1.01",
+  "name": "1.01",
   "published_at": "2026-11-15T17:10:42.000Z",
   "assets": [
     {
       "name": "WiiCompiled-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 392533971,
+      "digest": "sha256:a4a3ad881e66c07d6b293111a607a01ef6a2012b8ddc88ccfee421d64aaccd13",
       "browser_download_url": "https://github.com/nvd123-YT/MarioKartWiiCompiled-Enhanced/releases/download/v1.01/WiiCompiled-Setup.exe",
       "platform": "windows"
+    },
+    {
+      "name": "WiiCompiled-Setup-x86_64.AppImage",
+      "size": 247470584,
+      "digest": "sha256:0d1a4ca1159515eaf6c9d0bd0e5433c5364437a4f7d238eebd9dccc64f4b518a",
+      "browser_download_url": "https://github.com/nvd123-YT/MarioKartWiiCompiled-Enhanced/releases/download/v1.01/WiiCompiled-Setup-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "WiiCompiled-Setup.dmg",
+      "size": 320456919,
+      "digest": "sha256:5c583270c82754b42241e350dd7934d80425fb91e80b002c7b6e4c8f3a8ecfac",
+      "browser_download_url": "https://github.com/nvd123-YT/MarioKartWiiCompiled-Enhanced/releases/download/v1.01/WiiCompiled-Setup.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c98d89221e31d9123ebe8a0cd91372ff2a143eb3db985c59ad2e2cc72feec131\"",
+    "fetched_at": "2026-12-11T07:36:19.745Z",
+    "description": "mario kart wiicompiled fork but better... or worse... who knows at this point haha?",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-15T17:12:45.000Z",
+    "archived": false
+  }
 }

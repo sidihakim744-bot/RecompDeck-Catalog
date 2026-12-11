@@ -1,18 +1,28 @@
 {
   "repository": "Tzeentchnet/MetalGearAcid-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"babcd12f3114ac7e5a36ad3bfdd9738012af6cbb28ba172a1db5187d87218f5e\"",
+  "fetched_at": "2026-12-11T07:42:45.088Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "Metal Gear Acid Recomp v0.3.0",
   "published_at": "2026-12-02T02:05:18.000Z",
   "assets": [
     {
       "name": "MetalGearAcid-Recomp-v0.3.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7253370,
+      "digest": "sha256:281941e8d4b7bfcf5b76c7fe7aafc5263d5617535df1f40f8a1e9f172a5291a4",
       "browser_download_url": "https://github.com/Tzeentchnet/MetalGearAcid-Recomp/releases/download/v0.3.0/MetalGearAcid-Recomp-v0.3.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"76e7432e213753756971b9796862c02ff9fe4baeb5c4fa76260b1dff1db8933a\"",
+    "fetched_at": "2026-12-11T07:42:45.088Z",
+    "description": "Experimental source-only Windows static recompilation of Metal Gear Acid (ULUS-10006)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-02T02:04:47.000Z",
+    "archived": false
+  }
 }

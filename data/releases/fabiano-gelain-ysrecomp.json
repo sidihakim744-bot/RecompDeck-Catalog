@@ -1,18 +1,28 @@
 {
   "repository": "Fabiano-Gelain/YsRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2ef0afb978f1cbb11210053285c018ea0ec0fd2a511f225d1e3f51e3cac1c9e1\"",
+  "fetched_at": "2026-12-11T07:29:09.355Z",
   "tag_name": "v1.2",
-  "name": "v1.2",
+  "name": "YsRecomp 1.2",
   "published_at": "2026-12-04T01:33:40.000Z",
   "assets": [
     {
       "name": "YsRecomp.zip",
-      "size": null,
-      "digest": null,
+      "size": 29238212,
+      "digest": "sha256:8186706408392e9195f352ec546100a4526f856d2eaa43b36244a57966555be0",
       "browser_download_url": "https://github.com/Fabiano-Gelain/YsRecomp/releases/download/v1.2/YsRecomp.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8dd69f1154e42dca6b2c7eda9d8b981041b6bbeab0e1bdd36de1e1079fe30f06\"",
+    "fetched_at": "2026-12-11T07:29:09.355Z",
+    "description": "YsRecomp: enhanced PC port of Ys Book I & II",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-06T23:37:37.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,29 @@
 {
   "repository": "krystalgamer/spidey-decomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:33:10.126Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fe30d06b80f8a1a305c7bc066e36abeabe7490aeaf8ee054f17397dd8e720fe1\"",
+    "fetched_at": "2026-12-11T07:33:10.126Z",
+    "description": "Decompilation of Neversoft's Spider-Man game (PC PORT)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "decomp",
+      "decompilation",
+      "spider-man"
+    ],
+    "pushed_at": "2026-10-07T19:42:57.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:33:10.126Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

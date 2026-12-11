@@ -1,18 +1,34 @@
 {
   "repository": "Spaced1127/SpongeBobRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"353a082778ba18371bb4741ed434142a2348e6055da26d1c95f1c298aa042407\"",
+  "fetched_at": "2026-12-11T07:40:30.181Z",
   "tag_name": "v0.1.8",
-  "name": "v0.1.8",
+  "name": "SpongeBobRecomp v0.1.8",
   "published_at": "2026-11-17T08:01:36.000Z",
   "assets": [
     {
       "name": "SpongeBobRecomp-v0.1.8-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28817632,
+      "digest": "sha256:1deb607039ec229dd49a9e3d2e362b1c1dc5da00abb0a94f35e2c05bad00ca07",
       "browser_download_url": "https://github.com/Spaced1127/SpongeBobRecomp/releases/download/v0.1.8/SpongeBobRecomp-v0.1.8-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b95a70936ef923096bb4141eb62f460670023af0c43d9f8f0571f1aeb8e7f64d\"",
+    "fetched_at": "2026-12-11T07:40:30.181Z",
+    "description": "Standalone PC static recompilation of SpongeBob SquarePants: Revenge of the Flying Dutchman (GameCube). No game assets included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "dolphin",
+      "gamecube",
+      "pc-port",
+      "spongebob",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-17T08:02:52.000Z",
+    "archived": false
+  }
 }

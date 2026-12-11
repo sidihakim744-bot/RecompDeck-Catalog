@@ -1,18 +1,42 @@
 {
   "repository": "nvd123-YT/ApeEscapeRecompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2351d545d3087708581dc86b3cc715b0c638205a63c78664ae3a594dbfe85d3b\"",
+  "fetched_at": "2026-12-11T07:36:17.075Z",
   "tag_name": "macos-nightly",
-  "name": "macos-nightly",
+  "name": "Nightly",
   "published_at": "2026-10-15T22:28:50.000Z",
   "assets": [
     {
       "name": "ApeEscapeRecomp-v2.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 46108640,
+      "digest": "sha256:5c1f0a2b0b6262b9611b8343fdda28b7c31251858b0a1c30e2acfe37b1ce5930",
       "browser_download_url": "https://github.com/nvd123-YT/ApeEscapeRecompiled/releases/download/macos-nightly/ApeEscapeRecomp-v2.0.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ApeEscapeRecomp-v2.0.0-linux-x86_64.AppImage",
+      "size": 49297912,
+      "digest": "sha256:81deda8afd12c4f69db85dfc6e7194787c63cc19210a2a1f9f08bced7be71b1e",
+      "browser_download_url": "https://github.com/nvd123-YT/ApeEscapeRecompiled/releases/download/macos-nightly/ApeEscapeRecomp-v2.0.0-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "ApeEscapeRecomp-v2.0.0-macos-arm64.dmg",
+      "size": 72451479,
+      "digest": "sha256:19b70b358945196a1fc26e46b42e387caef9b5d1f02e1a3a8c3a8c4eb5431fbe",
+      "browser_download_url": "https://github.com/nvd123-YT/ApeEscapeRecompiled/releases/download/macos-nightly/ApeEscapeRecomp-v2.0.0-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4796c7e4ada4cb3498f3d507a8b16c366c70302deab6f8faf75c6a68ecc36702\"",
+    "fetched_at": "2026-12-11T07:36:17.075Z",
+    "description": "Better version of the Ape Escape recomp. Also making it available on MacOS for the first time ever.",
+    "homepage": "https://nvd123-yt.github.io/ApeEscapeRecompiled/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-25T02:53:50.000Z",
+    "archived": false
+  }
 }

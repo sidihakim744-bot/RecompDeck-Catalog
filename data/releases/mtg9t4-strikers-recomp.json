@@ -1,25 +1,38 @@
 {
   "repository": "MTG9T4/strikers-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"42604dde28a519009f6bf8836cc97dcf42a0f980e5e6d39e0ad253880d3cfa39\"",
+  "fetched_at": "2026-12-11T07:35:30.673Z",
   "tag_name": "v0.2.3",
-  "name": "v0.2.3",
+  "name": "Strikers Recomp 0.2.3",
   "published_at": "2026-11-26T03:59:14.000Z",
   "assets": [
     {
       "name": "StrikersRecomp-0.2.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 125787653,
+      "digest": "sha256:d4f52b0d150dcdaa3b83719f96886e5d50d5dcbb7f4c1e44b51e3b21fc35f406",
       "browser_download_url": "https://github.com/MTG9T4/strikers-recomp/releases/download/v0.2.3/StrikersRecomp-0.2.3-windows-x64.zip",
       "platform": "windows"
-    },
-    {
-      "name": "StrikersRecomp-0.3.0-rc.2-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/MTG9T4/strikers-recomp/releases/download/v0.2.3/StrikersRecomp-0.3.0-rc.2-linux-x64.tar.gz",
-      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4cdd20b21988bdfa620cb417d989cc82aebe959c0d73e345d65190fd319414c9\"",
+    "fetched_at": "2026-12-11T07:35:30.673Z",
+    "description": "Static recompilation of Mario Strikers: Battle League to native Windows. Bring your own game: setup takes the ExeFS and RomFS you extracted from your own Switch; no game code, data, artwork or keys included, and nothing is decrypted.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "aarch64",
+      "mario-strikers",
+      "nintendo-switch",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-04T08:18:29.000Z",
+    "archived": false
+  }
 }

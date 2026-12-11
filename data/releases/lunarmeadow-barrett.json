@@ -1,18 +1,49 @@
 {
   "repository": "lunarmeadow/barrett",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2e1d77009c7fc036916d1f42c8b1ff46191f987a85b21724526da2a65998796c\"",
+  "fetched_at": "2026-12-11T07:33:49.013Z",
   "tag_name": "v1.3.1-beta",
-  "name": "v1.3.1-beta",
+  "name": "Barrett v1.3.1-beta",
   "published_at": "2026-11-30T20:16:51.000Z",
   "assets": [
     {
       "name": "barrett-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1924887,
+      "digest": "sha256:680a496922cd76e1f76a1ef76e4de1717d105a37cf6c4f18d5424c7949b2efa4",
       "browser_download_url": "https://github.com/lunarmeadow/barrett/releases/download/v1.3.1-beta/barrett-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "barrett-linux.zip",
+      "size": 906088,
+      "digest": "sha256:f7821bd9ab841f86568ad518798401c552f8e60788646fa2fdde268ccf61bb8c",
+      "browser_download_url": "https://github.com/lunarmeadow/barrett/releases/download/v1.3.1-beta/barrett-linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "barrett-macOS.zip",
+      "size": 909466,
+      "digest": "sha256:fc09824cb03413dca41f3dde17bf54bf7446334df7f347ffbeba5e83e23f867a",
+      "browser_download_url": "https://github.com/lunarmeadow/barrett/releases/download/v1.3.1-beta/barrett-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c059fdfb4da004370b1a282798f5d74afef4e344c009a070dcb183ccbf709b6e\"",
+    "fetched_at": "2026-12-11T07:33:49.013Z",
+    "description": "A modern Rise of the Triad source port deep in features and enhancements.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "c",
+      "fps",
+      "games",
+      "rise-of-the-triad",
+      "rott",
+      "source-port"
+    ],
+    "pushed_at": "2026-12-08T01:01:36.000Z",
+    "archived": false
+  }
 }

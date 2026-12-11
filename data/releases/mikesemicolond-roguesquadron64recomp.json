@@ -1,25 +1,66 @@
 {
   "repository": "MikeSemicolonD/RogueSquadron64Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v1.0.2",
-  "name": "v1.0.2",
-  "published_at": "2026-12-07T14:07:10.000Z",
+  "etag": "W/\"3b28a852a7c599f9da5bdc2d2f08562a7437218f7ab20daf704fd3bbee9e2326\"",
+  "fetched_at": "2026-12-11T07:34:43.078Z",
+  "tag_name": "v1.0.3",
+  "name": "v1.0.3",
+  "published_at": "2026-12-11T00:48:07.000Z",
   "assets": [
     {
-      "name": "RogueSquadron64Recomp-windows-x64-v1.0.2.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.2/RogueSquadron64Recomp-windows-x64-v1.0.2.zip",
+      "name": "RogueSquadron64Recomp-windows-x64-v1.0.3.zip",
+      "size": 25154867,
+      "digest": "sha256:b61d9504e2ee8c3deea3d3a56ccfab4e1e953faa225ef9f7857e5afdbf6d3780",
+      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.3/RogueSquadron64Recomp-windows-x64-v1.0.3.zip",
       "platform": "windows"
     },
     {
-      "name": "RogueSquadron64Recomp-android-arm64-v1.0.2.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.2/RogueSquadron64Recomp-android-arm64-v1.0.2.apk",
+      "name": "RogueSquadron64Recomp-v1.0.3-x86_64.AppImage",
+      "size": 12057080,
+      "digest": "sha256:e4c89dc24322d8ce689124f119daf5a663c6578b9f2fa3a77829a4c41f1a563f",
+      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.3/RogueSquadron64Recomp-v1.0.3-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "RogueSquadron64Recomp-macos-v1.0.3.zip",
+      "size": 18261933,
+      "digest": "sha256:eb16abe163feca4d5297d1bddc0aab230e6213a89deb2d23298dd00a4f23f5a1",
+      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.3/RogueSquadron64Recomp-macos-v1.0.3.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "RogueSquadron64Recomp-android-arm64-v1.0.3.apk",
+      "size": 17111977,
+      "digest": "sha256:8b435b5ef5f7e1ad6db87744ff82ff4e800a86948255d3cf66477c3ad9ccb9fb",
+      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.3/RogueSquadron64Recomp-android-arm64-v1.0.3.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8ae6411dbfc9dea62bbeb386df0d315e41eec84dbbef1c410febc2192ef96e12\"",
+    "fetched_at": "2026-12-11T07:34:43.078Z",
+    "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
+    "homepage": "https://mikesemicolond.github.io/RogueSquadron64Recomp/",
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "arm64",
+      "armhf",
+      "i386",
+      "linux",
+      "macos",
+      "n64",
+      "n64recomp",
+      "nintendo-64",
+      "recomp",
+      "recompilation",
+      "rt64",
+      "static-recompilation",
+      "windows",
+      "x86",
+      "x86-64"
+    ],
+    "pushed_at": "2026-12-11T00:51:26.000Z",
+    "archived": false
+  }
 }

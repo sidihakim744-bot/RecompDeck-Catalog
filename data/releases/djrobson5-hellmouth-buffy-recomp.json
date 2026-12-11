@@ -1,25 +1,42 @@
 {
   "repository": "djrobson5/Hellmouth-buffy-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9bd16d6a5edad5638cdb0e21a9f9b195cf40badd53831476ea8dd49828d5d7c4\"",
+  "fetched_at": "2026-12-11T07:28:01.737Z",
   "tag_name": "v0.4.1",
-  "name": "v0.4.1",
+  "name": "Hellmouth 0.4.1 (experimental)",
   "published_at": "2026-12-02T05:26:40.000Z",
   "assets": [
     {
-      "name": "Hellmouth-0.4.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/djrobson5/Hellmouth-buffy-recomp/releases/download/v0.4.1/Hellmouth-0.4.1-windows-x64.zip",
+      "name": "Hellmouth-0.4.1-macos-arm64.zip",
+      "size": 59322961,
+      "digest": "sha256:11256a3cf9832373d5c65e738aac8b108184942c185dce616e8b4ae41e59c718",
+      "browser_download_url": "https://github.com/djrobson5/Hellmouth-buffy-recomp/releases/download/v0.4.1/Hellmouth-0.4.1-macos-arm64.zip",
       "platform": "windows"
     },
     {
-      "name": "Hellmouth-0.4.1-macos-arm64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/djrobson5/Hellmouth-buffy-recomp/releases/download/v0.4.1/Hellmouth-0.4.1-macos-arm64.zip",
-      "platform": "macos"
+      "name": "Hellmouth-0.4.1-windows-x64.zip",
+      "size": 57954475,
+      "digest": "sha256:bf1fb5b73eef1ff03447ad65a8aeb126d3f40278758a02e4b72c91f3568c0089",
+      "browser_download_url": "https://github.com/djrobson5/Hellmouth-buffy-recomp/releases/download/v0.4.1/Hellmouth-0.4.1-windows-x64.zip",
+      "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1dcb15c39a541dc4f65d6292311adb7705055ef123a3d39fb5eb8bfd2c01f84d\"",
+    "fetched_at": "2026-12-11T07:28:01.737Z",
+    "description": "Buffy the Vampire Slayer (Xbox, 2002) running natively on Apple Silicon Macs and Windows, by static recompilation, with built-in achievements. Bring your own disc: no game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "apple-silicon",
+      "buffy-the-vampire-slayer",
+      "macos",
+      "moltenvk",
+      "static-recompilation",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-08T04:07:30.000Z",
+    "archived": false
+  }
 }

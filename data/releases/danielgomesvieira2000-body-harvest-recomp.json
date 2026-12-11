@@ -1,18 +1,35 @@
 {
   "repository": "danielgomesvieira2000/body-harvest-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a6b0217c87a3bba26402636e887845271d694afc849cb4b39802c9fcc9cd7729\"",
+  "fetched_at": "2026-12-11T07:27:28.687Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "0.1.0 — First release",
   "published_at": "2026-09-17T15:33:03.000Z",
   "assets": [
     {
       "name": "body-harvest-recomp-0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 17963566,
+      "digest": "sha256:dd1ab059cb729f8657b2efb352e535b60fad0881eb93e11c1f7a1775c94e693b",
       "browser_download_url": "https://github.com/danielgomesvieira2000/body-harvest-recomp/releases/download/v0.1.0/body-harvest-recomp-0.1.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "body-harvest-recomp-0.1.0-linux-x86_64.tar.gz",
+      "size": 7008349,
+      "digest": "sha256:8dff5bd617f419e791d536fa0d84b9fbfbc4ac7faa543f458f6c86b30598499f",
+      "browser_download_url": "https://github.com/danielgomesvieira2000/body-harvest-recomp/releases/download/v0.1.0/body-harvest-recomp-0.1.0-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9c8ba99c7eedd111991d2f79e6ec5750344690838813aa0acee91dfb5c18d181\"",
+    "fetched_at": "2026-12-11T07:27:28.687Z",
+    "description": "Body Harvest: Recompiled - a native PC port of Body Harvest (N64) built with N64Recomp, RT64 and RecompFrontend. Bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-17T15:32:11.000Z",
+    "archived": false
+  }
 }

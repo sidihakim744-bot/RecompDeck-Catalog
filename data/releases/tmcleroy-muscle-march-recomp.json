@@ -1,32 +1,57 @@
 {
   "repository": "tmcleroy/muscle-march-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:42:22.146Z",
   "tag_name": "v0.1.0-beta.5",
-  "name": "v0.1.0-beta.5",
+  "name": "Muscle March Recomp 0.1.0-beta.5",
   "published_at": "2026-10-12T03:13:37.000Z",
   "assets": [
     {
       "name": "MuscleMarch-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 9526383,
+      "digest": "sha256:26436cf51b454fb8fc42bc8ed3b017fc46a3b82bdd0609e26ecdc5cc19e8eff3",
       "browser_download_url": "https://github.com/tmcleroy/muscle-march-recomp/releases/download/v0.1.0-beta.5/MuscleMarch-windows.zip",
       "platform": "windows"
     },
     {
       "name": "MuscleMarch-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 10086904,
+      "digest": "sha256:0dc76576a52a27e361fe5f9bec79bd2fdf8fef67d02b9889587f5ebe6c6e40b4",
       "browser_download_url": "https://github.com/tmcleroy/muscle-march-recomp/releases/download/v0.1.0-beta.5/MuscleMarch-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "MuscleMarch-macOS.zip",
-      "size": null,
-      "digest": null,
+      "size": 12900480,
+      "digest": "sha256:a0fa489e2d520afcc6ac662e5c75363aff041de0295e5bd40c44170aebae9a6a",
       "browser_download_url": "https://github.com/tmcleroy/muscle-march-recomp/releases/download/v0.1.0-beta.5/MuscleMarch-macOS.zip",
       "platform": "macos"
+    },
+    {
+      "name": "MuscleMarch-android.apk",
+      "size": 44406068,
+      "digest": "sha256:ce90f2adbc398babc7833932048591833aa29461defb3746a24fd8f7a03497ae",
+      "browser_download_url": "https://github.com/tmcleroy/muscle-march-recomp/releases/download/v0.1.0-beta.5/MuscleMarch-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"61183decd47c16d1109f51075764474d969bf8ae7d08efc6e337afbbb1d6acf7\"",
+    "fetched_at": "2026-12-11T07:42:22.146Z",
+    "description": "Unofficial native PC port of Muscle March (WiiWare) via static recompilation: macOS, Linux, Steam Deck, Windows. Requires your own copy of the game. Beta.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "game-port",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "steam-deck",
+      "wii",
+      "wiiware"
+    ],
+    "pushed_at": "2026-10-15T15:06:27.000Z",
+    "archived": false
+  }
 }

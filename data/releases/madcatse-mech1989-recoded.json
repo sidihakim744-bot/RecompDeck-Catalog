@@ -1,18 +1,28 @@
 {
   "repository": "madcatse/Mech1989-Recoded",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"eaef6c9b6da57082a154202061b2ed46eff28a5ee79720172e78a0f84260d1c6\"",
+  "fetched_at": "2026-12-11T07:33:57.619Z",
   "tag_name": "v7",
-  "name": "v7",
+  "name": "Version 0.7.0",
   "published_at": "2026-12-07T15:47:39.000Z",
   "assets": [
     {
       "name": "Mech1989-Recoded-0.7.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2933225,
+      "digest": "sha256:c1eff823aa1d3cc20b31a24f7522071dc496ff9adca3bdac7b40247c510d005c",
       "browser_download_url": "https://github.com/madcatse/Mech1989-Recoded/releases/download/v7/Mech1989-Recoded-0.7.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"60cd71ba1edb0c2950fc022cf06aa0796c46f05a1c9e1b6d0b4251e45dffe7d0\"",
+    "fetched_at": "2026-12-11T07:33:57.619Z",
+    "description": "A recoded executable for Mechwarrior 1989 for PC.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-07T15:47:38.000Z",
+    "archived": false
+  }
 }

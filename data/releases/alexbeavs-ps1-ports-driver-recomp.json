@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/driver-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2aa2ba54b2c2f0da99a0cd3a249d042dfb78c8fd99d9c1c5b984fc91d09ec9b2\"",
+  "fetched_at": "2026-12-11T07:24:31.633Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "driver- Recompiled v0.3.8",
   "published_at": "2026-11-15T17:28:20.000Z",
   "assets": [
     {
       "name": "Driver-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47972864,
+      "digest": "sha256:bc901e086054b0c91f353abe495689b96012a1c08032378b77304c38b47501a6",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/driver-recomp/releases/download/v0.3.8/Driver-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Driver-Recomp-0.3.8-linux-x64.zip",
+      "size": 45778115,
+      "digest": "sha256:cc5405ce67c0677dc390e1417ac68b60fbeaa6a6bbdc4db4bedf4df7d3465b0a",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/driver-recomp/releases/download/v0.3.8/Driver-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Driver-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43058265,
+      "digest": "sha256:4170d56e70879bffd5b917f81b3aa43060f9bdbc396b30c3b3c3c7773b9a87ea",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/driver-recomp/releases/download/v0.3.8/Driver-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2ac7b233e22f21cf1d7716f086ab56ae8155cf66bf8468965d059fb3c8338e90\"",
+    "fetched_at": "2026-12-11T07:24:31.633Z",
+    "description": "Source-only Windows setup host for Driver; Wave 2 release draft.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:20:14.000Z",
+    "archived": false
+  }
 }

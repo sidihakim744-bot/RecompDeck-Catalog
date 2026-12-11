@@ -1,25 +1,49 @@
 {
   "repository": "MGZeroes/Robotron64Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e213e547a02547eb66d5b9eb5819c696dd0a4e922feee1cf2e2b8a556d834e38\"",
+  "fetched_at": "2026-12-11T07:34:38.163Z",
   "tag_name": "v1.0-release",
-  "name": "v1.0-release",
+  "name": "Robotron 64: Recompiled 1.0.0",
   "published_at": "2026-11-03T06:11:07.000Z",
   "assets": [
     {
       "name": "Robotron64Recompiled-1.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15301717,
+      "digest": "sha256:4ec2eeb5784a124d920d1cf81566a59a00bc2069e44844dd9c3f4261d9bf133b",
       "browser_download_url": "https://github.com/MGZeroes/Robotron64Recompiled/releases/download/v1.0-release/Robotron64Recompiled-1.0.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Robotron64Recompiled-1.0.0-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 6560602,
+      "digest": "sha256:597af1d6ff0ae058cbf4e6e5e02f9e98fdfec2a245cca5d1f54cd9b5495dedf6",
       "browser_download_url": "https://github.com/MGZeroes/Robotron64Recompiled/releases/download/v1.0-release/Robotron64Recompiled-1.0.0-linux-x64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "Robotron64Recompiled-1.0.0-android-arm64.apk",
+      "size": 7607013,
+      "digest": "sha256:666577e9df8ef94d4bc3b3520a4bc149865d85085e3fa97653f3cd98dba29183",
+      "browser_download_url": "https://github.com/MGZeroes/Robotron64Recompiled/releases/download/v1.0-release/Robotron64Recompiled-1.0.0-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0fbf9013324e054424089532bfdb2b2180211512f9f33fb6e1328357204be5f4\"",
+    "fetched_at": "2026-12-11T07:34:38.163Z",
+    "description": "Native port of Robotron 64 (N64) for Windows, Linux and Android, built with N64: Recompiled. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "game-port",
+      "n64",
+      "n64recomp",
+      "robotron",
+      "rt64",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-02T00:46:45.000Z",
+    "archived": false
+  }
 }

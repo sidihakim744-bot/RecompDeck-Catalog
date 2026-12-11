@@ -1,32 +1,42 @@
 {
   "repository": "ProjectHorizons/Horizons",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"861d31235f37665e3b22dfc71f599d520fee7908b872cc0da320f01590c92a8e\"",
+  "fetched_at": "2026-12-11T07:38:03.872Z",
   "tag_name": "v1.0.0",
   "name": "v1.0.0",
   "published_at": "2026-12-08T21:15:18.000Z",
   "assets": [
     {
       "name": "ProjectHorizons-1.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 205461035,
+      "digest": "sha256:435b2da1376db76366023d21099f25f455328094e3af065dda53bb475ca4186d",
       "browser_download_url": "https://github.com/ProjectHorizons/Horizons/releases/download/v1.0.0/ProjectHorizons-1.0.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "ProjectHorizons-1.0.0-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 123755363,
+      "digest": "sha256:503a9d1e2d65443238c8455e29fec4012a5804dac117eb41669baabf8e805756",
       "browser_download_url": "https://github.com/ProjectHorizons/Horizons/releases/download/v1.0.0/ProjectHorizons-1.0.0-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "ProjectHorizons-1.0.0-macOS-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 127853567,
+      "digest": "sha256:56f11d6b78d4faef2746ed9ebf8edcee67ead54312743947cc393e99b5de1b5a",
       "browser_download_url": "https://github.com/ProjectHorizons/Horizons/releases/download/v1.0.0/ProjectHorizons-1.0.0-macOS-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"97bc7030a05b10913c49cda4995fa421021db7beff58a56ae98c4ef688bb8dd9\"",
+    "fetched_at": "2026-12-11T07:38:03.872Z",
+    "description": "Project Horizons: a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T05:26:17.000Z",
+    "archived": false
+  }
 }

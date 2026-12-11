@@ -1,18 +1,49 @@
 {
   "repository": "Grissyelda/dx-rust",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:30:13.260Z",
   "tag_name": "v0.14.0",
-  "name": "v0.14.0",
+  "name": "v0.14.0 - Optimization and Stability; Early TNM Support",
   "published_at": "2026-11-24T20:27:12.000Z",
   "assets": [
     {
       "name": "dxrust-14-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 39181600,
+      "digest": "sha256:97301bd0c6df5222f59fbd6ea17747ee197308e19c53121949b93adbed7dd130",
       "browser_download_url": "https://github.com/Grissyelda/dx-rust/releases/download/v0.14.0/dxrust-14-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "dxrust-14-linux-x64.tar.gz",
+      "size": 44816282,
+      "digest": "sha256:c6332b427309136b3c238f100b296e05b1b78187b05cd8069236e7228936bbbe",
+      "browser_download_url": "https://github.com/Grissyelda/dx-rust/releases/download/v0.14.0/dxrust-14-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "dxrust-14-macos.zip",
+      "size": 35195465,
+      "digest": "sha256:17d4549d65324b51d4b6b28c272da9983552c070cd0ebf6a74dd56c09dc5a2a4",
+      "browser_download_url": "https://github.com/Grissyelda/dx-rust/releases/download/v0.14.0/dxrust-14-macos.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "dxrust-14-android.apk",
+      "size": 43119415,
+      "digest": "sha256:21653be097d52e6b4f8ae544d5b4b2daa7109fdc1f188f0cecd1b1e4597d6670",
+      "browser_download_url": "https://github.com/Grissyelda/dx-rust/releases/download/v0.14.0/dxrust-14-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3b5332945e5de2395129006d7f9657a3a70f64f0bc7fa89255abd97aa1d43691\"",
+    "fetched_at": "2026-12-11T07:30:13.260Z",
+    "description": "A ground-up rewrite of the original Deux Ex in Rust for Bevy",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T02:17:29.000Z",
+    "archived": false
+  }
 }

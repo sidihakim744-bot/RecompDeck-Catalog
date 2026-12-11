@@ -1,7 +1,7 @@
 {
   "repository": "Peterrppl/Ghostship",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:37:39.282Z",
   "tag_name": "v3.0.0-conquistas-1",
   "name": "v3.0.0-conquistas-1",
   "published_at": "2026-12-06T21:23:58.000Z",
@@ -14,5 +14,10 @@
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "upstream-import",
+  "error": {
+    "at": "2026-12-11T07:37:39.282Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

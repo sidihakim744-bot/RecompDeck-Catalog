@@ -1,18 +1,42 @@
 {
   "repository": "johnatan28/GabrielRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f2d4f4b95bfd9501c15243645c352f0f0af2b9e3603fe6a15381ef2aa6e1c16a\"",
+  "fetched_at": "2026-12-11T07:32:05.648Z",
   "tag_name": "v0.1.3",
-  "name": "v0.1.3",
+  "name": "GabrielRecomp v0.1.3 (test release)",
   "published_at": "2026-12-09T03:59:25.000Z",
   "assets": [
     {
       "name": "GabrielRecomp-v0.1.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 95787273,
+      "digest": "sha256:95c60f0051f1796d42182d2f5379b6f8389430106e4bac1d25a45cdb97b290ab",
       "browser_download_url": "https://github.com/johnatan28/GabrielRecomp/releases/download/v0.1.3/GabrielRecomp-v0.1.3-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f0bf268cdd48c1c7d1b3bce6043b463f1b8173af8b68bc0c194c24c33d89f8ea\"",
+    "fetched_at": "2026-12-11T07:32:05.648Z",
+    "description": "GabrielRecomp — Van Helsing (2004, original Xbox) static recompilation into a native Windows PC port, built on xboxrecomp. Bring your own disc: no game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "direct3d8",
+      "game-preservation",
+      "native-port",
+      "original-xbox",
+      "pc-port",
+      "recomp",
+      "recomplauncher",
+      "reverse-engineering",
+      "static-recompilation",
+      "van-helsing",
+      "x86",
+      "xbox",
+      "xboxrecomp"
+    ],
+    "pushed_at": "2026-12-09T04:06:19.000Z",
+    "archived": false
+  }
 }

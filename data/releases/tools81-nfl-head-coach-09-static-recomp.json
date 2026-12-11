@@ -1,18 +1,30 @@
 {
   "repository": "tools81/nfl-head-coach-09-static-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f1222caf2f4f9949c4c835aec263e26b919d2e6bbed137349f4f7b58beb8e69d\"",
+  "fetched_at": "2026-12-11T07:42:28.347Z",
   "tag_name": "v1.12.0",
-  "name": "v1.12.0",
+  "name": "v1.12.0: Xenia game patches",
   "published_at": "2026-12-02T21:19:40.000Z",
   "assets": [
     {
       "name": "HC09Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 586240,
+      "digest": "sha256:7bd7724157673d8811b3668ca0775e06daa8dca9921226e537d78ac4f89c1f7c",
       "browser_download_url": "https://github.com/tools81/nfl-head-coach-09-static-recomp/releases/download/v1.12.0/HC09Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8a7d7e4d68844e3d561d7be86eda355cae3b50bc04c1749d300f9cc491f455f3\"",
+    "fetched_at": "2026-12-11T07:42:28.347Z",
+    "description": "Static recompilation of NFL Head Coach 09 (Xbox 360) to native Windows. Bring your own disc image.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-10T14:52:28.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "strider973/Einhander-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8bd75296d01ebf0407fc9f752285ce1957bdc861ddb3bdfcf29df89f55e2392a\"",
+  "fetched_at": "2026-12-11T07:40:51.837Z",
   "tag_name": "v0.1.3",
-  "name": "v0.1.3",
+  "name": "Einhander Recompiled v0.1.3",
   "published_at": "2026-08-29T11:47:17.000Z",
   "assets": [
     {
       "name": "einhander-0.1.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30154902,
+      "digest": "sha256:fdcb40a3e926ceb9c3b68507d3ef0cf3b51a454e1b8a438dd91f4108f08241bc",
       "browser_download_url": "https://github.com/strider973/Einhander-Recompiled/releases/download/v0.1.3/einhander-0.1.3-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "einhander-0.1.3-linux-x64.zip",
+      "size": 28121775,
+      "digest": "sha256:42450257042a30e7f9da55edf65ce5d4f8ea792adbd43e8fa2722ec68a857644",
+      "browser_download_url": "https://github.com/strider973/Einhander-Recompiled/releases/download/v0.1.3/einhander-0.1.3-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "einhander-0.1.3-macos-arm64.zip",
+      "size": 25567405,
+      "digest": "sha256:a0ddc312c92d193defcf67503f90078f8b5915f4f41c2d3cb47b5bd20e7c6f9a",
+      "browser_download_url": "https://github.com/strider973/Einhander-Recompiled/releases/download/v0.1.3/einhander-0.1.3-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b344e79340341dfaab172fa545ed4dafdaaf9db4f0d6c23b84de62ce11fea1c8\"",
+    "fetched_at": "2026-12-11T07:40:51.837Z",
+    "description": "Simple Recomp of EINHANDER",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-29T11:39:36.000Z",
+    "archived": false
+  }
 }

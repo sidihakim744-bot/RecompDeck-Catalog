@@ -1,18 +1,43 @@
 {
   "repository": "nacholuver1/Blitz-TheLeague-II-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1a643a610ffa9f432dd0b8d7f95c467c0779e7d7d520c1af3326facc2861f9f4\"",
+  "fetched_at": "2026-12-11T07:35:41.881Z",
   "tag_name": "v1.2.10",
-  "name": "v1.2.10",
+  "name": "Blitz II 1.2.10",
   "published_at": "2026-12-06T04:03:36.000Z",
   "assets": [
     {
       "name": "BlitzTheLeagueII-1.2.10-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 19134581,
+      "digest": "sha256:dd5b0dd22af309a3acac4fdf1aac291a6b100772e398037576a597eeaf8b79c9",
       "browser_download_url": "https://github.com/nacholuver1/Blitz-TheLeague-II-Recomp/releases/download/v1.2.10/BlitzTheLeagueII-1.2.10-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BlitzTheLeagueII-1.2.10-linux-x64.tar.gz",
+      "size": 21889657,
+      "digest": "sha256:0249d716def5bec85b9bcde54706ffa4a2454b26fd70bdbd1e7f76d385532a28",
+      "browser_download_url": "https://github.com/nacholuver1/Blitz-TheLeague-II-Recomp/releases/download/v1.2.10/BlitzTheLeagueII-1.2.10-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"30d00e7e8aac8f17cdbeaabadf2a5d360e2cb0bc2803b99c149f216ac4e7e286\"",
+    "fetched_at": "2026-12-11T07:35:41.881Z",
+    "description": "Native Windows & Linux port of Blitz: The League II (Xbox 360) via static recompilation with the ReXGlue SDK. No emulator, no game data included: bring your own disc dump.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "blitz-the-league",
+      "native-port",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-07T22:06:06.000Z",
+    "archived": false
+  }
 }

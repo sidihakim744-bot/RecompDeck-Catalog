@@ -1,18 +1,28 @@
 {
   "repository": "2ndstatus/JProjectRePlus",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5f98ce62ab2aac7fb9b40c7d944e17b7452242bf142a994dd11860de431e35a9\"",
+  "fetched_at": "2026-12-11T07:23:46.252Z",
   "tag_name": "v0.9.2-offline",
-  "name": "v0.9.2-offline",
+  "name": "J-Project Re:+ v0.9.2-beta OFFLINE",
   "published_at": "2026-12-07T22:56:40.000Z",
   "assets": [
     {
       "name": "J-Project-REplus-.v0.9.2-OFFLINE-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 33991432,
+      "digest": "sha256:5c8a02d95a6f6baca1cbf62540ba14c8b94bcb8272f7471315647ed3fc033737",
       "browser_download_url": "https://github.com/2ndstatus/JProjectRePlus/releases/download/v0.9.2-offline/J-Project-REplus-.v0.9.2-OFFLINE-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7657ffbe299fc8310eaf101c38528006515c5620c432ab07c698c92f914b3556\"",
+    "fetched_at": "2026-12-11T07:23:46.252Z",
+    "description": "J-Project Re:+ - Fan-Made Mod that changes & enhances the core gameplay of \"J-Stars Victory Vs.\"",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T07:13:59.000Z",
+    "archived": false
+  }
 }

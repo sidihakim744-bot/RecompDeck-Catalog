@@ -1,18 +1,35 @@
 {
   "repository": "captainj-sparrow/astral-chain-pc-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"75e9e434ffdf4a9d85af42a957378f2fc6a30612f1bc39c35e0783b9a8884a86\"",
+  "fetched_at": "2026-12-11T07:26:28.960Z",
   "tag_name": "1.25.1",
-  "name": "1.25.1",
+  "name": "v1.25.1 - Bugfix update",
   "published_at": "2026-12-02T07:50:16.000Z",
   "assets": [
     {
       "name": "Astral.Chain-Setup-1.25.1-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 238581998,
+      "digest": "sha256:215824877eeb6a9a5079c45cc0ec927f84afdb451cdc652f178d21aad0d833f1",
       "browser_download_url": "https://github.com/captainj-sparrow/astral-chain-pc-recomp/releases/download/1.25.1/Astral.Chain-Setup-1.25.1-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Astral-Chain-Setup-1.25.1-x86_64.AppImage",
+      "size": 276765176,
+      "digest": "sha256:2a1c1ad7ca64bb647f18924493358d283fb0a6262697f4a02f540ff6275645b3",
+      "browser_download_url": "https://github.com/captainj-sparrow/astral-chain-pc-recomp/releases/download/1.25.1/Astral-Chain-Setup-1.25.1-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"525b2c5b41996d6ef54f4e34dc8922c68d858c30461ec78616700cbd51f6a637\"",
+    "fetched_at": "2026-12-11T07:26:28.960Z",
+    "description": "Static recompilation of Astral Chain to native Windows, with a Vulkan renderer. Game files not included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-04T16:47:31.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Berry-Wilson/Drakengard-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"81e6302f19489c48a09cccfbce59daee83333d055ea6b4fe87ed3b9946eba8f6\"",
+  "fetched_at": "2026-12-11T07:25:45.035Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Drakengard-PC Version 1",
   "published_at": "2026-11-17T03:52:16.000Z",
   "assets": [
     {
       "name": "DrakengardPC-v1.0.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 114023341,
+      "digest": "sha256:69cf7877ab4b2ec6d2c269db1dd2b94ede4d40e454361ae324e5563917c8da94",
       "browser_download_url": "https://github.com/Berry-Wilson/Drakengard-PC/releases/download/v1.0.0/DrakengardPC-v1.0.0-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f26de3dc81a0f92768cf4f3cb434b4cdb4ae10fe7e0a0330c4a2a1df4a09b350\"",
+    "fetched_at": "2026-12-11T07:25:45.035Z",
+    "description": "Static Recompilation of Drakengard (PS2, USA, SLUS-20732)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T05:51:41.000Z",
+    "archived": false
+  }
 }

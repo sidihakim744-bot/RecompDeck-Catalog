@@ -1,32 +1,42 @@
 {
   "repository": "rubble-za/Caligo-Chaser-DX",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:39:08.808Z",
   "tag_name": "v0.6.5",
-  "name": "v0.6.5",
+  "name": "Caligo Chaser DX 0.6.5 (Windows + Android + Linux, pre-release)",
   "published_at": "2026-10-28T13:29:26.000Z",
   "assets": [
     {
       "name": "CaligoChaserDX-v0.6.5-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 2425483,
+      "digest": "sha256:19632dd31bdfbe2ab5aeb5f74cf503511c44225880661ff419f8f804a2bc81a2",
       "browser_download_url": "https://github.com/rubble-za/Caligo-Chaser-DX/releases/download/v0.6.5/CaligoChaserDX-v0.6.5-windows.zip",
       "platform": "windows"
     },
     {
       "name": "CaligoChaserDX-v0.6.5-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 2697720,
+      "digest": "sha256:0fd86acd41cc6910d008631768d668dbb35514440a08da049e0014896b531903",
       "browser_download_url": "https://github.com/rubble-za/Caligo-Chaser-DX/releases/download/v0.6.5/CaligoChaserDX-v0.6.5-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "CaligoChaserDX-v0.6.5-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 7154217,
+      "digest": "sha256:1f8ef01f51e3c6bf7f752885d3374ded978626167fac9ad0ec5919608febb9be",
       "browser_download_url": "https://github.com/rubble-za/Caligo-Chaser-DX/releases/download/v0.6.5/CaligoChaserDX-v0.6.5-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"90c8fe94594e2be84fe5dd99fe668901bc6df8653c5779ede1766b70ae6b7d94\"",
+    "fetched_at": "2026-12-11T07:39:08.808Z",
+    "description": "Caligo Chaser PC Port - desktop port of the Android game (bring your own APK and data)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-01T09:22:54.000Z",
+    "archived": false
+  }
 }

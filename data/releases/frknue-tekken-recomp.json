@@ -1,18 +1,28 @@
 {
   "repository": "frknue/tekken-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1771f0a45464eef5091061672d1d087cc9dcca86b56342c922d4370228963bcf\"",
+  "fetched_at": "2026-12-11T07:29:30.703Z",
   "tag_name": "v0.2.4",
-  "name": "v0.2.4",
+  "name": "Tekken 1 Recompiled 0.2.4",
   "published_at": "2026-11-06T11:02:42.000Z",
   "assets": [
     {
       "name": "Tekken1Recompiled-0.2.4.exe",
-      "size": null,
-      "digest": null,
+      "size": 28916481,
+      "digest": "sha256:0ebd6834b3f3f25970a59954f140ede2c99f7e2527249eb8e76e9a01be8649bd",
       "browser_download_url": "https://github.com/frknue/tekken-recomp/releases/download/v0.2.4/Tekken1Recompiled-0.2.4.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7a6d69270d2046a0c9872d6e2eae94e816c1ba7ab38bd1c1f0d89f826c0ad50d\"",
+    "fetched_at": "2026-12-11T07:29:30.703Z",
+    "description": "Classic Tekken as native Windows x64 programs with rollback online play. No game code or data included: bring your own disc image.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-06T11:02:42.000Z",
+    "archived": false
+  }
 }

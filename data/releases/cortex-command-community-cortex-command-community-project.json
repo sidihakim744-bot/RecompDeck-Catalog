@@ -1,18 +1,37 @@
 {
   "repository": "cortex-command-community/Cortex-Command-Community-Project",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d1df2f3dc653867f8c3e57ee7e099dce2da403520d420d719181b002ccf1a880\"",
+  "fetched_at": "2026-12-11T07:27:03.968Z",
   "tag_name": "v6.2.2",
-  "name": "v6.2.2",
+  "name": "Release v6.2.2",
   "published_at": "2024-02-24T20:50:50.000Z",
   "assets": [
     {
       "name": "CortexCommand.windows.zip",
-      "size": null,
+      "size": 278230795,
       "digest": null,
       "browser_download_url": "https://github.com/cortex-command-community/Cortex-Command-Community-Project/releases/download/v6.2.2/CortexCommand.windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CortexCommand.macos.zip",
+      "size": 266646693,
+      "digest": null,
+      "browser_download_url": "https://github.com/cortex-command-community/Cortex-Command-Community-Project/releases/download/v6.2.2/CortexCommand.macos.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aa4d74af29fc793edbcb0158b09bbfd2a6bedb5e8d9529a0ae6eb30d9b9a2f0a\"",
+    "fetched_at": "2026-12-11T07:27:03.968Z",
+    "description": "Cortex Command - Open Source under GNU AGPL v3",
+    "homepage": "https://cortex-command-community.github.io/",
+    "license": "AGPL-3.0",
+    "topics": [
+      "cortex-command"
+    ],
+    "pushed_at": "2026-12-03T18:22:33.000Z",
+    "archived": false
+  }
 }

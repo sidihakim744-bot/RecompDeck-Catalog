@@ -1,18 +1,35 @@
 {
   "repository": "MrWifi1143/PLA-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a5dda941deb8bd2c22701fe25c2006acdf9c7e66174b7b7942208500ab7c4dfa\"",
+  "fetched_at": "2026-12-11T07:35:08.979Z",
   "tag_name": "v1.4.0",
-  "name": "v1.4.0",
+  "name": "Legends: Arceus v1.4.0 (Windows + Linux)",
   "published_at": "2026-11-22T00:37:23.000Z",
   "assets": [
     {
       "name": "LZA-Recomp-PLA-windows-x64-v1.4.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 103366846,
+      "digest": "sha256:37df4a9c6c2b18f957ef3d924260635dad796ba6a1565407f964d98d51af854f",
       "browser_download_url": "https://github.com/MrWifi1143/PLA-Recomp/releases/download/v1.4.0/LZA-Recomp-PLA-windows-x64-v1.4.0.zip",
       "platform": "windows"
+    },
+    {
+      "name": "LZA-Recomp-PLA-linux-x86_64-v1.4.0.AppImage",
+      "size": 130550264,
+      "digest": "sha256:518367f1df1e648adb788000ffdb9cb94073acdac0fa247faed15e118257e046",
+      "browser_download_url": "https://github.com/MrWifi1143/PLA-Recomp/releases/download/v1.4.0/LZA-Recomp-PLA-linux-x86_64-v1.4.0.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bc3dfbbddd8e587ac6ff16aabb15e0e3fe28f43816f2166468658b4929a954c4\"",
+    "fetched_at": "2026-12-11T07:35:08.979Z",
+    "description": "PL:A Recomp releases (Pokémon Legends: Arceus for PC) - source: MrWifi1143/LZA-Recomp",
+    "homepage": "https://discord.gg/wxqppgye97",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-22T00:37:23.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,49 @@
 {
   "repository": "Raikaru/Izanagi",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bab8d33ab2beb015418708fb9ceaaa3abdc4c30676c88b41ac887af5e8d1e733\"",
+  "fetched_at": "2026-12-11T07:38:29.200Z",
   "tag_name": "v0.1.7.1",
   "name": "v0.1.7.1",
   "published_at": "2026-12-10T01:20:47.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "p4pc-win64-v0.1.7.1.zip",
+      "size": 37228874,
+      "digest": "sha256:97d13bbcd50093e46d06e07dbe2f56e7cc7709c4d7832d197f73dc0b26463fb6",
+      "browser_download_url": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.7.1/p4pc-win64-v0.1.7.1.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "p4pc-linux64-v0.1.7.1.AppImage",
+      "size": 56863224,
+      "digest": "sha256:ccc98d3d85e10e55730d3d77f39f8c75f8f1f0eb6baf63a509999a2e31d8f91a",
+      "browser_download_url": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.7.1/p4pc-linux64-v0.1.7.1.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "p4pc-macos-arm64-v0.1.7.1.zip",
+      "size": 26983235,
+      "digest": "sha256:07485e285588e05f7b22035b0644a5a0b6939d1ba43dc52fe599fe7e9d616030",
+      "browser_download_url": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.7.1/p4pc-macos-arm64-v0.1.7.1.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "p4pc-android-arm64-v0.1.7.1.apk",
+      "size": 67414795,
+      "digest": "sha256:fa69c615a16b595af79f66925a1e3ee2eb922e08390e14aa609e5a55d9e2f096",
+      "browser_download_url": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.7.1/p4pc-android-arm64-v0.1.7.1.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d70c861ad7e810d7e40b29f29e80ba3c079723bbce6705a55422e67a2fe39b30\"",
+    "fetched_at": "2026-12-11T07:38:29.200Z",
+    "description": "Native PC port of Persona 4 (PS2) — bring your own ISO. Playable, work in progress.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T07:27:06.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,49 @@
 {
   "repository": "OpenEnroth/OpenEnroth",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:36:52.164Z",
   "tag_name": "nightly",
   "name": "nightly",
   "published_at": "2026-09-28T18:33:48.000Z",
   "assets": [
     {
+      "name": "OpenEnroth_nightly_Windows_x86_RelWithDebInfo.zip",
+      "size": 34620037,
+      "digest": "sha256:2c1ebad599ea87ed6a0ec9ac62c6fd3dbc8b148fa0f2ceae1ce6f9201ef4ef4c",
+      "browser_download_url": "https://github.com/OpenEnroth/OpenEnroth/releases/download/nightly/OpenEnroth_nightly_Windows_x86_RelWithDebInfo.zip",
+      "platform": "windows"
+    },
+    {
       "name": "OpenEnroth_nightly_Linux_x86_64_RelWithDebInfo.flatpak",
-      "size": null,
-      "digest": null,
+      "size": 6314880,
+      "digest": "sha256:47ad0ac4924f43c690789bf7e93be6dcee1c12355db817e7e699be8240e53341",
       "browser_download_url": "https://github.com/OpenEnroth/OpenEnroth/releases/download/nightly/OpenEnroth_nightly_Linux_x86_64_RelWithDebInfo.flatpak",
       "platform": "linux"
     },
     {
       "name": "OpenEnroth_nightly_macOS_arm64_RelWithDebInfo.dmg",
-      "size": null,
-      "digest": null,
+      "size": 8159232,
+      "digest": "sha256:f4fbf849b1a8619bcb3b359c4ce799ee5696590887ea22b3241bfaf1d33c284e",
       "browser_download_url": "https://github.com/OpenEnroth/OpenEnroth/releases/download/nightly/OpenEnroth_nightly_macOS_arm64_RelWithDebInfo.dmg",
       "platform": "macos"
+    },
+    {
+      "name": "OpenEnroth_nightly_Android_universal_RelWithDebInfo.apk",
+      "size": 20578778,
+      "digest": "sha256:95647847977fbd03b04b47b722d57e4725505a02e530ff16be56e3a58c1bb0b1",
+      "browser_download_url": "https://github.com/OpenEnroth/OpenEnroth/releases/download/nightly/OpenEnroth_nightly_Android_universal_RelWithDebInfo.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"019c7cd538b23fb3dba127863d37a98b2df0ff3e6e8eae7ab1dce4c4dacacb99\"",
+    "fetched_at": "2026-12-11T07:36:52.164Z",
+    "description": "Open reimplementation of Might and Magic 6 7 8 game engine",
+    "homepage": null,
+    "license": "LGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T22:42:01.000Z",
+    "archived": false
+  }
 }

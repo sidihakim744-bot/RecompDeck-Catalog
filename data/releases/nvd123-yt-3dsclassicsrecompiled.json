@@ -1,32 +1,42 @@
 {
   "repository": "nvd123-YT/3DSClassicsRecompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"fc40ffa51f4f6190457806e641fba947df73c43560baecf6fbf6d1b4674ca000\"",
+  "fetched_at": "2026-12-11T07:36:15.948Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "3DS Classics Recompiled v1.0.0",
   "published_at": "2026-11-23T03:50:19.000Z",
   "assets": [
     {
       "name": "3DSClassicsRecompiled-windows-x86_64.exe",
-      "size": null,
-      "digest": null,
+      "size": 22610432,
+      "digest": "sha256:f08e98bb2e91e631912ba2887542ad507d15deb70bdf58bd459af505e2b9b246",
       "browser_download_url": "https://github.com/nvd123-YT/3DSClassicsRecompiled/releases/download/v1.0.0/3DSClassicsRecompiled-windows-x86_64.exe",
       "platform": "windows"
     },
     {
       "name": "3DSClassicsRecompiled-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 36542968,
+      "digest": "sha256:f3d028ac6503d51a2f9615455b4eb51dfdcb0ed50e222551e47272d760d053bb",
       "browser_download_url": "https://github.com/nvd123-YT/3DSClassicsRecompiled/releases/download/v1.0.0/3DSClassicsRecompiled-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "3DSClassicsRecompiled-macos-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 12964497,
+      "digest": "sha256:282f0e857f6581503f0bf77ef488326e94175ab350d54690a8f18fee6193719e",
       "browser_download_url": "https://github.com/nvd123-YT/3DSClassicsRecompiled/releases/download/v1.0.0/3DSClassicsRecompiled-macos-arm64.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8d1f902bfc0208c39f277917ca8d5f15f44b383ff4dc666c6b80dbf931a3da91\"",
+    "fetched_at": "2026-12-11T07:36:15.948Z",
+    "description": "6-in-1 Recompilation of Nintendo 3DS 3D classics line! so fucking stupid xDDDDDD",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-23T03:31:07.000Z",
+    "archived": false
+  }
 }

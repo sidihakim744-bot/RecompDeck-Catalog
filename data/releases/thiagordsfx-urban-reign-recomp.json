@@ -1,18 +1,35 @@
 {
   "repository": "thiagordsfx/urban-reign-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"85342dae10cbf90e96a6f0f3678c6f22f8917037def155a7a828909e13c8acdc\"",
+  "fetched_at": "2026-12-11T07:42:11.236Z",
   "tag_name": "v1.4.1",
-  "name": "v1.4.1",
+  "name": "Urban Reign PC Port 1.4.1",
   "published_at": "2026-10-29T15:18:42.000Z",
   "assets": [
     {
       "name": "UrbanReignPC-1.4.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 48806877,
+      "digest": "sha256:38ecaca40ace52f5fe6c987272c73a2fc7c71c3c7f018c6efd6198d95178b5c0",
       "browser_download_url": "https://github.com/thiagordsfx/urban-reign-recomp/releases/download/v1.4.1/UrbanReignPC-1.4.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "UrbanReignPC-1.4.1-linux-x86_64.tar.gz",
+      "size": 33069800,
+      "digest": "sha256:c285d588ed69aacdea94c358e5af847f7b7311b6c339de5ead6d6c72a8ff400c",
+      "browser_download_url": "https://github.com/thiagordsfx/urban-reign-recomp/releases/download/v1.4.1/UrbanReignPC-1.4.1-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3b5c639141c7ac4940185e95d6a08004ebaff9b535d62675204aa558f674fa0b\"",
+    "fetched_at": "2026-12-11T07:42:11.236Z",
+    "description": "Urban Reign (PS2) static recompilation: native PC port with 60 FPS, high resolution, HD textures and up to 8 players",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-04T03:27:29.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "dvilelaf/gradius",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7ffa96ad1bf0738e5aede8be9eef0fde9d2adbadfa8bee7a539d88b5db81a454\"",
+  "fetched_at": "2026-12-11T07:28:30.810Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-11-18T22:00:14.000Z",
   "assets": [
     {
       "name": "Gradius-0.1.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1730751,
+      "digest": "sha256:7c1bfda8175fc86a48b3b86a76a3598c50f0a66324665b0dea168ebf88dacfb5",
       "browser_download_url": "https://github.com/dvilelaf/gradius/releases/download/v0.1.0/Gradius-0.1.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "Gradius-0.1.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 2640376,
+      "digest": "sha256:c6a697184d68c66035a26dd1ca0cd94ec29c5ac6496847b40a2792059efe84c8",
       "browser_download_url": "https://github.com/dvilelaf/gradius/releases/download/v0.1.0/Gradius-0.1.0-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"389e518e3b993de8540ae9a42ec422eafb69a75b600c58b939bf59f27a67e56e\"",
+    "fetched_at": "2026-12-11T07:28:30.810Z",
+    "description": "Unofficial PC version (Windows, Linux) of Gradius for the NES. No game data included: bring your own copy.",
+    "homepage": null,
+    "license": "Apache-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-18T21:24:51.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "omegakatana92/DoDonPachi-Dai-Ou-Jou-Recomp-including-black-label",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c9eb8b71e1e48998b42de64e207ef73b65807c940b008c4bc63b4538b2f1b00d\"",
+  "fetched_at": "2026-12-11T07:36:37.816Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "DoDonPachi Dai Ou Jou v1.0.0",
   "published_at": "2026-11-15T00:55:18.000Z",
   "assets": [
     {
       "name": "DoDonPachiDaiOuJou-Windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1827304,
+      "digest": "sha256:e70f3f8adddc5f2d9e926275e6b19821a36a74a7b6fe74bdca68afae09163889",
       "browser_download_url": "https://github.com/omegakatana92/DoDonPachi-Dai-Ou-Jou-Recomp-including-black-label/releases/download/v1.0.0/DoDonPachiDaiOuJou-Windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "DoDonPachiDaiOuJou-SteamDeck-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 2292216,
+      "digest": "sha256:1c935641620cf33888d2a8794e710dd543f2c061a164867279129318d1f42ff7",
       "browser_download_url": "https://github.com/omegakatana92/DoDonPachi-Dai-Ou-Jou-Recomp-including-black-label/releases/download/v1.0.0/DoDonPachiDaiOuJou-SteamDeck-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"01852b929f6f1ae3fbda0e81062699ed6b1ef3a3ef8fd53e0cf56694a6d40c3f\"",
+    "fetched_at": "2026-12-11T07:36:37.816Z",
+    "description": "An open-source static recompilation project for CAVE's DoDonPachi Dai-Ou-Jou, including Black Label. Aims to translate the original game executable into native code while preserving the arcade experience and bringing both versions toward modern PC compatibility.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-15T04:10:12.000Z",
+    "archived": false
+  }
 }

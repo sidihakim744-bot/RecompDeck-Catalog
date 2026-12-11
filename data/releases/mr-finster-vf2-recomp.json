@@ -1,18 +1,53 @@
 {
   "repository": "mr-finster/vf2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"da21fe2ac7b7322b77bd91d74e57b69cffa1eebd21d05ff7e09f86bc52e35b27\"",
+  "fetched_at": "2026-12-11T07:35:04.942Z",
   "tag_name": "v0.1.26",
-  "name": "v0.1.26",
+  "name": "Virtua Fighter 2 Recomp v0.1.26",
   "published_at": "2026-12-07T23:43:38.000Z",
   "assets": [
     {
       "name": "VirtuaFighter2Recomp-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 10186985,
+      "digest": "sha256:1b81e3f7db65979bcbf22c7c57fbeb082b6478b379a07f84f1858b0ec7957ac3",
       "browser_download_url": "https://github.com/mr-finster/vf2-recomp/releases/download/v0.1.26/VirtuaFighter2Recomp-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "VirtuaFighter2Recomp-deck.tar.gz",
+      "size": 10107606,
+      "digest": "sha256:9aad964b5aab6d2ced3dd23bb4353e1b57eb8b7c30eb8f28bf855195fc8a8d51",
+      "browser_download_url": "https://github.com/mr-finster/vf2-recomp/releases/download/v0.1.26/VirtuaFighter2Recomp-deck.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "VirtuaFighter2Recomp-mac.zip",
+      "size": 13908164,
+      "digest": "sha256:86144ce6fddc1dbfbc1417cc807edde707bafa0b91c1e8100b79efdc134f16cf",
+      "browser_download_url": "https://github.com/mr-finster/vf2-recomp/releases/download/v0.1.26/VirtuaFighter2Recomp-mac.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d2fe10b68a7e34d442266353c2771ca1bb8d4f17e2de681a7a6e274002df9c6d\"",
+    "fetched_at": "2026-12-11T07:35:04.942Z",
+    "description": "Virtua Fighter 2 (Sega Model 2, 1994) for Mac, Windows and Steam Deck: the arcade's i960 program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf2.zip.",
+    "homepage": "https://vf2-recomp.pages.dev",
+    "license": null,
+    "topics": [
+      "arcade",
+      "fighting-game",
+      "recompilation",
+      "sega",
+      "sega-model-2",
+      "static-recompilation",
+      "steam-deck",
+      "virtua-fighter",
+      "virtua-fighter-2",
+      "widescreen"
+    ],
+    "pushed_at": "2026-12-07T23:43:22.000Z",
+    "archived": false
+  }
 }

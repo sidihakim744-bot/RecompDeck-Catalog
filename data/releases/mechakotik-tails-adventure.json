@@ -1,18 +1,55 @@
 {
   "repository": "mechakotik/tails-adventure",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6f521fa74aa70ba5fdb54e549ef5427d7bbddf6391afcd2689107766a5d9ffe3\"",
+  "fetched_at": "2026-12-11T07:34:33.478Z",
   "tag_name": "v0.3.2-1",
-  "name": "v0.3.2-1",
+  "name": "v0.3.2",
   "published_at": "2026-04-22T14:22:14.000Z",
   "assets": [
     {
       "name": "tails-adventure-v0.3.2-1-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 6625286,
+      "digest": "sha256:3dac0a4d470046b76a72d8e5d8f69afe766920d54f0585e69e5119db5702dd6e",
       "browser_download_url": "https://github.com/mechakotik/tails-adventure/releases/download/v0.3.2-1/tails-adventure-v0.3.2-1-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "tails-adventure-v0.3.2-1-linux-amd64.tar.xz",
+      "size": 4977016,
+      "digest": "sha256:74aa9d7a9ffbeb09a97f259f328135210b45823793e1011fbdb2c0afce848174",
+      "browser_download_url": "https://github.com/mechakotik/tails-adventure/releases/download/v0.3.2-1/tails-adventure-v0.3.2-1-linux-amd64.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "tails-adventure-v0.3.2-1-android.apk",
+      "size": 11663734,
+      "digest": "sha256:6ad893f1adc6ebc50b786529d763c3c91665fb02b53f7bedba12f1169b8a6893",
+      "browser_download_url": "https://github.com/mechakotik/tails-adventure/releases/download/v0.3.2-1/tails-adventure-v0.3.2-1-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bae3fbdce53cdaf558d984b268dacd4e0b3aac980e6318807d3e4c8bb616cda3\"",
+    "fetched_at": "2026-12-11T07:34:33.478Z",
+    "description": "Tails Adventure remade from the ground up for PC and Android",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "adventure",
+      "android",
+      "android-game",
+      "cpp",
+      "fangame",
+      "game",
+      "gamegear",
+      "linux-game",
+      "metroidvania",
+      "platformer",
+      "remake",
+      "sonic"
+    ],
+    "pushed_at": "2026-10-11T19:37:57.000Z",
+    "archived": false
+  }
 }

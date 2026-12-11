@@ -1,18 +1,35 @@
 {
   "repository": "n64hub/perfect-dark-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9c6b6b6b618f85119ea07b955de3d9bf99170fc2e558d77235a83d411bc8a1a8\"",
+  "fetched_at": "2026-12-11T07:35:37.739Z",
   "tag_name": "v0.1.16",
-  "name": "v0.1.16",
+  "name": "Perfect Dark: Recompiled v0.1.16",
   "published_at": "2026-11-18T12:03:46.000Z",
   "assets": [
     {
       "name": "PerfectDarkRecompiled-v0.1.16-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 19852173,
+      "digest": "sha256:f827645ebed44d1118ea6643e491e2d0590bd05a8bf8b1e3b1128c4a29781824",
       "browser_download_url": "https://github.com/n64hub/perfect-dark-recomp/releases/download/v0.1.16/PerfectDarkRecompiled-v0.1.16-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "PerfectDarkRecompiled-v0.1.16-linux-x64.tar.gz",
+      "size": 11010172,
+      "digest": "sha256:8dc3770a53295936163b22f35814ddf2285a4543bc4299d6362dcf316896fc58",
+      "browser_download_url": "https://github.com/n64hub/perfect-dark-recomp/releases/download/v0.1.16/PerfectDarkRecompiled-v0.1.16-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dc59171ff59d7c7da4a2d767bba3de0c54fa9cd683e80d9b1cba88f6b0cd8bd5\"",
+    "fetched_at": "2026-12-11T07:35:37.739Z",
+    "description": "AI-written static recompilation of Perfect Dark (N64, USA rev 1) for PC and the web. Bring your own ROM.",
+    "homepage": "https://n64hub.com/perfect-dark/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T12:34:48.000Z",
+    "archived": false
+  }
 }

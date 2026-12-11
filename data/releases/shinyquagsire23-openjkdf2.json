@@ -1,18 +1,35 @@
 {
   "repository": "shinyquagsire23/OpenJKDF2",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:39:54.581Z",
   "tag_name": "v0.9.9",
   "name": "v0.9.9",
   "published_at": "2026-07-05T21:02:29.000Z",
   "assets": [
     {
       "name": "nintendo-dsi-shareware-demo.zip",
-      "size": null,
-      "digest": null,
+      "size": 32155822,
+      "digest": "sha256:3ac84a9c33522f714ea9494c57e619bf18fc7b472d3db9b98682642aad0ff86d",
       "browser_download_url": "https://github.com/shinyquagsire23/OpenJKDF2/releases/download/v0.9.9/nintendo-dsi-shareware-demo.zip",
       "platform": "windows"
+    },
+    {
+      "name": "android-OpenJKDF2-arm64-v8a.apk",
+      "size": 4999097,
+      "digest": "sha256:103c7138a648e1f50d3d87d3221101bc3871d02157ef22933fbf134573a73527",
+      "browser_download_url": "https://github.com/shinyquagsire23/OpenJKDF2/releases/download/v0.9.9/android-OpenJKDF2-arm64-v8a.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ea7ac5919ef207153f56114694fc79899d2c54a91f1e0d6e42a16af81134f3c5\"",
+    "fetched_at": "2026-12-11T07:39:54.581Z",
+    "description": "A cross-platform reimplementation of JKDF2 in C",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T00:58:12.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "KraftMacAndChee/Mercenaries-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4ef8252b8df8265e2932974a0af4056119f309ae8fcdb80383dc820b7686e8a4\"",
+  "fetched_at": "2026-12-11T07:33:07.778Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "Mercenaries Recompiled (Public 1.1.1)",
   "published_at": "2026-10-06T02:41:57.000Z",
   "assets": [
     {
       "name": "Mercenaries.Recompiled.Public.1.1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 26545078,
+      "digest": "sha256:f83749a46d0c69a1f9020bef5ef01bfdc86b4d87ffb864c6232f6c7e0df520b3",
       "browser_download_url": "https://github.com/KraftMacAndChee/Mercenaries-Recompiled/releases/download/v1.1.1/Mercenaries.Recompiled.Public.1.1.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1ac81f0fdd085f843fbbaa98ca572308c05f8e8f9ade8cdd35cf6f65ed6ce97c\"",
+    "fetched_at": "2026-12-11T07:33:07.778Z",
+    "description": "A recompilation project for Mercenaries: Playground of Destruction",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-06T02:41:57.000Z",
+    "archived": false
+  }
 }

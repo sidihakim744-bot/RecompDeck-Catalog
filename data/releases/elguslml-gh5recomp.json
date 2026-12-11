@@ -1,18 +1,42 @@
 {
   "repository": "ElGuslml/GH5Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ef6332aedc8adf5e2758f9d7830a7d5b68345e4ee68f1b4c75b2ec21b6727d9e\"",
+  "fetched_at": "2026-12-11T07:28:41.436Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "GH5Recomp v0.2.1",
   "published_at": "2026-11-25T18:42:28.000Z",
   "assets": [
     {
       "name": "GH5Recomp-v0.2.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 29448769,
+      "digest": "sha256:a536e3ff4bcbe61348561e8a393284e04266ad21409ad74ebfe21429149b4c21",
       "browser_download_url": "https://github.com/ElGuslml/GH5Recomp/releases/download/v0.2.1/GH5Recomp-v0.2.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7332aaf3568be75188a2e339132d23fcb4422aa532ac8c93b92f96683ca3e2ca\"",
+    "fetched_at": "2026-12-11T07:28:41.436Z",
+    "description": "Guitar Hero 5 (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC, and a launcher that installs the game from your own ISO.",
+    "homepage": "https://github.com/ElGuslml/ElGusRecomps",
+    "license": null,
+    "topics": [
+      "game-preservation",
+      "gh5",
+      "guitar-hero",
+      "guitar-hero-5",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rythm-game",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-25T18:42:05.000Z",
+    "archived": false
+  }
 }

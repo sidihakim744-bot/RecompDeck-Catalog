@@ -1,10 +1,25 @@
 {
   "repository": "crabinacrabic/VivaPinataRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:27:06.262Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"897f8ddb21409d8f58844d4977e0703ab262c3a3dacac2bc46d2f3ffe191ec4b\"",
+    "fetched_at": "2026-12-11T07:27:06.262Z",
+    "description": "Static recompilation of Viva Pinata (Xbox 360, 2006, 4D5307F2) with the ReXGlue SDK v0.10",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-23T12:17:20.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:27:06.262Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

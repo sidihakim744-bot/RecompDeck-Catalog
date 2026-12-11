@@ -1,18 +1,28 @@
 {
   "repository": "Piggl3s/Thrasher-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"fc2839ef4cc30ed0677a97245b34192fb22fe8aeeed99ccf17f848746dccc0d2\"",
+  "fetched_at": "2026-12-11T07:37:42.433Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "Thrasher v0.1.2",
   "published_at": "2026-12-09T08:58:13.000Z",
   "assets": [
     {
       "name": "thrasher-v0.1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12176489,
+      "digest": "sha256:918cfe767d00e81c1bed990348e6f8487e9fb1593ab6b43c3a5cebeee7030e12",
       "browser_download_url": "https://github.com/Piggl3s/Thrasher-Recomp/releases/download/v0.1.2/thrasher-v0.1.2-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"abb88c513aeca42fe0b471f0d7abdce9f05a7c818cc38df193d9549acf3679ec\"",
+    "fetched_at": "2026-12-11T07:37:42.433Z",
+    "description": "PS1 Thrasher Skate and Destroy recomp using psxrecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T08:35:10.000Z",
+    "archived": false
+  }
 }

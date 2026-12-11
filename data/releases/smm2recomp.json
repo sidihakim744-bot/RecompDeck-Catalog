@@ -1,25 +1,42 @@
 {
   "repository": "smm2recomp/smm2recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.7.21",
-  "name": "v0.7.21",
-  "published_at": "2026-12-09T04:41:53.000Z",
+  "etag": "W/\"15200135755d7ca415c8dad4527ad93eb9bb9f7c1c144ba85feda08963d258b3\"",
+  "fetched_at": "2026-12-11T07:40:13.827Z",
+  "tag_name": "v0.7.22",
+  "name": "SMM2 Recomp v0.7.22",
+  "published_at": "2026-12-10T23:06:22.000Z",
   "assets": [
     {
       "name": "SMM2Recomp-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/smm2recomp/smm2recomp/releases/download/v0.7.21/SMM2Recomp-windows-x86_64.zip",
+      "size": 118768948,
+      "digest": "sha256:6bf5c817d318ecec20f938446bbaaa5237cddfdefc5a2271d2051b1c1a8824ad",
+      "browser_download_url": "https://github.com/smm2recomp/smm2recomp/releases/download/v0.7.22/SMM2Recomp-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "SMM2Recomp-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/smm2recomp/smm2recomp/releases/download/v0.7.21/SMM2Recomp-linux-x86_64.tar.gz",
+      "size": 121781019,
+      "digest": "sha256:aede8774e4a845ce61107d216e2b12c69ea02d4708623357515876d248a555c9",
+      "browser_download_url": "https://github.com/smm2recomp/smm2recomp/releases/download/v0.7.22/SMM2Recomp-linux-x86_64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "SMM2Recomp-macos-arm64.zip",
+      "size": 127272776,
+      "digest": "sha256:687dc77194fd038a3480a4a8fbb6c30e046aae52b6bc4c6fa579ef6514f7ecb6",
+      "browser_download_url": "https://github.com/smm2recomp/smm2recomp/releases/download/v0.7.22/SMM2Recomp-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f2d1036e6e181be661ab5a6573492054fba496f1c1a22fe9902775953c80d082\"",
+    "fetched_at": "2026-12-11T07:40:13.827Z",
+    "description": "Super Mario Maker 2 Recomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T22:30:41.000Z",
+    "archived": false
+  }
 }

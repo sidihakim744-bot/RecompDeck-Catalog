@@ -1,18 +1,41 @@
 {
   "repository": "bbelgg/rs-rearmed",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3cd9ba00a811c9f3fba17dd7e565fba48f2d0d06e20b1eb0eac70c22a3a95037\"",
+  "fetched_at": "2026-12-11T07:25:37.999Z",
   "tag_name": "v1.22.0",
-  "name": "v1.22.0",
+  "name": "RS Re-ARMed 1.22.0",
   "published_at": "2026-12-06T13:15:50.000Z",
   "assets": [
     {
       "name": "RS.Re-ARMed.Installer.app.zip",
-      "size": null,
-      "digest": null,
+      "size": 980620,
+      "digest": "sha256:4058dff5acaa4320b5aba6e6ee8ceb7681de29d8d73de058eb6dd16076300840",
       "browser_download_url": "https://github.com/bbelgg/rs-rearmed/releases/download/v1.22.0/RS.Re-ARMed.Installer.app.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fb409067b3f688cc23eb8c0f476c61c0c8d8eb3f95c2b57129f49dec5e1d9a66\"",
+    "fetched_at": "2026-12-11T07:25:37.999Z",
+    "description": "Native Apple Silicon port of Rocksmith 2014, recompiled from your own copy of the game. Mac and Learn & Play editions, offline, no game files included.",
+    "homepage": "https://github.com/bbelgg/rs-rearmed/releases/latest",
+    "license": "MIT",
+    "topics": [
+      "apple-silicon",
+      "arm64",
+      "coreaudio",
+      "game-port",
+      "guitar",
+      "macos",
+      "metal",
+      "offline",
+      "recompiler",
+      "rocksmith",
+      "rocksmith-2014",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-11T01:04:17.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "AsobiCodes/rac-rs",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"534f1911b695ce0152f089c1579cbc1e710b979e37b11f0a2413d662569554c4\"",
+  "fetched_at": "2026-12-11T07:25:21.535Z",
   "tag_name": "v0.6.0",
-  "name": "v0.6.0",
+  "name": "RAC-RS v0.6.0",
   "published_at": "2026-12-06T16:01:45.000Z",
   "assets": [
     {
+      "name": "rac-rs-0.6.0.zip",
+      "size": 173766386,
+      "digest": "sha256:be49c6a490e2870211a39dca3bb248ae65077e5625fe68a76b27bb23310b9ef7",
+      "browser_download_url": "https://github.com/AsobiCodes/rac-rs/releases/download/v0.6.0/rac-rs-0.6.0.zip",
+      "platform": "windows"
+    },
+    {
       "name": "rac-rs-upscalers-2.zip",
-      "size": null,
-      "digest": null,
+      "size": 140657356,
+      "digest": "sha256:6b4fb975e44d05ba6240805618b27d0211c445fd541adad517d8430b32bd0d4a",
       "browser_download_url": "https://github.com/AsobiCodes/rac-rs/releases/download/v0.6.0/rac-rs-upscalers-2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c1ad6f85dccb0574732d7b40ed9384897b326e7ada0e8b5b5523a7b51279a5e1\"",
+    "fetched_at": "2026-12-11T07:25:21.535Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T16:02:45.000Z",
+    "archived": false
+  }
 }

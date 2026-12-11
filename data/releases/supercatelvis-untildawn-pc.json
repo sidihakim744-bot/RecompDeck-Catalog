@@ -1,18 +1,28 @@
 {
   "repository": "SuperCatElvis/UntilDawn_PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d88d3a5152b7ed3f01ae84f0c5b72e3c48052c8bf0c6898584e70d9088a93af3\"",
+  "fetched_at": "2026-12-11T07:40:59.058Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "0.5.0",
   "published_at": "2026-11-24T20:11:38.000Z",
   "assets": [
     {
       "name": "UntilDawn_v0.5.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 4981769,
+      "digest": "sha256:92e8bdb3ddd64dd8db66f1f79809ec6730e989d6e048e9704b45a86596acc566",
       "browser_download_url": "https://github.com/SuperCatElvis/UntilDawn_PC/releases/download/v0.5.0/UntilDawn_v0.5.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ab6ce77fc8971ab19d53d0a39a9ad3467e4cca9e93ba6c6a2648542fc1dc9e02\"",
+    "fetched_at": "2026-12-11T07:40:59.058Z",
+    "description": "PC recompilation of the original Until Dawn (2015), running natively on Windows with a custom Vulkan renderer.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T10:48:12.000Z",
+    "archived": false
+  }
 }

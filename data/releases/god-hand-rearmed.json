@@ -1,18 +1,35 @@
 {
   "repository": "God-Hand-Rearmed/God-Hand-Rearmed",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3af8b24eca43afd31f07946ff103e2f3702bad76d84f7cdd14b608fc17a56ac6\"",
+  "fetched_at": "2026-12-11T07:30:01.234Z",
   "tag_name": "v0.6.9.6",
-  "name": "v0.6.9.6",
+  "name": "GHR [v0.6.9.6 - Steamy Beta]",
   "published_at": "2026-11-24T19:58:54.000Z",
   "assets": [
     {
       "name": "GHR-v0.6.9.6-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 79555423,
+      "digest": "sha256:f8de4de9ba2414e2820eb5269095d0425cfff649028086348dbb9395e4462998",
       "browser_download_url": "https://github.com/God-Hand-Rearmed/God-Hand-Rearmed/releases/download/v0.6.9.6/GHR-v0.6.9.6-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GHR-v0.6.9.6-Linux-x64.tar.gz",
+      "size": 87928891,
+      "digest": "sha256:ea4332d99043b21c94e1b121b5f3018259e9a09f9bf9daa8a3f94fabcfd8efc8",
+      "browser_download_url": "https://github.com/God-Hand-Rearmed/God-Hand-Rearmed/releases/download/v0.6.9.6/GHR-v0.6.9.6-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"31a2927529d54e11c5e1c9a1ad59704c30a91bae356acb07b1ee0c645d577aa9\"",
+    "fetched_at": "2026-12-11T07:30:01.234Z",
+    "description": "God Hand: Rearmed (Project Kamite) is an unofficial native PC port of the PS2 cult classic, built by static recompilation. No game data included. Play your own damn copy!",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T07:21:11.000Z",
+    "archived": false
+  }
 }

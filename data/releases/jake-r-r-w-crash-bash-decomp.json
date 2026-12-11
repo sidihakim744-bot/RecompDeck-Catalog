@@ -1,10 +1,42 @@
 {
   "repository": "jake-r-r-w/crash_bash_decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"37bf88dc31bf843f9d24317556ae58f8c5ef930fdcd74337e0b278f3a7e9caf5\"",
+  "fetched_at": "2026-12-11T07:31:34.499Z",
   "tag_name": "v1.7.1",
-  "name": "v1.7.1",
+  "name": "Crash Bash Port 1.7.1",
   "published_at": "2026-12-02T18:32:55.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "crash-bash-port-1.7.1-windows-x64.zip",
+      "size": 5120500,
+      "digest": "sha256:9cacdb9e8f52d7e2dd721c3becc39a3804b3e32f83e8675b9fce37f5ade76adc",
+      "browser_download_url": "https://github.com/jake-r-r-w/crash_bash_decomp/releases/download/v1.7.1/crash-bash-port-1.7.1-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "crash-bash-port-1.7.1-linux-x64.tar.gz",
+      "size": 5528499,
+      "digest": "sha256:1750f39d1dfae9bcfa30379d467ddf79a4b178d555d4ecb93efac7e10861fa6f",
+      "browser_download_url": "https://github.com/jake-r-r-w/crash_bash_decomp/releases/download/v1.7.1/crash-bash-port-1.7.1-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "crash-bash-port-1.7.1-android.apk",
+      "size": 10036403,
+      "digest": "sha256:34f13d62a0b418a81a7f9a2f889d89308afedf40f0c9f80e58aea6f719a9104e",
+      "browser_download_url": "https://github.com/jake-r-r-w/crash_bash_decomp/releases/download/v1.7.1/crash-bash-port-1.7.1-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2a0e51b67d4bd4c1666fd17a6e4ceeda8ecbef518b9625809585aa434cb67b17\"",
+    "fetched_at": "2026-12-11T07:31:34.499Z",
+    "description": "A vibe decomp of crash bash, disk 2 disk. also Windows, Linux and Android port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-05T08:20:20.000Z",
+    "archived": false
+  }
 }

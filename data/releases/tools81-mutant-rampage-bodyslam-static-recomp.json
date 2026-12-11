@@ -1,18 +1,32 @@
 {
   "repository": "tools81/mutant-rampage-bodyslam-static-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"63acb14908dd7439912ffb2d679758bd7d8ee62d374e6362a45a67e0fd0de0db\"",
+  "fetched_at": "2026-12-11T07:42:27.840Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Mutant Rampage: Bodyslam 1.0.0",
   "published_at": "2026-10-21T13:11:56.000Z",
   "assets": [
     {
       "name": "MutantRampageBodyslam-1.0.0-win64-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 2163868,
+      "digest": "sha256:39ce14a43b231565d6578389e4438f6641bef5fdada5eaa1c139638327967651",
       "browser_download_url": "https://github.com/tools81/mutant-rampage-bodyslam-static-recomp/releases/download/v1.0.0/MutantRampageBodyslam-1.0.0-win64-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f9f78c959c0c621389480d53b7431a3ea7798fa67c2fd2bcb9b9f5db4ddadd96\"",
+    "fetched_at": "2026-12-11T07:42:27.840Z",
+    "description": "Native Windows port of the Philips CD-i game Mutant Rampage: Bodyslam by static recompilation (68000 to C), with FMV cartridge emulation, run-ahead, quicksaves and an HD build",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cd-i",
+      "philips-cdi",
+      "recompilation"
+    ],
+    "pushed_at": "2026-10-21T13:11:53.000Z",
+    "archived": false
+  }
 }

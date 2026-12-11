@@ -1,18 +1,35 @@
 {
   "repository": "SheerSt/pokewilds",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"22b2ba62de9c9f37bdbf2e15ecbc84b392f16e0179d08d6cb80d2128581b16e8\"",
+  "fetched_at": "2026-12-11T07:39:53.102Z",
   "tag_name": "v0.8.11",
   "name": "v0.8.11",
   "published_at": "2024-01-17T14:35:56.000Z",
   "assets": [
     {
       "name": "pokewilds-windows64.zip",
-      "size": null,
+      "size": 157952431,
       "digest": null,
       "browser_download_url": "https://github.com/SheerSt/pokewilds/releases/download/v0.8.11/pokewilds-windows64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "pokewilds-linux64.zip",
+      "size": 162313416,
+      "digest": null,
+      "browser_download_url": "https://github.com/SheerSt/pokewilds/releases/download/v0.8.11/pokewilds-linux64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ab07c15226cbec184dfbd78166fb677cfe74a1d27b20d87e0c4b88ebe2c31725\"",
+    "fetched_at": "2026-12-11T07:39:53.102Z",
+    "description": "PokeWilds - A Gen 2 Game/Engine using libGDX",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-16T18:48:53.000Z",
+    "archived": false
+  }
 }

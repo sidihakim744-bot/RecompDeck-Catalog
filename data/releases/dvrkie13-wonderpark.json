@@ -1,18 +1,28 @@
 {
   "repository": "Dvrkie13/Wonderpark",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"28dce46ea8d79e2ba6f5c9b6c4411fcce44d997b15ea7f928b66bbb24561dd91\"",
+  "fetched_at": "2026-12-11T07:28:32.254Z",
   "tag_name": "v0.2.0-beta",
-  "name": "v0.2.0-beta",
+  "name": "v0.2.0",
   "published_at": "2026-11-22T03:00:14.000Z",
   "assets": [
     {
       "name": "Wonderpark-0.2.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 37352836,
+      "digest": "sha256:0c98d56073821581216ea9053a237c4a25539b5424f48eca9c8a5445f8d5b318",
       "browser_download_url": "https://github.com/Dvrkie13/Wonderpark/releases/download/v0.2.0-beta/Wonderpark-0.2.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"31ce126fff101c660b50f02715329bab705835323ae99271573311da321acbb4\"",
+    "fetched_at": "2026-12-11T07:28:32.254Z",
+    "description": "Wonderpark: an unofficial PokéPark 2 recomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-22T03:10:12.000Z",
+    "archived": false
+  }
 }

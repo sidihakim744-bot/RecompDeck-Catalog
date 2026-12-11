@@ -1,18 +1,35 @@
 {
   "repository": "MrWifi1143/ZA-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"80b2ad67f3fae3271f7c0052f34cb83211172ea2c7fc95d4d1992f0e0a715097\"",
+  "fetched_at": "2026-12-11T07:35:09.391Z",
   "tag_name": "v1.3.1",
-  "name": "v1.3.1",
+  "name": "Legends: Z-A v1.3.1 (Windows + Linux)",
   "published_at": "2026-11-22T03:19:26.000Z",
   "assets": [
     {
       "name": "LZA-Recomp-ZA-windows-x64-v1.3.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 103482501,
+      "digest": "sha256:8f85e4c910e5fc9d4d0d04d8ce4d3e6f6c2bcf69961273613c53ba10d71e14be",
       "browser_download_url": "https://github.com/MrWifi1143/ZA-Recomp/releases/download/v1.3.1/LZA-Recomp-ZA-windows-x64-v1.3.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "LZA-Recomp-ZA-linux-x86_64-v1.3.1.AppImage",
+      "size": 131312120,
+      "digest": "sha256:a7734e585ecd295a47f100d3dfb5c041ae04f81dc60582fb252a7d01a86dec10",
+      "browser_download_url": "https://github.com/MrWifi1143/ZA-Recomp/releases/download/v1.3.1/LZA-Recomp-ZA-linux-x86_64-v1.3.1.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a8cf32ed4b06e5676985feb4244bedfb1b39d4af04dc1b9e3198ada523e5b899\"",
+    "fetched_at": "2026-12-11T07:35:09.391Z",
+    "description": "PL:Z-A Recomp releases (Pokémon Legends: Z-A for PC) - source: MrWifi1143/LZA-Recomp",
+    "homepage": "https://discord.gg/wxqppgye97",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-22T03:19:26.000Z",
+    "archived": false
+  }
 }

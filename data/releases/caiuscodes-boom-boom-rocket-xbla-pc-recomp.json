@@ -1,25 +1,48 @@
 {
   "repository": "CaiusCodes/Boom-Boom-Rocket-XBLA-PC-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7895cb816d5b783c461999b1d9d8025bece3beeb03320fc4e8d20083dab4a136\"",
+  "fetched_at": "2026-12-11T07:26:22.560Z",
   "tag_name": "v0.9.2",
-  "name": "v0.9.2",
+  "name": "Boom Boom Rocket XBLA PC Recomp v0.9.2",
   "published_at": "2026-12-09T03:49:27.000Z",
   "assets": [
     {
       "name": "Boom-Boom-Rocket-XBLA-PC-Recomp-v0.9.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 10077456,
+      "digest": "sha256:b16bb338eba8feeeab74564aa8a4ce0b51f22c35e4791e5fe35e466b77f81b00",
       "browser_download_url": "https://github.com/CaiusCodes/Boom-Boom-Rocket-XBLA-PC-Recomp/releases/download/v0.9.2/Boom-Boom-Rocket-XBLA-PC-Recomp-v0.9.2.zip",
       "platform": "windows"
     },
     {
       "name": "Boom-Boom-Rocket-XBLA-PC-Recomp-v0.9.2-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9051795,
+      "digest": "sha256:ac63faae01b8e9d6f0b9102b12a6c55d38edd3e8b6350218ca12cf9ee7024d46",
       "browser_download_url": "https://github.com/CaiusCodes/Boom-Boom-Rocket-XBLA-PC-Recomp/releases/download/v0.9.2/Boom-Boom-Rocket-XBLA-PC-Recomp-v0.9.2-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"95c3f2fe790b1fa71e9ecde930d791a81595ccb4af0a96679dd26018b7f26d6a\"",
+    "fetched_at": "2026-12-11T07:26:22.560Z",
+    "description": "Native Windows PC recompilation of Boom Boom Rocket for Xbox 360/XBLA using ReXGlue. Requires your own copy of the game.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "boom-boom-rocket",
+      "game-preservation",
+      "music-game",
+      "pc-ports",
+      "recompilation",
+      "rexglue",
+      "rhythm-games",
+      "static-recomp",
+      "windows",
+      "xbla",
+      "xbox-360",
+      "xbox-live-arcade"
+    ],
+    "pushed_at": "2026-12-09T10:00:37.000Z",
+    "archived": false
+  }
 }

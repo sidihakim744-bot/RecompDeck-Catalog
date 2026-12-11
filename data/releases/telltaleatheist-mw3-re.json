@@ -1,25 +1,42 @@
 {
   "repository": "telltaleatheist/mw3-re",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"630d9348f244b00d6e02f51e57313d52ecaef5610796682c8321778d16b45599\"",
+  "fetched_at": "2026-12-11T07:41:33.592Z",
   "tag_name": "v2.4.2",
-  "name": "v2.4.2",
+  "name": "Launcher 2.4.2",
   "published_at": "2026-12-09T07:34:18.000Z",
   "assets": [
     {
       "name": "MW3-Rebuild-v2.4.2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9111886,
+      "digest": "sha256:a2f2d6c3688a784cb7a0e29096d54dfdaf763eccf73176edaa593e27bf22922e",
       "browser_download_url": "https://github.com/telltaleatheist/mw3-re/releases/download/v2.4.2/MW3-Rebuild-v2.4.2-win64.zip",
       "platform": "windows"
     },
     {
       "name": "MW3-Rebuild-v2.4.2-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 11901432,
+      "digest": "sha256:f7926b1dd825c913a3eceb03d5b5bff5a2e868f59facc943fb345c8460b2fe3c",
       "browser_download_url": "https://github.com/telltaleatheist/mw3-re/releases/download/v2.4.2/MW3-Rebuild-v2.4.2-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "MW3-Rebuild-v2.4.2-mac.dmg",
+      "size": 13670460,
+      "digest": "sha256:90dc6d15106f8c96d231569e1f7d15602c9eb6d0f0360eb2ad0642e37d02973f",
+      "browser_download_url": "https://github.com/telltaleatheist/mw3-re/releases/download/v2.4.2/MW3-Rebuild-v2.4.2-mac.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0e52b4536b5c2d6319c4743423ff12841c3234adb4056e0434bf7c1bbb0af12e\"",
+    "fetched_at": "2026-12-11T07:41:33.592Z",
+    "description": "Download page for the BattleTech launcher: MechWarrior 3 (1999) and its family rebuilt from the original games for Windows, macOS and Linux. Bring your own copies of the games.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T07:34:13.000Z",
+    "archived": false
+  }
 }

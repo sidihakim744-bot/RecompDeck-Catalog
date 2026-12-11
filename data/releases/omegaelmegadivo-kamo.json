@@ -1,18 +1,35 @@
 {
   "repository": "OmegaElMegadivo/KAMO",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b37450b28c7a4f3c18705a7ea07b9a9a184fc47a5e083f397718994a4726c1f2\"",
+  "fetched_at": "2026-12-11T07:36:36.917Z",
   "tag_name": "v0.7.0",
-  "name": "v0.7.0",
+  "name": "KAMO 0.7.0: true widescreen (beta)",
   "published_at": "2026-12-06T17:55:05.000Z",
   "assets": [
     {
       "name": "KAMO-0.7.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 80771114,
+      "digest": "sha256:96110d086684eb1f6153d6966557fa51bb19513af1f92317d981c7bc9553ab78",
       "browser_download_url": "https://github.com/OmegaElMegadivo/KAMO/releases/download/v0.7.0/KAMO-0.7.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"debfd141ec3600ddd3ec23dc1b997e9810b7f01ad0b4ae12ec1b89ba474c5ec2\"",
+    "fetched_at": "2026-12-11T07:36:36.917Z",
+    "description": "Kirby & The Amazing Mirror + Online. A native PC recompilation with online co-op for up to four players. Unofficial fan project; bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cpp",
+      "game-boy-advance",
+      "gba",
+      "multiplayer",
+      "netcode",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-10T03:46:17.000Z",
+    "archived": false
+  }
 }

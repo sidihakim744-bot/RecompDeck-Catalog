@@ -1,18 +1,28 @@
 {
   "repository": "smiluredev/SonicAdvanceRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0942fcdc05aee4f0d12a42d0dfb59ca9e76b3980485d354607fc77d60b88c901\"",
+  "fetched_at": "2026-12-11T07:40:13.297Z",
   "tag_name": "V1",
-  "name": "V1",
+  "name": "Release - Version 1.0",
   "published_at": "2026-08-22T21:20:21.000Z",
   "assets": [
     {
       "name": "SonicAdvanceRecomp_Linux1-0-0.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 5854408,
+      "digest": "sha256:b9a615fd9a0c59ab863f17a22059da12bcc5019c789afd3a6bbc7351eba1e6a3",
       "browser_download_url": "https://github.com/smiluredev/SonicAdvanceRecomp/releases/download/V1/SonicAdvanceRecomp_Linux1-0-0.tar.xz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"66af6b7e2e3fe1b023c875ae71b2a0d7af1518b1ae074726a47cd132f25e692a\"",
+    "fetched_at": "2026-12-11T07:40:13.297Z",
+    "description": "Sonic Advance Recompilation Project",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-29T23:15:00.000Z",
+    "archived": false
+  }
 }

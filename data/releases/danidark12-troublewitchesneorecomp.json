@@ -1,18 +1,35 @@
 {
   "repository": "Danidark12/TroubleWitchesNeoRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"814bc1caa84e78e4f0b15a9bcea99de710277e9315bc1cc7df764a065797be28\"",
+  "fetched_at": "2026-12-11T07:27:26.903Z",
   "tag_name": "1.0.3",
-  "name": "1.0.3",
+  "name": "Trouble Witches Neo! Recomp 1.0.3",
   "published_at": "2026-12-06T15:05:20.000Z",
   "assets": [
     {
       "name": "TroubleWitchesNeoRecomp-1.0.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 175050805,
+      "digest": "sha256:ae136619fa1fd3c5d90b1425dc31f7af6a89abe27bf31c750fffa26604ac6bbf",
       "browser_download_url": "https://github.com/Danidark12/TroubleWitchesNeoRecomp/releases/download/1.0.3/TroubleWitchesNeoRecomp-1.0.3-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TroubleWitchesNeoRecomp-1.0.3-linux-x64.tar.gz",
+      "size": 75022158,
+      "digest": "sha256:8971aeb7530d59c8c83a53ce2910cb5136ef62e6620a74dc4b2b85d95b6632a5",
+      "browser_download_url": "https://github.com/Danidark12/TroubleWitchesNeoRecomp/releases/download/1.0.3/TroubleWitchesNeoRecomp-1.0.3-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6a854b76d7ea7bf8a4e656d0d9f724e511a1b71c93c8b5bd391d099a5b813c99\"",
+    "fetched_at": "2026-12-11T07:27:26.903Z",
+    "description": "Trouble Witches Neo! (Xbox 360 XBLA) statically recompiled to native PC: Windows and Linux (Steam Deck experimental). Bring your own game files.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T12:09:19.000Z",
+    "archived": false
+  }
 }

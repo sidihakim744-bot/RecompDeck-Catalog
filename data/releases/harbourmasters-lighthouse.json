@@ -1,18 +1,42 @@
 {
   "repository": "HarbourMasters/Lighthouse",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"96b2f56687a7a75cdfd40a7458b099a37b8a201887876596c78c93d8bf8bc99e\"",
+  "fetched_at": "2026-12-11T07:30:31.278Z",
   "tag_name": "1.2.2",
-  "name": "1.2.2",
+  "name": "Montauk Charlie 1.2.2",
   "published_at": "2026-10-30T01:30:47.000Z",
   "assets": [
     {
       "name": "Lighthouse-Montauk-Charlie-Win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 36631216,
+      "digest": "sha256:27c0066b0aa0a75de95974ca21bc86e2eadc3215ffa6a8e8b67e2c572107ae07",
       "browser_download_url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/Lighthouse-Montauk-Charlie-Win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "lighthouse.appimage",
+      "size": 13669568,
+      "digest": "sha256:f5edff0f690e476eedff7c05ad9fefeb4de173466af6de61c2729d9276aa73b6",
+      "browser_download_url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/lighthouse.appimage",
+      "platform": "linux"
+    },
+    {
+      "name": "Lighthouse-Montauk-Charlie-Mac.zip",
+      "size": 15144800,
+      "digest": "sha256:4b8114eb25ed35a9a810babf5e7ad727125784e207e980f66362c5d9d37f4b00",
+      "browser_download_url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/Lighthouse-Montauk-Charlie-Mac.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fbf0be9f962d6544f654bfdcef4948555ea3784784bba600d7f353cc797bb30e\"",
+    "fetched_at": "2026-12-11T07:30:31.278Z",
+    "description": "A Banjo-Kazooie PC port with Anchor multiplayer, romhack and multi-language support, and a built-in randomizer.",
+    "homepage": "https://www.harbourmasters.org",
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T20:47:42.000Z",
+    "archived": false
+  }
 }

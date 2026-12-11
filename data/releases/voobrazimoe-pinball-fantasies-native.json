@@ -1,32 +1,49 @@
 {
   "repository": "voobrazimoe/pinball-fantasies-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4e39e00bec7d4145edad55196808738e00d3cb5f74936e3b086f7ab15558ae9d\"",
+  "fetched_at": "2026-12-11T07:43:20.339Z",
   "tag_name": "v0.1.11",
-  "name": "v0.1.11",
+  "name": "Pinball Fantasies v0.1.11",
   "published_at": "2026-12-08T21:10:50.000Z",
   "assets": [
     {
       "name": "PinballFantasies-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4943105,
+      "digest": "sha256:27e4160fad5a960c997d9a30896e89eff4bcc6020b5c1d040ce8ac0a66673cc1",
       "browser_download_url": "https://github.com/voobrazimoe/pinball-fantasies-native/releases/download/v0.1.11/PinballFantasies-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "PinballFantasies-Linux-x64.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 10690188,
+      "digest": "sha256:d461663b411ca6579377a79916d8b5c6470be40a7c920885076313e2909e7165",
       "browser_download_url": "https://github.com/voobrazimoe/pinball-fantasies-native/releases/download/v0.1.11/PinballFantasies-Linux-x64.tar.xz",
       "platform": "linux"
     },
     {
+      "name": "PinballFantasies-macOS-arm64.zip",
+      "size": 2767087,
+      "digest": "sha256:cc7d5f979222dbf0aca8422a5dd9e21ef82a7808d32339a3f458bbdf75c90079",
+      "browser_download_url": "https://github.com/voobrazimoe/pinball-fantasies-native/releases/download/v0.1.11/PinballFantasies-macOS-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "PinballFantasies-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 18695094,
+      "digest": "sha256:e373c8319adde2769defd820bbc7cec9a0b2a88d449bd7cbd518d718a5c30f87",
       "browser_download_url": "https://github.com/voobrazimoe/pinball-fantasies-native/releases/download/v0.1.11/PinballFantasies-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e087e177bf313ef9813d1397ddb234c6af1bcd4482261aca92206801daa590a3\"",
+    "fetched_at": "2026-12-11T07:43:20.339Z",
+    "description": "Native Go reimplementation of Pinball Fantasies — beta, original game data required",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T05:36:25.000Z",
+    "archived": false
+  }
 }

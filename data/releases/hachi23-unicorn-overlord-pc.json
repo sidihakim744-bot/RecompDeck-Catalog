@@ -1,25 +1,35 @@
 {
   "repository": "hachi23/unicorn_overlord_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4ace6a262678fe440f01935fe8d8b1194968dbe84eb6233968dfdbe9d9c97fbe\"",
+  "fetched_at": "2026-12-11T07:30:29.314Z",
   "tag_name": "v1.7.0",
   "name": "v1.7.0",
   "published_at": "2026-12-10T12:16:45.000Z",
   "assets": [
     {
       "name": "Unicorn-Overlord-PC-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 28887712,
+      "digest": "sha256:41406a4b22a56d98bd49586a1f2be74268abc18e4b7f748b7b80f201f79bcead",
       "browser_download_url": "https://github.com/hachi23/unicorn_overlord_pc/releases/download/v1.7.0/Unicorn-Overlord-PC-windows.zip",
       "platform": "windows"
     },
     {
       "name": "Unicorn-Overlord-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 24263160,
+      "digest": "sha256:c0440882f2e7eea662ff997388068c3f41c36281c20dfe0b12fce4f8c6dcbe95",
       "browser_download_url": "https://github.com/hachi23/unicorn_overlord_pc/releases/download/v1.7.0/Unicorn-Overlord-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"163ded8deb110c07d040a95c851d0e70dfe73edfdc5de098c67920ec5d80ed94\"",
+    "fetched_at": "2026-12-11T07:30:29.314Z",
+    "description": "Unicorn Overlord (PS4) native PC port",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T01:38:03.000Z",
+    "archived": false
+  }
 }

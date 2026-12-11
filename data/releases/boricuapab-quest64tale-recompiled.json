@@ -1,25 +1,35 @@
 {
   "repository": "boricuapab/quest64tale-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c1a37d2ef504640cfd81c292661f7ea7817939a01da35a9cb173895b664e3038\"",
+  "fetched_at": "2026-12-11T07:26:03.018Z",
   "tag_name": "v1.1.6",
-  "name": "v1.1.6",
+  "name": "Quest 64 Tale: Recompiled v1.1.6",
   "published_at": "2026-11-02T00:33:51.000Z",
   "assets": [
     {
       "name": "quest64tale-recompiled-win_v1.1.6.zip",
-      "size": null,
-      "digest": null,
+      "size": 22605548,
+      "digest": "sha256:cf364a9c7e1e891e4d1ff7e8cfb52452440c9b0b10bae570f58a46520ef105d6",
       "browser_download_url": "https://github.com/boricuapab/quest64tale-recompiled/releases/download/v1.1.6/quest64tale-recompiled-win_v1.1.6.zip",
       "platform": "windows"
     },
     {
       "name": "quest64tale-recompiled-linux_v1.1.6.zip",
-      "size": null,
-      "digest": null,
+      "size": 13143150,
+      "digest": "sha256:109b7d8a46e9cb824cf2a2a63b6e1bb80a62d15ea7cb3fe7bd07e276ca73e046",
       "browser_download_url": "https://github.com/boricuapab/quest64tale-recompiled/releases/download/v1.1.6/quest64tale-recompiled-linux_v1.1.6.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"531ebd2919b6527e2169aff9624e1bcbb002e87d687a30279c545cde4c9d9eda\"",
+    "fetched_at": "2026-12-11T07:26:03.018Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-02T00:40:13.000Z",
+    "archived": false
+  }
 }

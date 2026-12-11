@@ -1,18 +1,35 @@
 {
   "repository": "HossEz/fifa-world-cup-2014-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3ea29533c8e736ac6e0e341b01f21ebbd2e0b598691c7f5194f5835f14e2e692\"",
+  "fetched_at": "2026-12-11T07:30:53.228Z",
   "tag_name": "v0.3.2",
-  "name": "v0.3.2",
+  "name": "2014 FIFA World Cup Brazil: Recompiled v0.3.2",
   "published_at": "2026-11-25T16:09:11.000Z",
   "assets": [
     {
       "name": "fifa-world-cup-2014-recompiled-0.3.2-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 49304193,
+      "digest": "sha256:71ac37c6187a59a916672bfbe3f397b0a6ba964890a7956089c27d5cf37fced7",
       "browser_download_url": "https://github.com/HossEz/fifa-world-cup-2014-recompiled/releases/download/v0.3.2/fifa-world-cup-2014-recompiled-0.3.2-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"57e2de050c6768e648545f9963cd161841608e8abc92a5176372b5c77896a8c0\"",
+    "fetched_at": "2026-12-11T07:30:53.228Z",
+    "description": "2014 FIFA World Cup Brazil (Xbox 360) running natively on Windows. An unofficial recompilation, played from your own copy of the game.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [
+      "fifa",
+      "pc-port",
+      "recompilation",
+      "rexglue",
+      "windows",
+      "xbox360"
+    ],
+    "pushed_at": "2026-11-25T15:54:58.000Z",
+    "archived": false
+  }
 }

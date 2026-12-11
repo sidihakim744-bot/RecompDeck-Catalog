@@ -1,18 +1,28 @@
 {
   "repository": "WistfulHopes/DBZ1",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"83e8e182ac713dfaa7260b256f50d9a993c7981994af3b323fc2f0bea3830d7f\"",
+  "fetched_at": "2026-12-11T07:43:37.193Z",
   "tag_name": "v0.0.2",
   "name": "v0.0.2",
   "published_at": "2026-02-22T01:33:40.000Z",
   "assets": [
     {
       "name": "dbz1.exe",
-      "size": null,
-      "digest": null,
+      "size": 21129216,
+      "digest": "sha256:a2a5a42344b4da7b240911b12cdcba466c195f9f9579e9aba8017ee7772ef46e",
       "browser_download_url": "https://github.com/WistfulHopes/DBZ1/releases/download/v0.0.2/dbz1.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ea8729c8c6dfa1342f3c280a3fc794a92ae68cf32f38c36e6447144c4a99b08a\"",
+    "fetched_at": "2026-12-11T07:43:37.193Z",
+    "description": "Dragon Ball Z Budokai HD Recompiled",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-02-22T01:33:40.000Z",
+    "archived": false
+  }
 }

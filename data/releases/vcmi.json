@@ -1,18 +1,60 @@
 {
   "repository": "vcmi/vcmi",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7db526dfadf767c03098ad4593803b015b479337637662b429e11c169fbadd31\"",
+  "fetched_at": "2026-12-11T07:42:59.384Z",
   "tag_name": "1.7.5",
-  "name": "1.7.5",
+  "name": "VCMI 1.7.5",
   "published_at": "2026-08-15T12:02:44.000Z",
   "assets": [
     {
       "name": "VCMI-Windows-arm64.exe",
-      "size": null,
-      "digest": null,
+      "size": 36348093,
+      "digest": "sha256:26b694ae708876edffad5baf746d9978926463a35104530ad1bf6b4de0b495dd",
       "browser_download_url": "https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-Windows-arm64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "VCMI-Linux-arm64.AppImage",
+      "size": 51034632,
+      "digest": "sha256:03761a9e9b13a7a4e5fe9cca577c4fb5ce5abba380a8ba2bf5a03a1393879346",
+      "browser_download_url": "https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-Linux-arm64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "VCMI-macOS-arm.dmg",
+      "size": 35462171,
+      "digest": "sha256:b56b55d0671ae604effb12d0394b74a552f203426cafa165f82488505fb465e3",
+      "browser_download_url": "https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-macOS-arm.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "VCMI-Android-arm64-v8a.apk",
+      "size": 37320788,
+      "digest": "sha256:81738076e58c18b050d9b5f46b3dc1455e40afc112292ee439681572f633cbec",
+      "browser_download_url": "https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-Android-arm64-v8a.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fd826bcb9b1accaee88728cf8d63ed0c2b592c63913ecd0cb716ade75fb17e15\"",
+    "fetched_at": "2026-12-11T07:42:59.384Z",
+    "description": "Open-source engine for Heroes of Might and Magic III",
+    "homepage": "https://vcmi.eu/",
+    "license": "GPL-2.0",
+    "topics": [
+      "android",
+      "c-plus-plus",
+      "cmake",
+      "cpp",
+      "game",
+      "ios",
+      "linux",
+      "macos",
+      "sdl2",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T07:19:53.000Z",
+    "archived": false
+  }
 }

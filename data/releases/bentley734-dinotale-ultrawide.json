@@ -1,18 +1,28 @@
 {
   "repository": "Bentley734/DinoTale-Ultrawide",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"92bcc1b7f34f748d01cb12a7b0b6588545f82a839f2c358d9b1cd604d654e5e5\"",
+  "fetched_at": "2026-12-11T07:25:42.535Z",
   "tag_name": "v0.1.8-macOS",
-  "name": "v0.1.8-macOS",
+  "name": "DinoTale Ultrawide for macOS and PS5 v0.1.8 (build 4)",
   "published_at": "2026-11-12T06:44:43.000Z",
   "assets": [
     {
       "name": "DinoTaleUltrawide-v0.1.8-build4-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 20707297,
+      "digest": "sha256:f7d1f5786814c912f9cb210bf191f23fb68d235d83a320862eec58fc51348803",
       "browser_download_url": "https://github.com/Bentley734/DinoTale-Ultrawide/releases/download/v0.1.8-macOS/DinoTaleUltrawide-v0.1.8-build4-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9feda0fee9f85889dd2ddcb468f4f869c4cd4d1ed868df7dbfb651334f13ad07\"",
+    "fetched_at": "2026-12-11T07:25:42.535Z",
+    "description": "Yoshi's Story Recomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-12T06:44:43.000Z",
+    "archived": false
+  }
 }

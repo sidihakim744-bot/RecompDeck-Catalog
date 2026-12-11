@@ -1,18 +1,28 @@
 {
   "repository": "Heromachine/AlienResurrection-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d1c24d69acb9f3739811545f195aeb2fa275c5063672b1d8a698438018dff8bd\"",
+  "fetched_at": "2026-12-11T07:30:41.416Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "v0.3.0 — the loading-screen hang is fixed, and a Mods page",
   "published_at": "2026-10-01T15:28:06.000Z",
   "assets": [
     {
       "name": "AlienResurrectionRecompilation-v0.3.0-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 46899257,
+      "digest": "sha256:173084e3ae3a3a8c6a2314a7ad2a6cc7cfc422c10d04b00e3757e63c09c2959c",
       "browser_download_url": "https://github.com/Heromachine/AlienResurrection-Recompilation/releases/download/v0.3.0/AlienResurrectionRecompilation-v0.3.0-linux-x64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1c92e5db63e9cc701ed11dd90e767879abea173660050a634a9ec0dffc4d042b\"",
+    "fetched_at": "2026-12-11T07:30:41.416Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-13T03:41:11.000Z",
+    "archived": false
+  }
 }

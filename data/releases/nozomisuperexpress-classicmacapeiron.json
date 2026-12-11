@@ -1,25 +1,35 @@
 {
   "repository": "nozomisuperexpress/classicmacapeiron",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3c97ebc0eb32abcdc79b37126095731991e74be5e809de0e28e35a4287a0b3cc\"",
+  "fetched_at": "2026-12-11T07:36:14.974Z",
   "tag_name": "claude12",
   "name": "claude12",
   "published_at": "2026-11-26T20:21:45.000Z",
   "assets": [
     {
       "name": "apeiron-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1359609,
+      "digest": "sha256:b9be1cce01219038fa5d26a1813c22613992df30be9a08e32f6c80e35b6d72cb",
       "browser_download_url": "https://github.com/nozomisuperexpress/classicmacapeiron/releases/download/claude12/apeiron-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "apeiron.apk",
-      "size": null,
-      "digest": null,
+      "size": 1030950,
+      "digest": "sha256:1bfa7c0b2a17a5218d8e2b4a70a119108cc921c074023285c541609394f60a95",
       "browser_download_url": "https://github.com/nozomisuperexpress/classicmacapeiron/releases/download/claude12/apeiron.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dc9553f6f5fd9156711dc33e5284b884bbd271e6cd177b47324bb5b100e05bd5\"",
+    "fetched_at": "2026-12-11T07:36:14.974Z",
+    "description": "Attempting to decompile the classic version of Ambrosia's game Apeiron for 68k/PPC Classic Mac OS 7/8/9.",
+    "homepage": "https://nozomisuperexpress.github.io/classicmacapeiron/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-26T20:21:45.000Z",
+    "archived": false
+  }
 }

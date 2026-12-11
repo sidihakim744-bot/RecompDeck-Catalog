@@ -1,25 +1,42 @@
 {
   "repository": "aikatore/recvx-enhanced-port",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.8.3",
-  "name": "v0.8.3",
-  "published_at": "2026-12-05T10:53:24.000Z",
+  "fetched_at": "2026-12-11T07:24:08.866Z",
+  "tag_name": "v0.8.4",
+  "name": "recvx-enhanced-port 0.8.4",
+  "published_at": "2026-12-10T18:30:17.000Z",
   "assets": [
     {
-      "name": "recvx-enhanced-port-0.8.3-windows-x86.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/aikatore/recvx-enhanced-port/releases/download/v0.8.3/recvx-enhanced-port-0.8.3-windows-x86.zip",
+      "name": "recvx-enhanced-port-0.8.4-windows-x86.zip",
+      "size": 4912606,
+      "digest": "sha256:0a033b2ba8270d145a4c5fdb936b2eeadada4c5ddee531d52b816a9859e176d2",
+      "browser_download_url": "https://github.com/aikatore/recvx-enhanced-port/releases/download/v0.8.4/recvx-enhanced-port-0.8.4-windows-x86.zip",
       "platform": "windows"
     },
     {
-      "name": "recvx-enhanced-port-0.8.3-android-arm64_experimental.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/aikatore/recvx-enhanced-port/releases/download/v0.8.3/recvx-enhanced-port-0.8.3-android-arm64_experimental.apk",
+      "name": "recvx-enhanced-port-0.8.4-linux-i686.tar.gz",
+      "size": 4817468,
+      "digest": "sha256:e9e74020677bc6a852689a0ff2e3d63e22f13f9833b287447d02410505c5aa34",
+      "browser_download_url": "https://github.com/aikatore/recvx-enhanced-port/releases/download/v0.8.4/recvx-enhanced-port-0.8.4-linux-i686.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "recvx-enhanced-port-0.8.4-android-arm64_experimental.apk",
+      "size": 10559231,
+      "digest": "sha256:f8ae5fe4fa012b18d392fc56d281135d9983207a518fb1f2afa2035c31fca0e1",
+      "browser_download_url": "https://github.com/aikatore/recvx-enhanced-port/releases/download/v0.8.4/recvx-enhanced-port-0.8.4-android-arm64_experimental.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ebc5cd2477eaefdcceb531d48fe82b91ea51b5529c1fc010f9541fb9d99871ea\"",
+    "fetched_at": "2026-12-11T07:24:08.866Z",
+    "description": "A enhanced RE CVX port/recompilation including online co-op and enhanced rendering options",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T18:22:39.000Z",
+    "archived": false
+  }
 }

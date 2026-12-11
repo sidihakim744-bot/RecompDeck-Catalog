@@ -1,18 +1,48 @@
 {
   "repository": "arcanite24/pinyon-shift",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f1537a43bd9c7f5f3bd12216f9a38b1b47b030b4ab2d9e26a3c0660417ce28cc\"",
+  "fetched_at": "2026-12-11T07:25:09.981Z",
   "tag_name": "v0.9.5",
-  "name": "v0.9.5",
+  "name": "Pinyon Shift 0.9.5",
   "published_at": "2026-11-20T02:38:00.000Z",
   "assets": [
     {
       "name": "PinyonShift-Launcher.zip",
-      "size": null,
-      "digest": null,
+      "size": 69162260,
+      "digest": "sha256:6ecf1b85f22f5c31284bc22e76c79f5c08d397f9aa36cb58a8fd70bff1316af3",
       "browser_download_url": "https://github.com/arcanite24/pinyon-shift/releases/download/v0.9.5/PinyonShift-Launcher.zip",
       "platform": "windows"
+    },
+    {
+      "name": "PinyonShift-Launcher-linux-x86_64.tar.gz",
+      "size": 40233156,
+      "digest": "sha256:7a90d77f2b9390a95faf4cf1d17bc7f1f0d3499170a5ccd1290106c925e06d5e",
+      "browser_download_url": "https://github.com/arcanite24/pinyon-shift/releases/download/v0.9.5/PinyonShift-Launcher-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "PinyonShift-Launcher-macos-arm64.zip",
+      "size": 42205943,
+      "digest": "sha256:559a06368a4c16a8e0067971d81eea362ed673066784599f2784490810182786",
+      "browser_download_url": "https://github.com/arcanite24/pinyon-shift/releases/download/v0.9.5/PinyonShift-Launcher-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cb4c17f9ba6bdb10b3497970f26baa589472ea3e69a70f207d9f6e9dfd6e370b\"",
+    "fetched_at": "2026-12-11T07:25:09.981Z",
+    "description": "A playable preview of Forza Horizon static recompilation",
+    "homepage": "https://arcanite24.github.io/pinyon-shift/",
+    "license": "BSD-3-Clause",
+    "topics": [
+      "forza-horizon",
+      "rexglue",
+      "static-recompilation",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-20T02:06:35.000Z",
+    "archived": false
+  }
 }

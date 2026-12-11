@@ -1,18 +1,35 @@
 {
   "repository": "TheSlackbringer/dw5xl-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9dc1eb805f2aecd7c0b830172bb17e5460a237ef5109bd5cf04eabac9cd50614\"",
+  "fetched_at": "2026-12-11T07:42:05.271Z",
   "tag_name": "v0.1.0-beta.11",
-  "name": "v0.1.0-beta.11",
+  "name": "DW5XL v0.1.0-beta.11",
   "published_at": "2026-11-08T06:32:57.000Z",
   "assets": [
     {
       "name": "DW5XL-v0.1.0-beta.11-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 273500208,
+      "digest": "sha256:a5104806514a985e90c85650ab256b408fa4e587d886955bef20ca039e320d35",
       "browser_download_url": "https://github.com/TheSlackbringer/dw5xl-recomp/releases/download/v0.1.0-beta.11/DW5XL-v0.1.0-beta.11-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DW5XL-RECOMP-v0.1.0-beta.11-x86_64.AppImage",
+      "size": 194054648,
+      "digest": "sha256:54a474a54792c0dcd0402c5b74d1a180d896c4730b214a9bd2b549bb62dbac88",
+      "browser_download_url": "https://github.com/TheSlackbringer/dw5xl-recomp/releases/download/v0.1.0-beta.11/DW5XL-RECOMP-v0.1.0-beta.11-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"585e71b93505afba62b1e647601e5283b20da5860d4e459f89504702f59eb8f5\"",
+    "fetched_at": "2026-12-11T07:42:05.271Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-15T16:47:14.000Z",
+    "archived": false
+  }
 }

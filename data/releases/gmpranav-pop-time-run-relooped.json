@@ -1,25 +1,47 @@
 {
   "repository": "GMPranav/pop-time-run-relooped",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"eda06828d78b95cb6d02fd94d53d56501557d6d4e5c7c4461b7692b455b8fb22\"",
+  "fetched_at": "2026-12-11T07:29:58.748Z",
   "tag_name": "v1.2",
   "name": "v1.2",
   "published_at": "2026-12-01T17:06:52.000Z",
   "assets": [
     {
       "name": "TimeRun-Relooped-v1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6051300,
+      "digest": "sha256:97152315821fa51f97d10fd7de1ca0bccc18956e48a300663737721ee1bfedeb",
       "browser_download_url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.2/TimeRun-Relooped-v1.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "TimeRun-Relooped-v1.2-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 4666111,
+      "digest": "sha256:a5929a278a73959045a2894479f34efb745b04c4e70b07d8b1d4a710ede3ff01",
       "browser_download_url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.2/TimeRun-Relooped-v1.2-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e8c337ec81ecb258e2bbf73b632f5ee9b11d9467a3da17703757c5dbbc6bb984\"",
+    "fetched_at": "2026-12-11T07:29:58.748Z",
+    "description": "A native engine reimplementation port of the mobile game Prince of Persia: Time Run for PC and Android.",
+    "homepage": "https://gmpranav.github.io/pop-time-run-relooped/",
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "cpp",
+      "game-port",
+      "game-preservation",
+      "game-preservation-reverse-engineering",
+      "lua",
+      "opengl",
+      "prince-of-persia",
+      "reimplementation",
+      "sdl2",
+      "windows"
+    ],
+    "pushed_at": "2026-12-01T17:05:40.000Z",
+    "archived": false
+  }
 }

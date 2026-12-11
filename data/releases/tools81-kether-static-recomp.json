@@ -1,18 +1,32 @@
 {
   "repository": "tools81/kether-static-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a5be67e336df1d1ef889da8eb8c9c04d184bd737c78f2adbd2331091baf8d8c8\"",
+  "fetched_at": "2026-12-11T07:42:26.476Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Kether 1.0.0",
   "published_at": "2026-11-10T17:39:49.000Z",
   "assets": [
     {
       "name": "Kether-1.0.0-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 2133775,
+      "digest": "sha256:47bfc072ab1d5112c3d5ad978f05d82505cbfd1cba7d02640385f989494d8bbc",
       "browser_download_url": "https://github.com/tools81/kether-static-recomp/releases/download/v1.0.0/Kether-1.0.0-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3eba12a94c1e7b89ba58553d6b58aa49abf0bc259a0976f51a5481ad8c557d98\"",
+    "fetched_at": "2026-12-11T07:42:26.476Z",
+    "description": "Static recompilation of Kether (Philips CD-i) for Windows - tools and runtime only, build from your own disc",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cd-i",
+      "philips-cdi",
+      "recompilation"
+    ],
+    "pushed_at": "2026-11-10T17:39:46.000Z",
+    "archived": false
+  }
 }

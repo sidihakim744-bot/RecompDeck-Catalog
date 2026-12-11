@@ -1,32 +1,50 @@
 {
   "repository": "tanepiper/unbanished",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"32cc723f0d26a2857f4f9829b649a99e8d89611174758d4a059cb26623595a02\"",
+  "fetched_at": "2026-12-11T07:41:12.160Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "Un-Banished 0.5.0: In Step",
   "published_at": "2026-10-23T13:28:23.000Z",
   "assets": [
     {
       "name": "unbanished-0.5.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8813884,
+      "digest": "sha256:594dec43d68e52c409d6d41f26aaa95180d6bf6bf893a588610a149dcb745ebf",
       "browser_download_url": "https://github.com/tanepiper/unbanished/releases/download/v0.5.0/unbanished-0.5.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "unbanished-0.5.0-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10791821,
+      "digest": "sha256:32b4487ce44de2a639630befdac2201950e86ffe373ea771e4377d6d60387872",
       "browser_download_url": "https://github.com/tanepiper/unbanished/releases/download/v0.5.0/unbanished-0.5.0-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "unbanished-0.5.0-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8463082,
+      "digest": "sha256:032dd5fc11c9a2cb4133cbd86b30a0048c9e0e4e83521f2a65f61c6710aff18b",
       "browser_download_url": "https://github.com/tanepiper/unbanished/releases/download/v0.5.0/unbanished-0.5.0-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c318dfbba2059cda303f8b2215c59ae0e136df6dc49f206a1e14eba6aaf54bbe\"",
+    "fetched_at": "2026-12-11T07:41:12.160Z",
+    "description": "Un-Banished: a from-scratch Rust reimplementation of the Banished engine, native and in the browser. Bring your own copy of the game.",
+    "homepage": "https://tanepiper.github.io/unbanished/",
+    "license": "Apache-2.0",
+    "topics": [
+      "banished",
+      "city-builder",
+      "game-engine",
+      "reimplementation",
+      "rust",
+      "webassembly",
+      "wgpu"
+    ],
+    "pushed_at": "2026-10-27T23:10:50.000Z",
+    "archived": false
+  }
 }

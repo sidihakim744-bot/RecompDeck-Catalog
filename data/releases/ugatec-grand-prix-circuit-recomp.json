@@ -1,18 +1,51 @@
 {
   "repository": "UgaTEC/grand-prix-circuit-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0aa4d67dcdd4201786a0dbb243014629b07c2496ac74d55577d5f67a3fb050a4\"",
+  "fetched_at": "2026-12-11T07:42:48.343Z",
   "tag_name": "v1.0.0",
   "name": "v1.0.0",
   "published_at": "2026-10-22T19:51:35.000Z",
   "assets": [
     {
       "name": "GrandPrixCircuit_Windows_x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 388706,
+      "digest": "sha256:ebd47bde11a41cae52f0fd1b4e126555bd803de91640c1546b713e01214523d7",
       "browser_download_url": "https://github.com/UgaTEC/grand-prix-circuit-recomp/releases/download/v1.0.0/GrandPrixCircuit_Windows_x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GrandPrixCircuit_Linux_x64.tar.gz",
+      "size": 794936,
+      "digest": "sha256:ebe85c3046c84ddfc16290498dc168d3994fa464aa5b0426055c7f7bfcc2a442",
+      "browser_download_url": "https://github.com/UgaTEC/grand-prix-circuit-recomp/releases/download/v1.0.0/GrandPrixCircuit_Linux_x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "GrandPrixCircuit_macOS_Silicon.zip",
+      "size": 518347,
+      "digest": "sha256:a7896eed82e1bd7ce14164a23c07d34c6acbfb70bc4cbe5678192cccae7d4167",
+      "browser_download_url": "https://github.com/UgaTEC/grand-prix-circuit-recomp/releases/download/v1.0.0/GrandPrixCircuit_macOS_Silicon.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"14df1804de0c507aa50422f8263356a831b97a65695612027fb3eed08fba0c52\"",
+    "fetched_at": "2026-12-11T07:42:48.343Z",
+    "description": "Grand Prix Circuit (1988) native 64-bit recompilation in Rust with 60 FPS spatial interpolation and Commodore 64 mode.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "commodore-64",
+      "emulator",
+      "f1",
+      "ms-dos",
+      "recompilation",
+      "retrogaming",
+      "reverse-engineering",
+      "rust"
+    ],
+    "pushed_at": "2026-10-22T19:49:04.000Z",
+    "archived": false
+  }
 }

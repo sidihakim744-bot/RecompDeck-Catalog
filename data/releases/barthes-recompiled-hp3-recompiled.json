@@ -1,18 +1,28 @@
 {
   "repository": "Barthes-Recompiled/HP3-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d7291a53b8c0593f9300593606ceef7072c6ad7b69b2b2a3fd4b052c7e99cc3a\"",
+  "fetched_at": "2026-12-11T07:25:35.308Z",
   "tag_name": "v0.5.2-beta",
-  "name": "v0.5.2-beta",
+  "name": "Prisoner of Azkaban 0.5.2 Beta",
   "published_at": "2026-11-01T06:56:47.000Z",
   "assets": [
     {
       "name": "hppoa-0.5.2-windows-PAL.zip",
-      "size": null,
-      "digest": null,
+      "size": 12322870,
+      "digest": "sha256:4478b9177ebbf0bda4abdb514eb40be465e255df291feca555c6b18169abe696",
       "browser_download_url": "https://github.com/Barthes-Recompiled/HP3-Recompiled/releases/download/v0.5.2-beta/hppoa-0.5.2-windows-PAL.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1b40152f9d1eb06893c166fd75c448b52cfa45d6806938d25f3aea7bbc9caa00\"",
+    "fetched_at": "2026-12-11T07:25:35.308Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-01T06:56:47.000Z",
+    "archived": false
+  }
 }

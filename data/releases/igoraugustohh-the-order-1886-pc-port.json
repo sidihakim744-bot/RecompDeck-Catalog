@@ -1,18 +1,44 @@
 {
   "repository": "IgorAugustoHH/The-Order-1886-PC-Port",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:31:04.234Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "TOport v0.2.0 — AMD, Intel, Linux e o novo menu / AMD, Intel, Linux and the new menu",
   "published_at": "2026-12-02T05:43:52.000Z",
   "assets": [
     {
       "name": "TOport-Windows-AMD-Intel.zip",
-      "size": null,
-      "digest": null,
+      "size": 117613546,
+      "digest": "sha256:814f0f5b548660385cf247204fe420292ee68c91fb8517fbc33b483397944f94",
       "browser_download_url": "https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/releases/download/v0.2.0/TOport-Windows-AMD-Intel.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TOport-x86_64.AppImage",
+      "size": 1047073752,
+      "digest": "sha256:a870db32e48b9e70e4bbc9840f9a41d661d3f83c354f1b890a0d515826c13009",
+      "browser_download_url": "https://github.com/IgorAugustoHH/The-Order-1886-PC-Port/releases/download/v0.2.0/TOport-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c172c0b7e9988b0e04436c047505c7ef3b1d952c3e6e33b41742bbcf4b0b9437\"",
+    "fetched_at": "2026-12-11T07:31:04.234Z",
+    "description": "The first PC port of The Order: 1886, and the one behind most of the bug fixes so far, now widely used by other projects. It runs natively on Windows 10/11: the PS4’s original cinematic camera, NVIDIA DLSS, up to 4K at 120 FPS, 21:9 ultrawide, 23 languages and its own launcher.",
+    "homepage": "https://discord.gg/M9xEXsvAJ",
+    "license": "GPL-2.0",
+    "topics": [
+      "game",
+      "game-development",
+      "game-engine",
+      "gamedev",
+      "gamejam",
+      "games",
+      "gamification",
+      "gaming"
+    ],
+    "pushed_at": "2026-12-02T06:30:38.000Z",
+    "archived": false
+  }
 }

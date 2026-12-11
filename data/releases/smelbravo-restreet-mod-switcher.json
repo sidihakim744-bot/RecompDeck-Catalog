@@ -1,25 +1,35 @@
 {
   "repository": "smelbravo/restreet-mod-switcher",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:40:12.469Z",
   "tag_name": "v0.3.3-beta.1",
-  "name": "v0.3.3-beta.1",
+  "name": "ReStreet Mod Switcher v0.3.3 Beta 1",
   "published_at": "2026-12-08T16:10:38.000Z",
   "assets": [
     {
       "name": "ReStreet-Mod-Switcher-v0.3.3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 93594568,
+      "digest": "sha256:917e6efbfe322778915740229aefb0e84606fef8f2f791907ce17bff6d30ea00",
       "browser_download_url": "https://github.com/smelbravo/restreet-mod-switcher/releases/download/v0.3.3-beta.1/ReStreet-Mod-Switcher-v0.3.3-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "ReStreet-Mod-Switcher-v0.3.3-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 57549785,
+      "digest": "sha256:07dc9c844db80c6b71a521c69053f33b3bbb261aa2c70c1c614c3e0bd8790b20",
       "browser_download_url": "https://github.com/smelbravo/restreet-mod-switcher/releases/download/v0.3.3-beta.1/ReStreet-Mod-Switcher-v0.3.3-Linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"265954e409fb5fdfc66fe0ff3888f3b1abff25e34ab629cc4112cc7eb29b9b2e\"",
+    "fetched_at": "2026-12-11T07:40:12.469Z",
+    "description": "Windows launcher for ReStreet (FIFA Street 2012) with Thunderstore integration, separate mod profiles and saves, and a team and squad browser.",
+    "homepage": "https://samuelit0davila.github.io/fifa-street-pc-port/",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T16:10:38.000Z",
+    "archived": false
+  }
 }

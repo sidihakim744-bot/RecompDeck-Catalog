@@ -1,18 +1,28 @@
 {
   "repository": "Misterobots/Revolvers",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"91f992f06146d8802733f524b477895e79bd6664ac8bfa40ff032f76e4c1fb24\"",
+  "fetched_at": "2026-12-11T07:34:48.175Z",
   "tag_name": "v1.4.1",
-  "name": "v1.4.1",
+  "name": "Orbitals Builder v1.4.1",
   "published_at": "2026-12-10T15:37:02.000Z",
   "assets": [
     {
       "name": "Orbitals-v1.4.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11269452,
+      "digest": "sha256:fe111b6db0182f75b73962c0dd86991cba7cc390e35d624eed4e46f1bec111dc",
       "browser_download_url": "https://github.com/Misterobots/Revolvers/releases/download/v1.4.1/Orbitals-v1.4.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4cde9413b4b9d647d091e09c7ca6fc91b27059657bbce82bf4226aaf61e1ab78\"",
+    "fetched_at": "2026-12-11T07:34:48.175Z",
+    "description": "Build-from-dump Windows installer and kit for running Orbitals natively on PC (requires your own Switch 2 copy)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T15:36:36.000Z",
+    "archived": false
+  }
 }

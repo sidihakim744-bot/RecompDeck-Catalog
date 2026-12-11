@@ -1,18 +1,35 @@
 {
   "repository": "phys-winner/pc_decomp_gs",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4c1a648e93cd24e6b04151b125056e7def64a967404b061734e15737e1e1597c\"",
+  "fetched_at": "2026-12-11T07:37:41.983Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "Grief Syndrome 1.0",
   "published_at": "2026-11-09T03:27:10.000Z",
   "assets": [
     {
       "name": "grief-syndrome-widescreen-data.zip",
-      "size": null,
-      "digest": null,
+      "size": 18409709,
+      "digest": "sha256:1e8d7a2cbdfb6e419f4d78beb15a558123d3d2a237886005133e04c2a425739f",
       "browser_download_url": "https://github.com/phys-winner/pc_decomp_gs/releases/download/v1.0/grief-syndrome-widescreen-data.zip",
       "platform": "windows"
+    },
+    {
+      "name": "grief-syndrome-1.0.apk",
+      "size": 94594345,
+      "digest": "sha256:f4854d1bfd0905ce9734d675a78c6d81057a61b3111dd8d7504546e1851e9a65",
+      "browser_download_url": "https://github.com/phys-winner/pc_decomp_gs/releases/download/v1.0/grief-syndrome-1.0.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e305dc76037353240d43bdb9f1281b76275afdc8924b006b12d5a2ba55185ded\"",
+    "fetched_at": "2026-12-11T07:37:41.983Z",
+    "description": "Static recompilation of Grief Syndrome for Android with ARM64/ARM32, touch controls, widescreen and LAN co-op.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-09T03:25:47.000Z",
+    "archived": false
+  }
 }

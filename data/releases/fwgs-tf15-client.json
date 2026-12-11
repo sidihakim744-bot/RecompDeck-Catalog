@@ -1,32 +1,42 @@
 {
   "repository": "FWGS/tf15-client",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:29:35.856Z",
   "tag_name": "continuous",
-  "name": "continuous",
+  "name": "TF15Client development build",
   "published_at": "2026-12-08T07:30:07.000Z",
   "assets": [
     {
       "name": "TF15Client-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1089906,
+      "digest": "sha256:4f65af873ffacd6971b600efcc49c9d1bc5b2b2c3c773d4ef74ca283def0a645",
       "browser_download_url": "https://github.com/FWGS/tf15-client/releases/download/continuous/TF15Client-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "TF15Client-Linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 1259981,
+      "digest": "sha256:4866574978e8ae7701a32a8db6e9b79e149743654749dff3da395a9a2eacc3d3",
       "browser_download_url": "https://github.com/FWGS/tf15-client/releases/download/continuous/TF15Client-Linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "TF15Client-Android.apk",
-      "size": null,
-      "digest": null,
+      "size": 6953999,
+      "digest": "sha256:29989118824823dcfb146cb9c184295a6ec95af1e91fd333b90b44abf2299287",
       "browser_download_url": "https://github.com/FWGS/tf15-client/releases/download/continuous/TF15Client-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"15a79c2658993be831b4b212216ec7faa98831a86037612baaa3e2707a1f7663\"",
+    "fetched_at": "2026-12-11T07:29:35.856Z",
+    "description": "Team Fortress Classic reverse-engineered.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T07:30:06.000Z",
+    "archived": false
+  }
 }

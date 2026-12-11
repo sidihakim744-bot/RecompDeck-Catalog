@@ -1,18 +1,28 @@
 {
   "repository": "omegakatana92/Kirby-Pinball-Land-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"71d1016b46ca8f2f457d1eabc72f520f19da47f8d415a05537dd91375ab465e4\"",
+  "fetched_at": "2026-12-11T07:36:38.645Z",
   "tag_name": "recomp",
-  "name": "recomp",
+  "name": "Kirby Pinball Land Recomp",
   "published_at": "2026-08-26T02:25:02.000Z",
   "assets": [
     {
       "name": "Kirby.s.Pinball.Land.zip",
-      "size": null,
-      "digest": null,
+      "size": 12846638,
+      "digest": "sha256:69dec21928601956827cb8253d5b725d34cb3c0e99609568baa873d3dd3eea8f",
       "browser_download_url": "https://github.com/omegakatana92/Kirby-Pinball-Land-Recomp/releases/download/recomp/Kirby.s.Pinball.Land.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dbeb8bf1b4f569b88d2801c3de664937f8202bce2278962cd91ff9de56722f19\"",
+    "fetched_at": "2026-12-11T07:36:38.645Z",
+    "description": "A fan-made recompilation of Kirby's Pinball Land for modern systems. Requires the user's own legally obtained ROM. No copyrighted ROM or Nintendo/HAL Laboratory assets are included. Supports fullscreen with Alt+Enter, keyboard controls, and community contributions. Switch 2 support may be considered where possible.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-30T21:47:47.000Z",
+    "archived": false
+  }
 }

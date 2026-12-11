@@ -1,18 +1,42 @@
 {
   "repository": "gminustwo/RondoRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f8fa17f563cceeed5ee1072679ca25ef9f4b74176377e625e0fa77c24e2ff2e6\"",
+  "fetched_at": "2026-12-11T07:29:57.700Z",
   "tag_name": "v1.5",
-  "name": "v1.5",
+  "name": "RondoRecomp 1.5",
   "published_at": "2026-12-06T20:52:25.000Z",
   "assets": [
     {
       "name": "RondoRecomp-1.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 109378830,
+      "digest": "sha256:98070a2f9d45857734ca0d36f3bf9060e447814f27619be7347f81e2049fde61",
       "browser_download_url": "https://github.com/gminustwo/RondoRecomp/releases/download/v1.5/RondoRecomp-1.5-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "RondoRecomp-1.5-x86_64.AppImage",
+      "size": 84318712,
+      "digest": "sha256:90a7c9e16b8c5855506debfdfaaf8e1d730e9b938b0cf170254e5138fff0a23f",
+      "browser_download_url": "https://github.com/gminustwo/RondoRecomp/releases/download/v1.5/RondoRecomp-1.5-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "RondoRecomp-1.5-macos-arm64.zip",
+      "size": 108289706,
+      "digest": "sha256:774cbe53217462bfe033a6f2903312a0cf80832400c38cbc9a0a680bf5398412",
+      "browser_download_url": "https://github.com/gminustwo/RondoRecomp/releases/download/v1.5/RondoRecomp-1.5-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b93ba14750b9caa2d29391f64a116a826b89d49fd4b27a787fc2ba04f10ad606\"",
+    "fetched_at": "2026-12-11T07:29:57.700Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T00:44:28.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "RevoSucks/BM64Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"47aafe7592df98d70e41f2bd32491d3d9ca34a0f142c547dbc657ba4cf78e7c5\"",
+  "fetched_at": "2026-12-11T07:38:56.188Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "v1.0.0 - Initial Release",
   "published_at": "2026-03-22T22:47:19.000Z",
   "assets": [
     {
       "name": "BM64Recompiled-Windows-RelWithDebInfo.zip",
-      "size": null,
-      "digest": null,
+      "size": 25227040,
+      "digest": "sha256:c47a260901c45550b69380fa6dc9e9a0e3cbc8c0d6149be4a96fedf3283a1e96",
       "browser_download_url": "https://github.com/RevoSucks/BM64Recomp/releases/download/v1.0.0/BM64Recompiled-Windows-RelWithDebInfo.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BM64Recompiled-AppImage-X64-Release.zip",
+      "size": 43733503,
+      "digest": "sha256:c01f7e1500d4f3cc6c0653e9092c15c3e0714a05f1e647271b549df507d92c73",
+      "browser_download_url": "https://github.com/RevoSucks/BM64Recomp/releases/download/v1.0.0/BM64Recompiled-AppImage-X64-Release.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "BM64Recompiled-macOS-Release.zip",
+      "size": 27048173,
+      "digest": "sha256:da62f7659318e5183abf90fb7ebcffa259b7114082cfc41f7a085a4c99734bec",
+      "browser_download_url": "https://github.com/RevoSucks/BM64Recomp/releases/download/v1.0.0/BM64Recompiled-macOS-Release.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b31688baace7dc0e719d851d77fad2478a4f64f0e4d0b675b09eef7115bd728d\"",
+    "fetched_at": "2026-12-11T07:38:56.188Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-03-25T20:52:36.000Z",
+    "archived": false
+  }
 }

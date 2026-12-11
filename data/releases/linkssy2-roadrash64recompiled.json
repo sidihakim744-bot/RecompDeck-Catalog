@@ -1,18 +1,35 @@
 {
   "repository": "linkssy2/RoadRash64Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bea9e2201b246e0f145fbcb8b19525b86c2954c2172024129276c8be11926d85\"",
+  "fetched_at": "2026-12-11T07:33:31.500Z",
   "tag_name": "v1.5.1",
-  "name": "v1.5.1",
+  "name": "Road Rash 64 Recompiled v1.5.1",
   "published_at": "2026-12-05T17:14:00.000Z",
   "assets": [
     {
       "name": "RoadRash64Recompiled-v1.5.1-Win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 45924909,
+      "digest": "sha256:805c63c0450adb1e5e590c1ec451c2d4ecc3487602e8a5fa39a7e70f563cb1fb",
       "browser_download_url": "https://github.com/linkssy2/RoadRash64Recompiled/releases/download/v1.5.1/RoadRash64Recompiled-v1.5.1-Win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "RoadRash64Recompiled-v1.5.1-Linux-Experimental.zip",
+      "size": 597969202,
+      "digest": "sha256:06b50ec362483c8f9b3bdfb57eca6e91f571f2d1f878cbb2220d30d8390c8b4b",
+      "browser_download_url": "https://github.com/linkssy2/RoadRash64Recompiled/releases/download/v1.5.1/RoadRash64Recompiled-v1.5.1-Linux-Experimental.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d502eebb3f04688cba26a875a07f478fe0dbfd63050b3a48051ae8624d62f1c3\"",
+    "fetched_at": "2026-12-11T07:33:31.500Z",
+    "description": "Unofficial Road Rash 64 PC recompilation with 60 FPS presentation, MAX LOD, widescreen, custom music and experimental multiplayer. Requires your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T17:11:26.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,41 @@
 {
   "repository": "ElKiro1311/smrpg-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e802b88034819a7bf2392fceec8426685d21abe07873090ddf5b66ec206114c4\"",
+  "fetched_at": "2026-12-11T07:28:47.595Z",
   "tag_name": "0.64.1-beta",
-  "name": "0.64.1-beta",
+  "name": "0.64.1-beta: the setup finds the game's folder when you choose the one above it",
   "published_at": "2026-12-09T04:36:13.000Z",
   "assets": [
     {
       "name": "SMRPG-Recomp-0.64.1-beta-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 178200065,
+      "digest": "sha256:01cf6092d2646e6bacd83dff73a1c07ebacf1acd499aab566a3a5244cc41621c",
       "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.64.1-beta/SMRPG-Recomp-0.64.1-beta-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "SMRPG-Recomp-0.64.1-beta-Linux-x64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 118036984,
+      "digest": "sha256:45cebc6e6ee3fcd19dd5525ec9e42899f9ef97480d955f294ece53c36c79f76f",
       "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.64.1-beta/SMRPG-Recomp-0.64.1-beta-Linux-x64.AppImage",
       "platform": "linux"
-    },
-    {
-      "name": "smrpg-recomp-android-0.14.0-alpha.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.64.1-beta/smrpg-recomp-android-0.14.0-alpha.apk",
-      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1c1ab234992d2f668c63919e55ae8e980dd85aa4fe30b159d61a5251bdb28f24\"",
+    "fetched_at": "2026-12-11T07:28:47.595Z",
+    "description": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "game-port",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T03:18:05.000Z",
+    "archived": false
+  }
 }

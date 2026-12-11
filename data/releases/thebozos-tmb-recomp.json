@@ -1,18 +1,58 @@
 {
   "repository": "TheBozos/TMB_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1588f7637055e551a7b8c14a6a4c1de2fe51ed354c3cf5644bb4196af9f68135\"",
+  "fetched_at": "2026-12-11T07:41:48.718Z",
   "tag_name": "v0.8.1",
-  "name": "v0.8.1",
+  "name": "TMB_Recomp 0.8.1",
   "published_at": "2026-12-03T18:03:51.000Z",
   "assets": [
     {
+      "name": "TMB_Recomp-0.8.1-bozo.zip",
+      "size": 175227740,
+      "digest": "sha256:67ab4153736d4ac86c745f6037da65675314aca120ee180e5a5813d22f6a91d5",
+      "browser_download_url": "https://github.com/TheBozos/TMB_Recomp/releases/download/v0.8.1/TMB_Recomp-0.8.1-bozo.zip",
+      "platform": "windows"
+    },
+    {
       "name": "TMB_Recomp-0.8.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 175141600,
+      "digest": "sha256:2ab2f3b76e2a9b64af20bafbde1a1053b20634ac1d93b3fc4413658f400e8daa",
       "browser_download_url": "https://github.com/TheBozos/TMB_Recomp/releases/download/v0.8.1/TMB_Recomp-0.8.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TMB_Recomp-0.8.1-linux.tar.gz",
+      "size": 50317612,
+      "digest": "sha256:e69d53f974bdde480e9dc8f689d8dd5a1426874e665ff3a8164dfabedc051e64",
+      "browser_download_url": "https://github.com/TheBozos/TMB_Recomp/releases/download/v0.8.1/TMB_Recomp-0.8.1-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"81df83bab89f4f755d4d04fada306de7105b780fd24c1415b348ebe852301c4f\"",
+    "fetched_at": "2026-12-11T07:41:48.718Z",
+    "description": "Twisted Metal: Black (USA, SCUS-97101) as a native PC port: static recompilation with PS2Recomp (no game data)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cpp",
+      "game-port",
+      "native-port",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "ps2recomp",
+      "raylib",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "the-bozos",
+      "twisted-metal",
+      "twisted-metal-black",
+      "windows"
+    ],
+    "pushed_at": "2026-12-06T18:10:49.000Z",
+    "archived": false
+  }
 }

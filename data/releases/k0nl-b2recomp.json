@@ -1,18 +1,28 @@
 {
   "repository": "K0NL/B2recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c38f5d736ed6e80b455437f9e52508b84cf660eb3259adb54248d24a6788178d\"",
+  "fetched_at": "2026-12-11T07:32:35.707Z",
   "tag_name": "v0.3.3",
-  "name": "v0.3.3",
+  "name": "B2recomp v0.3.3",
   "published_at": "2026-10-22T21:02:32.000Z",
   "assets": [
     {
       "name": "B2recomp-builder-26c45d7.zip",
-      "size": null,
-      "digest": null,
+      "size": 105348110,
+      "digest": "sha256:44be49c505b77753fe59baeb8181258e56c25b9c49a60921793f49ee1fb7ed46",
       "browser_download_url": "https://github.com/K0NL/B2recomp/releases/download/v0.3.3/B2recomp-builder-26c45d7.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"73fe04928082b3687233262c4ad67c68043451b61cdc028bacf26e97ec314c57\"",
+    "fetched_at": "2026-12-11T07:32:35.707Z",
+    "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-23T22:47:32.000Z",
+    "archived": false
+  }
 }

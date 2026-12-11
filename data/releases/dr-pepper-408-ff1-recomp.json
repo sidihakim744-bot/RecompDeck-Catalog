@@ -1,18 +1,28 @@
 {
   "repository": "dr-pepper-408/ff1-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"abdbec689959c352f842225f6cd3f5b0253f897f7c696d83be16402258903155\"",
+  "fetched_at": "2026-12-11T07:28:15.158Z",
   "tag_name": "0.1",
-  "name": "0.1",
+  "name": "FF1-recomp 0.1",
   "published_at": "2026-11-06T10:21:24.000Z",
   "assets": [
     {
       "name": "FF1-recomp-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 4763759,
+      "digest": "sha256:f320648abc6688e96e3dd8c1dd2555a6a48b3f5e12ecac357ac3e294f03c34af",
       "browser_download_url": "https://github.com/dr-pepper-408/ff1-recomp/releases/download/0.1/FF1-recomp-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3762aff128886e3f724180aa352ecdb71c12d6510ecff55e13592ca11bcfef7d\"",
+    "fetched_at": "2026-12-11T07:28:15.158Z",
+    "description": "A native C99 port of Final Fantasy (NES), routine by routine from the disassembly, with a LÖVE front end and an HD-2D-style 3D view. Needs your own ROM.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-06T10:21:24.000Z",
+    "archived": false
+  }
 }

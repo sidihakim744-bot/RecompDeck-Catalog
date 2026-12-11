@@ -1,18 +1,35 @@
 {
   "repository": "elliotttate/DKC2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a2732b99ea1660889f7961c12adbeb95a47fea6c09c626fa26fb9a83ebf122a0\"",
+  "fetched_at": "2026-12-11T07:28:48.865Z",
   "tag_name": "v0.0.8",
-  "name": "v0.0.8",
+  "name": "DKC2Recomp v0.0.8 - Co-op fixes - Windows + macOS",
   "published_at": "2026-09-13T22:13:01.000Z",
   "assets": [
     {
       "name": "DKC2Recomp-v0.0.8-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11650330,
+      "digest": "sha256:61f3b29a6624b4999dcd5ee6d439dac52528fe85352b95d62f127c9e6fd35eee",
       "browser_download_url": "https://github.com/elliotttate/DKC2Recomp/releases/download/v0.0.8/DKC2Recomp-v0.0.8-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DKC2Recomp-v0.0.6-macOS-arm64.zip",
+      "size": 10346365,
+      "digest": "sha256:20947ee9ee4bc64df13b2aeae68440288811f8e6b5b263bc8c4c8258352a6094",
+      "browser_download_url": "https://github.com/elliotttate/DKC2Recomp/releases/download/v0.0.8/DKC2Recomp-v0.0.6-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fbbaf3674fa729f3a2e99aa9c48431bb658cd9e7dcb3ab1b4fc8f2cd48a7c832\"",
+    "fetched_at": "2026-12-11T07:28:48.865Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-09-13T22:12:57.000Z",
+    "archived": false
+  }
 }

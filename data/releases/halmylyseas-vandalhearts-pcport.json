@@ -1,25 +1,49 @@
 {
   "repository": "HalmyLyseas/VandalHearts-PcPort",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"af9e81876d49947507ecae1eba20c7fe9760c70b0645d8704829192f019fa228\"",
+  "fetched_at": "2026-12-11T07:30:30.319Z",
   "tag_name": "v2.1.0",
-  "name": "v2.1.0",
+  "name": "v2.1.0 - Vandal Hearts PC Port",
   "published_at": "2026-08-31T01:08:42.000Z",
   "assets": [
     {
       "name": "VandalHearts-v2.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5771542,
+      "digest": "sha256:365c7515e59f705ccb5942ab77270f0f9b98dbd3716e492d95266c226355868d",
       "browser_download_url": "https://github.com/HalmyLyseas/VandalHearts-PcPort/releases/download/v2.1.0/VandalHearts-v2.1.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "VandalHearts-v2.1.0-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 9488888,
+      "digest": "sha256:74fba7ab802de87080153d30aeb4051b0314c441526b5084e1f6ebb2615766f9",
       "browser_download_url": "https://github.com/HalmyLyseas/VandalHearts-PcPort/releases/download/v2.1.0/VandalHearts-v2.1.0-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1fc31eea6bc836c5c2ef1cc4e9ced64c5d02098a94caec8128bf583f058a23ee\"",
+    "fetched_at": "2026-12-11T07:30:30.319Z",
+    "description": "Native PC port of the PlayStation game Vandal Hearts, built on a byte-exact matching decompilation. Windows & Linux; bring your own disc.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "decomp",
+      "decompilation",
+      "native-port",
+      "playstation",
+      "port",
+      "preservation",
+      "ps1",
+      "psx",
+      "reverse-engineering",
+      "sdl2",
+      "srpg",
+      "tactical-rpg",
+      "vandal-hearts"
+    ],
+    "pushed_at": "2026-08-31T01:19:30.000Z",
+    "archived": false
+  }
 }

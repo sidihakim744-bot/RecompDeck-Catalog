@@ -1,18 +1,35 @@
 {
   "repository": "FractalEngineer/Medal-Of-Honor-Underground-PSX-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d036a1e0ef0959460316a48937ec290bd09a57becbf1c4dad5480d038a6348df\"",
+  "fetched_at": "2026-12-11T07:29:23.838Z",
   "tag_name": "v0.1.7",
-  "name": "v0.1.7",
+  "name": "Medal of Honor Underground Recompiled + Linux + Full 6dof VR + Mouse/Keyboard - v0.1.7 Alpha",
   "published_at": "2026-11-15T18:14:35.000Z",
   "assets": [
     {
       "name": "mohu-0.1.7-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28224213,
+      "digest": "sha256:ee5d84de119ea06fa0a7ed35c7d60147df83c042ea6a7a9ca7cab8aaf454b64a",
       "browser_download_url": "https://github.com/FractalEngineer/Medal-Of-Honor-Underground-PSX-Recomp/releases/download/v0.1.7/mohu-0.1.7-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "mohu-0.1.7-linux-x64.tar.gz",
+      "size": 34068492,
+      "digest": "sha256:c2555d11d547156855442e9406388c8a831621d52ab0fa862eb6030afc8edea8",
+      "browser_download_url": "https://github.com/FractalEngineer/Medal-Of-Honor-Underground-PSX-Recomp/releases/download/v0.1.7/mohu-0.1.7-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e7cf28e739f89c3c7a2ac2e30883a821809e25899f400ff90a90e23966c05d6e\"",
+    "fetched_at": "2026-12-11T07:29:23.838Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T12:21:53.000Z",
+    "archived": false
+  }
 }

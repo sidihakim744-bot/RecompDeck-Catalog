@@ -1,18 +1,61 @@
 {
   "repository": "Warzone2100/warzone2100",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0a61f98c9313239aeaa331fe1b4564ea79ef62045175311523e28b8c8c581462\"",
+  "fetched_at": "2026-12-11T07:43:28.132Z",
   "tag_name": "4.7.0",
   "name": "4.7.0",
   "published_at": "2026-04-07T15:47:54.000Z",
   "assets": [
     {
       "name": "warzone2100_win_x64_archive.zip",
-      "size": null,
-      "digest": null,
+      "size": 392936210,
+      "digest": "sha256:2deed0a8cfe30a188681f1fea11d75fdcdef30075254b1cd90799868ce1c6104",
       "browser_download_url": "https://github.com/Warzone2100/warzone2100/releases/download/4.7.0/warzone2100_win_x64_archive.zip",
       "platform": "windows"
+    },
+    {
+      "name": "warzone2100_linux_x86_64.flatpak",
+      "size": 932357480,
+      "digest": "sha256:99af768be89e7029f0e7d4892deb602bc6fdfc5d6505b80d0967f7ef994cb7c6",
+      "browser_download_url": "https://github.com/Warzone2100/warzone2100/releases/download/4.7.0/warzone2100_linux_x86_64.flatpak",
+      "platform": "linux"
+    },
+    {
+      "name": "warzone2100_macOS_universal.zip",
+      "size": 1118311765,
+      "digest": "sha256:a7d8152bdcc3c1d26c6ced2debe93e7995bf6c2125142093d9ab2834ebdd8507",
+      "browser_download_url": "https://github.com/Warzone2100/warzone2100/releases/download/4.7.0/warzone2100_macOS_universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"700551a221c2c5807508c840a66dbe9977399507a30e6f57cba207168a4e8a28\"",
+    "fetched_at": "2026-12-11T07:43:28.132Z",
+    "description": "Command the forces of The Project in a battle to rebuild the world after mankind has been nearly destroyed by nuclear missiles. A 100% free and open source real-time strategy game for Windows, macOS, Linux, BSD+",
+    "homepage": "https://wz2100.net",
+    "license": "GPL-3.0",
+    "topics": [
+      "c-plus-plus",
+      "campaign",
+      "cheats",
+      "cmake",
+      "freebsd",
+      "game",
+      "games",
+      "internet",
+      "javascript",
+      "linux",
+      "mac",
+      "macos",
+      "multiplayer",
+      "open-source",
+      "real-time-strategy",
+      "rts",
+      "strategy-game",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T23:35:29.000Z",
+    "archived": false
+  }
 }

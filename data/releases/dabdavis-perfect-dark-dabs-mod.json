@@ -1,18 +1,43 @@
 {
   "repository": "DabDavis/perfect-dark-dabs-mod",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b594df6ead5d52b2095e6e22f7b4b9a53dd5ef71d3db5e4a1add145ffb654554\"",
+  "fetched_at": "2026-12-11T07:27:18.769Z",
   "tag_name": "v3.15.1",
-  "name": "v3.15.1",
+  "name": "Dab's Mod v3.15.1",
   "published_at": "2026-10-21T01:00:10.000Z",
   "assets": [
     {
       "name": "pd-dabs-mod-x86_64-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 10484470,
+      "digest": "sha256:f7102c87254fcee5d6b02dc3972de0438abe8f85e21a69167436cf53ca691e96",
       "browser_download_url": "https://github.com/DabDavis/perfect-dark-dabs-mod/releases/download/v3.15.1/pd-dabs-mod-x86_64-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "pd-dabs-mod-x86_64-linux.tar.gz",
+      "size": 8517398,
+      "digest": "sha256:12d03c8736cadfaf0649e00db9d44c638cfe1df7cbaf698c6007d40dd17fef73",
+      "browser_download_url": "https://github.com/DabDavis/perfect-dark-dabs-mod/releases/download/v3.15.1/pd-dabs-mod-x86_64-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fed57ec1c60fb9a44e1df66a9d1adde415c680507f6d4d5d6194059b6b3b9ce2\"",
+    "fetched_at": "2026-12-11T07:27:18.769Z",
+    "description": "Perfect Dark PC port fork: jump, combat roll, melee combos, third person, 80 simulants, spectator camera, screenshots and video recording. Bring your own ROM.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "decompilation",
+      "fps",
+      "game-mod",
+      "n64",
+      "opengl",
+      "perfect-dark",
+      "sdl2"
+    ],
+    "pushed_at": "2026-10-21T01:00:14.000Z",
+    "archived": false
+  }
 }

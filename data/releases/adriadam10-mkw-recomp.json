@@ -1,25 +1,35 @@
 {
   "repository": "adriadam10/mkw-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bc5161650b757654b070ed288183baddbc423d55765a432b7c2368430de9c10a\"",
+  "fetched_at": "2026-12-11T07:24:03.654Z",
   "tag_name": "v0.1.25",
   "name": "v0.1.25",
   "published_at": "2026-12-10T09:38:39.000Z",
   "assets": [
     {
       "name": "mkw-recomp-0.1.25-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 229304099,
+      "digest": "sha256:963d67b7680338cc764812abfaa9ea5f07076ef2c610c0bafe797034819fe792",
       "browser_download_url": "https://github.com/adriadam10/mkw-recomp/releases/download/v0.1.25/mkw-recomp-0.1.25-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "mkw-recomp-0.1.25-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 243284472,
+      "digest": "sha256:bb9fcb3b57255778b9897a207e8836f4d9674b6009fdd14c41599fb07f933335",
       "browser_download_url": "https://github.com/adriadam10/mkw-recomp/releases/download/v0.1.25/mkw-recomp-0.1.25-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6dc7ee1455424fd324662c4673fa22c6c5de1a6c7ef6bf323cc0045cad751c59\"",
+    "fetched_at": "2026-12-11T07:24:03.654Z",
+    "description": "Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program",
+    "homepage": "https://discord.gg/8uYBkjQkEg",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T13:12:14.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "BrazilianHobbyist/Project-RE-Visited-RE3",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"43ccd07f1cdd0a8c0544e31db93bc9f3b962b8dc2c3700660d335e554c0399f9\"",
+  "fetched_at": "2026-12-11T07:26:05.870Z",
   "tag_name": "v2.3.1",
-  "name": "v2.3.1",
+  "name": "Project RE: Visited - Resident Evil 3 v2.3.1 (Experimental)",
   "published_at": "2026-11-12T00:41:46.000Z",
   "assets": [
     {
       "name": "Project_RE_Visited_Resident_Evil_3_v2.3.1_Win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 42254974,
+      "digest": "sha256:d1af56a19c6b62794580b68aca86b7f68b9c298ef0b8e5593c6eeb922b63150d",
       "browser_download_url": "https://github.com/BrazilianHobbyist/Project-RE-Visited-RE3/releases/download/v2.3.1/Project_RE_Visited_Resident_Evil_3_v2.3.1_Win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7f76c708b1066e3c7278553b6b58dc463a758bec2bdec1d8a1d831f3f769c6c1\"",
+    "fetched_at": "2026-12-11T07:26:05.870Z",
+    "description": "Experimental PC port of Resident Evil 3: Nemesis (PS1), built on the PSXRecomp static recompiler",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-12T00:41:29.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,42 @@
 {
   "repository": "tokeneffortports/ReCompiledSteel",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d5b1fc53346a85f81111c42f29fcf4309d1b834f5770c01f32fe7f1a0c3a0c22\"",
+  "fetched_at": "2026-12-11T07:42:24.708Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "ReCompiled Steel 0.2.0",
   "published_at": "2026-10-15T18:36:03.000Z",
   "assets": [
     {
       "name": "ReCompiledSteel-windows-x64-0.2.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 12749026,
+      "digest": "sha256:dd714abe1174265fb8ce5cd4edff57d8d9fb7ba3bbcdaf70c3c91d6caf69ee2d",
       "browser_download_url": "https://github.com/tokeneffortports/ReCompiledSteel/releases/download/v0.2.0/ReCompiledSteel-windows-x64-0.2.0.zip",
       "platform": "windows"
     },
     {
       "name": "ReCompiledSteel-linux-x64-0.2.0.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 17901454,
+      "digest": "sha256:b4fe70ae82be945dfb0fa297af05288377b8e1db3059197925788041a94a3261",
       "browser_download_url": "https://github.com/tokeneffortports/ReCompiledSteel/releases/download/v0.2.0/ReCompiledSteel-linux-x64-0.2.0.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "ReCompiledSteel-android-arm64-0.2.0.apk",
+      "size": 15357299,
+      "digest": "sha256:4249f28755b12594ad0a99b22dda726d82903932bfc08a52a28ddac45a9398b4",
+      "browser_download_url": "https://github.com/tokeneffortports/ReCompiledSteel/releases/download/v0.2.0/ReCompiledSteel-android-arm64-0.2.0.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a78bf3f4ab6b49e328be2191143d806dd3ef3b93afaa09684f16a4721d64ce8a\"",
+    "fetched_at": "2026-12-11T07:42:24.708Z",
+    "description": "Real Steel (Xbox 360) recompiled to native code: Windows, Linux / Steam Deck and Android, with a Vulkan renderer, online play and mods. Bring your own game files.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-20T18:59:53.000Z",
+    "archived": false
+  }
 }

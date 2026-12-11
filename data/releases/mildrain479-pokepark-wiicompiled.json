@@ -1,18 +1,35 @@
 {
   "repository": "MildRain479/PokePark-Wiicompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c32b2fbca3f4a52cd570dbe9f1a4057b298c0b49fbe2a9c7ba1074bd0c3f85b6\"",
+  "fetched_at": "2026-12-11T07:34:44.487Z",
   "tag_name": "v0.2.0-beta",
-  "name": "v0.2.0-beta",
+  "name": "v0.2.0 beta",
   "published_at": "2026-11-23T20:41:15.000Z",
   "assets": [
     {
       "name": "PokePark-Wiicompiled-v0.2.0-beta-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13991382,
+      "digest": "sha256:b0375f1c36a40d10b1e71ff62a078eff1873ce42f7b5aacc8aae55240e0d1a31",
       "browser_download_url": "https://github.com/MildRain479/PokePark-Wiicompiled/releases/download/v0.2.0-beta/PokePark-Wiicompiled-v0.2.0-beta-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "PokePark-Wiicompiled-v0.2.0-beta-android-arm64.apk",
+      "size": 29924860,
+      "digest": "sha256:f3904cd4180a6a1c2b121145e5c68692f1015a05e1b8e0f4b1807d483c15a1a2",
+      "browser_download_url": "https://github.com/MildRain479/PokePark-Wiicompiled/releases/download/v0.2.0-beta/PokePark-Wiicompiled-v0.2.0-beta-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"29387d07fcb3f2ff05a838496be9c5f29a686d9737150804a37e0a609ee7ef36\"",
+    "fetched_at": "2026-12-11T07:34:44.487Z",
+    "description": "A native PC port of PokePark Wii: Pikachu's Adventure by static recompilation (open beta). No game data included.",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-11-23T20:41:07.000Z",
+    "archived": false
+  }
 }

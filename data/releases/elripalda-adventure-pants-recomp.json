@@ -1,18 +1,28 @@
 {
   "repository": "elripalda/adventure-pants-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"98df39614a108298955fbe10f2765dfb0d4ce451c076bab31031f32c831cdd2f\"",
+  "fetched_at": "2026-12-11T07:28:51.884Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Adventure Pants Recomp 1.0",
   "published_at": "2026-11-07T09:28:36.000Z",
   "assets": [
     {
       "name": "AdventurePantsRecomp-v1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11435613,
+      "digest": "sha256:32568453b4a9393a01652ffb2d9b21a695620d1273c7d18428e84617e089d0f7",
       "browser_download_url": "https://github.com/elripalda/adventure-pants-recomp/releases/download/v1.0.0/AdventurePantsRecomp-v1.0.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bc39bf15f571a22b94bfe404e5db2033e2071e6b4f71552a2b6201dd9da05227\"",
+    "fetched_at": "2026-12-11T07:28:51.884Z",
+    "description": "The Fancy Pants Adventures (Xbox Live Arcade) recompled to run natively on Windows. 4K, 60 FPS, RecompLancher ready.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-07T09:28:36.000Z",
+    "archived": false
+  }
 }

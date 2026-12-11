@@ -1,25 +1,35 @@
 {
   "repository": "Arkana-Mechanika-Studios/wizards-and-warriors-enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a740d461e505c3588204d9f82cc6263bed88150d698fbe093880b88a0f21ab1b\"",
+  "fetched_at": "2026-12-11T07:25:14.219Z",
   "tag_name": "v1.0.2",
-  "name": "v1.0.2",
+  "name": "Wizards & Warriors Enhanced 1.0.2",
   "published_at": "2026-12-10T17:30:15.000Z",
   "assets": [
     {
       "name": "WizardsAndWarriorsEnhanced-1.0.2-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 39033355,
+      "digest": "sha256:572ee0364ae189f4f1e05275badd4d162c8b67d4885def1a1b7b6ed16ebf9dd2",
       "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/wizards-and-warriors-enhanced/releases/download/v1.0.2/WizardsAndWarriorsEnhanced-1.0.2-win-x64.zip",
       "platform": "windows"
     },
     {
       "name": "WizardsAndWarriorsEnhanced-1.0.2-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 38861863,
+      "digest": "sha256:fbbc0ac56fea8ec123f2c228eb30e7417a2404074596928c93dc031f9b7e57bf",
       "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/wizards-and-warriors-enhanced/releases/download/v1.0.2/WizardsAndWarriorsEnhanced-1.0.2-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c67cef241d777ef1e5e0973925ae32a2566566e74684945466c39010539a2fec\"",
+    "fetched_at": "2026-12-11T07:25:14.219Z",
+    "description": "An enhanced rewrite of Wizards & Warriors (2000) in C# — needs your own copy of the game",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T17:30:14.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,55 @@
 {
   "repository": "FatalDecomp/ROLLER",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:29:13.484Z",
   "tag_name": "v0.1.1-dev.20261209",
-  "name": "v0.1.1-dev.20261209",
+  "name": "ROLLER 0.1.1-dev.20261209",
   "published_at": "2026-12-09T14:30:35.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "roller-windows-x86_64-0.1.1-dev.20261209.zip",
+      "size": 37017711,
+      "digest": "sha256:827278329fe680a0f03190ab8fe99a63a2142ebee504fa0b70f46eaaf431a795",
+      "browser_download_url": "https://github.com/FatalDecomp/ROLLER/releases/download/v0.1.1-dev.20261209/roller-windows-x86_64-0.1.1-dev.20261209.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "roller-linux-aarch64-0.1.1-dev.20261209.tar.gz",
+      "size": 38138894,
+      "digest": "sha256:aebed57f813ba862c733d227e0afeb1b6be2fd000066e74977f8eb6f0c777908",
+      "browser_download_url": "https://github.com/FatalDecomp/ROLLER/releases/download/v0.1.1-dev.20261209/roller-linux-aarch64-0.1.1-dev.20261209.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "roller-macos-aarch64-0.1.1-dev.20261209.zip",
+      "size": 36584271,
+      "digest": "sha256:44bdb32b401033b7254b731446f08f466bb2fcf71f7973118471af7e2f0b42be",
+      "browser_download_url": "https://github.com/FatalDecomp/ROLLER/releases/download/v0.1.1-dev.20261209/roller-macos-aarch64-0.1.1-dev.20261209.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "roller-android-release-0.1.1-dev.20261209.apk",
+      "size": 42346817,
+      "digest": "sha256:93b5266a6c0fab4b6e0d55e844dacb5da11851b8a59e94abed77d4ef0a66e8b0",
+      "browser_download_url": "https://github.com/FatalDecomp/ROLLER/releases/download/v0.1.1-dev.20261209/roller-android-release-0.1.1-dev.20261209.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e7955c8b059f36df4a07575a90b3861f35a76af51154d7b28ed472004f2b6ba9\"",
+    "fetched_at": "2026-12-11T07:29:13.484Z",
+    "description": "Reverse engineering and partially re-writing the 1995 game Whiplash/Fatal Racing",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "gremlin-interactive",
+      "msdos-game",
+      "restoration",
+      "reverse-engineering",
+      "windows"
+    ],
+    "pushed_at": "2026-12-09T14:30:35.000Z",
+    "archived": false
+  }
 }

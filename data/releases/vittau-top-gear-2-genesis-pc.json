@@ -1,25 +1,50 @@
 {
   "repository": "vittau/top-gear-2-genesis-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b14327de2a8531ccae70bb11ff0ca16e6d7cc735a1de8f4ce00856b53ab031dd\"",
+  "fetched_at": "2026-12-11T07:43:15.614Z",
   "tag_name": "v0.7.1",
-  "name": "v0.7.1",
+  "name": "Top Gear 2 Recomp v0.7.1",
   "published_at": "2026-12-09T01:53:58.000Z",
   "assets": [
     {
       "name": "TG2Recomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5412266,
+      "digest": "sha256:5f9b92f8b7191b5551817daa646097b5f7da492996b6cc91b0705ad00499fc00",
       "browser_download_url": "https://github.com/vittau/top-gear-2-genesis-pc/releases/download/v0.7.1/TG2Recomp-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "TG2Recomp-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 8264184,
+      "digest": "sha256:cc25929eeee240404e157fea2e5e04705d8066d8c1318f11ffd59feb74e61fd9",
       "browser_download_url": "https://github.com/vittau/top-gear-2-genesis-pc/releases/download/v0.7.1/TG2Recomp-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "TG2Recomp-macos.zip",
+      "size": 9052265,
+      "digest": "sha256:8c3ac9ab5629d798379e76c2921cec6d48f349e21b33fe2dafc73d05034d8c39",
+      "browser_download_url": "https://github.com/vittau/top-gear-2-genesis-pc/releases/download/v0.7.1/TG2Recomp-macos.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f2c4b4a86cf60b56e4370d187c2834d81e85c93876e950659f7e5749cecec289\"",
+    "fetched_at": "2026-12-11T07:43:15.614Z",
+    "description": "Native PC port of Top Gear 2 (Sega Genesis) via static recompilation: widescreen, true 60 fps, music+SFX together. Bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "mega-drive",
+      "recompilation",
+      "sega-genesis",
+      "static-recompilation",
+      "steam-deck",
+      "top-gear",
+      "widescreen"
+    ],
+    "pushed_at": "2026-12-09T01:54:10.000Z",
+    "archived": false
+  }
 }

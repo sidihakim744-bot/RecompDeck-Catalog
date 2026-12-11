@@ -1,25 +1,35 @@
 {
   "repository": "RidgeRacerForever/RidgeRacerType4Modernized",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3276e855a70b0a7b19ac47389e3614669b7bddd17d67051287ee6134574f152f\"",
+  "fetched_at": "2026-12-11T07:38:57.896Z",
   "tag_name": "v0.2.4",
-  "name": "v0.2.4",
+  "name": "Ridge Racer Type 4 Recompiled v0.2.4",
   "published_at": "2026-11-19T19:32:50.000Z",
   "assets": [
     {
       "name": "R4-0.2.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 17142250,
+      "digest": "sha256:f7f13b41848efe5a8bce00c3ce924d70d0122553895fc2b068c68de987d31bb8",
       "browser_download_url": "https://github.com/RidgeRacerForever/RidgeRacerType4Modernized/releases/download/v0.2.4/R4-0.2.4-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "R4-0.2.4-macOS-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12830566,
+      "digest": "sha256:52e6c64a201e60d6c0be6e435b5eb847cbeb388038689b4ee5cbfe3857dad2f0",
       "browser_download_url": "https://github.com/RidgeRacerForever/RidgeRacerType4Modernized/releases/download/v0.2.4/R4-0.2.4-macOS-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2b9b1057ede27ef2733f67ac9ceed306853b6d8742033d15984a21d6e6aa8c26\"",
+    "fetched_at": "2026-12-11T07:38:57.896Z",
+    "description": "R4: Ridge Racer Type 4 (USA) statically recompiled with psxrecomp + recomp-ui",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-27T01:19:41.000Z",
+    "archived": false
+  }
 }

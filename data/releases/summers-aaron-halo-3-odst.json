@@ -1,25 +1,35 @@
 {
   "repository": "summers-aaron/halo-3-odst",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.1.1",
-  "name": "v0.1.1",
-  "published_at": "2026-12-10T15:26:46.000Z",
+  "etag": "W/\"170cbce9b87a22868f1f0e87be3aefcc5d5a6f3520bb21a5ac77b1d66a995a02\"",
+  "fetched_at": "2026-12-11T07:40:58.206Z",
+  "tag_name": "v0.1.2",
+  "name": "Halo 3: ODST PC v0.1.2",
+  "published_at": "2026-12-11T03:22:20.000Z",
   "assets": [
     {
       "name": "Halo3ODST-Windows-Portable.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/summers-aaron/halo-3-odst/releases/download/v0.1.1/Halo3ODST-Windows-Portable.zip",
+      "size": 12524057,
+      "digest": "sha256:c4425e21dbb2838a53b4dd12e3acc638abf8d40a24b5fd668e5d934ca0215d03",
+      "browser_download_url": "https://github.com/summers-aaron/halo-3-odst/releases/download/v0.1.2/Halo3ODST-Windows-Portable.zip",
       "platform": "windows"
     },
     {
-      "name": "Halo3ODST-v0.1.1-Linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/summers-aaron/halo-3-odst/releases/download/v0.1.1/Halo3ODST-v0.1.1-Linux-x86_64.tar.gz",
+      "name": "Halo3ODST-v0.1.2-Linux-x86_64.tar.gz",
+      "size": 12511460,
+      "digest": "sha256:465bb22608344a94e38c9ea6c6a3cf534fba0897a44d12e44bc0026cc30ad06f",
+      "browser_download_url": "https://github.com/summers-aaron/halo-3-odst/releases/download/v0.1.2/Halo3ODST-v0.1.2-Linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cf19b7188a3d5e0431ec7b7242b49ab6a50cd405390befc04b9285d3f4a547a3\"",
+    "fetched_at": "2026-12-11T07:40:58.206Z",
+    "description": "Halo 3: ODST PC Port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T03:22:02.000Z",
+    "archived": false
+  }
 }

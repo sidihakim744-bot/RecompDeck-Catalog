@@ -1,32 +1,42 @@
 {
   "repository": "phobos665/Rainbow-six-three-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2a369e1853a0bdda56806f2042f9e8a570485e216fa6479e4a41b52538dade3e\"",
+  "fetched_at": "2026-12-11T07:37:40.624Z",
   "tag_name": "v0.2",
-  "name": "v0.2",
+  "name": "v0.2 - Major fixes & android version",
   "published_at": "2026-10-27T12:50:14.000Z",
   "assets": [
     {
       "name": "rs3-v0.2-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 157324374,
+      "digest": "sha256:7fc27c68ca0d3b4a804393fec1fc7de5058ec0c188e98f57885721830a8b30ca",
       "browser_download_url": "https://github.com/phobos665/Rainbow-six-three-recomp/releases/download/v0.2/rs3-v0.2-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "rs3-v0.2-linux-x86_64.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 122708208,
+      "digest": "sha256:c864776d7589cdcdae2aa00593136c04e012c6e8e45a36e4e28bf097d51a7112",
       "browser_download_url": "https://github.com/phobos665/Rainbow-six-three-recomp/releases/download/v0.2/rs3-v0.2-linux-x86_64.tar.xz",
       "platform": "linux"
     },
     {
       "name": "rs3-v0.2-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 89314665,
+      "digest": "sha256:44226a4a39cb28abfe17011138015e3c096ce29add78091bb36b7a21efc938e2",
       "browser_download_url": "https://github.com/phobos665/Rainbow-six-three-recomp/releases/download/v0.2/rs3-v0.2-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7449b9b7660d7da4f0c0d880ed89b4c127f0d6a967e0945b3dfd306f790bad5b\"",
+    "fetched_at": "2026-12-11T07:37:40.624Z",
+    "description": "Static Recompilation of Original Xbox game Rainbow Six 3 - Very WIP",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-02T20:39:37.000Z",
+    "archived": false
+  }
 }

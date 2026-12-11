@@ -1,18 +1,28 @@
 {
   "repository": "thegh0sts/NHL-21-PS4-PORT",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0831ae289bc6356b56d5fa0e83e290d1d15dd8940cf719608b439fafc314e1c8\"",
+  "fetched_at": "2026-12-11T07:41:58.488Z",
   "tag_name": "v0.1.3",
-  "name": "v0.1.3",
+  "name": "NHL 21 port v0.1.3",
   "published_at": "2026-12-06T04:04:15.000Z",
   "assets": [
     {
       "name": "NHL21Native-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 21824349,
+      "digest": "sha256:c63b62b466c0339ae1fb17b60285e3f0e19d4a5861d7f806387dc4f2221fddca",
       "browser_download_url": "https://github.com/thegh0sts/NHL-21-PS4-PORT/releases/download/v0.1.3/NHL21Native-windows-x86_64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"adb681ba8bd5c709b10c37bb9920698f53eeb73e0f31831ed49e4798b3fe9fd3\"",
+    "fetched_at": "2026-12-11T07:41:58.488Z",
+    "description": "EA SPORTS NHL 21 (PS4) native port for Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T10:28:00.000Z",
+    "archived": false
+  }
 }

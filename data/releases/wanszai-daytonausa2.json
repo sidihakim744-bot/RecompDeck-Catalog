@@ -1,18 +1,28 @@
 {
   "repository": "wanszai/DaytonaUSA2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e6fab525233b6c92c0c5816d45dfb1acb9648fc85a9f6a774a452a7278320ad1\"",
+  "fetched_at": "2026-12-11T07:43:25.716Z",
   "tag_name": "0.0.18",
-  "name": "0.0.18",
+  "name": "Daytona USA 2 v 0.0.18",
   "published_at": "2026-12-05T23:12:14.000Z",
   "assets": [
     {
       "name": "DaytonaUSA2-0.0.18-PC.zip",
-      "size": null,
-      "digest": null,
+      "size": 12486768,
+      "digest": "sha256:81869aeff3e7a42785046274d58bd31a7a950606ccc1b30f4e06d064fa1d56bf",
       "browser_download_url": "https://github.com/wanszai/DaytonaUSA2/releases/download/0.0.18/DaytonaUSA2-0.0.18-PC.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"157b73247c320c04e49c1cf6570648bc0a0ee661810d75209f9662d0ca2906d2\"",
+    "fetched_at": "2026-12-11T07:43:25.716Z",
+    "description": "Release Page for Daytona2 multiplayer port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T00:29:01.000Z",
+    "archived": false
+  }
 }

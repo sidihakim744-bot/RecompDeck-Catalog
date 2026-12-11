@@ -1,25 +1,55 @@
 {
   "repository": "nayo186/TimeGateClassicReborn",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"68396e243e18b0b68e9dae8495b04512bce5a51719d3af250e2c018bef2e7af5\"",
+  "fetched_at": "2026-12-11T07:35:47.750Z",
   "tag_name": "v1.0.7",
-  "name": "v1.0.7",
+  "name": "Time Gate: Classic Reborn v1.0.7",
   "published_at": "2026-12-07T14:14:52.000Z",
   "assets": [
     {
       "name": "TimeGateClassicReborn-1.0.7-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 14413161,
+      "digest": "sha256:38074c2caabf4a68a6bae3095339430f9706399f14dfa64550d23b198bf09c82",
       "browser_download_url": "https://github.com/nayo186/TimeGateClassicReborn/releases/download/v1.0.7/TimeGateClassicReborn-1.0.7-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "TimeGateClassicReborn-1.0.7-linux-x64.tar.gz",
+      "size": 17033526,
+      "digest": "sha256:a4b6d88ec39b1b76346f6aeb07e36f933dc62043a3f149ce0d8c23aa1a63385d",
+      "browser_download_url": "https://github.com/nayo186/TimeGateClassicReborn/releases/download/v1.0.7/TimeGateClassicReborn-1.0.7-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "TimeGateClassicReborn-1.0.7-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 17431434,
+      "digest": "sha256:490eee632fcacb0a8b552a333cf6c5aa2d50ec06bd93c93f784ffce8d345ad03",
       "browser_download_url": "https://github.com/nayo186/TimeGateClassicReborn/releases/download/v1.0.7/TimeGateClassicReborn-1.0.7-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e7c002073b103b5a19326142db424dd889cf0bcb091324b02debc4faa5dbe9a0\"",
+    "fetched_at": "2026-12-11T07:35:47.750Z",
+    "description": "Time Gate: Knight's Chase (1996) on modern PCs: a source port of the Infogrames engine with its original graphics, fixes and options. Bring your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "android",
+      "dos-games",
+      "fitd",
+      "game-engine",
+      "infogrames",
+      "linux",
+      "macos",
+      "retro-gaming",
+      "source-port",
+      "time-gate",
+      "time-gate-knights-chase",
+      "windows"
+    ],
+    "pushed_at": "2026-12-07T14:39:02.000Z",
+    "archived": false
+  }
 }

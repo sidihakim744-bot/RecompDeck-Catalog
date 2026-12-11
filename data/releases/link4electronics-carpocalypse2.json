@@ -1,18 +1,51 @@
 {
   "repository": "Link4Electronics/Carpocalypse2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"769fd528b4c438612572a5f884e0124089b059697d908666ba2b224143e881b6\"",
+  "fetched_at": "2026-12-11T07:33:30.108Z",
   "tag_name": "0.81",
-  "name": "0.81",
+  "name": "0.81 - SDL3GPU renderer",
   "published_at": "2026-11-09T01:34:02.000Z",
   "assets": [
     {
       "name": "carpocalypse2-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3036494,
+      "digest": "sha256:7ec7d6f2545aff907ea5bc50111e339429c80241ffdf5b2403b3a622e27b1b4d",
       "browser_download_url": "https://github.com/Link4Electronics/Carpocalypse2/releases/download/0.81/carpocalypse2-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "carpocalypse2-dbe5060-anylinux-x86_64.AppImage",
+      "size": 24754682,
+      "digest": "sha256:dc874b643ca1361f7be7d83af98ff9b41d877ed6f5c13568c9aa6b06f21877b9",
+      "browser_download_url": "https://github.com/Link4Electronics/Carpocalypse2/releases/download/0.81/carpocalypse2-dbe5060-anylinux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "carpocalypse2-macos-arm64.zip",
+      "size": 2520139,
+      "digest": "sha256:96f1483688d53b6d73053547a7dfe3f6dc6e29f7c94b97676670fa076481987c",
+      "browser_download_url": "https://github.com/Link4Electronics/Carpocalypse2/releases/download/0.81/carpocalypse2-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "carpocalypse2-0.81-android-arm64-v8a.apk",
+      "size": 9241278,
+      "digest": "sha256:118c928486150ddd3a9718faad5f84306d900ad3d492361fe6b58014821dfe15",
+      "browser_download_url": "https://github.com/Link4Electronics/Carpocalypse2/releases/download/0.81/carpocalypse2-0.81-android-arm64-v8a.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c4ee7704e033556ee056818e1ae08e12912d948e1e9632ed4b0b35415d1c4cc5\"",
+    "fetched_at": "2026-12-11T07:33:30.108Z",
+    "description": "Decompilation and native port of Carmageddon 2",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "carmageddon2"
+    ],
+    "pushed_at": "2026-11-15T13:48:26.000Z",
+    "archived": false
+  }
 }

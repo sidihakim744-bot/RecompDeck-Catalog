@@ -1,18 +1,42 @@
 {
   "repository": "cdlewis/snowboardkids-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e2575c01143630cad4c5a9e78e413122b9fe322a15140700a1b6d1d724728120\"",
+  "fetched_at": "2026-12-11T07:26:34.366Z",
   "tag_name": "v1.0.10",
-  "name": "v1.0.10",
+  "name": "Snowboard Kids: Recompiled v1.0.10",
   "published_at": "2026-12-04T15:22:06.000Z",
   "assets": [
     {
       "name": "SnowboardKidsRecompiled-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 23741763,
+      "digest": "sha256:651ffd94d93b74cabb7796a0665b91d113020ae98891712cf0a9e99e52d5686b",
       "browser_download_url": "https://github.com/cdlewis/snowboardkids-recomp/releases/download/v1.0.10/SnowboardKidsRecompiled-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SnowboardKidsRecompiled-AppImage-X64.AppImage",
+      "size": 43395576,
+      "digest": "sha256:dfb2b422ccfa973a02a912155d911891f9eb30f7bc2d94d5b5fe92a315f564eb",
+      "browser_download_url": "https://github.com/cdlewis/snowboardkids-recomp/releases/download/v1.0.10/SnowboardKidsRecompiled-AppImage-X64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "SnowboardKidsRecompiled-macOS.zip",
+      "size": 24835882,
+      "digest": "sha256:f1e8870d5977dbfa76fa7fd0dbcea4583887628fc1c831741da2bd2b5eac98bd",
+      "browser_download_url": "https://github.com/cdlewis/snowboardkids-recomp/releases/download/v1.0.10/SnowboardKidsRecompiled-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f93e694f7f7ca40397a51cfd37eb62a2318eef3317f4058e941cbe255fe1f4aa\"",
+    "fetched_at": "2026-12-11T07:26:34.366Z",
+    "description": "Snowboard Kids for PC (Windows/Linux/MacOS)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-07T05:21:05.000Z",
+    "archived": false
+  }
 }

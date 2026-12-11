@@ -1,25 +1,35 @@
 {
   "repository": "n64hub/mario-party-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.2.77",
-  "name": "v0.2.77",
-  "published_at": "2026-12-10T16:01:17.000Z",
+  "etag": "W/\"50bccd6614613cc8c482350a0f174a4823a3e3d3d541cf55f8544e0bd8336d09\"",
+  "fetched_at": "2026-12-11T07:35:36.913Z",
+  "tag_name": "v0.2.79",
+  "name": "Mario Party: Recompiled v0.2.79",
+  "published_at": "2026-12-10T19:32:16.000Z",
   "assets": [
     {
-      "name": "MarioPartyRecompiled-v0.2.77-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/n64hub/mario-party-recomp/releases/download/v0.2.77/MarioPartyRecompiled-v0.2.77-windows-x64.zip",
+      "name": "MarioPartyRecompiled-v0.2.79-windows-x64.zip",
+      "size": 24940077,
+      "digest": "sha256:a8c9e1fe3e4c185331269941ead2a922c67ed55f1288689ae11ecbfc33587612",
+      "browser_download_url": "https://github.com/n64hub/mario-party-recomp/releases/download/v0.2.79/MarioPartyRecompiled-v0.2.79-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "MarioPartyRecompiled-v0.2.77-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/n64hub/mario-party-recomp/releases/download/v0.2.77/MarioPartyRecompiled-v0.2.77-linux-x64.tar.gz",
+      "name": "MarioPartyRecompiled-v0.2.79-linux-x64.tar.gz",
+      "size": 16551713,
+      "digest": "sha256:47b875ce89905fcfc0a0562776db2c26ccf9478a43bf014f78977612d6b6c34e",
+      "browser_download_url": "https://github.com/n64hub/mario-party-recomp/releases/download/v0.2.79/MarioPartyRecompiled-v0.2.79-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"46cdee95e93e35e13525e1ea47dd9b8c31c7b6deca788ede43148b96518539ca\"",
+    "fetched_at": "2026-12-11T07:35:36.913Z",
+    "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
+    "homepage": "https://n64hub.com/mario-party/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T19:32:16.000Z",
+    "archived": false
+  }
 }

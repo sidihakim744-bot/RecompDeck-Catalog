@@ -1,18 +1,35 @@
 {
   "repository": "salmon85/James-Pond-3-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f113aec572e53300357329739e6a8fbd602052a47aa83873a6f386cb01226a5b\"",
+  "fetched_at": "2026-12-11T07:39:19.131Z",
   "tag_name": "continuous",
-  "name": "continuous",
+  "name": "James Pond 3 - latest build",
   "published_at": "2026-11-07T13:04:43.000Z",
   "assets": [
     {
       "name": "JP3-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3537697,
+      "digest": "sha256:b626dc6bec410bdfb472d4cc293c8b00b3582137ffc3e4e80f6fb40573927abc",
       "browser_download_url": "https://github.com/salmon85/James-Pond-3-Recomp/releases/download/continuous/JP3-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "JP3-linux-x86_64.AppImage",
+      "size": 8567288,
+      "digest": "sha256:2bac09316fe5d82aa414647bb6a6ab82eb6f35dd07325ebc83f2940bf9388b0a",
+      "browser_download_url": "https://github.com/salmon85/James-Pond-3-Recomp/releases/download/continuous/JP3-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0a5a92c1fc104d726f67e3a8eeb29ae40696aa213343db952d3600d52c8e53a4\"",
+    "fetched_at": "2026-12-11T07:39:19.131Z",
+    "description": "Recomp of the Megadrive / Genesis game James Pond 3",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-07T13:12:30.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "astromen2009/Syphon-Filter-3-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"991573f52e51df3f226c58fd952f6fe708b480f74eb80aeef4cb58321ce67965\"",
+  "fetched_at": "2026-12-11T07:25:23.500Z",
   "tag_name": "v0.9.1",
   "name": "v0.9.1",
   "published_at": "2026-11-09T12:00:44.000Z",
   "assets": [
     {
       "name": "Release.0.9.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 4255014,
+      "digest": "sha256:e1607aa43b63b4af1e6c60ee81dc28b3589d8ce8b9876f1d3fc22b1040ea950a",
       "browser_download_url": "https://github.com/astromen2009/Syphon-Filter-3-pc-port/releases/download/v0.9.1/Release.0.9.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"93335b3fbd71a5c170286d7b9c9e32fa43045a6eccc06def23980ee19c323adc\"",
+    "fetched_at": "2026-12-11T07:25:23.500Z",
+    "description": "Playstation (PS1) Syphon Filter PC port for Windows",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-10T03:29:03.000Z",
+    "archived": false
+  }
 }

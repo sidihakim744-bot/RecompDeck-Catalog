@@ -1,32 +1,61 @@
 {
   "repository": "elipp/ctr-rs",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"fb75b56bd365633bd5b887d04740e045445f12970644df9fdc3da230759b1f57\"",
+  "fetched_at": "2026-12-11T07:28:46.184Z",
   "tag_name": "v0.3.6",
-  "name": "v0.3.6",
+  "name": "v0.3.6 - small memory optimization + reserves bar",
   "published_at": "2026-12-09T19:25:18.000Z",
   "assets": [
     {
       "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
-      "size": null,
-      "digest": null,
+      "size": 34907245,
+      "digest": "sha256:2631bc99e204898cf3e6c238d001d2b11dd899ceaa53aec4fcbc0b39ca5a34ae",
       "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.6/ctr-rs-x86_64-pc-windows-msvc.zip",
       "platform": "windows"
     },
     {
       "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 37022200,
+      "digest": "sha256:1e3c9174579ebb7fff22df0cb8f671b41f828f163038d99a6a683de9fa11bd2f",
       "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.6/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
       "platform": "linux"
     },
     {
+      "name": "ctr-rs-aarch64-apple-darwin.zip",
+      "size": 34527867,
+      "digest": "sha256:3b25673b0f07ddb71537f620a9c7f202dc33574385bb4eaf8a8d16f0b0b1e6ff",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.6/ctr-rs-aarch64-apple-darwin.zip",
+      "platform": "macos"
+    },
+    {
       "name": "ctr-rs-android-beta.apk",
-      "size": null,
-      "digest": null,
+      "size": 85660473,
+      "digest": "sha256:f10f7f1907cf8d4049cc2849d01491a300b43ca72d51ca8b9ee7f8b7bfe4ebf4",
       "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.6/ctr-rs-android-beta.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"464f546000ca00b97e870298f3676c1a9addeb1817498c383c0ed06ae965af8a\"",
+    "fetched_at": "2026-12-11T07:28:46.184Z",
+    "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
+    "homepage": "https://elipp.github.io/ctr-rs/",
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "bevy",
+      "crash-team-racing",
+      "cross-platform",
+      "decompilation",
+      "game",
+      "iroh",
+      "recomp",
+      "recompilation",
+      "rust",
+      "wasm"
+    ],
+    "pushed_at": "2026-12-09T19:25:17.000Z",
+    "archived": false
+  }
 }

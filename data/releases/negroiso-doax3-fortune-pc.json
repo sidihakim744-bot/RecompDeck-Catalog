@@ -1,18 +1,28 @@
 {
   "repository": "negroISO/doax3-fortune-pc",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:35:50.453Z",
   "tag_name": "steamdeck-native-2026.12.03.1",
-  "name": "steamdeck-native-2026.12.03.1",
+  "name": "Native-Steam-Deck-candidate-2026-12-03-1",
   "published_at": "2026-12-03T13:19:59.000Z",
   "assets": [
     {
       "name": "DOAX3-Fortune-SteamDeck-native-linux-x86_64-candidate.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 116744642,
+      "digest": "sha256:56957e183ef16b4cca15bbb17aec0405a6dcb49e53f6e4e4366e9e83ad16469d",
       "browser_download_url": "https://github.com/negroISO/doax3-fortune-pc/releases/download/steamdeck-native-2026.12.03.1/DOAX3-Fortune-SteamDeck-native-linux-x86_64-candidate.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e6288b10056d7936594d7d4f0f394ff22a8d6e548421bbe97f012728360301b6\"",
+    "fetched_at": "2026-12-11T07:35:50.453Z",
+    "description": "Experimental DOAX3 Fortune CUSA04555 1.19 Windows/Vulkan source port. Bring your own game data; optional NR, no frame generation.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-03T13:19:58.000Z",
+    "archived": false
+  }
 }

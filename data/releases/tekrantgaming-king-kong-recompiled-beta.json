@@ -1,18 +1,35 @@
 {
   "repository": "TekRantGaming/king-kong-recompiled-beta",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"09dba29f46fea06d04b59e836ddc2e50e301803735bfdc9bb602d5a0c69336ef\"",
+  "fetched_at": "2026-12-11T07:41:29.100Z",
   "tag_name": "v2.0.0-beta.17",
   "name": "v2.0.0-beta.17",
   "published_at": "2026-10-23T19:20:52.000Z",
   "assets": [
     {
       "name": "KingKong-v2.0.0-beta.17-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 419119267,
+      "digest": "sha256:df9e34f71adfc076acd465336297324c870b68b8c986d03fc99389586c5ad858",
       "browser_download_url": "https://github.com/TekRantGaming/king-kong-recompiled-beta/releases/download/v2.0.0-beta.17/KingKong-v2.0.0-beta.17-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "KingKong-v2.0.0-beta.17-linux-x86_64.AppImage",
+      "size": 226867704,
+      "digest": "sha256:0c0a15e4973750337669e7d58e4126e1a1f1d2a61aef041c5a4d31fa53f8de90",
+      "browser_download_url": "https://github.com/TekRantGaming/king-kong-recompiled-beta/releases/download/v2.0.0-beta.17/KingKong-v2.0.0-beta.17-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"effda337e06fa5b75b086dad13462799da567b883089f7b5580b06cb553c31aa\"",
+    "fetched_at": "2026-12-11T07:41:29.100Z",
+    "description": "Beta builds of the King Kong PC Port (releases only, no code). Switch to the beta from the launcher: About > Change version.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-30T16:31:04.000Z",
+    "archived": false
+  }
 }

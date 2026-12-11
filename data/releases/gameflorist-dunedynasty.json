@@ -1,18 +1,52 @@
 {
   "repository": "gameflorist/dunedynasty",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"50c0604b227eb6a45fa450713d21f522bcdf54bf0c1925f25c14bfc290bfa608\"",
+  "fetched_at": "2026-12-11T07:29:42.145Z",
   "tag_name": "v1.6.4",
-  "name": "v1.6.4",
+  "name": "Dune Dynasty v1.6.4",
   "published_at": "2025-05-31T17:22:36.000Z",
   "assets": [
     {
       "name": "dunedynasty-v1.6.4-windows-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8554018,
+      "digest": "sha256:71f74647e3c10360f129bdb310624d5d843b6b01add04148bdfa8271aeb18ce0",
       "browser_download_url": "https://github.com/gameflorist/dunedynasty/releases/download/v1.6.4/dunedynasty-v1.6.4-windows-arm64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "dunedynasty-v1.6.4-linux-amd64-flatpak.zip",
+      "size": 1178414,
+      "digest": "sha256:537402b9b8c89fb806ee76a3a39e21a052604dcf2485db1fdf2bb3c47c08ecdd",
+      "browser_download_url": "https://github.com/gameflorist/dunedynasty/releases/download/v1.6.4/dunedynasty-v1.6.4-linux-amd64-flatpak.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "dunedynasty-v1.6.4-macos-arm64.zip",
+      "size": 4255585,
+      "digest": "sha256:bb03b8adc8a51bdcd4b60f386c5d5e6fea9c41e498687ad1b11032260a83ba3f",
+      "browser_download_url": "https://github.com/gameflorist/dunedynasty/releases/download/v1.6.4/dunedynasty-v1.6.4-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"94ac6b5517cfacf38d088616a9c3d9258aae8a5a69a58b034223a6f175c75253\"",
+    "fetched_at": "2026-12-11T07:29:42.145Z",
+    "description": "Dune Dynasty is a remaster / enhancement of the classic real-time strategy game Dune II by Westwood Studios. It builds upon the original reverse-engineered game engine and adds many enhancements, modernizations and new features. Windows, macOS and Linux are supported. (This is a continuation of the abandoned sourceforge project.)",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "battle-for-arrakis",
+      "building-of-a-dynasty",
+      "dune",
+      "dune-ii",
+      "dune2",
+      "game",
+      "game-engine-recreation",
+      "remaster",
+      "source-port"
+    ],
+    "pushed_at": "2026-12-03T13:55:22.000Z",
+    "archived": false
+  }
 }

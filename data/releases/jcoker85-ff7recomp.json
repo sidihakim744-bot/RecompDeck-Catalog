@@ -1,18 +1,28 @@
 {
   "repository": "jcoker85/FF7Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5974a2f40e93ccf0baace83b6dc85723feaa8589ed5101671ff4a82d448c2736\"",
+  "fetched_at": "2026-12-11T07:31:41.602Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "FF7Recomp 1.0.0",
   "published_at": "2026-11-13T08:16:09.000Z",
   "assets": [
     {
       "name": "FF7Recomp-1.0.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 31010992,
+      "digest": "sha256:5070326040193c586228891a5dcd7bc55fe273c9115295c58efd739231a8632d",
       "browser_download_url": "https://github.com/jcoker85/FF7Recomp/releases/download/v1.0.0/FF7Recomp-1.0.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a96e5ba98f089773fc4d179d69571ea4b76d46ce7c213cbee950fc4232ab12f3\"",
+    "fetched_at": "2026-12-11T07:31:41.602Z",
+    "description": "Final Fantasy 7 recomp using psxrecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-13T08:21:06.000Z",
+    "archived": false
+  }
 }

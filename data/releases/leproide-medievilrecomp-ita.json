@@ -1,18 +1,61 @@
 {
   "repository": "Leproide/MediEvilRecomp-ITA",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a7f5d01a6bcd757a7bfebf3f28c326f25031d9f6a2c0768fcc9ebd7ca1dd0dd3\"",
+  "fetched_at": "2026-12-11T07:33:24.539Z",
   "tag_name": "v1.1.17",
-  "name": "v1.1.17",
+  "name": "MediEvilRecomp ITA v1.1.17",
   "published_at": "2026-11-05T21:56:22.000Z",
   "assets": [
     {
       "name": "MediEvilRecomp-ITA-v1.1.17-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43009526,
+      "digest": "sha256:d4eed4c6f9771f844f7b9ea5d2dc2fcc99054e4b8bd3eadc0146d5e88e34479c",
       "browser_download_url": "https://github.com/Leproide/MediEvilRecomp-ITA/releases/download/v1.1.17/MediEvilRecomp-ITA-v1.1.17-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MediEvilRecomp-ITA-v1.1.17-linux-x64.tar.gz",
+      "size": 43722568,
+      "digest": "sha256:d78f5ee01382bb2ad8fab1b3444c24c0c94b1f09915b4d95e8f509145d230e14",
+      "browser_download_url": "https://github.com/Leproide/MediEvilRecomp-ITA/releases/download/v1.1.17/MediEvilRecomp-ITA-v1.1.17-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "MediEvilRecomp-ITA-v1.1.17-macos-arm64.zip",
+      "size": 42112968,
+      "digest": "sha256:f97b20dc205867108323a9f0f7e77e01e53549be2081e71dd8b4fad6a9deb33b",
+      "browser_download_url": "https://github.com/Leproide/MediEvilRecomp-ITA/releases/download/v1.1.17/MediEvilRecomp-ITA-v1.1.17-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f4583ca94df47f88bb942159c492507d72195dba0d6e434026a19b71b0e72dbf\"",
+    "fetched_at": "2026-12-11T07:33:24.539Z",
+    "description": "Static Recomp per Medievil PSX ITA - Conversione da USA",
+    "homepage": "https://muninn.ovh/medievil_recomp_ita",
+    "license": null,
+    "topics": [
+      "ita",
+      "italian",
+      "italian-language",
+      "italiano",
+      "medievil",
+      "medievil-recomp",
+      "pal",
+      "ps1",
+      "psone",
+      "psone-game",
+      "psx",
+      "psx-game",
+      "psxrecomp",
+      "recomp",
+      "recompone",
+      "retro-gaming",
+      "static-recompilation",
+      "traduzione-italiana"
+    ],
+    "pushed_at": "2026-11-06T09:28:51.000Z",
+    "archived": false
+  }
 }

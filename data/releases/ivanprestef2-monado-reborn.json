@@ -1,18 +1,35 @@
 {
   "repository": "Ivanprestef2/Monado-Reborn",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"560858eecaab38e916209c507054b96b11c8d4e5bb4d24bae99cd2118dc374b0\"",
+  "fetched_at": "2026-12-11T07:31:27.339Z",
   "tag_name": "v20.0.0",
   "name": "v20.0.0",
   "published_at": "2026-11-27T18:01:59.000Z",
   "assets": [
     {
       "name": "Monado-Windows-x64-20.0.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 181101678,
+      "digest": "sha256:f50ff7414ca238baaf490e68cb5bfe74045a6fa2558d45ecd7d9cab113d0bd20",
       "browser_download_url": "https://github.com/Ivanprestef2/Monado-Reborn/releases/download/v20.0.0/Monado-Windows-x64-20.0.0.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Monado-20.0.0-x86_64.AppImage",
+      "size": 165636600,
+      "digest": "sha256:a1de9caf55542c6da714b63972d2451bc78b114b2454b453fa22e62be9f1426b",
+      "browser_download_url": "https://github.com/Ivanprestef2/Monado-Reborn/releases/download/v20.0.0/Monado-20.0.0-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8406e2a1e2518b1271f4dcce020d527f34b5589b6ec06f3dfdb7f2f12153916c\"",
+    "fetched_at": "2026-12-11T07:31:27.339Z",
+    "description": "Xenoblade Chronicles Definitive Edition Recompilacion Estatica con Mejoras. / Xenoblade Chronicles Definitive Edition Static Compilation with Enhancements",
+    "homepage": "https://ivanprestef2.wixsite.com/my-site",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T16:38:24.000Z",
+    "archived": false
+  }
 }

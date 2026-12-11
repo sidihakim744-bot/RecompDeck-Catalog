@@ -1,18 +1,42 @@
 {
   "repository": "nvd123-YT/BombermanOnlineRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:36:18.101Z",
   "tag_name": "nightly-44252337178",
-  "name": "nightly-44252337178",
+  "name": "Nightly nightly-44252337178",
   "published_at": "2026-11-18T06:55:39.000Z",
   "assets": [
     {
       "name": "Bomberman.Online.Launcher-2.0.0-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 195221767,
+      "digest": "sha256:bc65a2b20724835a2b8ca123b91187a5e18d83396b97450b657dd20d5d44af77",
       "browser_download_url": "https://github.com/nvd123-YT/BombermanOnlineRecomp/releases/download/nightly-44252337178/Bomberman.Online.Launcher-2.0.0-win-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Bomberman.Online.Launcher-2.0.0-linux-x86_64.AppImage",
+      "size": 158407102,
+      "digest": "sha256:cb948fe8e534d070e770be15ea16f93d57f74cae0333b0408af84b4d4c148e50",
+      "browser_download_url": "https://github.com/nvd123-YT/BombermanOnlineRecomp/releases/download/nightly-44252337178/Bomberman.Online.Launcher-2.0.0-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Bomberman.Online.Launcher-2.0.0-mac-arm64.dmg",
+      "size": 151809010,
+      "digest": "sha256:312c0f143ffe5568b3efb2bcefb21b759ae4ce2a1e2a4512ec2fbc96962ff060",
+      "browser_download_url": "https://github.com/nvd123-YT/BombermanOnlineRecomp/releases/download/nightly-44252337178/Bomberman.Online.Launcher-2.0.0-mac-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"91afb9f32ca24273e164487c01793e53028fb84b5883ba0f6c66d00387a3b042\"",
+    "fetched_at": "2026-12-11T07:36:18.101Z",
+    "description": "Recomp of Bomberman Online for the Dreamcast with full online support via DCNet",
+    "homepage": "https://nvd123-yt.github.io/BombermanOnlineRecomp/",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-18T06:55:38.000Z",
+    "archived": false
+  }
 }

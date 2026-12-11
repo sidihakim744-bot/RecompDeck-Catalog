@@ -1,18 +1,54 @@
 {
   "repository": "alexbatalov/fallout1-ce",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9db7ec152acb090e9efee861d296a42202985a726ad34575615c46317acf6969\"",
+  "fetched_at": "2026-12-11T07:24:21.109Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "March 2024 (version 1.1)",
   "published_at": "2024-03-03T19:08:06.000Z",
   "assets": [
     {
       "name": "fallout-ce-windows-x64.zip",
-      "size": null,
+      "size": 1285574,
       "digest": null,
       "browser_download_url": "https://github.com/alexbatalov/fallout1-ce/releases/download/v1.1.0/fallout-ce-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "fallout-ce-linux-x64.tar.gz",
+      "size": 3645253,
+      "digest": null,
+      "browser_download_url": "https://github.com/alexbatalov/fallout1-ce/releases/download/v1.1.0/fallout-ce-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "fallout-ce-macos.dmg",
+      "size": 5049524,
+      "digest": null,
+      "browser_download_url": "https://github.com/alexbatalov/fallout1-ce/releases/download/v1.1.0/fallout-ce-macos.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "fallout-ce-android.apk",
+      "size": 5251181,
+      "digest": null,
+      "browser_download_url": "https://github.com/alexbatalov/fallout1-ce/releases/download/v1.1.0/fallout-ce-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"768655a80476a7c5ade0ad792db2acce5e16d92e726907fe69aa69841a6b1ef2\"",
+    "fetched_at": "2026-12-11T07:24:21.109Z",
+    "description": "Fallout for modern operating systems",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "c-plus-plus",
+      "fallout",
+      "game",
+      "isometric"
+    ],
+    "pushed_at": "2025-01-15T18:47:51.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "hk21x/nightfire-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0ea5e671c461d056e242ff07c7c6eb3f358b9b073fd282a02bb012c20622c2d7\"",
+  "fetched_at": "2026-12-11T07:30:49.428Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "007: NightFire PC port 1.2.0",
   "published_at": "2026-11-15T20:17:55.000Z",
   "assets": [
     {
       "name": "NightFireLauncher.exe",
-      "size": null,
-      "digest": null,
+      "size": 2520576,
+      "digest": "sha256:16dcc7dcf012311306a3668b3958f38e4bd5f9789679e3ba4ff58307788f0ffe",
       "browser_download_url": "https://github.com/hk21x/nightfire-recomp/releases/download/v1.2.0/NightFireLauncher.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7b454207bdd7438f3314fc671cdf41870c41f0f08ee22ef69860535ebe310e7e\"",
+    "fetched_at": "2026-12-11T07:30:49.428Z",
+    "description": "007 Nightfire recompilation for a native PC port.",
+    "homepage": "https://discord.gg/PQjkKsdtc",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-18T12:49:31.000Z",
+    "archived": false
+  }
 }

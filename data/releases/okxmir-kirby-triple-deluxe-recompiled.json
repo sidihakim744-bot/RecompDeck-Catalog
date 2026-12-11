@@ -1,18 +1,28 @@
 {
   "repository": "Okxmir/kirby-triple-deluxe-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"cb98289425555b45760dd420d065d341322562131adad168dcdf305aaf2de5bc\"",
+  "fetched_at": "2026-12-11T07:36:33.689Z",
   "tag_name": "v1.0.3",
-  "name": "v1.0.3",
+  "name": "Kirby Triple Deluxe V1.0.3",
   "published_at": "2026-11-17T19:54:57.000Z",
   "assets": [
     {
       "name": "Kirby-Triple-Deluxe-Windows-x64-v1.0.3.rar",
-      "size": null,
-      "digest": null,
+      "size": 13023329,
+      "digest": "sha256:cc021969fb9ebed3b8fa9448568a8d46f6302a482071e8767666891465bfa53d",
       "browser_download_url": "https://github.com/Okxmir/kirby-triple-deluxe-recompiled/releases/download/v1.0.3/Kirby-Triple-Deluxe-Windows-x64-v1.0.3.rar",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7649a0a7baf05e89b8d62bb79da27d310bea9e4f341e70475bfa78279987b587\"",
+    "fetched_at": "2026-12-11T07:36:33.689Z",
+    "description": "Kirby: Triple Deluxe Recompiled. Native Windows and linux x64 port built from a local European Nintendo 3DS cartridge image.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-17T19:54:57.000Z",
+    "archived": false
+  }
 }

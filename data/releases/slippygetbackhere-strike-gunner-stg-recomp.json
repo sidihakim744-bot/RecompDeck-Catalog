@@ -1,18 +1,28 @@
 {
   "repository": "SlippyGetBackHere/Strike-Gunner-STG-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"81c6bd5e7c41e11e2120e84300c3940311ece60c94c4e38ea83ffa369aff3eab\"",
+  "fetched_at": "2026-12-11T07:40:11.436Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "Strike Gunner S.T.G Recomp 0.3.0",
   "published_at": "2026-10-20T03:56:23.000Z",
   "assets": [
     {
       "name": "strikegunnerstg-0.3.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 52178500,
+      "digest": "sha256:8538e523c1fa19b0c701a38ade4397c80c6736cf5800031d9c90ef73a126b2f5",
       "browser_download_url": "https://github.com/SlippyGetBackHere/Strike-Gunner-STG-Recomp/releases/download/v0.3.0/strikegunnerstg-0.3.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"533bab0d3d9909f9a0a4ce467d251f6367830adedb8af3822df1ad569408b6eb\"",
+    "fetched_at": "2026-12-11T07:40:11.436Z",
+    "description": "A native PC recompilation of the SNES shmup, Strike Gunner STG.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-20T03:57:56.000Z",
+    "archived": false
+  }
 }

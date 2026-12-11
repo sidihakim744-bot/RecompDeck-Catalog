@@ -1,32 +1,42 @@
 {
   "repository": "CommonLoon102/restunts-bb11",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8e8573a0c7f85d4b13c28113a33b249ea018824fd579c2817f7b3c46971c2e9e\"",
+  "fetched_at": "2026-12-11T07:26:56.289Z",
   "tag_name": "v1.4.1",
-  "name": "v1.4.1",
+  "name": "Chocolate Stunts 1.4.1",
   "published_at": "2026-11-30T08:43:00.000Z",
   "assets": [
     {
       "name": "restunts-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 27339953,
+      "digest": "sha256:dc9f443e8949ba053e1b9e34d46c354d8273d409e5057ba7ab2f7d8fa2b0bc59",
       "browser_download_url": "https://github.com/CommonLoon102/restunts-bb11/releases/download/v1.4.1/restunts-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "ChocolateStunts-1.4.1-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 31136248,
+      "digest": "sha256:09c9b2c17399678d2ab7c3786fffdf6c5de0f5fdd7d01547fa54b24ea20ea189",
       "browser_download_url": "https://github.com/CommonLoon102/restunts-bb11/releases/download/v1.4.1/ChocolateStunts-1.4.1-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "restunts-macos-universal.zip",
-      "size": null,
-      "digest": null,
+      "size": 30364928,
+      "digest": "sha256:51fe42241e6901a1d1d044fe3516bff3c964fe7964985d8cfeb29019df54c6ae",
       "browser_download_url": "https://github.com/CommonLoon102/restunts-bb11/releases/download/v1.4.1/restunts-macos-universal.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7eef6336d970e24bedc5897ac75199f49bfa2e2ab9eb2c258a2bb30970948f8f\"",
+    "fetched_at": "2026-12-11T07:26:56.289Z",
+    "description": "Vanilla, Chocolate and SDL port for Stunts 1.1 (Brøderbund)",
+    "homepage": "https://commonloon102.github.io/restunts-bb11/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T12:15:57.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,43 @@
 {
   "repository": "LomoXSoft/AfroSamuraiRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"cb773b98fcdb12f7a7eeb7713d26c9ef587bb442d42859e2b0eab123a67137d8\"",
+  "fetched_at": "2026-12-11T07:33:37.158Z",
   "tag_name": "v0.3.14",
-  "name": "v0.3.14",
+  "name": "v0.3.14 – RecompLauncher keeps saves in the game's folder",
   "published_at": "2026-12-02T23:23:54.000Z",
   "assets": [
     {
       "name": "AfroSamuraiRecomp-v0.3.14-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 938952,
+      "digest": "sha256:fc8433d0025c5c3fd42bb1a1bbaa5c4aab81d1281fd99453546eb420fb5ec39e",
       "browser_download_url": "https://github.com/LomoXSoft/AfroSamuraiRecomp/releases/download/v0.3.14/AfroSamuraiRecomp-v0.3.14-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "afrorecomp-linux-src-v0.3.14.tar.gz",
+      "size": 803369,
+      "digest": "sha256:f6f3331fca13aee424e233c467e135f3ddc0663790fcdc12fc2ecfb93b15b3e1",
+      "browser_download_url": "https://github.com/LomoXSoft/AfroSamuraiRecomp/releases/download/v0.3.14/afrorecomp-linux-src-v0.3.14.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9b21b06ed4f3c818e655edb24873dd1f16d7cd56b198499c9fa7ea465303f1f7\"",
+    "fetched_at": "2026-12-11T07:33:37.158Z",
+    "description": "Unofficial static recompilation of Afro Samurai (Xbox 360) to native Windows x64 with ReXGlue. Source only: bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "afro-samurai",
+      "decompilation",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "xbox360",
+      "xenia"
+    ],
+    "pushed_at": "2026-12-02T23:24:03.000Z",
+    "archived": false
+  }
 }

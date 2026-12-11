@@ -1,18 +1,42 @@
 {
   "repository": "podulator/GoldenEye64Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"58b21e4b64d9455c3af682a6df68663bd269827f895121fff3daafa28a3dd34a\"",
+  "fetched_at": "2026-12-11T07:37:52.407Z",
   "tag_name": "v1.6.0",
-  "name": "v1.6.0",
+  "name": "GoldenEye64Recomp v1.6.0",
   "published_at": "2026-11-04T18:47:58.000Z",
   "assets": [
     {
       "name": "GoldenEye64Recomp-v1.6.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 22357411,
+      "digest": "sha256:610a572a5729ebc592da10fb10a36da4eed60f279094f07533cb1bc78702fb97",
       "browser_download_url": "https://github.com/podulator/GoldenEye64Recomp/releases/download/v1.6.0/GoldenEye64Recomp-v1.6.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GoldenEye64Recomp-v1.6.0-Linux-x86_64-SteamDeck.tar.gz",
+      "size": 13234809,
+      "digest": "sha256:980e526e6d79ed690a414ab9d8be3e2bc4cc896bf6e8b5fcd8ae52d80c36895d",
+      "browser_download_url": "https://github.com/podulator/GoldenEye64Recomp/releases/download/v1.6.0/GoldenEye64Recomp-v1.6.0-Linux-x86_64-SteamDeck.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "GoldenEye64Recomp-v1.6.0-macOS-arm64.zip",
+      "size": 14881759,
+      "digest": "sha256:20b3656b78e8250d17eca579d13dcd5b7bcde28fd3d756b0cc2af8adfcdb4a32",
+      "browser_download_url": "https://github.com/podulator/GoldenEye64Recomp/releases/download/v1.6.0/GoldenEye64Recomp-v1.6.0-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b136da31a0da783808e5f5074d1053bd1a8197ff3373ec01efb67134c5094d42\"",
+    "fetched_at": "2026-12-11T07:37:52.407Z",
+    "description": "Native macOS and Linux port of GoldenEye 007 (N64) via static recompilation (N64Recomp + RT64). No emulator. Contains no ROM or game assets — you supply your own cartridge dump. Optional builds ship zero game code and recompile from your ROM at launch.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-04T18:47:54.000Z",
+    "archived": false
+  }
 }

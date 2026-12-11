@@ -1,18 +1,35 @@
 {
   "repository": "crow15669/STAR-Shadow-Tower-Abyss-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5c182f203805eaf161a8ad620f57b496a129761c34f867342645c8bb8748f26a\"",
+  "fetched_at": "2026-12-11T07:27:10.821Z",
   "tag_name": "v0.9.3",
-  "name": "v0.9.3",
+  "name": "STAR v0.9.3",
   "published_at": "2026-12-02T23:37:09.000Z",
   "assets": [
     {
       "name": "STAR-v0.9.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 20102035,
+      "digest": "sha256:1e2efa5709dd95d0e458ac7b39a823beeb2ee3998de0d7598e1eb30bef12147a",
       "browser_download_url": "https://github.com/crow15669/STAR-Shadow-Tower-Abyss-Recomp/releases/download/v0.9.3/STAR-v0.9.3-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"011387b60799564b33c8b18ab20b8793f019812c5c26bacf37d0095f0d46558f\"",
+    "fetched_at": "2026-12-11T07:27:10.821Z",
+    "description": "A native Windows version of Shadow Tower Abyss (PS2) by static recompilation using your own disc image",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "fromsoftware",
+      "ps2",
+      "ps2recomp",
+      "shadow-tower-abyss",
+      "static-recompilation",
+      "sword-of-moonlight"
+    ],
+    "pushed_at": "2026-12-06T01:29:47.000Z",
+    "archived": false
+  }
 }

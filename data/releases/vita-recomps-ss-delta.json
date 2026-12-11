@@ -1,25 +1,42 @@
 {
   "repository": "vita-recomps/ss-delta",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8e68c1016954f310f7f40b5b0d7f95cdcdb2ea6e309128176c99d109beeecf74\"",
+  "fetched_at": "2026-12-11T07:43:13.229Z",
   "tag_name": "v0.7.5",
-  "name": "v0.7.5",
+  "name": "ss-delta v0.7.5",
   "published_at": "2026-12-07T15:06:15.000Z",
   "assets": [
     {
       "name": "ss-delta-v0.7.5-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 234819666,
+      "digest": "sha256:57df5679b4c5a45cde164d578d8b2d9f2d6a6893e3d64a0e3082f3d6897dbff4",
       "browser_download_url": "https://github.com/vita-recomps/ss-delta/releases/download/v0.7.5/ss-delta-v0.7.5-windows.zip",
       "platform": "windows"
     },
     {
+      "name": "ss-delta-v0.7.5-linux.tar.gz",
+      "size": 276102841,
+      "digest": "sha256:dc4960c91856923856e8e850a0319373a18be19a313328d9a38d043c3dd6cb9c",
+      "browser_download_url": "https://github.com/vita-recomps/ss-delta/releases/download/v0.7.5/ss-delta-v0.7.5-linux.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "ss-delta-v0.7.5-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 100627691,
+      "digest": "sha256:22e536f195d7486b062dd0bd4e188b9a9acb55379b57e0fcfc353be9bb6cb9d6",
       "browser_download_url": "https://github.com/vita-recomps/ss-delta/releases/download/v0.7.5/ss-delta-v0.7.5-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ef8a6105e955c8315e7db92737608b9ed277d097b501a5456c3157ec95489c66\"",
+    "fetched_at": "2026-12-11T07:43:13.229Z",
+    "description": "A native port of Soul Sacrifice Delta (PS Vita, v1.30)",
+    "homepage": "https://vita-recomps.github.io/ss-delta/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T06:28:42.000Z",
+    "archived": false
+  }
 }

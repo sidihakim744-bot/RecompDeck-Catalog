@@ -1,32 +1,42 @@
 {
   "repository": "GenissonEmilio/ShadowOfTheColossusPC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v1.2.30",
-  "name": "v1.2.30",
-  "published_at": "2026-12-10T14:07:19.000Z",
+  "etag": "W/\"1efaf0ba18e052ebdb32460d3d79a60414054e4221fb9245a7ef3069c7e6fe51\"",
+  "fetched_at": "2026-12-11T07:29:44.291Z",
+  "tag_name": "v1.2.31",
+  "name": "v1.2.31 — Controles e apresentação de quadros",
+  "published_at": "2026-12-10T19:23:39.000Z",
   "assets": [
     {
-      "name": "ShadowOfTheColossusPC-1.2.30-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/download/v1.2.30/ShadowOfTheColossusPC-1.2.30-windows-x86_64.zip",
+      "name": "ShadowOfTheColossusPC-1.2.31-windows-x86_64.zip",
+      "size": 279343952,
+      "digest": "sha256:afe6040e0bf0ab5764c99ceb352aea616816607aed8ccce515a2ea992ee83e59",
+      "browser_download_url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/download/v1.2.31/ShadowOfTheColossusPC-1.2.31-windows-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "ShadowOfTheColossusPC-1.2.30-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/download/v1.2.30/ShadowOfTheColossusPC-1.2.30-linux-x86_64.tar.gz",
+      "name": "ShadowOfTheColossusPC-1.2.31-linux-x86_64.tar.gz",
+      "size": 260197422,
+      "digest": "sha256:fe451ad8fc68775da4bfb89b990855feb662f18b8f52c8347febf18967d36066",
+      "browser_download_url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/download/v1.2.31/ShadowOfTheColossusPC-1.2.31-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "ShadowOfTheColossusPC-0.2.2-android-arm64.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/download/v1.2.30/ShadowOfTheColossusPC-0.2.2-android-arm64.apk",
+      "size": 95762989,
+      "digest": "sha256:59131f6c2d612d4e8a5a2ddcc5cbdc31923ccc0735a1bec4113374fbc6fb47fc",
+      "browser_download_url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/download/v1.2.31/ShadowOfTheColossusPC-0.2.2-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0f55e2d666f0364a9631d017766b22990c221d93004f65450c2abe4ca3c38dd8\"",
+    "fetched_at": "2026-12-11T07:29:44.291Z",
+    "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
+    "homepage": "https://recomplauncher.com/game/shadowofthecolossuspc",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T00:09:11.000Z",
+    "archived": false
+  }
 }

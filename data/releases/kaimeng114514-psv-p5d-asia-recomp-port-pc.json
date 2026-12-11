@@ -1,18 +1,28 @@
 {
   "repository": "kaimeng114514/PSV-P5D-Asia-Recomp-port-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"eeb8775b193a9222bcfcc8b9543503b231c93b86c7def298c7ffa9b0cf5c6f31\"",
+  "fetched_at": "2026-12-11T07:32:40.193Z",
   "tag_name": "v0.2.5",
   "name": "v0.2.5",
   "published_at": "2026-12-05T15:17:21.000Z",
   "assets": [
     {
       "name": "P5D.Windows.exe",
-      "size": null,
-      "digest": null,
+      "size": 300834832,
+      "digest": "sha256:913b9803b718d0d66f6122eac7025920e9e76baf91b15168283601f816184a1f",
       "browser_download_url": "https://github.com/kaimeng114514/PSV-P5D-Asia-Recomp-port-PC/releases/download/v0.2.5/P5D.Windows.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f5b6d9a2f3d3a7d19742940b94c90705dc679c9017786121b2a5c1251da3d601\"",
+    "fetched_at": "2026-12-11T07:32:40.193Z",
+    "description": "这是一个实验性的仓库，本人计划把PSV版P5D重编译移植到PC，一有相关成果就会发到这个仓库",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-05T15:17:21.000Z",
+    "archived": false
+  }
 }

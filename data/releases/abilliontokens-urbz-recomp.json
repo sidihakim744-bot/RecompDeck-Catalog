@@ -1,18 +1,35 @@
 {
   "repository": "abilliontokens/urbz-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"85705015540b007a40dd9c03b57b322e4e1b12a06dbb237081cd788306df36fa\"",
+  "fetched_at": "2026-12-11T07:23:59.217Z",
   "tag_name": "v0.6.0",
-  "name": "v0.6.0",
+  "name": "v0.6.0 - Linux, natively",
   "published_at": "2026-10-20T02:16:02.000Z",
   "assets": [
     {
       "name": "Urbz.zip",
-      "size": null,
-      "digest": null,
+      "size": 5913472,
+      "digest": "sha256:d6019ec58490356f15aa6224279a5cacc06a495b8dd30e414cf024fe6c56a960",
       "browser_download_url": "https://github.com/abilliontokens/urbz-recomp/releases/download/v0.6.0/Urbz.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Urbz-linux-x64.tar.zst",
+      "size": 10051831,
+      "digest": "sha256:5f5c333c0be9fa5c66034e5ceb4f7761cb7f4422e7f20cc8b84fda9f2fe7814a",
+      "browser_download_url": "https://github.com/abilliontokens/urbz-recomp/releases/download/v0.6.0/Urbz-linux-x64.tar.zst",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7200342d800485cf2b811fd08fe2fe1c56aca184afa3e5c430ca705064583581\"",
+    "fetched_at": "2026-12-11T07:23:59.217Z",
+    "description": "Static recompilation port scaffold for the original Xbox game The Urbz: Sims in the City (USA), built on XboxXBERecomp. No game data.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-20T02:22:12.000Z",
+    "archived": false
+  }
 }

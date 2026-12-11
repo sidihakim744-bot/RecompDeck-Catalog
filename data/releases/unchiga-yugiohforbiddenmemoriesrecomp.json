@@ -1,32 +1,53 @@
 {
   "repository": "Unchiga/YuGiOhForbiddenMemoriesRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c367816f7955023148d12d15397bbb1c9c17e049ccbcf08a726b1bece5add2bc\"",
+  "fetched_at": "2026-12-11T07:42:49.815Z",
   "tag_name": "v0.6.2",
-  "name": "v0.6.2",
+  "name": "Yu-Gi-Oh Forbidden Memories Recompiled v0.6.2",
   "published_at": "2026-09-20T04:49:40.000Z",
   "assets": [
     {
       "name": "ygofm-0.6.2-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 34807253,
+      "digest": "sha256:23ef44f928c435e46786b596b5f8fb20fbf7100fd2d83d9866448172974626d1",
       "browser_download_url": "https://github.com/Unchiga/YuGiOhForbiddenMemoriesRecomp/releases/download/v0.6.2/ygofm-0.6.2-win-x64.zip",
       "platform": "windows"
     },
     {
       "name": "ygofm-0.6.2-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 33019875,
+      "digest": "sha256:9f8068ce7aabf41681fca83812d04d54dc86a9248b035a20c6fcfc1822dc3d51",
       "browser_download_url": "https://github.com/Unchiga/YuGiOhForbiddenMemoriesRecomp/releases/download/v0.6.2/ygofm-0.6.2-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "ygofm-0.6.2-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30282345,
+      "digest": "sha256:28f10624190a311a3154e2ee8a670fd21ddbd7eeb7f545399e660b110aa9eab6",
       "browser_download_url": "https://github.com/Unchiga/YuGiOhForbiddenMemoriesRecomp/releases/download/v0.6.2/ygofm-0.6.2-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7a560f3925e2dc6c1251dea804b5d9705f30bc81a02864efd1f0179fc7ada8b5\"",
+    "fetched_at": "2026-12-11T07:42:49.815Z",
+    "description": "Static recompilation of Yu-Gi-Oh! Forbidden Memories (PS1) into a native executable - with a live duel-rank meter, a fusion assistant, adjustable card drops and a cheat menu. Bring your own disc.",
+    "homepage": "https://github.com/Unchiga/YuGiOhForbiddenMemoriesRecomp/releases/latest",
+    "license": null,
+    "topics": [
+      "decomp",
+      "forbidden-memories",
+      "mips",
+      "native-port",
+      "playstation",
+      "ps1",
+      "psx",
+      "recompiler",
+      "static-recompilation",
+      "yugioh"
+    ],
+    "pushed_at": "2026-09-26T20:40:11.000Z",
+    "archived": false
+  }
 }

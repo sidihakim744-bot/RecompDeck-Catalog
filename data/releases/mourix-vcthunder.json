@@ -1,18 +1,28 @@
 {
   "repository": "mourix/VCThunder",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"814f223c3647f5c696524b1faae4b7a63916d2e8b123d812f382197e62d0596b\"",
+  "fetched_at": "2026-12-11T07:34:56.460Z",
   "tag_name": "v0.5",
-  "name": "v0.5",
+  "name": "VCThunder 0.5",
   "published_at": "2026-11-03T20:24:06.000Z",
   "assets": [
     {
       "name": "VCThunder-0.5-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 4090580,
+      "digest": "sha256:d572c5e47b3d989dee31da221bb9b56ac9ddb4689760f58a8e99285f4a203af6",
       "browser_download_url": "https://github.com/mourix/VCThunder/releases/download/v0.5/VCThunder-0.5-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4e28a48b077125e98595e3e4f77469a772e268e0bc678e34813484062b2a933e\"",
+    "fetched_at": "2026-12-11T07:34:56.460Z",
+    "description": "Native Windows host for Midway Hydro Thunder, Offroad Thunder and (Ultimate) Arctic Thunder.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-17T00:21:05.000Z",
+    "archived": false
+  }
 }

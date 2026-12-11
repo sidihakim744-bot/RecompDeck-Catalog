@@ -1,18 +1,45 @@
 {
   "repository": "Junior-Jones/Mega-Man-2-NES-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9c73fe77abc40702350f24e922e10478c4eb0f80a1abbb43c063aefc276ba1f6\"",
+  "fetched_at": "2026-12-11T07:32:29.769Z",
   "tag_name": "v1.2.3",
-  "name": "v1.2.3",
+  "name": "Mega Man 2 Recomp 1.2.3",
   "published_at": "2026-11-19T01:04:46.000Z",
   "assets": [
     {
       "name": "Mega-Man-2-NES-Static-Recomp-1.2.3-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 1523183,
+      "digest": "sha256:883e0bb8b01a07f9ff0c60aed0159daae8267ea7c957bbc48e5513234ac8ef0c",
       "browser_download_url": "https://github.com/Junior-Jones/Mega-Man-2-NES-Static-Recomp/releases/download/v1.2.3/Mega-Man-2-NES-Static-Recomp-1.2.3-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1f2a18ca9eb51efb27c2b84a6799d14979842aff25eb707202ace6e5f5d2012e\"",
+    "fetched_at": "2026-12-11T07:32:29.769Z",
+    "description": "Static recompilation of Mega Man 2 (NES) for Windows 10 and 11. ROM not included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "c",
+      "cpp",
+      "game-preservation",
+      "mega-man-2",
+      "mods",
+      "nes",
+      "nintendo-entertainment-system",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "static-recomp",
+      "static-recompilation",
+      "wide-screen",
+      "windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "pushed_at": "2026-11-19T01:04:42.000Z",
+    "archived": false
+  }
 }

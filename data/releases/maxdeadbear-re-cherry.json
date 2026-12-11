@@ -1,18 +1,28 @@
 {
   "repository": "MaxDeadBear/Re-Cherry",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:34:24.750Z",
   "tag_name": "beta",
-  "name": "beta",
+  "name": "Re-Cherry beta",
   "published_at": "2026-10-18T08:01:16.000Z",
   "assets": [
     {
       "name": "re-cherry.Beta.zip",
-      "size": null,
-      "digest": null,
+      "size": 127781245,
+      "digest": "sha256:3b4b6f35e4c02160e3fa74e50cf3d527496e93667f8c7b3ec8992f62e6bfaaf2",
       "browser_download_url": "https://github.com/MaxDeadBear/Re-Cherry/releases/download/beta/re-cherry.Beta.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"04bbc4c1b6773a5f47affbf30bf2bfa9e5d95ebf83fc114d505a8dca7ca649c5\"",
+    "fetched_at": "2026-12-11T07:34:24.750Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-18T08:03:06.000Z",
+    "archived": false
+  }
 }

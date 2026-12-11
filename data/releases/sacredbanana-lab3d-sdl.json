@@ -1,18 +1,42 @@
 {
   "repository": "sacredbanana/lab3d-sdl",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ddabf6d2cd62735bbca36fcf7499aa91847842da69101b5581b8762f34ef6724\"",
+  "fetched_at": "2026-12-11T07:39:15.639Z",
   "tag_name": "4.4.1",
-  "name": "4.4.1",
+  "name": "4.4.1 (2026-12-05)",
   "published_at": "2026-12-04T19:50:19.000Z",
   "assets": [
     {
       "name": "Kens-Labyrinth-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8251416,
+      "digest": "sha256:95baee1b79b7cb4b0b148c6692151dd6a52ca8476fcba7b5c5e7d73c531c085a",
       "browser_download_url": "https://github.com/sacredbanana/lab3d-sdl/releases/download/4.4.1/Kens-Labyrinth-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "kens-labyrinth-linux-ppc64le.tar.gz",
+      "size": 9166993,
+      "digest": "sha256:abf059e90054895ee2480e56e85c5d4da941bd3454958c3bf0bd60fba6a178fb",
+      "browser_download_url": "https://github.com/sacredbanana/lab3d-sdl/releases/download/4.4.1/kens-labyrinth-linux-ppc64le.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Kens-Labyrinth-macOS-Universal.dmg",
+      "size": 10962642,
+      "digest": "sha256:57dc346b38a9ea74ac5a4f215761d8a0032b3fe7a935cbbdd43819ce2c7377e6",
+      "browser_download_url": "https://github.com/sacredbanana/lab3d-sdl/releases/download/4.4.1/Kens-Labyrinth-macOS-Universal.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b3ac4aad7792781910207e6d604910de42f644fbf8720b7a1ff69aba67d7933d\"",
+    "fetched_at": "2026-12-11T07:39:15.639Z",
+    "description": "Ken's Labyrinth",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T19:43:30.000Z",
+    "archived": false
+  }
 }

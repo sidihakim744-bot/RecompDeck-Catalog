@@ -1,10 +1,49 @@
 {
   "repository": "PipeKnight/dirt3-apple-silicon-launcher",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8f16e388bc9af96779aa924920d3e928b7f69e62f00df9825649798dddf1dd58\"",
+  "fetched_at": "2026-12-11T07:37:43.373Z",
   "tag_name": "v0.8.0",
-  "name": "v0.8.0",
+  "name": "DiRT 3 Launcher v0.8.0",
   "published_at": "2026-12-06T08:42:49.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "DiRT-3-Launcher-macOS-arm64.zip",
+      "size": 852004,
+      "digest": "sha256:b6c90559f5369a763bd68e11fc6aa3bcb549dea18ad4d6370b9102e62d5fa63c",
+      "browser_download_url": "https://github.com/PipeKnight/dirt3-apple-silicon-launcher/releases/download/v0.8.0/DiRT-3-Launcher-macOS-arm64.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2d564a05e72ff50c29d42ac23dc9a4ebb94a7d9ab62963c9cfc67b923c32080c\"",
+    "fetched_at": "2026-12-11T07:37:43.373Z",
+    "description": "Play DiRT 3 Complete Edition on Apple silicon and modern macOS. Open-source Mac launcher and compatibility layer using mac32 dynamic recompilation for the original 32-bit Intel Mac port.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "32-bit",
+      "apple-silicon",
+      "apple-silicon-port",
+      "codemasters",
+      "compatibility-layer",
+      "dirt3",
+      "dualsense",
+      "dynamic-recompilation",
+      "feral-interactive",
+      "game-launcher",
+      "gamepad",
+      "i386",
+      "mac-gaming",
+      "mac-port",
+      "mac32",
+      "macos",
+      "racing-game",
+      "recomp",
+      "recompilation",
+      "rosetta-2"
+    ],
+    "pushed_at": "2026-12-06T08:42:48.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "claitonllemes/gran-turismo-mac",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.3.0",
-  "name": "v0.3.0",
-  "published_at": "2026-12-05T03:14:20.000Z",
+  "etag": "W/\"c58e84a3dcc6bba9c1ad14d8f67b2e4d035c326c1023c8aa4a082a3ffb582a4f\"",
+  "fetched_at": "2026-12-11T07:26:49.387Z",
+  "tag_name": "v0.4.0",
+  "name": "Gran Turismo 4 for macOS 0.4.0",
+  "published_at": "2026-12-10T19:02:28.000Z",
   "assets": [
     {
-      "name": "Gran-Turismo-4-0.3.0.dmg",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/claitonllemes/gran-turismo-mac/releases/download/v0.3.0/Gran-Turismo-4-0.3.0.dmg",
+      "name": "Gran-Turismo-4-0.4.0.dmg",
+      "size": 14612652,
+      "digest": "sha256:b65de651b86a6ebdd19ccb8ec46a0576b7b4dc9b3c24e1e12e657ba2f6a8e840",
+      "browser_download_url": "https://github.com/claitonllemes/gran-turismo-mac/releases/download/v0.4.0/Gran-Turismo-4-0.4.0.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"61d7054187f20b0d76334822095ebf075bc28b4583330a2da0f597663b0661fb\"",
+    "fetched_at": "2026-12-11T07:26:49.387Z",
+    "description": "Gran Turismo 4 nativo para macOS (Apple Silicon) via recompilação estática",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T19:01:22.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Pallypots/ProjectOogie",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9d05662e25d36ef87066923d5c316eab6243ad64d33067db58406404df902385\"",
+  "fetched_at": "2026-12-11T07:37:21.819Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "Project Oogie 0.3.1: Boss Rush upgrades and every open issue",
   "published_at": "2026-11-14T23:42:28.000Z",
   "assets": [
     {
       "name": "ProjectOogie-v0.3.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 11858783,
+      "digest": "sha256:10ed6194371c9190c1a83075084c127cc49265d669f03fdcfb589ac9acdd827d",
       "browser_download_url": "https://github.com/Pallypots/ProjectOogie/releases/download/v0.3.1/ProjectOogie-v0.3.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3eb7a145cd06d8e76924bcd02a9b09bdb365e29df97f94822a5f19d5e84aaf21\"",
+    "fetched_at": "2026-12-11T07:37:21.819Z",
+    "description": "Native Windows PC port of The Nightmare Before Christmas: Oogie's Revenge (Xbox, 2005) by static recompilation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-14T23:42:13.000Z",
+    "archived": false
+  }
 }

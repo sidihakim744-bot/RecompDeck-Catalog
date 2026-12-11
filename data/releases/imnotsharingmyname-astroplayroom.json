@@ -1,18 +1,35 @@
 {
   "repository": "imnotsharingmyname/AstroPlayroom",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2a83914a43d9a2273236ee77b0674d998819dac9bd95a4c579c3090e68750791\"",
+  "fetched_at": "2026-12-11T07:31:09.633Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "AstroPlayroom 1.0.1 — working game speed",
   "published_at": "2026-12-05T01:00:51.000Z",
   "assets": [
     {
       "name": "AstroPlayroom-1.0.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 249408301,
+      "digest": "sha256:c95ffd0eebf459a5f613273ec994d00f323e4c201efc1fc2dd523698d572437b",
       "browser_download_url": "https://github.com/imnotsharingmyname/AstroPlayroom/releases/download/v1.0.1/AstroPlayroom-1.0.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "AstroPlayroom-1.0.1-Linux-x64.tar.gz",
+      "size": 147847472,
+      "digest": "sha256:9a9c43999088bf6560d01b27aa51915e4d26cd7d63e9d1e2b38bf927b25d6dbe",
+      "browser_download_url": "https://github.com/imnotsharingmyname/AstroPlayroom/releases/download/v1.0.1/AstroPlayroom-1.0.1-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7e664e699e30cbe905f632ad94c6cb56927b41e31bff4531e78d2b49092182ae\"",
+    "fetched_at": "2026-12-11T07:31:09.633Z",
+    "description": "Astro's Playroom (2020, PPSA01325) native PC port fork of AstroHybrid",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-05T01:22:48.000Z",
+    "archived": false
+  }
 }

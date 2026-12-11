@@ -1,18 +1,28 @@
 {
   "repository": "mpolizel/DK2SNSRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f74e8a95844a2e2e88d8ea3cb087ed580f510a8fbb331965b7942bb04477212c\"",
+  "fetched_at": "2026-12-11T07:34:59.093Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "Donkey Kong Country 2 Recomp 0.2.2",
   "published_at": "2026-12-04T15:59:50.000Z",
   "assets": [
     {
       "name": "donkeykongcountry2-0.2.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 50817178,
+      "digest": "sha256:ce4c9201223d14e821e38f885414c252cc0c70a2c6e11f1670634409e726b5fc",
       "browser_download_url": "https://github.com/mpolizel/DK2SNSRecomp/releases/download/v0.2.2/donkeykongcountry2-0.2.2-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"673565f29761e6e6c7879491d943923dbe2f771daff677669adcbf2b5846c4ae\"",
+    "fetched_at": "2026-12-11T07:34:59.093Z",
+    "description": "Donkey Kong Country 2 PC Recomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-04T15:59:45.000Z",
+    "archived": false
+  }
 }

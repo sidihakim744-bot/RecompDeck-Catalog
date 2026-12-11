@@ -1,18 +1,28 @@
 {
   "repository": "jedeyesniv-art/Llamasoft-on-the-Atari",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"500e77329a2eacbd835e94fbfababe389c9e24a751f1b258f70d29d0eafbf76d\"",
+  "fetched_at": "2026-12-11T07:31:43.923Z",
   "tag_name": "v3.0.1",
-  "name": "v3.0.1",
+  "name": "Llamasoft on the Atari 3.0.1",
   "published_at": "2026-11-22T19:54:41.000Z",
   "assets": [
     {
       "name": "LlamasoftOnTheAtari-3.0.1-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 35241381,
+      "digest": "sha256:ee5e1b701ce169c6d270c187dd0c6f51967262028f794ca187f27fd06248f9f0",
       "browser_download_url": "https://github.com/jedeyesniv-art/Llamasoft-on-the-Atari/releases/download/v3.0.1/LlamasoftOnTheAtari-3.0.1-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7c534505f294f29a73a9eb7c0aad35a502d9a081b3598b78cbafe395bf6f537b\"",
+    "fetched_at": "2026-12-11T07:31:43.923Z",
+    "description": "A native PC port of Jeff Minter's complete Atari ST collection of games 1988-1992.",
+    "homepage": null,
+    "license": "MIT-0",
+    "topics": [],
+    "pushed_at": "2026-11-22T19:54:35.000Z",
+    "archived": false
+  }
 }

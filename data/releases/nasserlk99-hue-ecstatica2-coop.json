@@ -1,18 +1,28 @@
 {
   "repository": "nasserlk99-hue/ecstatica2-coop",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d29d254d5e4f8ce7b6f719e90c1241d40b70e442eb6038551b676636559b17ab\"",
+  "fetched_at": "2026-12-11T07:35:44.554Z",
   "tag_name": "v0.9.7-coop-beta1",
-  "name": "v0.9.7-coop-beta1",
+  "name": "Ecstatica II Co-op - Beta 1",
   "published_at": "2026-11-09T00:08:24.000Z",
   "assets": [
     {
       "name": "Ecstatica-II-Co-op-v0.9.7-coop-beta1-win64.exe",
-      "size": null,
-      "digest": null,
+      "size": 559616,
+      "digest": "sha256:8a744dd77f9669ee67fe948f080cac6590c0fceee87ebd04d44e084b9e325d0d",
       "browser_download_url": "https://github.com/nasserlk99-hue/ecstatica2-coop/releases/download/v0.9.7-coop-beta1/Ecstatica-II-Co-op-v0.9.7-coop-beta1-win64.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dfd737858675d173f7956d0c8685e5e2b0c76d1fd7f5006cfe391bff9f4b2da7\"",
+    "fetched_at": "2026-12-11T07:35:44.554Z",
+    "description": "Two-player co-op port of Ecstatica II (1997) and Ecstatica (1994), based on the xesf/ecstatica decompilation",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-09T00:08:24.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "Interkarma/daggerfall-unity",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3be095dfec8e41615620ce2fe3c2eb0229a4e20f0e2c7705f17c0e55c46cdb79\"",
+  "fetched_at": "2026-12-11T07:31:15.848Z",
   "tag_name": "v1.1.1-cve-2025",
-  "name": "v1.1.1-cve-2025",
+  "name": "DFU 1.1.1 - Security Update",
   "published_at": "2025-10-05T01:34:39.000Z",
   "assets": [
     {
       "name": "dfu_windows_32bit-v1.1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 47364196,
+      "digest": "sha256:757b648b754e1a28c889c0ee473bd05da18e690a7f9fd6e8d2b4ab1ca36dd23a",
       "browser_download_url": "https://github.com/Interkarma/daggerfall-unity/releases/download/v1.1.1-cve-2025/dfu_windows_32bit-v1.1.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "dfu_linux_64bit-v1.1.1.zip",
+      "size": 58809717,
+      "digest": "sha256:be3c476ae92972f42448757719266ad82c04868eb7b6f3a3c90fcfcf1490849a",
+      "browser_download_url": "https://github.com/Interkarma/daggerfall-unity/releases/download/v1.1.1-cve-2025/dfu_linux_64bit-v1.1.1.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "dfu_mac_universal-v1.1.1.zip",
+      "size": 52313190,
+      "digest": "sha256:1edc4dd594b61686e187b84d99e295074670f07e3d308c29caa3378b6368bf56",
+      "browser_download_url": "https://github.com/Interkarma/daggerfall-unity/releases/download/v1.1.1-cve-2025/dfu_mac_universal-v1.1.1.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cf12a07fc758a94666139e7dd2024ec03893961550599f6f45abe5d307bf8d54\"",
+    "fetched_at": "2026-12-11T07:31:15.848Z",
+    "description": "Open source recreation of Daggerfall in the Unity engine",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-13T16:51:22.000Z",
+    "archived": false
+  }
 }

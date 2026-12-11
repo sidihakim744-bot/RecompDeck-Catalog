@@ -1,18 +1,35 @@
 {
   "repository": "JHDev2006/Super-Mario-Bros.-Remastered-Public",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"51fc34ee4e3d5dec141da7afeaf88a0ae8c55fe82f6a1ac4164edccc9a5295e4\"",
+  "fetched_at": "2026-12-11T07:31:54.002Z",
   "tag_name": "1.1-stable",
-  "name": "1.1-stable",
+  "name": "1.1.0",
   "published_at": "2026-09-04T19:56:56.000Z",
   "assets": [
     {
       "name": "Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 76214255,
+      "digest": "sha256:164f5160b7b73f161b956fa1470813c8e21fa92424f94c8889de46111a59c109",
       "browser_download_url": "https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/releases/download/1.1-stable/Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Linux.zip",
+      "size": 69254798,
+      "digest": "sha256:12ec2413735b8fc83ce85084ec126852b1f922559cd013d27b109d2463b5bcd7",
+      "browser_download_url": "https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/releases/download/1.1-stable/Linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a282763266abbc948cf4a68e6a72f47dac522de7379a0828d2774ff653f1a533\"",
+    "fetched_at": "2026-12-11T07:31:54.002Z",
+    "description": "A Remake / Celebration of the original 'Super Mario Bros.' games. Features new levels, custom modes, new characters, alongside a full level editor / custom level system!",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-14T14:45:10.000Z",
+    "archived": false
+  }
 }

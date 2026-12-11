@@ -1,18 +1,35 @@
 {
   "repository": "rashevskyv/guardian-heroes-recomp-public",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"004c5b686b11bce63a69282c3989eeed82ff047d054e51754f33aa1cc5e19e10\"",
+  "fetched_at": "2026-12-11T07:38:35.914Z",
   "tag_name": "v0.118.8c36d23",
-  "name": "v0.118.8c36d23",
+  "name": "Guardian Heroes recompilation 0.118.8c36d23",
   "published_at": "2026-11-26T15:52:22.000Z",
   "assets": [
     {
       "name": "gh-0.118.8c36d23-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 14556072,
+      "digest": "sha256:ba6fe190a3cd1a461e78ed35d257d6e957724009a4dfd3e46747efc752ecee1a",
       "browser_download_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.118.8c36d23/gh-0.118.8c36d23-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "gh-0.118.8c36d23-linux-x86_64.tar.gz",
+      "size": 14747700,
+      "digest": "sha256:07f82cff18935b00ecbedd1c76157fdb0e9626061cafcd18471b4b6e8e0a4514",
+      "browser_download_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.118.8c36d23/gh-0.118.8c36d23-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f5cbbe88a8623ab9752b387005b67ea6eae5d8c7f40b588e044753c65151bc15\"",
+    "fetched_at": "2026-12-11T07:38:35.914Z",
+    "description": "Guardian Heroes (2011 XBLA) on Nintendo Switch and Linux: static recompilation with ReXGlue. Build it from your own XBLA package; no game data.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-26T15:52:22.000Z",
+    "archived": false
+  }
 }

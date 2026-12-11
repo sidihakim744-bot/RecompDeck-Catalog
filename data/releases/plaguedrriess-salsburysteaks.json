@@ -1,18 +1,28 @@
 {
   "repository": "PlagueDrRiess/salsburysteaks",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"71816beb6a92022d6b7f9dfcfdf04063e8d8443243f3557518a1e087199b9cb0\"",
+  "fetched_at": "2026-12-11T07:37:48.229Z",
   "tag_name": "v2026.11.36",
-  "name": "v2026.11.36",
+  "name": "Metroid Prime 4 Recomp v2026.11.36 (Windows)",
   "published_at": "2026-11-30T06:15:38.000Z",
   "assets": [
     {
       "name": "MetroidPrime4Recomp-PC-v2026.11.36.zip",
-      "size": null,
-      "digest": null,
+      "size": 80081412,
+      "digest": "sha256:880360abea6f845bb9d3ae42480ebdd0e25c567f44010399d3335aec666b107a",
       "browser_download_url": "https://github.com/PlagueDrRiess/salsburysteaks/releases/download/v2026.11.36/MetroidPrime4Recomp-PC-v2026.11.36.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"970250834f84aabdd6f7bd931c9fb74c31295d1b60183a4b9303394ccf8c1a8b\"",
+    "fetched_at": "2026-12-11T07:37:48.229Z",
+    "description": "mp4windows native",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-30T06:12:32.000Z",
+    "archived": false
+  }
 }

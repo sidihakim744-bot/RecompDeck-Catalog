@@ -1,18 +1,45 @@
 {
   "repository": "MnkyArts/ProjectAvalanche",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"571225fb366740a6344c72314a057421735ade59d363145cf40650f7dbac05a5\"",
+  "fetched_at": "2026-12-11T07:34:50.860Z",
   "tag_name": "v0.4.3",
   "name": "v0.4.3",
   "published_at": "2026-12-06T23:18:03.000Z",
   "assets": [
     {
       "name": "ProjectAvalanche-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 148076792,
+      "digest": "sha256:0c8c9977804884a0020754c619ac2c62d8c413d863817272980d7bbabec9d3f3",
       "browser_download_url": "https://github.com/MnkyArts/ProjectAvalanche/releases/download/v0.4.3/ProjectAvalanche-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ProjectAvalanche-linux-x64.tar.gz",
+      "size": 186874188,
+      "digest": "sha256:950cd6d13286a8df7c99c50a0f921fdf835825bf36855f5d4d4130802bf5babd",
+      "browser_download_url": "https://github.com/MnkyArts/ProjectAvalanche/releases/download/v0.4.3/ProjectAvalanche-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d6d60c547dfd5e9f56f21f5bf72cfe9bc1ae508bbc656a3e93584affb2d7f6c6\"",
+    "fetched_at": "2026-12-11T07:34:50.860Z",
+    "description": "A native PC port of SSX (2012), decoded from the Xbox 360 disc and rebuilt in Rust on Bevy.",
+    "homepage": "https://projavalanche.com",
+    "license": "MIT",
+    "topics": [
+      "bevy",
+      "claude-code",
+      "game-port",
+      "gamedev",
+      "reverse-engineering",
+      "rust",
+      "snowboarding",
+      "ssx",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-06T23:18:49.000Z",
+    "archived": false
+  }
 }

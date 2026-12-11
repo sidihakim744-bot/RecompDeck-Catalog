@@ -1,18 +1,28 @@
 {
   "repository": "KaikoClanworth1/x-men-destiny-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b4bf76f81de995824aa82a7197d278d882d55797c3c681ae0351b9642702d06b\"",
+  "fetched_at": "2026-12-11T07:32:39.740Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "X-Men: Destiny PC Port v0.1.1",
   "published_at": "2026-11-22T11:28:41.000Z",
   "assets": [
     {
       "name": "XMenDestiny-v0.1.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 29935309,
+      "digest": "sha256:5215b75ac015e65c19862bf619624b82fb2a7f76dce636804580100163d69cba",
       "browser_download_url": "https://github.com/KaikoClanworth1/x-men-destiny-pc/releases/download/v0.1.1/XMenDestiny-v0.1.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0df5d24ba986476f010f053b185fd227c7a9d02cd622ac19f7ea75ed95621191\"",
+    "fetched_at": "2026-12-11T07:32:39.740Z",
+    "description": "Unofficial native PC port of X-Men: Destiny (Xbox 360). Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-23T19:01:37.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,63 @@
 {
   "repository": "themuffinator/openQ4",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a3d1306a32b0cd0eda9538c24b78068ec119dc6c9b62ce0bec5da1be477b985a\"",
+  "fetched_at": "2026-12-11T07:42:01.762Z",
   "tag_name": "v0.15.0",
-  "name": "v0.15.0",
+  "name": "openQ4 0.15.0",
   "published_at": "2026-11-22T14:00:08.000Z",
   "assets": [
     {
       "name": "openq4-0.15.0-windows-arm64-setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 49954599,
+      "digest": "sha256:7eaadfc18d1cf2a38a42a2750e0ee1efb0b8d1c34bfac3ecc963b0f4e3090b47",
       "browser_download_url": "https://github.com/themuffinator/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-setup.exe",
       "platform": "windows"
     },
     {
+      "name": "openq4-0.15.0-macos-arm64-metal-unsigned.tar.gz",
+      "size": 808125029,
+      "digest": "sha256:72542005d984ab729b5a8445ce4c76ef6a7ff20edd01b393c0cf70a2609e5745",
+      "browser_download_url": "https://github.com/themuffinator/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-metal-unsigned.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "openq4-0.15.0-android-arm64-experimental.apk",
-      "size": null,
-      "digest": null,
+      "size": 782228646,
+      "digest": "sha256:3a0617d1c3ddf08a29f05de09332672204e488bce197d505218b4d61839a6af7",
       "browser_download_url": "https://github.com/themuffinator/openQ4/releases/download/v0.15.0/openq4-0.15.0-android-arm64-experimental.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a12289fc3815291feb27fd35500f3dcc78ea30d547d61fb07ef21d22cba38d70\"",
+    "fetched_at": "2026-12-11T07:42:01.762Z",
+    "description": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS.",
+    "homepage": "https://www.darkmatter-quake.com",
+    "license": "GPL-3.0",
+    "topics": [
+      "doom3",
+      "first-person-shooter",
+      "fps",
+      "fps-game",
+      "game-engine",
+      "id-software",
+      "idtech",
+      "idtech4",
+      "linux-gaming",
+      "macos-gaming",
+      "opengl",
+      "quake",
+      "quake-engine",
+      "quake-game",
+      "quake4",
+      "retro-gaming",
+      "sdl3",
+      "source-port",
+      "steam-deck",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-09T09:36:58.000Z",
+    "archived": false
+  }
 }

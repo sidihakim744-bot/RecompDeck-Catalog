@@ -1,18 +1,33 @@
 {
   "repository": "IlluminaeX/Recompful-Joe",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bb72172b5354cea784240a0b9cfbbcae9bd8e73122fbb0c98f8ce4c1a51f1af2\"",
+  "fetched_at": "2026-12-11T07:31:06.880Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "Recompful Joe 1.1.1",
   "published_at": "2026-12-08T07:23:04.000Z",
   "assets": [
     {
       "name": "RecompfulJoe-1.1.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 101148364,
+      "digest": "sha256:1399dbcb37e0243dc7385ceb52591f781530db95214d85b90e37e85cfbb35963",
       "browser_download_url": "https://github.com/IlluminaeX/Recompful-Joe/releases/download/v1.1.1/RecompfulJoe-1.1.1-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ae041087cb5897dfec45696741283d2a8ed1df5167ff39655d9f89b7da59b305\"",
+    "fetched_at": "2026-12-11T07:31:06.880Z",
+    "description": "Static recompilation PC port of Viewtiful Joe (GameCube). Built from your own disc; no game data included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "gamecube",
+      "recompilation",
+      "static-recompilation",
+      "viewtiful-joe"
+    ],
+    "pushed_at": "2026-12-08T07:22:22.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,48 @@
 {
   "repository": "MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:34:10.323Z",
   "tag_name": "v0.7.10-beta",
-  "name": "v0.7.10-beta",
+  "name": "0.7.10 beta — Patrons shown, thanks in the credits",
   "published_at": "2026-12-10T07:06:27.000Z",
   "assets": [
     {
       "name": "UMK3-PC-0.7.10.zip",
-      "size": null,
-      "digest": null,
+      "size": 156359267,
+      "digest": "sha256:0f4ff924bcca7b9f10f2d7523ae385772dd0aa2af071530ff58a8da4ce5a8710",
       "browser_download_url": "https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled/releases/download/v0.7.10-beta/UMK3-PC-0.7.10.zip",
       "platform": "windows"
     },
     {
       "name": "UMK3-PC-0.7.10-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 130084248,
+      "digest": "sha256:d48f80543ca8195b3dfa7a7a1beae0b0a67382e84bf6bd6f7f9eaf6a9b8fc001",
       "browser_download_url": "https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled/releases/download/v0.7.10-beta/UMK3-PC-0.7.10-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"631063410a563a1652f8bcde491b76a21db86a1f06e0e9577fff4b39f6f2453c\"",
+    "fetched_at": "2026-12-11T07:34:10.323Z",
+    "description": "Decompiled Ultimate Mortal Kombat 3 (iOS v1.2.59) with a playable native PC port featuring DirectX, Vulkan, OpenGL, widescreen support, HD textures, and multiplayer. Original game assets required.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "arm",
+      "decompilation",
+      "game-preservation",
+      "ghidra",
+      "ios",
+      "mach-o",
+      "mortal-kombat",
+      "pc-port",
+      "reverse-engineering",
+      "static-recompilation",
+      "thumb2",
+      "touchhle"
+    ],
+    "pushed_at": "2026-12-11T05:08:54.000Z",
+    "archived": false
+  }
 }

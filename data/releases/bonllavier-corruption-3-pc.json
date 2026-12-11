@@ -1,18 +1,66 @@
 {
   "repository": "bonllavier/Corruption_3-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7dddc1f8ea0f5399892f700893ad58c84dcedb46468356cd32d1d7aef8eff934\"",
+  "fetched_at": "2026-12-11T07:26:02.027Z",
   "tag_name": "v0.1.8",
-  "name": "v0.1.8",
+  "name": "Corruption_3 PC v0.1.8",
   "published_at": "2026-11-27T15:11:03.000Z",
   "assets": [
     {
+      "name": "Corruption_3-PC-v0.1.8-Trilogy-addon-win64.zip",
+      "size": 95885288,
+      "digest": "sha256:258509a0ebfcc8a7b981e07e26d3fbaf7cf1a66773552247e09fa1bbe8323c8c",
+      "browser_download_url": "https://github.com/bonllavier/Corruption_3-PC/releases/download/v0.1.8/Corruption_3-PC-v0.1.8-Trilogy-addon-win64.zip",
+      "platform": "windows"
+    },
+    {
       "name": "Corruption_3-PC-v0.1.8-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 97541453,
+      "digest": "sha256:bf42abfe11b3949249ba07c8ec9f95b3a47ea48e430635c89801928a8f510839",
       "browser_download_url": "https://github.com/bonllavier/Corruption_3-PC/releases/download/v0.1.8/Corruption_3-PC-v0.1.8-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Corruption_3-PC-v0.1.8-linux-x86_64.tar.gz",
+      "size": 81317280,
+      "digest": "sha256:51a73d27959ceeba27a226c8b605f87cfc0a75d5eb7e4978c8db0c42c744d89a",
+      "browser_download_url": "https://github.com/bonllavier/Corruption_3-PC/releases/download/v0.1.8/Corruption_3-PC-v0.1.8-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Corruption_3-PC-v0.1.8-Trilogy-addon-linux-x86_64.tar.gz",
+      "size": 116527069,
+      "digest": "sha256:0735e37f61900db85ab2a36e6cbc3b51e393ba72617bd82ad29332b442a2d5cd",
+      "browser_download_url": "https://github.com/bonllavier/Corruption_3-PC/releases/download/v0.1.8/Corruption_3-PC-v0.1.8-Trilogy-addon-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3fc43e7e252997e22143d1215bc3f9323ed2e8f2eb63016a98c467106c0e2288\"",
+    "fetched_at": "2026-12-11T07:26:02.027Z",
+    "description": "Native Windows and Linux port of Metroid Prime 3: Corruption (Wii, USA) and Prime Trilogy built with static recompilation, no emulator. Play with keyboard and mouse or a gamepad, with PC visual upgrades and RetroAchievements (casual mode). Requires your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "keyboard-and-mouse",
+      "metroid",
+      "metroid-prime",
+      "metroid-prime-3",
+      "metroid-prime-3-corruption",
+      "native-port",
+      "pc-port",
+      "port",
+      "powerpc",
+      "recomp",
+      "recompilation",
+      "retroachievements",
+      "static-rec",
+      "static-recompilation",
+      "wii",
+      "windows"
+    ],
+    "pushed_at": "2026-11-27T14:29:36.000Z",
+    "archived": false
+  }
 }

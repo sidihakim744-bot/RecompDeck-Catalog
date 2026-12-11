@@ -1,25 +1,36 @@
 {
   "repository": "Masterllgod/naruto-storm-generations-port-nativo",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.3.5",
-  "name": "v0.3.5",
-  "published_at": "2026-10-18T14:31:10.000Z",
+  "etag": "W/\"0d616f72d10f4cbbb04407b4295edf6a0800c39797b183619a180211f4178193\"",
+  "fetched_at": "2026-12-11T07:34:11.250Z",
+  "tag_name": "v0.4.16",
+  "name": "v0.4.16: mais proteção contra congelamentos",
+  "published_at": "2026-11-03T17:10:46.000Z",
   "assets": [
     {
-      "name": "NarutoStormGenerations-PortNativo-v0.3.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/download/v0.3.5/NarutoStormGenerations-PortNativo-v0.3.5-windows-x64.zip",
-      "platform": "windows"
-    },
-    {
       "name": "NarutoStormGenerations-PortNativo-v0.4.16-arm64.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/download/v0.3.5/NarutoStormGenerations-PortNativo-v0.4.16-arm64.apk",
+      "size": 15900818,
+      "digest": "sha256:4f03022743ad8f3925dcec2c76b325625bc45225516c7236204be6026d03ab8c",
+      "browser_download_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/download/v0.4.16/NarutoStormGenerations-PortNativo-v0.4.16-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dc87d96eec770cca693ac4f11995ab38ebc9bb5028b17514915299d517668858\"",
+    "fetched_at": "2026-12-11T07:34:11.250Z",
+    "description": "Naruto Shippuden: Ultimate Ninja Storm Generations (Xbox 360) rodando nativamente no Android e no PC: recompilação estática, sem emulador de CPU.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "android",
+      "naruto",
+      "port",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "xbox360"
+    ],
+    "pushed_at": "2026-11-03T17:11:57.000Z",
+    "archived": false
+  }
 }

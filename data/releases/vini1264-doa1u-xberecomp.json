@@ -1,18 +1,28 @@
 {
   "repository": "vini1264/DOA1U-XBERecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f50eb5fb6e0e37d5954f30bc39b6e1e4aecd4f2e922625852c8d995332c8ac5d\"",
+  "fetched_at": "2026-12-11T07:43:08.795Z",
   "tag_name": "DOA1U-XBERecomp-V3",
-  "name": "DOA1U-XBERecomp-V3",
+  "name": "DOA1U XBERecomp V3",
   "published_at": "2026-12-05T22:03:07.000Z",
   "assets": [
     {
       "name": "DOA1U-XBERecomp.zip",
-      "size": null,
-      "digest": null,
+      "size": 69760533,
+      "digest": "sha256:ff5061195e3b08e29ed47a335a25cc2bb1f6f4898e39ed3d4e7accf31e90e990",
       "browser_download_url": "https://github.com/vini1264/DOA1U-XBERecomp/releases/download/DOA1U-XBERecomp-V3/DOA1U-XBERecomp.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3ea53b712c78e189a74d51a39385d39c4399f567513894c557490169c5acb127\"",
+    "fetched_at": "2026-12-11T07:43:08.795Z",
+    "description": "An unofficial original Xbox version PC port of Dead or Alive 1 Ultimate via static recompilation.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-05T22:12:16.000Z",
+    "archived": false
+  }
 }

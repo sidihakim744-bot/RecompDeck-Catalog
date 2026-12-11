@@ -1,18 +1,28 @@
 {
   "repository": "Stormy1701/GT-Enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"fb5c7aae968986dae34c9e7cfa5b7f406d3a7e27288468f4db70b8886f7bd104\"",
+  "fetched_at": "2026-12-11T07:40:51.350Z",
   "tag_name": "v0.9.3",
-  "name": "v0.9.3",
+  "name": "GT Enhanced 0.9.3",
   "published_at": "2026-12-09T12:49:19.000Z",
   "assets": [
     {
       "name": "gtrecomp-0.9.3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 486652713,
+      "digest": "sha256:0996d0761e42c5098a19aaa24d4974dcbf7c290f48b1cee93eddc48ecf1c9c60",
       "browser_download_url": "https://github.com/Stormy1701/GT-Enhanced/releases/download/v0.9.3/gtrecomp-0.9.3-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"eaf46b9b67ab7d18d7afdd3feab41f71baf8fe5ab49271ed5dae15d7525ba730\"",
+    "fetched_at": "2026-12-11T07:40:51.350Z",
+    "description": "Gran Turismo (PS1) statically recompiled for Windows: 1440p widescreen, HD menus and HUD, modern controllers and wheels. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T12:49:19.000Z",
+    "archived": false
+  }
 }

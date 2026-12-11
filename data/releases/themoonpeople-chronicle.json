@@ -1,10 +1,25 @@
 {
   "repository": "TheMoonPeople/Chronicle",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:42:00.276Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0568a1e70289ffb2464649b1907762aaf33c62612758ea774c06b2f245c6213d\"",
+    "fetched_at": "2026-12-11T07:42:00.276Z",
+    "description": "DCDecomp is a work-in-progress decompilation project for Dark Cloud for the PlayStation 2.",
+    "homepage": "https://themoonpeople.github.io/Chronicle/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-28T08:19:44.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:42:00.276Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

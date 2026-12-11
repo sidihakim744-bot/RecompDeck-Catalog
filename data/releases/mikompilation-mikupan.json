@@ -1,18 +1,42 @@
 {
   "repository": "Mikompilation/MikuPan",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bf578b8d10bcbfb025a86063e6cedde162d223ff90c0e0d986b737efe05e4bc3\"",
+  "fetched_at": "2026-12-11T07:34:43.551Z",
   "tag_name": "v0.0.4",
-  "name": "v0.0.4",
+  "name": "MikuPan v0.0.4",
   "published_at": "2026-12-08T14:28:01.000Z",
   "assets": [
     {
       "name": "MikuPan_unified_windows_v0.0.4.zip",
-      "size": null,
-      "digest": null,
+      "size": 74160384,
+      "digest": "sha256:3aabad319268f7ccdf5b79dedca5f9480c01c80075a985a54e8d110d338d8b25",
       "browser_download_url": "https://github.com/Mikompilation/MikuPan/releases/download/v0.0.4/MikuPan_unified_windows_v0.0.4.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MikuPan_unified_linux_v0.0.4.zip",
+      "size": 23360992,
+      "digest": "sha256:08716fae607378c7a5340d3872bfd16c3a2eec989733d899a3daebca94df0276",
+      "browser_download_url": "https://github.com/Mikompilation/MikuPan/releases/download/v0.0.4/MikuPan_unified_linux_v0.0.4.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "MikuPan_unified_macos_v0.0.4.zip",
+      "size": 19284184,
+      "digest": "sha256:3c6ea17a348ec4842419bd49dfd0bcd7194a4aa21074b2e9bf7d32c7e5d27d38",
+      "browser_download_url": "https://github.com/Mikompilation/MikuPan/releases/download/v0.0.4/MikuPan_unified_macos_v0.0.4.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"443c6938da1bd018399a598c9141b99a04fc25a3add8ee048df24d53419b3bba\"",
+    "fetched_at": "2026-12-11T07:34:43.551Z",
+    "description": "PC Port Of Fatal Frame 1 Based On Himuro",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T12:56:54.000Z",
+    "archived": false
+  }
 }

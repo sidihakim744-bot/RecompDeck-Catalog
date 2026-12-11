@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/syphon-filter-2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"60abb9c77eff6d91eae91b2cf7b62dcf1c4e4a32202f321b949911d68611ffb8\"",
+  "fetched_at": "2026-12-11T07:24:41.884Z",
   "tag_name": "v0.2.0",
   "name": "v0.2.0",
   "published_at": "2026-09-23T17:20:48.000Z",
   "assets": [
     {
       "name": "syphon-filter-2-recomp-0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28663160,
+      "digest": "sha256:704ad8010153b2880f287675557579bcab49c1be74be2991f117e69d0b51444e",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/syphon-filter-2-recomp/releases/download/v0.2.0/syphon-filter-2-recomp-0.2.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "syphon-filter-2-recomp-0.2.0-linux-x64.zip",
+      "size": 26603671,
+      "digest": "sha256:52fa1c0a047c9899d698fd2e627d36a736051abb68fc31d154c49e322cf897eb",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/syphon-filter-2-recomp/releases/download/v0.2.0/syphon-filter-2-recomp-0.2.0-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "syphon-filter-2-recomp-0.2.0-macos-arm64.zip",
+      "size": 25359416,
+      "digest": "sha256:08a9e6465d8be3c792e9dd5250f67327e7c45627c5af184da5426a534c72c695",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/syphon-filter-2-recomp/releases/download/v0.2.0/syphon-filter-2-recomp-0.2.0-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f2a18b144f7f3c0f77781f6b858348f661d165d100d937ecfaa8a513afb6aced\"",
+    "fetched_at": "2026-12-11T07:24:41.884Z",
+    "description": "Experimental Syphon Filter 2 static recompilation for Windows using PSXRecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-30T12:23:59.000Z",
+    "archived": false
+  }
 }

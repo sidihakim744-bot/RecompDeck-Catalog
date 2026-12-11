@@ -1,18 +1,28 @@
 {
   "repository": "mathewdouglas/Tourline-Prologue",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"aa3660dc26118e77f1fcb598504c3423ffa8476ed5c2d44c7643c0f477984ed6\"",
+  "fetched_at": "2026-12-11T07:34:14.226Z",
   "tag_name": "v0.2.5",
-  "name": "v0.2.5",
+  "name": "Tourline Prologue v0.2.5",
   "published_at": "2026-11-10T19:56:43.000Z",
   "assets": [
     {
       "name": "tourline-prologue-v0.2.5-windows-x64-1696885a93e6285ef3eafa3caf7c34f209b17e4c.zip",
-      "size": null,
-      "digest": null,
+      "size": 103925151,
+      "digest": "sha256:c25835bfce94097c11dd1b72bd6eb3f2921d39e7189db688ff5c64b60dc8ef55",
       "browser_download_url": "https://github.com/mathewdouglas/Tourline-Prologue/releases/download/v0.2.5/tourline-prologue-v0.2.5-windows-x64-1696885a93e6285ef3eafa3caf7c34f209b17e4c.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e894adbb869584970d4ca97e113ef17bb7548bd44f2e4fd4da2873c1d3a13ed5\"",
+    "fetched_at": "2026-12-11T07:34:14.226Z",
+    "description": "Tourline Prologue — native Windows recompilation of Gran Turismo 5 Prologue (BCUS98158 v03.00).",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-10T19:57:54.000Z",
+    "archived": false
+  }
 }

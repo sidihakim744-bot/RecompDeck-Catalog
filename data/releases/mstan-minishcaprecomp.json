@@ -1,25 +1,28 @@
 {
   "repository": "mstan/MinishCapRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1396269a6f319e750b95b4be9da221cfc05690218c22ac0b4ae086916c9bc106\"",
+  "fetched_at": "2026-12-11T07:35:19.140Z",
   "tag_name": "v0.0.13",
-  "name": "v0.0.13",
+  "name": "The Legend of Zelda: The Minish Cap v0.0.13 - Windows x64",
   "published_at": "2026-12-05T18:39:41.000Z",
   "assets": [
     {
       "name": "MinishCapRecomp-usa-windows-x64-v0.0.13.zip",
-      "size": null,
-      "digest": null,
+      "size": 71671495,
+      "digest": "sha256:1b4ff69662c58e4fa1beb88a538e48c172997b14b5a39798108f4673b21ca06e",
       "browser_download_url": "https://github.com/mstan/MinishCapRecomp/releases/download/v0.0.13/MinishCapRecomp-usa-windows-x64-v0.0.13.zip",
       "platform": "windows"
-    },
-    {
-      "name": "MinishCapRecomp-android-arm64-v0.0.9-rc.2.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/MinishCapRecomp/releases/download/v0.0.13/MinishCapRecomp-android-arm64-v0.0.9-rc.2.apk",
-      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8ba3abdb307114ddf027a9e44fa57064a5fe90156a6cd4024b27e184d2c1968d\"",
+    "fetched_at": "2026-12-11T07:35:19.140Z",
+    "description": "The Legend of Zelda: The Minish Cap recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T07:11:38.000Z",
+    "archived": false
+  }
 }

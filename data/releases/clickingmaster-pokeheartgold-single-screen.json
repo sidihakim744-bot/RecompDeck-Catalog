@@ -1,18 +1,31 @@
 {
   "repository": "ClickingMaster/pokeheartgold-single-screen",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"762658efb325837fc33160907613e04a9b828b9009f4af38148697442693f08d\"",
+  "fetched_at": "2026-12-11T07:26:52.330Z",
   "tag_name": "v0.1.4",
   "name": "v0.1.4",
   "published_at": "2026-10-21T22:33:42.000Z",
   "assets": [
     {
       "name": "pokeheartgold-single-screen-setup-windows-x86_64.exe",
-      "size": null,
-      "digest": null,
+      "size": 68347410,
+      "digest": "sha256:2fbcb7faa4a8d7887d5fd7775a2c6ba170731e71187dad0855ef7d6654f32524",
       "browser_download_url": "https://github.com/ClickingMaster/pokeheartgold-single-screen/releases/download/v0.1.4/pokeheartgold-single-screen-setup-windows-x86_64.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5a86e0be8c8a280c92eccc9df6e0a6db8c8f14d73c355bb89fa49ba515e3e51a\"",
+    "fetched_at": "2026-12-11T07:26:52.330Z",
+    "description": "Single-screen decompilation build of Pokemon HeartGold/SoulSilver (pokeheartgold), the source for the ssrecomp single-screen recomp.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "decompilation",
+      "pokemon"
+    ],
+    "pushed_at": "2026-10-22T03:08:18.000Z",
+    "archived": false
+  }
 }

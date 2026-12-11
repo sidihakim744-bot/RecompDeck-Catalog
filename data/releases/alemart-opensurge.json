@@ -1,18 +1,49 @@
 {
   "repository": "alemart/opensurge",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"cc8cc436ad4cfa3439551f03906e880c9695126bb3e1461c4b70aa1c32a44e5c\"",
+  "fetched_at": "2026-12-11T07:24:20.232Z",
   "tag_name": "v0.6.1.3",
-  "name": "v0.6.1.3",
+  "name": "Open Surge 0.6.1.3",
   "published_at": "2026-01-28T03:15:18.000Z",
   "assets": [
     {
       "name": "opensurge-0.6.1.3-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 41357396,
+      "digest": "sha256:facfba3701b15ea488ff87d1c21f3085c4e8cbdffe5054dc96df13bd78b00993",
       "browser_download_url": "https://github.com/alemart/opensurge/releases/download/v0.6.1.3/opensurge-0.6.1.3-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "opensurge-0.6.1.3-android.apk",
+      "size": 45065524,
+      "digest": "sha256:12fc7e11fc515412a0bd33e445708c7f620488a0b918a363b50f2dc9ad50efb0",
+      "browser_download_url": "https://github.com/alemart/opensurge/releases/download/v0.6.1.3/opensurge-0.6.1.3-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f315350205e152a2bdbaf89cd4dff0b4a43a6e4792394005bfcda3f90b655634\"",
+    "fetched_at": "2026-12-11T07:24:20.232Z",
+    "description": "Retro game engine inspired by 16-bit Sonic games.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "allegro",
+      "allegro5",
+      "android",
+      "c",
+      "engine",
+      "game",
+      "game-development",
+      "game-engine",
+      "gamedev",
+      "opensurge",
+      "platformer",
+      "retro",
+      "surgescript"
+    ],
+    "pushed_at": "2026-10-09T02:30:20.000Z",
+    "archived": false
+  }
 }

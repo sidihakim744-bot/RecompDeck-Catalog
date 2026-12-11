@@ -1,18 +1,35 @@
 {
   "repository": "hojoworks/likethewind",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bd7d3c6978a06f1739bdf45f16a28457bf2463a9a4120a0c1919d4f5012f2854\"",
+  "fetched_at": "2026-12-11T07:30:50.933Z",
   "tag_name": "v1.6",
-  "name": "v1.6",
+  "name": "LikeTheWind 1.6",
   "published_at": "2026-11-20T05:10:01.000Z",
   "assets": [
     {
       "name": "LikeTheWind-1.6-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11805140,
+      "digest": "sha256:c2c83320381cccd8b0135522b8ebcb6f956187cff6d77439046fcc12009897ac",
       "browser_download_url": "https://github.com/hojoworks/likethewind/releases/download/v1.6/LikeTheWind-1.6-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "LikeTheWind-1.6-linux-x86_64.tar.gz",
+      "size": 13206965,
+      "digest": "sha256:b51c8a53d8bf8498898df93c8560741a9eacc02e77e37933c1f97ea4de22cebf",
+      "browser_download_url": "https://github.com/hojoworks/likethewind/releases/download/v1.6/LikeTheWind-1.6-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fccee3f17da0c0ecb592c2bd6703e4d81dd38efed11ec5ed62cda4b6e617df1b\"",
+    "fetched_at": "2026-12-11T07:30:50.933Z",
+    "description": "Native PC port of Power Drift (Sega, 1988)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-20T05:09:44.000Z",
+    "archived": false
+  }
 }

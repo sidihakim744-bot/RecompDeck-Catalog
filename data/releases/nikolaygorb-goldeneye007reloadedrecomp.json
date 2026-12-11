@@ -1,18 +1,36 @@
 {
   "repository": "nikolaygorb/GoldenEye007ReloadedRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bf2aecaa53d11d00ee43ec45c075bf81bb2664bfea7b5cbdb7a844ffe808a3e5\"",
+  "fetched_at": "2026-12-11T07:36:03.017Z",
   "tag_name": "1.9",
   "name": "1.9",
   "published_at": "2026-12-08T20:06:18.000Z",
   "assets": [
     {
       "name": "GER-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 167595961,
+      "digest": "sha256:b2c4dc85046654879666c23a9a72f9525f05e85315e729eddf9261308a0b1a45",
       "browser_download_url": "https://github.com/nikolaygorb/GoldenEye007ReloadedRecomp/releases/download/1.9/GER-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6ef0b5d38b7c2e0e6436ba4a6687eaf78dacd9265b451b3c117ebfa5ea5e4bc4\"",
+    "fetched_at": "2026-12-11T07:36:03.017Z",
+    "description": "GoldenEye007: Reloaded 2011 [Xbox360] game static recompilation project based on RexGlue-SDK",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "goldeneye",
+      "goldeneye-007",
+      "rexglue",
+      "rexglue-recomp",
+      "static-recomp",
+      "static-recompilation",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-08T20:06:18.000Z",
+    "archived": false
+  }
 }

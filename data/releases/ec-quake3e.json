@@ -1,18 +1,47 @@
 {
   "repository": "ec-/Quake3e",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"497647f20b56e2a01413bdba22fefa9efc4e144a725972ce0b0b02055069af0e\"",
+  "fetched_at": "2026-12-11T07:28:36.180Z",
   "tag_name": "latest",
-  "name": "latest",
+  "name": "Latest Build",
   "published_at": "2026-11-29T21:26:57.000Z",
   "assets": [
     {
       "name": "quake3e-windows-mingw-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 2357970,
+      "digest": "sha256:634bc303ed7403db5c61802a9aeeb24fbfd310e6bc912686f94b5c0c0800d54e",
       "browser_download_url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-windows-mingw-x86.zip",
       "platform": "windows"
+    },
+    {
+      "name": "quake3e-linux-arm64.zip",
+      "size": 2131121,
+      "digest": "sha256:05f449ea73de2aa0f42d41e6831dcdf6dc58c2ebe9188469a817127ab61d4f10",
+      "browser_download_url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-linux-arm64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "quake3e-macos-aarch64.zip",
+      "size": 3223041,
+      "digest": "sha256:00b590b82fb6cc881f83a0b17054c3a74956a1ed38cc43c88680818491f9134e",
+      "browser_download_url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-macos-aarch64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ee01ae13ed82f7a7982247460eb3c2f24aad5f79adc17c2a5de40fcf9431c91c\"",
+    "fetched_at": "2026-12-11T07:28:36.180Z",
+    "description": "Improved Quake III Arena engine",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "opengl",
+      "quake3",
+      "qvm",
+      "vulkan"
+    ],
+    "pushed_at": "2026-11-29T21:26:55.000Z",
+    "archived": false
+  }
 }

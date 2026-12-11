@@ -1,18 +1,44 @@
 {
   "repository": "tsapZ/SwapForceRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:42:38.703Z",
   "tag_name": "v0.9.0-beta.7",
-  "name": "v0.9.0-beta.7",
+  "name": "Swap Force Recompiled 0.9.0-beta.7",
   "published_at": "2026-12-10T09:02:50.000Z",
   "assets": [
     {
       "name": "SwapForceRecompSetup-0.9.0-beta.7.exe",
-      "size": null,
-      "digest": null,
+      "size": 24825162,
+      "digest": "sha256:bc88c4aa2c721bc323bc2c30fcd02e0a64c460b25320782c616238fd92fe84b6",
       "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.9.0-beta.7/SwapForceRecompSetup-0.9.0-beta.7.exe",
       "platform": "windows"
+    },
+    {
+      "name": "SwapForceRecomp-linux-amd64.tar.gz",
+      "size": 53603139,
+      "digest": "sha256:8cab2b492e837bed1cf07b0c188fbf60c9a40453c5efc43857405fce30194da1",
+      "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.9.0-beta.7/SwapForceRecomp-linux-amd64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2690a8f36ae6fde81b553f59abd6a02cde6f9580776bfc5b65ef06cad722a146\"",
+    "fetched_at": "2026-12-11T07:42:38.703Z",
+    "description": "Unofficial native Windows port of Skylanders: Swap Force (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "pc-port",
+      "portal-of-power",
+      "recompilation",
+      "rexglue",
+      "skylanders",
+      "static-recompilation",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-10T09:02:49.000Z",
+    "archived": false
+  }
 }

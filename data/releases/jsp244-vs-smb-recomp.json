@@ -1,25 +1,63 @@
 {
   "repository": "jsp244/vs-smb-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a5497f485f17a03b22377037b52edfba7b684bb0f388800bd510f2678ff07785\"",
+  "fetched_at": "2026-12-11T07:32:23.119Z",
   "tag_name": "v1.3.9",
-  "name": "v1.3.9",
+  "name": "VS. Super Mario Bros. native port 1.3.9",
   "published_at": "2026-11-23T05:27:22.000Z",
   "assets": [
     {
       "name": "vssmb-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1990858,
+      "digest": "sha256:18dd39db9b54e3f4a6981a375624bc46a5e2cbf9e73c22f77cd006f85d05fc1e",
       "browser_download_url": "https://github.com/jsp244/vs-smb-recomp/releases/download/v1.3.9/vssmb-win64.zip",
       "platform": "windows"
     },
     {
+      "name": "vssmb-steamdeck.tar.gz",
+      "size": 1885589,
+      "digest": "sha256:4a2be39aadaedd607a4973fb9e1bc4277ed04ec5fd48e6831843d7f681960179",
+      "browser_download_url": "https://github.com/jsp244/vs-smb-recomp/releases/download/v1.3.9/vssmb-steamdeck.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "vssmb-macos.zip",
+      "size": 2685136,
+      "digest": "sha256:1fd2e492df9859403252ae028538e6e05618722decfd41054927623e661c36e8",
+      "browser_download_url": "https://github.com/jsp244/vs-smb-recomp/releases/download/v1.3.9/vssmb-macos.zip",
+      "platform": "macos"
+    },
+    {
       "name": "vssmb-android-handheld.apk",
-      "size": null,
-      "digest": null,
+      "size": 2593908,
+      "digest": "sha256:156ff5734c53c522f5251a4de53353b54c054c8fe5f67e4a99283edd26176c76",
       "browser_download_url": "https://github.com/jsp244/vs-smb-recomp/releases/download/v1.3.9/vssmb-android-handheld.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"62d40f19ec0e1c4ae16e837d8c23a53a03f8fbce3eae22a5ffc133c2e7dfb3e1\"",
+    "fetched_at": "2026-12-11T07:32:23.119Z",
+    "description": "▶ Video: https://youtu.be/xrQsZQ4zaHs · VS. Super Mario Bros. (arcade) as a native Windows, macOS, Linux, Steam Deck and Android program by static recompilation; bring your own dump",
+    "homepage": "https://jsp244.github.io/vs-smb-recomp/",
+    "license": null,
+    "topics": [
+      "6502",
+      "android",
+      "arcade",
+      "mario",
+      "nes",
+      "nintendo",
+      "pc-port",
+      "recompilation",
+      "retro-gaming",
+      "static-recompilation",
+      "steam-deck",
+      "super-mario-all-stars",
+      "super-mario-bros"
+    ],
+    "pushed_at": "2026-11-23T05:21:58.000Z",
+    "archived": false
+  }
 }

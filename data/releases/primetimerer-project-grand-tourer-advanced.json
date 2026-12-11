@@ -1,18 +1,28 @@
 {
   "repository": "PrimeTimerer/Project-Grand-Tourer-Advanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v20261211-0217",
-  "name": "v20261211-0217",
-  "published_at": "2026-12-10T17:18:04.000Z",
+  "etag": "W/\"ab46f55ec509e68012e82c370599592cdcd7429d13a81981ebe9c63e909a03c4\"",
+  "fetched_at": "2026-12-11T07:38:00.554Z",
+  "tag_name": "v20261211-1215",
+  "name": "GT6 PC 20261211-1215",
+  "published_at": "2026-12-11T03:17:04.000Z",
   "assets": [
     {
-      "name": "GT6_PC_20261211-0217.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/PrimeTimerer/Project-Grand-Tourer-Advanced/releases/download/v20261211-0217/GT6_PC_20261211-0217.zip",
+      "name": "GT6_PC_20261211-1215.zip",
+      "size": 93989797,
+      "digest": "sha256:00d8ea4f154e424283a668c23cdaede57533e5091193c46aa188e983e8cbe62a",
+      "browser_download_url": "https://github.com/PrimeTimerer/Project-Grand-Tourer-Advanced/releases/download/v20261211-1215/GT6_PC_20261211-1215.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9278673d4b82b82c6861a1fbc9f01ea5ec0751ed84afe461b8b6342365fadcad\"",
+    "fetched_at": "2026-12-11T07:38:00.554Z",
+    "description": "Native Windows PC port of Gran Turismo 6 (EU BCES01893, update 1.22): static recompilation and a one-click setup launcher. The game is not included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T03:17:04.000Z",
+    "archived": false
+  }
 }

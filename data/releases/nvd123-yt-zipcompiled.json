@@ -1,18 +1,42 @@
 {
   "repository": "nvd123-YT/ZipCompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4b6248b312fbf3d544038133327746fc44004e95df0117a8d1d2304196f03b0a\"",
+  "fetched_at": "2026-12-11T07:36:23.593Z",
   "tag_name": "v1.3",
-  "name": "v1.3",
+  "name": "Chibi-Robo! Zip Lash Recompiled v1.3",
   "published_at": "2026-12-06T19:32:29.000Z",
   "assets": [
     {
       "name": "chibi-robo-zip-lash-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11558814,
+      "digest": "sha256:18bcfe50fcb8d721455010c997b6b7fedf9520309d6a38eb796a5f2cd4c63e42",
       "browser_download_url": "https://github.com/nvd123-YT/ZipCompiled/releases/download/v1.3/chibi-robo-zip-lash-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "chibi-robo-zip-lash-linux-x86_64.AppImage",
+      "size": 45849080,
+      "digest": "sha256:b456525d101f3f44191971b09c66d5cc37fe0cba795756129cd0233c7690a39d",
+      "browser_download_url": "https://github.com/nvd123-YT/ZipCompiled/releases/download/v1.3/chibi-robo-zip-lash-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "chibi-robo-zip-lash-macos-arm64.dmg",
+      "size": 15943308,
+      "digest": "sha256:926c19b3cf32256cb9c4805d3c28623fd4a81f617660003ceeea51841b8197fa",
+      "browser_download_url": "https://github.com/nvd123-YT/ZipCompiled/releases/download/v1.3/chibi-robo-zip-lash-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"362ba68d8f472fc9458b8e87be30e31399d913bc8f5baeb9813670afc1dcc343\"",
+    "fetched_at": "2026-12-11T07:36:23.593Z",
+    "description": "Recomp of CHIBI ROBO ZIP LASH (hey all, Scott here!)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T20:08:05.000Z",
+    "archived": false
+  }
 }

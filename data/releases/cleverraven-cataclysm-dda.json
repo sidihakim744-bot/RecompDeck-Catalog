@@ -1,25 +1,33 @@
 {
   "repository": "CleverRaven/Cataclysm-DDA",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "cdda-experimental-2026-11-08-2130",
-  "name": "cdda-experimental-2026-11-08-2130",
-  "published_at": null,
+  "etag": "W/\"440db3719ea76558ac45b8786db3b5db8cab3aec5b692045574697551ef033b5\"",
+  "fetched_at": "2026-12-11T07:26:51.896Z",
+  "tag_name": "0.I-1",
+  "name": "Ito-1",
+  "published_at": "2026-09-20T10:46:58.000Z",
   "assets": [
     {
-      "name": "cdda-windows-with-graphics-and-sounds-x64-2026-11-08-2130.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-11-08-2130/cdda-windows-with-graphics-and-sounds-x64-2026-11-08-2130.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "cdda-android-x64-2026-12-09-1319.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-11-08-2130/cdda-android-x64-2026-12-09-1319.apk",
+      "name": "cdda-android-x64-2026-09-19-2324.apk",
+      "size": 168521503,
+      "digest": "sha256:945a054530ccb910f4dfd50806e13eb825ea86f0a13e9246187d77451e6c5d91",
+      "browser_download_url": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/0.I-1/cdda-android-x64-2026-09-19-2324.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4c9f168f1e7a51ba9287989b28ed40cddf3f2b8ae2eb81c3183eb2f1d4af054e\"",
+    "fetched_at": "2026-12-11T07:26:51.896Z",
+    "description": "Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "c-plus-plus",
+      "cataclysm",
+      "game",
+      "zombies"
+    ],
+    "pushed_at": "2026-12-11T05:35:00.000Z",
+    "archived": false
+  }
 }

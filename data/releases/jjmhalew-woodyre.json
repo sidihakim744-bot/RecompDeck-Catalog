@@ -1,25 +1,56 @@
 {
   "repository": "jjmhalew/WoodyRE",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f9bb4b75682e68a77cb7ff3ce8ff56af930ad4e4ce48f253e6c6020c14c64ce8\"",
+  "fetched_at": "2026-12-11T07:31:57.550Z",
   "tag_name": "v1.0.12",
-  "name": "v1.0.12",
+  "name": "WoodyRE v1.0.12",
   "published_at": "2026-11-05T20:34:17.000Z",
   "assets": [
     {
+      "name": "WoodyRE-v1.0.12-switch.zip",
+      "size": 2965872,
+      "digest": "sha256:45097688229c752a5df8bb4c2f767fea6af116380d6ce69361bb426b623918a6",
+      "browser_download_url": "https://github.com/jjmhalew/WoodyRE/releases/download/v1.0.12/WoodyRE-v1.0.12-switch.zip",
+      "platform": "windows"
+    },
+    {
       "name": "WoodyRE-v1.0.12.zip",
-      "size": null,
-      "digest": null,
+      "size": 709522,
+      "digest": "sha256:324b2933f601391b6c7fee537765fd724e6b2b03f18f4f352d98c7207647c668",
       "browser_download_url": "https://github.com/jjmhalew/WoodyRE/releases/download/v1.0.12/WoodyRE-v1.0.12.zip",
       "platform": "windows"
     },
     {
+      "name": "WoodyRE-v1.0.12-linux-x86_64.tar.gz",
+      "size": 525565,
+      "digest": "sha256:74ce3e9b10dcbc62446454ff8ae2fe220b03b720fb4ff4290c34ef8dabf2d56d",
+      "browser_download_url": "https://github.com/jjmhalew/WoodyRE/releases/download/v1.0.12/WoodyRE-v1.0.12-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "WoodyRE-v1.0.12.apk",
-      "size": null,
-      "digest": null,
+      "size": 5131058,
+      "digest": "sha256:5d84eae66ddac70b69905607654cbbc5dbae991897855abe9de197f521879921",
       "browser_download_url": "https://github.com/jjmhalew/WoodyRE/releases/download/v1.0.12/WoodyRE-v1.0.12.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"629dccbde545a40c7e72f4cd145401bf33f226c184401477f0f82e194731d07e\"",
+    "fetched_at": "2026-12-11T07:31:57.550Z",
+    "description": "Engine reimplementation of Woody Woodpecker: Escape from Buzz Buzzard Park (PC, 2001) - plays the original game from your own CD. Unofficial fan project, no game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "game-engine",
+      "opengl",
+      "reimplementation",
+      "reverse-engineering",
+      "windows",
+      "woody-woodpecker"
+    ],
+    "pushed_at": "2026-11-14T18:26:58.000Z",
+    "archived": false
+  }
 }

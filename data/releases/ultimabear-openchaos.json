@@ -1,18 +1,50 @@
 {
   "repository": "UltimaBeaR/OpenChaos",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1fa478232b39bea2b3f4e6aac2e9015de96f0d6e1825bcc7705305fe5348166f\"",
+  "fetched_at": "2026-12-11T07:42:49.321Z",
   "tag_name": "v1.0.2",
-  "name": "v1.0.2",
+  "name": "v1.0.2 — Audio & stability fixes",
   "published_at": "2026-06-27T22:10:07.000Z",
   "assets": [
     {
       "name": "OpenChaos-v1.0.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10598210,
+      "digest": "sha256:e21386b7f432722448238b1af3fd0bb8c4376b1e8067829d8f72dbe791e52a5e",
       "browser_download_url": "https://github.com/UltimaBeaR/OpenChaos/releases/download/v1.0.2/OpenChaos-v1.0.2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenChaos-v1.0.2-linux-x64.zip",
+      "size": 43042877,
+      "digest": "sha256:77006786b628c5f7f0f2a9e4613563bd3ae5d37b34edaeb7bb720d8d4118d40e",
+      "browser_download_url": "https://github.com/UltimaBeaR/OpenChaos/releases/download/v1.0.2/OpenChaos-v1.0.2-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenChaos-v1.0.2-macos-arm64.zip",
+      "size": 11384993,
+      "digest": "sha256:6ddce3f5cc3d786d7c97192bf1bd02f3a356d0a9ca678c7ed6b4859efe6a644b",
+      "browser_download_url": "https://github.com/UltimaBeaR/OpenChaos/releases/download/v1.0.2/OpenChaos-v1.0.2-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"99a8d679fae8c93c5787b592cc72bc02ee66a055229d44063b0381d34993a1d4\"",
+    "fetched_at": "2026-12-11T07:42:49.321Z",
+    "description": "OpenChaos — Fan Modernization of Urban Chaos",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "dualsense",
+      "game",
+      "game-development",
+      "gamedev",
+      "remake",
+      "remaster",
+      "urban-chaos"
+    ],
+    "pushed_at": "2026-11-04T03:08:07.000Z",
+    "archived": false
+  }
 }

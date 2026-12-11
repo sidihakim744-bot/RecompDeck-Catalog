@@ -1,18 +1,38 @@
 {
   "repository": "Legend-of-Dragoon-Modding/Severed-Chains",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6037f5b1602fc02bf53543c98a997a7dfea8bfe9641f20d9cc66e83854d57226\"",
+  "fetched_at": "2026-12-11T07:33:20.535Z",
   "tag_name": "release-3.0.0",
-  "name": "release-3.0.0",
+  "name": "Release 3.0.0",
   "published_at": "2026-10-17T01:16:33.000Z",
   "assets": [
     {
       "name": "Severed_Chains_Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 131446655,
+      "digest": "sha256:164716cba1899cadf834506636de8da56721d695457c3b53c93c533999ef9bb4",
       "browser_download_url": "https://github.com/Legend-of-Dragoon-Modding/Severed-Chains/releases/download/release-3.0.0/Severed_Chains_Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Severed_Chains_Linux.tar.gz",
+      "size": 128766328,
+      "digest": "sha256:c01a6401935f7a2120cbef47b1fc9a92724ff72068c7ce4366a00cd88bdb46ac",
+      "browser_download_url": "https://github.com/Legend-of-Dragoon-Modding/Severed-Chains/releases/download/release-3.0.0/Severed_Chains_Linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d735f4594a02c03a324c1aa779000515b463e59da3c0a084bd4b98a5f28cb6d8\"",
+    "fetched_at": "2026-12-11T07:33:20.535Z",
+    "description": "Legend of Dragoon decompiled, reverse engineered, and ported to PC/Mac/Linux/Steam Deck",
+    "homepage": "https://legendofdragoon.org/projects/severed-chains/",
+    "license": null,
+    "topics": [
+      "java",
+      "reverse-engineering"
+    ],
+    "pushed_at": "2026-12-09T03:44:48.000Z",
+    "archived": false
+  }
 }

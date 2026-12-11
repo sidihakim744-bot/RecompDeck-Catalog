@@ -1,18 +1,34 @@
 {
   "repository": "goodshepherd23/JetMoto2-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5cfab23a13645221b68a888d3558372f0a515b8da18c418a73ae13e511e945c2\"",
+  "fetched_at": "2026-12-11T07:30:06.657Z",
   "tag_name": "v0.1.6",
   "name": "v0.1.6",
   "published_at": "2026-11-28T07:18:05.000Z",
   "assets": [
     {
       "name": "JetMoto2-Recomp-v0.1.6-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15877083,
+      "digest": "sha256:6800bb1419dcafe2151c55d11357de75266e797c600d6d40bb05b2721e1d3d8d",
       "browser_download_url": "https://github.com/goodshepherd23/JetMoto2-Recomp/releases/download/v0.1.6/JetMoto2-Recomp-v0.1.6-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c16dce8306f8e6ee222859af004a65ada8732926903903456cd53466b6d106ba\"",
+    "fetched_at": "2026-12-11T07:30:06.657Z",
+    "description": "Jet Moto 2 Recompiled - native PC build of Jet Moto 2: Championship Edition (PS1, SCUS-94167) via RecompOne static recompilation. Bring your own disc.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "jet-moto",
+      "playstation",
+      "ps1",
+      "recomp",
+      "recompilation"
+    ],
+    "pushed_at": "2026-11-28T07:18:05.000Z",
+    "archived": false
+  }
 }

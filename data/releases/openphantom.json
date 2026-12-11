@@ -1,25 +1,49 @@
 {
   "repository": "OpenPhantom/OpenPhantom",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c1ba4927ac61a30c9b913378dfbb0518cb71940bedf2b116772fb7b8989280c5\"",
+  "fetched_at": "2026-12-11T07:36:58.856Z",
   "tag_name": "i2.0.1",
-  "name": "i2.0.1",
+  "name": "OpenPhantom Installer i2.0.1",
   "published_at": "2026-10-05T14:40:28.000Z",
   "assets": [
     {
       "name": "OpenPhantom_Installer.exe",
-      "size": null,
-      "digest": null,
+      "size": 41966720,
+      "digest": "sha256:dd7b95b7ccb0d75b68d477d39a38d9c49993ee7dabdd7c7e6ff61e33cc5b5367",
       "browser_download_url": "https://github.com/OpenPhantom/OpenPhantom/releases/download/i2.0.1/OpenPhantom_Installer.exe",
       "platform": "windows"
     },
     {
       "name": "vlc-3.0.23.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 26486988,
+      "digest": "sha256:e891cae6aa3ccda69bf94173d5105cbc55c7a7d9b1d21b9b21666e69eff3e7e0",
       "browser_download_url": "https://github.com/OpenPhantom/OpenPhantom/releases/download/i2.0.1/vlc-3.0.23.tar.xz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e5ff937ece2f912c43a0ea9439cc51dc2d619037d246436d1054808d1c205d78\"",
+    "fetched_at": "2026-12-11T07:36:58.856Z",
+    "description": "Star Wars Episode I: The Phantom Menace (1999) PC modernized with online co-op multiplayer for up to 4 players. Play on Windows 10/11, Steam Deck and Proton with a modern installer, widescreen and ultrawide support, uncapped FPS, FOV fixes, improved controls, restored music and video, engine reimplementation and modding tools.",
+    "homepage": "https://swopenphantom.org",
+    "license": "MIT",
+    "topics": [
+      "coop",
+      "decompilation",
+      "fix",
+      "fov",
+      "fps",
+      "game",
+      "games",
+      "multiplayer",
+      "nostalgia",
+      "patches",
+      "recompilation",
+      "retrogaming",
+      "starwars"
+    ],
+    "pushed_at": "2026-10-05T14:40:28.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,56 @@
 {
   "repository": "fthomys/ReSettlered4",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"470a48517496d5aa8bdc0234ad2a019b364cfff4b0b3e3d11bd1eab95a3ba7e4\"",
+  "fetched_at": "2026-12-11T07:29:33.343Z",
   "tag_name": "v1.0.6",
-  "name": "v1.0.6",
+  "name": "ReSettlered IV v1.0.6",
   "published_at": "2026-12-09T16:17:20.000Z",
   "assets": [
     {
       "name": "ReSettlered4-v1.0.6-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30761375,
+      "digest": "sha256:13721f1bd2bbaad04e95f32afef2fb86933e08b79e741efda7a5b412812910df",
       "browser_download_url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.0.6/ReSettlered4-v1.0.6-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "ReSettlered4-v1.0.6-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 21805560,
+      "digest": "sha256:a9823987d801b6240deb0423456fd124fb066f472e185abbd70090d63de0a182",
       "browser_download_url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.0.6/ReSettlered4-v1.0.6-linux-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "ReSettlered4-v1.0.6-macos-arm64.dmg",
+      "size": 101424836,
+      "digest": "sha256:6788f7d49cbc0f5ffa1d0c87180854bb19b46a6034fcbfa0f80570f67a693834",
+      "browser_download_url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.0.6/ReSettlered4-v1.0.6-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"02a3a7343aaa86e751e2ce9e5eb9805d323d4f71793d503b43e2ed283b0e3a0c\"",
+    "fetched_at": "2026-12-11T07:29:33.343Z",
+    "description": "Static recompiler for The Settlers IV Gold (Die Siedler IV Gold): the game's x86 code translated to C, with a native SDL3 runtime",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "directx",
+      "game-preservation",
+      "linux",
+      "recompiler",
+      "reverse-engineering",
+      "sdl3",
+      "settlers",
+      "settlers-4",
+      "static-recompilation",
+      "the-settlers",
+      "win32",
+      "windows",
+      "x86"
+    ],
+    "pushed_at": "2026-12-09T18:30:45.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "elyosh/OpenXW",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a0e9161a3f257f02572c2b745b97c61a38d1c741d84808bd27844d5d2f1e84dd\"",
+  "fetched_at": "2026-12-11T07:28:53.642Z",
   "tag_name": "v0.0.3",
-  "name": "v0.0.3",
+  "name": "OpenXW 0.0.3",
   "published_at": "2026-09-29T12:50:06.000Z",
   "assets": [
     {
       "name": "openxw-0.0.3-windows-x86_64-release.zip",
-      "size": null,
-      "digest": null,
+      "size": 15506728,
+      "digest": "sha256:14f70cfc6611d037dd77db4383f11daad7daa1e2a904c6251c0a58e7d222955d",
       "browser_download_url": "https://github.com/elyosh/OpenXW/releases/download/v0.0.3/openxw-0.0.3-windows-x86_64-release.zip",
       "platform": "windows"
+    },
+    {
+      "name": "openxw-0.0.3-linux-x86_64-release.tar.xz",
+      "size": 4813760,
+      "digest": "sha256:ffaaa6e89142adc765df1e513adc516fa5dea39a1dbd95442713453556f3fcee",
+      "browser_download_url": "https://github.com/elyosh/OpenXW/releases/download/v0.0.3/openxw-0.0.3-linux-x86_64-release.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "openxw-0.0.3-macos-arm64-release.dmg",
+      "size": 7571935,
+      "digest": "sha256:3d1cb799f5f0eefda660cfabe9d512977255f0b191144ed767e8a10dcff3c53b",
+      "browser_download_url": "https://github.com/elyosh/OpenXW/releases/download/v0.0.3/openxw-0.0.3-macos-arm64-release.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fe8c583c25bbbf1e1247f974e27ca823471346d1520e29102caaaf655fea0ac0\"",
+    "fetched_at": "2026-12-11T07:28:53.642Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-06T10:57:06.000Z",
+    "archived": false
+  }
 }

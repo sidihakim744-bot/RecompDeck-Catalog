@@ -1,18 +1,38 @@
 {
   "repository": "DockingOnly/nbajam-ofe-plus",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c0bee1b97346f479c2c6e38aa4302c04a0f251273287e7e5f3c0da7c8b86053b\"",
+  "fetched_at": "2026-12-11T07:28:06.139Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "NBA Jam OFE+ 1.2.0",
   "published_at": "2026-12-09T19:41:03.000Z",
   "assets": [
     {
       "name": "nbajam-ofe-plus-1.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 80454189,
+      "digest": "sha256:e990461693e0bf6f111854077425875d4cbdd9f2ea7c151653a17737b38ed704",
       "browser_download_url": "https://github.com/DockingOnly/nbajam-ofe-plus/releases/download/v1.2.0/nbajam-ofe-plus-1.2.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6c96e9d75ae708852fd3fad79e1bdff78495afc4ecf8d29794b0fde9cf3c7cf9\"",
+    "fetched_at": "2026-12-11T07:28:06.139Z",
+    "description": "NBA JAM: On Fire Edition (Xbox 360, 2011) running natively on Windows. Statically recompiled, up to 4K at 60, 120, 144 or 240 fps, with achievements, mods and a launcher that builds it from your own copy.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "game-preservation",
+      "high-fps",
+      "nba-jam",
+      "pc-port",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-09T19:40:38.000Z",
+    "archived": false
+  }
 }

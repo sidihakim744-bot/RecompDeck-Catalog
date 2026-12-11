@@ -1,18 +1,37 @@
 {
   "repository": "Andiweli/ZGloom-macOS",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a5456b3743bc4c486702e82252f419420b79f4f2e72d47bf95d2dd641b36b869\"",
+  "fetched_at": "2026-12-11T07:24:57.166Z",
   "tag_name": "v08.2026",
-  "name": "v08.2026",
+  "name": "Gloom Collection 08.2026",
   "published_at": "2026-07-22T19:11:36.000Z",
   "assets": [
     {
       "name": "ZGloom-macOS_unsigned_08.2026.zip",
-      "size": null,
-      "digest": null,
+      "size": 23479393,
+      "digest": "sha256:7ebd85167186b73db7b0b17654bcd861bf5d509618f26a502a33e652c93f83a5",
       "browser_download_url": "https://github.com/Andiweli/ZGloom-macOS/releases/download/v08.2026/ZGloom-macOS_unsigned_08.2026.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e72cf5564a1da6d87fbd176ce5b7f5f87aac57bcd7b14c92d11d0d27924e309b\"",
+    "fetched_at": "2026-12-11T07:24:57.166Z",
+    "description": "ZGloom is a modern macOS (Silicon/Intel) source port of the Amiga FPS Gloom. This port focuses on an improved renderer, extended in-game options and subtle post-processing effects while staying faithful to the original look and gameplay.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "amiga",
+      "fps",
+      "gloom",
+      "gloom3",
+      "gloomdeluxe",
+      "macos",
+      "silicon",
+      "zombiemassacre"
+    ],
+    "pushed_at": "2026-08-17T20:09:46.000Z",
+    "archived": false
+  }
 }

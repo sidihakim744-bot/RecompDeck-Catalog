@@ -1,25 +1,44 @@
 {
   "repository": "HikariLucy/SnowboardKids-Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:30:46.783Z",
   "tag_name": "v0.9.0-beta.1",
-  "name": "v0.9.0-beta.1",
+  "name": "Snowboard Kids Recompiled v0.9.0-beta.1",
   "published_at": "2026-09-29T20:28:03.000Z",
   "assets": [
     {
       "name": "SnowboardKidsRecompiled-0.9.0-beta.1-Windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16866905,
+      "digest": "sha256:7c0b49ed8513efc80044198b7941a78d1397e4e882ffb49be4a4398d7a0bcf38",
       "browser_download_url": "https://github.com/HikariLucy/SnowboardKids-Recomp/releases/download/v0.9.0-beta.1/SnowboardKidsRecompiled-0.9.0-beta.1-Windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "SnowboardKidsRecompiled-0.9.0-beta.1-Linux-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8372842,
+      "digest": "sha256:5f325afc55c597c7108567ccfc2007eac06c664c7e7d979f6b39d38bd76bef3c",
       "browser_download_url": "https://github.com/HikariLucy/SnowboardKids-Recomp/releases/download/v0.9.0-beta.1/SnowboardKidsRecompiled-0.9.0-beta.1-Linux-x86_64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b9ff9d12aa8cbd9ccf1270ae1fe87f1d810c2421f9ab58bca375806d0f63e7b5\"",
+    "fetched_at": "2026-12-11T07:30:46.783Z",
+    "description": "Native Snowboard Kids (N64) PC recompilation for Linux/Windows: RT64, Controller Pak persistence, savestates and modern controls.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "cpp",
+      "n64",
+      "n64recomp",
+      "native-port",
+      "recompilation",
+      "reverse-engineering",
+      "rt64",
+      "snowboard-kids"
+    ],
+    "pushed_at": "2026-10-04T00:48:41.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,42 @@
 {
   "repository": "chriskearney/chonkcraft",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:26:42.824Z",
   "tag_name": "v0.1.1-beta22",
-  "name": "v0.1.1-beta22",
+  "name": "ChonkCraft 0.1.1-beta22",
   "published_at": "2026-08-17T14:48:41.000Z",
   "assets": [
     {
       "name": "ChonkCraft-0.1.1-beta22-windows-x64.msi",
-      "size": null,
-      "digest": null,
+      "size": 64778240,
+      "digest": "sha256:97821d917ea040674e90140f68039449086e81584301b2f9b2783c9cec58dbe4",
       "browser_download_url": "https://github.com/chriskearney/chonkcraft/releases/download/v0.1.1-beta22/ChonkCraft-0.1.1-beta22-windows-x64.msi",
       "platform": "windows"
     },
     {
       "name": "ChonkCraft-0.1.1-beta22-linux-x64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 67111416,
+      "digest": "sha256:a9920eefef7e773b3c68164fa8d5d0ae756a9e8bc45acbb2215ad090798081e8",
       "browser_download_url": "https://github.com/chriskearney/chonkcraft/releases/download/v0.1.1-beta22/ChonkCraft-0.1.1-beta22-linux-x64.AppImage",
       "platform": "linux"
     },
     {
       "name": "ChonkCraft-0.1.1-beta22-macos-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 69851204,
+      "digest": "sha256:dc2d5ac981a9f02050a525af8c74ec6f41f7018c42500668ae60cff8cedbe99f",
       "browser_download_url": "https://github.com/chriskearney/chonkcraft/releases/download/v0.1.1-beta22/ChonkCraft-0.1.1-beta22-macos-arm64.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"29286fa79013089f4ee7f5010b8bbf57b37aceb4cebc2d14bc01290eaabcf82e\"",
+    "fetched_at": "2026-12-11T07:26:42.824Z",
+    "description": "A Java port of Warcraft II: Battle.net Edition",
+    "homepage": "https://chonkbase.net/chonkcraft",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-06T00:01:00.000Z",
+    "archived": false
+  }
 }

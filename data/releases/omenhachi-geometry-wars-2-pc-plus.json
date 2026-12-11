@@ -1,18 +1,28 @@
 {
   "repository": "omenhachi/geometry-wars-2-pc-plus",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"00ec34bbdbd78968f225191d69d97ae50f9dc1313e678767ae9e5df82ad7a952\"",
+  "fetched_at": "2026-12-11T07:36:41.485Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "Geometry Wars 2 PC Plus 2.0",
   "published_at": "2026-12-04T04:38:54.000Z",
   "assets": [
     {
       "name": "GeometryWarsRetroEvolved2-v2.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 18502495,
+      "digest": "sha256:3067f3aa0870da782f1adbe0f96c99ccebc2472ff1f269160d6c1fc78a462c94",
       "browser_download_url": "https://github.com/omenhachi/geometry-wars-2-pc-plus/releases/download/v2.0.0/GeometryWarsRetroEvolved2-v2.0.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c3a99ee4a4bbdfc69da41b0c4a0f296dfecce0ce401fdeab240d0f2a0ffafe3f\"",
+    "fetched_at": "2026-12-11T07:36:41.485Z",
+    "description": "Geometry Wars: Retro Evolved 2 on PC with real mouse aim, keyboard prompts and controls screens. Based on saulob's static recompilation port.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-04T04:38:40.000Z",
+    "archived": false
+  }
 }

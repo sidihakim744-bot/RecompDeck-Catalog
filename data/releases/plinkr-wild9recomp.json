@@ -1,18 +1,53 @@
 {
   "repository": "plinkr/Wild9Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b05a2487465aa943343a41f37ab2be63caf0915fe07dffadc66eb300f96e63e3\"",
+  "fetched_at": "2026-12-11T07:37:49.681Z",
   "tag_name": "v0.2.4",
-  "name": "v0.2.4",
+  "name": "Wild9 Recompiled v0.2.4",
   "published_at": "2026-11-30T16:35:06.000Z",
   "assets": [
     {
       "name": "wild9-0.2.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 14763741,
+      "digest": "sha256:e695e4c88db6e1e5c3e6ca0173374d08503d09345795b7940a5c32fd26917567",
       "browser_download_url": "https://github.com/plinkr/Wild9Recomp/releases/download/v0.2.4/wild9-0.2.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "wild9-0.2.4-linux-x64.zip",
+      "size": 12808479,
+      "digest": "sha256:05386f2232c928ea14e2d46191782e7e7bf9ba009c38b4921a3310cce8d8b509",
+      "browser_download_url": "https://github.com/plinkr/Wild9Recomp/releases/download/v0.2.4/wild9-0.2.4-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "wild9-0.2.4-macos-arm64.zip",
+      "size": 9248687,
+      "digest": "sha256:89126b5f9af1307113839a7b6ce99029369337ae74081a1ef93ac8066c5256d7",
+      "browser_download_url": "https://github.com/plinkr/Wild9Recomp/releases/download/v0.2.4/wild9-0.2.4-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7f8be22ce0d836a31e855a0fc62758fffd3c2fd43a537356811cd4e03b014db0\"",
+    "fetched_at": "2026-12-11T07:37:49.681Z",
+    "description": "Native PC port of the classic PlayStation 1 title `Wild 9`, powered by static recompilation. Features true widescreen, high-resolution rendering, PGXP correction, intro skipping, higher framerate support, multiple languages, controls and gameplay changes and an extensible mod system",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "games",
+      "gaming",
+      "ps1",
+      "psx",
+      "psx-game",
+      "psxrecomp",
+      "recomp",
+      "recompilation",
+      "retro-gaming",
+      "wild9"
+    ],
+    "pushed_at": "2026-12-01T06:24:50.000Z",
+    "archived": false
+  }
 }

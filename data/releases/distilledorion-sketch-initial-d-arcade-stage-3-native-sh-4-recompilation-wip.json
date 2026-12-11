@@ -1,18 +1,34 @@
 {
   "repository": "distilledorion-sketch/Initial-D-Arcade-Stage-3-Native-SH-4-Recompilation-WIP-",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bbfd2be0466c5c9237a6320c3c0d9534246da66d002dfe8c8a369e38e45d1a9c\"",
+  "fetched_at": "2026-12-11T07:27:58.985Z",
   "tag_name": "v2489-verified-vulkan-checkpoint",
-  "name": "v2489-verified-vulkan-checkpoint",
+  "name": "v2489 — Public Early Demo (Direct Vulkan)",
   "published_at": "2026-09-03T10:42:56.000Z",
   "assets": [
     {
       "name": "Initial.D.Arcade.Stage.3.Recompiled.v2489.zip",
-      "size": null,
-      "digest": null,
+      "size": 18424321,
+      "digest": "sha256:6af00678196e9e54ac1c625866d08d2cd9855d0f43866b5de1edcbd7dce0ef93",
       "browser_download_url": "https://github.com/distilledorion-sketch/Initial-D-Arcade-Stage-3-Native-SH-4-Recompilation-WIP-/releases/download/v2489-verified-vulkan-checkpoint/Initial.D.Arcade.Stage.3.Recompiled.v2489.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f5d021a33e4efb749bc83b13b0f9aea2bd79d02e7eab17c229b3ac2ba0b74ca8\"",
+    "fetched_at": "2026-12-11T07:27:58.985Z",
+    "description": "Native SH-4 AOT recompilation of Initial D Arcade Stage 3 (NAOMI 2) — BIOS-free Vulkan public early demo (WIP).",
+    "homepage": "https://github.com/distilledorion-sketch/Initial-D-Arcade-Stage-3-Native-SH-4-Recompilation-WIP-/releases/tag/v2415-host-safety",
+    "license": null,
+    "topics": [
+      "game-preservation",
+      "naomi2",
+      "recompilation",
+      "sh4",
+      "vulkan"
+    ],
+    "pushed_at": "2026-11-07T18:47:44.000Z",
+    "archived": false
+  }
 }

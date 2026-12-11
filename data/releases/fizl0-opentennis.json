@@ -1,10 +1,62 @@
 {
   "repository": "FIZL0/opentennis",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"47a8344b41803fd463d4f092c8c8d136c2d7034ed8463a70436c6292d9e29ca8\"",
+  "fetched_at": "2026-12-11T07:29:18.039Z",
   "tag_name": "v2.3.0",
-  "name": "v2.3.0",
+  "name": "OpenTennis 2.3.0",
   "published_at": "2026-12-07T23:43:18.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "opentennis-windows-x86_64.zip",
+      "size": 63135894,
+      "digest": "sha256:2fab5ef0d91256f827fa54cc6b0640f9b61ee9abf05c5efc56c648fd5493a043",
+      "browser_download_url": "https://github.com/FIZL0/opentennis/releases/download/v2.3.0/opentennis-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "opentennis-linux-x86_64.tar.gz",
+      "size": 74757032,
+      "digest": "sha256:9448ab22a75def5a7b7627010d6d0da46b6a742d03ab27d644189ab39f38eebf",
+      "browser_download_url": "https://github.com/FIZL0/opentennis/releases/download/v2.3.0/opentennis-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "opentennis-macos-arm64.dmg",
+      "size": 48250494,
+      "digest": "sha256:92672654d61da274b0f77ceb08b8cbc0e75656b6fa81ca895da7a3d1c9b9c7e9",
+      "browser_download_url": "https://github.com/FIZL0/opentennis/releases/download/v2.3.0/opentennis-macos-arm64.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "opentennis-android.apk",
+      "size": 154942649,
+      "digest": "sha256:ab9de8b8fc29d372f917b27d0f165a474882d59f65990d035f1da9a7c8ce84c5",
+      "browser_download_url": "https://github.com/FIZL0/opentennis/releases/download/v2.3.0/opentennis-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e7994c9cbbaa3630d07371115e410b9f17032c330088ce39e142ac820b5997cb\"",
+    "fetched_at": "2026-12-11T07:29:18.039Z",
+    "description": "OpenTennis: a remaster / rewrite of Hot Shots Tennis (Everybody's Tennis / Minna no Tennis) for PC, browser and online",
+    "homepage": "https://opentennis.dev/",
+    "license": "GPL-3.0",
+    "topics": [
+      "bevy",
+      "bevy-game",
+      "everybodys-tennis",
+      "game",
+      "hot-shots-tennis",
+      "minna-no-tennis",
+      "ps2",
+      "ps2recomp",
+      "remaster",
+      "rewrite",
+      "rust",
+      "tennis"
+    ],
+    "pushed_at": "2026-12-11T07:24:04.000Z",
+    "archived": false
+  }
 }

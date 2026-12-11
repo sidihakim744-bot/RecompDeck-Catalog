@@ -1,18 +1,38 @@
 {
   "repository": "hcc35980-ai/FASTRMX-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"43113f5a6c919b253d44b4a1bbe1548e8ff3c76a843dcb3891fa0e6dde256d16\"",
+  "fetched_at": "2026-12-11T07:30:37.277Z",
   "tag_name": "v0.2.12",
   "name": "v0.2.12",
   "published_at": "2026-12-10T11:23:43.000Z",
   "assets": [
     {
       "name": "FASTRMX-v0.2.12-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 87701873,
+      "digest": "sha256:fff79b8d144f9750a98e6e15dd7cd82a579eed7052ce02e4136a9086e4d5a2cf",
       "browser_download_url": "https://github.com/hcc35980-ai/FASTRMX-Recomp/releases/download/v0.2.12/FASTRMX-v0.2.12-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3a97290b80d00d376d2e6c76759ec7984c84a4de411f32d9a93a9c926b0ce5a5\"",
+    "fetched_at": "2026-12-11T07:30:37.277Z",
+    "description": "FAST RMX (Nintendo Switch) as a native Windows program: a static recompilation built on LAS Recomp. Bring your own copy.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "fast-rmx",
+      "game-preservation",
+      "nintendo-switch",
+      "pc-port",
+      "racing-game",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T11:23:42.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "vibecodekun/shantaerecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"89c69dba7f00c6d6a451159261cff98f413e4adaf82dede1ba3bdbd2960e109c\"",
+  "fetched_at": "2026-12-11T07:43:04.586Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "Shantae Recomp v0.2.0",
   "published_at": "2026-10-22T14:47:59.000Z",
   "assets": [
     {
       "name": "shantae-recomp-0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 85452643,
+      "digest": "sha256:d85e17f17b2f25415ae5be237c29a3eba7b48b96d53a591b84aa1e84fa76a3e3",
       "browser_download_url": "https://github.com/vibecodekun/shantaerecomp/releases/download/v0.2.0/shantae-recomp-0.2.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "shantae-recomp-0.2.0-linux-x86_64.tar.gz",
+      "size": 72030846,
+      "digest": "sha256:e879356a9b25acb54e88ee40ab1b1b15bd21208ad3f39856c016d86c5e004040",
+      "browser_download_url": "https://github.com/vibecodekun/shantaerecomp/releases/download/v0.2.0/shantae-recomp-0.2.0-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4397bcba3bc2a2e8592cde5a56f6f21ef5a48836611ae065eadbc15f2663b2d2\"",
+    "fetched_at": "2026-12-11T07:43:04.586Z",
+    "description": "Shantae (GBC) static recompilation for Windows and Linux, with an expanded view, no slowdown, rewind and shader presets. Bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-22T14:48:12.000Z",
+    "archived": false
+  }
 }

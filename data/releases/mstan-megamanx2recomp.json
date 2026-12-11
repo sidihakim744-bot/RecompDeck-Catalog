@@ -1,18 +1,28 @@
 {
   "repository": "mstan/MegaManX2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5275e35ab0588f918daefb93facc44ba42f357821139cebef923e18043824159\"",
+  "fetched_at": "2026-12-11T07:35:15.995Z",
   "tag_name": "v0.2.4",
-  "name": "v0.2.4",
+  "name": "Mega Man X2 0.2.4",
   "published_at": "2026-12-08T20:17:08.000Z",
   "assets": [
     {
       "name": "x2-0.2.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15105225,
+      "digest": "sha256:99c7daa391f44ba6e6e35bd7f70827535c74493cf1ea74b94c30c0b94e29a0d6",
       "browser_download_url": "https://github.com/mstan/MegaManX2Recomp/releases/download/v0.2.4/x2-0.2.4-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1062f6194e970ff9a9130923063a8886ac020b4064ab158d1a25c8bb6a889bda\"",
+    "fetched_at": "2026-12-11T07:35:15.995Z",
+    "description": "Static recompilation of Mega Man X2 (SNES) via snesrecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T20:17:04.000Z",
+    "archived": false
+  }
 }

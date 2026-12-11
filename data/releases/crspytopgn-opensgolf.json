@@ -1,10 +1,58 @@
 {
   "repository": "crspytopgn/opensgolf",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f3dea29c741f8d8f07b934c9f712f354b06909aae74a2600d08a0a375cd1b098\"",
+  "fetched_at": "2026-12-11T07:27:12.846Z",
   "tag_name": "v0.9.18",
-  "name": "v0.9.18",
+  "name": "OpenSGolf v0.9.18",
   "published_at": "2026-12-09T17:30:56.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "opensgolf-windows-arm64.zip",
+      "size": 36012216,
+      "digest": "sha256:bdbaf9c050b31a07571be1bfc90348149792eb9d231bd5a85df61da2c2684c2e",
+      "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.18/opensgolf-windows-arm64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "opensgolf-linux-x86_64.AppImage",
+      "size": 37378552,
+      "digest": "sha256:97f4d8264a29641ab439cfbf50f6afb3bd1f6085d05b1a098a10faa80d4e2af0",
+      "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.18/opensgolf-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "opensgolf-macos.zip",
+      "size": 73589699,
+      "digest": "sha256:e6c81fcaa23de7b3ac53ecc29aab1b530692dc124af98bcc3abdafb9724d4de4",
+      "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.18/opensgolf-macos.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "opensgolf-android.apk",
+      "size": 66421834,
+      "digest": "sha256:af213b1111d89a617b3fefb14b45b4902cb94cbc599083d72c8c2cac5ed86c15",
+      "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.18/opensgolf-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"437d4319fae36846693dce8b6e6b28994e549994eb15e530929262e07beb3769\"",
+    "fetched_at": "2026-12-11T07:27:12.846Z",
+    "description": "An open source game engine that plays Sid Meier's SimGolf (2002), now with multiplayer. Windows, macOS, Linux, Android and the browser.",
+    "homepage": "https://crspytopgn.github.io/opensgolf/",
+    "license": "GPL-2.0",
+    "topics": [
+      "game-engine",
+      "golf",
+      "multiplayer",
+      "open-source-game",
+      "rust",
+      "sidmeiers",
+      "simgolf",
+      "simulation-game"
+    ],
+    "pushed_at": "2026-12-10T07:53:33.000Z",
+    "archived": false
+  }
 }

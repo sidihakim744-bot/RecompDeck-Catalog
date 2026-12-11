@@ -1,25 +1,44 @@
 {
   "repository": "Arkana-Mechanika-Studios/darklands-restoration",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"02bbc9bbd46279f27d2cc5f8da525cbac9512aeeaca833b272251038b90dabb2\"",
+  "fetched_at": "2026-12-11T07:25:13.718Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "Darklands Restoration 1.2.0",
   "published_at": "2026-12-09T12:35:11.000Z",
   "assets": [
     {
       "name": "DarklandsRP-1.2.0-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 44941079,
+      "digest": "sha256:5a98d1c930b371de66ab496f7dfdce79077e5891a5cbd645ee2072e99d4b33ed",
       "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsRP-1.2.0-win-x64.zip",
       "platform": "windows"
     },
     {
       "name": "DarklandsRP-1.2.0-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 44913387,
+      "digest": "sha256:11fc716f171e7fd3c561ab62a736db7b6ff867548fdbd6e52486f21df819ce7c",
       "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsRP-1.2.0-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5088ccba4d602ef2e5f09228d446e93f5e982f09e231e7656d888465cbe1fb7a\"",
+    "fetched_at": "2026-12-11T07:25:13.718Z",
+    "description": "Darklands (MicroProse, 1992) rebuilt in C#: every rule checked against the original, for today's Windows, Linux and the Steam Deck. Requires your own copy of the game.",
+    "homepage": "https://arkana-mechanika-labs.github.io/",
+    "license": "GPL-3.0",
+    "topics": [
+      "csharp",
+      "darklands",
+      "dotnet",
+      "game-restoration",
+      "microprose",
+      "reimplementation",
+      "rpg",
+      "sdl3"
+    ],
+    "pushed_at": "2026-12-09T12:34:54.000Z",
+    "archived": false
+  }
 }

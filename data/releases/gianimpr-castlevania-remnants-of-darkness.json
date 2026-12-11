@@ -1,18 +1,35 @@
 {
   "repository": "GianImpr/Castlevania-Remnants-of-Darkness",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d05f2f25af5ff304ffe6481e2071647fe5a5960d43023f96cd1ca05a8766581b\"",
+  "fetched_at": "2026-12-11T07:29:48.540Z",
   "tag_name": "v0.1.1-demo",
-  "name": "v0.1.1-demo",
+  "name": "Public Demo Release Hotfix",
   "published_at": "2025-04-21T16:07:51.000Z",
   "assets": [
     {
       "name": "Castlevania.Remnants.of.Darkness.Demo.exe",
-      "size": null,
+      "size": 122342720,
       "digest": null,
       "browser_download_url": "https://github.com/GianImpr/Castlevania-Remnants-of-Darkness/releases/download/v0.1.1-demo/Castlevania.Remnants.of.Darkness.Demo.exe",
       "platform": "windows"
+    },
+    {
+      "name": "Castlevania.Remnants.of.Darkness.Demo.apk",
+      "size": 61261820,
+      "digest": null,
+      "browser_download_url": "https://github.com/GianImpr/Castlevania-Remnants-of-Darkness/releases/download/v0.1.1-demo/Castlevania.Remnants.of.Darkness.Demo.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"98fa04f198efc1f1c8c586c6b70a13e8994174ddc22abf213feb637ff0e28cea\"",
+    "fetched_at": "2026-12-11T07:29:48.540Z",
+    "description": "Source code for the work in progress fangame Castlevania: Remnants of Darkness.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T13:45:54.000Z",
+    "archived": false
+  }
 }

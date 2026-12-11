@@ -1,25 +1,35 @@
 {
   "repository": "gorigamia/dungeon-explorer-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"08501df568c100c66d002b45a3e91765e942df3567a29661265af49d98a3c666\"",
+  "fetched_at": "2026-12-11T07:30:08.705Z",
   "tag_name": "v1.0.0",
   "name": "v1.0.0",
   "published_at": "2026-11-22T15:58:03.000Z",
   "assets": [
     {
       "name": "DungeonExplorer-1.0.0-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7224356,
+      "digest": "sha256:e502d54a2834f1230cb1c8465c26a28e07053e9edc8778821bb029d12ca5c01b",
       "browser_download_url": "https://github.com/gorigamia/dungeon-explorer-pc/releases/download/v1.0.0/DungeonExplorer-1.0.0-win-x64.zip",
       "platform": "windows"
     },
     {
       "name": "DungeonExplorer-1.0.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 3086840,
+      "digest": "sha256:85491d1c9ab796b1c2f79b5b773e77462ae82188718a9c747d6e61c9ee251599",
       "browser_download_url": "https://github.com/gorigamia/dungeon-explorer-pc/releases/download/v1.0.0/DungeonExplorer-1.0.0-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aebeafd53d87f26546ba3bd9ba4b3551d0c559e2f89e97c8ff33b909e76c39fd\"",
+    "fetched_at": "2026-12-11T07:30:08.705Z",
+    "description": "Native preservation of Dungeon Explorer I and II for PC Engine, is an action role-playing video game developed by Atlus for the TurboGrafx-16 and originally published by Hudson Soft",
+    "homepage": "https://en.wikipedia.org/wiki/Dungeon_Explorer_(1989_video_game)",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-23T10:24:56.000Z",
+    "archived": false
+  }
 }

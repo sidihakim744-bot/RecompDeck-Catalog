@@ -1,18 +1,28 @@
 {
   "repository": "Damprelli/Fabula-III",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7328eeb63b8e4eacc3a13775784f6147c3e27ee7d9c306185bdaffef3326cd77\"",
+  "fetched_at": "2026-12-11T07:27:25.963Z",
   "tag_name": "v0.6.3",
-  "name": "v0.6.3",
+  "name": "Fix Translate and F2 Language",
   "published_at": "2026-12-08T18:38:17.000Z",
   "assets": [
     {
       "name": "Fable3Recompiled-v0.6.3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 85656343,
+      "digest": "sha256:ecf395b2a87485f5e561ef1b00f9fd35dd4d9249380ad50babc653d80f79bc85",
       "browser_download_url": "https://github.com/Damprelli/Fabula-III/releases/download/v0.6.3/Fable3Recompiled-v0.6.3-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9d04ecd51ca2f9b97dbaeea4977588a8eabc392b8c97f01bac055fbdd75b79a7\"",
+    "fetched_at": "2026-12-11T07:27:25.963Z",
+    "description": "A static recompilation of Fable III (Xbox 360)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T18:38:17.000Z",
+    "archived": false
+  }
 }

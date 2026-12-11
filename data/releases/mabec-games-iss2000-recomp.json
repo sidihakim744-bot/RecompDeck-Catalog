@@ -1,18 +1,43 @@
 {
   "repository": "Mabec-games/iss2000-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2c1b2b3683a2397d43eb9620a0efa8212faa78fbb37407cfa939f3fbf7cbb36e\"",
+  "fetched_at": "2026-12-11T07:33:54.201Z",
   "tag_name": "v1.7",
-  "name": "v1.7",
+  "name": "v1.7: Windows crash fix, standalone Windows zip",
   "published_at": "2026-12-04T13:35:46.000Z",
   "assets": [
     {
       "name": "Mabecs_ISS2000_Widescreen-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Mabec-games/iss2000-recomp/releases/download/v1.7/Mabecs_ISS2000_Widescreen-Windows-x64.zip",
+      "size": 21138328,
+      "digest": "sha256:fa3672471b2e53b534996d33ff5960191f215d3bfa1fa0ce0b94f8dcd9793772",
+      "browser_download_url": "https://github.com/Mabec-games/ISS2000-RECOMP/releases/download/v1.7/Mabecs_ISS2000_Widescreen-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Mabecs_ISS2000_Widescreen-x86_64.AppImage",
+      "size": 13298168,
+      "digest": "sha256:6931adfae7e7199ddd6f540ed29cbe67552c2b86c692d6414bc3429c1d4ce469",
+      "browser_download_url": "https://github.com/Mabec-games/ISS2000-RECOMP/releases/download/v1.7/Mabecs_ISS2000_Widescreen-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b28053a5146e5c9f6f15bc2c341d67d69ce50ebfd7538f064c27c00f6196fb82\"",
+    "fetched_at": "2026-12-11T07:33:54.201Z",
+    "description": "Native Windows & Linux widescreen port of International Superstar Soccer 2000 (N64) via static recompilation",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "internationalsuperstarsoccer",
+      "iss2000",
+      "linux",
+      "n64",
+      "n64recomp",
+      "recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-04T13:35:45.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,45 @@
 {
   "repository": "iMrBurn/wwe12-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"545f615034ba099a6a0b4964eb53d5b75a99e762148c14481fb1efbe9ab458d7\"",
+  "fetched_at": "2026-12-11T07:31:10.610Z",
   "tag_name": "v1.5.0",
-  "name": "v1.5.0",
+  "name": "WWE '12 PC 1.5.0 \"Small PCs\"",
   "published_at": "2026-11-21T14:45:44.000Z",
   "assets": [
     {
       "name": "WWE12-PC-v1.5.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 113515575,
+      "digest": "sha256:e1f08340204db1be94ae74a1025bd8b0e6984ef63285312f5f248d68192fa978",
       "browser_download_url": "https://github.com/iMrBurn/wwe12-pc/releases/download/v1.5.0/WWE12-PC-v1.5.0.zip",
       "platform": "windows"
     },
     {
       "name": "WWE12-PC-Android-v1.5.0.apk",
-      "size": null,
-      "digest": null,
+      "size": 42055277,
+      "digest": "sha256:2c8433696ffdf9eb57bb7969fed85c8e79d40d546cd4874437314673104e819e",
       "browser_download_url": "https://github.com/iMrBurn/wwe12-pc/releases/download/v1.5.0/WWE12-PC-Android-v1.5.0.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d457b39499a1a74bd6fedb5fa6ca378e86678be5d1aab47d5e6f553c533a9eb6\"",
+    "fetched_at": "2026-12-11T07:31:10.610Z",
+    "description": "Static recompilation of WWE '12 (Xbox 360) for PC and Android. Native Vulkan / DirectX 12 / DirectX 11 renderer that still follows the Xbox 360 GPU model. Bring your own game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "directx12",
+      "modding",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "wwe",
+      "wwe12",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-08T07:48:00.000Z",
+    "archived": false
+  }
 }

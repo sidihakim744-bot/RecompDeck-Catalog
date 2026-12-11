@@ -1,18 +1,49 @@
 {
   "repository": "sp00nznet/redalert2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1633783dcf6b1aee197690e09817d4791b9a59427ceb227ed5db1c7350ac68ad\"",
+  "fetched_at": "2026-12-11T07:40:27.311Z",
   "tag_name": "v0.1.4",
   "name": "v0.1.4",
   "published_at": "2026-11-21T21:24:48.000Z",
   "assets": [
     {
       "name": "RA2-Recomp-Installer-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 19239936,
+      "digest": "sha256:54c49f3d721b32409ce4a3402e393b79d15ef931dccd06ada10c78dc44fe7e99",
       "browser_download_url": "https://github.com/sp00nznet/redalert2-recomp/releases/download/v0.1.4/RA2-Recomp-Installer-windows-x64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "RA2-Recomp-Installer-linux-x64.tar.gz",
+      "size": 9663261,
+      "digest": "sha256:cb2294f4d6d0212e7481a63f260641f27ce81cbd45bbaf8d2b56bf7534cf6be5",
+      "browser_download_url": "https://github.com/sp00nznet/redalert2-recomp/releases/download/v0.1.4/RA2-Recomp-Installer-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "RA2-Recomp-Installer-macos-arm64.zip",
+      "size": 9584101,
+      "digest": "sha256:30d1a0f9cd2e44cbc74773942e52273148ab6f7cc0d288a1bbb637fedd898d65",
+      "browser_download_url": "https://github.com/sp00nznet/redalert2-recomp/releases/download/v0.1.4/RA2-Recomp-Installer-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"296e740e087c5d7ceae174f29dbdb081659f4d39b75fa13f0de1d725ea6a018f\"",
+    "fetched_at": "2026-12-11T07:40:27.311Z",
+    "description": "Static recompilation of Command & Conquer: Red Alert 2 / Yuri's Revenge (Westwood, 2000-01) to native C, with the remaster the engine never got: a D3D11 presenter, 720p to 4K, HD voxel units. Built on pcrecomp.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "command-and-conquer",
+      "directx11",
+      "red-alert-2",
+      "remaster",
+      "reverse-engineering",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-21T21:23:34.000Z",
+    "archived": false
+  }
 }

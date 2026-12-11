@@ -1,32 +1,46 @@
 {
   "repository": "Helion-Engine/Helion",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"aa9c303fce99cd47186f5059231e35da0ee522166a302802719ef6285ec7066c\"",
+  "fetched_at": "2026-12-11T07:30:39.773Z",
   "tag_name": "1.1.0.0",
   "name": "1.1.0.0",
   "published_at": "2026-10-03T11:55:28.000Z",
   "assets": [
     {
       "name": "Helion-1.1.0.0-win-x64_SelfContained.zip",
-      "size": null,
-      "digest": null,
+      "size": 33872119,
+      "digest": "sha256:3b21e6a1f496cc688b9529d0e9639fbf49bbf0714fc4767c28826a0fce350c4a",
       "browser_download_url": "https://github.com/Helion-Engine/Helion/releases/download/1.1.0.0/Helion-1.1.0.0-win-x64_SelfContained.zip",
       "platform": "windows"
     },
     {
       "name": "Helion-1.1.0.0-linux-x64_SelfContained.zip",
-      "size": null,
-      "digest": null,
+      "size": 33760731,
+      "digest": "sha256:2a1fdd42b741b44465d3ba299b405f4aa17b5a8e6734f29e511f6fdffba8350e",
       "browser_download_url": "https://github.com/Helion-Engine/Helion/releases/download/1.1.0.0/Helion-1.1.0.0-linux-x64_SelfContained.zip",
       "platform": "linux"
     },
     {
       "name": "Helion-1.1.0.0-osx-arm64_SelfContained.zip",
-      "size": null,
-      "digest": null,
+      "size": 33589353,
+      "digest": "sha256:460c2cf840ffc26844251a66b7451ba5afc3244e890f58d5a3e77a1bd1541184",
       "browser_download_url": "https://github.com/Helion-Engine/Helion/releases/download/1.1.0.0/Helion-1.1.0.0-osx-arm64_SelfContained.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f55a49d02cb1ccddf6224cd6f6e854f853faad3bde91138ce2463aeb49da2c76\"",
+    "fetched_at": "2026-12-11T07:30:39.773Z",
+    "description": "A modern fast paced Doom FPS engine",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "csharp",
+      "doom",
+      "doom2"
+    ],
+    "pushed_at": "2026-12-09T22:45:29.000Z",
+    "archived": false
+  }
 }

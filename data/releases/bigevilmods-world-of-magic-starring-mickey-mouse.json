@@ -1,18 +1,28 @@
 {
   "repository": "bigevilmods/World-of-Magic-Starring-Mickey-Mouse",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1f4e3d45475830eacdec53a2399f91e051fa74b3aee6af8f75c82b29c684aca3\"",
+  "fetched_at": "2026-12-11T07:25:48.706Z",
   "tag_name": "release",
-  "name": "release",
+  "name": "Release",
   "published_at": "2026-11-21T19:54:26.000Z",
   "assets": [
     {
       "name": "WorldOfMagic.zip",
-      "size": null,
-      "digest": null,
+      "size": 4397763,
+      "digest": "sha256:5fd4c732ce5d85bda9cc065aeb3f22b16621a1de9f7ae6d1f5617891c53b20cb",
       "browser_download_url": "https://github.com/bigevilmods/World-of-Magic-Starring-Mickey-Mouse/releases/download/release/WorldOfMagic.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b548cd600168ae62766827d6d7647776f1343a3d1a4b69020e89f6f40d432d25\"",
+    "fetched_at": "2026-12-11T07:25:48.706Z",
+    "description": "World of Magic Starring Mickey Mouse Recomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-23T22:07:09.000Z",
+    "archived": false
+  }
 }

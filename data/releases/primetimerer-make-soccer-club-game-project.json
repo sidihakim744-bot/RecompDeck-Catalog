@@ -1,18 +1,28 @@
 {
   "repository": "PrimeTimerer/Make-Soccer-Club-Game-Project",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e9b132869a6af217d4e15c3bb23ba736457b2edd72bac267bd9153845e8b19ab\"",
+  "fetched_at": "2026-12-11T07:38:00.107Z",
   "tag_name": "v2026.11.16.2",
-  "name": "v2026.11.16.2",
+  "name": "사카츠쿠 PC 포트 2026-11-16 (자동 업데이트)",
   "published_at": "2026-11-16T14:11:44.000Z",
   "assets": [
     {
       "name": "Sakatsuku_PC_20261116-2306.zip",
-      "size": null,
-      "digest": null,
+      "size": 42498766,
+      "digest": "sha256:a6bc9937e0d54ed7ed3bcc9f63408f586d495ac7b3477f4254360964ae054b74",
       "browser_download_url": "https://github.com/PrimeTimerer/Make-Soccer-Club-Game-Project/releases/download/v2026.11.16.2/Sakatsuku_PC_20261116-2306.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f50fb640f11a137288fa6e085a06ef9300c5c0d33d53f4db55561bbbd3ece6fd\"",
+    "fetched_at": "2026-12-11T07:38:00.107Z",
+    "description": "Native PC port of Saka Tsuku: Pro Soccer Club o Tsukurou! (PS3, BLJM61064) by static recompilation. No game data included: bring your own disc.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T14:47:59.000Z",
+    "archived": false
+  }
 }

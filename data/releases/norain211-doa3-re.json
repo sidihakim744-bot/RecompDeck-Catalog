@@ -1,18 +1,44 @@
 {
   "repository": "NoRain211/doa3-re",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"faf8cdc6a04f4052a4d2c26c6108646dc8b25fb855a5d80f537085f1f42048c6\"",
+  "fetched_at": "2026-12-11T07:36:11.761Z",
   "tag_name": "v0.8.2",
-  "name": "v0.8.2",
+  "name": "0.8.2",
   "published_at": "2026-11-28T19:28:25.000Z",
   "assets": [
     {
       "name": "DOA3-0.8.2.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/NoRain211/doa3-re/releases/download/v0.8.2/DOA3-0.8.2.zip",
+      "size": 28004141,
+      "digest": "sha256:2f395be5e4a905672e1ca8db9ef5b94609056234f3251de9ce28757072ac3a2e",
+      "browser_download_url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.2/DOA3-0.8.2.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DOA3-0.8.2-Linux.tar.gz",
+      "size": 12983629,
+      "digest": "sha256:c0f48a14a2f47ebcb7a64455143c1f406298761fb3471f1092fcd3a729f8779e",
+      "browser_download_url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.2/DOA3-0.8.2-Linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d807f2dd83d68f561481cc8df2fe3da84718ea4bc1905edb7fb5a7877b855112\"",
+    "fetched_at": "2026-12-11T07:36:11.761Z",
+    "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
+    "homepage": "https://github.com/NoRain211/Shizzo3/releases/latest",
+    "license": "GPL-3.0",
+    "topics": [
+      "direct3d11",
+      "game-port",
+      "pc-port",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-10T18:20:56.000Z",
+    "archived": false
+  }
 }

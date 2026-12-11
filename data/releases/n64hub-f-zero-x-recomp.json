@@ -1,18 +1,35 @@
 {
   "repository": "n64hub/f-zero-x-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"07adfbd954ec2cd0b14d60816d77a1c1363abea3a1d9302980d7acca896de2d2\"",
+  "fetched_at": "2026-12-11T07:35:34.943Z",
   "tag_name": "v0.1.16",
-  "name": "v0.1.16",
+  "name": "F-Zero X: Recompiled v0.1.16",
   "published_at": "2026-11-18T14:17:04.000Z",
   "assets": [
     {
       "name": "FZeroXRecompiled-v0.1.16-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 22689931,
+      "digest": "sha256:1c1e21fa4d6f716e5dd5cafc76b79524e69c3e58b89df637677892415dd4a83e",
       "browser_download_url": "https://github.com/n64hub/f-zero-x-recomp/releases/download/v0.1.16/FZeroXRecompiled-v0.1.16-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "FZeroXRecompiled-v0.1.16-linux-x64.tar.gz",
+      "size": 14049285,
+      "digest": "sha256:a934cd07f03e3f8b44759a80ced2be2739e1df4ed730ace54f9272a35510a27d",
+      "browser_download_url": "https://github.com/n64hub/f-zero-x-recomp/releases/download/v0.1.16/FZeroXRecompiled-v0.1.16-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8929cf57c878cbe3da1923897c40e69d5155c0618fc5fc3ddc1af590f58c0db9\"",
+    "fetched_at": "2026-12-11T07:35:34.943Z",
+    "description": "AI-written static recompilation of F-Zero X (N64, USA) for PC and the web. Bring your own ROM.",
+    "homepage": "https://n64hub.com/f-zero-x/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T12:19:43.000Z",
+    "archived": false
+  }
 }

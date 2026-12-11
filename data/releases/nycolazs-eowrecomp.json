@@ -1,18 +1,35 @@
 {
   "repository": "Nycolazs/EoWRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:36:24.845Z",
   "tag_name": "alpha_1",
-  "name": "alpha_1",
+  "name": "EoWRecomp alpha 1 (preview)",
   "published_at": "2026-10-21T10:01:18.000Z",
   "assets": [
     {
       "name": "EoWRecomp-alpha_1-macOS-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 92543737,
+      "digest": "sha256:0df4d1e4f9758b876accfd624080bdcb20a4c4ade70591600ba15463ee31762c",
       "browser_download_url": "https://github.com/Nycolazs/EoWRecomp/releases/download/alpha_1/EoWRecomp-alpha_1-macOS-arm64.zip",
       "platform": "macos"
+    },
+    {
+      "name": "EoWRecomp-alpha_1-Android-arm64.apk",
+      "size": 76668468,
+      "digest": "sha256:8d7a0d38f710fbd6d294eacd5f0e67d7925a7332c365aa04a81945989dafba0a",
+      "browser_download_url": "https://github.com/Nycolazs/EoWRecomp/releases/download/alpha_1/EoWRecomp-alpha_1-Android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d5dd5966dbdef33029acf017587be06946d7916cba98a465369ba4b83e123ae7\"",
+    "fetched_at": "2026-12-11T07:36:24.845Z",
+    "description": "Static recompilation of The Legend of Zelda: Echoes of Wisdom (Switch) to native PC - work in progress, no game files included",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-21T10:01:17.000Z",
+    "archived": false
+  }
 }

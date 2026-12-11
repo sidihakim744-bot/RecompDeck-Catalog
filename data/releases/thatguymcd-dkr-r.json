@@ -1,10 +1,35 @@
 {
   "repository": "ThatGuyMcd/DKR-R",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"20e1def12e2fc6af89d30871428529ca0f72b184ea30f77fc3c20003c292387b\"",
+  "fetched_at": "2026-12-11T07:41:39.128Z",
   "tag_name": "Version1.0.18",
-  "name": "Version1.0.18",
+  "name": "DKR-R v1.0.18",
   "published_at": "2026-12-06T18:49:19.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "DKR-R-1.0.18-Windows-x64.zip",
+      "size": 57394663,
+      "digest": "sha256:b578b4cbb6be481afa2b3cd8d4b4739d0ebfed37f9c7a5e3e13aabb5743149c5",
+      "browser_download_url": "https://github.com/ThatGuyMcd/DKR-R/releases/download/Version1.0.18/DKR-R-1.0.18-Windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "DKR-R-Version1.0.18-Linux-x86_64.AppImage",
+      "size": 73206264,
+      "digest": "sha256:1250fb9d7ff2909130b3cf8aa30ab0bfea40dc5a945f0ecef5ab327fe2158a3c",
+      "browser_download_url": "https://github.com/ThatGuyMcd/DKR-R/releases/download/Version1.0.18/DKR-R-Version1.0.18-Linux-x86_64.AppImage",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"991d3f8a06b1926df6469efb6aa33dc3ac6ee792c1bd594aab527aad08e56c5d\"",
+    "fetched_at": "2026-12-11T07:41:39.128Z",
+    "description": "Diddy Kong Racing - Recompiled (By ThatGuyMcd)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-06T20:35:22.000Z",
+    "archived": false
+  }
 }

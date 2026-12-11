@@ -1,18 +1,28 @@
 {
   "repository": "PotionDweller/Azure-Dreams-HD-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d656f310f46f3eb91334abe8fbe9ac4ed99e8ed842eb327b9aefa918defbe630\"",
+  "fetched_at": "2026-12-11T07:37:57.268Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "Azure Dreams HD Recompiled v1.1",
   "published_at": "2026-11-27T09:24:50.000Z",
   "assets": [
     {
       "name": "AzureDreams-HD-Recompiled-1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 17045868,
+      "digest": "sha256:76752d644923d9f5f27989479ad18e5c2fc8da4269211bfef1b30bea9b312c57",
       "browser_download_url": "https://github.com/PotionDweller/Azure-Dreams-HD-Recompilation/releases/download/v1.1/AzureDreams-HD-Recompiled-1.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"38fc2586299cba883e1e2ed52737972f52815fa5f7e8ec43e8fe6817d1f64b55\"",
+    "fetched_at": "2026-12-11T07:37:57.268Z",
+    "description": "Native Windows PC port of Azure Dreams (PS1) via static recompilation with psxrecomp: HD rendering, 16:9 widescreen, fast loading. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-27T09:27:00.000Z",
+    "archived": false
+  }
 }

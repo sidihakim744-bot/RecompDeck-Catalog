@@ -1,18 +1,42 @@
 {
   "repository": "MatheusLeffa/Tobal2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4d0837fdf8a3b69003a146602c95889ac1ad9e63af003fff5e03b349da9f3705\"",
+  "fetched_at": "2026-12-11T07:34:13.134Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "Tobal 2 Recompiled v0.3.0",
   "published_at": "2026-11-18T00:24:49.000Z",
   "assets": [
     {
       "name": "tobal2-0.3.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 49736822,
+      "digest": "sha256:607e0c304bf0507a12412fc35b25ce9619bb2718ac5e247fedd5203e9094bd92",
       "browser_download_url": "https://github.com/MatheusLeffa/Tobal2Recomp/releases/download/v0.3.0/tobal2-0.3.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "tobal2-0.3.0-linux-x64.zip",
+      "size": 48612232,
+      "digest": "sha256:692e7154693814a7aa189b8800a3cad2ccdc32f852bedddc018b754505000ae0",
+      "browser_download_url": "https://github.com/MatheusLeffa/Tobal2Recomp/releases/download/v0.3.0/tobal2-0.3.0-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "tobal2-0.3.0-macos-arm64.zip",
+      "size": 45701679,
+      "digest": "sha256:07abde8d2bce22c6674023254465ffba3478ad96dda1cf64b83a72cfa81c6553",
+      "browser_download_url": "https://github.com/MatheusLeffa/Tobal2Recomp/releases/download/v0.3.0/tobal2-0.3.0-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6c2b1d171017138758205f0a1a860d873e3a339e2531823e27aac3f5a1a2475d\"",
+    "fetched_at": "2026-12-11T07:34:13.134Z",
+    "description": "Tobal 2 (PS1) native PC port by static recompilation with PSXRecomp. English or original Japanese. Bring your own disc; no game data included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-18T00:24:48.000Z",
+    "archived": false
+  }
 }

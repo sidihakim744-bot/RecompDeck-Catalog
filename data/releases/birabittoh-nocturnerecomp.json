@@ -1,18 +1,49 @@
 {
   "repository": "birabittoh/NocturneRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"13a0e9715faef1999789a3f43f09c52b27ac35394272d5b214fa6195ecdb1ec1\"",
+  "fetched_at": "2026-12-11T07:25:52.428Z",
   "tag_name": "v1.5.2",
-  "name": "v1.5.2",
+  "name": "NocturneRecomp v1.5.2",
   "published_at": "2026-11-05T17:38:39.000Z",
   "assets": [
     {
       "name": "nocturnerecomp-v1.5.2-win-amd64.zip",
-      "size": null,
-      "digest": null,
+      "size": 20317813,
+      "digest": "sha256:16c119399d13ed86517e5fbafaf5f69d5c9b47cb9958cbd15dcd70ced1299094",
       "browser_download_url": "https://github.com/birabittoh/NocturneRecomp/releases/download/v1.5.2/nocturnerecomp-v1.5.2-win-amd64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "nocturnerecomp-v1.5.2-linux-amd64.tar.gz",
+      "size": 30929178,
+      "digest": "sha256:610d0fe6720fdc87b03e3ac33796d27aaf862467bae8d8e902e97e239d0dcb29",
+      "browser_download_url": "https://github.com/birabittoh/NocturneRecomp/releases/download/v1.5.2/nocturnerecomp-v1.5.2-linux-amd64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "nocturnerecomp-v1.5.2-mac-arm64.dmg",
+      "size": 27214168,
+      "digest": "sha256:0ef6b3b3c30279f50b51ae17c308a96b8435eb431fa8868c9252eb0450b9c665",
+      "browser_download_url": "https://github.com/birabittoh/NocturneRecomp/releases/download/v1.5.2/nocturnerecomp-v1.5.2-mac-arm64.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "nocturnerecomp-v1.5.2-android-arm64.apk",
+      "size": 36964156,
+      "digest": "sha256:ad1cecc749a6519b1166ef5d2a48f4e456e802204805543e3f8346b7faa1b192",
+      "browser_download_url": "https://github.com/birabittoh/NocturneRecomp/releases/download/v1.5.2/nocturnerecomp-v1.5.2-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"970564e0df9ea08d47c5357a5fe6d49d9be5db4b0e9bb4d1e69bd69bf1b79cb8\"",
+    "fetched_at": "2026-12-11T07:25:52.428Z",
+    "description": "Static recompilation of Castlevania: Symphony of the Night (XBLA) for Windows and Linux, built on the ReXGlue SDK.",
+    "homepage": "https://goopie.xyz/#/library/nocturnerecomp",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-03T13:21:01.000Z",
+    "archived": false
+  }
 }

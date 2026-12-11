@@ -1,18 +1,28 @@
 {
   "repository": "RaccoonRecomp/ResidentEvilOutbreakRecompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e38276324804fa6367d6ec2dc8b333c7b63893d9084c6e0522d2de21aa069bbf\"",
+  "fetched_at": "2026-12-11T07:38:19.838Z",
   "tag_name": "v1.5.1",
-  "name": "v1.5.1",
+  "name": "Resident Evil Outbreak Recompiled 1.5.1",
   "published_at": "2026-10-13T23:59:52.000Z",
   "assets": [
     {
       "name": "ResidentEvilOutbreakRecompiled-1.5.1-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 244023054,
+      "digest": "sha256:21aa77b90d2689d863ae76511d89ef5711d097d4f6a8758fb6d0b8c54fe228ef",
       "browser_download_url": "https://github.com/RaccoonRecomp/ResidentEvilOutbreakRecompiled/releases/download/v1.5.1/ResidentEvilOutbreakRecompiled-1.5.1-Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9e96bafafe89e01e6ea077967ecad049f762825526b772a835a0590126bb18ac\"",
+    "fetched_at": "2026-12-11T07:38:19.838Z",
+    "description": "Unofficial native Windows PC port (static recompilation) of Resident Evil Outbreak File #1 (USA). Bring your own legal copy.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-13T23:59:52.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "HarbourMasters/Starship",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1a80998086ac569731741720257ddb2b4e07277287ce490b30c1ab3bfa7d9e9b\"",
+  "fetched_at": "2026-12-11T07:30:33.181Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "Starship - Barnard Alfa",
   "published_at": "2025-05-25T03:43:32.000Z",
   "assets": [
     {
       "name": "Starship-Barnard-Alfa-Windows.zip",
-      "size": null,
+      "size": 4218590,
       "digest": null,
       "browser_download_url": "https://github.com/HarbourMasters/Starship/releases/download/v2.0.0/Starship-Barnard-Alfa-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Starship-Barnard-Alfa-Linux.zip",
+      "size": 79980135,
+      "digest": null,
+      "browser_download_url": "https://github.com/HarbourMasters/Starship/releases/download/v2.0.0/Starship-Barnard-Alfa-Linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b734ac2b7dfa47e304f7bf2fc043ca9aca6cc3adf18de56af3655440a3ecbaae\"",
+    "fetched_at": "2026-12-11T07:30:33.181Z",
+    "description": "SF64 PC Port",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-09-15T21:17:12.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,42 @@
 {
   "repository": "MatyMeatBoy/ReKHCoM",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"10b91c9fabeea3088d1395a5fe83eac3c171393600acf4c63712580e4d1c3d38\"",
+  "fetched_at": "2026-12-11T07:34:20.033Z",
   "tag_name": "v2.17",
-  "name": "v2.17",
+  "name": "ReKHCoM v2.17",
   "published_at": "2026-12-01T02:14:16.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "ReKHCoM-v2.17-windows-x86-x64.zip",
+      "size": 82138960,
+      "digest": "sha256:72095dde30156de9dfdeceb5d8f35fe180918b0ba918386e65b206786b74daf8",
+      "browser_download_url": "https://github.com/MatyMeatBoy/ReKHCoM/releases/download/v2.17/ReKHCoM-v2.17-windows-x86-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "ReKHCoM-v2.17-linux-x86-x64-desktop-steamdeck.tar.gz",
+      "size": 38515880,
+      "digest": "sha256:8634995cd8d99da4cb805e580fe4016d5cb03913a85a1442fbdea89fa4b7e747",
+      "browser_download_url": "https://github.com/MatyMeatBoy/ReKHCoM/releases/download/v2.17/ReKHCoM-v2.17-linux-x86-x64-desktop-steamdeck.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "ReKHCoM-v2.17-android-beta.apk",
+      "size": 28157476,
+      "digest": "sha256:d5bec8c2be643a94c062f24c9a89ee773d2dd0e7639ca40a034705002f39c08c",
+      "browser_download_url": "https://github.com/MatyMeatBoy/ReKHCoM/releases/download/v2.17/ReKHCoM-v2.17-android-beta.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cf9b7f8f609306aad61e17869486a51f1463113c3378664f30f9bad8561666ab\"",
+    "fetched_at": "2026-12-11T07:34:20.033Z",
+    "description": "Kingdom Hearts: Chain of Memories for PC and browser (Web Alpha). Widescreen and ultrawide, EU/US/JP cartridges, HD text and optional touch controls.",
+    "homepage": "https://matymeatboy.github.io/ReKHCoM/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T22:59:34.000Z",
+    "archived": false
+  }
 }

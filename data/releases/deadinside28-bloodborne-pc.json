@@ -1,18 +1,35 @@
 {
   "repository": "deadinside28/bloodborne_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"32f46828f628857220d3be0000268eeb952bb85101ef74bc5fb8e75462baac42\"",
+  "fetched_at": "2026-12-11T07:27:45.017Z",
   "tag_name": "0.7",
   "name": "0.7",
   "published_at": "2026-10-28T23:58:29.000Z",
   "assets": [
     {
       "name": "Bloodborne-bbport-0.7-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 179620136,
+      "digest": "sha256:db7c518fcb6c6c8c9538762dad3657e6945d084bd34b40b88416ec683ce796d0",
       "browser_download_url": "https://github.com/deadinside28/bloodborne_pc/releases/download/0.7/Bloodborne-bbport-0.7-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Bloodborne-bbport-0.7-x86_64.AppImage",
+      "size": 423868960,
+      "digest": "sha256:883f5543e48ff2edfb077f0478eea1421db57148f1bdb5e0df680e88ad71146c",
+      "browser_download_url": "https://github.com/deadinside28/bloodborne_pc/releases/download/0.7/Bloodborne-bbport-0.7-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"195b6a8a4fe81ea0c2e92e3a9ddfad1b67c31e32379c4748fb84a01feb6cb7d2\"",
+    "fetched_at": "2026-12-11T07:27:45.017Z",
+    "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-28T23:56:07.000Z",
+    "archived": false
+  }
 }

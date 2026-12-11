@@ -1,18 +1,28 @@
 {
   "repository": "madelrandel-blip/NFSMW-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"271ab38f1103a1a1a8677a506fbff38435c2527214409cdfe665d1167a4382ea\"",
+  "fetched_at": "2026-12-11T07:34:00.652Z",
   "tag_name": "v1.0.2",
-  "name": "v1.0.2",
+  "name": "NFSMW Recomp 1.0.2",
   "published_at": "2026-10-28T22:20:44.000Z",
   "assets": [
     {
       "name": "NFSMW-Recomp-1.0.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 57321784,
+      "digest": "sha256:fc8483f9bb7792941f6d4076cedaacb3c9db7cb0aeaa6fd80579e9a608de7b97",
       "browser_download_url": "https://github.com/madelrandel-blip/NFSMW-Recompiled/releases/download/v1.0.2/NFSMW-Recomp-1.0.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5946593e58f08a77f0ec29b00aa5ea360468d6188baaa96d77eb1d9eb7c67995\"",
+    "fetched_at": "2026-12-11T07:34:00.652Z",
+    "description": "A static native recompilation of Need for Speed: Most Wanted (2005) Xbox 360",
+    "homepage": "https://madelrandel-blip.github.io/NFSMW-Recompiled/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-24T19:33:17.000Z",
+    "archived": false
+  }
 }

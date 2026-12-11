@@ -1,18 +1,28 @@
 {
   "repository": "LuvAbyss/B3-Express",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"62991015f9ef1847f49d26633e7b3e8f76387956aae11d079154f32dc9b7cb07\"",
+  "fetched_at": "2026-12-11T07:33:50.016Z",
   "tag_name": "0.4.3",
-  "name": "0.4.3",
+  "name": "B3-Express v0.4.3",
   "published_at": "2026-12-06T05:14:42.000Z",
   "assets": [
     {
       "name": "B3-Express-0.4.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 88303253,
+      "digest": "sha256:8140a8bf34632a6ef44a9d8c138317f91bbe21f652a68e31bb12086754081b05",
       "browser_download_url": "https://github.com/LuvAbyss/B3-Express/releases/download/0.4.3/B3-Express-0.4.3-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"608315d0b196f7a90c1f28527984b8bb362ff37c66a5dbd3f7d92583f8770690\"",
+    "fetched_at": "2026-12-11T07:33:50.016Z",
+    "description": "Bayonetta 3 v1.2.0 running natively on Windows through ScarletNX static recompilation, with an NVN renderer on Vulkan and a friendly launcher. Aiming for butter-smooth 60 FPS. No game files included: bring your own dump.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T05:14:42.000Z",
+    "archived": false
+  }
 }

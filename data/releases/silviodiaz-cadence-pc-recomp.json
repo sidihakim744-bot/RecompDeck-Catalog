@@ -1,18 +1,28 @@
 {
   "repository": "SilvioDiaz/cadence-pc-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d4656ea3f790a58c5a65bd989a9536486cfc7c28c9272157a13cbbc9e349970d\"",
+  "fetched_at": "2026-12-11T07:40:01.648Z",
   "tag_name": "v0.1.3",
-  "name": "v0.1.3",
+  "name": "Cadence of Hyrule Recomp 0.1.3",
   "published_at": "2026-11-11T12:24:45.000Z",
   "assets": [
     {
       "name": "Cadence-Setup-0.1.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 141156858,
+      "digest": "sha256:0f4844168d76f8b51fe45a1b91d7aedabd28457f3a253ea1058ad2a0bf0cc01c",
       "browser_download_url": "https://github.com/SilvioDiaz/cadence-pc-recomp/releases/download/v0.1.3/Cadence-Setup-0.1.3-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"faa00bc283ebd4d0bbe500a823d53cdfabbe8ea37a6822d8befbf92e08e16c9f\"",
+    "fetched_at": "2026-12-11T07:40:01.648Z",
+    "description": "Recompilação estática de Cadence of Hyrule para PC (feito por IA, baseado no totk-pc-recomp, em desenvolvimento)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-11T12:24:44.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,49 @@
 {
   "repository": "OpenOP2/OpenOP2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c94699e737f6a03b0c2720295825730df02c3037b3cbcc2c0d40adc037149230\"",
+  "fetched_at": "2026-12-11T07:36:58.201Z",
   "tag_name": "20210823",
-  "name": "20210823",
+  "name": "Release-20210823",
   "published_at": "2021-08-24T00:06:40.000Z",
   "assets": [
     {
       "name": "OpenOP2-20210823-x64-winportable.zip",
-      "size": null,
+      "size": 14167358,
       "digest": null,
       "browser_download_url": "https://github.com/OpenOP2/OpenOP2/releases/download/20210823/OpenOP2-20210823-x64-winportable.zip",
       "platform": "windows"
     },
     {
       "name": "OpenOP2-20210823-x86_64.AppImage",
-      "size": null,
+      "size": 20608192,
       "digest": null,
       "browser_download_url": "https://github.com/OpenOP2/OpenOP2/releases/download/20210823/OpenOP2-20210823-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "OpenOP2-20210823-compat.dmg",
+      "size": 11474145,
+      "digest": null,
+      "browser_download_url": "https://github.com/OpenOP2/OpenOP2/releases/download/20210823/OpenOP2-20210823-compat.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "OpenOP2-20210823.dmg",
+      "size": 18599997,
+      "digest": null,
+      "browser_download_url": "https://github.com/OpenOP2/OpenOP2/releases/download/20210823/OpenOP2-20210823.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1520b9a126035612980f1cfe0f15a5b1529f92f3a51581eac36782e98406eb8b\"",
+    "fetched_at": "2026-12-11T07:36:58.201Z",
+    "description": "OpenOP2 is a re-implementation of the gameplay inspired by colony building games like Outpost 2, using the OpenRA engine. The gameplay follows the colony simulation and combat flow, concepts and gameplay mechanics. It features the modernized controls and customization of the OpenRA engine. Find us in",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T02:03:54.000Z",
+    "archived": false
+  }
 }

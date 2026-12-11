@@ -1,18 +1,57 @@
 {
   "repository": "etroimcasso/Kirpich",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0f876c65ce81ac375b4e89875bfa588c9db013f1bf20dc46a99de1fa61287552\"",
+  "fetched_at": "2026-12-11T07:29:04.480Z",
   "tag_name": "v0.10.4",
-  "name": "v0.10.4",
+  "name": "0.10.4",
   "published_at": "2026-11-30T18:43:14.000Z",
   "assets": [
     {
       "name": "Kirpich-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1992347,
+      "digest": "sha256:670a5861914c4da7f9c2a5776a80d676c1d818361e09ffeb0930d21cce05062b",
       "browser_download_url": "https://github.com/etroimcasso/Kirpich/releases/download/v0.10.4/Kirpich-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Kirpich-linux-x64.zip",
+      "size": 2653256,
+      "digest": "sha256:d826535ab2d06fb257d5a19ed945bca9d09fdab4295bfda05a3610da7518566d",
+      "browser_download_url": "https://github.com/etroimcasso/Kirpich/releases/download/v0.10.4/Kirpich-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Kirpich-macOS-arm64.dmg",
+      "size": 2202426,
+      "digest": "sha256:32b0ec4f4c56e7e0774ea5071cb6bb7318d3c5f8570186eb0293f45a1cf7fc80",
+      "browser_download_url": "https://github.com/etroimcasso/Kirpich/releases/download/v0.10.4/Kirpich-macOS-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cce6e97cc50ba3b8cf3a1d961adcb1c8076a094c9e76eecea17b6ebfaf734ce9\"",
+    "fetched_at": "2026-12-11T07:29:04.480Z",
+    "description": "Original Gameboy (DMG) Tetris multi-platform PC port with multiple quality-of-life enhancements, written in C++, built on the Polyrhythm engine",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [
+      "achievements",
+      "bring-your-own-rom",
+      "cpp",
+      "custom-engine",
+      "customization",
+      "enhancements",
+      "faithful",
+      "gameboy",
+      "native",
+      "port",
+      "reimplementation",
+      "retro",
+      "retrogaming",
+      "tetris"
+    ],
+    "pushed_at": "2026-12-05T19:51:06.000Z",
+    "archived": false
+  }
 }

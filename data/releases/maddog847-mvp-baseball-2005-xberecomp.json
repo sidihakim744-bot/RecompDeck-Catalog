@@ -1,18 +1,28 @@
 {
   "repository": "maddog847/MVP-Baseball-2005-XBERecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:33:58.716Z",
   "tag_name": "v0.3.0-beta",
-  "name": "v0.3.0-beta",
+  "name": "MVP Baseball 2005 - Public Beta 3",
   "published_at": "2026-10-24T14:13:54.000Z",
   "assets": [
     {
       "name": "MVP05-Public-Beta-3.zip",
-      "size": null,
-      "digest": null,
+      "size": 10568542,
+      "digest": "sha256:9418bdc97ff1e5018722e67353f8b6a81c462e913276017539ad2fffa3a11703",
       "browser_download_url": "https://github.com/maddog847/MVP-Baseball-2005-XBERecomp/releases/download/v0.3.0-beta/MVP05-Public-Beta-3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b149244b35c3e641456931399687f23912df6409ff4bce2dacc03eaa435b5fa6\"",
+    "fetched_at": "2026-12-11T07:33:58.716Z",
+    "description": "Unofficial native Windows recompilation of MVP Baseball 2005 for Xbox, built with XboxXBERecomp. Public beta; original game files required.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-24T14:13:54.000Z",
+    "archived": false
+  }
 }

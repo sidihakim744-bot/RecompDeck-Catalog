@@ -1,32 +1,56 @@
 {
   "repository": "RodoLy/HarvestMoonSnesDecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v1.5.1",
-  "name": "v1.5.1",
-  "published_at": "2026-12-09T03:33:29.000Z",
+  "etag": "W/\"7dbccf2176477d52369ddca5fa60bd696236af1fe8727af677cb7a1e226b9eb0\"",
+  "fetched_at": "2026-12-11T07:39:03.680Z",
+  "tag_name": "v1.5.2",
+  "name": "v1.5.2",
+  "published_at": "2026-12-11T04:09:31.000Z",
   "assets": [
     {
-      "name": "HarvestMoon-1.5.1-Windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/download/v1.5.1/HarvestMoon-1.5.1-Windows.zip",
+      "name": "HarvestMoon-1.5.2-Windows.zip",
+      "size": 2551386,
+      "digest": "sha256:bf99d8dd2672ccab35e5d6972847f82ff298cd418f0e81a554bafa8b6ba8930a",
+      "browser_download_url": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/download/v1.5.2/HarvestMoon-1.5.2-Windows.zip",
       "platform": "windows"
     },
     {
-      "name": "HarvestMoon-1.5.1-Linux.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/download/v1.5.1/HarvestMoon-1.5.1-Linux.tar.gz",
+      "name": "HarvestMoon-1.5.2-Linux.tar.gz",
+      "size": 2341263,
+      "digest": "sha256:5f630a6e38278198489127f9faf5ddc1abc3f80224f67c22292cbae581e0efde",
+      "browser_download_url": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/download/v1.5.2/HarvestMoon-1.5.2-Linux.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "HarvestMoon-1.5.1-Android.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/download/v1.5.1/HarvestMoon-1.5.1-Android.apk",
+      "name": "HarvestMoon-1.5.2-Mac.zip",
+      "size": 3614846,
+      "digest": "sha256:c881bffb647027650d6202b9c8b47520ad8706aaef7a37a2f6ee4dd2a851c202",
+      "browser_download_url": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/download/v1.5.2/HarvestMoon-1.5.2-Mac.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "HarvestMoon-1.5.2-Android.apk",
+      "size": 8114050,
+      "digest": "sha256:50186b2fc62d695570ff03b30d19d8ccbe946e7989268f63e9efbf466514f243",
+      "browser_download_url": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/download/v1.5.2/HarvestMoon-1.5.2-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"04c61741c12c4dd2bf4b9842b42ef249bda19787986cbc542cd6984b739d115c\"",
+    "fetched_at": "2026-12-11T07:39:03.680Z",
+    "description": "Harvest Moon (SNES) decompiled to readable C, verified byte by byte, and playable natively with your USA, Europe or Japan ROM: launcher, widescreen 16:9, HM64-style pause menu, endless game, cheats, save states. ROM not included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "decompilation",
+      "harvest-moon",
+      "harvest-moon-snes",
+      "native-port",
+      "reverse-enginnering",
+      "snes"
+    ],
+    "pushed_at": "2026-12-11T04:06:36.000Z",
+    "archived": false
+  }
 }

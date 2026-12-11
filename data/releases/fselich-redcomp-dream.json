@@ -1,18 +1,35 @@
 {
   "repository": "fselich/redcomp-dream",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"00d3a9c0e76bed300ab7660e26bd25a37eb87d7e14258924a8eb137f1cd30a9f\"",
+  "fetched_at": "2026-12-11T07:29:31.794Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "redcomp-dream 0.1.2",
   "published_at": "2026-10-25T11:27:46.000Z",
   "assets": [
     {
       "name": "redcomp-dream-0.1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5750869,
+      "digest": "sha256:961b88fa368650911f181954399ead7c833a4f7e620076e815d4ba02721f4f9d",
       "browser_download_url": "https://github.com/fselich/redcomp-dream/releases/download/v0.1.2/redcomp-dream-0.1.2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "redcomp-dream-0.1.2-x86_64.AppImage",
+      "size": 6388216,
+      "digest": "sha256:7fcd9f3b237d503390649ab3541e536784f9a415f3b563ee9792df653e80bc59",
+      "browser_download_url": "https://github.com/fselich/redcomp-dream/releases/download/v0.1.2/redcomp-dream-0.1.2-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e7c0a16ce7facce956708a05a392f27c736ee8b59fea89708732e63c93296c59\"",
+    "fetched_at": "2026-12-11T07:29:31.794Z",
+    "description": "Native recompilation of Uniracers (USA) with widescreen and quality-of-life features",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-25T11:27:49.000Z",
+    "archived": false
+  }
 }

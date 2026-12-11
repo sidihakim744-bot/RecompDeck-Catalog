@@ -1,25 +1,42 @@
 {
   "repository": "gminustwo/ttydrecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.0.3",
-  "name": "v0.0.3",
-  "published_at": "2026-12-09T06:28:40.000Z",
+  "etag": "W/\"fd8c83061ce5ef013b47b89d9dc1826bd0cc47affd2a4c71ccbb45f60d278c7b\"",
+  "fetched_at": "2026-12-11T07:29:58.219Z",
+  "tag_name": "v0.0.4",
+  "name": "TTYDRecomp v0.0.4: skip any cutscene, achievements",
+  "published_at": "2026-12-11T02:43:52.000Z",
   "assets": [
     {
-      "name": "TTYDRecomp-v0.0.3-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/gminustwo/ttydrecomp/releases/download/v0.0.3/TTYDRecomp-v0.0.3-windows.zip",
+      "name": "TTYDRecomp-v0.0.4-windows.zip",
+      "size": 120103112,
+      "digest": "sha256:05e77098ddae75398c6ee7619ebd77c347bc972bcba18b038df65f06cf9d1db2",
+      "browser_download_url": "https://github.com/gminustwo/ttydrecomp/releases/download/v0.0.4/TTYDRecomp-v0.0.4-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "TTYDRecomp-v0.0.3-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/gminustwo/ttydrecomp/releases/download/v0.0.3/TTYDRecomp-v0.0.3-linux-x86_64.AppImage",
+      "name": "TTYDRecomp-v0.0.4-linux-x86_64.AppImage",
+      "size": 85580280,
+      "digest": "sha256:612578e54a958b3366386a22d459c11d5c10f031bf4fd030f4f2f2eaa51ef9db",
+      "browser_download_url": "https://github.com/gminustwo/ttydrecomp/releases/download/v0.0.4/TTYDRecomp-v0.0.4-linux-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "TTYDRecomp-v0.0.4-macOS.dmg",
+      "size": 93414483,
+      "digest": "sha256:f9afc417e4e2a250544eefe74bd97a7c6cb5e6719faf5551658f84cda1d3a4d8",
+      "browser_download_url": "https://github.com/gminustwo/ttydrecomp/releases/download/v0.0.4/TTYDRecomp-v0.0.4-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f0e8beeb1083fb2e3bc41451bdada560ac1448e32a6c893a4c75a5c2a1ea523d\"",
+    "fetched_at": "2026-12-11T07:29:58.219Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T02:43:52.000Z",
+    "archived": false
+  }
 }

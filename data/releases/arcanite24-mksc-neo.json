@@ -1,18 +1,49 @@
 {
   "repository": "arcanite24/mksc-neo",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5ca3182f336344b35cf2be5af0acddd2a83e691a2bf1434aa44f02f44a41ed82\"",
+  "fetched_at": "2026-12-11T07:25:09.523Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "MKSC Neo 0.1.1",
   "published_at": "2026-11-08T05:28:06.000Z",
   "assets": [
     {
       "name": "mksc-neo-0.1.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3539887,
+      "digest": "sha256:999b10a5a4bb66ae9bfbca6ac9ac44a84c79aa1008fa33c001cea4d8223c059f",
       "browser_download_url": "https://github.com/arcanite24/mksc-neo/releases/download/v0.1.1/mksc-neo-0.1.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "mksc-neo-0.1.1-linux-x86_64.tar.gz",
+      "size": 4001284,
+      "digest": "sha256:3d8ce8f0060c974a0bad0dd82cf0e0f334174c73eea62d4bdbd09ac38e83239b",
+      "browser_download_url": "https://github.com/arcanite24/mksc-neo/releases/download/v0.1.1/mksc-neo-0.1.1-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "mksc-neo-0.1.1-macos-universal.zip",
+      "size": 6876028,
+      "digest": "sha256:dca5aa6cf2224de0784a7358706243612c4449c76ae7869ce973bd0d9d47c6de",
+      "browser_download_url": "https://github.com/arcanite24/mksc-neo/releases/download/v0.1.1/mksc-neo-0.1.1-macos-universal.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "mksc-neo-0.1.1-android-arm64.apk",
+      "size": 6225980,
+      "digest": "sha256:042f76fe8ef3a213ee9d6d5e1c6b5b45c7fccf172b161c9d391d68d8cb8122f6",
+      "browser_download_url": "https://github.com/arcanite24/mksc-neo/releases/download/v0.1.1/mksc-neo-0.1.1-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f4ae349f8ca12e6b9f08d86febde99c8b806dbf4936a271e90fbd8cf2428d53d\"",
+    "fetched_at": "2026-12-11T07:25:09.523Z",
+    "description": "A native C/SDL3 re-implementation of Mario Kart: Super Circuit",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-08T05:24:08.000Z",
+    "archived": false
+  }
 }

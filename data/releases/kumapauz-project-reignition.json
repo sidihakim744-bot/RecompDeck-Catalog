@@ -1,18 +1,35 @@
 {
   "repository": "kumapauz/project-reignition",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"86b16bbbe9785b009710919386a420bed59c820a6442b43498bf4fc5c741908d\"",
+  "fetched_at": "2026-12-11T07:33:11.350Z",
   "tag_name": "v0.4.2",
   "name": "v0.4.2",
   "published_at": "2025-09-20T22:00:29.000Z",
   "assets": [
     {
       "name": "Project.Reignition.Windows.v0.4.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 1325364701,
+      "digest": "sha256:09d9185d9efb3ce5825365e1f09306767df1bf08ffacf9287a7d5e70bc91ab32",
       "browser_download_url": "https://github.com/kumapauz/project-reignition/releases/download/v0.4.2/Project.Reignition.Windows.v0.4.2.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Project.Reignition.Linux.v0.4.2.zip",
+      "size": 1319990096,
+      "digest": "sha256:5553beaa05f712b9d20c8dfd39675e98de2845ee34a5817848c0b3c942981cb6",
+      "browser_download_url": "https://github.com/kumapauz/project-reignition/releases/download/v0.4.2/Project.Reignition.Linux.v0.4.2.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e6279cd021f02e4ccaad14b1c686578d760a0bc7d9d2e9e6b137c540bbfc145d\"",
+    "fetched_at": "2026-12-11T07:33:11.350Z",
+    "description": "The Sonic and the Secret Rings fan-remake.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T04:21:49.000Z",
+    "archived": false
+  }
 }

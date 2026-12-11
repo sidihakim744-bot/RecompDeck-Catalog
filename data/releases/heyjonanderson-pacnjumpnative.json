@@ -1,25 +1,52 @@
 {
   "repository": "heyjonanderson/PacNJumpNative",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"94722aac1daed9d709537c7f7ec6c168b4260b2cc122e0ed11018486112a8c51\"",
+  "fetched_at": "2026-12-11T07:30:44.271Z",
   "tag_name": "v0.9.1",
   "name": "v0.9.1",
   "published_at": "2026-11-08T06:01:15.000Z",
   "assets": [
     {
       "name": "PacNJump-v0.9.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1855894,
+      "digest": "sha256:e818f97d1808c125ceb607b9a66b9bd2d863733bb7830b62b924726afeae2c93",
       "browser_download_url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.1/PacNJump-v0.9.1-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "PacNJump-v0.9.1-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 1997214,
+      "digest": "sha256:7231d1a96f1eb33dcc9545046e79d34becd1cef4f441017f9b8a0d7dc832ac2a",
       "browser_download_url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.1/PacNJump-v0.9.1-Linux-x64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "PacNJump-v0.9.1-macOS-universal.zip",
+      "size": 2757661,
+      "digest": "sha256:c42d5c2ad1c84cdacaf6043491e8c0132fe21f9705e98398b141cafb46d80a05",
+      "browser_download_url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.1/PacNJump-v0.9.1-macOS-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0de149b625608308853dfd8cc7b738a339eb24a35d9720f66daffb9a04c8874a\"",
+    "fetched_at": "2026-12-11T07:30:44.271Z",
+    "description": "Native port of Pac'N-Jump (Namco, 2011) for Windows, macOS, Linux and Android. Bring your own APK, no game data in the repo.",
+    "homepage": "https://heyjonanderson.github.io/PacNJumpNative/",
+    "license": "MIT",
+    "topics": [
+      "android",
+      "c99",
+      "game-preservation",
+      "homebrew",
+      "linux",
+      "macos",
+      "pac-n-jump",
+      "sdl3",
+      "windows"
+    ],
+    "pushed_at": "2026-11-28T02:42:37.000Z",
+    "archived": false
+  }
 }

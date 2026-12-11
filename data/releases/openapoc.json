@@ -1,18 +1,36 @@
 {
   "repository": "OpenApoc/OpenApoc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"acf0657d0474a6a3901c36a14146b858182091ce7bf408c63e13c72024a5833b\"",
+  "fetched_at": "2026-12-11T07:36:49.141Z",
   "tag_name": "20260408",
   "name": "20260408",
   "published_at": "2026-04-10T18:20:54.000Z",
   "assets": [
     {
       "name": "OpenApoc-x64-20260408.zip",
-      "size": null,
-      "digest": null,
+      "size": 45177894,
+      "digest": "sha256:97efb47ac7411925511d40157553be67914f3d30bf4eb4cf83024cd456a228ef",
       "browser_download_url": "https://github.com/OpenApoc/OpenApoc/releases/download/20260408/OpenApoc-x64-20260408.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"be7d8c67424ea1fb25e12c9c85c620b37c9b97329ba97270790180853570d382\"",
+    "fetched_at": "2026-12-11T07:36:49.141Z",
+    "description": "Opensource rebuild of the XCOM Apocalypse Engine that requires the original files to run.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "c-plus-plus",
+      "sdl2",
+      "strategy-game-engine",
+      "turn-based-combat",
+      "xcom",
+      "xcom-apocalypse",
+      "xcom3"
+    ],
+    "pushed_at": "2026-12-07T21:29:27.000Z",
+    "archived": false
+  }
 }

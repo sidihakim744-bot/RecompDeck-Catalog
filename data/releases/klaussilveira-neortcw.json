@@ -1,25 +1,40 @@
 {
   "repository": "klaussilveira/neortcw",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"50b23077dc6aa9bdb0c29eb12344b4234528a0fe7a45caf2a705577f64a2f29f\"",
+  "fetched_at": "2026-12-11T07:33:04.507Z",
   "tag_name": "1.0.0",
   "name": "1.0.0",
   "published_at": "2026-02-21T13:23:44.000Z",
   "assets": [
     {
       "name": "iortcw-1.0.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11165115,
+      "digest": "sha256:ec3864101c052f8008dabdf7c39180f7c36ed5515d3295f84d6a74511dfafe9f",
       "browser_download_url": "https://github.com/klaussilveira/neortcw/releases/download/1.0.0/iortcw-1.0.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "iortcw-1.0.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 11930104,
+      "digest": "sha256:91264cf8d095bb9b24ac0899d1e74803ab806b32d5b13ed1797afd4de7026a88",
       "browser_download_url": "https://github.com/klaussilveira/neortcw/releases/download/1.0.0/iortcw-1.0.0-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"066209b72913cd559e120eeb72e2eff891c6d123848017ebe320e7f1eed31f6f\"",
+    "fetched_at": "2026-12-11T07:33:04.507Z",
+    "description": "Return to Castle Wolfenstein SP/MP/ET source port, based on iortcw and ioq3.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "game-engine",
+      "gaming",
+      "return-to-castle-wolfenstein",
+      "rtcw"
+    ],
+    "pushed_at": "2026-11-23T16:26:01.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "n64hub/mario-golf-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3db872f2d2dbe4203154951908048a721ab356b5381f9c282f9b0796d6634b67\"",
+  "fetched_at": "2026-12-11T07:35:35.440Z",
   "tag_name": "v0.1.81",
-  "name": "v0.1.81",
+  "name": "Mario Golf: Recompiled v0.1.81",
   "published_at": "2026-12-07T22:21:21.000Z",
   "assets": [
     {
       "name": "MarioGolfRecompiled-v0.1.81-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 23406206,
+      "digest": "sha256:ef6e5f979b47d6e530d95571faa26493087eaacd905f968f6b42d30e4b678f2b",
       "browser_download_url": "https://github.com/n64hub/mario-golf-recomp/releases/download/v0.1.81/MarioGolfRecompiled-v0.1.81-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MarioGolfRecompiled-v0.1.81-linux-x64.tar.gz",
+      "size": 14779259,
+      "digest": "sha256:aa1237a25023e6b890f11fb91c3c977277e6b2befba24fea2493f49e81184e9f",
+      "browser_download_url": "https://github.com/n64hub/mario-golf-recomp/releases/download/v0.1.81/MarioGolfRecompiled-v0.1.81-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c8e096530c77e667046edb08a5e2f9d10b7b84bbb3ce37309e78c206a901f18f\"",
+    "fetched_at": "2026-12-11T07:35:35.440Z",
+    "description": "AI-written static recompilation of Mario Golf (N64, USA) for PC and the web. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-07T22:31:21.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,43 @@
 {
   "repository": "rigaz29/Ascension-R",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d82d84e53d64c58afd965a81560a579762cd4cdeba26bfe968d16de08efd224e\"",
+  "fetched_at": "2026-12-11T07:38:58.361Z",
   "tag_name": "v0.4.4",
-  "name": "v0.4.4",
+  "name": "Ascension-R v0.4.4: God of War: Ascension PC port",
   "published_at": "2026-12-10T16:07:14.000Z",
   "assets": [
     {
       "name": "Ascension-R-0.4.4-kit-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 156641089,
+      "digest": "sha256:d93113c010eb2999a444f242a57255657cd78a5d02ff870d8d6354206aa1baae",
       "browser_download_url": "https://github.com/rigaz29/Ascension-R/releases/download/v0.4.4/Ascension-R-0.4.4-kit-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"56a4e70d7b6936559aa45083475a6ae8252bfcb363c55010af1b0d9aba8f24f9\"",
+    "fetched_at": "2026-12-11T07:38:58.361Z",
+    "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
+    "homepage": "https://rigaz29.github.io/Ascension-R/",
+    "license": null,
+    "topics": [
+      "directx12",
+      "game-port",
+      "game-preservation",
+      "god-of-war",
+      "god-of-war-ascension",
+      "pc-gaming",
+      "pc-port",
+      "playstation-3",
+      "ps3",
+      "ps3recomp",
+      "recompilation",
+      "static-recompilation",
+      "unofficial-port",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T02:00:53.000Z",
+    "archived": false
+  }
 }

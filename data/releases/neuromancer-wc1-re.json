@@ -1,18 +1,46 @@
 {
   "repository": "neuromancer/wc1-re",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f7b00308edd43e333036ea745430d0ef64b36b08f48c74a24ba5648d617be4dd\"",
+  "fetched_at": "2026-12-11T07:35:55.399Z",
   "tag_name": "v1.0.0-rc6",
   "name": "v1.0.0-rc6",
   "published_at": "2026-11-29T21:40:36.000Z",
   "assets": [
     {
       "name": "wc1-re-v1.0.0-rc6-windows-x86_64-sdl2.zip",
-      "size": null,
-      "digest": null,
+      "size": 40203203,
+      "digest": "sha256:eeac0f6e772df234d42725fa673c0d9ce94b4c86378b55e83e26525e8047753f",
       "browser_download_url": "https://github.com/neuromancer/wc1-re/releases/download/v1.0.0-rc6/wc1-re-v1.0.0-rc6-windows-x86_64-sdl2.zip",
       "platform": "windows"
+    },
+    {
+      "name": "wc1-re-v1.0.0-rc6-linux-x86_64-sdl2.zip",
+      "size": 44538032,
+      "digest": "sha256:e392c116899eea518944a55487e06e4d1d986fc0bb851ac9dc7132c6bbcf1c3d",
+      "browser_download_url": "https://github.com/neuromancer/wc1-re/releases/download/v1.0.0-rc6/wc1-re-v1.0.0-rc6-linux-x86_64-sdl2.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "wc1-re-v1.0.0-rc6-macos-arm64-sdl2.zip",
+      "size": 38802078,
+      "digest": "sha256:e4dd53158e8ae12b4994d123f07359c228801cda074043cf30ab87947e7a3f78",
+      "browser_download_url": "https://github.com/neuromancer/wc1-re/releases/download/v1.0.0-rc6/wc1-re-v1.0.0-rc6-macos-arm64-sdl2.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e53cb2b82d90185487ccdf207712e4e7925fe79ac2f2e5282ac51e6aad11ca94\"",
+    "fetched_at": "2026-12-11T07:35:55.399Z",
+    "description": "Wing Commander 1 source reconstruction and SDL2 port",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "ghidra",
+      "retro-gaming",
+      "source-reconstruction"
+    ],
+    "pushed_at": "2026-12-10T13:02:32.000Z",
+    "archived": false
+  }
 }

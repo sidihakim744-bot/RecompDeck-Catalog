@@ -1,32 +1,49 @@
 {
   "repository": "nsmbu-recomp/nsmbu-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.13.2",
-  "name": "v0.13.2",
-  "published_at": "2026-12-10T01:50:48.000Z",
+  "etag": "W/\"3300aaea62a5485ec3068b1c84a4f889c140d8948aff334da6db1696e6d645bc\"",
+  "fetched_at": "2026-12-11T07:36:15.461Z",
+  "tag_name": "v0.13.3",
+  "name": "v0.13.3",
+  "published_at": "2026-12-10T21:28:48.000Z",
   "assets": [
     {
-      "name": "NSMBU-v0.13.2-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/NSMBU-v0.13.2-windows-x86_64.zip",
+      "name": "NSMBU-v0.13.3-windows-x86_64.zip",
+      "size": 22770591,
+      "digest": "sha256:fa51d8bbc2614661e2ce6ed3a4707bcd5c240be36e7e66753c071cf872815945",
+      "browser_download_url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-windows-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "NSMBU-v0.13.2-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/NSMBU-v0.13.2-linux-x86_64.AppImage",
+      "name": "NSMBU-v0.13.3-linux-x86_64.AppImage",
+      "size": 34220536,
+      "digest": "sha256:701bf8395f475437ede93d9554acb178dba3d9de2cd345dfd5e353187b8f1f5d",
+      "browser_download_url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "NSMBU-v0.13.2-android-arm64.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/NSMBU-v0.13.2-android-arm64.apk",
+      "name": "NSMBU-v0.13.3-macos-arm64.zip",
+      "size": 5668518,
+      "digest": "sha256:452f2669f3c2bd262309e0a7e23a3aaaf4ddad43af76502fc874d7a2d3618c7e",
+      "browser_download_url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "NSMBU-v0.13.3-android-arm64.apk",
+      "size": 138202810,
+      "digest": "sha256:b7975297e30efee8c007b97420b92868a44b0f499c92a1e091f097a6e0776747",
+      "browser_download_url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"99d7c9ba5a872acd408d89772bb77d815c45101e29ef8f72c096c5fea1cc66a3\"",
+    "fetched_at": "2026-12-11T07:36:15.461Z",
+    "description": "New Super Mario Bros. U: Native Port / Recompilation",
+    "homepage": null,
+    "license": "MPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T23:13:35.000Z",
+    "archived": false
+  }
 }

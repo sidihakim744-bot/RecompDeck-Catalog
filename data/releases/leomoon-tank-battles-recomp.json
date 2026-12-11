@@ -1,18 +1,42 @@
 {
   "repository": "leomoon/tank-battles-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a0e13e7894dc44fd5b86041007640078f2e977d8ec0309321c227d921b02bba8\"",
+  "fetched_at": "2026-12-11T07:33:23.187Z",
   "tag_name": "v1.2.3",
   "name": "v1.2.3",
   "published_at": "2026-12-05T06:57:32.000Z",
   "assets": [
     {
       "name": "Builder.exe",
-      "size": null,
-      "digest": null,
+      "size": 286278453,
+      "digest": "sha256:b69759a2a96bbb0384ee9e56274f8381baddccda8027d67146a71584f8cc30e0",
       "browser_download_url": "https://github.com/leomoon/tank-battles-recomp/releases/download/v1.2.3/Builder.exe",
       "platform": "windows"
+    },
+    {
+      "name": "Builder.AppImage",
+      "size": 208116216,
+      "digest": "sha256:20c8f11085c559521efed19e4f540a8230266e00c94b7a069f86e7d735197e2d",
+      "browser_download_url": "https://github.com/leomoon/tank-battles-recomp/releases/download/v1.2.3/Builder.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Builder-macOS-arm64.zip",
+      "size": 128093261,
+      "digest": "sha256:14870a239849af17ac435b7cecb0cc4553eba3372faf9f625902a84bee61e5f1",
+      "browser_download_url": "https://github.com/leomoon/tank-battles-recomp/releases/download/v1.2.3/Builder-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8f692ba6745866a7d107bc55b7f21faccb2b1f7831dfe5e88d43542a649a1c87\"",
+    "fetched_at": "2026-12-11T07:33:23.187Z",
+    "description": "WIP Tank Battles (PS3) static recompilation project using ps3recomp. No game files included; requires your own purchased game decrypted dump.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T01:44:31.000Z",
+    "archived": false
+  }
 }

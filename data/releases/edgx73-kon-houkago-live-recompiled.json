@@ -1,18 +1,35 @@
 {
   "repository": "EDGX73/KOn-Houkago-Live-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0cbc498baca9b304ea945c8acca0b5224b113168ec394464823047467663feb2\"",
+  "fetched_at": "2026-12-11T07:28:38.613Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "K-On! Houkago Live!! Recompiled 0.2.0",
   "published_at": "2026-10-28T21:27:01.000Z",
   "assets": [
     {
       "name": "K-On.Houkago.Live.Recompiled-v0.2.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 91057805,
+      "digest": "sha256:35ef6c1a40bac04686339cc798cc0f60c57077b5bc336f0f9833ea6eeeeb01f0",
       "browser_download_url": "https://github.com/EDGX73/KOn-Houkago-Live-Recompiled/releases/download/v0.2.0/K-On.Houkago.Live.Recompiled-v0.2.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "KOn-Houkago-Live-Recompiled-0.2.0-android.apk",
+      "size": 103171796,
+      "digest": "sha256:143997c64de0f30085155f8346982e0d1d6294d0e9031a13711bc5d98f005b68",
+      "browser_download_url": "https://github.com/EDGX73/KOn-Houkago-Live-Recompiled/releases/download/v0.2.0/KOn-Houkago-Live-Recompiled-0.2.0-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"798d9cb6035d8688cb1980aabf292f0fbdbdaa251ea2aaf29d3e2e07ff402058\"",
+    "fetched_at": "2026-12-11T07:28:38.613Z",
+    "description": "Native Windows and Android port of K-On! Houkago Live!! (PSP). Bring your own ISO.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-28T21:39:52.000Z",
+    "archived": false
+  }
 }

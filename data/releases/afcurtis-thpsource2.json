@@ -1,25 +1,48 @@
 {
   "repository": "afcurtis/THPSource2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a5eefa1b7ef1259b3d44f9b919b77d52469962ed6f083836e793e5071c23c50d\"",
+  "fetched_at": "2026-12-11T07:24:04.117Z",
   "tag_name": "v0.9.5",
-  "name": "v0.9.5",
+  "name": "THPSource2 v0.9.5",
   "published_at": "2026-12-06T22:26:27.000Z",
   "assets": [
     {
       "name": "thpsource2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9558905,
+      "digest": "sha256:5aa304335e78d0b52deabbffaa3db84e98f454272d1ffbf15b7771c3f49dd8df",
       "browser_download_url": "https://github.com/afcurtis/THPSource2/releases/download/v0.9.5/thpsource2-win64.zip",
       "platform": "windows"
     },
     {
       "name": "thpsource2-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 10624624,
+      "digest": "sha256:ee7f6e35a6b5053c69fc36c5b632ec2814884fe61090a8479d5007ca28ec17ab",
       "browser_download_url": "https://github.com/afcurtis/THPSource2/releases/download/v0.9.5/thpsource2-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1c9e823a7c7be25663f6fb30f6564bda2886033fadafdf2c6cbac13c730de80f\"",
+    "fetched_at": "2026-12-11T07:24:04.117Z",
+    "description": "Tony Hawk's Pro Skater 2 [PC|2000], fully decompiled and rebuilt as a native 64-bit game with quality-of-life fixes and major upgrades. Bring your own copy; no game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "decompilation",
+      "hawks",
+      "port",
+      "pro",
+      "reverse",
+      "skater",
+      "source",
+      "thps",
+      "thps2",
+      "tony",
+      "tonyhawk",
+      "underground"
+    ],
+    "pushed_at": "2026-12-09T15:12:07.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "theurbanninja1993-sketch/lcs-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"206e8ec4298edf4319e616ef597d4018f8fea36489d7d93f187b448cc7d094f1\"",
+  "fetched_at": "2026-12-11T07:42:06.194Z",
   "tag_name": "v0.1.15",
-  "name": "v0.1.15",
+  "name": "Liberty City Stories Recomp v0.1.15 - Gameplay Enhancements Update",
   "published_at": "2026-12-05T15:09:05.000Z",
   "assets": [
     {
       "name": "LCS-Recomp-v0.1.15-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11342275,
+      "digest": "sha256:4a5ec343218d76a6a682223b8416d60c27d7a11952d2f0d93de07f3623c6d869",
       "browser_download_url": "https://github.com/theurbanninja1993-sketch/lcs-recomp/releases/download/v0.1.15/LCS-Recomp-v0.1.15-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "LCS-Recomp-v0.1.15-Linux-x64.tar.gz",
+      "size": 10657160,
+      "digest": "sha256:b889794c84351430d9f0e94aa4f0bb9bc224e4f726aa71f01b45cb91b6892d9b",
+      "browser_download_url": "https://github.com/theurbanninja1993-sketch/lcs-recomp/releases/download/v0.1.15/LCS-Recomp-v0.1.15-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bc9bfa5ac721e5a670e1c31e630950eaac0a7e542f96692909908a869b14ced4\"",
+    "fetched_at": "2026-12-11T07:42:06.194Z",
+    "description": "Grand Theft Auto: Liberty City Stories recompiled for PC. Source only - builds from your own disc; no game code or data is distributed.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-05T15:19:27.000Z",
+    "archived": false
+  }
 }

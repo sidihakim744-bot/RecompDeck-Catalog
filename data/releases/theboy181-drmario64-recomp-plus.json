@@ -1,18 +1,28 @@
 {
   "repository": "theboy181/drmario64_recomp_plus",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bd954008f6ed0633d1db6084f094952d17ce0fd3da44e9a7a818f129c5a0b66e\"",
+  "fetched_at": "2026-12-11T07:41:43.725Z",
   "tag_name": "1.0.0",
-  "name": "1.0.0",
+  "name": "Dr. Mario 64 Recompiled v1.0.0",
   "published_at": "2025-12-18T04:36:00.000Z",
   "assets": [
     {
       "name": "Dr.Mario.64.Recompiled-v1.0.0-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 24225142,
+      "digest": "sha256:ba749f48725e23636845c9a79a89e17859172ac80fa7b98bf4523d12c1f0d2cf",
       "browser_download_url": "https://github.com/theboy181/drmario64_recomp_plus/releases/download/1.0.0/Dr.Mario.64.Recompiled-v1.0.0-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e700d8317c2e071be14807cd978aa84536a7083a6f8c67e99d40479f9c61f46f\"",
+    "fetched_at": "2026-12-11T07:41:43.725Z",
+    "description": "Recompilation of Dr. Mario 64",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2025-12-18T04:46:41.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,33 @@
 {
   "repository": "TGP482/FCIP-XEXRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"86755efa548e1f5ac20db1be1280f1afbb34167a5c41310126f520d8dc9069f9\"",
+  "fetched_at": "2026-12-11T07:41:37.334Z",
   "tag_name": "V2",
-  "name": "V2",
+  "name": "FCIP XEXRecomp V2",
   "published_at": "2026-11-27T19:35:52.000Z",
   "assets": [
     {
       "name": "FCIP-XEXRecomp.zip",
-      "size": null,
-      "digest": null,
+      "size": 119567400,
+      "digest": "sha256:61fd0e81f2196a471910fe3e685542fdda03da92e0615b7a819680af276f7b5f",
       "browser_download_url": "https://github.com/TGP482/FCIP-XEXRecomp/releases/download/V2/FCIP-XEXRecomp.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"974f0206f76e4a26fb4cfb690b5e110a5e0953833bbec34f970fd65383c97bf4\"",
+    "fetched_at": "2026-12-11T07:41:37.334Z",
+    "description": "An unofficial PC port of Far Cry Instincts: Predator via static recompilation.",
+    "homepage": "https://discord.com/invite/8dAn4ZSsap",
+    "license": "MIT",
+    "topics": [
+      "recomp",
+      "recompilation",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-06T09:04:54.000Z",
+    "archived": false
+  }
 }

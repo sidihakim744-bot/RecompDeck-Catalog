@@ -1,18 +1,42 @@
 {
   "repository": "sweatyeggs69/KNID",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a28a0dece609c50b4c215185b5f9a75e369ceb3558a5009c16af05d61d3bcbec\"",
+  "fetched_at": "2026-12-11T07:41:03.976Z",
   "tag_name": "v1.11.0",
   "name": "v1.11.0",
   "published_at": "2026-12-07T21:38:12.000Z",
   "assets": [
     {
       "name": "KNID-1.11.0-Windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 4828160,
+      "digest": "sha256:6bc57a2d45253032a26332d8fe3543df836eaead40fea31dbf63346699aa6586",
       "browser_download_url": "https://github.com/sweatyeggs69/KNID/releases/download/v1.11.0/KNID-1.11.0-Windows-x64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "KNID-1.11.0-Linux-x64.AppImage",
+      "size": 3947000,
+      "digest": "sha256:269c979c338d2b962ef5cbeaef5d1494a0edee329fc8eb9edee19a90bd87f0e2",
+      "browser_download_url": "https://github.com/sweatyeggs69/KNID/releases/download/v1.11.0/KNID-1.11.0-Linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "KNID-1.11.0-macOS.dmg",
+      "size": 5266078,
+      "digest": "sha256:4ef338b7b2370554fab05b6cbab680ae5421211c80fce39e17059a944807886c",
+      "browser_download_url": "https://github.com/sweatyeggs69/KNID/releases/download/v1.11.0/KNID-1.11.0-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0228014ffd7fae65f74515c17f57c2e589b4869aa49e1ef792a8541974a25ba7\"",
+    "fetched_at": "2026-12-11T07:41:03.976Z",
+    "description": "Kirby: Nightmare in Dreamland running natively in Windows, macOS and Linux",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T21:28:55.000Z",
+    "archived": false
+  }
 }

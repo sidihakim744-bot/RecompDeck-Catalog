@@ -1,25 +1,35 @@
 {
   "repository": "oneup03/Goemon64Recomp3D",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"49c1c8f364e3f93a3a5e245c3fc99f011728be241a0519d7abc66898e129dd74\"",
+  "fetched_at": "2026-12-11T07:36:46.160Z",
   "tag_name": "rolling",
-  "name": "rolling",
+  "name": "Rolling Release",
   "published_at": "2026-11-14T05:20:27.000Z",
   "assets": [
     {
-      "name": "Goemon64Recompiled3D-windows-b0e40a6.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/oneup03/Goemon64Recomp3D/releases/download/rolling/Goemon64Recompiled3D-windows-b0e40a6.zip",
+      "name": "Goemon64Recompiled3D-windows-3f1013a.zip",
+      "size": 24339028,
+      "digest": "sha256:780b6c1fa06e4b7c364d78dab579a8181a85b6f0078edc5ffe11a8f67ff7e766",
+      "browser_download_url": "https://github.com/oneup03/Goemon64Recomp3D/releases/download/rolling/Goemon64Recompiled3D-windows-3f1013a.zip",
       "platform": "windows"
     },
     {
-      "name": "Goemon64Recompiled3D-linux-x64-b0e40a6.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/oneup03/Goemon64Recomp3D/releases/download/rolling/Goemon64Recompiled3D-linux-x64-b0e40a6.tar.gz",
+      "name": "Goemon64Recompiled3D-linux-x64-3f1013a.tar.gz",
+      "size": 14718563,
+      "digest": "sha256:192e1e128f2dfbb5497ad6ab359e9ea0d29171758823becb88d335d42a6f2494",
+      "browser_download_url": "https://github.com/oneup03/Goemon64Recomp3D/releases/download/rolling/Goemon64Recompiled3D-linux-x64-3f1013a.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5cd80fdb3c4f3307249edb8aa034d02d12246f4ac7532d92fd97dca32f1e5d37\"",
+    "fetched_at": "2026-12-11T07:36:46.160Z",
+    "description": "An unofficial PC port of Mystical Ninja Starring Goemon achieved via static recompilation.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-14T05:20:27.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "akratch/goldenballoon",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"25d965b4f0701515f419095537fafb3e4be0247831be5df07897091c6a290797\"",
+  "fetched_at": "2026-12-11T07:24:14.443Z",
   "tag_name": "v1.8.0",
-  "name": "v1.8.0",
+  "name": "Golden Balloon 1.8.0",
   "published_at": "2026-10-13T22:03:19.000Z",
   "assets": [
     {
       "name": "Golden-Balloon-1.8.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 31898069,
+      "digest": "sha256:98ab31dd7108e478cc1469b3cbcce05e321b97b16a06035c2ea99c2122f2b0e1",
       "browser_download_url": "https://github.com/akratch/goldenballoon/releases/download/v1.8.0/Golden-Balloon-1.8.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Golden-Balloon-1.8.0-linux-x86_64.AppImage",
+      "size": 42510840,
+      "digest": "sha256:7c0fd8912f35d455e9c3c4892e53561a42b608547dac8e7df2c861d9a2df9bb3",
+      "browser_download_url": "https://github.com/akratch/goldenballoon/releases/download/v1.8.0/Golden-Balloon-1.8.0-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Golden-Balloon-1.8.0-macos-arm64-unsigned.dmg",
+      "size": 24613822,
+      "digest": "sha256:a2218d8071cb4368f4e94879562fb9c3d19fae2559f27a8191deb1357c1b7e31",
+      "browser_download_url": "https://github.com/akratch/goldenballoon/releases/download/v1.8.0/Golden-Balloon-1.8.0-macos-arm64-unsigned.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bb3342cf233fcf27887255bddf06ce9b7e4c3e8889e8946b3324c03096ec2bc6\"",
+    "fetched_at": "2026-12-11T07:24:14.443Z",
+    "description": "Golden Balloon — a native + browser port of the 1997 Nintendo 64 kart racer, built from the decompilation. Bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-15T03:44:22.000Z",
+    "archived": false
+  }
 }

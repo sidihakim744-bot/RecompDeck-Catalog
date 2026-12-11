@@ -1,18 +1,46 @@
 {
   "repository": "monscriser/HydroThunderPORT",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"77d4c609cfde0cd30c52bb40fa905c1b3f29cbc7377391332686c3de44950289\"",
+  "fetched_at": "2026-12-11T07:34:51.744Z",
   "tag_name": "v1.3.0-finalbuild",
-  "name": "v1.3.0-finalbuild",
+  "name": "Hydro Thunder Hurricane: Recompiled — FINAL BUILD",
   "published_at": "2026-11-12T10:03:40.000Z",
   "assets": [
     {
       "name": "Hydro-Thunder-FINAL-BUILD-Windows-PGO.zip",
-      "size": null,
-      "digest": null,
+      "size": 32864027,
+      "digest": "sha256:a4fa88bbaff0d9ad3d4249395b899444c9be0a0b2c51f42c552db5be3fe6dad3",
       "browser_download_url": "https://github.com/monscriser/HydroThunderPORT/releases/download/v1.3.0-finalbuild/Hydro-Thunder-FINAL-BUILD-Windows-PGO.zip",
       "platform": "windows"
+    },
+    {
+      "name": "HydroThunder-FINAL-BUILD-Linux-PGO.AppImage",
+      "size": 27023864,
+      "digest": "sha256:34a4c29605119215e196547271f1b95dbfc481287a1e734808db5bdc6893f3c9",
+      "browser_download_url": "https://github.com/monscriser/HydroThunderPORT/releases/download/v1.3.0-finalbuild/HydroThunder-FINAL-BUILD-Linux-PGO.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0e276cb59cd726cb02eef49eb89974e68a6443a0a612f0160420f0f8891c2984\"",
+    "fetched_at": "2026-12-11T07:34:51.744Z",
+    "description": "Unofficial native PC port of Hydro Thunder Hurricane (Xbox 360) for Windows & Linux — static recompilation with ReXGlue, Vulkan. FINAL BUILD available.",
+    "homepage": "https://monscriser.github.io/HydroThunderPORT/",
+    "license": null,
+    "topics": [
+      "hydro-thunder",
+      "hydro-thunder-hurricane",
+      "hydrothunderport",
+      "linux-gaming",
+      "pc-port",
+      "rexglue",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-24T19:52:47.000Z",
+    "archived": false
+  }
 }

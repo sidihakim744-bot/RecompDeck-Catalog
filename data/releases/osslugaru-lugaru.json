@@ -1,18 +1,40 @@
 {
   "repository": "osslugaru/lugaru",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ce18628760a60ccb6888d4e5c5d9522218e187bcbc2927f63f9d70702f46435b\"",
+  "fetched_at": "2026-12-11T07:37:13.127Z",
   "tag_name": "1.2",
-  "name": "1.2",
+  "name": "Lugaru HD 1.2",
   "published_at": "2020-09-29T09:28:10.000Z",
   "assets": [
     {
       "name": "Lugaru-1.2-Windows32.zip",
-      "size": null,
+      "size": 48352589,
       "digest": null,
       "browser_download_url": "https://github.com/osslugaru/lugaru/releases/download/1.2/Lugaru-1.2-Windows32.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Lugaru-1.2-Linux64.zip",
+      "size": 39185022,
+      "digest": null,
+      "browser_download_url": "https://github.com/osslugaru/lugaru/releases/download/1.2/Lugaru-1.2-Linux64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"384cf62434feb890b366537cf4b6cffcce8f5dec27f77ba9b19f4ca846a6c99c\"",
+    "fetched_at": "2026-12-11T07:37:13.127Z",
+    "description": "Read-only GitHub mirror of Lugaru, hosted on GitLab. Please contribute there.",
+    "homepage": "https://gitlab.com/osslugaru/lugaru",
+    "license": "GPL-2.0",
+    "topics": [
+      "cross-platform",
+      "game",
+      "lugaru",
+      "wolfire"
+    ],
+    "pushed_at": "2020-11-06T09:48:21.000Z",
+    "archived": false
+  }
 }

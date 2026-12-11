@@ -1,18 +1,35 @@
 {
   "repository": "sageajnz-create/WhackedRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"72b8a735e72cefebf1bd8935a2bf8c984c1cd771d35a411689858a5158e9dfe7\"",
+  "fetched_at": "2026-12-11T07:39:16.077Z",
   "tag_name": "v1.0.4",
   "name": "v1.0.4",
   "published_at": "2026-11-28T09:40:16.000Z",
   "assets": [
     {
       "name": "WhackedRecomp-v1.0.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16110375,
+      "digest": "sha256:471c075480a9ff3727d37956bd02454a8d9665e99f99659b8f5ab8e8a08e6eaa",
       "browser_download_url": "https://github.com/sageajnz-create/WhackedRecomp/releases/download/v1.0.4/WhackedRecomp-v1.0.4-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "WhackedRecomp-v1.0.4-Linux-x64.AppImage",
+      "size": 13531640,
+      "digest": "sha256:9cbd618295859e0d735ed870da3181e81167bb8ceb61979b4d8a223a5312d47e",
+      "browser_download_url": "https://github.com/sageajnz-create/WhackedRecomp/releases/download/v1.0.4/WhackedRecomp-v1.0.4-Linux-x64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0c6fab6e474b8e07c9209b4b3bbcd4eb720cc18a7179441813fce6601316408a\"",
+    "fetched_at": "2026-12-11T07:39:16.077Z",
+    "description": "Static x86-to-x64 recompilation of Whacked! (Original Xbox, 2002) for Windows and Linux (Bring Your Own Game)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-28T09:40:16.000Z",
+    "archived": false
+  }
 }

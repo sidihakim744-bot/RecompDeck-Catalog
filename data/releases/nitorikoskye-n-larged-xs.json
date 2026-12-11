@@ -1,25 +1,42 @@
 {
   "repository": "NitorikoSkye/N-Larged-XS",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"89c1cc0e6b5ca59094ad124cd30ec0ea2888b435e5566f2aec48f4dadc1c88db\"",
+  "fetched_at": "2026-12-11T07:36:05.474Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "N. Larged XS 1.0",
   "published_at": "2026-11-24T23:12:35.000Z",
   "assets": [
     {
       "name": "N-Larged-XS-v1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4145637,
+      "digest": "sha256:066c964c2d716fed838194e0008fed09859a166fc01fc71f6ca3ebfce368b5ea",
       "browser_download_url": "https://github.com/NitorikoSkye/N-Larged-XS/releases/download/v1.0.0/N-Larged-XS-v1.0.0-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "N-Larged-XS-v1.0.0-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 2238541,
+      "digest": "sha256:470220088cc137f331da085cc85bc7fe78206eb5533736e6d30af49f3e925b9f",
       "browser_download_url": "https://github.com/NitorikoSkye/N-Larged-XS/releases/download/v1.0.0/N-Larged-XS-v1.0.0-Linux-x64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "NLargedXS-v1.0.0.apk",
+      "size": 8357889,
+      "digest": "sha256:b595707c1fada7280f8bc7f07ca87e9891b241e3ccbcf37104ebc280973bbb5c",
+      "browser_download_url": "https://github.com/NitorikoSkye/N-Larged-XS/releases/download/v1.0.0/NLargedXS-v1.0.0.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"20812f6e631d5b21f178302ed1554351da51b7fafd5e3f1173b63e120787bee6\"",
+    "fetched_at": "2026-12-11T07:36:05.474Z",
+    "description": "PC Port of Crash Bandicoot XS / The Huge Adventure",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T20:49:13.000Z",
+    "archived": false
+  }
 }

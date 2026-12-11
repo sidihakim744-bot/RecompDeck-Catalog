@@ -1,25 +1,50 @@
 {
   "repository": "Mango77x/MHForever",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.15.0",
-  "name": "v0.15.0",
-  "published_at": "2026-12-09T18:10:22.000Z",
+  "etag": "W/\"2aec6e33b3ef0d1197b8ec8a99ce54ca21731c6a5f40a4a3718a4ce2e899d1cc\"",
+  "fetched_at": "2026-12-11T07:34:03.033Z",
+  "tag_name": "v0.16.0",
+  "name": "MHForever 0.16.0: Android preview and hold to gather",
+  "published_at": "2026-12-10T18:09:11.000Z",
   "assets": [
     {
-      "name": "MHForever-0.15.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Mango77x/MHForever/releases/download/v0.15.0/MHForever-0.15.0-windows-x64.zip",
+      "name": "MHForever-0.16.0-windows-x64.zip",
+      "size": 612777197,
+      "digest": "sha256:65b8d96a4363d116b203b08b4348a81d1c7116dd49f86965996cf8eecfae0402",
+      "browser_download_url": "https://github.com/Mango77x/MHForever/releases/download/v0.16.0/MHForever-0.16.0-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "MHForever-0.15.0-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Mango77x/MHForever/releases/download/v0.15.0/MHForever-0.15.0-linux-x64.tar.gz",
+      "name": "MHForever-0.16.0-linux-x64.tar.gz",
+      "size": 587902490,
+      "digest": "sha256:3c94d026af5889602969bde868e7acad1480e2091927deb062c8036113cdea2a",
+      "browser_download_url": "https://github.com/Mango77x/MHForever/releases/download/v0.16.0/MHForever-0.16.0-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6c55f7f551616b7746bc64c2188b134e966e9e89e696fa815657cfe60f24d99f\"",
+    "fetched_at": "2026-12-11T07:34:03.033Z",
+    "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2 and Freedom Unite (PSP), plus 4 Ultimate and 4G (3DS) in preview. No emulator. Bring your own copy.",
+    "homepage": "https://mango77x.github.io/MHForever-site/",
+    "license": "GPL-3.0",
+    "topics": [
+      "3ds",
+      "android",
+      "game-preservation",
+      "linux",
+      "mhfu",
+      "monster-hunter",
+      "monster-hunter-4-ultimate",
+      "monster-hunter-freedom",
+      "monster-hunter-freedom-2",
+      "monster-hunter-freedom-unite",
+      "pc-port",
+      "psp",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T18:40:29.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Matt-code-d/Saw2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c4e81fe14be6b2c91fef9cdc2ef8d07d97fd47f7aeafb3f62567d18e6ea0f812\"",
+  "fetched_at": "2026-12-11T07:34:15.133Z",
   "tag_name": "v0.1.10",
-  "name": "v0.1.10",
+  "name": "Saw2Recomp 0.1.10",
   "published_at": "2026-11-04T17:17:03.000Z",
   "assets": [
     {
       "name": "Saw2Recomp-0.1.10-win-amd64.zip",
-      "size": null,
-      "digest": null,
+      "size": 184761966,
+      "digest": "sha256:75c9b35a8ad4efe0a20d9e9493ec2699a9b1005910771d868b201728fae66708",
       "browser_download_url": "https://github.com/Matt-code-d/Saw2Recomp/releases/download/v0.1.10/Saw2Recomp-0.1.10-win-amd64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ea4074be23aea61f84037fe7217a1e327e51a3ffe82b287b9bdddba38e22e85f\"",
+    "fetched_at": "2026-12-11T07:34:15.133Z",
+    "description": "Unofficial native PC recompilation of Saw II: Flesh & Blood (Xbox 360) using ReXGlue — BYO ISO.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-04T17:17:03.000Z",
+    "archived": false
+  }
 }

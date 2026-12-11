@@ -1,10 +1,49 @@
 {
   "repository": "mbracali/prj-gd-engine",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b5b6d14249c6b36bdb98b37381b628d379f57972059c84e3e5ccb40a742066a3\"",
+  "fetched_at": "2026-12-11T07:34:29.023Z",
   "tag_name": "gdul/v1.1.18",
-  "name": "gdul/v1.1.18",
+  "name": "Guitar Dream Universal Launcher 1.1.18",
   "published_at": "2026-11-29T18:15:55.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "gdul-1.1.18-windows-x86_64.zip",
+      "size": 110670599,
+      "digest": "sha256:2cfcaf9ecfe6a37274e9c7537b5ae21bfb520cddead902a0a58ab8bba946c688",
+      "browser_download_url": "https://github.com/mbracali/prj-gd-engine/releases/download/gdul/v1.1.18/gdul-1.1.18-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "gdul-1.1.18-steamdeck-x86_64.tar.gz",
+      "size": 99872490,
+      "digest": "sha256:cfa551bcecbe1cdb619baa13dc83d1362a72d96721096a072d1552193c6803d1",
+      "browser_download_url": "https://github.com/mbracali/prj-gd-engine/releases/download/gdul/v1.1.18/gdul-1.1.18-steamdeck-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "gdul-1.1.18-macos-arm64.zip",
+      "size": 43529274,
+      "digest": "sha256:7a38fd2468f944d47bea48e99c411cd5b69e63ef3b757e4ba12900b988bee3c6",
+      "browser_download_url": "https://github.com/mbracali/prj-gd-engine/releases/download/gdul/v1.1.18/gdul-1.1.18-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "gdul-1.1.18-android-arm64.apk",
+      "size": 33777335,
+      "digest": "sha256:0d0d3ca48001455647aea724f586ae777793e4d7b780cea2a95bebb687f117d7",
+      "browser_download_url": "https://github.com/mbracali/prj-gd-engine/releases/download/gdul/v1.1.18/gdul-1.1.18-android-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"86979ec8717dd8be5170736ed062854eb52fdb34a2522aa91fc4ffddfd760941\"",
+    "fetched_at": "2026-12-11T07:34:29.023Z",
+    "description": "This repo contains re-implementations of guitar musical games",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T22:27:48.000Z",
+    "archived": false
+  }
 }

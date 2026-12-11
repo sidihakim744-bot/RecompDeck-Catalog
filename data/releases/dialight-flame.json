@@ -1,18 +1,33 @@
 {
   "repository": "DiaLight/Flame",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8f470d6a93020723726537a875bacce08159ef537d2ff4ae340992aa6b273486\"",
+  "fetched_at": "2026-12-11T07:27:54.295Z",
   "tag_name": "v260206",
-  "name": "v260206",
+  "name": "Flame bugfixes",
   "published_at": "2026-02-05T00:04:24.000Z",
   "assets": [
     {
       "name": "Flame-1.7.0-260228.zip",
-      "size": null,
-      "digest": null,
+      "size": 2962119,
+      "digest": "sha256:93b39c2e1714545b2696262cee35d74987024563731233644d1599f758ddee5c",
       "browser_download_url": "https://github.com/DiaLight/Flame/releases/download/v260206/Flame-1.7.0-260228.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fc5ae07baf924ce6448d329e98ac87ed46997edf9acda5759daedded84cde358\"",
+    "fetched_at": "2026-12-11T07:27:54.295Z",
+    "description": "Dungeon Keeper II partial recompilation with bug fixes",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "dk2",
+      "dungeon-keeper",
+      "dungeon-keeper-2",
+      "dungeon-keeper-ii"
+    ],
+    "pushed_at": "2026-11-08T02:37:05.000Z",
+    "archived": false
+  }
 }

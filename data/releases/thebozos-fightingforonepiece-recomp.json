@@ -1,18 +1,28 @@
 {
   "repository": "TheBozos/FightingForOnePiece_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bc718077cb21c292440886febdf5253eb16bb8d1c362f1b2d63a35b07e9b282c\"",
+  "fetched_at": "2026-12-11T07:41:45.287Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "FightingForOnePiece_Recomp 0.2.0",
   "published_at": "2026-12-09T13:29:57.000Z",
   "assets": [
     {
       "name": "FightingForOnePiece_Recomp-0.2.0-linux.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 14705242,
+      "digest": "sha256:dcf569f4db5bd365587dc8ebb03e6bb7b5fda7470d3c376d50613b96503638aa",
       "browser_download_url": "https://github.com/TheBozos/FightingForOnePiece_Recomp/releases/download/v0.2.0/FightingForOnePiece_Recomp-0.2.0-linux.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5d81d993aeb5ada0df09351f96fed1530a2facc361a9074c64417dd891011f20\"",
+    "fetched_at": "2026-12-11T07:41:45.287Z",
+    "description": "Fighting for One Piece (Japan) static recompilation with PS2Recomp - configs, overrides, notes (no game data)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T13:20:41.000Z",
+    "archived": false
+  }
 }

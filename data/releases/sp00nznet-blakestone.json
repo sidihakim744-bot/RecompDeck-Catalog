@@ -1,32 +1,51 @@
 {
   "repository": "sp00nznet/blakestone",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"383535222b66f9e1ea84aae0acbb399f90138a5cf9cb306659f098bff7e72991\"",
+  "fetched_at": "2026-12-11T07:40:25.092Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "v0.2.0 — Linux and macOS",
   "published_at": "2026-10-22T09:30:23.000Z",
   "assets": [
     {
       "name": "BlakeStone-Recomp-Installer-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 19209216,
+      "digest": "sha256:ac572a807ba52bd8d7ac6008543fe0c8d5ca0ef2aed75772c485a2547cc8d623",
       "browser_download_url": "https://github.com/sp00nznet/blakestone/releases/download/v0.2.0/BlakeStone-Recomp-Installer-windows-x64.exe",
       "platform": "windows"
     },
     {
       "name": "BlakeStone-Recomp-Installer-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9642375,
+      "digest": "sha256:fed722833658547d24e148608b40c3b713ec6b3a49b72b5cb45ade99332e6dea",
       "browser_download_url": "https://github.com/sp00nznet/blakestone/releases/download/v0.2.0/BlakeStone-Recomp-Installer-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "BlakeStone-Recomp-Installer-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9539475,
+      "digest": "sha256:47625a3c0e6a8973cd9a83a1bb087e1efb04a8670f9b802651f4b9be40e990e0",
       "browser_download_url": "https://github.com/sp00nznet/blakestone/releases/download/v0.2.0/BlakeStone-Recomp-Installer-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8fff2ab191931378b24f8760b2c5eca5d25fbdaa706bf860d3424c66badfc1d4\"",
+    "fetched_at": "2026-12-11T07:40:25.092Z",
+    "description": "Blake Stone: Aliens of Gold + Planet Strike, statically recompiled from the DOS executables to native Windows (pcrecomp). Bring your own game files.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "blake-stone",
+      "dos",
+      "game-preservation",
+      "pcrecomp",
+      "recomp",
+      "reverse-engineering",
+      "static-recompilation",
+      "wolfenstein-engine"
+    ],
+    "pushed_at": "2026-11-03T17:38:38.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,38 @@
 {
   "repository": "DescentDevelopers/Descent3",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4e60e7e051df9e2e4306976b65b576cdd5e49a9c60660fb3d0a01bb829486ca9\"",
+  "fetched_at": "2026-12-11T07:27:49.350Z",
   "tag_name": "v1.5.0",
   "name": "v1.5.0",
   "published_at": "2024-08-16T21:53:12.000Z",
   "assets": [
     {
       "name": "Descent3_Release_Windows-x64.zip",
-      "size": null,
+      "size": 13236023,
       "digest": null,
       "browser_download_url": "https://github.com/DescentDevelopers/Descent3/releases/download/v1.5.0/Descent3_Release_Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Descent3_Release_Linux-x64.zip",
-      "size": null,
+      "size": 7904720,
       "digest": null,
       "browser_download_url": "https://github.com/DescentDevelopers/Descent3/releases/download/v1.5.0/Descent3_Release_Linux-x64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"167546b5c9350dc93beb17e8c700724e779aa26e9f8062aaaf0b510e2e1f184d\"",
+    "fetched_at": "2026-12-11T07:27:49.350Z",
+    "description": "Descent 3 by Outrage Entertainment",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "cplusplus",
+      "game-engine"
+    ],
+    "pushed_at": "2026-11-24T17:41:38.000Z",
+    "archived": false
+  }
 }

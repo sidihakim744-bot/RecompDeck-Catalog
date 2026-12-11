@@ -1,25 +1,42 @@
 {
   "repository": "apexJCL/blinx2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2d745fa095a1e0bb8e2f0451cedad5e5abdf256ce2d0727c75ff84251c6ba9e6\"",
+  "fetched_at": "2026-12-11T07:25:08.022Z",
   "tag_name": "v2026.12.2",
   "name": "v2026.12.2",
   "published_at": "2026-12-10T04:36:34.000Z",
   "assets": [
     {
       "name": "blinx2-wizard-v2026.12.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12619630,
+      "digest": "sha256:2036066931175fbc9cbd9dc6cca6b633605737d67b5544e09e9c6c11aee65a21",
       "browser_download_url": "https://github.com/apexJCL/blinx2-recomp/releases/download/v2026.12.2/blinx2-wizard-v2026.12.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "blinx2-wizard-v2026.12.2-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 12505210,
+      "digest": "sha256:f1a9678f1f9cd10942c1a3e55f91fc9b51a1af82ccef440d406fc476b330c6f2",
       "browser_download_url": "https://github.com/apexJCL/blinx2-recomp/releases/download/v2026.12.2/blinx2-wizard-v2026.12.2-linux-x64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "blinx2-wizard-v2026.12.2-macos-arm64.zip",
+      "size": 24298732,
+      "digest": "sha256:1b1451d5299b090ab3b14ea077cd83ac936262022f473b89648f5ce6b151f4a1",
+      "browser_download_url": "https://github.com/apexJCL/blinx2-recomp/releases/download/v2026.12.2/blinx2-wizard-v2026.12.2-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a75048a577fee7664fbbe7b2dadc510c1e7297bb1c1c8d70f1156eebe01f7e29\"",
+    "fetched_at": "2026-12-11T07:25:08.022Z",
+    "description": "BLiNX 2 recompilation effort using xbox’s recomp tools",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T04:31:40.000Z",
+    "archived": false
+  }
 }

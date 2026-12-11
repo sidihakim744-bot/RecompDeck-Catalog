@@ -1,18 +1,40 @@
 {
   "repository": "naparuba-retro/tmnt-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"530e8616aa51607c499de84b67b9c187149fab1916471e144b409f086f46a9c1\"",
+  "fetched_at": "2026-12-11T07:35:44.096Z",
   "tag_name": "v1.8.0",
   "name": "v1.8.0",
   "published_at": "2026-11-25T06:05:10.000Z",
   "assets": [
     {
       "name": "tmnt-1.8.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 525529,
+      "digest": "sha256:cccb7f1bae03843872096aca914953c3d4151220f778876f8b4837ba0dfce24c",
       "browser_download_url": "https://github.com/naparuba-retro/tmnt-recomp/releases/download/v1.8.0/tmnt-1.8.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "tmnt-1.8.0-linux-x64.tar.gz",
+      "size": 428589,
+      "digest": "sha256:96f0c8e2e1073583d8f00ce4ea45601e5a2c54e549f1fb80ac8fc84ea56046d4",
+      "browser_download_url": "https://github.com/naparuba-retro/tmnt-recomp/releases/download/v1.8.0/tmnt-1.8.0-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d6f02d125b76961631c030552a92d1053d2819402166b213f678e7ac5d11dd5a\"",
+    "fetched_at": "2026-12-11T07:35:44.096Z",
+    "description": "Recompilation of the TMNT nes game into C",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "c",
+      "decompilation",
+      "nes",
+      "tmnt"
+    ],
+    "pushed_at": "2026-11-25T06:03:37.000Z",
+    "archived": false
+  }
 }

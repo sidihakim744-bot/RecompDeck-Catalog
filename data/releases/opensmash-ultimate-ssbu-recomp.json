@@ -1,18 +1,28 @@
 {
   "repository": "OpenSmash-Ultimate/ssbu-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:37:04.778Z",
   "tag_name": "runtime-6de107d",
-  "name": "runtime-6de107d",
+  "name": "Prebuilt runtime 6de107d",
   "published_at": "2026-10-21T18:31:35.000Z",
   "assets": [
     {
       "name": "ssbu-runtime-6de107db53.zip",
-      "size": null,
-      "digest": null,
+      "size": 4919177,
+      "digest": "sha256:6432fd0aab76811032683e4e148631187ab8e5db06ecfeda74fa0ed71eeb9c8e",
       "browser_download_url": "https://github.com/OpenSmash-Ultimate/ssbu-recomp/releases/download/runtime-6de107d/ssbu-runtime-6de107db53.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d83f2dc7e13d466732f060924e12738ca854455c3f347489b8ee458b774c394a\"",
+    "fetched_at": "2026-12-11T07:37:04.778Z",
+    "description": "Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and runtime only, bring your own dump",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-13T14:13:46.000Z",
+    "archived": false
+  }
 }

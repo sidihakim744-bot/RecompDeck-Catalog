@@ -1,32 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/armored-core-project-phantasma-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ef4484f2510ad5fa757a0204f15c8cb888ee591da17f49012bce52101dea2002\"",
+  "fetched_at": "2026-12-11T07:24:26.342Z",
   "tag_name": "v0.1.3",
   "name": "v0.1.3",
   "published_at": "2026-11-15T16:43:00.000Z",
   "assets": [
     {
       "name": "armoredcoreprojectphantasma-0.1.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47745646,
+      "digest": "sha256:27cff02a12950862c09feba639c0903ddd8131ab4320ebf15aa0fc074a1ddc80",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/armored-core-project-phantasma-recomp/releases/download/v0.1.3/armoredcoreprojectphantasma-0.1.3-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "armoredcoreprojectphantasma-0.1.3-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 45632283,
+      "digest": "sha256:12acbeedc03123d35d7983ef6939c5a8ef6dad26c612c4d6fa011c6d7e34840e",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/armored-core-project-phantasma-recomp/releases/download/v0.1.3/armoredcoreprojectphantasma-0.1.3-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "armoredcoreprojectphantasma-0.1.3-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43990704,
+      "digest": "sha256:8d5de379c6809e75d4e9e498d75ebf273ec3c14afd5a53d27dd34ffc57f562fe",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/armored-core-project-phantasma-recomp/releases/download/v0.1.3/armoredcoreprojectphantasma-0.1.3-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"57468d8cf9d2dfc840310bf6b0fa2d61cad95dc142e0c9ba201cdfe644ccb91a\"",
+    "fetched_at": "2026-12-11T07:24:26.342Z",
+    "description": "Static recompilation of Armored Core: Project Phantasma (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:18:50.000Z",
+    "archived": false
+  }
 }

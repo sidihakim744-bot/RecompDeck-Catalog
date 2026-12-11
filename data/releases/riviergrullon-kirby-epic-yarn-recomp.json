@@ -1,18 +1,35 @@
 {
   "repository": "RivierGrullon/kirby-epic-yarn-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"80ef81f6c26fe4e16bc1b1283c3471480dc295f310ffa7cd727b0b430bbf866b\"",
+  "fetched_at": "2026-12-11T07:39:00.504Z",
   "tag_name": "v0.2.8",
   "name": "v0.2.8",
   "published_at": "2026-12-02T14:46:45.000Z",
   "assets": [
     {
       "name": "Kirby-Setup-0.2.8-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 78842859,
+      "digest": "sha256:1c075d9a9eec7334e0e48fc9c284499cc66f179f953727dbe41092585c5dd73c",
       "browser_download_url": "https://github.com/RivierGrullon/kirby-epic-yarn-recomp/releases/download/v0.2.8/Kirby-Setup-0.2.8-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Kirby-Setup-0.2.8-linux-x86_64.tar.gz",
+      "size": 138440977,
+      "digest": "sha256:1092ad4928a7e840f18e5e5f133f28d0e061b7f7100ba7f4a9ca7fd915c6155d",
+      "browser_download_url": "https://github.com/RivierGrullon/kirby-epic-yarn-recomp/releases/download/v0.2.8/Kirby-Setup-0.2.8-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"47cdd0f4e1106e6276b290402bec64204ee97cae1d2282359bd82d3f264115a6\"",
+    "fetched_at": "2026-12-11T07:39:00.504Z",
+    "description": "Native recompilation for Kirby's Epic Yarn (RK5E01). Requires your own game dump.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T01:16:18.000Z",
+    "archived": false
+  }
 }

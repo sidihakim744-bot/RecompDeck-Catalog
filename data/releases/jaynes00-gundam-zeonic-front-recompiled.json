@@ -1,18 +1,28 @@
 {
   "repository": "Jaynes00/Gundam-Zeonic-Front-Recompiled",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:31:38.265Z",
   "tag_name": "v1.0.1-rc6.11",
-  "name": "v1.0.1-rc6.11",
+  "name": "Gundam Zeonic Front Recompiled RC6 Build v11 (1.0.1-rc6.11)",
   "published_at": "2026-11-11T16:12:14.000Z",
   "assets": [
     {
       "name": "Gundam-Zeonic-Front-Recompiled-1.0.1-rc6.11.zip",
-      "size": null,
-      "digest": null,
+      "size": 9138565,
+      "digest": "sha256:ee7c61e3f4c6187f434676c2b643486b53a29e1f5c2223449a30eb7b451a3538",
       "browser_download_url": "https://github.com/Jaynes00/Gundam-Zeonic-Front-Recompiled/releases/download/v1.0.1-rc6.11/Gundam-Zeonic-Front-Recompiled-1.0.1-rc6.11.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dcbfb32d369aebe7f11c11ea247d6bedf9537d91082f3e940d39bf2dbb39fac6\"",
+    "fetched_at": "2026-12-11T07:31:38.265Z",
+    "description": "Gundam Zeonic Front (2001) Recompiled",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-11T16:12:14.000Z",
+    "archived": false
+  }
 }

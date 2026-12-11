@@ -1,18 +1,41 @@
 {
   "repository": "daid/EmptyEpsilon",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5610f4a687f4216908b8c05f58eb2eb3211be4c078f5e955079f7a8ae3c377c5\"",
+  "fetched_at": "2026-12-11T07:27:20.176Z",
   "tag_name": "EE-2024.12.08",
-  "name": "EE-2024.12.08",
+  "name": null,
   "published_at": "2024-12-08T21:24:17.000Z",
   "assets": [
     {
       "name": "Win32_EmptyEpsilon_EE-2024.12.08.zip",
-      "size": null,
+      "size": 276960294,
       "digest": null,
       "browser_download_url": "https://github.com/daid/EmptyEpsilon/releases/download/EE-2024.12.08/Win32_EmptyEpsilon_EE-2024.12.08.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Android64_EmptyEpsilon-arm64-v8a_EE-2024.12.08.apk",
+      "size": 287868606,
+      "digest": null,
+      "browser_download_url": "https://github.com/daid/EmptyEpsilon/releases/download/EE-2024.12.08/Android64_EmptyEpsilon-arm64-v8a_EE-2024.12.08.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8201d89a86f9012e115dee2a08a41c40b377191166061d92a841cda9bed4ad57\"",
+    "fetched_at": "2026-12-11T07:27:20.176Z",
+    "description": "Open source bridge simulator. Build with the SeriousProton engine.",
+    "homepage": "https://daid.github.io/EmptyEpsilon/",
+    "license": "GPL-2.0",
+    "topics": [
+      "artemis",
+      "cpp",
+      "emptyepsilon",
+      "game",
+      "multiplayer"
+    ],
+    "pushed_at": "2026-12-10T20:00:52.000Z",
+    "archived": false
+  }
 }

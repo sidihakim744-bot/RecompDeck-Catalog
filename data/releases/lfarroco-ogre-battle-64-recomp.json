@@ -1,18 +1,35 @@
 {
   "repository": "lfarroco/ogre-battle-64-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2e1b2804db511a53bae75f89898a71a437762ca24dfb3267a0c62505562c4ac8\"",
+  "fetched_at": "2026-12-11T07:33:27.910Z",
   "tag_name": "v0.9.1",
   "name": "v0.9.1",
   "published_at": "2026-11-03T13:26:58.000Z",
   "assets": [
     {
       "name": "ogre-battle-64-recomp-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 17239840,
+      "digest": "sha256:183ca5e7289e0996934a739c54586b508f201815a9f13ac20bf27e1dfeb552ea",
       "browser_download_url": "https://github.com/lfarroco/ogre-battle-64-recomp/releases/download/v0.9.1/ogre-battle-64-recomp-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ogre-battle-64-recomp-linux-x86_64.tar.gz",
+      "size": 9852782,
+      "digest": "sha256:a5ea02460ab8c1c89bfc5e78fe153d4af3d794b88211c31bcc08937f9d48e236",
+      "browser_download_url": "https://github.com/lfarroco/ogre-battle-64-recomp/releases/download/v0.9.1/ogre-battle-64-recomp-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e9bc53b881952176c513467d23650608ca7368967cb30913c13d25889f5493f9\"",
+    "fetched_at": "2026-12-11T07:33:27.910Z",
+    "description": "Recompilation project for the game \"Ogre Battle 64: Person of Lordly Caliber\"",
+    "homepage": "https://lfarroco.github.io/ogre-battle-64-recomp/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T20:50:52.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "shihabal3amri/tekken-tag-tournament-2-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a55a98679a3b3f3fe8e44234c97234daefa0df23f0fba0e47f41843f03de9d57\"",
+  "fetched_at": "2026-12-11T07:39:54.108Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "v0.2.0 - Online 2v2 PAIR PLAY, Ranked Match over Steam, rematch menu, Graphics Settings, DLC music and movies",
   "published_at": "2026-11-09T16:20:16.000Z",
   "assets": [
     {
       "name": "ttt2_setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 67759616,
+      "digest": "sha256:35d2e4963f99334a367be5bcbed38916009a49c6afb5af505150dc0b51430c29",
       "browser_download_url": "https://github.com/shihabal3amri/tekken-tag-tournament-2-pc/releases/download/v0.2.0/ttt2_setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d1ab4e6b22d5e6fb31769ff3b3c626035e6777053f9faa682d6375ef79d6d787\"",
+    "fetched_at": "2026-12-11T07:39:54.108Z",
+    "description": "Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data - the installer builds the game from your own disc image and Title Update 3.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-09T16:20:15.000Z",
+    "archived": false
+  }
 }

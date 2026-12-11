@@ -1,18 +1,42 @@
 {
   "repository": "craigshaw/FZeroRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e68999bb7abec0e43f728c8d5098c1ead63be60d69d6051b93528407d567c830\"",
+  "fetched_at": "2026-12-11T07:27:08.020Z",
   "tag_name": "v0.6.0",
-  "name": "v0.6.0",
+  "name": "F-Zero Recomp v0.6.0",
   "published_at": "2026-10-17T20:12:52.000Z",
   "assets": [
     {
       "name": "FZeroRecomp-v0.6.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4441359,
+      "digest": "sha256:f3f2fd443c90c097fc281464fbfef7182eef5c557c3ef135f4689f4161c1b47a",
       "browser_download_url": "https://github.com/craigshaw/FZeroRecomp/releases/download/v0.6.0/FZeroRecomp-v0.6.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "FZeroRecomp-v0.6.0-Linux-x64.tar.gz",
+      "size": 5407126,
+      "digest": "sha256:522dbff671e07b0e5fbfb16538fef2bd6993aeb2ed1dfea698bf55a460b405a5",
+      "browser_download_url": "https://github.com/craigshaw/FZeroRecomp/releases/download/v0.6.0/FZeroRecomp-v0.6.0-Linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "FZeroRecomp-v0.6.0-macOS-arm64.zip",
+      "size": 6148103,
+      "digest": "sha256:3ba7dbc7483aeed91871e9d4e9f2ad6ccbd672413ae483770c3566396699ff6a",
+      "browser_download_url": "https://github.com/craigshaw/FZeroRecomp/releases/download/v0.6.0/FZeroRecomp-v0.6.0-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"67a96072bb93dd8742514461d63795d9bbdca914ab7f00c122a66139df121f41\"",
+    "fetched_at": "2026-12-11T07:27:08.020Z",
+    "description": "F-Zero recompiled",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-18T15:47:00.000Z",
+    "archived": false
+  }
 }

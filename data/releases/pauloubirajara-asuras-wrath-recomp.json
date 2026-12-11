@@ -1,10 +1,48 @@
 {
   "repository": "PauloUbirajara/asuras-wrath-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.4.8",
-  "name": "v0.4.8",
-  "published_at": "2026-12-07T00:07:53.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "etag": "W/\"5ccd7f2f58d24467cad113057979905a27e4a36e4bb525959ddec5d611a66a34\"",
+  "fetched_at": "2026-12-11T07:37:31.192Z",
+  "tag_name": "v0.4.9",
+  "name": "v0.4.9",
+  "published_at": "2026-12-11T01:24:44.000Z",
+  "assets": [
+    {
+      "name": "asuras-wrath-recomp-9c46c3f-windows-x86_64.zip",
+      "size": 49328485,
+      "digest": "sha256:91b2cb5cafbf91d16da7dddaf46956e754d35521144d1364f5a605adf1955ed7",
+      "browser_download_url": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/download/v0.4.9/asuras-wrath-recomp-9c46c3f-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "asuras-wrath-recomp-9c46c3f-linux-x86_64.tar.gz",
+      "size": 52437159,
+      "digest": "sha256:7ebcd8260d0edbbe6b45ba32565d8a75c4759f5dbd699255212f17c76ea6ae32",
+      "browser_download_url": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/download/v0.4.9/asuras-wrath-recomp-9c46c3f-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "asuras-wrath-recomp-9c46c3f-android-x86_64.apk",
+      "size": 65547331,
+      "digest": "sha256:a23c3ac444084a9ff94ae277ebb34a9927f990c0d5b288f2410e684f863fd34a",
+      "browser_download_url": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/download/v0.4.9/asuras-wrath-recomp-9c46c3f-android-x86_64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"88db2976a0ea5e4e319f96651f2f0530e5bf1a27236512bc8a9a9e78ea1c78bb\"",
+    "fetched_at": "2026-12-11T07:37:31.192Z",
+    "description": "Recomp of Asura's Wrath using RexGlue for PC (playable, dlc support, wip)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "ai-usage",
+      "recompilation",
+      "rexglue",
+      "rexglue-recomp",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-11T01:24:44.000Z",
+    "archived": false
+  }
 }

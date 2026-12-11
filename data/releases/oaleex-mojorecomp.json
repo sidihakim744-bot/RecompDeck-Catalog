@@ -1,18 +1,28 @@
 {
   "repository": "OAleex/MojoRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"72572dab0009f799475720de5eeece96ad1e2c7e839d456b4673b54ccb3bc086\"",
+  "fetched_at": "2026-12-11T07:36:26.174Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "MojoRecomp v1.1.0",
   "published_at": "2026-10-06T13:13:56.000Z",
   "assets": [
     {
       "name": "MojoRecomp-Launcher-1.1.0-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 70366305,
+      "digest": "sha256:1af9caba296964e2197ea4ff8add7bbf39744f399ef6a929baedc9a40857cdac",
       "browser_download_url": "https://github.com/OAleex/MojoRecomp/releases/download/v1.1.0/MojoRecomp-Launcher-1.1.0-windows-x64.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8c50762c1be74c58fe5f7d4bcafdc745c35c2739d5244393b3ffa8e37a8fb2d7\"",
+    "fetched_at": "2026-12-11T07:36:26.174Z",
+    "description": "A native PC recompilation project for the Crash Titans era.",
+    "homepage": null,
+    "license": "ISC",
+    "topics": [],
+    "pushed_at": "2026-10-06T13:13:24.000Z",
+    "archived": true
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "TechnicallyComputers/GundamWingEndlessDuelSNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "snes-unify-20261205",
-  "name": "snes-unify-20261205",
-  "published_at": "2026-12-05T21:28:50.000Z",
+  "etag": "W/\"11d1bae0bd9702debf707802d9b4f7846e02e70fa0f21f82de8cb64d1047b13b\"",
+  "fetched_at": "2026-12-11T07:41:20.114Z",
+  "tag_name": "v0.1.12",
+  "name": "Gundam Wing Endless Duel Recompiled v0.1.12",
+  "published_at": "2026-10-26T05:57:14.000Z",
   "assets": [
     {
-      "name": "gwed-0.1.11-snes-unify-windows-x86_64-complete-notices.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/TechnicallyComputers/GundamWingEndlessDuelSNESRecomp/releases/download/snes-unify-20261205/gwed-0.1.11-snes-unify-windows-x86_64-complete-notices.zip",
-      "platform": "windows"
+      "name": "gundamwingendlessduel-0.1.12-linux-x64.zip",
+      "size": 854550916,
+      "digest": "sha256:f77dd8003335f4fc7c5cee08a96a2a74fa334ab00e812621d3477039d18ab509",
+      "browser_download_url": "https://github.com/TechnicallyComputers/GundamWingEndlessDuelSNESRecomp/releases/download/v0.1.12/gundamwingendlessduel-0.1.12-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "gundamwingendlessduel-0.1.12-macos-arm64.zip",
+      "size": 117892873,
+      "digest": "sha256:da8592c467db359ce960964e5378166f041317cb46e6421f352b27a0906df436",
+      "browser_download_url": "https://github.com/TechnicallyComputers/GundamWingEndlessDuelSNESRecomp/releases/download/v0.1.12/gundamwingendlessduel-0.1.12-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"929bca54316c3852e06076e92f73c8f4222091657290680c4d6fd2f3fbefdff0\"",
+    "fetched_at": "2026-12-11T07:41:20.114Z",
+    "description": "Made with SNESrecomp, a Super Nintendo game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T20:13:07.000Z",
+    "archived": false
+  }
 }

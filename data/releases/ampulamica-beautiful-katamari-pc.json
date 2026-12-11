@@ -1,18 +1,38 @@
 {
   "repository": "AmPulaMica/Beautiful-Katamari-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"db53c6c691ce574660ff1acea61f2c61f0ff3d3dd5f4ceb08623852044421bf8\"",
+  "fetched_at": "2026-12-11T07:24:54.686Z",
   "tag_name": "0.10.0-alpha",
-  "name": "0.10.0-alpha",
+  "name": "Beautiful Katamari PC — v0.1.0-alpha",
   "published_at": "2026-12-06T22:22:20.000Z",
   "assets": [
     {
       "name": "Beautiful-Katamari-v0.1.0-alpha.zip",
-      "size": null,
-      "digest": null,
+      "size": 18382381,
+      "digest": "sha256:34a68b42627d552aac66909368eb398d17d19efd0187ea450e90f60f699402a8",
       "browser_download_url": "https://github.com/AmPulaMica/Beautiful-Katamari-PC/releases/download/0.10.0-alpha/Beautiful-Katamari-v0.1.0-alpha.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f18acb0c6e860b5d3a901976eef3c61b2055a5aac08254307c80613c9967b0b4\"",
+    "fetched_at": "2026-12-11T07:24:54.686Z",
+    "description": "Unofficial Beautiful Katamari PC recompilation for Windows, powered by ReXGlue and Vulkan.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [
+      "cpp",
+      "game-preservation",
+      "katamari",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-06T22:22:20.000Z",
+    "archived": false
+  }
 }

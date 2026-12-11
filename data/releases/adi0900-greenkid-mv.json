@@ -1,18 +1,38 @@
 {
   "repository": "adi0900/GreenKid-MV",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:24:01.437Z",
   "tag_name": "v0.3.0-preview",
-  "name": "v0.3.0-preview",
+  "name": "GreenKid-MV 0.3.0-preview",
   "published_at": "2026-11-10T14:07:30.000Z",
   "assets": [
     {
       "name": "GreenKid-MV-0.3.0-preview-macOS-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 98392473,
+      "digest": "sha256:225b1093fef5068d66aaec1f0415d0f578dfeded7c951cb1e0b226a507b53e58",
       "browser_download_url": "https://github.com/adi0900/GreenKid-MV/releases/download/v0.3.0-preview/GreenKid-MV-0.3.0-preview-macOS-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4e900ef15929165b8fba97fc059f66842ae506cfa7d6a2f7db6400f221eb9ed8\"",
+    "fetched_at": "2026-12-11T07:24:01.437Z",
+    "description": "Game-free Mac builder for native Ocarina of Time (Switch 2) ports on Apple Silicon. Bring your own dump; builds locally. Based on seedds/nxnative.",
+    "homepage": "https://github.com/adi0900/GreenKid-MV/releases",
+    "license": "MIT",
+    "topics": [
+      "appkit",
+      "apple-silicon",
+      "arm64",
+      "game-porting",
+      "mac-app",
+      "macos",
+      "metal",
+      "native-execution",
+      "swift"
+    ],
+    "pushed_at": "2026-11-14T15:30:30.000Z",
+    "archived": false
+  }
 }

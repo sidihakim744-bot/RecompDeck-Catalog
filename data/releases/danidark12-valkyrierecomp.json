@@ -1,18 +1,28 @@
 {
   "repository": "Danidark12/ValkyrieRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9bdc2f3017b2d694e886c02fea24a5ef10190063346a4215855f4a85639f6f88\"",
+  "fetched_at": "2026-12-11T07:27:27.313Z",
   "tag_name": "v1.2.0-undub",
-  "name": "v1.2.0-undub",
+  "name": "ValkyrieRecomp 1.2.0 (Undub edition)",
   "published_at": "2026-11-18T09:09:51.000Z",
   "assets": [
     {
       "name": "ValkyrieRecomp-1.2.0-undub-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 40385205,
+      "digest": "sha256:ba320f18758467628a0b1ede7720867ceaacac62c2e4e33abe3126e4e0dc8dd5",
       "browser_download_url": "https://github.com/Danidark12/ValkyrieRecomp/releases/download/v1.2.0-undub/ValkyrieRecomp-1.2.0-undub-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7793332f9803d9ae16da1b01e327344704b332567e03ba30bf259572db91eef7\"",
+    "fetched_at": "2026-12-11T07:27:27.313Z",
+    "description": "Native PC recompilation of Valkyrie Profile (PS1) powered by PSXRecomp. UNDUB - Support",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-18T09:09:51.000Z",
+    "archived": false
+  }
 }

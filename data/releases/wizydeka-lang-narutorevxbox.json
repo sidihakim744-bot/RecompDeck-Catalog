@@ -1,18 +1,28 @@
 {
   "repository": "wizydeka-lang/NarutoRevXbox",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3911aee8e0ddb7f1822e983e467a9ce6a9e37dc0458409dd40bed2a1ec867edf\"",
+  "fetched_at": "2026-12-11T07:43:39.068Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "v0.1.0 - Linux (experimental)",
   "published_at": "2026-11-09T03:51:29.000Z",
   "assets": [
     {
       "name": "NarutoRevXbox-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 33230009,
+      "digest": "sha256:243d13bfd7550adf1ac14f8dbff734be09313881b4a2458354fe7c1043ce3539",
       "browser_download_url": "https://github.com/wizydeka-lang/NarutoRevXbox/releases/download/v0.1.0/NarutoRevXbox-linux-x64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7e68e1380c3bb2739694d49858009fe27fc0d0dd1f0668c155bcc0785bc5e8d5\"",
+    "fetched_at": "2026-12-11T07:43:39.068Z",
+    "description": "Native PC recompilation of Naruto Shippuden: Ultimate Ninja Storm Revolution (Xbox 360) with ReXGlue. Bring your own game files.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-09T06:28:21.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "kylofon/testdrive-enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b38cfb7a1c3c51d1061df72eb3ba3d717cb70457ab531602c2a18b54fd758722\"",
+  "fetched_at": "2026-12-11T07:33:13.993Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "Test Drive Enhanced v1.2.0",
   "published_at": "2026-11-30T15:06:46.000Z",
   "assets": [
     {
       "name": "testdrive-enhanced-v1.2.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10976931,
+      "digest": "sha256:4a269bc4108399cd2041c20ae5dd7fb8274a04e6eedb94fd91499eea634999c4",
       "browser_download_url": "https://github.com/kylofon/testdrive-enhanced/releases/download/v1.2.0/testdrive-enhanced-v1.2.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"deef7a3e4c5d6069ccbe2b21f60e55ffc64459298f99e03a404659b9eeb934f4\"",
+    "fetched_at": "2026-12-11T07:33:13.993Z",
+    "description": "Test Drive (1987) on an SDL3 engine",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-30T15:06:39.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,49 @@
 {
   "repository": "omf2097/openomf",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4f31f13c9f2b904c057cb6b029578b61b8bf5b4c38c234aaf4daf23b284989cf\"",
+  "fetched_at": "2026-12-11T07:36:42.588Z",
   "tag_name": "0.8.6",
-  "name": "0.8.6",
+  "name": "Release 0.8.6",
   "published_at": "2026-07-05T19:33:20.000Z",
   "assets": [
     {
       "name": "openomf_0.8.6_windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 23093230,
+      "digest": "sha256:16e737154b61683d9674de978f48f13e493c6b590ab7237269490d31b6a2fb13",
       "browser_download_url": "https://github.com/omf2097/openomf/releases/download/0.8.6/openomf_0.8.6_windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenOMF-0.8.6-x86_64.AppImage",
+      "size": 29170168,
+      "digest": "sha256:1b57f564b2823dad0c5bdcb6c09dd5e57d286c8afa9ba99a351bf0b3939f56df",
+      "browser_download_url": "https://github.com/omf2097/openomf/releases/download/0.8.6/OpenOMF-0.8.6-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "openomf_0.8.6_macos14_arm.zip",
+      "size": 19731314,
+      "digest": "sha256:0ff618476f5136bf1d503e40a479a05333229b1b431c5c9c37903b9012147692",
+      "browser_download_url": "https://github.com/omf2097/openomf/releases/download/0.8.6/openomf_0.8.6_macos14_arm.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b4b0e2017165be019a1c8f3dce0e2326069c4353bfb6e2530515494fbbf42e2d\"",
+    "fetched_at": "2026-12-11T07:36:42.588Z",
+    "description": "One Must Fall 2097 Remake",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "fighting-game",
+      "game",
+      "omf",
+      "omf2097",
+      "pixel-art",
+      "rollback-netcode"
+    ],
+    "pushed_at": "2026-12-10T18:45:44.000Z",
+    "archived": false
+  }
 }

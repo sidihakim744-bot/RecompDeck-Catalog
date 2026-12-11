@@ -1,32 +1,28 @@
 {
   "repository": "mstan/SuperMarioLand2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ccf2910ba77a27713048f82c5031ec27165bb949d5e6cee58e6a2c4f1276d8e1\"",
+  "fetched_at": "2026-12-11T07:35:23.939Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "Super Mario Land 2: 6 Golden Coins v0.3.0 - Windows x64",
   "published_at": "2026-12-06T18:14:19.000Z",
   "assets": [
     {
       "name": "super-mario-land-2.zip",
-      "size": null,
-      "digest": null,
+      "size": 23529952,
+      "digest": "sha256:2a5b03789182a9fac1a4eb1e1c9d3f5f3ab9f7271c8089fea3ef0dd6848c28e3",
       "browser_download_url": "https://github.com/mstan/SuperMarioLand2Recomp/releases/download/v0.3.0/super-mario-land-2.zip",
       "platform": "windows"
-    },
-    {
-      "name": "SuperMarioLand2Recomp-linux-0.2.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/SuperMarioLand2Recomp/releases/download/v0.3.0/SuperMarioLand2Recomp-linux-0.2.0-x86_64.AppImage",
-      "platform": "linux"
-    },
-    {
-      "name": "SuperMarioLand2Recomp-android-arm64-v0.2.0.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/SuperMarioLand2Recomp/releases/download/v0.3.0/SuperMarioLand2Recomp-android-arm64-v0.2.0.apk",
-      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5374da843635d442f2e143545a8f3dca4c3904a739e38c654e2843c5030ce2bc\"",
+    "fetched_at": "2026-12-11T07:35:23.939Z",
+    "description": "Super Mario Land 2: 6 Golden Coins (Game Boy) static recompilation with adaptive widescreen and DX mods",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T21:47:28.000Z",
+    "archived": false
+  }
 }

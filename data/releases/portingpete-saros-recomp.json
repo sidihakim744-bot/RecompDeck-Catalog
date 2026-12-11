@@ -1,18 +1,28 @@
 {
   "repository": "portingpete/Saros-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"995b1aab29f3dc727bc6c03c08bc400312ef399ab98afada9310f508a7718954\"",
+  "fetched_at": "2026-12-11T07:37:54.952Z",
   "tag_name": "v0.3.0-windows-drop-in",
-  "name": "v0.3.0-windows-drop-in",
+  "name": "Saros for Windows v0.3.0 — 720p, ZArchive and ELF compatibility",
   "published_at": "2026-11-29T04:50:58.000Z",
   "assets": [
     {
       "name": "Saros-Windows-Issue-Fixes.zip",
-      "size": null,
-      "digest": null,
+      "size": 72964594,
+      "digest": "sha256:ad7db021bae21f7658b627df7ccac57e0073f32c4457ac638b3ea57c1a54378a",
       "browser_download_url": "https://github.com/portingpete/Saros-Recomp/releases/download/v0.3.0-windows-drop-in/Saros-Windows-Issue-Fixes.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d374dd1d5f1d618b61f7f8575779150a0c5396b7271bff3e32e04968554db7fc\"",
+    "fetched_at": "2026-12-11T07:37:54.952Z",
+    "description": "Saros running on Windows with AnyPS5. Prologue gameplay and native 1440p movement benchmarks.",
+    "homepage": "https://portingpete.github.io/Saros-Recomp/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T13:15:13.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "ElKev118/ghostrecon2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"55d751f973fd3b37eb925934895a0080661d074fe7fac6c252bceb035bcecd27\"",
+  "fetched_at": "2026-12-11T07:28:46.590Z",
   "tag_name": "v1.3",
-  "name": "v1.3",
+  "name": "Ghost Recon 2 port v1.3",
   "published_at": "2026-11-02T02:39:54.000Z",
   "assets": [
     {
       "name": "GhostRecon2-v1.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 19766229,
+      "digest": "sha256:4bf1b6936ecb44c35cc4dd07df0e5295035c1c9916b488a65ea3be0558aeb562",
       "browser_download_url": "https://github.com/ElKev118/ghostrecon2-recomp/releases/download/v1.3/GhostRecon2-v1.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"03d2e423ae805c72c8231ff33bfa04fba256a4bf714ff971ed6c371a2ac83732\"",
+    "fetched_at": "2026-12-11T07:28:46.590Z",
+    "description": "Native Windows port of Tom Clancy's Ghost Recon 2 (Xbox) via static recompilation — Vulkan renderer, up to 6x resolution, SMAA, FSR 1. Bring your own game files",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-02T02:36:37.000Z",
+    "archived": false
+  }
 }

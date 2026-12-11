@@ -1,18 +1,28 @@
 {
   "repository": "ronniecloud/re-wor",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a01e2c71ae5bd5fec2360436f0efeae6f53038663432c76f28f15e6e108de4ba\"",
+  "fetched_at": "2026-12-11T07:39:06.496Z",
   "tag_name": "v1.1.0",
   "name": "v1.1.0",
   "published_at": "2026-03-03T01:53:32.000Z",
   "assets": [
     {
       "name": "re-wor-v1.1.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 16969602,
+      "digest": "sha256:63b89663bae3d897aadfc38ee6e05f14b88301577b42a88dab4289fcd9f96d93",
       "browser_download_url": "https://github.com/ronniecloud/re-wor/releases/download/v1.1.0/re-wor-v1.1.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3caf4ab8e26d490ac91e1efba2748c1f643c45c85cc363388883ec7cc6ed3c24\"",
+    "fetched_at": "2026-12-11T07:39:06.496Z",
+    "description": "Native recompilation of Guitar Hero: Warriors of Rock (Xbox 360) for PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-03-06T21:49:24.000Z",
+    "archived": false
+  }
 }

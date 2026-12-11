@@ -1,18 +1,42 @@
 {
   "repository": "JGRennison/OpenTTD-patches",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f0507a8fe6278d5715a33cba741ef4a345a1c8efd3b0ba1236bdef9e2cf3ee77\"",
+  "fetched_at": "2026-12-11T07:31:53.558Z",
   "tag_name": "jgrpp-0.74.0",
-  "name": "jgrpp-0.74.0",
+  "name": "v0.74.0",
   "published_at": "2026-12-06T01:31:58.000Z",
   "assets": [
     {
       "name": "openttd-jgrpp-0.74.0-windows-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15044669,
+      "digest": "sha256:d73a75b2cd1b6d4676f202a6dc951021721b93c94edca4af2a335e4b6b92b90e",
       "browser_download_url": "https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-0.74.0/openttd-jgrpp-0.74.0-windows-arm64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "openttd-jgrpp-0.74.0-linux-generic-amd64.tar.xz",
+      "size": 43854404,
+      "digest": "sha256:5611c9f639fc9ae29b4e4f98a6613af2270be3795fb7416546dc01fb9343f96e",
+      "browser_download_url": "https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-0.74.0/openttd-jgrpp-0.74.0-linux-generic-amd64.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "openttd-jgrpp-0.74.0-macos-universal.dmg",
+      "size": 19958467,
+      "digest": "sha256:37d50f3030ae793fd1ef684143a26eb35d1b365000422ffce4fceaaf24f83f0c",
+      "browser_download_url": "https://github.com/JGRennison/OpenTTD-patches/releases/download/jgrpp-0.74.0/openttd-jgrpp-0.74.0-macos-universal.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3d0ad0e90d061e293dc8f3743f1284451ca660eee80d62bb52b47f4dc6389198\"",
+    "fetched_at": "2026-12-11T07:31:53.558Z",
+    "description": "OpenTTD - http://www.openttd.org/ - with additional patches",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T17:04:16.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,37 @@
 {
   "repository": "lemon32767/ccleste",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8362556a362307e0cd4833188615a895b641e7e46fc2a735da0f2fe4821ad1d1\"",
+  "fetched_at": "2026-12-11T07:33:22.708Z",
   "tag_name": "v1.4.0",
   "name": "v1.4.0",
   "published_at": "2021-11-24T14:44:24.000Z",
   "assets": [
     {
       "name": "ccleste-win.zip",
-      "size": null,
+      "size": 2972378,
       "digest": null,
       "browser_download_url": "https://github.com/lemon32767/ccleste/releases/download/v1.4.0/ccleste-win.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7ff7a895c634c4921a7f28658ef066811fda79657d5c190c523d77f4e5caa904\"",
+    "fetched_at": "2026-12-11T07:33:22.708Z",
+    "description": "Celeste Classic C source port for 3DS and PC.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "3ds",
+      "3ds-games",
+      "3ds-homebrew",
+      "c",
+      "celeste",
+      "game",
+      "sdl",
+      "source-port"
+    ],
+    "pushed_at": "2021-11-25T11:31:41.000Z",
+    "archived": true
+  }
 }

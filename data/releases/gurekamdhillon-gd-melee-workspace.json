@@ -1,25 +1,43 @@
 {
   "repository": "GurekamDhillon/gd-melee-workspace",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a424709997450dc91998e47ec6428268d0434cbdf0924b3312dd0f2acf50272e\"",
+  "fetched_at": "2026-12-11T07:30:24.088Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "GD's Melee 0.3.0",
   "published_at": "2026-10-15T10:24:52.000Z",
   "assets": [
     {
       "name": "GDMelee-0.3.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 34302072,
+      "digest": "sha256:3e6c41bf555bd3e5ceb7bbb2d53a5a86572a3de359757e47dbc9c5f1b48db13c",
       "browser_download_url": "https://github.com/GurekamDhillon/gd-melee-workspace/releases/download/v0.3.0/GDMelee-0.3.0-win64.zip",
       "platform": "windows"
     },
     {
       "name": "GDMelee-0.3.0-linux-x86_64.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 40375248,
+      "digest": "sha256:513718e3d58b38d8945ead0cecce0b6cfea80aa335a142d979491524cae841e3",
       "browser_download_url": "https://github.com/GurekamDhillon/gd-melee-workspace/releases/download/v0.3.0/GDMelee-0.3.0-linux-x86_64.tar.xz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1d138d8a1f6c1b86c6e020554be447e920ab36139af49192e5563c2a7d46f7b9\"",
+    "fetched_at": "2026-12-11T07:30:24.088Z",
+    "description": "Workspace for GD's Melee: launcher, release tooling, tests and research. The engine is at GurekamDhillon/melee (rust-port). No game data.",
+    "homepage": "https://github.com/GurekamDhillon/gd-melee-workspace/releases",
+    "license": "GPL-2.0",
+    "topics": [
+      "decompilation",
+      "m-ex",
+      "melee",
+      "rollback",
+      "rust",
+      "ssbm",
+      "tooling"
+    ],
+    "pushed_at": "2026-12-08T18:06:46.000Z",
+    "archived": false
+  }
 }

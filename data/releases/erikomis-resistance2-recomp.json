@@ -1,18 +1,28 @@
 {
   "repository": "erikomis/resistance2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"81870ddc73c6d05c8c6226b180dff7fa235c839aa46209b6c252642c779c7781\"",
+  "fetched_at": "2026-12-11T07:29:02.164Z",
   "tag_name": "v0.2.6",
   "name": "v0.2.6",
   "published_at": "2026-12-06T05:03:07.000Z",
   "assets": [
     {
       "name": "resistance2-recomp-0.2.6-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4078012,
+      "digest": "sha256:2a66ec7102c85d0120723aea1d1a79449b0f79f9483add5648af96896c71d32e",
       "browser_download_url": "https://github.com/erikomis/resistance2-recomp/releases/download/v0.2.6/resistance2-recomp-0.2.6-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9db8ea377ad22869c9e1e8ef32788b7af359ec8af883332fa6b6ba25fd6b7adf\"",
+    "fetched_at": "2026-12-11T07:29:02.164Z",
+    "description": "Resistance 2 (PS3, BCUS98120) statically recompiled to native macOS/arm64 with ps3recomp. No game data included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T14:02:52.000Z",
+    "archived": false
+  }
 }

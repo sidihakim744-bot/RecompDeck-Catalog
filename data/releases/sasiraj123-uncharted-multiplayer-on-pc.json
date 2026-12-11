@@ -1,18 +1,42 @@
 {
   "repository": "Sasiraj123/Uncharted-Multiplayer-on-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a6fe2b078cf0f911d5913895b0361eab60165db36a433d0714460eddc8161daa\"",
+  "fetched_at": "2026-12-11T07:39:27.706Z",
   "tag_name": "v2026.12.04-2",
-  "name": "v2026.12.04-2",
+  "name": "Uncharted Multiplayer 2026.12.04-2",
   "published_at": "2026-12-04T15:28:34.000Z",
   "assets": [
     {
       "name": "Uncharted-Multiplayer-PC.zip",
-      "size": null,
-      "digest": null,
+      "size": 127355030,
+      "digest": "sha256:4f7c6b9566686a329d60073aceab261b3061c4c6ffbabd7e6fb906ad63c5ee1d",
       "browser_download_url": "https://github.com/Sasiraj123/Uncharted-Multiplayer-on-PC/releases/download/v2026.12.04-2/Uncharted-Multiplayer-PC.zip",
       "platform": "windows"
+    },
+    {
+      "name": "UnchartedMultiplayer-x86_64.AppImage",
+      "size": 226089464,
+      "digest": "sha256:8c0c1a82df5ed3b6521f7b57a4bbb44d8d145882cdb5797959f45a9699364d40",
+      "browser_download_url": "https://github.com/Sasiraj123/Uncharted-Multiplayer-on-PC/releases/download/v2026.12.04-2/UnchartedMultiplayer-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f92ba80d06cc9ff84292f139e0d3d06df30039720642fea256988570caa7c593\"",
+    "fetched_at": "2026-12-11T07:39:27.706Z",
+    "description": "Uncharted 3 multiplayer is back: free community server on PC, and on PS3 with one DNS (89.168.33.77).",
+    "homepage": "https://discord.gg/f24UDZ7aug",
+    "license": "GPL-2.0",
+    "topics": [
+      "multiplayer",
+      "pc-port",
+      "ps3",
+      "revival",
+      "uncharted",
+      "uncharted-3"
+    ],
+    "pushed_at": "2026-12-04T15:28:34.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "drakolordx7/KillzoneRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:28:16.631Z",
   "tag_name": "v0.1.7-alpha",
   "name": "v0.1.7-alpha",
   "published_at": "2026-11-04T18:57:26.000Z",
   "assets": [
     {
       "name": "Killzone-PC-v0.1.7-alpha.zip",
-      "size": null,
-      "digest": null,
+      "size": 76468631,
+      "digest": "sha256:4088e77d3d27f356e9e7c551886c943cf3a87554e7b2c20dde5e199ebb90bbdf",
       "browser_download_url": "https://github.com/drakolordx7/KillzoneRecomp/releases/download/v0.1.7-alpha/Killzone-PC-v0.1.7-alpha.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"773ca5a485f3628d57a2b9fd137a0c84f534f746954ad5144ff1145a88364184\"",
+    "fetched_at": "2026-12-11T07:28:16.631Z",
+    "description": "Abandoned. Native PC port of Killzone (PS2) via static recompilation. Mouse and keyboard, 120+ fps, upscaling. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "killzone",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "ps2recomp",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-16T13:42:23.000Z",
+    "archived": true
+  }
 }

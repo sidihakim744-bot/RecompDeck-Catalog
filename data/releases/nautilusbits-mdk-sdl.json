@@ -1,18 +1,59 @@
 {
   "repository": "nautilusbits/mdk-sdl",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"250d9af6cac52bab16845db531d7316911fc1f65041568a63f147fdeee76ef5a\"",
+  "fetched_at": "2026-12-11T07:35:45.824Z",
   "tag_name": "v2.0.0",
   "name": "v2.0.0",
   "published_at": "2026-11-21T18:53:27.000Z",
   "assets": [
     {
       "name": "mdk-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3242037,
+      "digest": "sha256:2d0d776ab2ee53164f15367b359413d0a66a28a9c57490429812999562703c83",
       "browser_download_url": "https://github.com/nautilusbits/mdk-sdl/releases/download/v2.0.0/mdk-win-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "mdk-linux-x64.tar.gz",
+      "size": 3136397,
+      "digest": "sha256:45bb02cebb833de8f408d718a9c9d2f4c0d329f4be62f89cc613d6930ec1cc67",
+      "browser_download_url": "https://github.com/nautilusbits/mdk-sdl/releases/download/v2.0.0/mdk-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "mdk-osx-arm64.zip",
+      "size": 2714968,
+      "digest": "sha256:858a5db8d11b786485634656e2219300ac38eccc10ceb0980f7bf3cef959b59e",
+      "browser_download_url": "https://github.com/nautilusbits/mdk-sdl/releases/download/v2.0.0/mdk-osx-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "mdk-android.apk",
+      "size": 15634881,
+      "digest": "sha256:99fc6dc2448efd2bd3df37470129523af99e7943e8238c6f78687e57a484d54c",
+      "browser_download_url": "https://github.com/nautilusbits/mdk-sdl/releases/download/v2.0.0/mdk-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fbfc0673c7fc9061317e1bb49dd512ad55fcc1b7a4e97561564a9c86d2994882\"",
+    "fetched_at": "2026-12-11T07:35:45.824Z",
+    "description": "Port of MDK (Shiny Entertainment, 1997) to C# and SDL3, based on reverse engineering: stereo 3D, VR viewer (Cardboard) on Android and desktop, gamepads - work in progress",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "csharp",
+      "dotnet",
+      "game-port",
+      "mdk",
+      "reverse-engineering",
+      "sdl3",
+      "stereoscopic-3d",
+      "vr"
+    ],
+    "pushed_at": "2026-11-21T18:42:37.000Z",
+    "archived": false
+  }
 }

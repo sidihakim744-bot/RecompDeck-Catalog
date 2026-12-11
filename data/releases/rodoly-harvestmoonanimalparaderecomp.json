@@ -1,10 +1,56 @@
 {
   "repository": "RodoLy/HarvestMoonAnimalParadeRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5cedbb03a2601960cadaaa2be2c33c86b5553d45105a809580d6d33fd3b973c7\"",
+  "fetched_at": "2026-12-11T07:39:03.192Z",
   "tag_name": "v0.3.2",
-  "name": "v0.3.2",
+  "name": "Harvest Moon: Animal Parade v0.3.2",
   "published_at": "2026-12-09T14:52:36.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "HarvestMoonAnimalParade-windows-x64.zip",
+      "size": 196841577,
+      "digest": "sha256:0efeaeb498982a6aaaa86be852b119c2c4c1d5d7297bc88dfe1c65b15dfad580",
+      "browser_download_url": "https://github.com/RodoLy/HarvestMoonAnimalParadeRecomp/releases/download/v0.3.2/HarvestMoonAnimalParade-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "HarvestMoonAnimalParade-linux-x86_64.tar.gz",
+      "size": 261925461,
+      "digest": "sha256:8c673e03c5ec012b471e55c710d24f281a378c6ad08dccd16ea641d810599f5f",
+      "browser_download_url": "https://github.com/RodoLy/HarvestMoonAnimalParadeRecomp/releases/download/v0.3.2/HarvestMoonAnimalParade-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "HarvestMoonAnimalParade-macos-arm64.zip",
+      "size": 136205443,
+      "digest": "sha256:70bed4380754179163dcf591f05fcc1d7c618c97c3199e592f47240fbcf2cd72",
+      "browser_download_url": "https://github.com/RodoLy/HarvestMoonAnimalParadeRecomp/releases/download/v0.3.2/HarvestMoonAnimalParade-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "HarvestMoonAnimalParade-v0.3.2-android.apk",
+      "size": 33806263,
+      "digest": "sha256:d8e89b2c6b533e20ec08a141e43fc4b695c23af36f45deb320c16ba432bc2457",
+      "browser_download_url": "https://github.com/RodoLy/HarvestMoonAnimalParadeRecomp/releases/download/v0.3.2/HarvestMoonAnimalParade-v0.3.2-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c9300e43e0f8056510d06462f400bf5db3ba08ed41fdb106f1351b7aa19e28d2\"",
+    "fetched_at": "2026-12-11T07:39:03.192Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "harvest-moon",
+      "harvest-moon-animal-parade",
+      "port-native",
+      "recompilation",
+      "reverse-enginnering",
+      "wii"
+    ],
+    "pushed_at": "2026-12-09T14:19:21.000Z",
+    "archived": false
+  }
 }

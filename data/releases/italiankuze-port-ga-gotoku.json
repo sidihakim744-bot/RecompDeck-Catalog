@@ -1,18 +1,37 @@
 {
   "repository": "ItalianKuze/port-ga-gotoku",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3cb222d7705fffd8ab0d6e694d489669e451b85468626d3899b8406c23339cc2\"",
+  "fetched_at": "2026-12-11T07:31:21.676Z",
   "tag_name": "v0.1.4-alpha",
-  "name": "v0.1.4-alpha",
+  "name": "PortGaGotoku v0.1.4-alpha",
   "published_at": "2026-11-09T14:16:45.000Z",
   "assets": [
     {
       "name": "PortGaGotoku-0.1.4-alpha-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 46799352,
+      "digest": "sha256:b3ffbadc9d349429aa1cb454ac9754fc8ba1d5486d23918d18b036e3ef01fa96",
       "browser_download_url": "https://github.com/ItalianKuze/port-ga-gotoku/releases/download/v0.1.4-alpha/PortGaGotoku-0.1.4-alpha-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3ea1d0b11bb4ddb7328755cca3211e398952e1c0b8507d35f1f6c152a9846fb6\"",
+    "fetched_at": "2026-12-11T07:31:21.676Z",
+    "description": "Windows port of Fist of the North Star: Lost Paradise (Hokuto ga Gotoku, PS4), based on bbport. Unofficial, no game files included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "fist-of-the-north-star",
+      "game-port",
+      "hokuto-ga-gotoku",
+      "ps4",
+      "shadps4",
+      "vulkan",
+      "windows",
+      "yakuza"
+    ],
+    "pushed_at": "2026-11-09T14:00:13.000Z",
+    "archived": false
+  }
 }

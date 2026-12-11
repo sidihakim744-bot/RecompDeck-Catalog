@@ -1,18 +1,36 @@
 {
   "repository": "Andiweli/ZGloom-x86",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ec1232741e3e7af39fa3b103b1c384313264fb7cda88167f4cb4132a16412875\"",
+  "fetched_at": "2026-12-11T07:24:57.635Z",
   "tag_name": "v08.2026",
-  "name": "v08.2026",
+  "name": "Gloom Collection 08.2026",
   "published_at": "2026-07-22T19:05:57.000Z",
   "assets": [
     {
       "name": "ZGloom.Collection_08.2026.zip",
-      "size": null,
-      "digest": null,
+      "size": 17903031,
+      "digest": "sha256:e40418ef1e60a502a2ed92b50f3dd2cc8eb55c2aacf32717c79b5913a0eddc93",
       "browser_download_url": "https://github.com/Andiweli/ZGloom-x86/releases/download/v08.2026/ZGloom.Collection_08.2026.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bfa144fd8399dd473a9a3d2c1eaf72565ca649eb2eafd9aa95ef8c6230518ae6\"",
+    "fetched_at": "2026-12-11T07:24:57.635Z",
+    "description": "ZGloom is a modern Windows (x86) source port of the Amiga FPS Gloom. This fork focuses on an improved renderer, extended in-game options and subtle post-processing effects while staying faithful to the original look and gameplay.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "amiga",
+      "fps",
+      "gloom",
+      "gloom3",
+      "gloomdeluxe",
+      "windows",
+      "zombiemassacre"
+    ],
+    "pushed_at": "2026-08-17T20:10:38.000Z",
+    "archived": false
+  }
 }

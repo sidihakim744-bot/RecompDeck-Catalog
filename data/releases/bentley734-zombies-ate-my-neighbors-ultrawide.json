@@ -1,18 +1,35 @@
 {
   "repository": "Bentley734/zombies-ate-my-neighbors-ultrawide",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"990f60fc24efee7a4bf422c5e3c00d18b14f7e0ad9554c14610ec40fa303ea4e\"",
+  "fetched_at": "2026-12-11T07:25:44.039Z",
   "tag_name": "v1.0.4",
-  "name": "v1.0.4",
+  "name": "Zombies Ate My Neighbors Ultrawide v1.0.4",
   "published_at": "2026-11-12T09:58:34.000Z",
   "assets": [
     {
       "name": "ZAMNUltrawide-v1.0.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2065901,
+      "digest": "sha256:f86267a1171da12170a343e8bd7ca6eefb70b64546d1c79432a08f0fcf48922b",
       "browser_download_url": "https://github.com/Bentley734/zombies-ate-my-neighbors-ultrawide/releases/download/v1.0.4/ZAMNUltrawide-v1.0.4-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ZAMNUltrawide-v1.0.4-macOS-arm64.zip",
+      "size": 4631438,
+      "digest": "sha256:85e95c52fd4e2fb5c650150de65157627140c845321ec177b7f6aa11b8f3a833",
+      "browser_download_url": "https://github.com/Bentley734/zombies-ate-my-neighbors-ultrawide/releases/download/v1.0.4/ZAMNUltrawide-v1.0.4-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0f0429584b7bdd9911fd76a01d9d7b3d4de3518846548bf88a874babbdb607b5\"",
+    "fetched_at": "2026-12-11T07:25:44.039Z",
+    "description": "32:9 Support",
+    "homepage": "https://moshferatu.dev/moshferatu/zombies-ate-my-neighbors",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-12T09:58:34.000Z",
+    "archived": false
+  }
 }

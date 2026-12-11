@@ -1,18 +1,42 @@
 {
   "repository": "nhaar/Waddle-Forever",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9ac37dad3cbcdf443c2bb32e631e91ebc0623cae4e059335429c73a301368be9\"",
+  "fetched_at": "2026-12-11T07:36:00.009Z",
   "tag_name": "v1.5.1",
-  "name": "v1.5.1",
+  "name": "1.5.1",
   "published_at": "2026-09-07T00:52:20.000Z",
   "assets": [
     {
       "name": "clothing.zip",
-      "size": null,
-      "digest": null,
+      "size": 656126860,
+      "digest": "sha256:de76ec674cc8a33cac6865f67fda7c29a123b14bf3029158f8f4d7782092ee57",
       "browser_download_url": "https://github.com/nhaar/Waddle-Forever/releases/download/v1.5.1/clothing.zip",
       "platform": "windows"
+    },
+    {
+      "name": "WaddleForeverClient-1.5.1.AppImage",
+      "size": 112381776,
+      "digest": "sha256:dec15a6d79c72bc2c1c50bc94a8d6b9cfc7d64fafc1968eb70d54ccdd6721508",
+      "browser_download_url": "https://github.com/nhaar/Waddle-Forever/releases/download/v1.5.1/WaddleForeverClient-1.5.1.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "WaddleForever-1.5.1.dmg",
+      "size": 117761027,
+      "digest": "sha256:2235939e250150469ba0d95ab6795f6c30b6d8b9f0906ce81a10dec14f0fc894",
+      "browser_download_url": "https://github.com/nhaar/Waddle-Forever/releases/download/v1.5.1/WaddleForever-1.5.1.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"253eef6be98ba652c72c4387ae4b8f4f193a6fc99d81f4793942c429c414cedc\"",
+    "fetched_at": "2026-12-11T07:36:00.009Z",
+    "description": "Singleplayer and playable digital archive version of Club Penguin",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T22:38:38.000Z",
+    "archived": false
+  }
 }

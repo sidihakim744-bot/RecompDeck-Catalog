@@ -1,25 +1,43 @@
 {
   "repository": "Mabec-games/Gran-Turismo-6-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7efb850f7b65e4214850d4ccb0c9fe16cf379faeab468ae7f643ba00d924eba6\"",
+  "fetched_at": "2026-12-11T07:33:53.765Z",
   "tag_name": "v1.1.3",
   "name": "v1.1.3",
   "published_at": "2026-11-09T15:54:50.000Z",
   "assets": [
     {
       "name": "GT6-Launcher-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 98081390,
+      "digest": "sha256:fe8f306207c2b5b9b8672cb4a1dc0ab644984407aa669390d3e5a5c5f9a1fe01",
       "browser_download_url": "https://github.com/Mabec-games/Gran-Turismo-6-PC/releases/download/v1.1.3/GT6-Launcher-win64.zip",
       "platform": "windows"
     },
     {
       "name": "GT6-Launcher-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 245070328,
+      "digest": "sha256:a850b2a3d8fd6c6957d36258b72a012e525d787dedeb77e6545d0c1783a212ac",
       "browser_download_url": "https://github.com/Mabec-games/Gran-Turismo-6-PC/releases/download/v1.1.3/GT6-Launcher-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8d5860a000323985d4213c45eda7a27019a5bd4ae30388c3c8942c8937e04c24\"",
+    "fetched_at": "2026-12-11T07:33:53.765Z",
+    "description": "Gran Turismo 6 on PC (Linux & Windows): GT6-tuned Launcher, one-click setup, modern graphics, wheels, mods, LAN and more.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "appimage",
+      "gran-turismo-6",
+      "launcher",
+      "linux",
+      "ps3-emulation",
+      "rpcs3",
+      "windows"
+    ],
+    "pushed_at": "2026-12-04T19:58:12.000Z",
+    "archived": false
+  }
 }

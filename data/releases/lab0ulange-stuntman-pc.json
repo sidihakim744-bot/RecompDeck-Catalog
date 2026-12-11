@@ -1,18 +1,35 @@
 {
   "repository": "LAB0ULANGE/stuntman-pc",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:33:16.099Z",
   "tag_name": "v0.2.0-alpha",
-  "name": "v0.2.0-alpha",
+  "name": "Stuntman PC 0.2.0-alpha",
   "published_at": "2026-11-07T21:55:51.000Z",
   "assets": [
     {
       "name": "Stuntman-PC-0.2.0-alpha-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8136304,
+      "digest": "sha256:1af3d74a29b41e7b62f0e856e708696396a1b7eac98c0b1a5a9170e95922a185",
       "browser_download_url": "https://github.com/LAB0ULANGE/stuntman-pc/releases/download/v0.2.0-alpha/Stuntman-PC-0.2.0-alpha-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Stuntman-PC-0.2.0-alpha-linux-x64.tar.gz",
+      "size": 9302490,
+      "digest": "sha256:aa4c3be92ed95140ccd704e7e75705637b4836d8c27ee1f95aa46e0ead9495ca",
+      "browser_download_url": "https://github.com/LAB0ULANGE/stuntman-pc/releases/download/v0.2.0-alpha/Stuntman-PC-0.2.0-alpha-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6cc663776086e1bb77f9243756f71750bd7ecfb996dceb43b3f3f3203dd8456e\"",
+    "fetched_at": "2026-12-11T07:33:16.099Z",
+    "description": "Unofficial native Windows port of Stuntman (PS2, 2002) - bring your own disc",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-07T21:55:47.000Z",
+    "archived": false
+  }
 }

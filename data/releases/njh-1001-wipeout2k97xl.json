@@ -1,18 +1,42 @@
 {
   "repository": "NJH-1001/Wipeout2K97XL",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9b00f75ea23d3ce9472a88efc9b786e85078186c1b4a4ea12b43d007a940ea38\"",
+  "fetched_at": "2026-12-11T07:36:06.739Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "Wipeout2K97XL v0.2.0 - Smooth rendering",
   "published_at": "2026-10-23T03:10:11.000Z",
   "assets": [
     {
       "name": "wipeoutxl-0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 45448914,
+      "digest": "sha256:effe49cb0185b4984f1aa7a0cf4f4390aaf377a3e43fb6c1fd2aa6be93eb4b5a",
       "browser_download_url": "https://github.com/NJH-1001/Wipeout2K97XL/releases/download/v0.2.0/wipeoutxl-0.2.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "wipeoutxl-0.2.0-linux-x64.zip",
+      "size": 46036395,
+      "digest": "sha256:ee0e2ce8fb03d4c7071c1c98b2860183a839209116a07a25ec7f55ca976b6fc7",
+      "browser_download_url": "https://github.com/NJH-1001/Wipeout2K97XL/releases/download/v0.2.0/wipeoutxl-0.2.0-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "wipeoutxl-0.2.0-macos-arm64.zip",
+      "size": 22201188,
+      "digest": "sha256:e0e4ff5899b13f94050fd6bb6d60b3dfe84e1bfe186bc7e831a4d57bd929ccb4",
+      "browser_download_url": "https://github.com/NJH-1001/Wipeout2K97XL/releases/download/v0.2.0/wipeoutxl-0.2.0-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5c431e5748159985927113876120b973cff20b881db129951cdb378a5fc334a1\"",
+    "fetched_at": "2026-12-11T07:36:06.739Z",
+    "description": "Wipeout XL USA SCUS-94351 setup kits for Windows x64 and Linux/macOS previews. OpenBIOS, configurable NeGcon dual sticks, optional widescreen and extended draw distance. Supply your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-23T03:11:15.000Z",
+    "archived": false
+  }
 }

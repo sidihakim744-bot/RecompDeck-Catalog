@@ -1,18 +1,28 @@
 {
   "repository": "BigDaddyJRich/hctp-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5458e8afd39d94ad7e74d83c174fb98746591af2552a2ac43400c99caaeca28a\"",
+  "fetched_at": "2026-12-11T07:25:47.434Z",
   "tag_name": "v0.3.7",
-  "name": "v0.3.7",
+  "name": "HCTP Recompiled 0.3.7",
   "published_at": "2026-11-21T03:28:49.000Z",
   "assets": [
     {
       "name": "HCTP-Recompiled-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 73457565,
+      "digest": "sha256:e133a9941a785d7badcc5af8674193a3c2375b8f68691a9adaf16e6edcf2a879",
       "browser_download_url": "https://github.com/BigDaddyJRich/hctp-recomp/releases/download/v0.3.7/HCTP-Recompiled-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8cb79c05379432ed4cdbe918aff582b3e8acdf142d93a2113b8bccda28e249ce\"",
+    "fetched_at": "2026-12-11T07:25:47.434Z",
+    "description": "WWE SmackDown! Here Comes the Pain (PS2) static recompilation for PC - work in progress. Bring your own disc; no game code or files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-25T04:14:31.000Z",
+    "archived": false
+  }
 }

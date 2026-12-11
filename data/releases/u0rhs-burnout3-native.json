@@ -1,25 +1,42 @@
 {
   "repository": "u0rhs/burnout3-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"35a022f6dc48052867ec70f8eb5214d65fded62804bfdf20da00d4b730da58ea\"",
+  "fetched_at": "2026-12-11T07:42:46.429Z",
   "tag_name": "v1.5.2",
-  "name": "v1.5.2",
+  "name": "Burnout 3 Native 1.5.2",
   "published_at": "2026-12-10T04:46:01.000Z",
   "assets": [
     {
       "name": "burnout3-native-1.5.2-927bea39-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 31309690,
+      "digest": "sha256:06c31199c0eaca1847652afe734aa30163b87bec2e05cbe86204964e4fd0c506",
       "browser_download_url": "https://github.com/u0rhs/burnout3-native/releases/download/v1.5.2/burnout3-native-1.5.2-927bea39-win64.zip",
       "platform": "windows"
     },
     {
       "name": "burnout3-native-1.5.2-927bea39-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 33191299,
+      "digest": "sha256:9ec826fad2dc81073e1a857c13b9cb4bf96848ac3a90289514a99f9b61202f8b",
       "browser_download_url": "https://github.com/u0rhs/burnout3-native/releases/download/v1.5.2/burnout3-native-1.5.2-927bea39-linux-x86_64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "burnout3-native-1.5.2-927bea39-macos-arm64.dmg",
+      "size": 24355452,
+      "digest": "sha256:73d519da20744c69f6facea17bf90292b182c3e9b0b83cdb55043e13bc68f932",
+      "browser_download_url": "https://github.com/u0rhs/burnout3-native/releases/download/v1.5.2/burnout3-native-1.5.2-927bea39-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"95be1a3e2208ec23703ed3c81f8ac7e5373561493f314d062e213ec718e63f5f\"",
+    "fetched_at": "2026-12-11T07:42:46.429Z",
+    "description": "Burnout 3: Takedown, native on every platform",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T04:42:38.000Z",
+    "archived": false
+  }
 }

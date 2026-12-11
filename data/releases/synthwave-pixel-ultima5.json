@@ -1,10 +1,52 @@
 {
   "repository": "synthwave-pixel/ultima5",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"900f3ecf5e86a8b3a6e0e3d7f47fe2c8ee2849365b889fb133ab2fdb8419bf7c\"",
+  "fetched_at": "2026-12-11T07:41:08.328Z",
   "tag_name": "v1.1.259",
   "name": "v1.1.259",
   "published_at": "2026-12-10T00:10:49.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "Ultima-V-1.1.259-win-x64-portable.exe",
+      "size": 195404300,
+      "digest": "sha256:527f9b956d203f68024cdf107c94d9f2a1fcde490a12fe506714a5a049051443",
+      "browser_download_url": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.259/Ultima-V-1.1.259-win-x64-portable.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "Ultima-V-1.1.259-linux-x86_64.flatpak",
+      "size": 165364136,
+      "digest": "sha256:a514e5c6a16f162e18fc10acc7877da54f0778811e012aa1e7af8ee4a2d322ab",
+      "browser_download_url": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.259/Ultima-V-1.1.259-linux-x86_64.flatpak",
+      "platform": "linux"
+    },
+    {
+      "name": "Ultima-V-1.1.259-mac-arm64.dmg",
+      "size": 206599732,
+      "digest": "sha256:d9826e133e42f1d50be6cec6e8f77fe6042edc872821682e9f28eb888e3d6214",
+      "browser_download_url": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.259/Ultima-V-1.1.259-mac-arm64.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "Ultima-V-1.1.259-android.apk",
+      "size": 73298658,
+      "digest": "sha256:4543e4bcdf4a05884c4f7163b7461df2ebb3b44f6d3b2ba640f975b29da3e48c",
+      "browser_download_url": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.259/Ultima-V-1.1.259-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a442677cf5d5c1a464232c2b16b68eb6ff2f889443ed220d81c52d80bd3606c5\"",
+    "fetched_at": "2026-12-11T07:41:08.328Z",
+    "description": "Modernized engine for Ultima V",
+    "homepage": "https://synthwave-pixel.github.io/ultima5/",
+    "license": null,
+    "topics": [
+      "retrogaming",
+      "ultima"
+    ],
+    "pushed_at": "2026-12-11T01:00:15.000Z",
+    "archived": false
+  }
 }

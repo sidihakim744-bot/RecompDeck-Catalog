@@ -1,25 +1,57 @@
 {
   "repository": "Gzh0821/pvzg_site",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:30:27.552Z",
   "tag_name": "0.16.31",
   "name": "0.16.31",
   "published_at": "2026-11-22T17:09:03.000Z",
   "assets": [
     {
-      "name": "pvzge-macos-0.16.31.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Gzh0821/pvzg_site/releases/download/0.16.31/pvzge-macos-0.16.31.zip",
+      "name": "pvzge-0.16.31.zip",
+      "size": 1200150461,
+      "digest": "sha256:5494ff25dd02ac96112772297dfe258ae653adbf3e291d25486a9e917d4137ae",
+      "browser_download_url": "https://github.com/Gzh0821/pvzg_site/releases/download/0.16.31/pvzge-0.16.31.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "pvzge-lite-0.16.31.zip",
+      "size": 390230516,
+      "digest": "sha256:d0c57c97afb9df57974cf691bd60e9fcdfa804fcb95c40639f7eb0b92dbfefd8",
+      "browser_download_url": "https://github.com/Gzh0821/pvzg_site/releases/download/0.16.31/pvzge-lite-0.16.31.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "pvzge-lite-macos-0.16.31.zip",
+      "size": 392557365,
+      "digest": "sha256:f9b61905ae7890632a63010ae45ac02355c2a9ede4c1947b21b8cb2606e84f09",
+      "browser_download_url": "https://github.com/Gzh0821/pvzg_site/releases/download/0.16.31/pvzge-lite-macos-0.16.31.zip",
       "platform": "windows"
     },
     {
       "name": "pvzge-macos-0.16.31.zip",
-      "size": null,
-      "digest": null,
+      "size": 1204058461,
+      "digest": "sha256:81df60602ffc0737ff4a5735c22c3f478cdff24b1f7218521d8b4a6fe3b79a00",
       "browser_download_url": "https://github.com/Gzh0821/pvzg_site/releases/download/0.16.31/pvzge-macos-0.16.31.zip",
-      "platform": "macos"
+      "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cebcd42938fea1b55e1539b7a8c7bc3298b95614b4dba4e678699713bcbda756\"",
+    "fetched_at": "2026-12-11T07:30:27.552Z",
+    "description": "PvZ2 Gardendless Official Website | A rewritten Plants vs Zombies 2 PC port",
+    "homepage": "https://pvzge.com",
+    "license": "Apache-2.0",
+    "topics": [
+      "javascript",
+      "official-website",
+      "pvz",
+      "pvz2",
+      "vue",
+      "vue3",
+      "website"
+    ],
+    "pushed_at": "2026-12-10T12:25:26.000Z",
+    "archived": false
+  }
 }

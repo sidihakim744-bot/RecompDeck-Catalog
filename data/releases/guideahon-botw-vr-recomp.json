@@ -1,25 +1,35 @@
 {
   "repository": "guideahon/BOTW-VR-RECOMP",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "vr-2026.11.28.4",
-  "name": "vr-2026.11.28.4",
-  "published_at": "2026-11-28T19:25:47.000Z",
+  "fetched_at": "2026-12-11T07:30:19.566Z",
+  "tag_name": "vr-2026.12.10.2",
+  "name": "BOTW VR alpha 2026.12.10.2: on Savage Wind 0.7.2; animals and enemies no longer freeze (likely); signed updates; Colour vision in the headset",
+  "published_at": "2026-12-11T02:09:49.000Z",
   "assets": [
     {
-      "name": "BOTW-VR-Recomp-alpha-2026.11.28.4-Windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/guideahon/BOTW-VR-RECOMP/releases/download/vr-2026.11.28.4/BOTW-VR-Recomp-alpha-2026.11.28.4-Windows.zip",
+      "name": "BOTW-VR-Recomp-alpha-2026.12.10.2-Windows.zip",
+      "size": 98559107,
+      "digest": "sha256:dd3cda329f1e56843208c10e42929561bb33b41494c80a7ac3740b67f255436c",
+      "browser_download_url": "https://github.com/guideahon/BOTW-VR-RECOMP/releases/download/vr-2026.12.10.2/BOTW-VR-Recomp-alpha-2026.12.10.2-Windows.zip",
       "platform": "windows"
     },
     {
-      "name": "BOTW-VR-Recomp-alpha-2026.11.28.4-x86_64.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/guideahon/BOTW-VR-RECOMP/releases/download/vr-2026.11.28.4/BOTW-VR-Recomp-alpha-2026.11.28.4-x86_64.AppImage",
+      "name": "BOTW-VR-Recomp-alpha-2026.12.10.2-x86_64.AppImage",
+      "size": 158915064,
+      "digest": "sha256:918b6e457d4e4cde6b4019a656936b1ec31d78ab63840afaeeb1019f9cfe265f",
+      "browser_download_url": "https://github.com/guideahon/BOTW-VR-RECOMP/releases/download/vr-2026.12.10.2/BOTW-VR-Recomp-alpha-2026.12.10.2-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e3b08b0fb0ab2a805843c42c1fd38d1c4fa41378a9cf3dfca2ad8adb2dca4f4d\"",
+    "fetched_at": "2026-12-11T07:30:19.566Z",
+    "description": "Breath of the Wild PC-VR (OpenXR) on Savage Wind Recomp: stereo, 6DOF, VR controllers, motion combat. Bring your own game dump.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T04:34:33.000Z",
+    "archived": false
+  }
 }

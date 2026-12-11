@@ -1,18 +1,49 @@
 {
   "repository": "patricksmill/sml2-rs",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6518226cd3a830c72dfe3cc9c5ec16794a9c9a794a9c4759ee6fb740e9f1a3e6\"",
+  "fetched_at": "2026-12-11T07:37:27.722Z",
   "tag_name": "v0.4.1",
-  "name": "v0.4.1",
+  "name": "Six Golden Coins v0.4.1",
   "published_at": "2026-12-01T01:41:50.000Z",
   "assets": [
     {
       "name": "SixGoldenCoins-v0.4.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8549103,
+      "digest": "sha256:3b4001c099008c3ca772c5b6a6f631c54db89b786f9c02c424d64674cbbbcdec",
       "browser_download_url": "https://github.com/patricksmill/sml2-rs/releases/download/v0.4.1/SixGoldenCoins-v0.4.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SixGoldenCoins-v0.4.1-linux-x86_64.AppImage",
+      "size": 10054136,
+      "digest": "sha256:7f1752d389d6575b585c9aecd3d5923b22970b096dc1b98af7c114fb9abdac86",
+      "browser_download_url": "https://github.com/patricksmill/sml2-rs/releases/download/v0.4.1/SixGoldenCoins-v0.4.1-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "SixGoldenCoins-v0.4.1-macos-arm64.zip",
+      "size": 7681566,
+      "digest": "sha256:19280962b739f45b0efd87431a447d2af3cd289f9acffb0e879323dc3c4b4d92",
+      "browser_download_url": "https://github.com/patricksmill/sml2-rs/releases/download/v0.4.1/SixGoldenCoins-v0.4.1-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"00b4846422e4998adb756d4edc3af163374f68490b06934cc1fd67b6aa5d1246\"",
+    "fetched_at": "2026-12-11T07:37:27.722Z",
+    "description": "Super Mario Land 2: 6 Golden Coins rebuilt as a native Rust desktop game: widescreen, DX colors, bring your own ROM",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "decompilation",
+      "game-boy",
+      "port",
+      "rust",
+      "super-mario-land-2",
+      "widescreen"
+    ],
+    "pushed_at": "2026-12-04T09:10:56.000Z",
+    "archived": false
+  }
 }

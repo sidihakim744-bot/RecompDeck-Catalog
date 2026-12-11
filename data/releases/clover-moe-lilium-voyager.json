@@ -1,25 +1,42 @@
 {
   "repository": "clover-moe/lilium-voyager",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8cfe3915c3965093f698695c1bd3cd6c1c9d9f710a4b3a6d7748fb7e049b4aa5\"",
+  "fetched_at": "2026-12-11T07:26:53.223Z",
   "tag_name": "v1.40",
-  "name": "v1.40",
+  "name": "Lilium Voyager 1.40",
   "published_at": "2019-11-02T22:11:22.000Z",
   "assets": [
     {
       "name": "liliumvoyager-1.40-windows.zip",
-      "size": null,
+      "size": 7381841,
       "digest": null,
       "browser_download_url": "https://github.com/clover-moe/lilium-voyager/releases/download/v1.40/liliumvoyager-1.40-windows.zip",
       "platform": "windows"
     },
     {
       "name": "liliumvoyager-1.40-linux.tar.xz",
-      "size": null,
+      "size": 5506632,
       "digest": null,
       "browser_download_url": "https://github.com/clover-moe/lilium-voyager/releases/download/v1.40/liliumvoyager-1.40-linux.tar.xz",
       "platform": "linux"
+    },
+    {
+      "name": "liliumvoyager-1.40-macosx.dmg",
+      "size": 7988349,
+      "digest": null,
+      "browser_download_url": "https://github.com/clover-moe/lilium-voyager/releases/download/v1.40/liliumvoyager-1.40-macosx.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ba6b031ea3b01a52a7589929c4eb74f52b5a431ce9c71af500d23758bc6833a6\"",
+    "fetched_at": "2026-12-11T07:26:53.223Z",
+    "description": "An engine replacement for Star Trek Voyager: Elite Force Holomatch (multiplayer).",
+    "homepage": "https://clover.moe/lilium-voyager",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-31T06:07:49.000Z",
+    "archived": false
+  }
 }

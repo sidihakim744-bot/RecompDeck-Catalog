@@ -1,18 +1,28 @@
 {
   "repository": "davidptrssvea/Table-Tennis-Rockstar-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d2b1da70b24a478c9da3c8ca09180d9d5376abc028835a2c12461c29bcb2dac5\"",
+  "fetched_at": "2026-12-11T07:27:40.116Z",
   "tag_name": "v1.6.0",
-  "name": "v1.6.0",
+  "name": "v1.6.0 — Five-Language Update",
   "published_at": "2026-11-16T17:57:42.000Z",
   "assets": [
     {
       "name": "Table-Tennis-Engine-Windows-v1.6.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 14437899,
+      "digest": "sha256:14d392705d170af379b53ba5cde006f906794ab26bff097e46aa50c6ef177dd7",
       "browser_download_url": "https://github.com/davidptrssvea/Table-Tennis-Rockstar-PC/releases/download/v1.6.0/Table-Tennis-Engine-Windows-v1.6.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"24f9f54f0c172d2ffc5ad4934ba0321310df3d23dffdc1ae36548c5f81a0f1f7\"",
+    "fetched_at": "2026-12-11T07:27:40.116Z",
+    "description": "Windows x64 recompilation with up to 4K output, graphics filters, gamepad intro skip and offline menu fixes. Builds locally from your own Xbox 360 ISO. 60 FPS recommended; higher-FPS motion is not unlocked.",
+    "homepage": "https://github.com/davidptrssvea/Table-Tennis-Rockstar-PC",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T17:57:42.000Z",
+    "archived": false
+  }
 }

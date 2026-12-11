@@ -1,18 +1,40 @@
 {
   "repository": "GiZcesi/OpenTricky",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3913e07318c79b79f9724ba2f5735486515e0010108b3d5a2f48bcbd569a513e\"",
+  "fetched_at": "2026-12-11T07:29:51.108Z",
   "tag_name": "v0.1.6",
-  "name": "v0.1.6",
+  "name": "OpenTricky 0.1.6: A faster graphics pipeline",
   "published_at": "2026-11-13T12:17:52.000Z",
   "assets": [
     {
       "name": "OpenTricky-0.1.6-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 73111069,
+      "digest": "sha256:4aa84e7a99d593c2c1db97e6b3126ba43e5b6d2dc11e5dc9188a4851e6917d9d",
       "browser_download_url": "https://github.com/GiZcesi/OpenTricky/releases/download/v0.1.6/OpenTricky-0.1.6-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"045eecdd5e7906f3d55d94ddecc93a357d675d267987f60b57a2d4b9dbbe9ea2\"",
+    "fetched_at": "2026-12-11T07:29:51.108Z",
+    "description": "OpenTricky is an unofficial PC port of SSX Tricky, made by static recompilation. Bring your own disc.",
+    "homepage": "https://opentricky.com",
+    "license": "GPL-3.0",
+    "topics": [
+      "direct3d11",
+      "linux",
+      "modding",
+      "pc-port",
+      "snowboarding",
+      "ssx",
+      "ssx-tricky",
+      "static-recompilation",
+      "steamdeck",
+      "vulkan",
+      "xbox"
+    ],
+    "pushed_at": "2026-11-13T12:17:52.000Z",
+    "archived": false
+  }
 }

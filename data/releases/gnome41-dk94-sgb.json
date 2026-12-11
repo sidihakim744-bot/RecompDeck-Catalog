@@ -1,18 +1,35 @@
 {
   "repository": "gnome41/DK94-SGB",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e420eb5107a2f75a1840c6ad53cbfdb6212d0b3a16692cf563fd2027936385cb\"",
+  "fetched_at": "2026-12-11T07:29:59.253Z",
   "tag_name": "v1.3.0",
-  "name": "v1.3.0",
+  "name": "DK94 Recomp 1.3.0",
   "published_at": "2026-10-27T00:28:07.000Z",
   "assets": [
     {
       "name": "DK94-Recomp-1.3.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2122467,
+      "digest": "sha256:22e1bccd96de8dd1fef189cc190df39a592864c6092467682a3dad2801f58bc0",
       "browser_download_url": "https://github.com/gnome41/DK94-SGB/releases/download/v1.3.0/DK94-Recomp-1.3.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DK94-Recomp-1.3.0-linux-x86_64.tar.gz",
+      "size": 1408476,
+      "digest": "sha256:e6f2cd6e0a4f5797df213963c2aa4813d391d9dfbd63ad32e598353dfe6cbf82",
+      "browser_download_url": "https://github.com/gnome41/DK94-SGB/releases/download/v1.3.0/DK94-Recomp-1.3.0-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"377f391c905fdef5aecb7f95fdb80f31a95612e150998fa9991c4fe255dbba24\"",
+    "fetched_at": "2026-12-11T07:29:59.253Z",
+    "description": "Unofficial static recompilation of Donkey Kong (Game Boy, 1994) to native Linux/Windows, with Super Game Boy palettes, border, SNES sound and widescreen. No ROM or BIOS included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-27T00:28:07.000Z",
+    "archived": false
+  }
 }

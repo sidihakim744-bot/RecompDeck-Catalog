@@ -1,18 +1,46 @@
 {
   "repository": "erikomis/infamous2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f0df9682ff9d47998d71f30979b3d43512a94af127ac509fe04bb875989feed2\"",
+  "fetched_at": "2026-12-11T07:29:00.718Z",
   "tag_name": "v0.2.24",
-  "name": "v0.2.24",
+  "name": "inFAMOUS 2 recomp launcher v0.2.24",
   "published_at": "2026-12-01T20:44:25.000Z",
   "assets": [
     {
       "name": "infamous2-recomp_0.2.24_aarch64.app.zip",
-      "size": null,
-      "digest": null,
+      "size": 6971880,
+      "digest": "sha256:fd5a3a63ec3f299d38fda097442f559ad3b2d8bc245704e5539f153698c97534",
       "browser_download_url": "https://github.com/erikomis/infamous2-recomp/releases/download/v0.2.24/infamous2-recomp_0.2.24_aarch64.app.zip",
       "platform": "windows"
+    },
+    {
+      "name": "infamous2-recomp_0.2.24_aarch64.app.tar.gz",
+      "size": 7121718,
+      "digest": "sha256:0a712183a3c6bb7a15bdd58c8f2ae72a7dceb225dfb80218b2273bb590aafa95",
+      "browser_download_url": "https://github.com/erikomis/infamous2-recomp/releases/download/v0.2.24/infamous2-recomp_0.2.24_aarch64.app.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "infamous2-recomp-0.2.24-macos-arm64.zip",
+      "size": 6974926,
+      "digest": "sha256:d1187bda828d6c97ee0e90d8493fd4a8241bccdf96305144538468ae1582cefe",
+      "browser_download_url": "https://github.com/erikomis/infamous2-recomp/releases/download/v0.2.24/infamous2-recomp-0.2.24-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ad722692c514b321a12d841d4aa3831384923a9e35c5219b3a903c91eb4ee994\"",
+    "fetched_at": "2026-12-11T07:29:00.718Z",
+    "description": "Recompilação estática do inFAMOUS 2 (PS3) para macOS nativo com ps3recomp e o fork do inFAMOUS 1",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "ps3",
+      "recompilation",
+      "recompiler"
+    ],
+    "pushed_at": "2026-12-01T20:37:34.000Z",
+    "archived": false
+  }
 }

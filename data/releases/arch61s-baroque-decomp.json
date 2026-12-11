@@ -1,18 +1,28 @@
 {
   "repository": "Arch61s/Baroque-Decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"be2dc223ecef3c828d565fd5a78d16fa3411948e157d1ad964c45d489c464b5e\"",
+  "fetched_at": "2026-12-11T07:25:10.421Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "Baroque PC port v0.4.0",
   "published_at": "2026-12-07T20:32:13.000Z",
   "assets": [
     {
       "name": "Baroque-0.4.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 34029942,
+      "digest": "sha256:fdd8625b2d92832b4866b410caccb7a088a0feee4094f8e60395e67f1e411833",
       "browser_download_url": "https://github.com/Arch61s/Baroque-Decomp/releases/download/v0.4.0/Baroque-0.4.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c3df878b1c451b1143f9302ed97ceec4c243b4f7fa23e5441741af0e97a21a23\"",
+    "fetched_at": "2026-12-11T07:25:10.421Z",
+    "description": "A faithful decompilation for Baroque 2004 with added QOL features and keyboard controls.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T00:34:17.000Z",
+    "archived": false
+  }
 }

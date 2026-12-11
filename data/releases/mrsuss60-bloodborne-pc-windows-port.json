@@ -1,18 +1,34 @@
 {
   "repository": "Mrsuss60/bloodborne_pc_windows_port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e518076575051124795a2522fb01ff095bc6336484585ff1d8d7c454abc80811\"",
+  "fetched_at": "2026-12-11T07:35:08.504Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "v1.0.0_bloodborne_pc_windows_port",
   "published_at": "2026-11-25T17:59:20.000Z",
   "assets": [
     {
       "name": "bloodborne_pc_windows_port_v1.0.0_release.zip",
-      "size": null,
-      "digest": null,
+      "size": 157583055,
+      "digest": "sha256:e7aa867e714b148014aac5143c51c3065caf28c64514f82dfac86d4ee7821412",
       "browser_download_url": "https://github.com/Mrsuss60/bloodborne_pc_windows_port/releases/download/v1.0.0/bloodborne_pc_windows_port_v1.0.0_release.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"91303e9493d3b4315b2c1b4d7c9dd6f69e13a60023c02487284526ba7551530b\"",
+    "fetched_at": "2026-12-11T07:35:08.504Z",
+    "description": "Native x86-64 Windows loader for Bloodborne (CUSA03173) with native CPU execution, Win32 runtime, and shadPS4-based Vulkan GPU rendering. Based on deadinside28's bbport. Bring your own game dump, no game files are included.",
+    "homepage": "https://discord.gg/9sbr8hZAf8",
+    "license": "GPL-2.0",
+    "topics": [
+      "bloodborne",
+      "native",
+      "pc",
+      "port",
+      "recomp"
+    ],
+    "pushed_at": "2026-11-30T18:31:00.000Z",
+    "archived": false
+  }
 }

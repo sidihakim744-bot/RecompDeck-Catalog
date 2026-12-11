@@ -1,18 +1,35 @@
 {
   "repository": "IAndrewJJ/EnchantedArmsRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:30:59.278Z",
   "tag_name": "v0.5.8",
-  "name": "v0.5.8",
+  "name": "EnchantedArmsPC 0.5.8 - Windows cheats",
   "published_at": "2026-10-23T20:16:46.000Z",
   "assets": [
     {
       "name": "EnchantedArmsPC-0.5.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 32490245,
+      "digest": "sha256:8c6f26dec0da3b990de6cd5c09122136717252b79e393c1e4e9f43ff52e62881",
       "browser_download_url": "https://github.com/IAndrewJJ/EnchantedArmsRecomp/releases/download/v0.5.8/EnchantedArmsPC-0.5.8-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ea49e9120a90eed8cff4ad1dc769ac3a0cabf6c706719a8537c194fbe1ab7db8\"",
+    "fetched_at": "2026-12-11T07:30:59.278Z",
+    "description": "Unofficial native PC recompilation of Enchanted Arms for Xbox 360. Build locally from your own ISO, with a simple Windows launcher and graphics settings.",
+    "homepage": "https://github.com/IAndrewJJ/EnchantedArmsRecomp/releases",
+    "license": null,
+    "topics": [
+      "cpp",
+      "csharp",
+      "enchanted-arms",
+      "rexglue",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-10-23T20:20:40.000Z",
+    "archived": false
+  }
 }

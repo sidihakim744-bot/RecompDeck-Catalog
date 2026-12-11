@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/brave-fencer-musashi-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"10650fbfc4759c2abefbb6c25c237aebc371ed31a93987a22a3487125bd51e71\"",
+  "fetched_at": "2026-12-11T07:24:27.255Z",
   "tag_name": "v0.1.5",
-  "name": "v0.1.5",
+  "name": "Brave Fencer Musashi Recompiled v0.1.5",
   "published_at": "2026-11-15T16:18:48.000Z",
   "assets": [
     {
       "name": "brave-fencer-musashi-recomp-0.1.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47826909,
+      "digest": "sha256:d9f1c80af9a08573b1b11e7c4c1b26ec1e7412f1202783e3697d2399ce12b837",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/brave-fencer-musashi-recomp/releases/download/v0.1.5/brave-fencer-musashi-recomp-0.1.5-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "brave-fencer-musashi-recomp-0.1.5-linux-x64.zip",
+      "size": 45631617,
+      "digest": "sha256:f0ae83e179a51a8c23be6c204fa40f7ce78917f1d2d4587206e7bfaf6f7a195b",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/brave-fencer-musashi-recomp/releases/download/v0.1.5/brave-fencer-musashi-recomp-0.1.5-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "brave-fencer-musashi-recomp-0.1.5-macos-arm64.zip",
+      "size": 42912121,
+      "digest": "sha256:797f90f7e3487e5000ee064e10b90eb4df7bc4ef635e76c52ada470467c3cb34",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/brave-fencer-musashi-recomp/releases/download/v0.1.5/brave-fencer-musashi-recomp-0.1.5-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"392fbdebf546022ae90e1662a21db4ea249a6e71d071664d0677c16fd01623e4\"",
+    "fetched_at": "2026-12-11T07:24:27.255Z",
+    "description": "Brave Fencer Musashi static recompilation setup project",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:19:10.000Z",
+    "archived": false
+  }
 }

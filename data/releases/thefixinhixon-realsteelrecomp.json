@@ -1,18 +1,28 @@
 {
   "repository": "thefixinhixon/RealSteelRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"58ac615782f0ecb4c91d28b589dd3ba553f02f37d3da5f471eef2832826d29f6\"",
+  "fetched_at": "2026-12-11T07:41:54.711Z",
   "tag_name": "v1.2.1",
-  "name": "v1.2.1",
+  "name": "Real Steel v1.2.1 (Linux): title update fix, easier DLC import",
   "published_at": "2026-11-08T17:22:52.000Z",
   "assets": [
     {
       "name": "RealSteel-x86_64-v1.2.1.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 83159544,
+      "digest": "sha256:83acf57120e65005908a6ec9c644fbf4093225c7dd7e3558ae76f27b7894ae1e",
       "browser_download_url": "https://github.com/thefixinhixon/RealSteelRecomp/releases/download/v1.2.1/RealSteel-x86_64-v1.2.1.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a5bbaed06f3c7327cd9cbdc7abfe4995a09313b0d5a00ea9546c3fa2396408b9\"",
+    "fetched_at": "2026-12-11T07:41:54.711Z",
+    "description": "Native Linux (and Windows-in-progress) recompilation of Real Steel (Yuke's, Xbox 360 XBLA, 584111E0) with the ReXGlue SDK. Home of the Factual Metal Launcher.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-08T17:37:03.000Z",
+    "archived": false
+  }
 }

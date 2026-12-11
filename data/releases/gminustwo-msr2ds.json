@@ -1,32 +1,49 @@
 {
   "repository": "gminustwo/msr2ds",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"06fdf33448d7badc97d325628a1736c18bb31e53fa3b50377d9e4644cac4cc47\"",
+  "fetched_at": "2026-12-11T07:29:55.479Z",
   "tag_name": "v2.5.7",
-  "name": "v2.5.7",
+  "name": "msr2ds 2.5.7",
   "published_at": "2026-12-09T05:29:52.000Z",
   "assets": [
     {
       "name": "msr2ds-2.5.7-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9128561,
+      "digest": "sha256:82b26c3f260ca53b7fe6851b4a0686ed5b7d278d51a8931f01c30224a4bc58b6",
       "browser_download_url": "https://github.com/gminustwo/msr2ds/releases/download/v2.5.7/msr2ds-2.5.7-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "msr2ds-2.5.7-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 3930616,
+      "digest": "sha256:78e38d0d8da4287ad1eb55678d3cefedcba6ae2cda37eaf27b289898a4a087dc",
       "browser_download_url": "https://github.com/gminustwo/msr2ds/releases/download/v2.5.7/msr2ds-2.5.7-x86_64.AppImage",
       "platform": "linux"
     },
     {
+      "name": "msr2ds-2.5.7-macos-arm64.zip",
+      "size": 6587496,
+      "digest": "sha256:96698849a3856f0b98d492d05df9a317e29702effe15f3f3acfd9fa9581e49be",
+      "browser_download_url": "https://github.com/gminustwo/msr2ds/releases/download/v2.5.7/msr2ds-2.5.7-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "msr2ds-2.5.7-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 5245723,
+      "digest": "sha256:5c05a59d5a249d544b31edbfd29a01c0428cea2078b736bf92678ccb3aba9487",
       "browser_download_url": "https://github.com/gminustwo/msr2ds/releases/download/v2.5.7/msr2ds-2.5.7-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"801b1593d7ede90c4ca0cd0e18a43761341ece7ed6c13af75059989feffa582d\"",
+    "fetched_at": "2026-12-11T07:29:55.479Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T02:24:52.000Z",
+    "archived": false
+  }
 }

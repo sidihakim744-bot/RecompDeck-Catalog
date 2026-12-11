@@ -1,18 +1,39 @@
 {
   "repository": "andrei-drexler/ironwail",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"80393f3ee6d92c4b875cc1110fd0ea255d9995a89905fbc294656e278616a939\"",
+  "fetched_at": "2026-12-11T07:24:58.600Z",
   "tag_name": "v0.8.2",
-  "name": "v0.8.2",
+  "name": "Ironwail 0.8.2",
   "published_at": "2026-08-11T17:20:22.000Z",
   "assets": [
     {
       "name": "ironwail-0.8.2-win32.zip",
-      "size": null,
-      "digest": null,
+      "size": 2387133,
+      "digest": "sha256:676ba44bc2c99bb85fa617d62f6a3b003099dedd89e3a2852688bb391c672c9a",
       "browser_download_url": "https://github.com/andrei-drexler/ironwail/releases/download/v0.8.2/ironwail-0.8.2-win32.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ironwail-0.8.2-linux-x64.tar.gz",
+      "size": 592534,
+      "digest": "sha256:fcb0219d13c50f64728892f0558b4761ba5578319a6cc01021fad981c6333aa5",
+      "browser_download_url": "https://github.com/andrei-drexler/ironwail/releases/download/v0.8.2/ironwail-0.8.2-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"76fa4a48d3a935c1433f73a20434219b21fb134068d536b5dbb36b28a13f269f\"",
+    "fetched_at": "2026-12-11T07:24:58.600Z",
+    "description": "High-performance QuakeSpasm fork",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "azdo",
+      "opengl4",
+      "quake"
+    ],
+    "pushed_at": "2026-12-07T22:58:22.000Z",
+    "archived": false
+  }
 }

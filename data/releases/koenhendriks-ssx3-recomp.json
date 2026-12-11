@@ -1,18 +1,28 @@
 {
   "repository": "koenhendriks/SSX3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1e422575655a9cf65565c20f9818bea8499ee3e92431e02c8fb21b9a88f4c8f1\"",
+  "fetched_at": "2026-12-11T07:33:06.428Z",
   "tag_name": "v0.2.10",
-  "name": "v0.2.10",
+  "name": "SSX 3 recomp v0.2.10",
   "published_at": "2026-12-06T14:33:21.000Z",
   "assets": [
     {
       "name": "SSX3-recomp.zip",
-      "size": null,
-      "digest": null,
+      "size": 260413715,
+      "digest": "sha256:2fa65cf79c8cd885107ee219fa946be8ee71ad81a4844b70eba78758179d73e8",
       "browser_download_url": "https://github.com/koenhendriks/SSX3-recomp/releases/download/v0.2.10/SSX3-recomp.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"465f2e86fb70359aa3058b88ae40d035cc7e739556b9221c589a234d777201e3\"",
+    "fetched_at": "2026-12-11T07:33:06.428Z",
+    "description": "Static recompilation of SSX 3 (original Xbox, PAL) into a native Windows program",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T14:31:46.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "MaxDeadBear/KameoRePowered",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8e0e4402bc9efba2486e8078eb9e1f666e493198a654ee622e7303062301402c\"",
+  "fetched_at": "2026-12-11T07:34:23.786Z",
   "tag_name": "v0.3.4",
-  "name": "v0.3.4",
+  "name": "Kameo: RePowered v0.3.4",
   "published_at": "2026-11-05T00:07:35.000Z",
   "assets": [
     {
       "name": "kameorepowered-v0.3.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 89284637,
+      "digest": "sha256:ceb11a5b9d02d43d9038a2bf770ff5cf0178e18d24fc7a3213230ea0f1fc5973",
       "browser_download_url": "https://github.com/MaxDeadBear/KameoRePowered/releases/download/v0.3.4/kameorepowered-v0.3.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "kameorepowered-v0.3.4-linux-x64.tar.gz",
+      "size": 51882558,
+      "digest": "sha256:efc6f30edb7b38e40ead47a64e2d9a96d096a1bbabc991ade43d040fc04863a5",
+      "browser_download_url": "https://github.com/MaxDeadBear/KameoRePowered/releases/download/v0.3.4/kameorepowered-v0.3.4-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5e7459c52543853125ab0d7c28a402a7a565574ec666e70db49478fb4ead7022\"",
+    "fetched_at": "2026-12-11T07:34:23.786Z",
+    "description": "Static recompilation of Kameo: Elements of Power (Xbox 360) for Windows and Linux, built on the ReXGlue SDK.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-16T04:08:33.000Z",
+    "archived": false
+  }
 }

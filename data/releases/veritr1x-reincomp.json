@@ -1,25 +1,38 @@
 {
   "repository": "veritr1x/reincomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.7.0",
-  "name": "v0.7.0",
-  "published_at": "2026-12-10T16:04:41.000Z",
+  "etag": "W/\"020d2c1057049112ba093d4d12aa348a4b2cf4c65e6236f3c8a7c9dd5f3434cf\"",
+  "fetched_at": "2026-12-11T07:43:02.651Z",
+  "tag_name": "v0.7.1",
+  "name": "re[in]comp 0.7.1",
+  "published_at": "2026-12-11T05:53:31.000Z",
   "assets": [
     {
-      "name": "reincomp-toolchain-0.7.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v0.7.0/reincomp-toolchain-0.7.0-windows-x86_64.zip",
+      "name": "reincomp-toolchain-0.7.1-windows-x86_64.zip",
+      "size": 5159487,
+      "digest": "sha256:ec9d56b687c9336076c71d0cb9477b348bb637af1a075c6828a7bda522f64203",
+      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v0.7.1/reincomp-toolchain-0.7.1-windows-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "reincomp-0.7.0-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v0.7.0/reincomp-0.7.0-linux-x64.tar.gz",
+      "name": "reincomp-0.7.1-linux-x64.tar.gz",
+      "size": 617278282,
+      "digest": "sha256:0211f17268d7cff5a8c775db636802c13a5be034f176be3f351641ff67d4216c",
+      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v0.7.1/reincomp-0.7.1-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"46792a943181382da402b41bcf772525290612c9c194a7a8207f0c7442236465\"",
+    "fetched_at": "2026-12-11T07:43:02.651Z",
+    "description": "NieR Reincarnation as a native Windows/Linux program, by static recompilation",
+    "homepage": "https://veritr1x.github.io/bunker/",
+    "license": "MIT",
+    "topics": [
+      "nier-reincarnation",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-11T06:30:31.000Z",
+    "archived": false
+  }
 }

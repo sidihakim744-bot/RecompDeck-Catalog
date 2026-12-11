@@ -1,18 +1,41 @@
 {
   "repository": "bdragoncore/pommy-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b766e309e66ff5e13cc0f3746c19adbc1ebec290ee0af5ebbc5702a664548c6c\"",
+  "fetched_at": "2026-12-11T07:25:40.668Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Bomberman 64: The Second Attack! Recompiled v1.0.0",
   "published_at": "2026-10-26T18:02:48.000Z",
   "assets": [
     {
       "name": "BM64U2Recompiled-v1.0.0-Windows-X64.zip",
-      "size": null,
-      "digest": null,
+      "size": 18445199,
+      "digest": "sha256:9f8df3607711d262215b297462d47c2c5dd7f67ef10b469b6b8bdc4d7f07ff49",
       "browser_download_url": "https://github.com/bdragoncore/pommy-recomp/releases/download/v1.0.0/BM64U2Recompiled-v1.0.0-Windows-X64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BM64U2Recompiled-v1.0.0-Linux-ARM64.AppImage",
+      "size": 45799944,
+      "digest": "sha256:5dcd29dd2103c9cd84887b6d0930dff2e95959189c0666ed4c49e585f16c86a0",
+      "browser_download_url": "https://github.com/bdragoncore/pommy-recomp/releases/download/v1.0.0/BM64U2Recompiled-v1.0.0-Linux-ARM64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bd598927acc1dacb85b1b2c37f4bc57137c8ad30a60bf1b3a9d468df934f2232\"",
+    "fetched_at": "2026-12-11T07:25:40.668Z",
+    "description": "A native PC port of Bomberman 64: The Second Attack!, statically recompiled with N64Recomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "bomberman64",
+      "n64",
+      "n64recomp",
+      "recompilation",
+      "rt64"
+    ],
+    "pushed_at": "2026-10-27T20:34:19.000Z",
+    "archived": false
+  }
 }

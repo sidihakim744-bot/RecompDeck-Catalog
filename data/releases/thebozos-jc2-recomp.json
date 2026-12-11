@@ -1,18 +1,52 @@
 {
   "repository": "TheBozos/JC2_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"59e69c20a00391a328b9535dcf1f5a61439c5c9e54d4927ac8cd0e8e75b7f9d9\"",
+  "fetched_at": "2026-12-11T07:41:45.805Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "JC2_Recomp 0.1.1",
   "published_at": "2026-12-07T22:27:52.000Z",
   "assets": [
     {
       "name": "JC2_Recomp-0.1.1-bozo.zip",
-      "size": null,
-      "digest": null,
+      "size": 151691321,
+      "digest": "sha256:7e8167141f37dbbf1b93d905b7ae3fb41e53668ecf448d52eb9c9f506b3ad028",
       "browser_download_url": "https://github.com/TheBozos/JC2_Recomp/releases/download/v0.1.1/JC2_Recomp-0.1.1-bozo.zip",
       "platform": "windows"
+    },
+    {
+      "name": "JC2_Recomp-0.1.1-linux.tar.gz",
+      "size": 25622530,
+      "digest": "sha256:d0a3877b611d3a8d37cfc408b418c98847ac14638f6cd3a264d6299f6f3122fd",
+      "browser_download_url": "https://github.com/TheBozos/JC2_Recomp/releases/download/v0.1.1/JC2_Recomp-0.1.1-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9a20b02625f62e4b894455e3bc6f905a953b1eca85e8e6b385bc693c559050eb\"",
+    "fetched_at": "2026-12-11T07:41:45.805Z",
+    "description": "Jade Cocoon 2 (NTSC-U, SLUS-20309): a native PC port by static recompilation on BozoEngine, no PS2 emulation. Code, tools and notes only (no game data)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "bozoengine",
+      "cpp",
+      "decompilation",
+      "emotion-engine",
+      "game-preservation",
+      "jade-cocoon",
+      "jade-cocoon-2",
+      "mips",
+      "native-port",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "r5900",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-07T21:08:56.000Z",
+    "archived": false
+  }
 }

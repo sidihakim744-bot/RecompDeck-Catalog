@@ -1,18 +1,35 @@
 {
   "repository": "ufodriverr/jade-cocoon-bevy-public-v1",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v1.0.1",
-  "name": "v1.0.1",
-  "published_at": "2026-10-18T15:38:25.000Z",
+  "etag": "W/\"9656430b9ba9820c963b522b2983bd4c9c364e0dd3fb06f7fa0ac79ca66f4888\"",
+  "fetched_at": "2026-12-11T07:42:47.869Z",
+  "tag_name": "v1.1.2",
+  "name": "Jade Cocoon on Bevy v1.1.2",
+  "published_at": "2026-10-18T15:37:52.000Z",
   "assets": [
     {
-      "name": "jade-cocoon-bevy-v1.0.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/ufodriverr/jade-cocoon-bevy-public-v1/releases/download/v1.0.1/jade-cocoon-bevy-v1.0.1-windows-x64.zip",
+      "name": "jade-cocoon-bevy-v1.1.2-windows-x64.zip",
+      "size": 38353460,
+      "digest": "sha256:b62a1fa4d10b4ef3742c40c5be7b1897ba3c68678ec36080d71513edefffa714",
+      "browser_download_url": "https://github.com/ufodriverr/jade-cocoon-bevy-public-v1/releases/download/v1.1.2/jade-cocoon-bevy-v1.1.2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "jade-cocoon-bevy-v1.1.2-android-arm64.apk",
+      "size": 46917562,
+      "digest": "sha256:273c9c1ec211318e70884517802c49860437709bce8a44cd32057cdd6a69a52d",
+      "browser_download_url": "https://github.com/ufodriverr/jade-cocoon-bevy-public-v1/releases/download/v1.1.2/jade-cocoon-bevy-v1.1.2-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"46506d82195e3260ca01dce215b316eca81d673421a1c79d24f7bfada65315f7\"",
+    "fetched_at": "2026-12-11T07:42:47.869Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-24T18:59:34.000Z",
+    "archived": false
+  }
 }

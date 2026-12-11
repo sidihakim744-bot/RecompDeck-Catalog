@@ -1,18 +1,42 @@
 {
   "repository": "sweatyeggs69/MetroFuse",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"27d20062ad620640cd0cb458c2b81636e460959592985a17053e0be173a0ca69\"",
+  "fetched_at": "2026-12-11T07:41:04.444Z",
   "tag_name": "v1.11.0",
   "name": "v1.11.0",
   "published_at": "2026-12-07T21:34:22.000Z",
   "assets": [
     {
       "name": "MetroFuse-1.11.0-Windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 4904960,
+      "digest": "sha256:ca8d690c3bbd5a364017f8822771a342b44471b17b93e8664d4d6d0a33d777f5",
       "browser_download_url": "https://github.com/sweatyeggs69/MetroFuse/releases/download/v1.11.0/MetroFuse-1.11.0-Windows-x64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "MetroFuse-1.11.0-Linux-x64.AppImage",
+      "size": 4024824,
+      "digest": "sha256:7558968256605403c31998e09918a82d54997313a75c744f011f4f63aff7ba96",
+      "browser_download_url": "https://github.com/sweatyeggs69/MetroFuse/releases/download/v1.11.0/MetroFuse-1.11.0-Linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "MetroFuse-1.11.0-macOS.dmg",
+      "size": 5508351,
+      "digest": "sha256:19bb03c0c90459386c1aebf5f04f2c5d173f027f66491172103f718ec05107cc",
+      "browser_download_url": "https://github.com/sweatyeggs69/MetroFuse/releases/download/v1.11.0/MetroFuse-1.11.0-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b73e32d9184d3c39be701ecb3bc9354c45b63bc713f06686ae7ae55da1aa8eb6\"",
+    "fetched_at": "2026-12-11T07:41:04.444Z",
+    "description": "Metroid Fusion running natively in Windows, macOS and Linux",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T21:28:57.000Z",
+    "archived": false
+  }
 }

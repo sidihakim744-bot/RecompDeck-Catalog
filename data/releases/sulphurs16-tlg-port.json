@@ -1,18 +1,28 @@
 {
   "repository": "SulphurS16/TLG-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"873fd494c7f92b0e1b12ad52c1dcddc5663ab463d4fa3531bcd0e12328f04158\"",
+  "fetched_at": "2026-12-11T07:40:56.275Z",
   "tag_name": "v0.8.3",
-  "name": "v0.8.3",
+  "name": "The Last Guardian PC port 0.8.3",
   "published_at": "2026-11-23T14:39:47.000Z",
   "assets": [
     {
       "name": "TLG-Port-0.8.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 95976794,
+      "digest": "sha256:0bd35d3e593d66cb7c1c1bc37d1fc84c99d8ec13fba4329e78d8f85d05610d48",
       "browser_download_url": "https://github.com/SulphurS16/TLG-Port/releases/download/v0.8.3/TLG-Port-0.8.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"516860770672ebde70984d7da949674042b42a2aa6dbe2022f502e2ba70f85ff\"",
+    "fetched_at": "2026-12-11T07:40:56.275Z",
+    "description": "An unofficial PC port of The Last Guardian for Windows.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-23T14:39:46.000Z",
+    "archived": false
+  }
 }

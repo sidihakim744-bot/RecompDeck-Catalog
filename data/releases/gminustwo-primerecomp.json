@@ -1,32 +1,49 @@
 {
   "repository": "gminustwo/primerecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"699b672b64d90d456290671e40ef051086780008c4c42fe8b53dee208331972f\"",
+  "fetched_at": "2026-12-11T07:29:56.742Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "PrimeRecomp v0.2.1: RetroAchievements, beam and visor keys, Steam Deck at 900p",
   "published_at": "2026-12-10T07:02:45.000Z",
   "assets": [
     {
       "name": "PrimeRecomp-v0.2.1-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 119112968,
+      "digest": "sha256:d946aa561d4bc6acc8250348e6be40ad03aad5849f977e6021d22bf6f0a14b35",
       "browser_download_url": "https://github.com/gminustwo/primerecomp/releases/download/v0.2.1/PrimeRecomp-v0.2.1-windows.zip",
       "platform": "windows"
     },
     {
       "name": "PrimeRecomp-v0.2.1-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 85387768,
+      "digest": "sha256:14dd2f0e2888fff3b87a9a8b057fb34722098e23698170918d833feda3f84f39",
       "browser_download_url": "https://github.com/gminustwo/primerecomp/releases/download/v0.2.1/PrimeRecomp-v0.2.1-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
+      "name": "PrimeRecomp-v0.2.1-macOS.dmg",
+      "size": 93039681,
+      "digest": "sha256:b3c2b8fb408efa21261582a87390bfb2949bca44fdc77b33e66fc02b7f3f9d6c",
+      "browser_download_url": "https://github.com/gminustwo/primerecomp/releases/download/v0.2.1/PrimeRecomp-v0.2.1-macOS.dmg",
+      "platform": "macos"
+    },
+    {
       "name": "PrimeRecomp-v0.2.1-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 22602987,
+      "digest": "sha256:250a05a1b922a464047efe9a51fdbdeee6e267eabe23ae3aa6a9e9d4e20d2afd",
       "browser_download_url": "https://github.com/gminustwo/primerecomp/releases/download/v0.2.1/PrimeRecomp-v0.2.1-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5d391da834cf98f81e3c75444f077f965890d7a2615100a3589ad451a69653ca\"",
+    "fetched_at": "2026-12-11T07:29:56.742Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T02:07:30.000Z",
+    "archived": false
+  }
 }

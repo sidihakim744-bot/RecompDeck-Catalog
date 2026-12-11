@@ -1,18 +1,37 @@
 {
   "repository": "nmlgc/ReC98",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"83adfec6050557813787bc963277cfe33dd2479f0e09b4ca9139ec953c29ca96\"",
+  "fetched_at": "2026-12-11T07:36:07.174Z",
   "tag_name": "P0335",
   "name": "P0335",
   "published_at": "2026-03-16T23:22:51.000Z",
   "assets": [
     {
       "name": "2026-03-16-ReC98.zip",
-      "size": null,
-      "digest": null,
+      "size": 761724,
+      "digest": "sha256:e9a9ed263bb7bc095216839ddac9ea4f0bc23455f798004f0432ba4a9c2aeed7",
       "browser_download_url": "https://github.com/nmlgc/ReC98/releases/download/P0335/2026-03-16-ReC98.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e7f51d7161388b1c9e4e460b1c26168c8625fce74c469fd2d36e223955494772\"",
+    "fetched_at": "2026-12-11T07:36:07.174Z",
+    "description": "The Touhou PC-98 Restoration Project",
+    "homepage": "https://rec98.nmlgc.net",
+    "license": null,
+    "topics": [
+      "anime",
+      "borland",
+      "decompilation",
+      "dos",
+      "pc-98",
+      "pc98",
+      "reverse-engineering",
+      "touhou"
+    ],
+    "pushed_at": "2026-03-16T22:58:36.000Z",
+    "archived": false
+  }
 }

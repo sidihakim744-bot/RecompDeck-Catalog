@@ -1,18 +1,42 @@
 {
   "repository": "dougieprishpreed/skate3recomp-plus",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c1fd07c330bbd07b49022f05d9c815f54eb2d2367713af856e827cf9aa311d17\"",
+  "fetched_at": "2026-12-11T07:28:12.631Z",
   "tag_name": "v0.2e",
   "name": "v0.2e",
   "published_at": "2026-10-25T13:15:18.000Z",
   "assets": [
     {
       "name": "Skate3Recomp-Plus-v0.2e-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 122645863,
+      "digest": "sha256:b2ab8952a8b918c67e4e8f5b2de2db0d2243ccbe9b4d090607bce6fbf2763e04",
       "browser_download_url": "https://github.com/dougieprishpreed/skate3recomp-plus/releases/download/v0.2e/Skate3Recomp-Plus-v0.2e-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Skate3Recomp-Plus-v0.2e-Linux-x64.zip",
+      "size": 178657433,
+      "digest": "sha256:fca25e534c29a6787b65cfc71b9e6956d255d25b06d689063c0eebe1303514a6",
+      "browser_download_url": "https://github.com/dougieprishpreed/skate3recomp-plus/releases/download/v0.2e/Skate3Recomp-Plus-v0.2e-Linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Skate3Recomp-Plus-v0.2e-macOS-arm64.zip",
+      "size": 82905899,
+      "digest": "sha256:d060bfa6fb02e051081520cf9c6da102263e598841f0392ef1f9c15b46c5efc1",
+      "browser_download_url": "https://github.com/dougieprishpreed/skate3recomp-plus/releases/download/v0.2e/Skate3Recomp-Plus-v0.2e-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"381c788b934f7e6d15b85cea07fbef5f4ff3f16b8a4c42a9ab4b373aeb3b3307\"",
+    "fetched_at": "2026-12-11T07:28:12.631Z",
+    "description": "An enhanced native recompilation of Skate 3 for Windows, with extra features.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-12-05T14:04:52.000Z",
+    "archived": false
+  }
 }

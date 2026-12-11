@@ -1,18 +1,41 @@
 {
   "repository": "Awakenchan/LanternEngine",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5645fa422534166adb978a6d45d9b41c492cf3da4174ffcfd72d256dc3177344\"",
+  "fetched_at": "2026-12-11T07:25:27.506Z",
   "tag_name": "v0.9.43",
-  "name": "v0.9.43",
+  "name": "Lantern Engine 0.9.43",
   "published_at": "2026-11-17T06:28:05.000Z",
   "assets": [
     {
       "name": "LanternEngine-v0.9.43-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 207646550,
+      "digest": "sha256:8d23c3ff3e43bd0778695313964ab06d59ca38b40a4c2613d56f329f631bb309",
       "browser_download_url": "https://github.com/Awakenchan/LanternEngine/releases/download/v0.9.43/LanternEngine-v0.9.43-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "LanternEngine-v0.9.43-linux-x64.tar.gz",
+      "size": 84870107,
+      "digest": "sha256:3d9fb6a2833049c7a6fac0060e83606e932cf9267d711250df002f437bbed303",
+      "browser_download_url": "https://github.com/Awakenchan/LanternEngine/releases/download/v0.9.43/LanternEngine-v0.9.43-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"834191efd4ebf2da3c0a780347aef23deb73cd3167a7f841e9eade5a2d05c269\"",
+    "fetched_at": "2026-12-11T07:25:27.506Z",
+    "description": "Lantern Engine: run your own copy of Bloodborne on Windows. A launcher and engine where the game's code runs natively; bring your own game dump.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "bloodborne",
+      "bloodborne-launcher",
+      "bloodborne-pc",
+      "bloodborne-windows",
+      "trendshift"
+    ],
+    "pushed_at": "2026-12-07T02:42:58.000Z",
+    "archived": false
+  }
 }

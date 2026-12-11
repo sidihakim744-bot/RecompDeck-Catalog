@@ -1,18 +1,33 @@
 {
   "repository": "CorrieDivitt/ShadowGreat",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"af55c48bfef97b06b313af22de976b53d6b7f5d4568d676db92cdd2e118fac6d\"",
+  "fetched_at": "2026-12-11T07:27:02.539Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "Shadowgreat 1.1.0",
   "published_at": "2026-11-14T20:42:32.000Z",
   "assets": [
     {
       "name": "Shadowgreat-1.1.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 15640904,
+      "digest": "sha256:80089b28e87bb75255b063325d1ca516c38ad8c4de333f4c88a8857ab227e9e2",
       "browser_download_url": "https://github.com/CorrieDivitt/ShadowGreat/releases/download/v1.1.0/Shadowgreat-1.1.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1e558144ffe9e5582ec834b2fc5e508d207167ce73ec0b4802d5f1f473a1226a\"",
+    "fetched_at": "2026-12-11T07:27:02.539Z",
+    "description": "Static recompilation of Shadowgate (NES) into a native Windows program",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "nes",
+      "nintendo-nes",
+      "recompilation",
+      "shadowgate"
+    ],
+    "pushed_at": "2026-11-14T20:42:31.000Z",
+    "archived": false
+  }
 }

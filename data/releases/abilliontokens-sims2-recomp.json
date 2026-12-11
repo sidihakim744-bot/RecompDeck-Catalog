@@ -1,18 +1,35 @@
 {
   "repository": "abilliontokens/sims2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"335e4720f8859f210eafb1dfc0c7e6b50e69a7bd80f192e7171ab7fce743ce0b\"",
+  "fetched_at": "2026-12-11T07:23:58.758Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "The Sims 2 Recompiled v0.2.0 - Linux (Vulkan) and Windows",
   "published_at": "2026-10-20T04:29:55.000Z",
   "assets": [
     {
       "name": "Sims2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6101556,
+      "digest": "sha256:109645b9dbfcd0fd1a00836e6f48370572c55f6f179e4d92dcaa85a995bce28d",
       "browser_download_url": "https://github.com/abilliontokens/sims2-recomp/releases/download/v0.2.0/Sims2-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Sims2-linux-x64.tar.zst",
+      "size": 10214258,
+      "digest": "sha256:c1adce500cfccf279e8a910e26ff1d42e41fb57fab0c42a52440add53e73336a",
+      "browser_download_url": "https://github.com/abilliontokens/sims2-recomp/releases/download/v0.2.0/Sims2-linux-x64.tar.zst",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e93c861bc3ee51caff37a60af8420cb209569bade7afcd18e0a04c1317932a47\"",
+    "fetched_at": "2026-12-11T07:23:58.758Z",
+    "description": "An unofficial native PC port of the original Xbox release of The Sims 2 (USA), produced by statically recompiling the game's x86 XBE with the XboxXBERecomp SDK. No game code or assets: bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-20T04:39:00.000Z",
+    "archived": false
+  }
 }

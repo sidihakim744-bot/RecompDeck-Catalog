@@ -1,18 +1,28 @@
 {
   "repository": "mstan/MegaManZeroRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ca2a1f237d252923a222b2a3cbf10c9ef2a8652451c72cdfc26f8584802491f7\"",
+  "fetched_at": "2026-12-11T07:35:18.235Z",
   "tag_name": "v0.0.14",
-  "name": "v0.0.14",
+  "name": "Mega Man Zero v0.0.14 - Windows x64",
   "published_at": "2026-12-05T18:39:38.000Z",
   "assets": [
     {
       "name": "MegaManZeroRecomp-usa-windows-x64-v0.0.14.zip",
-      "size": null,
-      "digest": null,
+      "size": 26634696,
+      "digest": "sha256:809b0f958cee5d3c73ec38195d7dcd55e7f735500e720a96494ff14a781cb418",
       "browser_download_url": "https://github.com/mstan/MegaManZeroRecomp/releases/download/v0.0.14/MegaManZeroRecomp-usa-windows-x64-v0.0.14.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9ff28b6a8af46518a23cb9532636e36d28384d29c093a9c05b81d247b1a2f82f\"",
+    "fetched_at": "2026-12-11T07:35:18.235Z",
+    "description": "Mega Man Zero recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T07:11:34.000Z",
+    "archived": false
+  }
 }

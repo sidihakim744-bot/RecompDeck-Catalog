@@ -1,18 +1,35 @@
 {
   "repository": "NeverCookFirst/DimensionsRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e2e07e8b1afc3b3e185e79bb62e8552efc05f58ac91cb91510043ebaa167fd18\"",
+  "fetched_at": "2026-12-11T07:35:57.211Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "Native GPU 0.2.0 — Final Release",
   "published_at": "2026-11-16T14:24:18.000Z",
   "assets": [
     {
       "name": "DimensionsRecompiled-NativeGPU-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 786810478,
+      "digest": "sha256:d3479bca78cad1693c6d5a7c31a07953500d0945b8086bb9bf7dabad3b3aebb5",
       "browser_download_url": "https://github.com/NeverCookFirst/DimensionsRecomp/releases/download/v0.2.0/DimensionsRecompiled-NativeGPU-Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ec0aa9497a38a44dcf0a6555aa504a9aa06dc6a83dfbcedab9030267efe42df6\"",
+    "fetched_at": "2026-12-11T07:35:57.211Z",
+    "description": "LEGO Dimensions recompiled for PC. Final Native GPU 0.2.0 and original 0.1.38 downloads, source, and handoff.",
+    "homepage": "https://discord.com/invite/PuXpBMFE4P",
+    "license": "MIT",
+    "topics": [
+      "lego",
+      "lego-dimensions",
+      "recomp",
+      "recompilation",
+      "toypad",
+      "xbox360-recomp"
+    ],
+    "pushed_at": "2026-11-16T14:27:59.000Z",
+    "archived": true
+  }
 }

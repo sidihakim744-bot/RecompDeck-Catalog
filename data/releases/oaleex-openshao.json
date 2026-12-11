@@ -1,18 +1,35 @@
 {
   "repository": "OAleex/OpenShao",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"54ddaab3a8555ba0685a0527b54e4bec8d6b3734e108a58938439cb3aada7084\"",
+  "fetched_at": "2026-12-11T07:36:26.675Z",
   "tag_name": "v0.6.0",
-  "name": "v0.6.0",
+  "name": "OpenShao 0.6.0",
   "published_at": "2026-11-21T00:49:23.000Z",
   "assets": [
     {
       "name": "OpenShao-0.6.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11327252,
+      "digest": "sha256:e905338b8c7f78016eb5c94bbb1405f6ff02fbef684b0f52e5c51418468dd397",
       "browser_download_url": "https://github.com/OAleex/OpenShao/releases/download/v0.6.0/OpenShao-0.6.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenShao-0.6.0-Linux-x64.tar.gz",
+      "size": 12389156,
+      "digest": "sha256:f43dc2429693f04fe5dc763351a76c2f7e70632e5920b0a7547a60f29a1a4672",
+      "browser_download_url": "https://github.com/OAleex/OpenShao/releases/download/v0.6.0/OpenShao-0.6.0-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b1a4b0d0e2f78cd094bcb1ea3a1fb2e7e2bbf653e6b1b5cec83c0e75cc047ca9\"",
+    "fetched_at": "2026-12-11T07:36:26.675Z",
+    "description": "Unofficial native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-24T00:18:42.000Z",
+    "archived": false
+  }
 }

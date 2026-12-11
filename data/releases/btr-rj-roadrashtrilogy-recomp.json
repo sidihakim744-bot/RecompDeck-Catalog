@@ -1,18 +1,28 @@
 {
   "repository": "BTr-RJ/RoadRashTrilogy_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f5529d154905fbed547f33c371a27e99091c2cf0b8329ce7f903c8e535ff3fd8\"",
+  "fetched_at": "2026-12-11T07:26:12.008Z",
   "tag_name": "v0.70",
-  "name": "v0.70",
+  "name": "Road Rash Trilogy Recomp 0.70",
   "published_at": "2026-11-15T00:44:45.000Z",
   "assets": [
     {
       "name": "RoadRashTrilogyRecomp-0.70-Windows-x64-offline.zip",
-      "size": null,
-      "digest": null,
+      "size": 217365765,
+      "digest": "sha256:8c7334c08e968d09ae3ad8d4e2c7a12eee5373dbecb42a8f6a5b3ba0ed31a870",
       "browser_download_url": "https://github.com/BTr-RJ/RoadRashTrilogy_Recomp/releases/download/v0.70/RoadRashTrilogyRecomp-0.70-Windows-x64-offline.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a5e6eb8eaec91106e5f37f69dcff71ab9a3a9ceec2184b480486c15acac2f0ea\"",
+    "fetched_at": "2026-12-11T07:26:12.008Z",
+    "description": "Native Windows x64 Road Rash trilogy launcher and ROM-free local-build installer. Original game files required; initial public test 0.50.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T00:56:59.000Z",
+    "archived": false
+  }
 }

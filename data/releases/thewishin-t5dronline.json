@@ -1,18 +1,28 @@
 {
   "repository": "TheWishin/T5DROnline",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"673b17a2ac9289151c3ee2dbdcd1a67f38d1ab8c8da75690d86e793021dc1525\"",
+  "fetched_at": "2026-12-11T07:42:07.947Z",
   "tag_name": "v1.2.5",
-  "name": "v1.2.5",
+  "name": "T5DR Online 1.2.5",
   "published_at": "2026-12-05T09:46:43.000Z",
   "assets": [
     {
       "name": "T5DR-Online-1.2.5.zip",
-      "size": null,
-      "digest": null,
+      "size": 97950847,
+      "digest": "sha256:b058a71360561ce3f19adcae3096db84de49144e7c3e16b9352e631338e73e07",
       "browser_download_url": "https://github.com/TheWishin/T5DROnline/releases/download/v1.2.5/T5DR-Online-1.2.5.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"96e248289cc595d1845cd53ca827014df565c669f63b234612fde3aff937805f\"",
+    "fetched_at": "2026-12-11T07:42:07.947Z",
+    "description": "Tekken 5 Dark Resurrection Online Native Port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-05T09:55:54.000Z",
+    "archived": false
+  }
 }

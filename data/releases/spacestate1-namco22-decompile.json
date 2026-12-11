@@ -1,25 +1,35 @@
 {
   "repository": "spacestate1/namco22-decompile",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b0cacc6c1316cd934e053585f5c806e99a963536cea559fd6219809ac2f91fab\"",
+  "fetched_at": "2026-12-11T07:40:34.266Z",
   "tag_name": "0.11.1",
   "name": "0.11.1",
   "published_at": "2026-12-10T06:31:03.000Z",
   "assets": [
     {
       "name": "windows-release-0.11.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 101274843,
+      "digest": "sha256:0b9b457667a51d607fab0eabe0afd07c6505bfa364f89b550a521fc6faa45eb0",
       "browser_download_url": "https://github.com/spacestate1/namco22-decompile/releases/download/0.11.1/windows-release-0.11.1.zip",
       "platform": "windows"
     },
     {
       "name": "CrisisZone-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 13564408,
+      "digest": "sha256:b9f29549c1524744a80cf590067dc885757e00eb776666f8dec5dd3660d2fc52",
       "browser_download_url": "https://github.com/spacestate1/namco22-decompile/releases/download/0.11.1/CrisisZone-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"339aa94d8f7ebe8cc427c8a8a342107eed356f6d5c3ed158b7ed1396234de7cb\"",
+    "fetched_at": "2026-12-11T07:40:34.266Z",
+    "description": "A  decompilation of Namco system 22",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T06:31:02.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "tokenbroker/sims2-psp-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"23015060289e75dc066feb60b1953b98708ebd1cc6d44e50073a5536bfe7f451\"",
+  "fetched_at": "2026-12-11T07:42:24.252Z",
   "tag_name": "v0.4.11",
-  "name": "v0.4.11",
+  "name": "v0.4.11 - AMD D3D11 shutdown hotfix",
   "published_at": "2026-11-27T14:24:06.000Z",
   "assets": [
     {
       "name": "Sims2PSP-win64-setup-0.4.11.zip",
-      "size": null,
-      "digest": null,
+      "size": 53309957,
+      "digest": "sha256:5012dac26c2191e03ade1827f23f6b2e30b2cc051e235a7f09251dfdc80cd1df",
       "browser_download_url": "https://github.com/tokenbroker/sims2-psp-recomp/releases/download/v0.4.11/Sims2PSP-win64-setup-0.4.11.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Sims2PSP-linux-x64-setup-0.4.11.tar.gz",
+      "size": 3796566,
+      "digest": "sha256:e925d1a1ba2556a192b318f248e801b41a0f4c0f0d5a46f0373147c535ba0435",
+      "browser_download_url": "https://github.com/tokenbroker/sims2-psp-recomp/releases/download/v0.4.11/Sims2PSP-linux-x64-setup-0.4.11.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d867e43937d02c6a42f6553ab18405993dea9c8d2c6d859ae5c60e05a927102c\"",
+    "fetched_at": "2026-12-11T07:42:24.252Z",
+    "description": "Unofficial native The Sims 2 PSP recompilation: Vulkan, Windows/Linux, Wayland/X11, shared F1 settings, and RecompLauncher support. Bring your own USA ISO.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "linux",
+      "psp",
+      "recomplauncher",
+      "static-recompilation",
+      "the-sims-2",
+      "vulkan"
+    ],
+    "pushed_at": "2026-11-27T14:24:06.000Z",
+    "archived": false
+  }
 }

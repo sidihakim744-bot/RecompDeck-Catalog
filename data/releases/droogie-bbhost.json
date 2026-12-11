@@ -1,25 +1,35 @@
 {
   "repository": "droogie/bbhost",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d4739e45d621c22b925f41ad026ae03dfb8c5d18b0d91dfb32606d4812715984\"",
+  "fetched_at": "2026-12-11T07:28:22.090Z",
   "tag_name": "v0.2.36",
-  "name": "v0.2.36",
+  "name": "bbhost v0.2.36",
   "published_at": "2026-12-10T04:27:34.000Z",
   "assets": [
     {
       "name": "bbhost-win-v0.2.36.zip",
-      "size": null,
-      "digest": null,
+      "size": 111996763,
+      "digest": "sha256:fba490a075732b6f5b1c865d3b787c86212a5874250d076d40c3ed2b0b67b221",
       "browser_download_url": "https://github.com/droogie/bbhost/releases/download/v0.2.36/bbhost-win-v0.2.36.zip",
       "platform": "windows"
     },
     {
       "name": "bbhost-linux-v0.2.36.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 65922145,
+      "digest": "sha256:598350298f081e589b01d16bc6b0b65416082826f5a446843d2048faee243db5",
       "browser_download_url": "https://github.com/droogie/bbhost/releases/download/v0.2.36/bbhost-linux-v0.2.36.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ffd6dc524704fed9990d497d09bc90cbf92c0a04a24c8a4dba54a45d9a181e99\"",
+    "fetched_at": "2026-12-11T07:28:22.090Z",
+    "description": "Definitive Bloodborne PC Experience",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T04:13:20.000Z",
+    "archived": false
+  }
 }

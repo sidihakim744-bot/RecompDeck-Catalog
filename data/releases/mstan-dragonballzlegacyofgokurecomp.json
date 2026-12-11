@@ -1,18 +1,33 @@
 {
   "repository": "mstan/DragonBallZLegacyOfGokuRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"08135f4be1cf508733c49152458f3021107aad87bf42f6a02d148f5bb16dbcc2\"",
+  "fetched_at": "2026-12-11T07:35:12.180Z",
   "tag_name": "v0.0.3",
   "name": "v0.0.3",
   "published_at": "2026-10-18T20:24:18.000Z",
   "assets": [
     {
       "name": "DragonBallZLegacyOfGokuRecomp-windows-x64-v0.0.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 9503711,
+      "digest": "sha256:c077ad4e3abad7e037f0f68e6f8178361a880f45bf7b6960424cac27a77866ef",
       "browser_download_url": "https://github.com/mstan/DragonBallZLegacyOfGokuRecomp/releases/download/v0.0.3/DragonBallZLegacyOfGokuRecomp-windows-x64-v0.0.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"46c465de84d0cc9270274d4c32c56f01272b30ee979dc6c758c0fd9b01550eb9\"",
+    "fetched_at": "2026-12-11T07:35:12.180Z",
+    "description": "Static recompilation of Dragon Ball Z: The Legacy of Goku with Adaptive Widescreen · Part of the R.A.I.D. community",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "dragon-ball-z",
+      "gba",
+      "gbarecomp",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-07T07:11:10.000Z",
+    "archived": false
+  }
 }

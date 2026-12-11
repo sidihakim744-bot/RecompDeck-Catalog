@@ -1,18 +1,28 @@
 {
   "repository": "crazyriddler/Conan2007Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c825a6b2f0179720a308a9d8c237ba3f22cba875bbfb8f34a948793b777118b1\"",
+  "fetched_at": "2026-12-11T07:27:08.916Z",
   "tag_name": "Release-FIXED",
-  "name": "Release-FIXED",
+  "name": "Conan Beta1 FIXED",
   "published_at": "2026-09-26T23:25:36.000Z",
   "assets": [
     {
       "name": "Conan.Beta1.FIXED.zip",
-      "size": null,
-      "digest": null,
+      "size": 106003542,
+      "digest": "sha256:b7b07f0b3708a7ac178703949ae73d084fab68c08f9f0a77bec0619f9aed9faf",
       "browser_download_url": "https://github.com/crazyriddler/Conan2007Recomp/releases/download/Release-FIXED/Conan.Beta1.FIXED.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5a870c23a6a3e4b276a6b8da5691092e0904d02d2cd8228d2fa65d5492063beb\"",
+    "fetched_at": "2026-12-11T07:27:08.916Z",
+    "description": "Xbox 360 Conan recompilation with native directx12 rendering",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-27T11:39:51.000Z",
+    "archived": false
+  }
 }

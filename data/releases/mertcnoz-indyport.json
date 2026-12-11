@@ -1,18 +1,49 @@
 {
   "repository": "MertCNOZ/IndyPort",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0935f8b912dd2ff6ff556ab98e9b9728faddff48387e64183f965b2143548f38\"",
+  "fetched_at": "2026-12-11T07:34:36.283Z",
   "tag_name": "v1.2.1",
-  "name": "v1.2.1",
+  "name": "IndyPort 1.2.1",
   "published_at": "2026-11-27T17:50:03.000Z",
   "assets": [
     {
       "name": "IndyPort.zip",
-      "size": null,
-      "digest": null,
+      "size": 63596971,
+      "digest": "sha256:a8497681c17b379a219ed16f6c80becec109b32e3efacb8921366333968a5731",
       "browser_download_url": "https://github.com/MertCNOZ/IndyPort/releases/download/v1.2.1/IndyPort.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"33f8ef3d0fb3a7c20875abbb5df25c1cb8f4f63543a5a422cb5d61d281986001\"",
+    "fetched_at": "2026-12-11T07:34:36.283Z",
+    "description": "Unofficial native PC port of Indiana Jones and the Emperor's Tomb (Xbox, USA and Europe), with the IndyPort launcher. Bring your own copy of the game.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "action-adventure",
+      "cpp",
+      "directx12",
+      "emperors-tomb",
+      "game-port",
+      "game-preservation",
+      "imgui",
+      "indiana-jones",
+      "launcher",
+      "original-xbox",
+      "pal",
+      "pc-port",
+      "recompilation",
+      "retro-gaming",
+      "reverse-engineering",
+      "static-recompilation",
+      "widescreen",
+      "windows",
+      "xbox",
+      "xbox-xbe-recomp"
+    ],
+    "pushed_at": "2026-11-27T17:50:03.000Z",
+    "archived": false
+  }
 }

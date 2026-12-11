@@ -1,18 +1,35 @@
 {
   "repository": "elliotttate/DKC3Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8dae10a46804d995948894f2a152ed2ee1990e4d1bc09caa9c8965bf628cfae6\"",
+  "fetched_at": "2026-12-11T07:28:49.346Z",
   "tag_name": "v0.0.6",
-  "name": "v0.0.6",
+  "name": "DKC3Recomp v0.0.6 - Windows fullscreen menu bar fix",
   "published_at": "2026-09-13T04:22:33.000Z",
   "assets": [
     {
       "name": "DKC3Recomp-v0.0.6-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6009000,
+      "digest": "sha256:b4965c2cb6d13ce972bc72796e15840d1c1c50e9cb28c748ff213ae145f75e11",
       "browser_download_url": "https://github.com/elliotttate/DKC3Recomp/releases/download/v0.0.6/DKC3Recomp-v0.0.6-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DKC3Recomp-v0.0.4-macOS-arm64.zip",
+      "size": 8056517,
+      "digest": "sha256:5b8966c44d6973f8244939c49c23a2d25fc0085bc7513ae87e3ab6259f986601",
+      "browser_download_url": "https://github.com/elliotttate/DKC3Recomp/releases/download/v0.0.6/DKC3Recomp-v0.0.4-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4d95d8592ebc5b4dfd292144c7eae92da767ffbb5cbfa4b2e9861b034c1b6410\"",
+    "fetched_at": "2026-12-11T07:28:49.346Z",
+    "description": "Native recompilation of Donkey Kong Country 3 (SNES), built the DKC2Recomp way on snesrecomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-09-13T04:22:22.000Z",
+    "archived": false
+  }
 }

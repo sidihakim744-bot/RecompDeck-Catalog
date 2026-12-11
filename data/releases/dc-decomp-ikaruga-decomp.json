@@ -1,18 +1,28 @@
 {
   "repository": "dc-decomp/ikaruga-decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9c7ae7036dd5aa1e217f94745f828bb80032ebd3e879c825288b5ee7ce116639\"",
+  "fetched_at": "2026-12-11T07:27:41.023Z",
   "tag_name": "v0.1",
-  "name": "v0.1",
+  "name": "Ikaruga 0.1 for macOS",
   "published_at": "2026-11-02T21:55:50.000Z",
   "assets": [
     {
       "name": "Ikaruga-0.1-macOS-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4304108,
+      "digest": "sha256:37b11961a84dbcb155585cc2dc0634a48a06cea9450df5ff3792b348d042f28c",
       "browser_download_url": "https://github.com/dc-decomp/ikaruga-decomp/releases/download/v0.1/Ikaruga-0.1-macOS-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fab6c8aaabb3b330b3029938b8fcac336fcb0f498ef994b4d470c593d42b2f87\"",
+    "fetched_at": "2026-12-11T07:27:41.023Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-02T21:55:50.000Z",
+    "archived": false
+  }
 }

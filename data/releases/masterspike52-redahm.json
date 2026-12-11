@@ -1,18 +1,28 @@
 {
   "repository": "masterspike52/reDAHM",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ed8ab0167ac91bd665a420bc9c82d2d295111014ddd2127e3cd9dfbcb2acfb48\"",
+  "fetched_at": "2026-12-11T07:34:11.713Z",
   "tag_name": "new",
-  "name": "new",
+  "name": "new update",
   "published_at": "2026-08-24T04:41:11.000Z",
   "assets": [
     {
       "name": "redahm-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 34942774,
+      "digest": "sha256:9c90176d7cefb88975b8b2b9c84d8c66e913578ef6b0b74296e0412bdf4e5dc8",
       "browser_download_url": "https://github.com/masterspike52/reDAHM/releases/download/new/redahm-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"14b24eec8ef5df4998662846b9af56f5ec7699402b2dec3cd9bdc8ed8350d16d\"",
+    "fetched_at": "2026-12-11T07:34:11.713Z",
+    "description": "Destroy all humans Path of the Furon Recompiled with Rexglue-SDK",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-26T10:49:07.000Z",
+    "archived": false
+  }
 }

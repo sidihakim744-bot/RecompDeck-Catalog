@@ -1,25 +1,58 @@
 {
   "repository": "Berny23/slingshot-animals-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c10cef4ddb5665751321dddb03a2b1445f276bb9ec944324e93ddbf091bca5fd\"",
+  "fetched_at": "2026-12-11T07:25:44.580Z",
   "tag_name": "v1.3.7",
   "name": "v1.3.7",
   "published_at": "2026-12-08T08:35:17.000Z",
   "assets": [
     {
       "name": "slingshot-builder-windows-x86_64.exe",
-      "size": null,
-      "digest": null,
+      "size": 16023400,
+      "digest": "sha256:145f33617af5ac5d9df35263afb218c7265258a10647f17dd5bed5bf6ea35a24",
       "browser_download_url": "https://github.com/Berny23/slingshot-animals-recomp/releases/download/v1.3.7/slingshot-builder-windows-x86_64.exe",
       "platform": "windows"
     },
     {
       "name": "slingshot-builder-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 42052088,
+      "digest": "sha256:3b4b9e3f536b331c8d47764e5aaf4d6ea16acada6fae41183523ead5474213d7",
       "browser_download_url": "https://github.com/Berny23/slingshot-animals-recomp/releases/download/v1.3.7/slingshot-builder-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "slingshot-builder-macos-universal.zip",
+      "size": 24020104,
+      "digest": "sha256:4604eb3c199a6ef0200dc7d055e09cadfd0aa5087eaf0909acf5e293556a5a08",
+      "browser_download_url": "https://github.com/Berny23/slingshot-animals-recomp/releases/download/v1.3.7/slingshot-builder-macos-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c2840af561ed79a6643714a33df9b4f662d16f3bbf7a8b4ed0010b7b9a7c7ed0\"",
+    "fetched_at": "2026-12-11T07:25:44.580Z",
+    "description": "Unofficial static recompilation of Rovio's old Android Angry Birds games (+ mods) for Linux, Windows, macOS, 64-bit Android and Nintendo Switch (homebrew). Games: Classic, Seasons, Rio, Space, Star Wars, Star Wars 2, Stella.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "ai-assisted",
+      "android",
+      "cpp",
+      "game",
+      "games",
+      "java",
+      "linux",
+      "lua",
+      "macos",
+      "modding",
+      "mods",
+      "nintendo-switch-homebrew",
+      "recompilation",
+      "switch-homebrew",
+      "windows"
+    ],
+    "pushed_at": "2026-12-08T08:29:57.000Z",
+    "archived": false
+  }
 }

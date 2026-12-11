@@ -1,18 +1,42 @@
 {
   "repository": "TechnicallyComputers/Klonoa-Door-to-Phantomile",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9d2a8dd114b5d6aede36fde6f5364763a25937882a2cfa298167d4c84cc16bff\"",
+  "fetched_at": "2026-12-11T07:41:20.691Z",
   "tag_name": "v0.1.4",
-  "name": "v0.1.4",
+  "name": "Klonoa - Door to Phantomile v0.1.4",
   "published_at": "2026-10-01T06:22:41.000Z",
   "assets": [
     {
       "name": "kdp-0.1.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26236370,
+      "digest": "sha256:7b0a927cad9488737019c3fe873ca3fe8ae33850523b79d226e88c304036a634",
       "browser_download_url": "https://github.com/TechnicallyComputers/Klonoa-Door-to-Phantomile/releases/download/v0.1.4/kdp-0.1.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "kdp-0.1.4-linux-x64.zip",
+      "size": 48763018,
+      "digest": "sha256:a8ad6075e9522b858677adc8f68bc4e21e8119fe8e13ce008ecc8d77b3725854",
+      "browser_download_url": "https://github.com/TechnicallyComputers/Klonoa-Door-to-Phantomile/releases/download/v0.1.4/kdp-0.1.4-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "kdp-0.1.4-macos-arm64.zip",
+      "size": 25355324,
+      "digest": "sha256:45aaac37a17bdf5313df1eb2e16b69b8ec6fe9de4b4df0d938b19395d9b08963",
+      "browser_download_url": "https://github.com/TechnicallyComputers/Klonoa-Door-to-Phantomile/releases/download/v0.1.4/kdp-0.1.4-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"85bb6f6b9931f6c719e88a48ae9b6df1d0a3e893c9f271e78ef0c1155c264786\"",
+    "fetched_at": "2026-12-11T07:41:20.691Z",
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-10T07:57:16.000Z",
+    "archived": false
+  }
 }

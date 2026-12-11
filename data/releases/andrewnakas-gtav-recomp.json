@@ -1,25 +1,49 @@
 {
   "repository": "andrewnakas/gtav-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7c7e5031432951295dca2d54f44c0035187785f1ce5e88859bd1c7dbc3ef6e69\"",
+  "fetched_at": "2026-12-11T07:24:59.153Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "v0.5.0: Windows, Linux, Mac, iPhone and Android",
   "published_at": "2026-11-28T07:04:32.000Z",
   "assets": [
     {
       "name": "gtav-recomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 156271169,
+      "digest": "sha256:fa01ec56916615bfc1ce860fd344928592c47a95cea5e4bad1cb9ff2d8d4613b",
       "browser_download_url": "https://github.com/andrewnakas/gtav-recomp/releases/download/v0.5.0/gtav-recomp-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "gtav-recomp-linux-x64.tar.gz",
+      "size": 212766975,
+      "digest": "sha256:ee5c82779917a92f069dadfbdc888f7466170f978b3c853f19ec4218c77d9ed4",
+      "browser_download_url": "https://github.com/andrewnakas/gtav-recomp/releases/download/v0.5.0/gtav-recomp-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "gtav-recomp-macos-arm64.zip",
+      "size": 195470178,
+      "digest": "sha256:1af843a4f5ac5cab9d50181ba98414534d9b9c5548bfb63fd8e26468476f2cd6",
+      "browser_download_url": "https://github.com/andrewnakas/gtav-recomp/releases/download/v0.5.0/gtav-recomp-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "GTAV.apk",
-      "size": null,
-      "digest": null,
+      "size": 180475225,
+      "digest": "sha256:0856e2fc8cfebc610b1af0ed52d3f3f9fe7ce3180ee8184de58cb6b7adfbe615",
       "browser_download_url": "https://github.com/andrewnakas/gtav-recomp/releases/download/v0.5.0/GTAV.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1bac8fe26ba9046f58a347545c596f9a8f2eaca63704254545ca55e5334d4f71\"",
+    "fetched_at": "2026-12-11T07:24:59.153Z",
+    "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T04:46:50.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "arnaldolima1/gow-chains-of-olympus-pc",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:25:16.399Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Olympus 0.1.0",
   "published_at": "2026-10-15T20:53:53.000Z",
   "assets": [
     {
       "name": "ffmpeg-7.1.5.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 11050340,
+      "digest": "sha256:de668509caf9e35e3cd162473441fdb29538c6d96ed080292b3cf9e6fc5d558f",
       "browser_download_url": "https://github.com/arnaldolima1/gow-chains-of-olympus-pc/releases/download/v0.1.0/ffmpeg-7.1.5.tar.xz",
       "platform": "linux"
+    },
+    {
+      "name": "olympus-0.1.0-macos-arm64.dmg",
+      "size": 22578178,
+      "digest": "sha256:e211f300d64975c03b32f68365b1d1cbae96ff604463c859294d95f847122e84",
+      "browser_download_url": "https://github.com/arnaldolima1/gow-chains-of-olympus-pc/releases/download/v0.1.0/olympus-0.1.0-macos-arm64.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "olympus-0.1.0-android-arm64.apk",
+      "size": 26775254,
+      "digest": "sha256:90fb3bfaf1ffc528ff98a14c8cd896d64c96fa6930bf6f9dcd22f9b62087d685",
+      "browser_download_url": "https://github.com/arnaldolima1/gow-chains-of-olympus-pc/releases/download/v0.1.0/olympus-0.1.0-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f8ec8c0e9ac53482062022624eb5f2e6a9a29fd16764be56e924a54f8fd1f07a\"",
+    "fetched_at": "2026-12-11T07:25:16.399Z",
+    "description": "God of War: Chains of Olympus (PSP), recompiled to run natively on macOS and Android, from your own copy of the game. Built on PortableKit.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-16T00:22:53.000Z",
+    "archived": false
+  }
 }

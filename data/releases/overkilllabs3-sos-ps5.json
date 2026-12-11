@@ -1,18 +1,28 @@
 {
   "repository": "OverkillLabs3/SoS-PS5",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"182b82c7ff0aa9892e6caf29f89276cb607aed6e00e107bad480bee04ea6e384\"",
+  "fetched_at": "2026-12-11T07:37:16.381Z",
   "tag_name": "sos-v0.4.2",
-  "name": "sos-v0.4.2",
+  "name": "SonsOfSparta-PS5 Native 0.4.2",
   "published_at": "2026-10-16T11:59:51.000Z",
   "assets": [
     {
       "name": "SonsOfSparta-PS5-Native-0.4.2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 64630503,
+      "digest": "sha256:9553b4ec88349d2e1ddf8f452e5667e72641f007e0576893d0e37c7321e27f49",
       "browser_download_url": "https://github.com/OverkillLabs3/SoS-PS5/releases/download/sos-v0.4.2/SonsOfSparta-PS5-Native-0.4.2-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"578756a0090f85e3cce11c9fa0d038e67fc1206a7438827e0204705f4b42e6f5\"",
+    "fetched_at": "2026-12-11T07:37:16.381Z",
+    "description": "God of War Sons of Sparta Native on Windows",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-08T02:28:13.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "joseflores-dev/dot-hack-versus-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"30c5508b64dd2b0d6dec8d0d76d55564d6b605d3568105a0138309f2c85c24bd\"",
+  "fetched_at": "2026-12-11T07:32:14.446Z",
   "tag_name": "v0.4.8-windows",
-  "name": "v0.4.8-windows",
+  "name": "v0.4.8 (Windows)",
   "published_at": "2026-11-28T17:00:50.000Z",
   "assets": [
     {
       "name": "hackversus-windows-v0.4.8.zip",
-      "size": null,
-      "digest": null,
+      "size": 50918089,
+      "digest": "sha256:becb22d85cca44f9aa207d8a5337fd597f2c760abd6d0928c383eaadc4587e7d",
       "browser_download_url": "https://github.com/joseflores-dev/dot-hack-versus-port/releases/download/v0.4.8-windows/hackversus-windows-v0.4.8.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"04c569ee844cf45f8f73d5419d63d3728b850e66323f8cb25fcccd12d8b311ee\"",
+    "fetched_at": "2026-12-11T07:32:14.446Z",
+    "description": "Native port of .hack//Versus (PS3) to Android and Windows via static recompilation (ps3recomp)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-28T17:00:50.000Z",
+    "archived": false
+  }
 }

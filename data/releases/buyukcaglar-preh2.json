@@ -1,18 +1,28 @@
 {
   "repository": "Buyukcaglar/PreH2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"38f904d5d1cd4b8bd1fb77278f4a6e375c7305260159f75820694eb25dfa2c0e\"",
+  "fetched_at": "2026-12-11T07:26:17.180Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "PreH2 v1.1",
   "published_at": "2026-11-15T23:42:00.000Z",
   "assets": [
     {
       "name": "PreH2-1.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 623126,
+      "digest": "sha256:02b162ba30e2b627ea986b76aa09cbb4ecd9b7206307c4bbf0abf2594bd0d8b6",
       "browser_download_url": "https://github.com/Buyukcaglar/PreH2/releases/download/v1.1/PreH2-1.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f4bbd2bc240e5c1e7418f9e7687fad807e3898d7bc2420c80a1f71da397f3401\"",
+    "fetched_at": "2026-12-11T07:26:17.180Z",
+    "description": "Prehistorik 2 (Titus, 1993) recompiled as a native 64-bit Windows program. Bring your own game files.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T17:57:06.000Z",
+    "archived": false
+  }
 }

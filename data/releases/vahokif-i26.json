@@ -1,32 +1,42 @@
 {
   "repository": "vahokif/I26",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"49722f2528b938924692137fdc9175fef585742987924209d369f047bf3859b5\"",
+  "fetched_at": "2026-12-11T07:42:56.208Z",
   "tag_name": "v0.13.0",
   "name": "v0.13.0",
   "published_at": "2026-11-21T01:47:56.000Z",
   "assets": [
     {
       "name": "i26-0.13.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 117482192,
+      "digest": "sha256:173c186cc7c3503167c1c17abc734a2d137bd750f57776e4af3c6ec06179d622",
       "browser_download_url": "https://github.com/vahokif/I26/releases/download/v0.13.0/i26-0.13.0-windows.zip",
       "platform": "windows"
     },
     {
       "name": "i26-0.13.0-linux.zip",
-      "size": null,
-      "digest": null,
+      "size": 107205345,
+      "digest": "sha256:5d6480a991c8ae3dca15785e325289966316f9874b09e7fb59c9364207bab1a2",
       "browser_download_url": "https://github.com/vahokif/I26/releases/download/v0.13.0/i26-0.13.0-linux.zip",
       "platform": "linux"
     },
     {
       "name": "i26-0.13.0-macos.zip",
-      "size": null,
-      "digest": null,
+      "size": 173184663,
+      "digest": "sha256:0601137ea9da1b9444ff8830f4b4a7a061968e114ef6cef5df2c4120b49fecca",
       "browser_download_url": "https://github.com/vahokif/I26/releases/download/v0.13.0/i26-0.13.0-macos.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7e902b6eb407412d6345189528fa088d678b346e2b390c52ceaea1065c22099a\"",
+    "fetched_at": "2026-12-11T07:42:56.208Z",
+    "description": "Godot engine reimplementation of Interstate '76",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T23:33:20.000Z",
+    "archived": false
+  }
 }

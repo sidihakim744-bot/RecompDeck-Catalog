@@ -1,18 +1,33 @@
 {
   "repository": "projectedan/OutlawGolf2-XBE-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"81a8f75fc5fb29d157a8b7951a9c7ad0b11a9471be23528cc050b8556fd5f3a3\"",
+  "fetched_at": "2026-12-11T07:38:02.989Z",
   "tag_name": "1.0.0",
   "name": "1.0.0",
   "published_at": "2026-11-09T01:58:48.000Z",
   "assets": [
     {
       "name": "OutlawGolf2.zip",
-      "size": null,
-      "digest": null,
+      "size": 69002263,
+      "digest": "sha256:21f3a852483ec380cfdd91c3a92c1c2751169714863619ea7fb1969ce5499ba3",
       "browser_download_url": "https://github.com/projectedan/OutlawGolf2-XBE-Recomp/releases/download/1.0.0/OutlawGolf2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dab5c825a9cde75e2ce327ddc14d4597b67a97998d58b8d91c5c8c6b56d10807\"",
+    "fetched_at": "2026-12-11T07:38:02.989Z",
+    "description": "Outlaw Golf 2 Xbox Native Port",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "decompilation",
+      "outlaw-golf",
+      "static-recompilation",
+      "xbox"
+    ],
+    "pushed_at": "2026-11-09T01:58:48.000Z",
+    "archived": false
+  }
 }

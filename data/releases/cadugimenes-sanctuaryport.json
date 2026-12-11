@@ -1,25 +1,41 @@
 {
   "repository": "CaduGimenes/SanctuaryPort",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"333c377a005637c787f856a35f9158503c630905dd366647e872f82ad2612b47\"",
+  "fetched_at": "2026-12-11T07:26:21.275Z",
   "tag_name": "v0.7.9",
   "name": "v0.7.9",
   "published_at": "2026-12-09T20:07:17.000Z",
   "assets": [
     {
       "name": "SanctuaryPort-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 95568998,
+      "digest": "sha256:08caa386ff8ddc07e92fc907a54b7cfcba0e201e1087705ed8293f74f049e61e",
       "browser_download_url": "https://github.com/CaduGimenes/SanctuaryPort/releases/download/v0.7.9/SanctuaryPort-windows.zip",
       "platform": "windows"
     },
     {
       "name": "SanctuaryPort-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 138127864,
+      "digest": "sha256:959834575b76f6538371bfbf9c2870a32d57da43cf8f0bf5adf60f7905093144",
       "browser_download_url": "https://github.com/CaduGimenes/SanctuaryPort/releases/download/v0.7.9/SanctuaryPort-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8bf1c563199443e19882f6076b5478f96e6a115562be3afdba3c366949943867\"",
+    "fetched_at": "2026-12-11T07:26:21.275Z",
+    "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "diablo3",
+      "linux",
+      "native-port",
+      "ps4",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-09T19:51:18.000Z",
+    "archived": false
+  }
 }

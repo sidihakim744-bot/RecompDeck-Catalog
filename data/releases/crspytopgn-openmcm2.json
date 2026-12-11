@@ -1,25 +1,58 @@
 {
   "repository": "crspytopgn/openmcm2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d45da089b809ecfb4f387d75bfb113a9748de6b69ff7c20e76970ea48ed1081c\"",
+  "fetched_at": "2026-12-11T07:27:12.350Z",
   "tag_name": "v0.9.9",
-  "name": "v0.9.9",
+  "name": "OpenMCM2 v0.9.9",
   "published_at": "2026-12-09T15:57:54.000Z",
   "assets": [
     {
       "name": "openmcm2-v0.9.9-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30348280,
+      "digest": "sha256:87cd29b1036859f0c7f90f975594b3f22a558b487412268096443bcf58717394",
       "browser_download_url": "https://github.com/crspytopgn/openmcm2/releases/download/v0.9.9/openmcm2-v0.9.9-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "openmcm2-v0.9.9-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 33346466,
+      "digest": "sha256:512a3a0fde592608a49364594151cc55db812cfe7c2c8208d884ff91cbd0e250",
       "browser_download_url": "https://github.com/crspytopgn/openmcm2/releases/download/v0.9.9/openmcm2-v0.9.9-linux-x86_64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "openmcm2-v0.9.9-macos-arm64.zip",
+      "size": 29281746,
+      "digest": "sha256:657e777cfa5afc51af59231a24f581cf341743168143ddeae9d1621045e4b461",
+      "browser_download_url": "https://github.com/crspytopgn/openmcm2/releases/download/v0.9.9/openmcm2-v0.9.9-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"504ea2a3e33bddc7bb79ce2160d09dc583b33cd6921d3052204cd1e3de1ac7dc\"",
+    "fetched_at": "2026-12-11T07:27:12.350Z",
+    "description": "Open-source engine for Motocross Madness 2, rewritten from scratch in Rust. Native on macOS, Windows and Linux. Bring your own copy of the game.",
+    "homepage": "https://crspytopgn.github.io/openmcm2/",
+    "license": "Apache-2.0",
+    "topics": [
+      "cross-platform",
+      "game-engine",
+      "gamedev",
+      "linux",
+      "macos",
+      "motocross",
+      "motocross-madness-2",
+      "open-source",
+      "racing-game",
+      "reimplementation",
+      "retro-gaming",
+      "reverse-engineering-tools",
+      "rust",
+      "wgpu",
+      "windows"
+    ],
+    "pushed_at": "2026-12-09T23:16:11.000Z",
+    "archived": false
+  }
 }

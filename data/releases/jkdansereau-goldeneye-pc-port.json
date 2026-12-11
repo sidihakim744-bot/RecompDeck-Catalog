@@ -1,18 +1,56 @@
 {
   "repository": "jkdansereau/goldeneye-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d43b1487e3d0db73ba157b13f6450d79d40c0b740981baa6216f1ae918003592\"",
+  "fetched_at": "2026-12-11T07:31:59.569Z",
   "tag_name": "v0.7.0",
-  "name": "v0.7.0",
+  "name": "GoldenEye 007 PC Port v0.7.0",
   "published_at": "2026-11-28T22:02:04.000Z",
   "assets": [
     {
       "name": "goldeneye-pc-port-0.7.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 33435363,
+      "digest": "sha256:ba615e717e487bf5b6d606d15a2921eb9a93c4eaa93f52be51feaae795668784",
       "browser_download_url": "https://github.com/jkdansereau/goldeneye-pc-port/releases/download/v0.7.0/goldeneye-pc-port-0.7.0-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "goldeneye-pc-port-0.7.0-linux-x86_64.tar.gz",
+      "size": 26918843,
+      "digest": "sha256:08f9b2739e0177b3885c28e5f02a433aa6f2cf25808fd92f6b14b901c0332436",
+      "browser_download_url": "https://github.com/jkdansereau/goldeneye-pc-port/releases/download/v0.7.0/goldeneye-pc-port-0.7.0-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f00ff97d56f0bd49b48f1117c94988b3e933c58504eb8a515dc81d3ea81d292e\"",
+    "fetched_at": "2026-12-11T07:31:59.569Z",
+    "description": "GoldenEye 007 (N64, 1997) as a native PC game for Windows, Linux, Steam Deck and macOS. Built from the open decompilation, with widescreen, mouse and keyboard or controller, and split-screen. Not an emulator.",
+    "homepage": "https://jkdansereau.github.io/goldeneye-pc-port/",
+    "license": "MIT",
+    "topics": [
+      "agentic-development",
+      "c",
+      "claude-code",
+      "decompilation",
+      "game-porting",
+      "goldeneye",
+      "goldeneye-007",
+      "linux",
+      "macos",
+      "mips",
+      "n64",
+      "n64-decomp",
+      "nintendo-64",
+      "opengl",
+      "pc-port",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl2",
+      "steam-deck",
+      "windows"
+    ],
+    "pushed_at": "2026-12-01T22:52:51.000Z",
+    "archived": false
+  }
 }

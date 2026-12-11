@@ -1,18 +1,28 @@
 {
   "repository": "Dvrkie13/SparkPark",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4ff5c84526a2c0e919471ce141fc3d18b84787744cab7e83b6aecfecb86109dc\"",
+  "fetched_at": "2026-12-11T07:28:31.756Z",
   "tag_name": "v0.4.1-alpha",
-  "name": "v0.4.1-alpha",
+  "name": "SparkPark v0.4.1-alpha",
   "published_at": "2026-12-02T14:17:10.000Z",
   "assets": [
     {
       "name": "SparkPark-v0.4.1-alpha.zip",
-      "size": null,
-      "digest": null,
+      "size": 95958838,
+      "digest": "sha256:0a93770eafab537765f83d235151549a4984edc8cca859a12417070fee1078b7",
       "browser_download_url": "https://github.com/Dvrkie13/SparkPark/releases/download/v0.4.1-alpha/SparkPark-v0.4.1-alpha.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e5e021958d68f9306eeb07b8433a2e89ef11a98abe1ae67b56117e70fe68d705\"",
+    "fetched_at": "2026-12-11T07:28:31.756Z",
+    "description": "A native PC port of PokePark Wii: Pikachu's Adventure by static recompilation. No game data included.",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-12-02T14:17:10.000Z",
+    "archived": false
+  }
 }

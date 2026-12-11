@@ -1,25 +1,35 @@
 {
   "repository": "8bitninja64/Toadstool_ReTour",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d55098f5aabbaef0df7f7cf11a9394a7560f9f9351a512587aa16c6828a618f2\"",
+  "fetched_at": "2026-12-11T07:23:52.894Z",
   "tag_name": "v0.1.5",
   "name": "v0.1.5",
   "published_at": "2026-12-10T00:40:51.000Z",
   "assets": [
     {
       "name": "ToadstoolReTour-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 126144684,
+      "digest": "sha256:8f8879f760d50be862e8e88455e589289d9289a8c9d31fbbed19c9a2c5694cd6",
       "browser_download_url": "https://github.com/8bitninja64/Toadstool_ReTour/releases/download/v0.1.5/ToadstoolReTour-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "ToadstoolReTour-linux-x64.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 51836568,
+      "digest": "sha256:bff4a6483c5f5ed8541d4abec62649b543acad2842549d2c18964d2b3022962c",
       "browser_download_url": "https://github.com/8bitninja64/Toadstool_ReTour/releases/download/v0.1.5/ToadstoolReTour-linux-x64.tar.xz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e0b1e03b460251dcd56ae4909c213c4871020b8b03b1081a306d8ae84685843c\"",
+    "fetched_at": "2026-12-11T07:23:52.894Z",
+    "description": "Native PC port of Mario Golf: Toadstool Tour by static recompilation (bring your own disc)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T00:35:35.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,66 @@
 {
   "repository": "thibautbus/top",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"25a761516d2e1bf07cc7134136569b872795653d390a67f1c08e94832c6afae3\"",
+  "fetched_at": "2026-12-11T07:42:11.653Z",
   "tag_name": "v1.5.0",
-  "name": "v1.5.0",
+  "name": "The Oracles Project 1.5.0",
   "published_at": "2026-11-15T14:05:57.000Z",
   "assets": [
     {
       "name": "the-oracles-project-1.5.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 4453307,
+      "digest": "sha256:8dc414b652e0789a16f163621dbdff898996be1f8629f90e0f8a7a7805422c4a",
       "browser_download_url": "https://github.com/thibautbus/top/releases/download/v1.5.0/the-oracles-project-1.5.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "the-oracles-project-1.5.0-linux-arm64.AppImage",
+      "size": 4692488,
+      "digest": "sha256:7e7d5a0635b063c1628feb61e69482d3f6b1ebfa5426889dd26919bd65c1a666",
+      "browser_download_url": "https://github.com/thibautbus/top/releases/download/v1.5.0/the-oracles-project-1.5.0-linux-arm64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "the-oracles-project-1.5.0-macos.zip",
+      "size": 7058442,
+      "digest": "sha256:48cf3256a5e5287b381df55e5cbb3058565a356af417b3f35c9a0b299607c5d6",
+      "browser_download_url": "https://github.com/thibautbus/top/releases/download/v1.5.0/the-oracles-project-1.5.0-macos.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "the-oracles-project-1.5.0-android.apk",
+      "size": 15226988,
+      "digest": "sha256:015eed158b9b4572a5031c36cd342963b53e923e2305eb3d1e3f77674a489138",
+      "browser_download_url": "https://github.com/thibautbus/top/releases/download/v1.5.0/the-oracles-project-1.5.0-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"15acdb28c3100223037f9b6dcbadea6dc868d7ea6202757bd3d9f8890ec29cf1\"",
+    "fetched_at": "2026-12-11T07:42:11.653Z",
+    "description": "The Oracles Project - A faithful, moddable port of Oracle of Ages and Oracle of Seasons for Windows, macOS, Linux and Android: your own ROM runs unmodified in SameBoy or mGBA, with a widescreen Enhanced mode, European languages, item hotkeys, Lua mods and fan games.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "android",
+      "emulation",
+      "fan-games",
+      "game-boy",
+      "game-boy-color",
+      "localization",
+      "lua",
+      "mgba",
+      "modding",
+      "oracle-of-ages",
+      "oracle-of-seasons",
+      "pc-port",
+      "retro-gaming",
+      "retro-handheld",
+      "sameboy",
+      "widescreen"
+    ],
+    "pushed_at": "2026-12-06T10:52:11.000Z",
+    "archived": false
+  }
 }

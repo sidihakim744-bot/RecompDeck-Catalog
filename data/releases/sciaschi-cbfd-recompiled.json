@@ -1,18 +1,42 @@
 {
   "repository": "sciaschi/CBFD-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c5812b42fbe389747dc1d806144890e84b5c32207fdf6d60e0cbbc1348f09518\"",
+  "fetched_at": "2026-12-11T07:39:36.952Z",
   "tag_name": "V0.1.7",
   "name": "V0.1.7",
   "published_at": "2026-11-19T02:38:18.000Z",
   "assets": [
     {
       "name": "ConkerRecompiled-V0.1.7-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 22301282,
+      "digest": "sha256:87fff328c48ab0bd89bc64a7fcbbdfaf49f64dda1b53bffa3c1570afdee5d979",
       "browser_download_url": "https://github.com/sciaschi/CBFD-Recompiled/releases/download/V0.1.7/ConkerRecompiled-V0.1.7-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ConkerRecompiled-V0.1.7-Linux.tar.gz",
+      "size": 9746087,
+      "digest": "sha256:b091a9571f19d825fcdd310711f0d7b9dc89cd737b47c152ec3437f31f5f68b6",
+      "browser_download_url": "https://github.com/sciaschi/CBFD-Recompiled/releases/download/V0.1.7/ConkerRecompiled-V0.1.7-Linux.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "ConkerRecompiled-V0.1.7-macOS.zip",
+      "size": 11050524,
+      "digest": "sha256:952e61bb46bb592f0087169f33d6b824b7b1f102dfe89cec3a61970500f66a32",
+      "browser_download_url": "https://github.com/sciaschi/CBFD-Recompiled/releases/download/V0.1.7/ConkerRecompiled-V0.1.7-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4c47f2f5c60f56452753ca36540e39ae32a04539d9c49ed6e1bfd0fa8e8dde60\"",
+    "fetched_at": "2026-12-11T07:39:36.952Z",
+    "description": "Conker's Bad Fur Day Recompiled",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-02T19:12:37.000Z",
+    "archived": false
+  }
 }

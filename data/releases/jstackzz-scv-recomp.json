@@ -1,18 +1,28 @@
 {
   "repository": "Jstackzz/scv-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"83e31ab6e01b540b6f0cf156c9f72421212132348f6265892738e17457b62a44\"",
+  "fetched_at": "2026-12-11T07:32:23.983Z",
   "tag_name": "v0.1.8",
-  "name": "v0.1.8",
+  "name": "SCV Online 0.1.8",
   "published_at": "2026-11-26T19:58:27.000Z",
   "assets": [
     {
       "name": "SC5-Online-0.1.8-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 107345079,
+      "digest": "sha256:21b5d25162b6b529e566f06dd510bd9bfbda87dbd751a828ac40bc493523b192",
       "browser_download_url": "https://github.com/Jstackzz/scv-recomp/releases/download/v0.1.8/SC5-Online-0.1.8-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d102264a9b553fc1fcd51ebe5f20ef66a5774f21332d0e462959df28bcce930f\"",
+    "fetched_at": "2026-12-11T07:32:23.983Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-26T19:58:27.000Z",
+    "archived": false
+  }
 }

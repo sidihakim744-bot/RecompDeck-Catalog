@@ -1,18 +1,38 @@
 {
   "repository": "miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.3.1-beta",
-  "name": "v0.3.1-beta",
-  "published_at": "2026-11-24T23:54:02.000Z",
+  "fetched_at": "2026-12-11T07:34:46.052Z",
+  "tag_name": "v0.4.1-beta",
+  "name": "ResistancePort 0.4.1-beta",
+  "published_at": "2026-12-10T19:38:17.000Z",
   "assets": [
     {
-      "name": "ResistancePort-0.3.1-beta-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp/releases/download/v0.3.1-beta/ResistancePort-0.3.1-beta-Windows-x64.zip",
+      "name": "ResistancePort-0.4.1-beta-Windows-x64.zip",
+      "size": 39328424,
+      "digest": "sha256:b3e660a7a86708be80ae660457b5510cb1d061c1f55e690f544e75fda16cb4c4",
+      "browser_download_url": "https://github.com/miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp/releases/download/v0.4.1-beta/ResistancePort-0.4.1-beta-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"687fb71f619bcd450451016961d5218b32349f90d7309457d25b244cf9c2c47e\"",
+    "fetched_at": "2026-12-11T07:34:46.052Z",
+    "description": "Native PC port of Resistance: Fall of Man (PS3) by static recompilation: no emulator. Own Direct3D 12 renderer with DLSS/DLAA, FSR 3.1 and XeSS, 60 fps and more, ultrawide, raw mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "d3d12",
+      "dlss",
+      "fsr",
+      "insomniac-games",
+      "pc-port",
+      "ps3",
+      "recompilation",
+      "resistance",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-11T07:22:53.000Z",
+    "archived": false
+  }
 }

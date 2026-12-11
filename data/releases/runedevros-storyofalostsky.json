@@ -1,18 +1,28 @@
 {
   "repository": "runedevros/storyofalostsky",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1cf4f7038be2caf377ff894e0eb000fb2a8152234bd2d6f21a7487763979bdb1\"",
+  "fetched_at": "2026-12-11T07:39:09.578Z",
   "tag_name": "v1.1.1",
   "name": "v1.1.1",
   "published_at": "2023-09-23T01:53:34.000Z",
   "assets": [
     {
       "name": "lostsky-v1.1.1C-windows.zip",
-      "size": null,
+      "size": 84645593,
       "digest": null,
       "browser_download_url": "https://github.com/runedevros/storyofalostsky/releases/download/v1.1.1/lostsky-v1.1.1C-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cb8595f2b9e63f43aa117a1a021ad52f9a529fc5b2aba770d0e4f5dbfdff7df8\"",
+    "fetched_at": "2026-12-11T07:39:09.578Z",
+    "description": "This is an old Touhou fan game project. You need Python 2.7 and Pygame 1.9.1 to run it. Project development ended in 2017, after 10 years of work.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2023-09-23T01:53:34.000Z",
+    "archived": false
+  }
 }

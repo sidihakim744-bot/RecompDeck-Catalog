@@ -1,32 +1,42 @@
 {
   "repository": "thebradshaw/hellfire-saga-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e93e523baf9fbfc2978bab3e7910962ae352c3a9fac3bfcff124f6797950bdfc\"",
+  "fetched_at": "2026-12-11T07:41:50.444Z",
   "tag_name": "v1.3.0",
-  "name": "v1.3.0",
+  "name": "HellFire Saga PC v1.3.0",
   "published_at": "2026-12-09T13:39:11.000Z",
   "assets": [
     {
       "name": "hellfire-saga-pc-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2599280,
+      "digest": "sha256:c2b80586d123049da8c141c8581986fe47a9b6cc154d0ff7345b577df2375d24",
       "browser_download_url": "https://github.com/thebradshaw/hellfire-saga-pc/releases/download/v1.3.0/hellfire-saga-pc-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "hellfire-saga-pc-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 1786773,
+      "digest": "sha256:58b0c8a010714a5f7fba8567e8e5f9d23bacd19d07d6c9eb0a781dfae45bc9e9",
       "browser_download_url": "https://github.com/thebradshaw/hellfire-saga-pc/releases/download/v1.3.0/hellfire-saga-pc-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "hellfire-saga-android-experimental.apk",
-      "size": null,
-      "digest": null,
+      "size": 3818628,
+      "digest": "sha256:b35ee1cf3c6133b964a0dbbcd8ca3233ac76b3abe75cf6256170e5f3c7fe001b",
       "browser_download_url": "https://github.com/thebradshaw/hellfire-saga-pc/releases/download/v1.3.0/hellfire-saga-android-experimental.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c4d784942661774d93bcb85d5a414a5befe3f538822e0c37ca48d39605497979\"",
+    "fetched_at": "2026-12-11T07:41:50.444Z",
+    "description": "Ports of one of the best Sonic hacks ever.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T13:39:11.000Z",
+    "archived": false
+  }
 }

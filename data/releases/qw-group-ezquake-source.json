@@ -1,32 +1,48 @@
 {
   "repository": "QW-Group/ezquake-source",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ae443bd90f35b6bf5be8e3e66c8c98ab0a1b1984b3b48507e81632097a31f087\"",
+  "fetched_at": "2026-12-11T07:38:14.294Z",
   "tag_name": "3.6.9",
-  "name": "3.6.9",
+  "name": "ezQuake 3.6.9",
   "published_at": "2026-03-01T19:45:47.000Z",
   "assets": [
     {
       "name": "ezQuake-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4135630,
+      "digest": "sha256:1814d2c9df12a732a5b2efb8720e67bb94094b422794e5f2550821f17a377f4d",
       "browser_download_url": "https://github.com/QW-Group/ezquake-source/releases/download/3.6.9/ezQuake-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "ezQuake-linux-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 22268939,
+      "digest": "sha256:6d5707bf9be1a8338441265f9bf03154d107488a4fed9eab4c989c29de6573ee",
       "browser_download_url": "https://github.com/QW-Group/ezquake-source/releases/download/3.6.9/ezQuake-linux-x86_64.zip",
       "platform": "linux"
     },
     {
       "name": "ezQuake-macOS-universal.zip",
-      "size": null,
-      "digest": null,
+      "size": 8560464,
+      "digest": "sha256:2ccea8f214c91e5fc92b5cb195c81ac584f75a551d11a58de56e5e7951eec7ed",
       "browser_download_url": "https://github.com/QW-Group/ezquake-source/releases/download/3.6.9/ezQuake-macOS-universal.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4750af3050001773a742118dfab1c8c2f721dda691c43d041143fa954e2fea87\"",
+    "fetched_at": "2026-12-11T07:38:14.294Z",
+    "description": "main ezQuake source code base",
+    "homepage": "https://www.ezquake.com/",
+    "license": "GPL-2.0",
+    "topics": [
+      "ezquake",
+      "modern-quakeworld-clients",
+      "nquake",
+      "quake",
+      "quakeworld"
+    ],
+    "pushed_at": "2026-12-10T17:31:51.000Z",
+    "archived": false
+  }
 }

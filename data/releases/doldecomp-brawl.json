@@ -1,10 +1,25 @@
 {
   "repository": "doldecomp/brawl",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:28:06.576Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2ee84751e2a501f07a91ee1d1082bf2edd2928acabc7ed65bcff248934c35958\"",
+    "fetched_at": "2026-12-11T07:28:06.576Z",
+    "description": "A work-in-progress matching decompilation of Super Smash Bros. Brawl",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-11-22T03:23:44.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:28:06.576Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

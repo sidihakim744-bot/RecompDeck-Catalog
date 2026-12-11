@@ -1,25 +1,42 @@
 {
   "repository": "OpenRA/TiberianDawnHD",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"642c887b6866f360c2bd04be35a2649ffff9411da2ccf78cd44d9dd0c6565c13\"",
+  "fetched_at": "2026-12-11T07:37:00.810Z",
   "tag_name": "release-20250330-v4",
-  "name": "release-20250330-v4",
+  "name": "release-20250330 (v4)",
   "published_at": "2025-04-22T18:08:46.000Z",
   "assets": [
     {
       "name": "TiberianDawnHD-release-20250330-x64-winportable.zip",
-      "size": null,
+      "size": 64314374,
       "digest": null,
       "browser_download_url": "https://github.com/OpenRA/TiberianDawnHD/releases/download/release-20250330-v4/TiberianDawnHD-release-20250330-x64-winportable.zip",
       "platform": "windows"
     },
     {
       "name": "TiberianDawnHD-release-20250330-x86_64.AppImage",
-      "size": null,
+      "size": 58518008,
       "digest": null,
       "browser_download_url": "https://github.com/OpenRA/TiberianDawnHD/releases/download/release-20250330-v4/TiberianDawnHD-release-20250330-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "TiberianDawnHD-release-20250330.dmg",
+      "size": 102180710,
+      "digest": null,
+      "browser_download_url": "https://github.com/OpenRA/TiberianDawnHD/releases/download/release-20250330-v4/TiberianDawnHD-release-20250330.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b7343d6ee619ac662ee1dc9c25f54d4bd791121b9ab17b5352e897426735992c\"",
+    "fetched_at": "2026-12-11T07:37:00.810Z",
+    "description": "Multiplayer compatible OpenRA mod that uses Command & Conquer: Remastered assets",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-10T19:58:34.000Z",
+    "archived": false
+  }
 }

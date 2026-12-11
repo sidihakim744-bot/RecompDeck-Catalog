@@ -1,18 +1,33 @@
 {
   "repository": "mstan/DragonBallZLegacyofGokuIIRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4dc108acfe5945692ce4905f954b45c2051a9378345fe363c9e97782c51e50a1\"",
+  "fetched_at": "2026-12-11T07:35:11.746Z",
   "tag_name": "v0.0.7",
-  "name": "v0.0.7",
+  "name": "Dragon Ball Z: The Legacy of Goku II v0.0.7 - Windows x64",
   "published_at": "2026-12-05T18:39:28.000Z",
   "assets": [
     {
       "name": "DragonBallZLegacyofGokuIIRecomp-usa-windows-x64-v0.0.7.zip",
-      "size": null,
-      "digest": null,
+      "size": 19800944,
+      "digest": "sha256:657d6df6f1a37edb8ca0affd8e4626437d8294deda9f52fbb079a66050ae298e",
       "browser_download_url": "https://github.com/mstan/DragonBallZLegacyofGokuIIRecomp/releases/download/v0.0.7/DragonBallZLegacyofGokuIIRecomp-usa-windows-x64-v0.0.7.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"adb113a071f772d462aedbabbe939b77195d153eb143b561f8d471285c884986\"",
+    "fetched_at": "2026-12-11T07:35:11.746Z",
+    "description": "Static recompilation of Dragon Ball Z: The Legacy of Goku II with Adaptive Widescreen · Part of the R.A.I.D. community",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "dragon-ball-z",
+      "gba",
+      "gbarecomp",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-07T07:11:12.000Z",
+    "archived": false
+  }
 }

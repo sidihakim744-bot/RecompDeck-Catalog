@@ -1,18 +1,35 @@
 {
   "repository": "Piscacho/Persona-3-Dancing-in-Moonlight-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"914543b951644980a4d0018c2ce690478336104dfa72c95ccd4336e338954b10\"",
+  "fetched_at": "2026-12-11T07:37:46.368Z",
   "tag_name": "windows-v1.1.3",
-  "name": "windows-v1.1.3",
+  "name": "v1.1.3 — Muchos DLC",
   "published_at": "2026-11-07T21:45:30.000Z",
   "assets": [
     {
       "name": "Persona-3-Dancing-in-Moonlight-PC-v1.1.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 69960162,
+      "digest": "sha256:252732e94f842ae9e025e7d8aa2af429a3880a3b1b77c02155f82ca568eb5fba",
       "browser_download_url": "https://github.com/Piscacho/Persona-3-Dancing-in-Moonlight-PC/releases/download/windows-v1.1.3/Persona-3-Dancing-in-Moonlight-PC-v1.1.3.zip",
       "platform": "windows"
+    },
+    {
+      "name": "p3d-x86_64.AppImage",
+      "size": 135526904,
+      "digest": "sha256:2718eb9d88e2905da3a4a4f971353147a3cf70784ace2e3ca3e3b8cced7b4add",
+      "browser_download_url": "https://github.com/Piscacho/Persona-3-Dancing-in-Moonlight-PC/releases/download/windows-v1.1.3/p3d-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f617ffba409c4f080b508c88500a9f92b08fb7b82b006961707041e711d7f8ac\"",
+    "fetched_at": "2026-12-11T07:37:46.368Z",
+    "description": "Persona 3: Dancing in Moonlight (PS4) for Windows (experimental AppImage). No game files included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-09T02:08:09.000Z",
+    "archived": false
+  }
 }

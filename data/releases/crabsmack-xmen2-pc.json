@@ -1,18 +1,44 @@
 {
   "repository": "crabsmack/xmen2-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8c85384d0b333cc06b0dffcc8424300f4363e195cf9ab63910a35aba7ff25b48\"",
+  "fetched_at": "2026-12-11T07:27:07.592Z",
   "tag_name": "v1.7.0",
-  "name": "v1.7.0",
+  "name": "X-Men 2: Clone Wars for PC, v1.7.0",
   "published_at": "2026-12-02T18:06:16.000Z",
   "assets": [
     {
       "name": "xmen2-native-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 7792369,
+      "digest": "sha256:d71eac1ec5ea7a9b82ee7a323e08d2a64905b08c9c5c837afd73d8425a2ba432",
       "browser_download_url": "https://github.com/crabsmack/xmen2-pc/releases/download/v1.7.0/xmen2-native-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "xmen2-native-linux.zip",
+      "size": 11098752,
+      "digest": "sha256:aa75aafb4e5b6112d3e55559d80dabb02935c92b485b01b5f1ae13b26df89893",
+      "browser_download_url": "https://github.com/crabsmack/xmen2-pc/releases/download/v1.7.0/xmen2-native-linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"96d60b38785bcdaab44606e356f3b4b9bcca97c29ee453763e63dc52b24e5ab9\"",
+    "fetched_at": "2026-12-11T07:27:07.592Z",
+    "description": "X-Men 2: Clone Wars (Genesis) as a native PC game, from a full decompilation: widescreen, high frame rate, up to 4 players on one PC or online (rollback netplay). Bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "decompilation",
+      "mega-drive",
+      "pc-port",
+      "rollback-netplay",
+      "sega-genesis",
+      "static-recompilation",
+      "widescreen",
+      "x-men"
+    ],
+    "pushed_at": "2026-12-08T00:25:00.000Z",
+    "archived": false
+  }
 }

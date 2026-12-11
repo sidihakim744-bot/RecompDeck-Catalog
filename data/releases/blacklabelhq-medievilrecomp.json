@@ -1,18 +1,46 @@
 {
   "repository": "BlackLabelHQ/MediEvilRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e9bfd39fb1b37866532dcef713bd75cc8fac67464bd6a958fa6cb369c88a8556\"",
+  "fetched_at": "2026-12-11T07:25:54.841Z",
   "tag_name": "v1.0.4",
   "name": "v1.0.4",
   "published_at": "2026-11-14T20:03:16.000Z",
   "assets": [
     {
       "name": "MediEvilRecomp-v1.0.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 48933609,
+      "digest": "sha256:dc351a0b3131cc2efaee2817f67796a34ca647a6e13d72ede7b7062545ac7520",
       "browser_download_url": "https://github.com/BlackLabelHQ/MediEvilRecomp/releases/download/v1.0.4/MediEvilRecomp-v1.0.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MediEvilRecomp-v1.0.4-linux-x64.tar.gz",
+      "size": 52004538,
+      "digest": "sha256:7e118bd369f2dfd82c053f8d23f52007e8a7a0c70389a9caec54bea2121fcf69",
+      "browser_download_url": "https://github.com/BlackLabelHQ/MediEvilRecomp/releases/download/v1.0.4/MediEvilRecomp-v1.0.4-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "MediEvilRecomp-v1.0.4-macos-arm64.zip",
+      "size": 47846364,
+      "digest": "sha256:df8e1fc4dc9c79e5708e1cb8db37764ba773dc73c651d99730fb8ed2678f6907",
+      "browser_download_url": "https://github.com/BlackLabelHQ/MediEvilRecomp/releases/download/v1.0.4/MediEvilRecomp-v1.0.4-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d5b257d9e02846360a6de59e6c9725e55c1bd56d474abd1828f2c7fb7bd4d36e\"",
+    "fetched_at": "2026-12-11T07:25:54.841Z",
+    "description": "Static Recomp of PSX USA MediEvil, By BlackLabelHQ",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "medievil",
+      "ps1",
+      "recomp"
+    ],
+    "pushed_at": "2026-11-16T22:42:10.000Z",
+    "archived": false
+  }
 }

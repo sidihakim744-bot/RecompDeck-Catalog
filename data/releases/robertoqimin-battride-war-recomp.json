@@ -1,18 +1,45 @@
 {
   "repository": "robertoqimin/battride-war-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a98a132524e50d74b0b2c9c1c551e6c42ac1f6b2a65ddc1c39ed3719c6046336\"",
+  "fetched_at": "2026-12-11T07:39:02.709Z",
   "tag_name": "v0.6.0",
-  "name": "v0.6.0",
+  "name": "v0.6.0 — Windows package and faster fights",
   "published_at": "2026-11-19T00:08:30.000Z",
   "assets": [
     {
       "name": "BattrideWarRecomp-v0.6.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 742337203,
+      "digest": "sha256:ddad362071a5a72ca315b43f99e6de54ad8558f62c2a260c5174ac2857e5624e",
       "browser_download_url": "https://github.com/robertoqimin/battride-war-recomp/releases/download/v0.6.0/BattrideWarRecomp-v0.6.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BattrideWarRecomp-v0.6.0-x86_64.AppImage",
+      "size": 247040504,
+      "digest": "sha256:7093862d082d31d50dd90d976dc223c29c43164a921fb0481fbae0c9a496fcc5",
+      "browser_download_url": "https://github.com/robertoqimin/battride-war-recomp/releases/download/v0.6.0/BattrideWarRecomp-v0.6.0-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b0febf19ccaef346a14d9b23b8ea258b315b1c13bb43885a11c94a257ad7b6fa\"",
+    "fetched_at": "2026-12-11T07:39:02.709Z",
+    "description": "Experimental native Linux and Windows port of Kamen Rider: Battride War (PS3, Japan, BLJS10220), recompiled from your own disc with PS3Recomp and Vulkan.",
+    "homepage": "https://github.com/robertoqimin/battride-war-recomp/releases/latest",
+    "license": "MIT",
+    "topics": [
+      "appimage",
+      "kamen-rider",
+      "linux",
+      "ps3",
+      "ps3recomp",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-08T21:49:05.000Z",
+    "archived": false
+  }
 }

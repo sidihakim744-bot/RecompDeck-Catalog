@@ -1,18 +1,28 @@
 {
   "repository": "dalves408/RoboTechBC-Xbox",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"71f155a1df1f1111bf1c716d6dbd7d47c1629ee5f5b7b5ee7114f4bc9f284086\"",
+  "fetched_at": "2026-12-11T07:27:25.061Z",
   "tag_name": "v1.0.2",
-  "name": "v1.0.2",
+  "name": "Robotech: Battlecry Recomp 1.0.2",
   "published_at": "2026-11-29T01:12:58.000Z",
   "assets": [
     {
       "name": "RobotechBC-Recomp-v1.0.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6527004,
+      "digest": "sha256:cc27775ab97ffa816bf9d8ca6bdff2f04de5eaf74e9a305cdf8cd1ac18b2f2b2",
       "browser_download_url": "https://github.com/dalves408/RoboTechBC-Xbox/releases/download/v1.0.2/RobotechBC-Recomp-v1.0.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b3a392c31485efee5319debb924898db704a5674bad3b0f5a8e6703ab3e49d76\"",
+    "fetched_at": "2026-12-11T07:27:25.061Z",
+    "description": "Native Windows port of Robotech: Battlecry (Xbox) by static recompilation: high frame rates, frame interpolation, widescreen and an optional hi-res texture pack. Bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-30T19:16:03.000Z",
+    "archived": false
+  }
 }

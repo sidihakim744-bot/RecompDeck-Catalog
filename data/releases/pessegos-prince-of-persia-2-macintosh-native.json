@@ -1,18 +1,34 @@
 {
   "repository": "Pessegos/prince-of-persia-2-macintosh-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"10a8f7a96c872bbf12b5dee0cce6abbf373c3bbc70d8f109f45c16c2af0a6239\"",
+  "fetched_at": "2026-12-11T07:37:37.475Z",
   "tag_name": "v0.7",
-  "name": "v0.7",
+  "name": "v0.7 — The Temple, the final level & beach ambience",
   "published_at": "2026-12-07T03:12:36.000Z",
   "assets": [
     {
       "name": "PoP2Mac-v0.7-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 88100443,
+      "digest": "sha256:2596c70666a041c9432c911b0cdc92bd95d6746b53cbdd9e6fe061d44a652c76",
       "browser_download_url": "https://github.com/Pessegos/prince-of-persia-2-macintosh-native/releases/download/v0.7/PoP2Mac-v0.7-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"803e87dd8897fc39043195d4a34a3b98c12b6198c20295c5d010d9635cea483b\"",
+    "fetched_at": "2026-12-11T07:37:37.475Z",
+    "description": "Native reimplementation of the Macintosh version of Prince of Persia 2.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "classic-mac-os",
+      "game-port",
+      "pop2",
+      "prince-of-persia",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T16:38:01.000Z",
+    "archived": false
+  }
 }

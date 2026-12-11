@@ -1,18 +1,32 @@
 {
   "repository": "parkerallan/doa3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"851a1e0455ebccf7d60455e021dd58958d122451ca77569fb0248327e86be048\"",
+  "fetched_at": "2026-12-11T07:37:25.859Z",
   "tag_name": "v1.0.7",
-  "name": "v1.0.7",
+  "name": "DOA3 v1.0.7",
   "published_at": "2026-10-24T02:14:46.000Z",
   "assets": [
     {
       "name": "DOA3-v1.0.7-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8222510,
+      "digest": "sha256:4d749122ceb7ba27a95798c99961cd06a64b3468f6a695bcf06da7efa6fd4e68",
       "browser_download_url": "https://github.com/parkerallan/doa3-recomp/releases/download/v1.0.7/DOA3-v1.0.7-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f7b878f5c0f92ef6d30d693498a858afc57b47857ee74c23208d175432a07612\"",
+    "fetched_at": "2026-12-11T07:37:25.859Z",
+    "description": "Dead or Alive 3 PC Port",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "recompilation",
+      "retrogaming",
+      "xbox"
+    ],
+    "pushed_at": "2026-10-24T02:14:46.000Z",
+    "archived": false
+  }
 }

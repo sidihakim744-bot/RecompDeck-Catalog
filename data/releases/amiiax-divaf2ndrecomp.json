@@ -1,18 +1,36 @@
 {
   "repository": "Amiiax/DivaF2ndRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3946cd849f2f78fe232e691b34ce1cea13864d4e115e735a8f039428bb2d6919\"",
+  "fetched_at": "2026-12-11T07:24:53.794Z",
   "tag_name": "v0.1.2-alpha",
   "name": "v0.1.2-alpha",
   "published_at": "2026-12-09T21:23:57.000Z",
   "assets": [
     {
       "name": "DivaF2ndRecomp-0.1.2-alpha-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1144896,
+      "digest": "sha256:dd5ae47799ca07137a8499b8a396713c0d4f48f49251f4110705530d2f745302",
       "browser_download_url": "https://github.com/Amiiax/DivaF2ndRecomp/releases/download/v0.1.2-alpha/DivaF2ndRecomp-0.1.2-alpha-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ed5d48168482dd49c2b6a3bc65de6b81c096f8bc25528452f269edad6728a6c5\"",
+    "fetched_at": "2026-12-11T07:24:53.794Z",
+    "description": "Hatsune Miku: Project DIVA F 2nd (PS3) statically recompiled to run natively on Windows. Direct3D 12, 60 fps, in-game options. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "direct3d12",
+      "hatsune-miku",
+      "project-diva",
+      "ps3",
+      "recompilation",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T04:34:14.000Z",
+    "archived": false
+  }
 }

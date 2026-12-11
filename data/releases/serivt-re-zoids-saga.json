@@ -1,32 +1,50 @@
 {
   "repository": "serivt/re-zoids-saga",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c99a1fc56cdd860ba3067c2a6b4fb97a10f3f7f7c486e36f280f12e89bfc1732\"",
+  "fetched_at": "2026-12-11T07:39:48.676Z",
   "tag_name": "v0.8.0",
   "name": "v0.8.0",
   "published_at": "2026-10-04T23:29:24.000Z",
   "assets": [
     {
       "name": "re-zoids-saga-v0.8.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3898702,
+      "digest": "sha256:6ea65573c18f0a0bc3c4e3333e73d51846c656739bf05b2a8b713b87a2254b8a",
       "browser_download_url": "https://github.com/serivt/re-zoids-saga/releases/download/v0.8.0/re-zoids-saga-v0.8.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "re-zoids-saga-v0.8.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 3864843,
+      "digest": "sha256:dd16b09da33f223a55f8054d9595856db69b5445f58f11caf53e02736973d0de",
       "browser_download_url": "https://github.com/serivt/re-zoids-saga/releases/download/v0.8.0/re-zoids-saga-v0.8.0-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "re-zoids-saga-v0.8.0-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 12700673,
+      "digest": "sha256:d9ac30cd4f653bf82351e6bb45bfcde54da86a314a508d745f9584be3b1acd0c",
       "browser_download_url": "https://github.com/serivt/re-zoids-saga/releases/download/v0.8.0/re-zoids-saga-v0.8.0-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5bd8d4443980f58fd9ae49cc3454bedd11952db0ab0e4d565fcca0495e29aec3\"",
+    "fetched_at": "2026-12-11T07:39:48.676Z",
+    "description": "A FOSS cross-platform reimplementation of Zoids Saga (GBA, Japan) in Rust, with localization support. Not an emulator or a ROM hack: bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "foss",
+      "game",
+      "game-development",
+      "gamedev",
+      "gba",
+      "port",
+      "zoids"
+    ],
+    "pushed_at": "2026-10-04T23:29:24.000Z",
+    "archived": false
+  }
 }

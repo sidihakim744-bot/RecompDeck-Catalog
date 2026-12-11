@@ -1,18 +1,35 @@
 {
   "repository": "Miguel0827/Crash-Wrath-of-Cortex-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e50fb919fcf60894aa66a9e0935d5495e59b8342d91ff75353adc99cddd9a739\"",
+  "fetched_at": "2026-12-11T07:34:42.012Z",
   "tag_name": "v1.3.1",
-  "name": "v1.3.1",
+  "name": "Crash Bandicoot: The Wrath of Cortex PC v1.3.1",
   "published_at": "2026-11-14T06:41:11.000Z",
   "assets": [
     {
       "name": "TWoC-PC-Port-v1.3.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 807997,
+      "digest": "sha256:57aa529622276e038574d1f0a9f23e92d20d47a2f1db2b42077f1afd57d9fc52",
       "browser_download_url": "https://github.com/Miguel0827/Crash-Wrath-of-Cortex-PC/releases/download/v1.3.1/TWoC-PC-Port-v1.3.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TWoC-PC-Port-v1.3.1-Linux.tar.gz",
+      "size": 380942,
+      "digest": "sha256:b70410c6ebaf0e07e4a1392ca33c36a1f1fff16efa899e02215237275cabbb61",
+      "browser_download_url": "https://github.com/Miguel0827/Crash-Wrath-of-Cortex-PC/releases/download/v1.3.1/TWoC-PC-Port-v1.3.1-Linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a7b578c5ddf509fc6ba189b3a3512aab1208d50ddbfa2f5dd40dc85301dc329f\"",
+    "fetched_at": "2026-12-11T07:34:42.012Z",
+    "description": "Native PC port of Crash Bandicoot: The Wrath of Cortex (PS2) for Windows and Linux, built from your own disc. Widescreen, up to 4x resolution, F1 quick menu.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-14T06:41:10.000Z",
+    "archived": false
+  }
 }

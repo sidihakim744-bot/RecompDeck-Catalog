@@ -1,18 +1,28 @@
 {
   "repository": "mstan/MegaManX6Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b2f347238c396d084270005512ab3598e508a9f30a1c5f35b82509a05d5d099c\"",
+  "fetched_at": "2026-12-11T07:35:17.328Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "MegaManX6Recomp v1.2.0",
   "published_at": "2026-10-03T19:24:14.000Z",
   "assets": [
     {
       "name": "MegaManX6Recomp-v1.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 57451162,
+      "digest": "sha256:60307e2e0703a878a8b8a01f7e36862151ad8753f9934dce96f78415345ee243",
       "browser_download_url": "https://github.com/mstan/MegaManX6Recomp/releases/download/v1.2.0/MegaManX6Recomp-v1.2.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"919116b3d8385e9b3df0b0dd8d211f85ef8fab234c6755d84b9eea585bf3f232\"",
+    "fetched_at": "2026-12-11T07:35:17.328Z",
+    "description": "Mega Man X6 (USA) recompiled for the Sony PlayStation using psxrecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T22:13:27.000Z",
+    "archived": false
+  }
 }

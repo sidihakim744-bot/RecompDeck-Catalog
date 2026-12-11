@@ -1,18 +1,37 @@
 {
   "repository": "jessetbh/WCWnWoRevengeRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:31:49.153Z",
   "tag_name": "v0.3.2",
-  "name": "v0.3.2",
+  "name": "WCW/nWo Revenge: Recompiled v0.3.2",
   "published_at": "2026-11-15T14:55:09.000Z",
   "assets": [
     {
       "name": "RevengeRecompiled-v0.3.2-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 23037156,
+      "digest": "sha256:75f5b21e9c348b17d321c39ce2bffe6ea7f19aad7d17d0ce08c0ebb03e7f4c30",
       "browser_download_url": "https://github.com/jessetbh/WCWnWoRevengeRecomp/releases/download/v0.3.2/RevengeRecompiled-v0.3.2-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cccd8a4e5ac2d6bb12862b4f803130ee68770027ba4a92315fb42a1094e9f2f2\"",
+    "fetched_at": "2026-12-11T07:31:49.153Z",
+    "description": "Native PC port of WCW/nWo Revenge (N64) via static recompilation. No game assets included - bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "game-preservation",
+      "n64",
+      "n64recomp",
+      "rt64",
+      "static-recompilation",
+      "wcw",
+      "windows",
+      "wrestling"
+    ],
+    "pushed_at": "2026-11-24T22:18:54.000Z",
+    "archived": false
+  }
 }

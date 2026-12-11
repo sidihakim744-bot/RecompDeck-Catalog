@@ -1,25 +1,35 @@
 {
   "repository": "Real-Gecko/dune-2-megadrive-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d834ddf1e831d30b603d4008c322f63ff353dd18811ffaff903fefee3befabd6\"",
+  "fetched_at": "2026-12-11T07:38:42.671Z",
   "tag_name": "1.0",
   "name": "1.0",
   "published_at": "2026-11-24T12:51:25.000Z",
   "assets": [
     {
       "name": "dune2-1.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2726779,
+      "digest": "sha256:cf6d3cbb26d07d6e72029e0cf05224bb589525f707359c927088237ef5c5b6fc",
       "browser_download_url": "https://github.com/Real-Gecko/dune-2-megadrive-recomp/releases/download/1.0/dune2-1.0-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "dune2-1.0-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 366245,
+      "digest": "sha256:a0fef04cc0ef3875a7676c30f0a66368e932cd986c7b2dba9792255c8e84290a",
       "browser_download_url": "https://github.com/Real-Gecko/dune-2-megadrive-recomp/releases/download/1.0/dune2-1.0-Linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fc7b99066db917447c73902815bfc4a850529c2f5058bbeb87679eb776f16f91\"",
+    "fetched_at": "2026-12-11T07:38:42.671Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-24T12:49:54.000Z",
+    "archived": false
+  }
 }

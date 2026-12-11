@@ -1,18 +1,28 @@
 {
   "repository": "BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a353df6a035a04119abdefc530d25895679ca4373156a6f5fcc653d03e9af633\"",
+  "fetched_at": "2026-12-11T07:25:58.902Z",
   "tag_name": "1.1.0",
-  "name": "1.1.0",
+  "name": "GoSRecomp 1.1.0",
   "published_at": "2026-11-11T20:37:55.000Z",
   "assets": [
     {
       "name": "GoSRecomp-1.1.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 132541772,
+      "digest": "sha256:ff0e2f0e4337d8116cbf13136d327167c4b6a1badf0c3f4027f795007a9dcd33",
       "browser_download_url": "https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp/releases/download/1.1.0/GoSRecomp-1.1.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"28e8315e579f1464010c4052e6c06e4d692654a2ce6d2aa52796bbe6bec26e6a\"",
+    "fetched_at": "2026-12-11T07:25:58.902Z",
+    "description": "Castlevania: Grimoire of Souls (Apple Arcade, macOS) running natively on Windows.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-11T20:39:28.000Z",
+    "archived": false
+  }
 }

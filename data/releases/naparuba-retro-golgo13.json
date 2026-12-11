@@ -1,25 +1,35 @@
 {
   "repository": "naparuba-retro/golgo13",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e5b75fb485784150b763d6be8f9d5fe67122c3ef3c0bd2ad2b6f66cccbd2afd6\"",
+  "fetched_at": "2026-12-11T07:35:43.679Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "Golgo 13 native port v0.2.2",
   "published_at": "2026-11-23T17:13:52.000Z",
   "assets": [
     {
       "name": "golgo13-v0.2.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 21390207,
+      "digest": "sha256:8cc7f061a09cc31a665490a2e3bbe0bb61828f44f58b5718fd1c536d81c393f8",
       "browser_download_url": "https://github.com/naparuba-retro/golgo13/releases/download/v0.2.2/golgo13-v0.2.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "golgo13-v0.2.2-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 186329592,
+      "digest": "sha256:59b1bb0c1ea4b6894fae70a74b7ab22ecc75ff52c92edd75d3d70608da62bcf1",
       "browser_download_url": "https://github.com/naparuba-retro/golgo13/releases/download/v0.2.2/golgo13-v0.2.2-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"11df14fdccbdc340070e2dc38f2c1f07a38e4021c234cab0e1a52d49543d1d12\"",
+    "fetched_at": "2026-12-11T07:35:43.679Z",
+    "description": "Golgo 13 arcades games recomp with Wiimote supports",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-25T07:03:13.000Z",
+    "archived": false
+  }
 }

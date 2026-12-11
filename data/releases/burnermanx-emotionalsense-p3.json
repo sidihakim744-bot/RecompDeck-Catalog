@@ -1,32 +1,42 @@
 {
   "repository": "burnermanx/emotionalsense-p3",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7935a8f3b05d1f10de6ba8cb15a13fdd9d2eff0691dc4cf95486c14ff298fa21\"",
+  "fetched_at": "2026-12-11T07:26:13.930Z",
   "tag_name": "v0.4.1",
   "name": "v0.4.1",
   "published_at": "2026-12-09T18:52:08.000Z",
   "assets": [
     {
       "name": "EmotionalSense-P3-0.4.1-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 200995716,
+      "digest": "sha256:5bcf3046143aeec5d70d41a8546570886a982a4cda7bbd96ead3f5ae55086095",
       "browser_download_url": "https://github.com/burnermanx/emotionalsense-p3/releases/download/v0.4.1/EmotionalSense-P3-0.4.1-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "EmotionalSense-P3-0.4.1-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 174680568,
+      "digest": "sha256:7a3a2052dd54a9c914a3e80d5888b0bcf942ac3e27c732b53f08c20e3e0f8ec8",
       "browser_download_url": "https://github.com/burnermanx/emotionalsense-p3/releases/download/v0.4.1/EmotionalSense-P3-0.4.1-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "EmotionalSense-P3-0.4.1-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 79178448,
+      "digest": "sha256:7713610b5e5c70f26e0b72b8089212f9fe12540cda511a783bca8f3d8d2dff49",
       "browser_download_url": "https://github.com/burnermanx/emotionalsense-p3/releases/download/v0.4.1/EmotionalSense-P3-0.4.1-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"873ce5dd3b147f1ef60cbd6b7264abb0c9ff8610d79c87249278b9c1e0959fa3\"",
+    "fetched_at": "2026-12-11T07:26:13.930Z",
+    "description": "DJMax Portable recomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T11:11:49.000Z",
+    "archived": false
+  }
 }

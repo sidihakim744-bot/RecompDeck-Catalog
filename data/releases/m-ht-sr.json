@@ -1,32 +1,35 @@
 {
   "repository": "M-HT/SR",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9c6776254101b9f88cf4a6fad34c9c32ca171fd112278dfdd11dc74432cdcf9f\"",
+  "fetched_at": "2026-12-11T07:33:50.483Z",
   "tag_name": "septerra_v1.04.0.13",
-  "name": "septerra_v1.04.0.13",
+  "name": "Septerra Core v1.04.0.13",
   "published_at": "2026-05-30T18:24:26.000Z",
   "assets": [
     {
       "name": "SepterraCore-Windows-x64-v1.04.0.13.zip",
-      "size": null,
-      "digest": null,
+      "size": 7248360,
+      "digest": "sha256:154e976b6e97658f846b209796377be775682b01acc14684f5988188f1e74b8f",
       "browser_download_url": "https://github.com/M-HT/SR/releases/download/septerra_v1.04.0.13/SepterraCore-Windows-x64-v1.04.0.13.zip",
       "platform": "windows"
     },
     {
       "name": "SepterraCore-Linux-x64-v1.04.0.13.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 6113433,
+      "digest": "sha256:bd40b6c5288b3343044bc74096b800e1d9b37dd5bb1891752eef3c39956402d0",
       "browser_download_url": "https://github.com/M-HT/SR/releases/download/septerra_v1.04.0.13/SepterraCore-Linux-x64-v1.04.0.13.tar.gz",
       "platform": "linux"
-    },
-    {
-      "name": "SepterraCore-MacOS-x64-v1.04.0.13.dmg",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/M-HT/SR/releases/download/septerra_v1.04.0.13/SepterraCore-MacOS-x64-v1.04.0.13.dmg",
-      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"38981a8872b1b47bc8fd444091397daf9c2bdd366ab35ed74a86e22544310da7\"",
+    "fetched_at": "2026-12-11T07:33:50.483Z",
+    "description": "A project to statically recompile following games to create Windows or Linux (x86 or arm) versions of the games - Albion, X-Com: UFO Defense (UFO: Enemy Unknown), X-Com: Terror from the Deep, Warcraft: Orcs & Humans, Septerra Core: Legacy of the Creator, Battle Isle 3: Shadow of the Emperor",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-27T18:37:42.000Z",
+    "archived": false
+  }
 }

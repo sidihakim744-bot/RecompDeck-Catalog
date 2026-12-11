@@ -1,25 +1,63 @@
 {
   "repository": "al4xdev/digimon-world-3-definitive-edition",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.9.5",
-  "name": "v0.9.5",
-  "published_at": "2026-12-06T18:50:50.000Z",
+  "etag": "W/\"80805885898cfb032abc1ea786f88df6bf53c37549d038abfae8a1a7dddb249c\"",
+  "fetched_at": "2026-12-11T07:24:15.411Z",
+  "tag_name": "v0.9.6",
+  "name": "Digimon World 3: Definitive Edition v0.9.6",
+  "published_at": "2026-12-10T02:36:24.000Z",
   "assets": [
     {
-      "name": "dw2003-0.9.5-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/al4xdev/digimon-world-3-definitive-edition/releases/download/v0.9.5/dw2003-0.9.5-windows-x86_64.zip",
+      "name": "dw2003-0.9.6-windows-x86_64.zip",
+      "size": 6291662,
+      "digest": "sha256:cd0fcbb150c48b90d4e9668de345f3385706660e3571ad63d270fdfa9dfb6633",
+      "browser_download_url": "https://github.com/al4xdev/digimon-world-3-definitive-edition/releases/download/v0.9.6/dw2003-0.9.6-windows-x86_64.zip",
       "platform": "windows"
     },
     {
+      "name": "dw2003-0.9.6-x86_64.AppImage",
+      "size": 6871544,
+      "digest": "sha256:26c194e260e572a4a4b860bc175b4b16532570889e0dc1a075065d337e6e3501",
+      "browser_download_url": "https://github.com/al4xdev/digimon-world-3-definitive-edition/releases/download/v0.9.6/dw2003-0.9.6-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
       "name": "dw2003-0.9.6-android-arm64-v8a.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/al4xdev/digimon-world-3-definitive-edition/releases/download/v0.9.5/dw2003-0.9.6-android-arm64-v8a.apk",
+      "size": 17202500,
+      "digest": "sha256:062c992e6cfd7d8959b4f14b0ee899b6ef18fe6e0c4ba90e25b8f9f2bdc0ff32",
+      "browser_download_url": "https://github.com/al4xdev/digimon-world-3-definitive-edition/releases/download/v0.9.6/dw2003-0.9.6-android-arm64-v8a.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f18a52aba6f56c03b4aeea006c360462d55a0047e24a514f964a41d16999cf36\"",
+    "fetched_at": "2026-12-11T07:24:15.411Z",
+    "description": "Digimon World 3: Definitive Edition. Persona-style weakness combat, less grinding, a hunting economy, the Velvet Room and playable Kail. Native on PC, Android and RK3326 handhelds. Bring your own EU disc.",
+    "homepage": "https://dw3.al4x.dev/",
+    "license": "MIT",
+    "topics": [
+      "aarch64",
+      "android",
+      "armhf",
+      "decompilation",
+      "definitive-edition",
+      "digimon",
+      "digimon-world-2003",
+      "digimon-world-3",
+      "fan-remaster",
+      "handheld",
+      "linux",
+      "pc-port",
+      "playstation",
+      "portmaster",
+      "ps1",
+      "recomp",
+      "rk3326",
+      "rpg",
+      "sdl3",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T04:21:15.000Z",
+    "archived": false
+  }
 }

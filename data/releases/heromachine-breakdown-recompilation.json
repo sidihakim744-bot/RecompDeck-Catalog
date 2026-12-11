@@ -1,18 +1,28 @@
 {
   "repository": "Heromachine/Breakdown-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7939743f4ffb2d33b0ec99e05628dcb5b829e68bc56f1d8d9191393ebfaf64d3\"",
+  "fetched_at": "2026-12-11T07:30:41.854Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "v0.3.1 — Mouse and keyboard, every mod in the launcher, sharper shadows",
   "published_at": "2026-12-06T15:19:27.000Z",
   "assets": [
     {
       "name": "Breakdown-Recompilation-v0.3.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 143815007,
+      "digest": "sha256:70fba37e711ccc0978dfc8102f505fcce0452a98547e8cd8cd526448fd87ad29",
       "browser_download_url": "https://github.com/Heromachine/Breakdown-Recompilation/releases/download/v0.3.1/Breakdown-Recompilation-v0.3.1-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"57f33c1ea3d2a7e70b19e005f799cab8807a3ec92952c25caeb4e25581301573\"",
+    "fetched_at": "2026-12-11T07:30:41.854Z",
+    "description": "Static recompilation of Breakdown (Xbox, Namco 2004) to a native Windows build. Ships the tool, not the game -- bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T15:19:26.000Z",
+    "archived": false
+  }
 }

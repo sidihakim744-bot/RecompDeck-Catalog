@@ -1,18 +1,28 @@
 {
   "repository": "SeveerJ/Orta_PC_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"fa1f9c3be86b6b84856ca83505c19ac3ee9e63c345bdd3b030d52b2d71ff3969\"",
+  "fetched_at": "2026-12-11T07:39:49.947Z",
   "tag_name": "v0.8_Experimental",
-  "name": "v0.8_Experimental",
+  "name": "V0.8_Experimental",
   "published_at": "2026-11-06T21:59:19.000Z",
   "assets": [
     {
       "name": "OrtaPC_Setup_0.8.0-experimental.exe",
-      "size": null,
-      "digest": null,
+      "size": 4428211,
+      "digest": "sha256:23e02de4a820852e252a7e308df1ae09a597dcab14758b87be6f6041a07531b2",
       "browser_download_url": "https://github.com/SeveerJ/Orta_PC_Recomp/releases/download/v0.8_Experimental/OrtaPC_Setup_0.8.0-experimental.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3721991325ca5d8534d04403e372b545d75ceb85acc0f8d72a556e9394f2bfe0\"",
+    "fetched_at": "2026-12-11T07:39:49.947Z",
+    "description": "Static Recompilation of Panzer Dragoon Orta, fully AI powered",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-06T21:59:19.000Z",
+    "archived": false
+  }
 }

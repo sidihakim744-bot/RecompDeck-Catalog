@@ -1,32 +1,49 @@
 {
   "repository": "kion-dgl/psz-decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"fbc6848bba003e4d39d8156f103babd44bb67cca0a22055524da0dd627e2d3ef\"",
+  "fetched_at": "2026-12-11T07:32:59.855Z",
   "tag_name": "v0.9.1",
-  "name": "v0.9.1",
+  "name": "Phantasy Star Zero Native Port (v0.9.1)",
   "published_at": "2026-12-10T06:31:49.000Z",
   "assets": [
     {
       "name": "psz-decomp-v0.9.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4308807,
+      "digest": "sha256:53b720e7828274d1ded97ed2c0a1f556f90ff3ca03f6ef02fda9884754c3360d",
       "browser_download_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.1/psz-decomp-v0.9.1-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "psz-decomp-v0.9.1-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 3329648,
+      "digest": "sha256:ad40b0b727f8df7cd909d1f0ce12235824629bf04609600f8647f899b94d2c38",
       "browser_download_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.1/psz-decomp-v0.9.1-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
+      "name": "psz-decomp-v0.9.1-macos-arm64.zip",
+      "size": 3882489,
+      "digest": "sha256:8ed3f0796047fb5e58e03b9e8d34f91d68fad058268ab0e8a0435a71c561f78e",
+      "browser_download_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.1/psz-decomp-v0.9.1-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "psz-decomp-v0.9.1-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 4052673,
+      "digest": "sha256:6041471cd0d46d250bb732c9e18957622b6a0944b36aecbab59321056bec7468",
       "browser_download_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.9.1/psz-decomp-v0.9.1-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"45d16264f19581ad6085ec00e10795dd23ce4708fedffa0386545850d033c532\"",
+    "fetched_at": "2026-12-11T07:32:59.855Z",
+    "description": null,
+    "homepage": "https://kion-dgl.github.io/psz-decomp/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T06:26:55.000Z",
+    "archived": false
+  }
 }

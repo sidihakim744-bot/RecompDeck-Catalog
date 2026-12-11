@@ -1,32 +1,35 @@
 {
   "repository": "AuroraWright/knife",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9a578b055928710bbb8584446c7c88f48b8673fee45c14cf8f8ff9971939eb8b\"",
+  "fetched_at": "2026-12-11T07:25:26.562Z",
   "tag_name": "0.9.10",
-  "name": "0.9.10",
+  "name": "0.9.10 (2026-10-31)",
   "published_at": "2026-10-31T10:59:37.000Z",
   "assets": [
     {
       "name": "knife-x86_64-pc-windows-msvc.zip",
-      "size": null,
-      "digest": null,
+      "size": 8203524,
+      "digest": "sha256:b12be0f7b47c66175b37ecb14102f7797454d1a6806b57ee8012f568c071182f",
       "browser_download_url": "https://github.com/AuroraWright/knife/releases/download/0.9.10/knife-x86_64-pc-windows-msvc.zip",
       "platform": "windows"
     },
     {
       "name": "knife-x86_64-unknown-linux-gnu.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 7023640,
+      "digest": "sha256:81c9a20c92025f0515a564024d368489905cec00c14e17bc39e8b7c3d9262a24",
       "browser_download_url": "https://github.com/AuroraWright/knife/releases/download/0.9.10/knife-x86_64-unknown-linux-gnu.tar.xz",
       "platform": "linux"
-    },
-    {
-      "name": "knife-x86_64-apple-darwin.tar.xz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/AuroraWright/knife/releases/download/0.9.10/knife-x86_64-apple-darwin.tar.xz",
-      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"91b934c1951de70822e708fe5447c44fb084e2c6c11a2a003708d49605c53ced\"",
+    "fetched_at": "2026-12-11T07:25:26.562Z",
+    "description": "A Rust reimplementation of the engine of Tsukihime -A piece of blue glass moon- for Nintendo Switch",
+    "homepage": null,
+    "license": "MPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-12T12:34:46.000Z",
+    "archived": false
+  }
 }

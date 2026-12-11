@@ -1,32 +1,42 @@
 {
   "repository": "8bitninja64/TenchuZ-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"eb680a176a6a77f4d35e6374e4128c1a02dffe2343a0e18bef51885ae1f6458d\"",
+  "fetched_at": "2026-12-11T07:23:52.433Z",
   "tag_name": "v0.5.1",
   "name": "v0.5.1",
   "published_at": "2026-12-10T00:54:49.000Z",
   "assets": [
     {
       "name": "TenchuZ-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 124769023,
+      "digest": "sha256:696769d15b5239aa136574d3edd02dd564c5360d6b333f45e3500aa3beca31f0",
       "browser_download_url": "https://github.com/8bitninja64/TenchuZ-PC/releases/download/v0.5.1/TenchuZ-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "TenchuZ-linux-x64.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 63591240,
+      "digest": "sha256:37be6d36645895418ee822b87bd647ed6012743e067e01b62a1c8961947aec56",
       "browser_download_url": "https://github.com/8bitninja64/TenchuZ-PC/releases/download/v0.5.1/TenchuZ-linux-x64.tar.xz",
       "platform": "linux"
     },
     {
       "name": "TenchuZ-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 12348999,
+      "digest": "sha256:7a3651541b328e9e34b3c683bda7d6a021203646a702d09f033f7c5494511782",
       "browser_download_url": "https://github.com/8bitninja64/TenchuZ-PC/releases/download/v0.5.1/TenchuZ-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1cef3f0d2b2dbd54db7be07a89bbf5efd2fa86cabab3e2a22a3617eac8407708\"",
+    "fetched_at": "2026-12-11T07:23:52.433Z",
+    "description": "Tenchu Z Recomp: native Windows and Linux PC port of Tenchu Z (Xbox 360) by static recompilation. Bring your own disc; no game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T00:48:02.000Z",
+    "archived": false
+  }
 }

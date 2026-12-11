@@ -1,10 +1,34 @@
 {
   "repository": "PadWorld-Entertainment/worldofpadman",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"cfb92371b0c6f1161866cb92017603c03dc0f4f0a804ca80acba07d7240fd7fd\"",
+  "fetched_at": "2026-12-11T07:37:20.826Z",
   "tag_name": "v1.7.0",
   "name": "v1.7.0",
   "published_at": "2024-12-06T06:46:31.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "wop-1.7.0-installer.exe",
+      "size": 1188532880,
+      "digest": null,
+      "browser_download_url": "https://github.com/PadWorld-Entertainment/worldofpadman/releases/download/v1.7.0/wop-1.7.0-installer.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bed336bb86c8bccbe1facb859b8933614e47c0fd252dbd32e6a56147218bfe4b\"",
+    "fetched_at": "2026-12-11T07:37:20.826Z",
+    "description": "World of PADMAN game repository",
+    "homepage": "https://worldofpadman.net",
+    "license": null,
+    "topics": [
+      "game",
+      "padman",
+      "shooter",
+      "wop",
+      "worldofpadman"
+    ],
+    "pushed_at": "2026-12-07T16:35:36.000Z",
+    "archived": false
+  }
 }

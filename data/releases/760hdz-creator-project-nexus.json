@@ -1,18 +1,35 @@
 {
   "repository": "760hdz-creator/Project-Nexus",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6ab3dc8df10155a60257109a096725c7da958bb62c964113ad16c58af96a75f8\"",
+  "fetched_at": "2026-12-11T07:23:49.576Z",
   "tag_name": "v0.1.22",
   "name": "v0.1.22",
   "published_at": "2026-12-02T06:00:27.000Z",
   "assets": [
     {
       "name": "ProjectNexus-0.1.22-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 102341357,
+      "digest": "sha256:8591e16dd1746cd10908d2c98a2d6d54089ad52b1c59d3424b5fda27b844961e",
       "browser_download_url": "https://github.com/760hdz-creator/Project-Nexus/releases/download/v0.1.22/ProjectNexus-0.1.22-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ProjectNexus-Linux-x64-0.1.22.tar.gz",
+      "size": 60253699,
+      "digest": "sha256:60ad2d72aab883489319a45abaf8504de0dd2b625131931ea713d11a38794df2",
+      "browser_download_url": "https://github.com/760hdz-creator/Project-Nexus/releases/download/v0.1.22/ProjectNexus-Linux-x64-0.1.22.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ffcf05ba24e7abfb49c4d7d114e208388b5e4a8764f37ceb769cc8beb3b3445d\"",
+    "fetched_at": "2026-12-11T07:23:49.576Z",
+    "description": "Project Nexus: native PC port by static recompilation. Bring your own game disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T15:11:20.000Z",
+    "archived": false
+  }
 }

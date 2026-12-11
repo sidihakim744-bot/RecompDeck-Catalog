@@ -1,32 +1,42 @@
 {
   "repository": "gminustwo/otherm-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"704f38d3cabf8fe5d5e68b687d0b57296e2dba806d36e327e2c94490cb1271ee\"",
+  "fetched_at": "2026-12-11T07:29:56.348Z",
   "tag_name": "v1.0.4",
-  "name": "v1.0.4",
+  "name": "Other M Recompiled v1.0.4",
   "published_at": "2026-12-10T02:33:25.000Z",
   "assets": [
     {
       "name": "OtherMRecompiled-v1.0.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 57419954,
+      "digest": "sha256:d96ecbe9f51d74e599ea2252e66813518bfff644a9021df605d7e231c8f65cca",
       "browser_download_url": "https://github.com/gminustwo/otherm-recomp/releases/download/v1.0.4/OtherMRecompiled-v1.0.4-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "OtherMRecompiled-v1.0.4-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 40909304,
+      "digest": "sha256:a1f0ed13fc480c3d58172a0a81c582bfd49d618c9f2238cfbb6a4c00c325a053",
       "browser_download_url": "https://github.com/gminustwo/otherm-recomp/releases/download/v1.0.4/OtherMRecompiled-v1.0.4-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "OtherMRecompiled-v1.0.4-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 64214477,
+      "digest": "sha256:96879937964140582cc8f3b9a72794acc3b1388558c9f1f818e21d3ee7553684",
       "browser_download_url": "https://github.com/gminustwo/otherm-recomp/releases/download/v1.0.4/OtherMRecompiled-v1.0.4-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a25f5c33c1348d346ccbe39ba2dbf3b21a75f728f4c40255fba6c8f0d7a117a1\"",
+    "fetched_at": "2026-12-11T07:29:56.348Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T00:44:33.000Z",
+    "archived": false
+  }
 }

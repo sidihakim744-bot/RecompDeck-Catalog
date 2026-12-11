@@ -1,25 +1,35 @@
 {
   "repository": "khorne-hub/4u-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b3c65b2e4c85942390ac4e8b83590ce837d936bb1a4da24c61bd6df3422b646a\"",
+  "fetched_at": "2026-12-11T07:32:56.251Z",
   "tag_name": "v1.0.2.7",
-  "name": "v1.0.2.7",
+  "name": "1.0.2.7",
   "published_at": "2026-12-10T02:34:24.000Z",
   "assets": [
     {
       "name": "MH4U-PC-1.0.2.7.zip",
-      "size": null,
-      "digest": null,
+      "size": 9669922,
+      "digest": "sha256:6ab768e87a169c3d3f0f24e7b07c1e5c1bdddfa4dfd24e76d6a968f58d956333",
       "browser_download_url": "https://github.com/khorne-hub/4u-native/releases/download/v1.0.2.7/MH4U-PC-1.0.2.7.zip",
       "platform": "windows"
     },
     {
       "name": "MH4U-1.0.2.7.apk",
-      "size": null,
-      "digest": null,
+      "size": 8695775,
+      "digest": "sha256:1bad616bace71d5af267a345f4d3ed93b85b4830cd82cba5ef8df983918e67be",
       "browser_download_url": "https://github.com/khorne-hub/4u-native/releases/download/v1.0.2.7/MH4U-1.0.2.7.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5555331050472174d4103d53b6d60793ec4ddc61d983982b9d2624e39a4b1d66\"",
+    "fetched_at": "2026-12-11T07:32:56.251Z",
+    "description": "Monster Hunter 4 Ultimate recompiled to native code for Android. Bring your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T02:34:18.000Z",
+    "archived": false
+  }
 }

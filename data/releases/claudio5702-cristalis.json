@@ -1,18 +1,50 @@
 {
   "repository": "Claudio5702/Cristalis",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8a125f8e720659385db6f686bfa0b0288c2266952d011e77f8878f548673c5b2\"",
+  "fetched_at": "2026-12-11T07:26:50.266Z",
   "tag_name": "v1.11.4",
-  "name": "v1.11.4",
+  "name": "Cristalis 1.11.4",
   "published_at": "2026-12-02T14:00:50.000Z",
   "assets": [
     {
       "name": "Cristalis-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 127678976,
+      "digest": "sha256:63ffd23669885aaae27fa026dda73b09f50b50d36a47f0a94f64f449addcef15",
       "browser_download_url": "https://github.com/Claudio5702/Cristalis/releases/download/v1.11.4/Cristalis-Setup.exe",
       "platform": "windows"
+    },
+    {
+      "name": "Cristalis-linux-x86_64.tar.gz",
+      "size": 11777443,
+      "digest": "sha256:29ae04dbbc2b36596746786f38d1e79763b44e4928a683e567ef7600ad6dfd9a",
+      "browser_download_url": "https://github.com/Claudio5702/Cristalis/releases/download/v1.11.4/Cristalis-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dbbe08348b1f1d4d73536b731a21e48abb14e639e7cfc4b05e21741a2d064206\"",
+    "fetched_at": "2026-12-11T07:26:50.266Z",
+    "description": "Crystal Defenders Recomp — unofficial native PC port (Windows, Linux) of Crystal Defenders (Xbox 360) by static recompilation. Bring your own copy of the game.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "crystal-defenders",
+      "final-fantasy",
+      "linux",
+      "native-port",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "static-recompilation",
+      "steam-deck",
+      "tower-defense",
+      "windows",
+      "xbox-360",
+      "xbox360",
+      "xenonrecomp"
+    ],
+    "pushed_at": "2026-12-02T14:00:49.000Z",
+    "archived": false
+  }
 }

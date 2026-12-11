@@ -1,18 +1,33 @@
 {
   "repository": "KaikoClanworth1/mua3-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"202b3d91260c7d4e8226d8ac094612206f05836a3cad988e1bac9491fb7643cc\"",
+  "fetched_at": "2026-12-11T07:32:38.152Z",
   "tag_name": "v0.4.7",
   "name": "v0.4.7",
   "published_at": "2026-12-08T01:54:57.000Z",
   "assets": [
     {
       "name": "MUA3Native-v0.4.7-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 53135095,
+      "digest": "sha256:d58d81ad394f3881b4a7365084ac5343e31528ada314d096673669f4900bedce",
       "browser_download_url": "https://github.com/KaikoClanworth1/mua3-native/releases/download/v0.4.7/MUA3Native-v0.4.7-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ecf65f1daee21e1cebd9c0765a9665789856a398633c5db62696e7dd73f2a9b5\"",
+    "fetched_at": "2026-12-11T07:32:38.152Z",
+    "description": "Marvel Ultimate Alliance 3 running natively on Windows: up to 4K, high frame rates, mods. Bring your own game.",
+    "homepage": "https://recomplauncher.com",
+    "license": null,
+    "topics": [
+      "game-port",
+      "marvel",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T10:45:15.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "PipeKnight/wrc-rally-evolved",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f7b7a3e4a33a17d19af90d1147c5a50d1fbcef6fbdad1464771f44dbadabe081\"",
+  "fetched_at": "2026-12-11T07:37:44.636Z",
   "tag_name": "v0.2.4",
-  "name": "v0.2.4",
+  "name": "WRC: Rally Evolved Recomp v0.2.4",
   "published_at": "2026-12-08T17:21:10.000Z",
   "assets": [
     {
       "name": "WrcRecomp-v0.2.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1830358,
+      "digest": "sha256:b1bf27f396abd7777edf3fb6deda42d5ffe967210b965422875a61a03223d933",
       "browser_download_url": "https://github.com/PipeKnight/wrc-rally-evolved/releases/download/v0.2.4/WrcRecomp-v0.2.4-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "WrcRecomp-v0.2.4-Linux-x64.AppImage",
+      "size": 2804216,
+      "digest": "sha256:0f6011ae07daa85a74faf441e31b045e65974d1f42eead9acafc2e61bdd56392",
+      "browser_download_url": "https://github.com/PipeKnight/wrc-rally-evolved/releases/download/v0.2.4/WrcRecomp-v0.2.4-Linux-x64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2d4ba16b95f78206d55a506ecf79be80ec7497014a232345020af0ad73b3f6bb\"",
+    "fetched_at": "2026-12-11T07:37:44.636Z",
+    "description": "Native Windows recompilation of WRC: Rally Evolved from your own PlayStation 2 disc.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T17:21:10.000Z",
+    "archived": false
+  }
 }

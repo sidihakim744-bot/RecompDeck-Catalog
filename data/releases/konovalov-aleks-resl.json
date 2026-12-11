@@ -1,25 +1,50 @@
 {
   "repository": "konovalov-aleks/reSL",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6bb849398c4722ce35d18cc21ac9ea01a315874018f520a08a27d82135579c93\"",
+  "fetched_at": "2026-12-11T07:33:06.856Z",
   "tag_name": "release-1.1.3",
-  "name": "release-1.1.3",
+  "name": "reSL v 1.1.3",
   "published_at": "2026-08-08T10:52:57.000Z",
   "assets": [
     {
       "name": "resl-1.1.3-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 884040,
+      "digest": "sha256:731dd6ee7e8e4477f645b4ce7de5b5fb9fe85562f983b736e54ddc5daf0abf9b",
       "browser_download_url": "https://github.com/konovalov-aleks/reSL/releases/download/release-1.1.3/resl-1.1.3-windows.zip",
       "platform": "windows"
     },
     {
       "name": "resl-1.1.3-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 7259320,
+      "digest": "sha256:2c94afc54b3d204bed34595164cc1aad14c25625802ce678b40fb2c28ff7c3fd",
       "browser_download_url": "https://github.com/konovalov-aleks/reSL/releases/download/release-1.1.3/resl-1.1.3-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"59cf5e8e753e8cd364f135f79f366a17e4dd96d05c76b91dfaddb3b7b88db6f1\"",
+    "fetched_at": "2026-12-11T07:33:06.856Z",
+    "description": "The reversed source code for ShortLine v1.1 game",
+    "homepage": "https://konovalov-aleks.github.io/shortline-railroads.html",
+    "license": "GPL-3.0",
+    "topics": [
+      "coroutine",
+      "coroutines",
+      "cpp",
+      "decompilation",
+      "dos",
+      "emscripten",
+      "game",
+      "game-2d",
+      "ghidra",
+      "old-game",
+      "reimplementation",
+      "reverse-engineering",
+      "reversed",
+      "webassembly"
+    ],
+    "pushed_at": "2026-08-08T10:52:57.000Z",
+    "archived": false
+  }
 }

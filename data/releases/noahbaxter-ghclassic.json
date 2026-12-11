@@ -1,18 +1,42 @@
 {
   "repository": "noahbaxter/GHClassic",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e6566a6d94dc517439241a7a620c518d1f0cb7a035b751b7bc62076da0134b24\"",
+  "fetched_at": "2026-12-11T07:36:08.206Z",
   "tag_name": "v0.9.2",
-  "name": "v0.9.2",
+  "name": "GH Classic 0.9.2",
   "published_at": "2026-11-26T08:34:13.000Z",
   "assets": [
     {
       "name": "GHClassic-windows-x64-v0.9.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 38370840,
+      "digest": "sha256:a46f4ea199798729db48dcaecad25d410ce984c7dc12765112955afebe02aded",
       "browser_download_url": "https://github.com/noahbaxter/GHClassic/releases/download/v0.9.2/GHClassic-windows-x64-v0.9.2.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GHClassic-linux-x64-v0.9.2.zip",
+      "size": 40098752,
+      "digest": "sha256:0814d79174bc1c065abcab41e9fab8360fe5cb33bdeecc2c4283b29c0419f259",
+      "browser_download_url": "https://github.com/noahbaxter/GHClassic/releases/download/v0.9.2/GHClassic-linux-x64-v0.9.2.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "GHClassic-macos-arm64-v0.9.2.dmg",
+      "size": 48239028,
+      "digest": "sha256:0e1eb0233d31dde2eaf7b4cf60c5a34c5ddc5cc8f5d0e158afc65bb796142bd9",
+      "browser_download_url": "https://github.com/noahbaxter/GHClassic/releases/download/v0.9.2/GHClassic-macos-arm64-v0.9.2.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"acbba7c47b775b888e3ffb687fd1eb7f3e8ea5320e3d8368ea63f30775c01e71\"",
+    "fetched_at": "2026-12-11T07:36:08.206Z",
+    "description": "A recomp of Guitar Hero II (PS2) that runs natively on PC and Mac, and loads content from GH1, GH80s and the 360 port of GH2.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-30T10:37:33.000Z",
+    "archived": false
+  }
 }

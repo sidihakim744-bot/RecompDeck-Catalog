@@ -1,18 +1,28 @@
 {
   "repository": "Ieatzcrayonz/MarioTennisRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"476e91d938dc5045d23ef9ad4ad5ff4a91323d6d344c2ab0c6d693597e77f0aa\"",
+  "fetched_at": "2026-12-11T07:31:03.206Z",
   "tag_name": "v0.3.2",
   "name": "v0.3.2",
   "published_at": "2026-11-21T17:49:30.000Z",
   "assets": [
     {
       "name": "MarioTennisRecompiled-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 30256752,
+      "digest": "sha256:88c07b55ef5d07eb1054f54676fa5ebfd7f11c5b54829146aa783e7e2dd47c38",
       "browser_download_url": "https://github.com/Ieatzcrayonz/MarioTennisRecomp/releases/download/v0.3.2/MarioTennisRecompiled-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e7760b5bf0cad279eda4b09cdfa6f33f415f687655ecf5cea9e17d504f174346\"",
+    "fetched_at": "2026-12-11T07:31:03.206Z",
+    "description": "Native PC port of Mario Tennis (N64) using N64Recomp and RT64. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-21T17:45:56.000Z",
+    "archived": false
+  }
 }

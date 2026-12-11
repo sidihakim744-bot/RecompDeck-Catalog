@@ -1,18 +1,28 @@
 {
   "repository": "OriginalSwayze/Streets-of-Rage-Collection-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e5ef42177b4dd0ca0760d051978c329b5c3362f467214cab11d4d37d2bfd13a2\"",
+  "fetched_at": "2026-12-11T07:37:12.227Z",
   "tag_name": "v2.9.8",
   "name": "v2.9.8",
   "published_at": "2026-11-16T12:55:08.000Z",
   "assets": [
     {
       "name": "Streets-of-Rage-Collection-Setup-v2.9.8.exe",
-      "size": null,
-      "digest": null,
+      "size": 13729023,
+      "digest": "sha256:1e263c809dcf8c85768efe90adf0e25d5a493df069c1d665f8b4e0635aa2e490",
       "browser_download_url": "https://github.com/OriginalSwayze/Streets-of-Rage-Collection-Recomp/releases/download/v2.9.8/Streets-of-Rage-Collection-Setup-v2.9.8.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aed7ac775e92bb3caa1aecb5c6522508eaaf4a44156aeb9f1e9e08d1397e87c4\"",
+    "fetched_at": "2026-12-11T07:37:12.227Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T12:50:29.000Z",
+    "archived": false
+  }
 }

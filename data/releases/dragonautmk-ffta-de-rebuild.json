@@ -1,32 +1,42 @@
 {
   "repository": "DragonautMk/FFTA-DE-ReBuild",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d0b78564d83506bcda721e946742748d78c524dc84d108ab268e7cd3c956a8bf\"",
+  "fetched_at": "2026-12-11T07:28:15.626Z",
   "tag_name": "v1.2.2",
-  "name": "v1.2.2",
+  "name": "FFTA DE-ReBuild 1.2.2",
   "published_at": "2026-12-04T08:41:06.000Z",
   "assets": [
     {
       "name": "FFTARecomp-windows-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 17144588,
+      "digest": "sha256:fd2f1fdede228911074d4fcbdc5c9cc3d3638c4777754f7f76e13dbdb1028d73",
       "browser_download_url": "https://github.com/DragonautMk/FFTA-DE-ReBuild/releases/download/v1.2.2/FFTARecomp-windows-portable.zip",
       "platform": "windows"
     },
     {
       "name": "FFTARecomp-linux-portable.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 17196249,
+      "digest": "sha256:489431c05df95dba8be4c7ed3f3bf9c1c1709ee5dd180fea9f4f9c2e3dd76222",
       "browser_download_url": "https://github.com/DragonautMk/FFTA-DE-ReBuild/releases/download/v1.2.2/FFTARecomp-linux-portable.tar.gz",
       "platform": "linux"
     },
     {
       "name": "FFTARecomp-android-arm64-preview.apk",
-      "size": null,
-      "digest": null,
+      "size": 21788278,
+      "digest": "sha256:bfc1f68201ea7ed2890d7e333f11af682149edf8d66ca6eef8de0c3a7c5d4a05",
       "browser_download_url": "https://github.com/DragonautMk/FFTA-DE-ReBuild/releases/download/v1.2.2/FFTARecomp-android-arm64-preview.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b10f78fe4dd05b6f3c2403c4441e7c690219f9c2d022edbde4a16fe399861505\"",
+    "fetched_at": "2026-12-11T07:28:15.626Z",
+    "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a portable mode.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T18:53:08.000Z",
+    "archived": false
+  }
 }

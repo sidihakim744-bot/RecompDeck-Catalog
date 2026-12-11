@@ -1,25 +1,35 @@
 {
   "repository": "randomize6711/KUF-Circle-of-Doom-Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:38:33.277Z",
   "tag_name": "v0.9.0-rc.3",
-  "name": "v0.9.0-rc.3",
+  "name": "Kingdom Under Fire: Circle of Doom Recomp 0.9.0-rc.3",
   "published_at": "2026-11-16T01:45:42.000Z",
   "assets": [
     {
       "name": "KUF-Circle-of-Doom-Portable-0.9.0-rc.3-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 69656021,
+      "digest": "sha256:e50e97d57ef26eccf9f1426d8c5bdd6101970c2a75e3a1a2df2d7faca640a470",
       "browser_download_url": "https://github.com/randomize6711/KUF-Circle-of-Doom-Recomp/releases/download/v0.9.0-rc.3/KUF-Circle-of-Doom-Portable-0.9.0-rc.3-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "kuf-cod-recomp-0.9.0-rc.3-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 68779363,
+      "digest": "sha256:906949ebcbff9b9bd6a1d734eb7d2d2b39acae1e04b9c0bce566ebe1c0d8126b",
       "browser_download_url": "https://github.com/randomize6711/KUF-Circle-of-Doom-Recomp/releases/download/v0.9.0-rc.3/kuf-cod-recomp-0.9.0-rc.3-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"83275f1c09a8fddbee0c266b8cd81527901bd4faf2e00f53e818d8491ea1b8a6\"",
+    "fetched_at": "2026-12-11T07:38:33.277Z",
+    "description": "KUF: Circle of Doom Recomp - a native PC port of Kingdom Under Fire: Circle of Doom (Xbox 360) via static recompilation with ReXGlue. Bring your own game.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T01:45:41.000Z",
+    "archived": false
+  }
 }

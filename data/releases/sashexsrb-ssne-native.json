@@ -1,18 +1,35 @@
 {
   "repository": "SashexSRB/SSNE-Native",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c23a5c15d5acafc2d0cef6adfbcbff83a92498207f016830fa9161d218ea3688\"",
+  "fetched_at": "2026-12-11T07:39:27.179Z",
   "tag_name": "v1.2.7",
-  "name": "v1.2.7",
+  "name": "SSNE-Native 1.2.7",
   "published_at": "2026-11-08T16:49:51.000Z",
   "assets": [
     {
       "name": "SSNE-Native-1.2.7-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5430524,
+      "digest": "sha256:4875608ad4daf2f53f6c2face3ea6a6024ce8b524e25d80f7c2633dd53d23bda",
       "browser_download_url": "https://github.com/SashexSRB/SSNE-Native/releases/download/v1.2.7/SSNE-Native-1.2.7-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SSNE-Native-1.2.7-Linux-x86_64.tar.gz",
+      "size": 4657766,
+      "digest": "sha256:daa6ce24ca5d5cf936528a5755906c1e44a14b1fd22a471b0a9d710d8ee50223",
+      "browser_download_url": "https://github.com/SashexSRB/SSNE-Native/releases/download/v1.2.7/SSNE-Native-1.2.7-Linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fae07740e94a6da318e65b545651b9756aa52019189bc6f5ef5715e2a68503b2\"",
+    "fetched_at": "2026-12-11T07:39:27.179Z",
+    "description": "Fork of https://github.com/takoshero96/Silly-ReEncounter, with fixes and optimizations. Works on Linux too.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-08T16:49:51.000Z",
+    "archived": false
+  }
 }

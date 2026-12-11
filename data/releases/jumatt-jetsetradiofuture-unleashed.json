@@ -1,18 +1,49 @@
 {
   "repository": "JuMatt/JetSetRadioFuture-Unleashed",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7e430c6cd874519304bed8e04dc805b82544348069fe8ff862488412c1b14b25\"",
+  "fetched_at": "2026-12-11T07:32:26.453Z",
   "tag_name": "v0.6.10",
-  "name": "v0.6.10",
+  "name": "JSRF Unleashed 0.6.10",
   "published_at": "2026-11-13T16:45:29.000Z",
   "assets": [
     {
       "name": "JSRF-Unleashed-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16675882,
+      "digest": "sha256:f316e32b86dc3f8d3102366d661e318627d9ec6d10d0e915552a1f55487d5591",
       "browser_download_url": "https://github.com/JuMatt/JetSetRadioFuture-Unleashed/releases/download/v0.6.10/JSRF-Unleashed-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "JSRF-Unleashed-linux-x86_64.tar.gz",
+      "size": 19090964,
+      "digest": "sha256:be5ede618f7e70e39af3cf8853e9c4afccf9dec10c1237fc557d84870ce6f43b",
+      "browser_download_url": "https://github.com/JuMatt/JetSetRadioFuture-Unleashed/releases/download/v0.6.10/JSRF-Unleashed-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "JSRF-Unleashed-macOS-arm64.zip",
+      "size": 13426555,
+      "digest": "sha256:76c9f4e3b42f0c8b63b29b1efce269218d92392ce078d3af52202a06c253d234",
+      "browser_download_url": "https://github.com/JuMatt/JetSetRadioFuture-Unleashed/releases/download/v0.6.10/JSRF-Unleashed-macOS-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "JSRF-Unleashed-android-arm64.apk",
+      "size": 15889703,
+      "digest": "sha256:a7fb06edeaa2f15943fea4fea459f40ecd59856dcca259ce5badc79d3af587aa",
+      "browser_download_url": "https://github.com/JuMatt/JetSetRadioFuture-Unleashed/releases/download/v0.6.10/JSRF-Unleashed-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a53c71b83b797b8953907a3ddf87d2021c92fd0f6b63f4580814901377f704a8\"",
+    "fetched_at": "2026-12-11T07:32:26.453Z",
+    "description": "Jet Set Radio Future for all",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-13T16:47:11.000Z",
+    "archived": false
+  }
 }

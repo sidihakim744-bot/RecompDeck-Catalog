@@ -1,18 +1,34 @@
 {
   "repository": "ThisIsAkill/Table-Tennis-Linux",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4fae2378b9b79c355a5d9c6693c86f235c7bafb61eb7d922e57034e9e30ccb7b\"",
+  "fetched_at": "2026-12-11T07:42:12.119Z",
   "tag_name": "linux-v1.6.2",
-  "name": "linux-v1.6.2",
+  "name": "Table Tennis for Linux 1.6.2",
   "published_at": "2026-11-10T06:44:53.000Z",
   "assets": [
     {
       "name": "install-table-tennis-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 4521166,
+      "digest": "sha256:cf777ccf130844c2c0cace72cf2d4eebe41e381244ddd6ac328103778d894b07",
       "browser_download_url": "https://github.com/ThisIsAkill/Table-Tennis-Linux/releases/download/linux-v1.6.2/install-table-tennis-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"71ba82513ce0a31bddda961b262742042cb2e5fd7828053d0d92ff706e4d76a7\"",
+    "fetched_at": "2026-12-11T07:42:12.119Z",
+    "description": "Linux/Vulkan static recompilation of Rockstar Games Presents Table Tennis (Xbox 360) on ReXGlue, with a Steam Deck installer, haptics and in-game PC settings.",
+    "homepage": "https://github.com/davidptrssvea/Table-Tennis-Rockstar-PC",
+    "license": null,
+    "topics": [
+      "linux",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-19T01:03:21.000Z",
+    "archived": false
+  }
 }

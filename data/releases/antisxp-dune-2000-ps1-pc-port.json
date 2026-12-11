@@ -1,18 +1,37 @@
 {
   "repository": "AntisXP/Dune-2000-PS1-PC-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"67c65a55eebd71a7f62ff7b1d3ce946fa1bb6e988e6e460b08769ec1aabd2631\"",
+  "fetched_at": "2026-12-11T07:25:05.547Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "Dune 2000 (PS1) native PC port v1.0",
   "published_at": "2026-11-15T11:48:46.000Z",
   "assets": [
     {
       "name": "Dune2000-PC.zip",
-      "size": null,
-      "digest": null,
+      "size": 22843079,
+      "digest": "sha256:41d44990b6a927e99f6ca1cf83f80e2b38b92d8f62e8b107b935097cdb67e829",
       "browser_download_url": "https://github.com/AntisXP/Dune-2000-PS1-PC-Port/releases/download/v1.0/Dune2000-PC.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"567292fb3e31981c9a8f9fd646667be8f626d6a887b17a127e8d5c863aa86793\"",
+    "fetched_at": "2026-12-11T07:25:05.547Z",
+    "description": "Dune 2000 (PS1) as a native Windows game with mouse and keyboard, recompiled with PSXRecomp. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "dune-2000",
+      "playstation",
+      "ps1",
+      "psx",
+      "recompilation",
+      "rts",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-11-15T11:48:46.000Z",
+    "archived": false
+  }
 }

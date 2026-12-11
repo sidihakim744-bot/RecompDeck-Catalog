@@ -1,32 +1,42 @@
 {
   "repository": "al4xdev/re_digitize_recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4e43df373b10bf9f51c1874adfc455d4ca8f165c96a42e397c53ae69b2f02b53\"",
+  "fetched_at": "2026-12-11T07:24:15.836Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "ReDigitizeNative v0.2.0",
   "published_at": "2026-12-05T20:06:16.000Z",
   "assets": [
     {
       "name": "redigitize-native-0.2.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8587679,
+      "digest": "sha256:05ae07a113634bcbeaef633f74130ea90d3e4b4c0fc2fae34b86d0d78c732810",
       "browser_download_url": "https://github.com/al4xdev/re_digitize_recomp/releases/download/v0.2.0/redigitize-native-0.2.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "redigitize-native-0.2.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 11898439,
+      "digest": "sha256:6f0761324f15d2c2d79882c4872c23cac828ece26a2b3c5752479354dd0c60ef",
       "browser_download_url": "https://github.com/al4xdev/re_digitize_recomp/releases/download/v0.2.0/redigitize-native-0.2.0-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "redigitize-native-0.2.0-android-arm64-v8a.apk",
-      "size": null,
-      "digest": null,
+      "size": 18037084,
+      "digest": "sha256:97202422afd73afd5e778f3ba769145c465e2f8fe864bc23f3a890eba761478d",
       "browser_download_url": "https://github.com/al4xdev/re_digitize_recomp/releases/download/v0.2.0/redigitize-native-0.2.0-android-arm64-v8a.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cd756e647cf15236166e01f4c4ffa415886227d68728234acdfccb2e3690a7aa\"",
+    "fetched_at": "2026-12-11T07:24:15.836Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-05T20:48:43.000Z",
+    "archived": false
+  }
 }

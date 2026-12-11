@@ -1,18 +1,28 @@
 {
   "repository": "mpolizel/DK1SNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3eda260e28b50c502acb3bd5bf63d6c8f618477b120a0966ad37cc2ff2b99abe\"",
+  "fetched_at": "2026-12-11T07:34:58.650Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "Donkey Kong Country Recomp 0.2.1",
   "published_at": "2026-12-04T15:59:41.000Z",
   "assets": [
     {
       "name": "donkeykongcountry-0.2.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 50813213,
+      "digest": "sha256:7fe72533f02cc24b0dc0353b46de190cc0ab5f66ce84f380e84575c634153e31",
       "browser_download_url": "https://github.com/mpolizel/DK1SNESRecomp/releases/download/v0.2.1/donkeykongcountry-0.2.1-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"eed51a9313c81adbedd231b81d4ea1cfe70d62fa8e2da121fe0ff03429b4244f\"",
+    "fetched_at": "2026-12-11T07:34:58.650Z",
+    "description": "Recompilation of Donkey Kong Country for SNES to run on Windows",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-04T15:59:35.000Z",
+    "archived": false
+  }
 }

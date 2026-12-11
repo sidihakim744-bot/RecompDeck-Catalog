@@ -1,25 +1,35 @@
 {
   "repository": "seamusduncmcgrath/CosmologyOfKyoto-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"717bb215dbc78dab4f71ab5a3a2204e8c2ef058e9ee0a29025cbff884f08ec05\"",
+  "fetched_at": "2026-12-11T07:39:39.573Z",
   "tag_name": "1.0.0",
-  "name": "1.0.0",
+  "name": "1.0.0 Release",
   "published_at": "2026-10-30T08:18:18.000Z",
   "assets": [
     {
       "name": "cok.exe",
-      "size": null,
-      "digest": null,
+      "size": 11654656,
+      "digest": "sha256:2412a3a0d8cf2379922b502df74d6ec11440afd03c293dd686e0d9990da40512",
       "browser_download_url": "https://github.com/seamusduncmcgrath/CosmologyOfKyoto-Recompiled/releases/download/1.0.0/cok.exe",
       "platform": "windows"
     },
     {
       "name": "Cosmology.of.Kyoto.app.zip",
-      "size": null,
-      "digest": null,
+      "size": 6604152,
+      "digest": "sha256:9701e6973fce14b14115a3ccf7e613bf0e93bea8dc2512357ec024932f5a8338",
       "browser_download_url": "https://github.com/seamusduncmcgrath/CosmologyOfKyoto-Recompiled/releases/download/1.0.0/Cosmology.of.Kyoto.app.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6eb28a30542e526e46e5460b0d5383cd838794e4b962f0abcf7606edfb6fe0b6\"",
+    "fetched_at": "2026-12-11T07:39:39.573Z",
+    "description": "A recompilation of Cosmology of Kyoto (1993) for modern Windows, MacOS, and Switch",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-30T08:20:08.000Z",
+    "archived": false
+  }
 }

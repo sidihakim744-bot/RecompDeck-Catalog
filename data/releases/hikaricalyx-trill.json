@@ -1,25 +1,35 @@
 {
   "repository": "HikariCalyx/trill",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"506cbc47e2bd9f47b6fabbe65212d399a47b54ba9b58a33d548be3a8501cd27a\"",
+  "fetched_at": "2026-12-11T07:30:46.233Z",
   "tag_name": "v4.2.7",
   "name": "v4.2.7",
   "published_at": "2026-08-04T03:26:32.000Z",
   "assets": [
     {
       "name": "trill-x86_64-windows.exe",
-      "size": null,
-      "digest": null,
+      "size": 59993275,
+      "digest": "sha256:67a7673def2b099a351668337fc9374cd41eba8f44f4eb44455f27dd7c20863c",
       "browser_download_url": "https://github.com/HikariCalyx/trill/releases/download/v4.2.7/trill-x86_64-windows.exe",
       "platform": "windows"
     },
     {
       "name": "trill-x86_64-linux.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 68404416,
+      "digest": "sha256:750faa26fb2407d073f4435e516e7be892c90bfa686922605223e143e21bacef",
       "browser_download_url": "https://github.com/HikariCalyx/trill/releases/download/v4.2.7/trill-x86_64-linux.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d1bbb94db6d6b556ecf9cf6e38ff12331de2f8f6f65eac10071a3529ff5ee84b\"",
+    "fetched_at": "2026-12-11T07:30:46.233Z",
+    "description": "Play Mega Man Battle Network online with rollback netcode!",
+    "homepage": "https://trill.hikaricalyx.com",
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-08-10T07:19:43.000Z",
+    "archived": false
+  }
 }

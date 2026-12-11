@@ -1,18 +1,35 @@
 {
   "repository": "ludusregard/SBX-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1ecc55d61e71e8ab293021c7c5543868fec88a0ae1916a5981ab245b772db334\"",
+  "fetched_at": "2026-12-11T07:33:47.144Z",
   "tag_name": "v0.6.1",
-  "name": "v0.6.1",
+  "name": "v0.6.1 Linux Support, XeGTAO, Vulkan Overhaul",
   "published_at": "2026-11-18T08:38:45.000Z",
   "assets": [
     {
       "name": "sbx-v0.6.1-win-amd64-vulkan.zip",
-      "size": null,
-      "digest": null,
+      "size": 16213651,
+      "digest": "sha256:367c011d3a68c1aff8a7248e3c3be77e1f9238ffeee4449f0f037ecde848d4ce",
       "browser_download_url": "https://github.com/ludusregard/SBX-PC/releases/download/v0.6.1/sbx-v0.6.1-win-amd64-vulkan.zip",
       "platform": "windows"
+    },
+    {
+      "name": "sbx-v0.6.1-linux-amd64-vulkan.tar.gz",
+      "size": 17355663,
+      "digest": "sha256:94592a7d2a13a53d75f4f2896049da4b9e1c554cf975d79c36e290c63c0b004a",
+      "browser_download_url": "https://github.com/ludusregard/SBX-PC/releases/download/v0.6.1/sbx-v0.6.1-linux-amd64-vulkan.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"35621aeffe7221fde218aaa84828b0663059e998830a51c99b9e5497140b33e8\"",
+    "fetched_at": "2026-12-11T07:33:47.144Z",
+    "description": "A PC port of Shutokō Battle X (Xbox 360, 2006) for Windows and Linux.",
+    "homepage": "https://x.com/DB_Ludus",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T12:46:47.000Z",
+    "archived": false
+  }
 }

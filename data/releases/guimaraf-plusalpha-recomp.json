@@ -1,18 +1,28 @@
 {
   "repository": "guimaraf/plusalpha-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7e308755e4bb1c5a906b5a607b051135c5af4ff9d7d907842ef15de1e2720c6a\"",
+  "fetched_at": "2026-12-11T07:30:22.004Z",
   "tag_name": "v0.2.53",
-  "name": "v0.2.53",
+  "name": "Street Fighter Alpha 0.2.53 - Windows x64",
   "published_at": "2026-11-18T15:09:54.000Z",
   "assets": [
     {
       "name": "exPlusAlpha-v0.2.53-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 29345367,
+      "digest": "sha256:598e89511d527e9c6e7c17c3a27dbc49001c1781a863438d671e08de971fb24b",
       "browser_download_url": "https://github.com/guimaraf/plusalpha-recomp/releases/download/v0.2.53/exPlusAlpha-v0.2.53-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"015a307b37bf8790e8a793dd869c020d904ed2501a658e0674f5eaf8f5c4cfda\"",
+    "fetched_at": "2026-12-11T07:30:22.004Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T01:45:55.000Z",
+    "archived": false
+  }
 }

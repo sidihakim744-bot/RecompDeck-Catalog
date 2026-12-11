@@ -1,18 +1,54 @@
 {
   "repository": "kuraeow/ultratears",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"879e9c445789577834b112c896ec94e6132729d74e0c039b2860669e390c8063\"",
+  "fetched_at": "2026-12-11T07:33:11.777Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "UltraTears 0.4.0",
   "published_at": "2026-11-11T22:52:05.000Z",
   "assets": [
     {
       "name": "UltraTears-0.4.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 160893612,
+      "digest": "sha256:4b24a256e37b35a00bc476e2169199972b3d2246e943a761b4c24e8926033edd",
       "browser_download_url": "https://github.com/kuraeow/ultratears/releases/download/v0.4.0/UltraTears-0.4.0-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "UltraTears.AppImage",
+      "size": 214469112,
+      "digest": "sha256:859f94bd17a495c611f5509e2f53e55a218685baafddfa5329964dbb2f0395da",
+      "browser_download_url": "https://github.com/kuraeow/ultratears/releases/download/v0.4.0/UltraTears.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0b8129d147a2ccc453a2c4c0b4d0762d02a7d13c67de9114818a0ed3cbfe48f5\"",
+    "fetched_at": "2026-12-11T07:33:11.777Z",
+    "description": "Unofficial native PC and Steam Deck port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
+    "homepage": "https://x.com/kuraeow",
+    "license": "GPL-3.0",
+    "topics": [
+      "arm64",
+      "arm64-x86",
+      "game-port",
+      "native-port",
+      "proton",
+      "recomp",
+      "sd13",
+      "static-recompilation",
+      "steam-deck",
+      "tears-of-the-kingdom",
+      "totk",
+      "vulkan",
+      "windows",
+      "x86",
+      "x86-64",
+      "zelda",
+      "zelda-pc",
+      "zelda-totk"
+    ],
+    "pushed_at": "2026-11-23T21:45:13.000Z",
+    "archived": false
+  }
 }

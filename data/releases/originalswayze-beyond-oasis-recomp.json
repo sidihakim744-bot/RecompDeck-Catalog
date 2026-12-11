@@ -1,18 +1,28 @@
 {
   "repository": "OriginalSwayze/beyond-oasis-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"99b0b8fbe8ca55c3a4011324a2dd0c7c3c9a61751db278355f4a56b70e7fd6eb\"",
+  "fetched_at": "2026-12-11T07:37:11.761Z",
   "tag_name": "v1.7",
   "name": "v1.7",
   "published_at": "2026-11-13T04:39:00.000Z",
   "assets": [
     {
       "name": "Beyond-Oasis-Recomp-v1.7.zip",
-      "size": null,
-      "digest": null,
+      "size": 9822818,
+      "digest": "sha256:947f2956a73c4204d7829f50989834d5c32acc12518cec1d22905568741dd57c",
       "browser_download_url": "https://github.com/OriginalSwayze/beyond-oasis-recomp/releases/download/v1.7/Beyond-Oasis-Recomp-v1.7.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"577fa74c3a91373b56dc5460bb93464c94aa7d099c63dc7cd0316342bea48465\"",
+    "fetched_at": "2026-12-11T07:37:11.761Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T00:13:08.000Z",
+    "archived": false
+  }
 }

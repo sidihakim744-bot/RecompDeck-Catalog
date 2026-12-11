@@ -1,18 +1,42 @@
 {
   "repository": "citrongames/Dora64-3",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8c870795e02794d94b2eb162ee2e3a0f58944050f8557b7456eb1263c080f129\"",
+  "fetched_at": "2026-12-11T07:26:48.231Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Dora64-3 1.0.0",
   "published_at": "2026-10-13T18:39:04.000Z",
   "assets": [
     {
       "name": "Dora64-3-1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16940788,
+      "digest": "sha256:5dfcd0ac66ccd402c4b3da3cb666e520127e1f6160e160020ccb62849996b0a6",
       "browser_download_url": "https://github.com/citrongames/Dora64-3/releases/download/v1.0.0/Dora64-3-1.0.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Dora64-3-1.0.0-Linux-x86_64.tar.gz",
+      "size": 6083558,
+      "digest": "sha256:e01113acad4d4648fca7f13a348e7e9b1e689a8ce5373fd5117ee08e5856c206",
+      "browser_download_url": "https://github.com/citrongames/Dora64-3/releases/download/v1.0.0/Dora64-3-1.0.0-Linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1bfad5a0c846d3e352a6a940351d7fd9731e54a18acf9bd15e5325cde6bbbafa\"",
+    "fetched_at": "2026-12-11T07:26:48.231Z",
+    "description": "Native recompilation of Doraemon 3: Nobita no Machi SOS! for Windows, Linux and Android.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "doraemon",
+      "linux",
+      "n64",
+      "recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-10-13T18:39:03.000Z",
+    "archived": false
+  }
 }

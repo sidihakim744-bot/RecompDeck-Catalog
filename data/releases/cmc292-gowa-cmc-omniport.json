@@ -1,18 +1,49 @@
 {
   "repository": "cMc292/GOWA_cMc_OmniPort",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"84e332d2552874518463e4224d1f3b1daebc1f89b98d4a17a3cfa9b803e3e92e\"",
+  "fetched_at": "2026-12-11T07:26:53.760Z",
   "tag_name": "v0.1.7",
-  "name": "v0.1.7",
+  "name": "GOWA_cMc_OmniPort-v0.1.7-Windows-x64",
   "published_at": "2026-12-05T07:45:22.000Z",
   "assets": [
     {
       "name": "GOWA_cMc_OmniPort-v0.1.7-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 273049170,
+      "digest": "sha256:a4fc6ca097c525870ecf2cd7a17ade9561d604b586b8b6ca2ad987c5b8b40e17",
       "browser_download_url": "https://github.com/cMc292/GOWA_cMc_OmniPort/releases/download/v0.1.7/GOWA_cMc_OmniPort-v0.1.7-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"595d6e15c90418695429b45f5cb73babc6be9b3b242c9d14fe0ce8ec80a5d9cb\"",
+    "fetched_at": "2026-12-11T07:26:53.760Z",
+    "description": "Port nativo a Windows x64 de God of War: Ascension [BCUS98232] (PS3, disco US 1.12) por recompilacion estatica, sobre Ascension-R y ps3recomp. No incluye archivos del juego: usa tu propia copia.",
+    "homepage": "https://cMc292.github.io/GOWA_cMc_OmniPort/",
+    "license": "MIT",
+    "topics": [
+      "alpha",
+      "ascension-r",
+      "bcus98232",
+      "direct3d12",
+      "directx12",
+      "fan-port",
+      "game-port",
+      "god-of-war",
+      "god-of-war-ascension",
+      "god-of-war-ascension-pc",
+      "gow-ascension-pc",
+      "pc-port",
+      "playstation-3",
+      "ps3",
+      "ps3-port",
+      "ps3recomp",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "x86-64"
+    ],
+    "pushed_at": "2026-12-05T20:29:46.000Z",
+    "archived": false
+  }
 }

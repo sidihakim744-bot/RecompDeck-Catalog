@@ -1,18 +1,42 @@
 {
   "repository": "Brawmario/infinite-mario-64-ever",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"69dfd6188fa2a1d1cf032755cb384caae7f38e156378dfa91d4ea13554e2c185\"",
+  "fetched_at": "2026-12-11T07:26:05.373Z",
   "tag_name": "v0.1.5",
   "name": "v0.1.5",
   "published_at": "2026-01-18T19:15:09.000Z",
   "assets": [
     {
       "name": "infinite-mario-64-ever.v0.1.5.windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 47971173,
+      "digest": "sha256:5bb8e4e694a4e3bcf236371751b7a101aad3230c42b6fada9f7dfb58d75135dd",
       "browser_download_url": "https://github.com/Brawmario/infinite-mario-64-ever/releases/download/v0.1.5/infinite-mario-64-ever.v0.1.5.windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "infinite-mario-64-ever.v0.1.5.linux.zip",
+      "size": 42393997,
+      "digest": "sha256:bdec381b55f316c2d62f9788130844fd1c9ee6165e987bf3e302c1a671f21c8c",
+      "browser_download_url": "https://github.com/Brawmario/infinite-mario-64-ever/releases/download/v0.1.5/infinite-mario-64-ever.v0.1.5.linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "infinite-mario-64-ever.v0.1.5.mac.zip",
+      "size": 70599152,
+      "digest": "sha256:708e5b94a0c7e4af38d0e154a78dff222a7883dc90279420e8ad98296f54912e",
+      "browser_download_url": "https://github.com/Brawmario/infinite-mario-64-ever/releases/download/v0.1.5/infinite-mario-64-ever.v0.1.5.mac.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b307ca2bf02ac3117e9b8cfcdcaa084c5850a4d97ba72f9c06d140b4ec8ee44b\"",
+    "fetched_at": "2026-12-11T07:26:05.373Z",
+    "description": "Fork of Inifinite Mario 64, originally by TwilightPB",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-01-18T19:15:25.000Z",
+    "archived": false
+  }
 }

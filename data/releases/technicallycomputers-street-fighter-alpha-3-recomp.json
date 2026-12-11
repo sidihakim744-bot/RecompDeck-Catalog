@@ -1,32 +1,42 @@
 {
   "repository": "TechnicallyComputers/Street-Fighter-Alpha-3-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"74d1281afb5aa964f21eb1cf47e6e9a91ea2c884f10edc420de6b4fe0d9026f2\"",
+  "fetched_at": "2026-12-11T07:41:23.118Z",
   "tag_name": "v0.2.16",
-  "name": "v0.2.16",
+  "name": "Street Fighter Alpha 3 Recompiled v0.2.16",
   "published_at": "2026-10-01T06:31:35.000Z",
   "assets": [
     {
       "name": "sfa-0.2.16-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 29911630,
+      "digest": "sha256:23d754919bacd25434efa63ab7ded941077428760285df5380c8c901b63e1f65",
       "browser_download_url": "https://github.com/TechnicallyComputers/Street-Fighter-Alpha-3-Recomp/releases/download/v0.2.16/sfa-0.2.16-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "sfa-0.2.16-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 52533092,
+      "digest": "sha256:f32d790d41b3279faa8674b647300c76a7a21b6b817275fd269e5dc69cdfe3ce",
       "browser_download_url": "https://github.com/TechnicallyComputers/Street-Fighter-Alpha-3-Recomp/releases/download/v0.2.16/sfa-0.2.16-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "sfa-0.2.16-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 27981677,
+      "digest": "sha256:5f3d485d53049b2c5237d6b5eb3c2e078136c5ac12d607609dbc07e71d0bb71f",
       "browser_download_url": "https://github.com/TechnicallyComputers/Street-Fighter-Alpha-3-Recomp/releases/download/v0.2.16/sfa-0.2.16-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b88752a3366dba7150d4e06d5d950522204385ebf53f86b9c9a463b2a68f6d80\"",
+    "fetched_at": "2026-12-11T07:41:23.118Z",
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-10T07:57:36.000Z",
+    "archived": false
+  }
 }

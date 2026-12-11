@@ -1,18 +1,43 @@
 {
   "repository": "itar3/Fable2RecompMac",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3fb4fc505a27950ff47f4fa207e04e84fc1d86768a2c51a825af7611e52da748\"",
+  "fetched_at": "2026-12-11T07:31:22.135Z",
   "tag_name": "v1.2",
-  "name": "v1.2",
+  "name": "Fable2RecompMac 1.2: faster, and the Set Nickname freeze fixed",
   "published_at": "2026-11-13T12:45:42.000Z",
   "assets": [
     {
       "name": "Fable2RecompMac-1.2-mac-native-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 49572829,
+      "digest": "sha256:8ec00ff9b985aadfbc501f920c8f946ccef3fe9d91c0630f018e376a946c5267",
       "browser_download_url": "https://github.com/itar3/Fable2RecompMac/releases/download/v1.2/Fable2RecompMac-1.2-mac-native-arm64.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"942abdda9a12879f920e5c2ea1e1a1e6f0dd3bcf2ab68abaa66617dc70edc4e7\"",
+    "fetched_at": "2026-12-11T07:31:22.135Z",
+    "description": "Play Fable 2 (Fable II) natively on Mac: a native macOS port for Apple Silicon (M1, M2, M3, M4), not an emulator. Metal renderer, 60 fps at Retina resolution, keyboard and mouse or controller. Needs your own Fable II disc image and its Title Update 1. Not affiliated with Microsoft.",
+    "homepage": "https://itar3.github.io/Fable2RecompMac/",
+    "license": "MIT",
+    "topics": [
+      "apple-silicon",
+      "arm64",
+      "fable",
+      "fable-2",
+      "fable-ii",
+      "game-port",
+      "mac",
+      "macos",
+      "metal",
+      "moltenvk",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-14T14:05:10.000Z",
+    "archived": false
+  }
 }

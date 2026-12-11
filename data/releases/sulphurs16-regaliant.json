@@ -1,18 +1,39 @@
 {
   "repository": "SulphurS16/Regaliant",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a3bfbb3377da6df2c8e223032424e02042bb64373ce19984d83ac870505cd080\"",
+  "fetched_at": "2026-12-11T07:40:55.838Z",
   "tag_name": "v0.1.10",
-  "name": "v0.1.10",
+  "name": "Regaliant 0.1.10",
   "published_at": "2026-12-02T14:08:56.000Z",
   "assets": [
     {
       "name": "Regaliant-0.1.10.zip",
-      "size": null,
-      "digest": null,
+      "size": 100744097,
+      "digest": "sha256:8ddce70297ee5ce5c5f1dda5418de71528885c2e141faf4db62734baea2fe9a0",
       "browser_download_url": "https://github.com/SulphurS16/Regaliant/releases/download/v0.1.10/Regaliant-0.1.10.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7997c1d1c5b54d48f3d1c4fece54409ab0fc6e2cce7b35f43597131ca3108bc2\"",
+    "fetched_at": "2026-12-11T07:40:55.838Z",
+    "description": "Unofficial Windows PC port of Demon's Souls (2020), Bluepoint's PS5 remake. Runs your own copy of the PS5 game (PPSA01341, version 1.07). No game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "bluepoint",
+      "demons-souls",
+      "demons-souls-remake",
+      "fromsoftware",
+      "pc-port",
+      "playstation-5",
+      "ps5",
+      "rust",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-02T14:08:56.000Z",
+    "archived": false
+  }
 }

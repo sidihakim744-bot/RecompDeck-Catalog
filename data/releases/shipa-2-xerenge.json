@@ -1,18 +1,49 @@
 {
   "repository": "shipa-2/Xerenge",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"31c35ad3b5ac026e06222478917e9f30d745e94d64f0efc67100aff64fe713e1\"",
+  "fetched_at": "2026-12-11T07:39:55.779Z",
   "tag_name": "v0.4.19",
-  "name": "v0.4.19",
+  "name": "0.4.19",
   "published_at": "2026-11-23T17:48:22.000Z",
   "assets": [
     {
       "name": "Burnout_Revenge_Installer-win-amd64.exe",
-      "size": null,
-      "digest": null,
+      "size": 40815170,
+      "digest": "sha256:f8f3fffb2b2fc8816d42ac68e71c6df9a9b234913ee29e1983833094d8792c0e",
       "browser_download_url": "https://github.com/shipa-2/Xerenge/releases/download/v0.4.19/Burnout_Revenge_Installer-win-amd64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "Burnout_Revenge_Installer-x86_64.AppImage",
+      "size": 73705976,
+      "digest": "sha256:dc99a493478f165ceb35612f2e91ddaba4f340ad7d50482524d5e7ac33e06def",
+      "browser_download_url": "https://github.com/shipa-2/Xerenge/releases/download/v0.4.19/Burnout_Revenge_Installer-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Burnout_Revenge_Installer-macos-arm64.zip",
+      "size": 66640483,
+      "digest": "sha256:c89b49eeae13fc146b3d3bac0e22e8ec25bf19347e39d35acbd0b133aeda33b3",
+      "browser_download_url": "https://github.com/shipa-2/Xerenge/releases/download/v0.4.19/Burnout_Revenge_Installer-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "Burnout_Revenge-android-arm64.apk",
+      "size": 24676316,
+      "digest": "sha256:ca6867a4ba14cda3f3e23c288d2e30c3332a1dd68a246d956ed9326fa8a1431d",
+      "browser_download_url": "https://github.com/shipa-2/Xerenge/releases/download/v0.4.19/Burnout_Revenge-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ed7f5366c6d2cb55f27bf8276c2d2676c6bf7263b7982c0ee8a22a823b1ab671\"",
+    "fetched_at": "2026-12-11T07:39:55.779Z",
+    "description": "Burnout Revenge recompilation based on RexGlue + standalone Plume render",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T19:26:44.000Z",
+    "archived": false
+  }
 }

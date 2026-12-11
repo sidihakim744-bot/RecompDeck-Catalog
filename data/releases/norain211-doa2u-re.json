@@ -1,32 +1,51 @@
 {
   "repository": "NoRain211/doa2u-re",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.7.5",
-  "name": "v0.7.5",
-  "published_at": "2026-12-09T07:09:02.000Z",
+  "etag": "W/\"ef1260706fd67bcf4acddba4248aad40ada0016800451ffa8fd83e913c93592e\"",
+  "fetched_at": "2026-12-11T07:36:10.890Z",
+  "tag_name": "v0.7.6",
+  "name": "0.7.6",
+  "published_at": "2026-12-10T21:22:30.000Z",
   "assets": [
     {
-      "name": "DOA2U-0.7.5.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/NoRain211/doa2u-re/releases/download/v0.7.5/DOA2U-0.7.5.zip",
+      "name": "DOA2U-0.7.6-Linux.zip",
+      "size": 8810863,
+      "digest": "sha256:e1ed9086baf64713e3fbd0f8d798d205ff4fd83503d7755143e97592a23fab10",
+      "browser_download_url": "https://github.com/NoRain211/Shizzo2U/releases/download/v0.7.6/DOA2U-0.7.6-Linux.zip",
       "platform": "windows"
     },
     {
-      "name": "DOA2U-0.7.5-Linux.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/NoRain211/doa2u-re/releases/download/v0.7.5/DOA2U-0.7.5-Linux.zip",
-      "platform": "linux"
+      "name": "DOA2U-0.7.6-macOS.zip",
+      "size": 6765558,
+      "digest": "sha256:21d0c86dd691d8d74effc2d5bfc5dffc519f43f7d9409ef859af3c7097be0c1d",
+      "browser_download_url": "https://github.com/NoRain211/Shizzo2U/releases/download/v0.7.6/DOA2U-0.7.6-macOS.zip",
+      "platform": "windows"
     },
     {
-      "name": "DOA2U-0.7.5-macOS.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/NoRain211/doa2u-re/releases/download/v0.7.5/DOA2U-0.7.5-macOS.zip",
-      "platform": "macos"
+      "name": "DOA2U-0.7.6.zip",
+      "size": 199073787,
+      "digest": "sha256:f62a1ee401ceb97f5cea39e32f2c86ad0e07ed008e08b0ed9176d02ae775d791",
+      "browser_download_url": "https://github.com/NoRain211/Shizzo2U/releases/download/v0.7.6/DOA2U-0.7.6.zip",
+      "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7b79a4102706b92b728f3c7fa44518bec1f06af5594a22f86147ee7c00afa815\"",
+    "fetched_at": "2026-12-11T07:36:10.890Z",
+    "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
+    "homepage": "https://github.com/NoRain211/Shizzo2U/releases/latest",
+    "license": "GPL-3.0",
+    "topics": [
+      "direct3d11",
+      "game-port",
+      "pc-port",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-11T06:43:51.000Z",
+    "archived": false
+  }
 }

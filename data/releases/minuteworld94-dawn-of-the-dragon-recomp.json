@@ -1,18 +1,35 @@
 {
   "repository": "Minuteworld94/Dawn-of-the-dragon-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:34:45.312Z",
   "tag_name": "v0.2.7-prealpha-switch",
-  "name": "v0.2.7-prealpha-switch",
+  "name": "Pre-alpha 2.7 - the scuffed Switch port",
   "published_at": "2026-12-05T01:57:55.000Z",
   "assets": [
     {
       "name": "SpyroRecomp.v0.2.5-hotfix-windows-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 37071739,
+      "digest": "sha256:be5da7c1bcfa7ed43e4689ac46bf5e3088f400372c2a4850bbe1bf96cee8464c",
       "browser_download_url": "https://github.com/Minuteworld94/Dawn-of-the-dragon-recomp/releases/download/v0.2.7-prealpha-switch/SpyroRecomp.v0.2.5-hotfix-windows-x86.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SpyroRecomp-v0.2.6-prealpha-linux.tar.gz",
+      "size": 49948984,
+      "digest": "sha256:cd4c5b3e50b8815752d3b251d048e901e269367e3c923d43fb1e1ffba5690080",
+      "browser_download_url": "https://github.com/Minuteworld94/Dawn-of-the-dragon-recomp/releases/download/v0.2.7-prealpha-switch/SpyroRecomp-v0.2.6-prealpha-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"44163f24e2f3e723e46aa3fa6bf2e93d3707da8f0085c91a7b514a19720fe1df\"",
+    "fetched_at": "2026-12-11T07:34:45.312Z",
+    "description": "A static recompilation of The Legend of Spyro Dawn of the Dragon",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-05T01:57:55.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "HarbourMasters/PaperBoat",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ffccc5c450929be11b0376680877dfd09c84714e504587846da163b6e5f5439a\"",
+  "fetched_at": "2026-12-11T07:30:31.781Z",
   "tag_name": "1.0.3",
-  "name": "1.0.3",
+  "name": "Mulberry Delta 1.0.3",
   "published_at": "2026-10-11T17:56:48.000Z",
   "assets": [
     {
       "name": "Paperboat-Mulberry-Delta-Win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 27512774,
+      "digest": "sha256:ad7a825befbbad2d925f511fc97cfa26027f825935b413040b9d294d953983f3",
       "browser_download_url": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.3/Paperboat-Mulberry-Delta-Win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Paperboat-Mulberry-Delta-Linux.zip",
+      "size": 21437464,
+      "digest": "sha256:f6c72564e8c1485df6022aed24e33c5122815c9c6c90589411f3fbd23e56ffa2",
+      "browser_download_url": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.3/Paperboat-Mulberry-Delta-Linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Paperboat-Mulberry-Delta-Mac.zip",
+      "size": 16347455,
+      "digest": "sha256:9fc5e12658804d2d08defd6033495c1089aa2313808b77febbe16cadb37bc3ee",
+      "browser_download_url": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.3/Paperboat-Mulberry-Delta-Mac.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0c272e7d21c80c80f62c8f724a8b9e52dfdd99b3926aad39970be8a8595416dd\"",
+    "fetched_at": "2026-12-11T07:30:31.781Z",
+    "description": "Paper Mario 64 port based on the Paper Mario DX decompilation",
+    "homepage": "https://www.harbourmasters.org",
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-11-09T20:11:35.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,47 @@
 {
   "repository": "stepmania/stepmania",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6efae212f7871ff571cadcf6add9ee0be3fd33275786d3aed246bc17fc065658\"",
+  "fetched_at": "2026-12-11T07:40:48.250Z",
   "tag_name": "v5.0.12",
-  "name": "v5.0.12",
+  "name": "StepMania 5.0.12",
   "published_at": "2016-08-14T02:00:07.000Z",
   "assets": [
     {
       "name": "StepMania-5.0.12-win32.exe",
-      "size": null,
+      "size": 51790237,
       "digest": null,
       "browser_download_url": "https://github.com/stepmania/stepmania/releases/download/v5.0.12/StepMania-5.0.12-win32.exe",
       "platform": "windows"
+    },
+    {
+      "name": "StepMania-5.0.12-Linux.tar.gz",
+      "size": 70949972,
+      "digest": null,
+      "browser_download_url": "https://github.com/stepmania/stepmania/releases/download/v5.0.12/StepMania-5.0.12-Linux.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "StepMania-5.0.12-mac.dmg",
+      "size": 59029642,
+      "digest": null,
+      "browser_download_url": "https://github.com/stepmania/stepmania/releases/download/v5.0.12/StepMania-5.0.12-mac.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ec2ccc832f003e6dfe3da92ec2b8c883eb6c6d0a7c4efa37f29c0a1b9d24d9fa\"",
+    "fetched_at": "2026-12-11T07:40:48.250Z",
+    "description": "Advanced rhythm game for Windows, Linux and OS X. Designed for both home and arcade use.",
+    "homepage": "https://www.stepmania.com/",
+    "license": null,
+    "topics": [
+      "game",
+      "lua",
+      "rhythm-game",
+      "stepmania"
+    ],
+    "pushed_at": "2026-11-08T13:47:16.000Z",
+    "archived": false
+  }
 }

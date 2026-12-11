@@ -1,10 +1,35 @@
 {
   "repository": "RecompPort/pandora-tower-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "wii",
-  "name": "wii",
-  "published_at": "2026-11-09T22:28:07.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "etag": "W/\"74672b5f646f1a2e7edd7c9b89ba69e4bd6da11888a7d8654a62138d26871d2c\"",
+  "fetched_at": "2026-12-11T07:38:46.860Z",
+  "tag_name": "tower",
+  "name": "Pandora's Tower Native Port PC v1.3",
+  "published_at": "2026-11-26T20:16:43.000Z",
+  "assets": [
+    {
+      "name": "PandorasTower-PC-v1.3-Setup.exe",
+      "size": 10214912,
+      "digest": "sha256:f81f9f4952c6e29ad68b3e514aeb8107aa6e4571f3ec5c4638bbd69133b3336f",
+      "browser_download_url": "https://github.com/RecompPort/pandora-tower-pc/releases/download/tower/PandorasTower-PC-v1.3-Setup.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "pandoras-tower-pc-v1.3-linux.tar.gz",
+      "size": 9098699,
+      "digest": "sha256:35b8573ae5bc2969ad27eb929cd71760c5400540c1239930aec062efbf0026d4",
+      "browser_download_url": "https://github.com/RecompPort/pandora-tower-pc/releases/download/tower/pandoras-tower-pc-v1.3-linux.tar.gz",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"19aae2ce417217f238e875a8d43e04522cb8d6077c67dfc2093062d387e0a111\"",
+    "fetched_at": "2026-12-11T07:38:46.860Z",
+    "description": "Pandora's Tower PC v1.0    Native Windows port created using static recompilation (wiikit).  Does not include any game files: you'll need your own copy (ISO),  and the game is compiled on your PC during installation (about 5 minutes).",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-26T20:16:43.000Z",
+    "archived": false
+  }
 }

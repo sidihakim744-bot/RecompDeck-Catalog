@@ -1,18 +1,36 @@
 {
   "repository": "Tsamiuy/jsp-vs-ex",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:42:33.043Z",
   "tag_name": "v0.7.1",
   "name": "v0.7.1",
   "published_at": "2026-11-26T18:01:43.000Z",
   "assets": [
     {
       "name": "jsp-0.7.1-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 163954749,
+      "digest": "sha256:46b3ebbd8e31e15d71fbe35989e771f0b830273d6c1f14b9a76c3451726345e5",
       "browser_download_url": "https://github.com/Tsamiuy/jsp-vs-ex/releases/download/v0.7.1/jsp-0.7.1-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"da1c3283f2d4cd97128e286da0c05c29930464e4b71f41c90077ca219e83211b\"",
+    "fetched_at": "2026-12-11T07:42:33.043Z",
+    "description": "J-Stars Victory VS-EX: Fan Revival. Unofficial PC port of J-Stars Victory VS+ (PS3) by static recompilation. Work in progress. Needs your own copy of the game.",
+    "homepage": "https://tsamiuy.github.io/jsp-vs-ex/",
+    "license": "MIT",
+    "topics": [
+      "direct3d12",
+      "fan-project",
+      "fighting-game",
+      "pc-port",
+      "ps3",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-11-27T05:47:43.000Z",
+    "archived": false
+  }
 }

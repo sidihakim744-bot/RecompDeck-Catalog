@@ -1,18 +1,55 @@
 {
   "repository": "cxong/cdogs-sdl",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"221cb4b540c77d8c2e389671b9f04347115cb46be41e2ec801e9db65508c3e64\"",
+  "fetched_at": "2026-12-11T07:27:16.039Z",
   "tag_name": "2.5.0",
   "name": "2.5.0",
   "published_at": "2026-10-16T09:33:21.000Z",
   "assets": [
     {
       "name": "C-Dogs.SDL-2.5.0-win32.exe",
-      "size": null,
-      "digest": null,
+      "size": 31952000,
+      "digest": "sha256:f88a4867d74ee5f77431e5bae729ef6c167b64a852f8f92331881b73da812375",
       "browser_download_url": "https://github.com/cxong/cdogs-sdl/releases/download/2.5.0/C-Dogs.SDL-2.5.0-win32.exe",
       "platform": "windows"
+    },
+    {
+      "name": "C-Dogs.SDL-2.5.0-Linux.tar.gz",
+      "size": 29426350,
+      "digest": "sha256:e51c801d6c9d21f64d98b3cfb1ea0c5ca29447183765781bdb46ad8654317d0f",
+      "browser_download_url": "https://github.com/cxong/cdogs-sdl/releases/download/2.5.0/C-Dogs.SDL-2.5.0-Linux.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "C-Dogs.SDL-2.5.0-OSX.dmg",
+      "size": 31136702,
+      "digest": "sha256:97c10a380af36b5544e116b29babf0975cbf2e650376342e5d3207dd5829b437",
+      "browser_download_url": "https://github.com/cxong/cdogs-sdl/releases/download/2.5.0/C-Dogs.SDL-2.5.0-OSX.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b5629016e9e38e409d8c2d05997d0c9ef9aac9bf13d4930934e7654fc161e429\"",
+    "fetched_at": "2026-12-11T07:27:16.039Z",
+    "description": "Classic overhead run-and-gun game",
+    "homepage": "https://cxong.github.io/cdogs-sdl/",
+    "license": "GPL-2.0",
+    "topics": [
+      "2d",
+      "2d-game",
+      "c",
+      "game",
+      "games",
+      "hacktoberfest",
+      "open-source",
+      "pixel-art",
+      "retro",
+      "retrogaming",
+      "sdl2",
+      "shoot-em-up"
+    ],
+    "pushed_at": "2026-12-05T05:07:39.000Z",
+    "archived": false
+  }
 }

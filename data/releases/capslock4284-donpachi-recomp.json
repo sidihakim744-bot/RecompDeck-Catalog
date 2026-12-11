@@ -1,25 +1,35 @@
 {
   "repository": "CapsLock4284/DonPachi-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"193e9560a83eaa42b0ee4591a210a0867f47c4095ade430434e0a6cb9239619f\"",
+  "fetched_at": "2026-12-11T07:26:28.414Z",
   "tag_name": "v0.19.2",
-  "name": "v0.19.2",
+  "name": "DonPachi Recomp v0.19.2",
   "published_at": "2026-12-10T16:07:19.000Z",
   "assets": [
     {
       "name": "DonPachi-0.19.2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4678527,
+      "digest": "sha256:b1b2eeb1df043933840c5f604cdbffc8fc72c7f2c3aa8e0f601e6676daca9c97",
       "browser_download_url": "https://github.com/CapsLock4284/DonPachi-Recomp/releases/download/v0.19.2/DonPachi-0.19.2-win64.zip",
       "platform": "windows"
     },
     {
       "name": "DonPachi-0.19.2-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 3545665,
+      "digest": "sha256:29034975a04547f665fbca3034046710fe4a3441e8aa2a3b4a7b2975af496db3",
       "browser_download_url": "https://github.com/CapsLock4284/DonPachi-Recomp/releases/download/v0.19.2/DonPachi-0.19.2-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0e38029b6739ee297c35cb421d5f8bf24d80e47d013ac7d1e75d288a1d65b5c1\"",
+    "fetched_at": "2026-12-11T07:26:28.414Z",
+    "description": "A recomp of the original DonPachi",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T16:07:19.000Z",
+    "archived": false
+  }
 }

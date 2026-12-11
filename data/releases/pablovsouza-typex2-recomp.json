@@ -1,25 +1,59 @@
 {
   "repository": "PabloVSouza/typex2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.9.0",
-  "name": "v0.9.0",
-  "published_at": "2026-12-07T21:54:25.000Z",
+  "etag": "W/\"3fbf147f1f2cd43281e2e1da4cacc992aad4466976d1d2b5e91bb0a1e60d3467\"",
+  "fetched_at": "2026-12-11T07:37:19.491Z",
+  "tag_name": "v0.9.1",
+  "name": "typex2-recomp 0.9.1",
+  "published_at": "2026-12-11T02:24:09.000Z",
   "assets": [
     {
-      "name": "Type.X.Recomp_0.9.0_x64_en-US.msi",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/PabloVSouza/typex2-recomp/releases/download/v0.9.0/Type.X.Recomp_0.9.0_x64_en-US.msi",
+      "name": "Type.X.Recomp_0.9.1_x64_en-US.msi",
+      "size": 60396488,
+      "digest": "sha256:5f8d82725598b28b186695e106fb4adc92551571f961d105ee5c1c14a5615296",
+      "browser_download_url": "https://github.com/PabloVSouza/typex2-recomp/releases/download/v0.9.1/Type.X.Recomp_0.9.1_x64_en-US.msi",
       "platform": "windows"
     },
     {
+      "name": "Type.X.Recomp_0.9.1_amd64.AppImage",
+      "size": 126327288,
+      "digest": "sha256:9d0c44df9cfd9857b66d99aa66d1c39685d8e26a2bee65f97c87f773d2e6adbd",
+      "browser_download_url": "https://github.com/PabloVSouza/typex2-recomp/releases/download/v0.9.1/Type.X.Recomp_0.9.1_amd64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Type.X.Recomp_0.9.1_macOS_Apple_Silicon.dmg",
+      "size": 22435029,
+      "digest": "sha256:7e50cb5e918f8abdbb2e9cabece680f0084398b65a89b99c8e76ce81b7f0ee3a",
+      "browser_download_url": "https://github.com/PabloVSouza/typex2-recomp/releases/download/v0.9.1/Type.X.Recomp_0.9.1_macOS_Apple_Silicon.dmg",
+      "platform": "macos"
+    },
+    {
       "name": "typex2-android.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/PabloVSouza/typex2-recomp/releases/download/v0.9.0/typex2-android.apk",
+      "size": 14852053,
+      "digest": "sha256:26c83c9b726dc0836213fea0938760b523f814090b218099377a32d4df669c7d",
+      "browser_download_url": "https://github.com/PabloVSouza/typex2-recomp/releases/download/v0.9.1/typex2-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7590739d816a2ea9d630781c7376fd8578df4985d2cf7b3f32f1e1ddfce8d51f\"",
+    "fetched_at": "2026-12-11T07:37:19.491Z",
+    "description": "Static recompilation of Taito Type X / Type X2 arcade games to native code: Android (app + RetroArch core) and macOS, with Linux and Windows in progress. Bring your own games.",
+    "homepage": "https://discord.gg/bEQYMsEe9A",
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "arcade",
+      "libretro",
+      "macos",
+      "metal",
+      "retroarch",
+      "static-recompilation",
+      "taito-type-x2",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-11T02:09:09.000Z",
+    "archived": false
+  }
 }

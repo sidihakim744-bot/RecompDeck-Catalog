@@ -1,18 +1,35 @@
 {
   "repository": "GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e855655bb3cf03c03b4939b0132f86b856d8ea52a7b65b2648740f2f9adb9fd8\"",
+  "fetched_at": "2026-12-11T07:30:00.661Z",
   "tag_name": "ufc3-v0.1.14",
-  "name": "ufc3-v0.1.14",
+  "name": "UFC 3 native port 0.1.14",
   "published_at": "2026-10-21T03:27:35.000Z",
   "assets": [
     {
       "name": "UFC3Native-ufc3-v0.1.14-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 21206880,
+      "digest": "sha256:3f6f8163dc19a3cbc7c7465bf32f3e74fc04728e3c7d9a0614d7bfc048fdf404",
       "browser_download_url": "https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS/releases/download/ufc3-v0.1.14/UFC3Native-ufc3-v0.1.14-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "UFC3Native-ufc3-v0.1.14-linux-x86_64.tar.gz",
+      "size": 11063824,
+      "digest": "sha256:d1ed20612c3c1aee725e29a0bf19011498f7ddc6f0f454f0d2b71dea937b2b36",
+      "browser_download_url": "https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS/releases/download/ufc3-v0.1.14/UFC3Native-ufc3-v0.1.14-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e116ade4dd41461c31f5d433a3907be81d3ac6a4a1485bf38131fdc97a512156\"",
+    "fetched_at": "2026-12-11T07:30:00.661Z",
+    "description": "EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-26T23:02:49.000Z",
+    "archived": false
+  }
 }

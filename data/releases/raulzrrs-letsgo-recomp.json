@@ -1,18 +1,42 @@
 {
   "repository": "raulzrrs/letsgo-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9b57358ca06d4b398c9f9afaa00e4ad791d1e00d9b03d79150f0ed0e90c21e86\"",
+  "fetched_at": "2026-12-11T07:38:36.398Z",
   "tag_name": "v0.7.8",
-  "name": "v0.7.8",
+  "name": "v0.7.8: shiny and size in wild battles, A / B swap layout",
   "published_at": "2026-11-21T21:02:38.000Z",
   "assets": [
     {
       "name": "LetsGoRecomp-0.7.8-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 92224327,
+      "digest": "sha256:1ec3395689822e1f6c089c14fb3bac25879e18c785d6ee05843cadc5a3085a09",
       "browser_download_url": "https://github.com/raulzrrs/letsgo-recomp/releases/download/v0.7.8/LetsGoRecomp-0.7.8-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"63cdb1a80152dd508a65c866f68d5f335a233bf65c5be97e9fc02073fefa7db8\"",
+    "fetched_at": "2026-12-11T07:38:36.398Z",
+    "description": "Native Windows port of Pokémon: Let's Go, Eevee! (Switch v1.0.0) by static recompilation, built on LAS Recomp. No game files included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "arm64",
+      "game-port",
+      "native-port",
+      "nintendo-switch",
+      "pokemon",
+      "pokemon-lets-go",
+      "recomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "x86-64"
+    ],
+    "pushed_at": "2026-11-21T21:02:31.000Z",
+    "archived": false
+  }
 }

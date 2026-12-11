@@ -1,18 +1,28 @@
 {
   "repository": "sostenesfreitas/ocarina-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c47a9eb0a2deaaf27321a9e4f3f54ebe969fde55cc3c796037f158bd2b312ea5\"",
+  "fetched_at": "2026-12-11T07:40:23.381Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "Ocarina Recomp 0.3.0",
   "published_at": "2026-11-09T01:08:14.000Z",
   "assets": [
     {
       "name": "Ocarina-Setup-0.3.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 116260117,
+      "digest": "sha256:81d9b98efc104bc53bf221a5696a1b65d644e2862f9de0c79a6237ffec96d8e3",
       "browser_download_url": "https://github.com/sostenesfreitas/ocarina-recomp/releases/download/v0.3.0/Ocarina-Setup-0.3.0-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e39b5dc9c149c6aa5e3ee938da1589f6b239ea59b6b2443b1ef9ea3516f39cb2\"",
+    "fetched_at": "2026-12-11T07:40:23.381Z",
+    "description": "Ocarina of Time running natively on Windows, no emulator. Built on your PC from your own copy. No game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-11T19:20:58.000Z",
+    "archived": false
+  }
 }

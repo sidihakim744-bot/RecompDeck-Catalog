@@ -1,10 +1,25 @@
 {
   "repository": "TheMoonPeople/ChronicleTwo",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:42:01.039Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e459070073092ad46922c535b828ec2d5428d39ae5b27dc7ae840129d0985617\"",
+    "fetched_at": "2026-12-11T07:42:01.039Z",
+    "description": "Chronicle Two is a work-in-progress decompilation project for Dark Chronicle for the PlayStation 2.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T20:43:54.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:42:01.039Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

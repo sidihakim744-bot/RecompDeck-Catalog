@@ -1,18 +1,35 @@
 {
   "repository": "nikolaygorb/ArmyOfTwoRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8d4003be3978c58a7bd8051a26f08c3d5fa9c53b685e8b1beaed209e2521c52a\"",
+  "fetched_at": "2026-12-11T07:36:01.958Z",
   "tag_name": "1.7",
   "name": "1.7",
   "published_at": "2026-12-10T10:57:21.000Z",
   "assets": [
     {
       "name": "Ao2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 39586799,
+      "digest": "sha256:e61b921b0503c0b65d4ef3afe4a55925109b6def4efb193f66f772b7301a213d",
       "browser_download_url": "https://github.com/nikolaygorb/ArmyOfTwoRecomp/releases/download/1.7/Ao2-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"df166bfa9c278a94e09a48101cb9022422cdced16e68b8445cad62bdca5ae453\"",
+    "fetched_at": "2026-12-11T07:36:01.958Z",
+    "description": "Army of Two (Army of 2) 2008 [Xbox360] game static recompilation project based on RexGlue-SDK",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "army-of-two",
+      "rexglue",
+      "rexglue-recomp",
+      "static-recomp",
+      "static-recompilation",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-10T10:57:21.000Z",
+    "archived": false
+  }
 }

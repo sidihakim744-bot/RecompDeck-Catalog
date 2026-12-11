@@ -1,25 +1,35 @@
 {
   "repository": "CmdrLucid/Project-Friday",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v2.0.0",
-  "name": "v2.0.0",
-  "published_at": "2026-12-08T21:53:09.000Z",
+  "etag": "W/\"4213a294aac0ed3e8cfd60db0a8e9e03ced3f658cb5100a6cf8e2147e7280bd6\"",
+  "fetched_at": "2026-12-11T07:26:54.134Z",
+  "tag_name": "v2.1.0",
+  "name": "Project-Friday v2.1.0",
+  "published_at": "2026-12-10T19:56:20.000Z",
   "assets": [
     {
       "name": "Project-Friday-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/CmdrLucid/Project-Friday/releases/download/v2.0.0/Project-Friday-windows-x64.zip",
+      "size": 164096386,
+      "digest": "sha256:585657b5aaad5e385e954eb06af6dbaad239eb48637d60fb105a56a623be661d",
+      "browser_download_url": "https://github.com/CmdrLucid/Project-Friday/releases/download/v2.1.0/Project-Friday-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Project-Friday-x86_64.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/CmdrLucid/Project-Friday/releases/download/v2.0.0/Project-Friday-x86_64.AppImage",
+      "size": 118147576,
+      "digest": "sha256:796deb66b8a0717cc7c08ca423861432b2979e83d515fca69349757234f7f4b8",
+      "browser_download_url": "https://github.com/CmdrLucid/Project-Friday/releases/download/v2.1.0/Project-Friday-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8f4dbde10a96bf5ef77e3d64003103725eb31acb630f6bd4db475850344db50d\"",
+    "fetched_at": "2026-12-11T07:26:54.134Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T07:10:12.000Z",
+    "archived": false
+  }
 }

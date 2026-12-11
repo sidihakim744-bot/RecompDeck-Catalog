@@ -1,18 +1,34 @@
 {
   "repository": "dennisabalo18-bot/red-dead-revolver-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f2ddcf7c3b36dc36e32ff0ce40f5b45ae31a1f799443dc25441bca44ba412ce7\"",
+  "fetched_at": "2026-12-11T07:27:46.759Z",
   "tag_name": "v1.5",
-  "name": "v1.5",
+  "name": "Red Dead Revolver PC v1.5",
   "published_at": "2026-11-08T08:30:15.000Z",
   "assets": [
     {
       "name": "RedDeadRevolverPC.zip",
-      "size": null,
-      "digest": null,
+      "size": 49544258,
+      "digest": "sha256:d4c17365e4367141f247cd7820ea1767684ed0e18da1207b70e62836371e9a8b",
       "browser_download_url": "https://github.com/dennisabalo18-bot/red-dead-revolver-pc/releases/download/v1.5/RedDeadRevolverPC.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d826fff2200fd7781140a307fb9168689ccc266776603cb85e4d0922a91f2521\"",
+    "fetched_at": "2026-12-11T07:27:46.759Z",
+    "description": "Red Dead Revolver (Xbox, PAL/Europe version) running natively on PC — static recompilation port",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "pc-port",
+      "red-dead-revolver",
+      "rockstar-games",
+      "static-recompilation",
+      "xbox"
+    ],
+    "pushed_at": "2026-11-08T08:30:15.000Z",
+    "archived": false
+  }
 }

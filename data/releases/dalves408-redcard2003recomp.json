@@ -1,18 +1,28 @@
 {
   "repository": "dalves408/redcard2003recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bccfd0b241f8ddb15537245df6f0422ac93d78208d1c965564db0581c068bd27\"",
+  "fetched_at": "2026-12-11T07:27:24.660Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "RedCard 20-03 PC 1.0.0",
   "published_at": "2026-11-16T05:27:47.000Z",
   "assets": [
     {
       "name": "RedCard2003-v1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8393762,
+      "digest": "sha256:b7dee2c7c4c49929741890fb0d92bdb52025776dd561c18d7bff7e139b1d6e5d",
       "browser_download_url": "https://github.com/dalves408/redcard2003recomp/releases/download/v1.0.0/RedCard2003-v1.0.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0cdaf64123b86d580b4f9670b2d925965b5c6ae02b208062cd06af348cb98c27\"",
+    "fetched_at": "2026-12-11T07:27:24.660Z",
+    "description": "Windows PC recompilation of RedCard 20-03 (Xbox) — version 1.0. Direct3D 11, controller and keyboard, optional 4x hi-res textures, RecompLauncher support. Bring your own USA disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-16T05:27:47.000Z",
+    "archived": false
+  }
 }

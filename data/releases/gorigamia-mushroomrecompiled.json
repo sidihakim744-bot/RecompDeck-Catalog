@@ -1,25 +1,35 @@
 {
   "repository": "gorigamia/mushroomrecompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6a38b5ffff8e40f3b6a8e9dc63bbf6263e03ec86ada1c8825f608b703f1de370\"",
+  "fetched_at": "2026-12-11T07:30:09.199Z",
   "tag_name": "v1.6.0",
-  "name": "v1.6.0",
+  "name": "Mushroom Recompiled v1.6.0",
   "published_at": "2026-11-19T18:37:00.000Z",
   "assets": [
     {
       "name": "MushroomRecompiled-v1.6.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2778808,
+      "digest": "sha256:abd337bd9590bc0084c58045441738c89c44c26cb4d9a14a2b2a678d6d361bc8",
       "browser_download_url": "https://github.com/gorigamia/mushroomrecompiled/releases/download/v1.6.0/MushroomRecompiled-v1.6.0-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "MushroomRecompiled-v1.6.0-Linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 2416754,
+      "digest": "sha256:23277790731ada9e91c435a7fae8adfc708f25ea40781fbba8367d1545939f2c",
       "browser_download_url": "https://github.com/gorigamia/mushroomrecompiled/releases/download/v1.6.0/MushroomRecompiled-v1.6.0-Linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8445599190442326ba0ff925768b851f113bb80af28abe8391a5c067f745e150\"",
+    "fetched_at": "2026-12-11T07:30:09.199Z",
+    "description": "Unofficial native port of Super Mario Bros. 3 (USA) via cycle-accurate NES recompilation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-19T18:37:00.000Z",
+    "archived": false
+  }
 }

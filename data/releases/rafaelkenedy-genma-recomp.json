@@ -1,25 +1,35 @@
 {
   "repository": "rafaelkenedy/genma-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"266da0876005726231e1ca839fea3f5c2377e0682e0e5ef39399b83dc80c570e\"",
+  "fetched_at": "2026-12-11T07:38:25.166Z",
   "tag_name": "v0.8.0",
   "name": "v0.8.0",
   "published_at": "2026-12-09T03:56:50.000Z",
   "assets": [
     {
       "name": "GenmaOnimusha-v0.8.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 80827156,
+      "digest": "sha256:df8665c6ae812daf18738913661afe7cbdf22c1271c49f130c267c85e605082f",
       "browser_download_url": "https://github.com/rafaelkenedy/genma-recomp/releases/download/v0.8.0/GenmaOnimusha-v0.8.0-win64.zip",
       "platform": "windows"
     },
     {
       "name": "GenmaOnimusha-v0.8.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 199843998,
+      "digest": "sha256:1c78f3c4cb44e10113934538b184cd3b22022319bc1bf9bcc9d2c3ac073c31dc",
       "browser_download_url": "https://github.com/rafaelkenedy/genma-recomp/releases/download/v0.8.0/GenmaOnimusha-v0.8.0-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f7d656d0e12ce628e99732b8a88a3ca4bf897f30f8895f1edd9fd3155a375598\"",
+    "fetched_at": "2026-12-11T07:38:25.166Z",
+    "description": "genma-recomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T03:44:31.000Z",
+    "archived": false
+  }
 }

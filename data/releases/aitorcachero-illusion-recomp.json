@@ -1,18 +1,28 @@
 {
   "repository": "aitorcachero/Illusion-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0c8daee67906328e27d9b999990c9cfcde7cd9cbf3df54df84e227ee86c69b10\"",
+  "fetched_at": "2026-12-11T07:24:10.971Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "Illusion of Time Recompiled v1.1.0 (Soporte 16:10 Steam Deck & FOV Panorámico)",
   "published_at": "2026-11-11T13:03:15.000Z",
   "assets": [
     {
       "name": "Illusion_of_Time_Recompiled_v1.1_Windows_x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3748853,
+      "digest": "sha256:88768efcdcbbc8edcf0e5932903db614e989cd142b03fa5c5b3aaf57f0a66696",
       "browser_download_url": "https://github.com/aitorcachero/Illusion-Recomp/releases/download/v1.1.0/Illusion_of_Time_Recompiled_v1.1_Windows_x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"184d417c18f36e09894f96ad3dc6f1335b7e088549dc181e36999a6d4db2b280\"",
+    "fetched_at": "2026-12-11T07:24:10.971Z",
+    "description": "Illusion of Time / Gaia SNES Recompiled (Native PC & Linux Port) - Widescreen 16:9 FOV, High-DPI Launcher, 60/144/240Hz, Modern Presets & Shaders",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-11T22:00:06.000Z",
+    "archived": false
+  }
 }

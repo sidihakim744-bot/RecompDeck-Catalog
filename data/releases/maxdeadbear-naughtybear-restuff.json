@@ -1,18 +1,35 @@
 {
   "repository": "MaxDeadBear/NaughtyBear_ReStuff",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"373106e69ad1b81fbb49c105f7eedfcbb4454b07cbb50ede516103d77c970939\"",
+  "fetched_at": "2026-12-11T07:34:24.308Z",
   "tag_name": "release_v1.5.1",
-  "name": "release_v1.5.1",
+  "name": "Restuff",
   "published_at": "2026-09-10T22:01:41.000Z",
   "assets": [
     {
       "name": "restuff-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 37346843,
+      "digest": "sha256:7eb58407a34e603ce1b23c3733f21ee3262d7915460e4cdf228464dfacd438d1",
       "browser_download_url": "https://github.com/MaxDeadBear/NaughtyBear_ReStuff/releases/download/release_v1.5.1/restuff-win-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ReStuff-linux-x64.tar.gz",
+      "size": 62065597,
+      "digest": "sha256:a8e77fb68bfcfadead3313fbdc452a1a6b9e5de72639f6cce3d44b4f962eba46",
+      "browser_download_url": "https://github.com/MaxDeadBear/NaughtyBear_ReStuff/releases/download/release_v1.5.1/ReStuff-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1308900f3c2c78b6d2c2d93ca4e7eed2f6e37cf2889c8737141ea9942ecf819e\"",
+    "fetched_at": "2026-12-11T07:34:24.308Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-22T04:15:00.000Z",
+    "archived": false
+  }
 }

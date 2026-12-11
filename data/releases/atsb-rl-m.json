@@ -1,32 +1,40 @@
 {
   "repository": "atsb/RL_M",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b863f544c00aae2bd63a10936f236f70347d2b2e7b13d5f44bbd0885848d4f01\"",
+  "fetched_at": "2026-12-11T07:25:26.101Z",
   "tag_name": "26.40",
-  "name": "26.40",
+  "name": "Larn 40th Anniversary release!  Version 26.40 (2026, 40 years)",
   "published_at": "2026-05-30T13:21:55.000Z",
   "assets": [
     {
       "name": "larn-26.40-windows-amd64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1230316,
+      "digest": "sha256:eb11325a9acff29bf093b8535ef4c434d26ed526ef129242ae91311f6d90ce93",
       "browser_download_url": "https://github.com/atsb/RL_M/releases/download/26.40/larn-26.40-windows-amd64.zip",
       "platform": "windows"
     },
     {
       "name": "larn-26.40-linux-amd64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 1262440,
+      "digest": "sha256:5eef50e1c7cd84a16b63a6831bced631d1c9e5b6de80ef923c8a51e3e48b5126",
       "browser_download_url": "https://github.com/atsb/RL_M/releases/download/26.40/larn-26.40-linux-amd64.tar.gz",
       "platform": "linux"
-    },
-    {
-      "name": "larn-26.40-macos-universal.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/atsb/RL_M/releases/download/26.40/larn-26.40-macos-universal.tar.gz",
-      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3dbe44a6c8fe1fae51674433e68441a95244dbd933a53d008ca87c8698012673\"",
+    "fetched_at": "2026-12-11T07:25:26.101Z",
+    "description": "Larn - based on 12.0 and 12.3 maintained and developed, directly from the original source code",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "larn",
+      "rogue-like",
+      "roguelike",
+      "roguelike-game"
+    ],
+    "pushed_at": "2026-06-07T18:31:59.000Z",
+    "archived": false
+  }
 }

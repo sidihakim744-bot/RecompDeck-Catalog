@@ -1,18 +1,28 @@
 {
   "repository": "cubikx/bomberman-ultra-live-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"72210ccfa7073a342e83a4d53feefd7042a073065db42391694435029bf3cb28\"",
+  "fetched_at": "2026-12-11T07:27:15.108Z",
   "tag_name": "v1.0.6",
-  "name": "v1.0.6",
+  "name": "Bomberman ULTRA LIVE! v1.0.6",
   "published_at": "2026-12-08T05:24:34.000Z",
   "assets": [
     {
       "name": "bomberman-ultra-live-recomp-v1.0.6-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 341129,
+      "digest": "sha256:72e46ede6024611e3b1f87543033abe612e82f9cc5323989fe8443ef3818fd9e",
       "browser_download_url": "https://github.com/cubikx/bomberman-ultra-live-recomp/releases/download/v1.0.6/bomberman-ultra-live-recomp-v1.0.6-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"059f58cd2e1e8db5f7428e160b3ff1e196dec0220d68f4798319f02fbae306d3\"",
+    "fetched_at": "2026-12-11T07:27:15.108Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T04:31:01.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "Okxmir/super-mario-3d-land-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"690ffc6139e1edba435d9989c5332951e28355f7736d19f7bb7b1424f61cfe23\"",
+  "fetched_at": "2026-12-11T07:36:35.129Z",
   "tag_name": "v1.1.11",
-  "name": "v1.1.11",
+  "name": "Super Mario 3D Land V1.1.11",
   "published_at": "2026-12-06T20:02:52.000Z",
   "assets": [
     {
       "name": "Super-Mario-3D-Land-Windows-x64-v1.1.11.rar",
-      "size": null,
-      "digest": null,
+      "size": 2035409,
+      "digest": "sha256:2b99aa4b33a025ba17938bbe44f3437a6bca615f7c94765d1d909628c7bf8702",
       "browser_download_url": "https://github.com/Okxmir/super-mario-3d-land-recompiled/releases/download/v1.1.11/Super-Mario-3D-Land-Windows-x64-v1.1.11.rar",
       "platform": "windows"
+    },
+    {
+      "name": "Super-Mario-3D-Land-Linux-x64-v1.1.11.tar.gz",
+      "size": 709520,
+      "digest": "sha256:2dc0dafe38e5905c2b66b6ee97beda7a6d895fd61976f53681147b7d6769a1f3",
+      "browser_download_url": "https://github.com/Okxmir/super-mario-3d-land-recompiled/releases/download/v1.1.11/Super-Mario-3D-Land-Linux-x64-v1.1.11.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"232944706c315057f6b6411cc2e4ed02248b04d2de535a198bb1acbb673307aa\"",
+    "fetched_at": "2026-12-11T07:36:35.129Z",
+    "description": "Super Mario 3D Land recompiled. Native Windows x64 and Linux port built from a local European 3DS ROM.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-06T20:02:51.000Z",
+    "archived": false
+  }
 }

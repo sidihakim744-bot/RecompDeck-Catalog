@@ -1,18 +1,35 @@
 {
   "repository": "mstan/MarioKartSuperCircuitRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3e6ab417ccaeef14785c8b5cd3b2148667f23348f5ac3e6a1c4e62bd23f2fedb\"",
+  "fetched_at": "2026-12-11T07:35:14.991Z",
   "tag_name": "v0.1.14",
-  "name": "v0.1.14",
+  "name": "Mario Kart: Super Circuit 0.1.14",
   "published_at": "2026-11-13T18:17:14.000Z",
   "assets": [
     {
       "name": "MarioKartSuperCircuitRecomp-windows-x64-v0.1.14.zip",
-      "size": null,
-      "digest": null,
+      "size": 21750115,
+      "digest": "sha256:48665082767f229612cbf5137578e8935ebc5e71bb3a47b7688128edf362fa19",
       "browser_download_url": "https://github.com/mstan/MarioKartSuperCircuitRecomp/releases/download/v0.1.14/MarioKartSuperCircuitRecomp-windows-x64-v0.1.14.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MarioKartSuperCircuitRecomp-linux-x86_64-v0.1.14.AppImage",
+      "size": 19438072,
+      "digest": "sha256:6d6d7cf138cc9f5a4b5983d24a18b6cecd4a3135efce1601b99deeae0817b454",
+      "browser_download_url": "https://github.com/mstan/MarioKartSuperCircuitRecomp/releases/download/v0.1.14/MarioKartSuperCircuitRecomp-linux-x86_64-v0.1.14.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b15e2f31b8b05a69cac3738ab27714256df8000dbce0cfd1b096c6a40aa8c60f\"",
+    "fetched_at": "2026-12-11T07:35:14.991Z",
+    "description": "Static recompilation of Mario Kart: Super Circuit with optional 60 FPS and Adaptive Widescreen mods · Part of the R.A.I.D. community",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T23:21:04.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,43 @@
 {
   "repository": "nacholuver1/Blitz-TheLeague-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2bfc8a6cfcba99d849550c40c1941cfb48417de0a79f5ae15c7e3aa2e31b16c6\"",
+  "fetched_at": "2026-12-11T07:35:42.288Z",
   "tag_name": "v1.2.7",
-  "name": "v1.2.7",
+  "name": "1.2.7: Unlock all extras, controller fix after the in-game menu",
   "published_at": "2026-11-28T22:13:05.000Z",
   "assets": [
     {
       "name": "BlitzTheLeague-1.2.7-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 18208652,
+      "digest": "sha256:6cc4f28646dc8fbbe1721bca09383f059ba637b554afabf2a492fcbaf212babc",
       "browser_download_url": "https://github.com/nacholuver1/Blitz-TheLeague-Recomp/releases/download/v1.2.7/BlitzTheLeague-1.2.7-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BlitzTheLeague-1.2.7-linux-x64.tar.gz",
+      "size": 20699092,
+      "digest": "sha256:98e93deb438e43ff028495ab22abd1f1b3a902d16aa17eafec8a53a637dbe151",
+      "browser_download_url": "https://github.com/nacholuver1/Blitz-TheLeague-Recomp/releases/download/v1.2.7/BlitzTheLeague-1.2.7-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"be841fdb9642c6564bdc6868a7139aad8b351ba8b5d3bdcdbc9fdb9bfa98c7ab\"",
+    "fetched_at": "2026-12-11T07:35:42.288Z",
+    "description": "Native Windows & Linux port of Blitz: The League (Xbox 360) via static recompilation with the ReXGlue SDK. No emulator, no game data included: bring your own disc dump.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "blitz-the-league",
+      "native-port",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-07T22:06:10.000Z",
+    "archived": false
+  }
 }

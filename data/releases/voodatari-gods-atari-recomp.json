@@ -1,25 +1,35 @@
 {
   "repository": "voodatari/Gods-Atari-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1007e2b3ec3fcf7eee16b213a197a47cc168331335dcad25620c8963d33d142d\"",
+  "fetched_at": "2026-12-11T07:43:21.337Z",
   "tag_name": "v1.0.7",
   "name": "v1.0.7",
   "published_at": "2026-12-10T17:24:14.000Z",
   "assets": [
     {
       "name": "Gods-Atari-Recomp-v1.0.7-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 45923122,
+      "digest": "sha256:009d08451f2eb8f4439b94a8b8cb37c5b9a2c8d5d634e20f77aa769ce62070f1",
       "browser_download_url": "https://github.com/voodatari/Gods-Atari-Recomp/releases/download/v1.0.7/Gods-Atari-Recomp-v1.0.7-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Gods-Atari-Recomp-v1.0.7-Linux-x64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 47593976,
+      "digest": "sha256:5a699443cdcdc2cef5a259a1cd51591700550b83241faca20c8173863a511d14",
       "browser_download_url": "https://github.com/voodatari/Gods-Atari-Recomp/releases/download/v1.0.7/Gods-Atari-Recomp-v1.0.7-Linux-x64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ac5617e276aa96fd09e54339370943d532ae90b3da3824422e94a09eb2a8ada7\"",
+    "fetched_at": "2026-12-11T07:43:21.337Z",
+    "description": "Native Windows and Linux port of Gods (Atari ST), statically recompiled from 68000 to C: widened 16:9 view, smooth 60 fps, Atari ST or Amiga sound and graphics, save states, gamepad. Needs your own game disks.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T18:05:27.000Z",
+    "archived": false
+  }
 }

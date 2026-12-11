@@ -1,18 +1,28 @@
 {
   "repository": "Duck912/xcde-ns2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4c6915afc203f70bd9b2a8ec715ed148aff17be6d20663b7d4e3202abb7af11b\"",
+  "fetched_at": "2026-12-11T07:28:24.144Z",
   "tag_name": "v0.1.4",
-  "name": "v0.1.4",
+  "name": "xcde-ns2-recomp v0.1.4",
   "published_at": "2026-11-29T17:56:18.000Z",
   "assets": [
     {
       "name": "n2den-nvnhle-0.5.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 37180902,
+      "digest": "sha256:c18c37c9f1c6315010a9a08e3c841db66ab7ab345ffc740f836442a13d0030bd",
       "browser_download_url": "https://github.com/Duck912/xcde-ns2-recomp/releases/download/v0.1.4/n2den-nvnhle-0.5.1-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cb34800a62e82412bf9029a0cb3daeac07a3611e8923e343df510ba5132306c3\"",
+    "fetched_at": "2026-12-11T07:28:24.144Z",
+    "description": "Static recompilation of Xenoblade Chronicles: Definitive Edition (Switch 2 Edition) to native PC",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-30T01:15:23.000Z",
+    "archived": false
+  }
 }

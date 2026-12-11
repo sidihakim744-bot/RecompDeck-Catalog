@@ -1,25 +1,42 @@
 {
   "repository": "cailet0422/afe-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"60026a49d033ae8fa793a34846abc0dbde73f8a3f1372848fd7939fbcce7dc97\"",
+  "fetched_at": "2026-12-11T07:26:21.754Z",
   "tag_name": "v1.8.4",
-  "name": "v1.8.4",
+  "name": "Dōbutsu no Mori e+ PC/Android port v1.8.4",
   "published_at": "2026-11-10T09:05:14.000Z",
   "assets": [
     {
       "name": "DobutsuNoMoriEPlus-v1.8.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7931246,
+      "digest": "sha256:a13bd1b4449379039cb0f87f6862993f70d920f4d0eeb9c72281d79ac74abcfa",
       "browser_download_url": "https://github.com/cailet0422/afe-port/releases/download/v1.8.4/DobutsuNoMoriEPlus-v1.8.4-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "DobutsuNoMoriEPlus-v1.8.4-Linux-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5669964,
+      "digest": "sha256:39cd0a24b3a155a0ce09a15971d0007797bd76391f8003ff64ead134880e699c",
       "browser_download_url": "https://github.com/cailet0422/afe-port/releases/download/v1.8.4/DobutsuNoMoriEPlus-v1.8.4-Linux-x86_64.zip",
       "platform": "linux"
+    },
+    {
+      "name": "DobutsuNoMoriEPlus-v1.8.4-Android.apk",
+      "size": 12960169,
+      "digest": "sha256:2c6661f5861bae0625e028d96deeed05e89a306fa6efd4df1b700250d01f50e4",
+      "browser_download_url": "https://github.com/cailet0422/afe-port/releases/download/v1.8.4/DobutsuNoMoriEPlus-v1.8.4-Android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6b5c57e46745ffce7ccf1c9e09eeb1154807a896379e95c15657d11a847de18c\"",
+    "fetched_at": "2026-12-11T07:26:21.754Z",
+    "description": "Native Windows, Linux and Android port of Dōbutsu no Mori e+ (GameCube), built on the afe-decomp decompilation, with Korean fan-patch support. Bring your own disc (GAEJ01 Rev 1).",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-10T09:05:33.000Z",
+    "archived": false
+  }
 }

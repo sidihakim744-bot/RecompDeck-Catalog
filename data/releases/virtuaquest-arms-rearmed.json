@@ -1,18 +1,28 @@
 {
   "repository": "VirtuaQuest/Arms-Rearmed",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"635ef84ceb3273f2a7ddc89c7863efb02649621a9bb29d912a76f69b193c84f0\"",
+  "fetched_at": "2026-12-11T07:43:10.365Z",
   "tag_name": "v0.1.6",
-  "name": "v0.1.6",
+  "name": "ARMS Rearmed 0.1.6",
   "published_at": "2026-12-05T01:58:42.000Z",
   "assets": [
     {
       "name": "ARMS-Rearmed-v0.1.6-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 121423244,
+      "digest": "sha256:406322197fd483e5a37e0ab3d72e43b83cd0ed64e05161434bd2501d7c888240",
       "browser_download_url": "https://github.com/VirtuaQuest/Arms-Rearmed/releases/download/v0.1.6/ARMS-Rearmed-v0.1.6-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"49ed683a0f3b7d1d496b618d10c709791c0e58ad5bbdddf1ef1f7df5623f2b85\"",
+    "fetched_at": "2026-12-11T07:43:10.365Z",
+    "description": "a recompilation of Arms for the NS",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-05T01:58:42.000Z",
+    "archived": false
+  }
 }

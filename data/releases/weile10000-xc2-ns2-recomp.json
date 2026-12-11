@@ -1,18 +1,28 @@
 {
   "repository": "weile10000/xc2-ns2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3a2fd12d424e1d6f78b47b008c52bb1aa4904f425efc5f79f576b1c8ef51a232\"",
+  "fetched_at": "2026-12-11T07:43:30.674Z",
   "tag_name": "v0.3.6",
-  "name": "v0.3.6",
+  "name": "XC2 NS2 Recomp v0.3.6",
   "published_at": "2026-12-06T05:46:32.000Z",
   "assets": [
     {
       "name": "XC2-package-dist-0.3.6.zip",
-      "size": null,
-      "digest": null,
+      "size": 244751996,
+      "digest": "sha256:2177b4e380ff10283bee433ba9ad26ce2e814084dcbec89e0531d57c7623a282",
       "browser_download_url": "https://github.com/weile10000/xc2-ns2-recomp/releases/download/v0.3.6/XC2-package-dist-0.3.6.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c15bc690400025920b419cfb224fef3cb468e5567e29b192c9e0749929ee65db\"",
+    "fetched_at": "2026-12-11T07:43:30.674Z",
+    "description": "Static recompilation of Xenoblade Chronicles 2 (Nintendo Switch 2 Edition) to Windows + Vulkan. GPL-3.0, no game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T06:59:57.000Z",
+    "archived": false
+  }
 }

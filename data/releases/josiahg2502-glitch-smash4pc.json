@@ -1,18 +1,28 @@
 {
   "repository": "josiahg2502-glitch/Smash4PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6b4cfb73e7c63a91b20efaacad8d50666ef21ee35d7cde88c437227144684784\"",
+  "fetched_at": "2026-12-11T07:32:18.873Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "Smash 4 PC v0.1.2: no more slowdown in long sessions",
   "published_at": "2026-11-04T04:48:51.000Z",
   "assets": [
     {
       "name": "Smash4PC-v0.1.2-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 218716268,
+      "digest": "sha256:a648dc89873b77d4e2b1ef3fdad2d9569566c3e43c5fa1eb43188969c9b58eb3",
       "browser_download_url": "https://github.com/josiahg2502-glitch/Smash4PC/releases/download/v0.1.2/Smash4PC-v0.1.2-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a7739f3ca0bf09ae005bd150162f207b65d407c5af8e05dd660b904b805fdd71\"",
+    "fetched_at": "2026-12-11T07:32:18.873Z",
+    "description": "Super Smash Bros. for Wii U, natively on Windows: a static recompilation (bring your own game)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-04T04:48:34.000Z",
+    "archived": false
+  }
 }

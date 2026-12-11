@@ -1,18 +1,70 @@
 {
   "repository": "pablocpas/OpenCMR2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2c1f95e12f880f6616c1911ca1e66123a037dd315bb72c4b2949a76d0b7b4c91\"",
+  "fetched_at": "2026-12-11T07:37:18.970Z",
   "tag_name": "v1.9.1",
   "name": "v1.9.1",
   "published_at": "2026-11-24T06:47:22.000Z",
   "assets": [
     {
       "name": "OpenCMR2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2980404,
+      "digest": "sha256:116bd7028aa0fd7e7d17c668702854bdb888ed67009bd636ae4b5f05727309c0",
       "browser_download_url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.9.1/OpenCMR2-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenCMR2-Linux-arm64.tar.gz",
+      "size": 9401233,
+      "digest": "sha256:963881604af75136cdb3a96b34f67f0922fd02e05483699edfc42d39c44cb22d",
+      "browser_download_url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.9.1/OpenCMR2-Linux-arm64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenCMR2-macOS-arm64.zip",
+      "size": 2584334,
+      "digest": "sha256:65bde704cb9588454832ef9f49b81390130880a75bea44dcaf5eec7e9493a133",
+      "browser_download_url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.9.1/OpenCMR2-macOS-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "OpenCMR2-Android.apk",
+      "size": 15289932,
+      "digest": "sha256:e8b3d1f705ccd0833953a80b3e6587de1ade3afae0a08774e42bcf123004acd0",
+      "browser_download_url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.9.1/OpenCMR2-Android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d439e35d0394524b39e4d4b6a65606edf16aa0f9098f1c13d36456599a24a8a9\"",
+    "fetched_at": "2026-12-11T07:37:18.970Z",
+    "description": "Native SDL3 port of Colin McRae Rally 2.0 built from the CMR2Decomp decompilation. No game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "cmr2",
+      "colin-mcrae-rally",
+      "colin-mcrae-rally-2",
+      "cpp",
+      "cross-platform",
+      "decompilation",
+      "game-port",
+      "linux",
+      "macos",
+      "metal",
+      "native-port",
+      "pc-port",
+      "racing-game",
+      "rally",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "source-port",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-07T21:11:04.000Z",
+    "archived": false
+  }
 }

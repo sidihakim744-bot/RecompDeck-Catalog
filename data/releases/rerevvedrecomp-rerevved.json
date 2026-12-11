@@ -1,18 +1,41 @@
 {
   "repository": "ReRevvedRecomp/rerevved",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"502cd5ff4672b8efed765553f32c720d703bdc70352bf8335f9de72faf22d9f1\"",
+  "fetched_at": "2026-12-11T07:38:51.145Z",
   "tag_name": "v0.8.3",
-  "name": "v0.8.3",
+  "name": "ReRevved v0.8.3",
   "published_at": "2026-12-08T07:27:36.000Z",
   "assets": [
     {
       "name": "rerevved-v0.8.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 173291961,
+      "digest": "sha256:0bd31e07d2411a0ac6429f3e450c4ccd79cc7b2aaa43a44209c4b4b946d15c12",
       "browser_download_url": "https://github.com/ReRevvedRecomp/rerevved/releases/download/v0.8.3/rerevved-v0.8.3-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "rerevved-v0.8.3-linux-x64.tar.gz",
+      "size": 196177414,
+      "digest": "sha256:04d6bb25a09f3d7616f5220e62f0a5b35e9af2cb72e8afd70e539a5578320170",
+      "browser_download_url": "https://github.com/ReRevvedRecomp/rerevved/releases/download/v0.8.3/rerevved-v0.8.3-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1726a29351d0a293afd8de8ef811c1de26e608378208e828ffdec577f758fb6d\"",
+    "fetched_at": "2026-12-11T07:38:51.145Z",
+    "description": "A static recomp of Civilization Revolution.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "civilization",
+      "civrev",
+      "recompilation",
+      "rexglue",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-08T14:58:28.000Z",
+    "archived": false
+  }
 }

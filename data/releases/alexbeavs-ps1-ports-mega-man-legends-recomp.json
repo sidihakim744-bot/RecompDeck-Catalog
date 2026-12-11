@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/mega-man-legends-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"da641ed972e681aec5226e5851245f5d1ec181be2f931c48fd44b304fdff95af\"",
+  "fetched_at": "2026-12-11T07:24:37.576Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "mega-man-legends- Recompiled v0.3.8",
   "published_at": "2026-11-15T16:48:57.000Z",
   "assets": [
     {
       "name": "Mega-Man-Legends-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47970574,
+      "digest": "sha256:eac754db85e1c63c3f203b7668b76f44336d53b7c2f6bc4c1441bcf0f026236c",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/mega-man-legends-recomp/releases/download/v0.3.8/Mega-Man-Legends-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Mega-Man-Legends-Recomp-0.3.8-linux-x64.zip",
+      "size": 45776296,
+      "digest": "sha256:6815852ddb38faf26036354a050c614ca4fbb48bd98194d5ffeddcceb6f2deff",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/mega-man-legends-recomp/releases/download/v0.3.8/Mega-Man-Legends-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Mega-Man-Legends-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43056725,
+      "digest": "sha256:14c231c64efaf23a4d12334d5d7fa151b9ae9cfeedf9d3d424bf87bc487b80ef",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/mega-man-legends-recomp/releases/download/v0.3.8/Mega-Man-Legends-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"adbd7437519bb76cf733cd45a3b2be4aeca614f8438e435bc573ec41385ba602\"",
+    "fetched_at": "2026-12-11T07:24:37.576Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:21:53.000Z",
+    "archived": false
+  }
 }

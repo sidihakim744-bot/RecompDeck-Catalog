@@ -1,18 +1,37 @@
 {
   "repository": "jval1972/Rad-X",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0ccc4cd8b043f687476cddc2aff8b293b5a01654f0e267c4c70ba6bbcfdd3120\"",
+  "fetched_at": "2026-12-11T07:32:34.504Z",
   "tag_name": "1.2.21.755",
-  "name": "1.2.21.755",
+  "name": "Version 1.2.21.755",
   "published_at": "2022-05-04T17:39:43.000Z",
   "assets": [
     {
       "name": "RAD_1.2.21.755.r1274_win32.zip",
-      "size": null,
+      "size": 4869931,
       "digest": null,
       "browser_download_url": "https://github.com/jval1972/Rad-X/releases/download/1.2.21.755/RAD_1.2.21.755.r1274_win32.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"76f4b109e99f67c170ff65e1b286896e8fd45b24e99335c30c01db9f63d3d579\"",
+    "fetched_at": "2026-12-11T07:32:34.504Z",
+    "description": "RAD: Remake of the game \"Radix - Beyond the void\"",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "delphi",
+      "delphi-game",
+      "game",
+      "opengl",
+      "radix",
+      "retrogame",
+      "retrogaming",
+      "source-port"
+    ],
+    "pushed_at": "2026-11-10T19:51:15.000Z",
+    "archived": false
+  }
 }

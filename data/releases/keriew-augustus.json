@@ -1,18 +1,49 @@
 {
   "repository": "Keriew/augustus",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"20c57a50676e71ca61ddef4d5c53bcbf90e9eb8f8bb91507807b42c1e04673d5\"",
+  "fetched_at": "2026-12-11T07:32:50.321Z",
   "tag_name": "v4.0.0",
-  "name": "v4.0.0",
+  "name": "4.0.0",
   "published_at": "2023-12-28T13:18:10.000Z",
   "assets": [
     {
       "name": "augustus-4.0.0-windows.zip",
-      "size": null,
+      "size": 25743052,
       "digest": null,
       "browser_download_url": "https://github.com/Keriew/augustus/releases/download/v4.0.0/augustus-4.0.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "augustus-4.0.0-linux.AppImage",
+      "size": 21001408,
+      "digest": null,
+      "browser_download_url": "https://github.com/Keriew/augustus/releases/download/v4.0.0/augustus-4.0.0-linux.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "augustus-4.0.0-mac.dmg",
+      "size": 17260006,
+      "digest": null,
+      "browser_download_url": "https://github.com/Keriew/augustus/releases/download/v4.0.0/augustus-4.0.0-mac.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "augustus-4.0.0-android.apk",
+      "size": 23630654,
+      "digest": null,
+      "browser_download_url": "https://github.com/Keriew/augustus/releases/download/v4.0.0/augustus-4.0.0-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6015afd06d7db593cc5068ade8e366e8c4f3a252b81c59b622fe5fa8cb7f917a\"",
+    "fetched_at": "2026-12-11T07:32:50.321Z",
+    "description": "An open source re-implementation of Caesar III",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T17:50:51.000Z",
+    "archived": false
+  }
 }

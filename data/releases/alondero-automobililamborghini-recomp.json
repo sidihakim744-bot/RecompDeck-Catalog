@@ -1,10 +1,46 @@
 {
   "repository": "alondero/automobililamborghini-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"59d055a5b4718a5c2ff480bafa00521d0fa3674f6e53d814cd7a28715cbec348\"",
+  "fetched_at": "2026-12-11T07:24:50.620Z",
   "tag_name": "v0.12.0",
-  "name": "v0.12.0",
+  "name": "Automobili Lamborghini Recompiled v0.12.0",
   "published_at": "2026-12-09T19:18:06.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "lamborghini-recomp-0.12.0-windows-x64.zip",
+      "size": 40784870,
+      "digest": "sha256:95dc62620f01a87f69528f46ee25dcaf47f0e4cd01ed72a250ad5de5c8369863",
+      "browser_download_url": "https://github.com/alondero/automobililamborghini-recomp/releases/download/v0.12.0/lamborghini-recomp-0.12.0-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "lamborghini-recomp-0.12.0-linux-x64.tar.gz",
+      "size": 26486562,
+      "digest": "sha256:4c8638fb496ac2e34106aa143b9801e22f60e7db45c647de12de31aecd7f59ea",
+      "browser_download_url": "https://github.com/alondero/automobililamborghini-recomp/releases/download/v0.12.0/lamborghini-recomp-0.12.0-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "lamborghini-recomp-0.12.0-android-arm64.apk",
+      "size": 8908575,
+      "digest": "sha256:ec2bbaf674f941eedaba9b973c0c9656f0f4c5d906ce57f65808f10461f975f5",
+      "browser_download_url": "https://github.com/alondero/automobililamborghini-recomp/releases/download/v0.12.0/lamborghini-recomp-0.12.0-android-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"67f7dd7ea23b061090b71f75874cfc7bf657638f393890c4e96b9fa2a391776b\"",
+    "fetched_at": "2026-12-11T07:24:50.620Z",
+    "description": "Static Recompilation of Automobili Lamborghini for the N64",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "n64",
+      "nintendo",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-10T07:06:49.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,32 @@
 {
   "repository": "tools81/the-apprentice-static-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e290359c96274f5a9cc96e0b719a28607df69b6d2dce79df226febfa8e51cea1\"",
+  "fetched_at": "2026-12-11T07:42:28.809Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "The Apprentice 1.0.0",
   "published_at": "2026-11-10T03:26:47.000Z",
   "assets": [
     {
       "name": "Apprentice-1.0.0-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 1888772,
+      "digest": "sha256:4a0c19a31aa769ee84d97906d795d433f147b61ea486abfd06ae490edfe3b124",
       "browser_download_url": "https://github.com/tools81/the-apprentice-static-recomp/releases/download/v1.0.0/Apprentice-1.0.0-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c782a3c5a20572011fa3a9a3cccf8d56c422f698a057897fab6f80baf6fc9178\"",
+    "fetched_at": "2026-12-11T07:42:28.809Z",
+    "description": "Static recompilation of The Apprentice (Philips CD-i) for Windows - tools and runtime only, build from your own disc",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cd-i",
+      "philips-cdi",
+      "recompilation"
+    ],
+    "pushed_at": "2026-11-10T03:26:44.000Z",
+    "archived": false
+  }
 }

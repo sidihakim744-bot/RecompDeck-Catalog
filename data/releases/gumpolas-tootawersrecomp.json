@@ -1,18 +1,35 @@
 {
   "repository": "Gumpolas/TooTawersRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"db11e5eb5bfa336f262f627671dbf734abe095fd2ed1e2cc1d6884a42ad79009\"",
+  "fetched_at": "2026-12-11T07:30:23.600Z",
   "tag_name": "2.0.4",
   "name": "2.0.4",
   "published_at": "2026-12-08T00:13:39.000Z",
   "assets": [
     {
       "name": "TwoTowers-Recompiled-v2.0.4-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 181362704,
+      "digest": "sha256:34dae54eb8b603f520d97f83cf3de465872eaf1de1df6a878bad2f465134f466",
       "browser_download_url": "https://github.com/Gumpolas/TooTawersRecomp/releases/download/2.0.4/TwoTowers-Recompiled-v2.0.4-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TwoTowers-Recompiled-v2.0.4-linux-x86_64.tar.gz",
+      "size": 181246812,
+      "digest": "sha256:e8f291719a113973fc98e8a1a7b551573863abe844253cac3d1d11eafb172573",
+      "browser_download_url": "https://github.com/Gumpolas/TooTawersRecomp/releases/download/2.0.4/TwoTowers-Recompiled-v2.0.4-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c91541cf082d73c6c07ee1e5d9bb8c8842525a61a71720c1d148bca5b47cc420\"",
+    "fetched_at": "2026-12-11T07:30:23.600Z",
+    "description": "A native Windows PC port of The Lord of the Rings: The Two Towers (Xbox, USA, 2002), made by static recompilation. It needs your own copy of the game, either the disc image (ISO) or an extracted folder. No game data is included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T21:54:50.000Z",
+    "archived": false
+  }
 }

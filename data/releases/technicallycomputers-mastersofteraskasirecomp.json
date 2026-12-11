@@ -1,18 +1,42 @@
 {
   "repository": "TechnicallyComputers/MastersOfTerasKasiRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"38aa5eba5b4e4dd14d2f1409ccaeecb5630a07d47aa1a8115a8c8b5a06610372\"",
+  "fetched_at": "2026-12-11T07:41:21.678Z",
   "tag_name": "v0.3.17",
-  "name": "v0.3.17",
+  "name": "Masters of Teras Kasi Recompiled v0.3.17",
   "published_at": "2026-10-01T06:29:20.000Z",
   "assets": [
     {
       "name": "motk-0.3.17-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 29839994,
+      "digest": "sha256:3c22d09aab5a0305ec8964603d0db483d29017bbc25d121cd278fff7e1e60cdb",
       "browser_download_url": "https://github.com/TechnicallyComputers/MastersOfTerasKasiRecomp/releases/download/v0.3.17/motk-0.3.17-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "motk-0.3.17-linux-x64.zip",
+      "size": 52196093,
+      "digest": "sha256:c65e0bdd595581a4094b385b42a65f66584dce54b6654b1801853acd4feaa1bf",
+      "browser_download_url": "https://github.com/TechnicallyComputers/MastersOfTerasKasiRecomp/releases/download/v0.3.17/motk-0.3.17-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "motk-0.3.17-macos-arm64.zip",
+      "size": 27988700,
+      "digest": "sha256:e5ba403e136e76662c42a709ad1178f4a8c96ecc85c7449baa175a517fa7731a",
+      "browser_download_url": "https://github.com/TechnicallyComputers/MastersOfTerasKasiRecomp/releases/download/v0.3.17/motk-0.3.17-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9ab689d419e53818250951e75167c2cef3443080e5287b9ace34ad3deab6ae44\"",
+    "fetched_at": "2026-12-11T07:41:21.678Z",
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-10T07:57:25.000Z",
+    "archived": false
+  }
 }

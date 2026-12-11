@@ -1,18 +1,28 @@
 {
   "repository": "Barthes-Recompiled/Barthes-Launcher",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8075e24e7e2d8fbf452c715c0c9321ad9b87f4abdbf833e936aefba4d0972a97\"",
+  "fetched_at": "2026-12-11T07:25:33.934Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "Barthes Launcher 1.1.0",
   "published_at": "2026-11-01T09:35:00.000Z",
   "assets": [
     {
       "name": "BarthesLauncher-windows-1.1.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 924190,
+      "digest": "sha256:a8899c66acbf38e9add3953aac7af64fa0f0eb5f6b55edb4dcf933d51dda44ea",
       "browser_download_url": "https://github.com/Barthes-Recompiled/Barthes-Launcher/releases/download/v1.1.0/BarthesLauncher-windows-1.1.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"019f035b48bee2488e459a7ff55965476f874bbfb11e161867a54344f5ce5585\"",
+    "fetched_at": "2026-12-11T07:25:33.934Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-01T09:07:15.000Z",
+    "archived": false
+  }
 }

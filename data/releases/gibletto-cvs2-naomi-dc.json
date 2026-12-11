@@ -1,25 +1,35 @@
 {
   "repository": "gibletto/cvs2-naomi-dc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e4234a6a7a4b528e752df6cb1ba5c394fcd0f186bfbe23241e507264d79d8473\"",
+  "fetched_at": "2026-12-11T07:29:48.976Z",
   "tag_name": "0.9",
   "name": "0.9",
   "published_at": "2026-12-09T15:42:59.000Z",
   "assets": [
     {
       "name": "cvs2-windows-0.9.zip",
-      "size": null,
-      "digest": null,
+      "size": 8613336,
+      "digest": "sha256:26399dc1264d539f204736bb3d73f661e1a451f219ec6dcc240f346a06670030",
       "browser_download_url": "https://github.com/gibletto/cvs2-naomi-dc/releases/download/0.9/cvs2-windows-0.9.zip",
       "platform": "windows"
     },
     {
       "name": "cvs2-linux-0.9.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 6455992,
+      "digest": "sha256:e09f287d20f1c27cae07e16e6a6ae90b268c19c6371bacdda9b6eb5608a29c83",
       "browser_download_url": "https://github.com/gibletto/cvs2-naomi-dc/releases/download/0.9/cvs2-linux-0.9.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bab3d9bc93f9cf16aa0257cb08cd0eff414bdd13f827deddd0f5d4270770e0ae\"",
+    "fetched_at": "2026-12-11T07:29:48.976Z",
+    "description": "100% Byte Matching Decompilation and ports of NAOMI Game Capcom Vs. SNK 2",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T17:46:33.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "mstan/EmeraldRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5baf7a9a21dd7abbc7c16f3f550356b1b245a6e5a0f3690e87f5e8ed89726dbd\"",
+  "fetched_at": "2026-12-11T07:35:13.143Z",
   "tag_name": "v0.1.9",
-  "name": "v0.1.9",
+  "name": "Pokémon Emerald Version v0.1.9 - Windows x64",
   "published_at": "2026-12-05T18:39:31.000Z",
   "assets": [
     {
-      "name": "EmeraldRecomp-linux-x86_64-v0.1.7.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/EmeraldRecomp/releases/download/v0.1.9/EmeraldRecomp-linux-x86_64-v0.1.7.AppImage",
-      "platform": "linux"
+      "name": "EmeraldRecomp-emerald-windows-x64-v0.1.9.zip",
+      "size": 106880945,
+      "digest": "sha256:a9ea921aa937debb12981ece7dd24ba1311e039585adac6e9229b7ee45f505cd",
+      "browser_download_url": "https://github.com/mstan/EmeraldRecomp/releases/download/v0.1.9/EmeraldRecomp-emerald-windows-x64-v0.1.9.zip",
+      "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"42379d9d9e631d48c0243bb99a2018475898ea28127dc393566341a0a1b7d523\"",
+    "fetched_at": "2026-12-11T07:35:13.143Z",
+    "description": "Pokémon Emerald recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T07:11:16.000Z",
+    "archived": false
+  }
 }

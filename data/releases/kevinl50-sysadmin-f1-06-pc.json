@@ -1,18 +1,40 @@
 {
   "repository": "KevinL50-sysadmin/F1-06-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9b58145a771d12c027937caa2bac97135ce1c042758005ad843796b1a205443b\"",
+  "fetched_at": "2026-12-11T07:32:53.030Z",
   "tag_name": "v1.3.0",
-  "name": "v1.3.0",
+  "name": "F1 06 PC v1.3.0",
   "published_at": "2026-12-02T17:40:10.000Z",
   "assets": [
     {
       "name": "F1-06-PC-v1.3.0-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 52276982,
+      "digest": "sha256:03886d4f54e0e394cf74dbaafaad276fc4a6de79d09f428743dd363348bd5a3a",
       "browser_download_url": "https://github.com/KevinL50-sysadmin/F1-06-PC/releases/download/v1.3.0/F1-06-PC-v1.3.0-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1fd6354f37d1d76c1c44582e4657da72ca2a2d45ec8290913c648a71658abe3b\"",
+    "fetched_at": "2026-12-11T07:32:53.030Z",
+    "description": "Native Windows port of Formula One 06 (PS2, PAL) by static recompilation. GPU rendering, PC options in the game's menus, wheel support, photo mode. Free fan project, not affiliated; bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "cpp",
+      "fan-project",
+      "game-port",
+      "pc-port",
+      "ps2",
+      "ps2recomp",
+      "racing-game",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-02T17:40:10.000Z",
+    "archived": false
+  }
 }

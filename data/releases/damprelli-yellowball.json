@@ -1,18 +1,28 @@
 {
   "repository": "Damprelli/YellowBall",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8a9ac7b18a2665bec11d8edcfcc5881b55c220b4123185139c6d840e27c5ee21\"",
+  "fetched_at": "2026-12-11T07:27:26.447Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "Versao 1.0.1",
   "published_at": "2026-12-01T10:24:46.000Z",
   "assets": [
     {
       "name": "YellowBall-v1.0.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1345280,
+      "digest": "sha256:23121c50b21246790e027ee15226183f1c3652b34b1808cb16d77fcc251b111b",
       "browser_download_url": "https://github.com/Damprelli/YellowBall/releases/download/v1.0.1/YellowBall-v1.0.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ad04a1e40c7fa0b9a9a71df0d572f13fb0906774097e877277b757e8fb38f013\"",
+    "fetched_at": "2026-12-11T07:27:26.447Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-02T22:39:30.000Z",
+    "archived": false
+  }
 }

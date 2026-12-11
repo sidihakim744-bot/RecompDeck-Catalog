@@ -1,18 +1,40 @@
 {
   "repository": "0xCydral/bloodborne_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0fefff0d495742fc557bd007518a38b7691d6b7ba90dce5377e54aa59efeb1d3\"",
+  "fetched_at": "2026-12-11T07:23:41.303Z",
   "tag_name": "windows-v1.7.1",
-  "name": "windows-v1.7.1",
+  "name": "Bloodborne for Windows 1.7.1",
   "published_at": "2026-10-10T17:55:03.000Z",
   "assets": [
     {
       "name": "bbport-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 166395569,
+      "digest": "sha256:4d8a4cfceff82c737fce2efaf7d08d9f8036038e892f7f356c11c4f9e7738a04",
       "browser_download_url": "https://github.com/0xCydral/bloodborne_pc/releases/download/windows-v1.7.1/bbport-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fc291def28cfae44b01656de4dfdd201c6606e7109df2bbd3897710fe5878d49\"",
+    "fetched_at": "2026-12-11T07:23:41.303Z",
+    "description": "Bloodborne running natively on Windows 10 and 11 from your own PS4 copy: a launcher, DLSS, FSR 4 and XeSS upscaling, frame generation, keyboard and mouse, and mods.",
+    "homepage": "https://github.com/0xCydral/bloodborne_pc/releases/latest",
+    "license": "GPL-2.0",
+    "topics": [
+      "bloodborne",
+      "dlss",
+      "frame-generation",
+      "fsr",
+      "game-launcher",
+      "pc-port",
+      "ps4",
+      "shadps4",
+      "vulkan",
+      "windows",
+      "xess"
+    ],
+    "pushed_at": "2026-11-23T19:41:14.000Z",
+    "archived": false
+  }
 }

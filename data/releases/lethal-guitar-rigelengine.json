@@ -1,18 +1,42 @@
 {
   "repository": "lethal-guitar/RigelEngine",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d736a3578130b1037c262f12299e77325988aab21f052961ed1027e2595095c7\"",
+  "fetched_at": "2026-12-11T07:33:25.577Z",
   "tag_name": "v0.9.1",
-  "name": "v0.9.1",
+  "name": "v0.9.1 (stable)",
   "published_at": "2022-12-10T17:55:58.000Z",
   "assets": [
     {
       "name": "rigelengine_win_x64.zip",
-      "size": null,
+      "size": 2361055,
       "digest": null,
       "browser_download_url": "https://github.com/lethal-guitar/RigelEngine/releases/download/v0.9.1/rigelengine_win_x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2ccf8d4f904601fce836dd76b8837f428e4f3531cd9cf1ad190d1c8014213308\"",
+    "fetched_at": "2026-12-11T07:33:25.577Z",
+    "description": "A modern re-implementation of the classic DOS game Duke Nukem II",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "cpp",
+      "cpp17",
+      "cross-platform",
+      "entity-component-system",
+      "game",
+      "game-2d",
+      "game-engine",
+      "game-engine-2d",
+      "modern-cpp",
+      "opengl",
+      "retrogaming",
+      "reverse-engineering",
+      "sdl2"
+    ],
+    "pushed_at": "2026-11-15T19:12:43.000Z",
+    "archived": false
+  }
 }

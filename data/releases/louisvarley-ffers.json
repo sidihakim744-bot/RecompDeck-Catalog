@@ -1,18 +1,42 @@
 {
   "repository": "louisvarley/ffers",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bbe025f4315c545221bc6b0aaeaebf7bceaef771ea862cfa4bb55577ecdb9814\"",
+  "fetched_at": "2026-12-11T07:33:43.076Z",
   "tag_name": "v0.9.30",
-  "name": "v0.9.30",
+  "name": "ffe-rs 0.9.30",
   "published_at": "2026-12-06T20:23:14.000Z",
   "assets": [
     {
       "name": "MyRecomp-v0.9.30-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 71790187,
+      "digest": "sha256:1dbf6d2334c09e33d49184da5c26e49b060060e8fe452f41c15279ecdc5ba4ca",
       "browser_download_url": "https://github.com/louisvarley/ffers/releases/download/v0.9.30/MyRecomp-v0.9.30-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MyRecomp-v0.9.30-x86_64.AppImage",
+      "size": 72854008,
+      "digest": "sha256:84d5d8b11c39843b15d88210c96b63188c5faaeb67f9daac8ae59c427263e56f",
+      "browser_download_url": "https://github.com/louisvarley/ffers/releases/download/v0.9.30/MyRecomp-v0.9.30-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "MyRecomp-v0.9.30-macOS.zip",
+      "size": 70373048,
+      "digest": "sha256:15969d38afeec86fd3510e916e51eaa1d966c750e596a86341b7e87eb384c0cf",
+      "browser_download_url": "https://github.com/louisvarley/ffers/releases/download/v0.9.30/MyRecomp-v0.9.30-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"60c10a35252399897679b7ab27ab450e0b67248b51859c51697e559ca9c812f0\"",
+    "fetched_at": "2026-12-11T07:33:43.076Z",
+    "description": "A rust implemention of Frontier First Encounters : Elite 3",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T20:23:13.000Z",
+    "archived": false
+  }
 }

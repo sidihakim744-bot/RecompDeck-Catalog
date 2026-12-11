@@ -1,32 +1,49 @@
 {
   "repository": "blitzrecomp/newblitz",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ab9d9a49c440ff740a1b55ffdd5162a80239ede116a7ccbfd92cb4cb1cbec3d2\"",
+  "fetched_at": "2026-12-11T07:25:56.177Z",
   "tag_name": "v1.0.12",
-  "name": "v1.0.12",
+  "name": "New Blitz 1.0.12",
   "published_at": "2026-12-09T18:01:20.000Z",
   "assets": [
     {
       "name": "NewBlitz-v1.0.12-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 77863585,
+      "digest": "sha256:7a23835bdb164a6bd98c775d0fcd6434b832f47544c95ac53fde54c2c3f49f68",
       "browser_download_url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.12/NewBlitz-v1.0.12-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "NewBlitz-v1.0.12-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 66958029,
+      "digest": "sha256:2d2a6c6bfc6ed9ecfe88e6bc468e2c15662bf873cf73f893eb15f66ea29b0960",
       "browser_download_url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.12/NewBlitz-v1.0.12-Linux-x64.tar.gz",
       "platform": "linux"
     },
     {
+      "name": "NewBlitz-v1.0.12-macOS-arm64.zip",
+      "size": 68671532,
+      "digest": "sha256:eb1ba33dd8227bbb141a2d9a270713cac8e0071f25c34dad90d927fe9bbdeb79",
+      "browser_download_url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.12/NewBlitz-v1.0.12-macOS-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "NewBlitz-Android.apk",
-      "size": null,
-      "digest": null,
+      "size": 44873333,
+      "digest": "sha256:b2b6931f2773629c402c59f4c20dd01978b3c6a276d3b257d61af39c7fc08228",
       "browser_download_url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.12/NewBlitz-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ff027515c6379fc625868982e8700f18a6c869c9171a0b36076cb8b152157936\"",
+    "fetched_at": "2026-12-11T07:25:56.177Z",
+    "description": "New Blitz 2027: NFL Blitz 2000 rebuilt to run natively (N64Recomp). Bring your own cartridge.",
+    "homepage": "https://newblitz.com",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T19:27:12.000Z",
+    "archived": false
+  }
 }

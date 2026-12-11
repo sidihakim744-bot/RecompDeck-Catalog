@@ -1,18 +1,49 @@
 {
   "repository": "dos-ise/settlers-remake",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"da6cfb92a4f3faaf1181db03a6231d61358398628c3a5f16396fd27e75731de0\"",
+  "fetched_at": "2026-12-11T07:28:10.870Z",
   "tag_name": "v0.7.0.3",
   "name": "v0.7.0.3",
   "published_at": "2026-11-05T07:41:14.000Z",
   "assets": [
     {
       "name": "JSettlers-0.7.0.3-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 106196220,
+      "digest": "sha256:18a20a885a70d6dc19bc4f021b0840617cc316dbd96be8508a0c88ca7d71d98e",
       "browser_download_url": "https://github.com/dos-ise/settlers-remake/releases/download/v0.7.0.3/JSettlers-0.7.0.3-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "JSettlers-0.7.0.3-linux.zip",
+      "size": 109737102,
+      "digest": "sha256:bdbcaa010485befccc89a329c35c4946b6a9785e3922df35a6d248b13fe64d6b",
+      "browser_download_url": "https://github.com/dos-ise/settlers-remake/releases/download/v0.7.0.3/JSettlers-0.7.0.3-linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "JSettlers-1.7.0-macos.zip",
+      "size": 104535960,
+      "digest": "sha256:45ee5db779bb861d7435b75969b29134e11ecc98e31a8bab4aa000a59da91026",
+      "browser_download_url": "https://github.com/dos-ise/settlers-remake/releases/download/v0.7.0.3/JSettlers-1.7.0-macos.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "JSettlers-Android.apk",
+      "size": 13671082,
+      "digest": "sha256:f1c928d33420324dee56fc499b3bd5a00d2397684193b3e6552a7226a0317c66",
+      "browser_download_url": "https://github.com/dos-ise/settlers-remake/releases/download/v0.7.0.3/JSettlers-Android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f67a69fed16b9b7952d22136442fe0060dd6597d90346d4910a1afa951d27c4e\"",
+    "fetched_at": "2026-12-11T07:28:10.870Z",
+    "description": "A Remake of \"The Settlers III\" for Windows, Linux and Android",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-05T07:38:42.000Z",
+    "archived": false
+  }
 }

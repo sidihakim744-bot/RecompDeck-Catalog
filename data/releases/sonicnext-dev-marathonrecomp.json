@@ -1,18 +1,55 @@
 {
   "repository": "sonicnext-dev/MarathonRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3766c93c46cc15de905cc6ed798c3201dac2d233e6bd63230253b2e0a308fb65\"",
+  "fetched_at": "2026-12-11T07:40:22.366Z",
   "tag_name": "v1.0.1",
   "name": "v1.0.1",
   "published_at": "2026-12-03T01:13:03.000Z",
   "assets": [
     {
       "name": "MarathonRecomp-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 39784674,
+      "digest": "sha256:0f6cf1c190bfdfdd8ea7076172522ef277de9d6897dcdd092c452c0cfb71a7c2",
       "browser_download_url": "https://github.com/sonicnext-dev/MarathonRecomp/releases/download/v1.0.1/MarathonRecomp-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MarathonRecomp-Flatpak-x86_64.zip",
+      "size": 26277252,
+      "digest": "sha256:2b1937b350e37c6de15bc6a7a7562b1609891522948da98bc746ede44f3aa06d",
+      "browser_download_url": "https://github.com/sonicnext-dev/MarathonRecomp/releases/download/v1.0.1/MarathonRecomp-Flatpak-x86_64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "MarathonRecomp-macOS-arm64.zip",
+      "size": 41460870,
+      "digest": "sha256:874e56f594fca85ca9b5d9db3f03286b2722ef2215ecd775e091259059d5af26",
+      "browser_download_url": "https://github.com/sonicnext-dev/MarathonRecomp/releases/download/v1.0.1/MarathonRecomp-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1d892ac930226619d619ddfef8180f45f72c061648a0977a90344094aa944f56\"",
+    "fetched_at": "2026-12-11T07:40:22.366Z",
+    "description": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "06",
+      "pc",
+      "recomp",
+      "recompilation",
+      "sonic",
+      "sonic-06",
+      "sonic-2006",
+      "sonic-next-gen",
+      "sonic-the-hedgehog",
+      "sonic06",
+      "sonic2006",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-09T20:28:00.000Z",
+    "archived": false
+  }
 }

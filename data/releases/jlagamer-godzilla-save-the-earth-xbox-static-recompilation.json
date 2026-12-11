@@ -1,25 +1,35 @@
 {
   "repository": "JLAgamer/Godzilla-Save-the-Earth-Xbox-static-recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0ae8bc79acccbdbef263f1ebd8d2f64e51c3ff1ba362233d6efc638e3ef2d3af\"",
+  "fetched_at": "2026-12-11T07:32:00.062Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "v0.3.1: Fix choppy audio on slower PCs",
   "published_at": "2026-12-09T21:29:32.000Z",
   "assets": [
     {
       "name": "GodzillaSTE-Recomp-v0.3.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13830703,
+      "digest": "sha256:4bbe36b5f9793460b8b6665cf8f6d9b72f329ce29117862537c6b8b98b132f12",
       "browser_download_url": "https://github.com/JLAgamer/Godzilla-Save-the-Earth-Xbox-static-recompilation/releases/download/v0.3.1/GodzillaSTE-Recomp-v0.3.1-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "GodzillaSTE-Recomp-v0.3.1-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9234365,
+      "digest": "sha256:7580d5b5fefe88296e904b7c7dfd247b262ed457920616f62eba74d1894ffecf",
       "browser_download_url": "https://github.com/JLAgamer/Godzilla-Save-the-Earth-Xbox-static-recompilation/releases/download/v0.3.1/GodzillaSTE-Recomp-v0.3.1-Linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d569a2fde7e9aab287570d59550adb4733b80c5d5de6cc369769d4cd25db3794\"",
+    "fetched_at": "2026-12-11T07:32:00.062Z",
+    "description": "A native Windows port of the Xbox version of Godzilla: Save the Earth (2004), made by statically recompiling the game's default.xbe into C with the xboxrecomp toolkit and running it on a Direct3D 11 renderer.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T21:29:31.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "ThreeToucansInATrenchcoat/SpaceStationSiliconValley-PCPort",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e1fefd280e00780319e6c999efd4b3aa17234216d9385935887038c4a36dfd5c\"",
+  "fetched_at": "2026-12-11T07:42:15.618Z",
   "tag_name": "v2026.11.26-build7.2",
-  "name": "v2026.11.26-build7.2",
+  "name": "Space Station Silicon Valley Recompiled - Build 7.2 (v2026.11.26-build7.2)",
   "published_at": "2026-11-26T08:32:53.000Z",
   "assets": [
     {
       "name": "SSSVRecompiled-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 82576461,
+      "digest": "sha256:c543b01043f6b95784b4a8fedbdf445a4c5769f81c6fe6c50ac5337865a94e14",
       "browser_download_url": "https://github.com/ThreeToucansInATrenchcoat/SpaceStationSiliconValley-PCPort/releases/download/v2026.11.26-build7.2/SSSVRecompiled-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SSSVRecompiled-Linux-x64.tar.gz",
+      "size": 72377073,
+      "digest": "sha256:1f3679bca405f3076d506bd4a20828c5233d938c8c551ecaac5600f8cecb13d0",
+      "browser_download_url": "https://github.com/ThreeToucansInATrenchcoat/SpaceStationSiliconValley-PCPort/releases/download/v2026.11.26-build7.2/SSSVRecompiled-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"95795fb408de605163adcd5940d8b482bb76e820ff223be1ec93da5c99a372e5\"",
+    "fetched_at": "2026-12-11T07:42:15.618Z",
+    "description": "Widescreen scaling, intro fixes, HD text and HUD improvements for Space Station Silicon Valley: Recompiled. Based on Cellenseres/SSSV_Recomp.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-26T08:32:53.000Z",
+    "archived": false
+  }
 }

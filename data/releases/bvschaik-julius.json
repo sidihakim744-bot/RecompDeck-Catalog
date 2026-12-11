@@ -1,18 +1,53 @@
 {
   "repository": "bvschaik/julius",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"39e48263c9918b246570548b78ff4e9d957f36f911ba1840a3f95cad91ef2dba\"",
+  "fetched_at": "2026-12-11T07:26:20.376Z",
   "tag_name": "v1.8.0",
-  "name": "v1.8.0",
+  "name": "Julius 1.8.0",
   "published_at": "2025-07-31T17:46:57.000Z",
   "assets": [
     {
       "name": "julius-1.8.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 1738805,
+      "digest": "sha256:1ccfd0660f33e39d2ec23f192f6a9d1aff76267ba2b1ec6d31651de3bfdc12c5",
       "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "julius-1.8.0-linux-x86_64.zip",
+      "size": 743465,
+      "digest": "sha256:0e7fa24b52c068d906e9635ee6b9d88f18829193ac724ae704598f0433a20f53",
+      "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-linux-x86_64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "julius-1.8.0-mac.dmg",
+      "size": 5340503,
+      "digest": "sha256:457686314e1c4b819f1d7fd9af0b1edf63f072832d1aa01366bec4f481a88d93",
+      "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-mac.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "julius-1.8.0-android.apk",
+      "size": 9323591,
+      "digest": "sha256:f5a0226e458da9f75efa4f704c0e654ed3ea764c468079b90c39cdf5d4856adb",
+      "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"348ef221fd49c18c0298952d936199a7293adb0bc76e2a19cca723b5e7140205\"",
+    "fetched_at": "2026-12-11T07:26:20.376Z",
+    "description": "An open source re-implementation of Caesar III",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [
+      "citybuilder",
+      "clone",
+      "game"
+    ],
+    "pushed_at": "2026-11-29T19:05:31.000Z",
+    "archived": false
+  }
 }

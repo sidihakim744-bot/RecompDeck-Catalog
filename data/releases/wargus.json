@@ -1,18 +1,37 @@
 {
   "repository": "Wargus/wargus",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a409e92e4d16d7b13a71403fd0c392feb2862fb8c5bffa0f41b02222fb9a904c\"",
+  "fetched_at": "2026-12-11T07:43:27.088Z",
   "tag_name": "v3.3.2",
   "name": "v3.3.2",
   "published_at": "2022-08-10T18:47:27.000Z",
   "assets": [
     {
+      "name": "Wargus-3.3.2.exe",
+      "size": 46927092,
+      "digest": null,
+      "browser_download_url": "https://github.com/Wargus/wargus/releases/download/v3.3.2/Wargus-3.3.2.exe",
+      "platform": "windows"
+    },
+    {
       "name": "Wargus-portable-3.3.2.exe",
-      "size": null,
+      "size": 46900441,
       "digest": null,
       "browser_download_url": "https://github.com/Wargus/wargus/releases/download/v3.3.2/Wargus-portable-3.3.2.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cf7260b635dde05be63f9b7d7a8ebda546cbadecc79732e1341c944c09fb9673\"",
+    "fetched_at": "2026-12-11T07:43:27.088Z",
+    "description": "Importer and scripts for Warcraft II: Tides of Darkness, the expansion Beyond the Dark Portal, and Aleonas Tales",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "help-wanted"
+    ],
+    "pushed_at": "2026-11-16T13:45:37.000Z",
+    "archived": false
+  }
 }

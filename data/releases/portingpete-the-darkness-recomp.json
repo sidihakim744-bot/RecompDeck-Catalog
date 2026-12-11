@@ -1,18 +1,35 @@
 {
   "repository": "portingpete/The-Darkness-Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:37:55.388Z",
   "tag_name": "v0.1.10",
-  "name": "v0.1.10",
+  "name": "v0.1.10: Experimental movement and sliders",
   "published_at": "2026-11-12T03:54:30.000Z",
   "assets": [
     {
       "name": "The-Darkness-Recomp-v0.1.10-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 41776055,
+      "digest": "sha256:46773f866bbbaac51fec5f958d2dc7dcdc8cc7624503fbee771e7e89eb07dec3",
       "browser_download_url": "https://github.com/portingpete/The-Darkness-Recomp/releases/download/v0.1.10/The-Darkness-Recomp-v0.1.10-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "The-Darkness-Recomp-v0.1.10-steam-deck-x86_64.AppImage",
+      "size": 40880632,
+      "digest": "sha256:ae91e5320a396748a289c5b4495178de345fc2269decea142847048b72c52497",
+      "browser_download_url": "https://github.com/portingpete/The-Darkness-Recomp/releases/download/v0.1.10/The-Darkness-Recomp-v0.1.10-steam-deck-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a413ed3a235b5548a33565db18ad6d83d77fdabe4ced26e1de09a0b704920997\"",
+    "fetched_at": "2026-12-11T07:37:55.388Z",
+    "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T04:27:47.000Z",
+    "archived": false
+  }
 }

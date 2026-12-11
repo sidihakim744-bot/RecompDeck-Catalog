@@ -1,18 +1,28 @@
 {
   "repository": "imalti0r/uo-pc-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7d7315030a784a9012866841e8ed76e9aa993c71b4e6749ae94602eb16668600\"",
+  "fetched_at": "2026-12-11T07:31:08.245Z",
   "tag_name": "v0.1.0-alpha.2",
-  "name": "v0.1.0-alpha.2",
+  "name": "Unicorn Overlord PC Recomp 0.1.0-alpha.2",
   "published_at": "2026-11-14T14:21:01.000Z",
   "assets": [
     {
       "name": "UO-Setup-0.1.0-alpha.2-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 174520535,
+      "digest": "sha256:548a16d1a6c7baf7bac273bf2072e80d0d127fda5eeaacf91647c1c68bdccafb",
       "browser_download_url": "https://github.com/imalti0r/uo-pc-recomp/releases/download/v0.1.0-alpha.2/UO-Setup-0.1.0-alpha.2-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"183678efc3a7451fa42107cb03a579da7ee1ae1645ff7b90204697a71572c760\"",
+    "fetched_at": "2026-12-11T07:31:08.245Z",
+    "description": "Unicorn Overlord 1.05 on Windows: static recompilation with a Vulkan renderer, DLSS/FSR output scaling and a setup that builds the game from your own files. Game files not included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-14T14:22:04.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "RadiatorTwo/expendable_rust",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1d6149452dc3c237390ea81ea3801f560701a756a1d07e33c801115f27b13f3e\"",
+  "fetched_at": "2026-12-11T07:38:21.829Z",
   "tag_name": "v0.2.2",
   "name": "v0.2.2",
   "published_at": "2026-12-08T19:39:25.000Z",
   "assets": [
     {
       "name": "expendable_rust-v0.2.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6859659,
+      "digest": "sha256:80f7352049db8c2d624516e6668a74e4226c4b694594b1b9030f2011ad89c197",
       "browser_download_url": "https://github.com/RadiatorTwo/expendable_rust/releases/download/v0.2.2/expendable_rust-v0.2.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "expendable_rust-v0.2.2-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9028954,
+      "digest": "sha256:08c1526e0e42f67d03b45ae42bc361b188c7347bfb74bd847eb3665d49f519dd",
       "browser_download_url": "https://github.com/RadiatorTwo/expendable_rust/releases/download/v0.2.2/expendable_rust-v0.2.2-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"062e709347a26fdecf61bdc2a1ca4da34dbdefaf92ccb6d95780425ffbb0bbd1\"",
+    "fetched_at": "2026-12-11T07:38:21.829Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T00:20:57.000Z",
+    "archived": false
+  }
 }

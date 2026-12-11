@@ -1,18 +1,44 @@
 {
   "repository": "jillsandwich1998/reGH2",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:31:55.409Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "reGH2 0.3.0",
   "published_at": "2026-12-07T21:41:45.000Z",
   "assets": [
     {
       "name": "reGH2-Setup-0.3.0.exe",
-      "size": null,
-      "digest": null,
+      "size": 80842564,
+      "digest": "sha256:cc97523c134009920973d0424f93b1208d729b6e556c579bb13be5a70da8403e",
       "browser_download_url": "https://github.com/jillsandwich1998/reGH2/releases/download/v0.3.0/reGH2-Setup-0.3.0.exe",
       "platform": "windows"
+    },
+    {
+      "name": "reGH2-x86_64.AppImage",
+      "size": 183077368,
+      "digest": "sha256:69f9ae9cedb1e9f8d05fe933704887b1108cef18d9c1f08831ebc7722605bd64",
+      "browser_download_url": "https://github.com/jillsandwich1998/reGH2/releases/download/v0.3.0/reGH2-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f9e1ac24fca7efe47aea813ddcc188a3d2c57fce64079ce5bb782b176b799ea1\"",
+    "fetched_at": "2026-12-11T07:31:55.409Z",
+    "description": "Static recompilation of Guitar Hero 2 (Xbox 360) for PC",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "appimage",
+      "guitar-hero",
+      "linux",
+      "recomp",
+      "rexglue",
+      "static-recompilation",
+      "vulkan",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-07T21:43:14.000Z",
+    "archived": false
+  }
 }

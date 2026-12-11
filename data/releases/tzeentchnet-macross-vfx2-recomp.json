@@ -1,18 +1,28 @@
 {
   "repository": "Tzeentchnet/Macross-VFX2-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"280eaad2644c19bacc4951605db56ab0d4a7069a9259e7847dc25bd75189fd19\"",
+  "fetched_at": "2026-12-11T07:42:44.671Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Macross VF-X2 Recompiled v0.1.1",
   "published_at": "2026-12-06T07:46:23.000Z",
   "assets": [
     {
       "name": "MacrossVFX2Recomp-v0.1.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12606730,
+      "digest": "sha256:8d5878c4ebd027b0b697b60ef3aa892bdc3caedee5820470cf67d057a3bcf501",
       "browser_download_url": "https://github.com/Tzeentchnet/Macross-VFX2-Recomp/releases/download/v0.1.1/MacrossVFX2Recomp-v0.1.1-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"50d26f4b99bcc9c3497cb32cb98f5a6c5bd87d5f471e459c71ee808cf2fda99c\"",
+    "fetched_at": "2026-12-11T07:42:44.671Z",
+    "description": "Modern Macross VF-X2 PSX recompilation with Vulkan, PGXP, fast loading, English localization tooling, and diagnostic support",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T08:14:45.000Z",
+    "archived": false
+  }
 }

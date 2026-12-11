@@ -1,25 +1,28 @@
 {
   "repository": "GTTeancum/StarWars-RenegadeSquadron-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c08df59082a37ce815717cb1217df228cac982f6886b6591e5fda8c60792452f\"",
+  "fetched_at": "2026-12-11T07:30:17.995Z",
   "tag_name": "v0.9.2",
-  "name": "v0.9.2",
+  "name": "Renegade Squadron PC v0.9.2",
   "published_at": "2026-11-26T01:33:18.000Z",
   "assets": [
     {
       "name": "RenegadeSquadronPC-0.9.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 56615805,
+      "digest": "sha256:785ebeb0471e9047d6619a1a320f438540a66e2fd72d241979beb6bbdf723c66",
       "browser_download_url": "https://github.com/GTTeancum/StarWars-RenegadeSquadron-PC/releases/download/v0.9.2/RenegadeSquadronPC-0.9.2-Windows-x64.zip",
       "platform": "windows"
-    },
-    {
-      "name": "RenegadeSquadronPC-0.9.1-linux-ubuntu26.04-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/GTTeancum/StarWars-RenegadeSquadron-PC/releases/download/v0.9.2/RenegadeSquadronPC-0.9.1-linux-ubuntu26.04-x86_64.tar.gz",
-      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ab1ca930da0275ddb4fb7fce035b5f2d69b8455b5c1d73b689cde6c2af57b94d\"",
+    "fetched_at": "2026-12-11T07:30:17.995Z",
+    "description": "Support has ended. Native Windows port of Star Wars Battlefront: Renegade Squadron (PSP) via static recompilation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-26T01:33:18.000Z",
+    "archived": false
+  }
 }

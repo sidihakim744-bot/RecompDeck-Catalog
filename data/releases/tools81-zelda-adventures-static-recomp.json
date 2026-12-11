@@ -1,18 +1,32 @@
 {
   "repository": "tools81/zelda-adventures-static-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4922b995f3e6eed2a1da1a848032f2dd48bc4a36b99d4d1c480f209c67a14cfb\"",
+  "fetched_at": "2026-12-11T07:42:29.230Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Zelda's Adventure 1.0.0",
   "published_at": "2026-10-28T19:18:31.000Z",
   "assets": [
     {
       "name": "zelda-1.0.0-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 2364810,
+      "digest": "sha256:3709cc604c02bfebcc45a9d74e1d5ed34608dae396226039edef94fc4c5b06ad",
       "browser_download_url": "https://github.com/tools81/zelda-adventures-static-recomp/releases/download/v1.0.0/zelda-1.0.0-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ca833c254b1a134a78f4fcbac2a4828075b28cd5a937b9d848a53b12d840d3d1\"",
+    "fetched_at": "2026-12-11T07:42:29.230Z",
+    "description": "Static recompilation of the Philips CD-i game Zelda's Adventure (PAL) to native Windows",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cd-i",
+      "philips-cdi",
+      "recompilation"
+    ],
+    "pushed_at": "2026-10-28T19:18:30.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,44 @@
 {
   "repository": "thebabyhippo303/nimbus-recompilation-project",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d82094f850000f68f97c79418ff9dce4edf195a0702ebb95de9e074911eb94a5\"",
+  "fetched_at": "2026-12-11T07:41:42.585Z",
   "tag_name": "alpha-2.4.1",
-  "name": "alpha-2.4.1",
+  "name": "TNRP Alpha 2.4.1 (Windows)",
   "published_at": "2026-12-01T23:35:43.000Z",
   "assets": [
     {
       "name": "Nimbus-Alpha-2.4.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 598799390,
+      "digest": "sha256:4f62b269418367cc67a8d3192086bf07dae95765fb709e744d0496f4e719cd8e",
       "browser_download_url": "https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/download/alpha-2.4.1/Nimbus-Alpha-2.4.1-Windows-x64.zip",
       "platform": "windows"
-    },
-    {
-      "name": "Nimbus-Alpha-2.4-Android-arm64.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/thebabyhippo303/nimbus-recompilation-project/releases/download/alpha-2.4.1/Nimbus-Alpha-2.4-Android-arm64.apk",
-      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b46efc1dccaa2722a2a48ef9fc27ac3d0d95e7592f7217fd04973f937fa64264\"",
+    "fetched_at": "2026-12-11T07:41:42.585Z",
+    "description": "The Nimbus Recompilation Project (TNRP): 24 native ports, (16 TNRP, 8 TriBA,SaBA,KirBA) across GameCube, GBA, PSP and PS2, now including Yu Yu Hakusho Forever and another seperate app with 3 more GBA titles. Dragon Ball remains the heart of TNRP. Release distros only.",
+    "homepage": "https://nimbusrecomp.org",
+    "license": null,
+    "topics": [
+      "android",
+      "budokai",
+      "crossplay",
+      "dbz",
+      "dragon-ball-z",
+      "gamecube",
+      "gba",
+      "linux",
+      "native-port",
+      "nimbus",
+      "nimbus-recompilation-project",
+      "recompilation",
+      "the-nimbus-recompilation-project",
+      "tnrp",
+      "windows"
+    ],
+    "pushed_at": "2026-12-08T04:23:28.000Z",
+    "archived": false
+  }
 }

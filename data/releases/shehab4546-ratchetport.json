@@ -1,18 +1,44 @@
 {
   "repository": "shehab4546/RatchetPort",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"36cdd31881a605a7ed5fe434382a26395773c2e81534f87cae0f9d5115abc042\"",
+  "fetched_at": "2026-12-11T07:39:53.547Z",
   "tag_name": "v2.0",
-  "name": "v2.0",
+  "name": "RatchetPort V2.0 — Stellar Update",
   "published_at": "2026-10-28T13:19:50.000Z",
   "assets": [
     {
       "name": "RatchetPort-V2.0-Stellar-Update-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 39000683,
+      "digest": "sha256:1abe687f1572a52cf4e153be1bed309d92325ba57609cdfe71cb850fb36f0e9e",
       "browser_download_url": "https://github.com/shehab4546/RatchetPort/releases/download/v2.0/RatchetPort-V2.0-Stellar-Update-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ffmpeg-9.0.2.tar.xz",
+      "size": 12040788,
+      "digest": "sha256:8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e",
+      "browser_download_url": "https://github.com/shehab4546/RatchetPort/releases/download/v2.0/ffmpeg-9.0.2.tar.xz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2a3b2f02bf5069e6940a0ddb5918d036ec0e6ac32f5f19612281af2dca2a92cb\"",
+    "fetched_at": "2026-12-11T07:39:53.547Z",
+    "description": "RatchetPort: unofficial Ratchet & Clank (2016) PS4 PC port project for Windows. Pre-Alpha (CUSA01047 USA v1.00). Requires your own original-disc dump; no game files included.",
+    "homepage": "https://shehab4546.github.io/RatchetPort/",
+    "license": "GPL-2.0",
+    "topics": [
+      "native-runtime",
+      "pc-port",
+      "pre-alpha",
+      "ps4",
+      "ratchet-and-clank",
+      "ratchet-and-clank-2016",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-10-30T17:08:50.000Z",
+    "archived": false
+  }
 }

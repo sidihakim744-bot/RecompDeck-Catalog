@@ -1,18 +1,28 @@
 {
   "repository": "760hdz-creator/TCSCC-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"150db83d74ccc40e9881d04e18f9b0d8a1be8fdafd0c53b805fc70a52649994d\"",
+  "fetched_at": "2026-12-11T07:23:50.423Z",
   "tag_name": "v0.1.12",
-  "name": "v0.1.12",
+  "name": "TCSCC Recomp 0.1.12 (Latest)",
   "published_at": "2026-12-05T15:53:22.000Z",
   "assets": [
     {
       "name": "TCSCC-Recomp-0.1.12-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 25112498,
+      "digest": "sha256:d4c52481dfe80b399eaf1fb1a038dd0cd8abb458ad90d53a062fe0f50cafd31f",
       "browser_download_url": "https://github.com/760hdz-creator/TCSCC-Recomp/releases/download/v0.1.12/TCSCC-Recomp-0.1.12-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a3a6581c9c3dadc5d628e4b34fae5de7fbdf134a3793e8c996f6dd3dcf6c91df\"",
+    "fetched_at": "2026-12-11T07:23:50.423Z",
+    "description": "Tom Clancy's Splinter Cell: Conviction (Xbox 360) static recompilation: a native Windows x64 port. No game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T15:11:39.000Z",
+    "archived": false
+  }
 }

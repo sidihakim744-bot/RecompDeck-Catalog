@@ -1,18 +1,42 @@
 {
   "repository": "josiahg2502-glitch/Mother3Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a002b4e5bc4b8e9232f9586228c0d3d35f87eb6c37d69cf69929d124ee0789ac\"",
+  "fetched_at": "2026-12-11T07:32:16.856Z",
   "tag_name": "v1.0.8",
-  "name": "v1.0.8",
+  "name": "MOTHER 3 v1.0.8",
   "published_at": "2026-10-28T18:39:39.000Z",
   "assets": [
     {
       "name": "Mother3Recomp-v1.0.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 36758584,
+      "digest": "sha256:8f27d1ab97a66b1a6d5201c56eaf89832a699c711f0555d56e1d84f3ddf03d9d",
       "browser_download_url": "https://github.com/josiahg2502-glitch/Mother3Recomp/releases/download/v1.0.8/Mother3Recomp-v1.0.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Mother3Recomp-v1.0.8-linux-x86_64.tar.gz",
+      "size": 34006958,
+      "digest": "sha256:c2558ca5abf57d56d8b3268540df3916e9a4c09e264aaa14482c4ae877d7a8f0",
+      "browser_download_url": "https://github.com/josiahg2502-glitch/Mother3Recomp/releases/download/v1.0.8/Mother3Recomp-v1.0.8-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Mother3Recomp-v1.0.8-android.apk",
+      "size": 51873788,
+      "digest": "sha256:6fa9f8d738919c5053e46308779ee959e686a7438a433cd4bf309f1a6713c9b1",
+      "browser_download_url": "https://github.com/josiahg2502-glitch/Mother3Recomp/releases/download/v1.0.8/Mother3Recomp-v1.0.8-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"68399a3661fc94ea0b18c551ddf5ad6eb7cadc683ecff4830af1c66f59885e42\"",
+    "fetched_at": "2026-12-11T07:32:16.856Z",
+    "description": "MOTHER 3 for Windows, Linux and Android, with fan translation patch support.",
+    "homepage": "https://github.com/josiahg2502-glitch/Mother3Recomp/releases",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-29T14:51:01.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,49 @@
 {
   "repository": "GABRIELNNK/Bigodao",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f30171dc235cf499b52f3f2220522f856c62918ee5e46134f174fa9541ca9053\"",
+  "fetched_at": "2026-12-11T07:29:39.323Z",
   "tag_name": "1.8.0",
-  "name": "1.8.0",
+  "name": "Bigodão: WL SM3 — Release Notes",
   "published_at": "2026-11-04T05:25:27.000Z",
   "assets": [
     {
       "name": "bigodao_1.8_win.zip",
-      "size": null,
-      "digest": null,
+      "size": 18471432,
+      "digest": "sha256:73a186e264443b2abc3ad71eef43cc12e615dac4f8cf9982c1f7f5db99fb67ea",
       "browser_download_url": "https://github.com/GABRIELNNK/Bigodao/releases/download/1.8.0/bigodao_1.8_win.zip",
       "platform": "windows"
+    },
+    {
+      "name": "bigodao_1.8_linux_x86.zip",
+      "size": 13406158,
+      "digest": "sha256:aeb4c1face63f385bbb4f28fa4501221d8a6b4d27d9f4729fd6ad4186fa121f8",
+      "browser_download_url": "https://github.com/GABRIELNNK/Bigodao/releases/download/1.8.0/bigodao_1.8_linux_x86.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Bigodao-1.8-release.apk",
+      "size": 12478132,
+      "digest": "sha256:e143db061cce22f7cf78c1c47e4f29f484457cf83c7f0458188f4021dc859ae3",
+      "browser_download_url": "https://github.com/GABRIELNNK/Bigodao/releases/download/1.8.0/Bigodao-1.8-release.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bfb17e90fafc14495e9ede7a780f516a220d62b91292f852735cf672c038e5e8\"",
+    "fetched_at": "2026-12-11T07:29:39.323Z",
+    "description": "A static recompilation study and native port of Wario Land: Super Mario Land 3 with native widescreen support, 3D gameplay (experimental), mods support for HD tile and remastered music.",
+    "homepage": "https://youtu.be/YcMUqV-PSeg",
+    "license": "MIT",
+    "topics": [
+      "game",
+      "game-boy",
+      "games",
+      "recompilation",
+      "wario",
+      "warioland"
+    ],
+    "pushed_at": "2026-11-04T05:25:26.000Z",
+    "archived": false
+  }
 }

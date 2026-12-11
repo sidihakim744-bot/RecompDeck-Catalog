@@ -1,18 +1,28 @@
 {
   "repository": "InLineR495/BBLIT-Remaster",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:31:14.581Z",
   "tag_name": "v1.0-beta2",
-  "name": "v1.0-beta2",
+  "name": "BBLIT Remaster 1.0-beta2",
   "published_at": "2026-10-19T07:59:39.000Z",
   "assets": [
     {
       "name": "BBLIT-Remaster-1.0-beta2.zip",
-      "size": null,
-      "digest": null,
+      "size": 849913,
+      "digest": "sha256:f4cfac22af5f28d917e7dade9c1ffce82eb6d9f0fda73c4a3af61d35e14dd7b0",
       "browser_download_url": "https://github.com/InLineR495/BBLIT-Remaster/releases/download/v1.0-beta2/BBLIT-Remaster-1.0-beta2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9d4fa10a1a1512f787706ae6cbd363880d6a153a66c06d0ca30b2b3fb0e8d683\"",
+    "fetched_at": "2026-12-11T07:31:14.581Z",
+    "description": "Bugs Bunny: Lost in Time (PC) on a modern renderer: any refresh rate, widescreen, 2x draw distance, native gamepad",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-19T07:59:07.000Z",
+    "archived": false
+  }
 }

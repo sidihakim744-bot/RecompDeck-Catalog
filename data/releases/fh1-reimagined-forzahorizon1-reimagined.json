@@ -1,18 +1,52 @@
 {
   "repository": "FH1-ReImagined/ForzaHorizon1-ReImagined",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.4.4",
-  "name": "v0.4.4",
-  "published_at": "2026-12-02T12:48:15.000Z",
+  "etag": "W/\"9dfb4687a9bf6c3dd821569bd86970442868055c984f3f208d97fae3d9f6ab8b\"",
+  "fetched_at": "2026-12-11T07:29:15.901Z",
+  "tag_name": "v0.5.0",
+  "name": "v0.5.0: Intel graphics and weak PCs, the new car tuning menu, Friends and Chat in the pause menu, and a portable Windows zip",
+  "published_at": "2026-12-11T01:17:42.000Z",
   "assets": [
     {
-      "name": "ForzaHorizon1-ReImagined-Setup-0.4.4.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/download/v0.4.4/ForzaHorizon1-ReImagined-Setup-0.4.4.exe",
+      "name": "ForzaHorizon1-ReImagined-Setup-0.5.0.exe",
+      "size": 156630111,
+      "digest": "sha256:80a42cb210ac23667f48d46ecce54d73f057d80f66e806272a04f12b3d4c77e0",
+      "browser_download_url": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/download/v0.5.0/ForzaHorizon1-ReImagined-Setup-0.5.0.exe",
       "platform": "windows"
+    },
+    {
+      "name": "ForzaHorizon1-ReImagined-linux-x86_64.tar.gz",
+      "size": 205873074,
+      "digest": "sha256:139610bcf04e962631eb970f2caef5be2e79eb2a6dcdc3f15e6bb077c773f43c",
+      "browser_download_url": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/download/v0.5.0/ForzaHorizon1-ReImagined-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3db1be559a4e27f2121f61a865301206477b3ae2af61e437c0d155c6dcb4767b\"",
+    "fetched_at": "2026-12-11T07:29:15.901Z",
+    "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
+    "homepage": "https://forza.dyotson.dev/",
+    "license": "GPL-3.0",
+    "topics": [
+      "decompilation",
+      "forza",
+      "forza-horizon",
+      "game-preservation",
+      "game-server",
+      "linux",
+      "linux-gaming",
+      "multiplayer",
+      "pc-port",
+      "racing-game",
+      "reverse-engineering",
+      "rexglue",
+      "static-recompilation",
+      "windows",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-11T05:57:07.000Z",
+    "archived": false
+  }
 }

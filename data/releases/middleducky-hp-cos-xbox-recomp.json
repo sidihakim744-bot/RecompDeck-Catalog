@@ -1,18 +1,28 @@
 {
   "repository": "MiddleDucky/HP-COS-Xbox-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"13dbc720dd93d7728ccce41f3952c2a961d2cea41152185ee5e629eaca291d8d\"",
+  "fetched_at": "2026-12-11T07:34:39.725Z",
   "tag_name": "v0.4.2",
-  "name": "v0.4.2",
+  "name": "v0.4.2 release",
   "published_at": "2026-11-18T21:15:04.000Z",
   "assets": [
     {
       "name": "hpcos_v0.4.2_windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 61438612,
+      "digest": "sha256:06ebdb4f2652017fc13587c24960cd246b4f06103413111250f97f50ed956eb8",
       "browser_download_url": "https://github.com/MiddleDucky/HP-COS-Xbox-Recomp/releases/download/v0.4.2/hpcos_v0.4.2_windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"983ed53e9a0929c59ce2fb44b51b4ec71a42131343cae69dd742167fce5ded13\"",
+    "fetched_at": "2026-12-11T07:34:39.725Z",
+    "description": "Recompilation of Harry Potter and the Chamber of Secrets (Xbox) for PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T23:32:43.000Z",
+    "archived": false
+  }
 }

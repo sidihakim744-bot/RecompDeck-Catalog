@@ -1,18 +1,35 @@
 {
   "repository": "digdat0/mkdd-nx",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v2.0.8",
-  "name": "v2.0.8",
-  "published_at": "2026-12-03T13:48:05.000Z",
+  "etag": "W/\"d645e7dbaa0b9b47f461cca5edc17117bac0ceb9e418b46e1622b71ea10008d1\"",
+  "fetched_at": "2026-12-11T07:27:57.230Z",
+  "tag_name": "v2.1.0",
+  "name": "v2.1.0",
+  "published_at": "2026-12-11T02:38:12.000Z",
   "assets": [
     {
-      "name": "MKDD-NX-Windows-2.0.8.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/digdat0/mkdd-nx/releases/download/v2.0.8/MKDD-NX-Windows-2.0.8.zip",
+      "name": "MKDD-NX-Windows-2.1.0.zip",
+      "size": 28206794,
+      "digest": "sha256:78968c7c8fdb86c088dcd646ca4165cd27b264e41af43d8bc9fc1a1703b48d9a",
+      "browser_download_url": "https://github.com/digdat0/mkdd-nx/releases/download/v2.1.0/MKDD-NX-Windows-2.1.0.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MKDD-NX-x86_64.AppImage",
+      "size": 26700280,
+      "digest": "sha256:f017147bc46feee66e4444cbbebc02c91a624bf5baf27e5ff4b598d23bd5350a",
+      "browser_download_url": "https://github.com/digdat0/mkdd-nx/releases/download/v2.1.0/MKDD-NX-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"813869abeb33c91315909b78b76729096deaef026473332fada288ae8c71ef1e\"",
+    "fetched_at": "2026-12-11T07:27:57.230Z",
+    "description": "mkdd-nx",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T02:58:05.000Z",
+    "archived": false
+  }
 }

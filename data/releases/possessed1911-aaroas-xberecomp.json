@@ -1,18 +1,28 @@
 {
   "repository": "possessed1911/AAROAS-XBERecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bca66599ca45488f6b9643e5c9fb193b96af5228d1f90625b47718240fc34708\"",
+  "fetched_at": "2026-12-11T07:37:56.299Z",
   "tag_name": "v1.0.0.3",
-  "name": "v1.0.0.3",
+  "name": "v1.0.0.3 — Console History, Static Runtime & Fast Build Pipeline",
   "published_at": "2026-11-13T03:54:21.000Z",
   "assets": [
     {
       "name": "aa_roas.zip",
-      "size": null,
-      "digest": null,
+      "size": 8491472,
+      "digest": "sha256:61025288ac348f56ba54e8a1b12ec1fd931ee16348b8fca47a3e4cbde0bbb04a",
       "browser_download_url": "https://github.com/possessed1911/AAROAS-XBERecomp/releases/download/v1.0.0.3/aa_roas.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"53ad14b566011b6c11143af501c5763f11c052fc86ef172c7397acb140a41ff5\"",
+    "fetched_at": "2026-12-11T07:37:56.299Z",
+    "description": "Static recompilation of America's Army: Rise of a Soldier, an original Xbox game",
+    "homepage": "https://aao25.com/",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-29T04:40:51.000Z",
+    "archived": false
+  }
 }

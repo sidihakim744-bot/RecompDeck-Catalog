@@ -1,18 +1,35 @@
 {
   "repository": "ADHD-TISM/Dave-Mirra-2-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"77736e515e8da13cce51b7d5c7a97293515510a0188ad8bba7d2856d24ed7c5c\"",
+  "fetched_at": "2026-12-11T07:24:00.514Z",
   "tag_name": "v1.0.3",
   "name": "v1.0.3",
   "published_at": "2026-12-07T15:07:05.000Z",
   "assets": [
     {
       "name": "DaveMirraFreestyleBMX2-v1.0.3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11309942,
+      "digest": "sha256:dabfe97a4b396a8cd634aa958de1652c2e45bcba0b8f59591d831941a7b310de",
       "browser_download_url": "https://github.com/ADHD-TISM/Dave-Mirra-2-Recomp/releases/download/v1.0.3/DaveMirraFreestyleBMX2-v1.0.3-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DaveMirraFreestyleBMX2-v1.0.3-Linux-x86_64.tar.gz",
+      "size": 29308,
+      "digest": "sha256:114defd8d10e66454a53ff576b302db78a6a2ebb6aa19101da200f2833216b2b",
+      "browser_download_url": "https://github.com/ADHD-TISM/Dave-Mirra-2-Recomp/releases/download/v1.0.3/DaveMirraFreestyleBMX2-v1.0.3-Linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"962c361e0257cb13a2e74125d1ddeec6d3e8afdcd18c4d89114c1d951d79fc7d\"",
+    "fetched_at": "2026-12-11T07:24:00.514Z",
+    "description": "Complete, with more features coming: PC static recompilation of Dave Mirra Freestyle BMX 2 (PS2). No game data included; bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T04:13:25.000Z",
+    "archived": false
+  }
 }

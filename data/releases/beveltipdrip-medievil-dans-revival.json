@@ -1,18 +1,56 @@
 {
   "repository": "BevelTipDrip/medievil-dans-revival",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"46ece13821b76d6811804477e388e0632e2963931a57449f2b06b00d68e53fab\"",
+  "fetched_at": "2026-12-11T07:25:46.450Z",
   "tag_name": "v2.5.1",
-  "name": "v2.5.1",
+  "name": "2.5.1",
   "published_at": "2026-11-25T23:07:35.000Z",
   "assets": [
     {
       "name": "medievil-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 80329165,
+      "digest": "sha256:fdd513e1c04d9179328c472c5d57a9941aec5f163f5321e8f20ac5243d2059d3",
       "browser_download_url": "https://github.com/BevelTipDrip/medievil-dans-revival/releases/download/v2.5.1/medievil-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MediEvil-x86_64.AppImage",
+      "size": 132594168,
+      "digest": "sha256:eaa4a970882e19cb3767721af26306357869736008d942319b4b903e2276c4f1",
+      "browser_download_url": "https://github.com/BevelTipDrip/medievil-dans-revival/releases/download/v2.5.1/MediEvil-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"80d23b47e10590f284898f520fa6bdd9155190a0738dd2c405937c15d2c3f1c9\"",
+    "fetched_at": "2026-12-11T07:25:46.450Z",
+    "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "decomp",
+      "decompilation",
+      "decompile",
+      "high-fps-fix",
+      "high-fps-patch",
+      "high-fps-performance",
+      "medievil",
+      "medievil-pc",
+      "medievil-recomp",
+      "medievil-recompiled",
+      "medievil-recompiled-download",
+      "medievil-recompiled-free",
+      "optimization",
+      "pc",
+      "performance",
+      "port",
+      "ps4",
+      "recomp",
+      "recompilation",
+      "recompile"
+    ],
+    "pushed_at": "2026-12-11T03:23:40.000Z",
+    "archived": false
+  }
 }

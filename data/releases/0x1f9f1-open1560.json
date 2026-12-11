@@ -1,18 +1,31 @@
 {
   "repository": "0x1F9F1/Open1560",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3bcb5f0bb45735eb68e8ad019b13b8fdae6191c0f1480ea961af7623453b403a\"",
+  "fetched_at": "2026-12-11T07:23:40.841Z",
   "tag_name": "build",
-  "name": "build",
+  "name": "Latest Build",
   "published_at": "2023-04-19T18:58:32.000Z",
   "assets": [
     {
       "name": "Open1560.zip",
-      "size": null,
-      "digest": null,
+      "size": 8578937,
+      "digest": "sha256:ab01bbfdb6bd03fa7a28669429712cb97b00f29241cf9be024a4369a161987cf",
       "browser_download_url": "https://github.com/0x1F9F1/Open1560/releases/download/build/Open1560.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6e903a989852fa8399b563b42368f5bb663e3120aa1872cfd0090a9a6475e9f7\"",
+    "fetched_at": "2026-12-11T07:23:40.841Z",
+    "description": "A partial rewrite of Midtown Madness 1, primarily focused on supporting modern computers and fixing bugs.",
+    "homepage": "https://0x1F9F1.github.io/Open1560",
+    "license": "GPL-3.0",
+    "topics": [
+      "midtown-madness",
+      "mm1"
+    ],
+    "pushed_at": "2026-04-20T10:00:27.000Z",
+    "archived": false
+  }
 }

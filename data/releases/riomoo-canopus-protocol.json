@@ -1,18 +1,35 @@
 {
   "repository": "riomoo/canopus-protocol",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"706af9c86b6d44b030770e7976e20ca541d084aa0d3cc324aa9725fa137ac91e\"",
+  "fetched_at": "2026-12-11T07:38:58.785Z",
   "tag_name": "v3.1.0",
-  "name": "v3.1.0",
+  "name": "Release 3.1.0",
   "published_at": "2026-11-27T06:04:30.000Z",
   "assets": [
     {
       "name": "CanopusProtocol-windows-x64-3.1.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 81760043,
+      "digest": "sha256:49f4538939a321fc873619f9299a79705a4f99eb5e3f5876bedf8e5c53d4de30",
       "browser_download_url": "https://github.com/riomoo/canopus-protocol/releases/download/v3.1.0/CanopusProtocol-windows-x64-3.1.0.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CanopusProtocol-linux-x64-3.1.0.tar.gz",
+      "size": 74746575,
+      "digest": "sha256:40a3cef67759acf9ebbaaeca521b881a5d8b5c19a02c79e8108bdb32d6086938",
+      "browser_download_url": "https://github.com/riomoo/canopus-protocol/releases/download/v3.1.0/CanopusProtocol-linux-x64-3.1.0.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6a7f7b38bba69ceae468d1b4b9c13461e0fb3d54e64524f5eafc84037ab123de\"",
+    "fetched_at": "2026-12-11T07:38:58.785Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-27T05:54:22.000Z",
+    "archived": false
+  }
 }

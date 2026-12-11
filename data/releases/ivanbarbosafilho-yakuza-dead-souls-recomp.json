@@ -1,25 +1,49 @@
 {
   "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f53c922f8109bbcc248bdbcd9f122e8054b31e01b49136db5cb801c64dbaa0c8\"",
+  "fetched_at": "2026-12-11T07:31:25.783Z",
   "tag_name": "v0.3.2",
   "name": "v0.3.2",
   "published_at": "2026-12-09T19:03:17.000Z",
   "assets": [
     {
       "name": "DeadSouls-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 265465402,
+      "digest": "sha256:151b6b54f78759521c1aabf22f95f297e360d71712cf6c735770646603b95d43",
       "browser_download_url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp/releases/download/v0.3.2/DeadSouls-Windows.zip",
       "platform": "windows"
     },
     {
       "name": "DeadSouls-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 289470968,
+      "digest": "sha256:ed461f6b19de10a9cfc206eeee176de16f15e029092e000fe21bc4a8f50f3b72",
       "browser_download_url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp/releases/download/v0.3.2/DeadSouls-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0a014c279ea2ca6a1da553eea5e45224a0212876fda641139f70e4fb71b06446\"",
+    "fetched_at": "2026-12-11T07:31:25.783Z",
+    "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "pc-port",
+      "pc-ports",
+      "port",
+      "ps3",
+      "ps3-recompilation",
+      "ps3recomp",
+      "recomp",
+      "recompilation",
+      "recompiled",
+      "yakuza",
+      "yakuza-0",
+      "yakuza-2-trainer-skill-points",
+      "yakuza-kiwami-2"
+    ],
+    "pushed_at": "2026-12-09T19:06:46.000Z",
+    "archived": false
+  }
 }

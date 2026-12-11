@@ -1,18 +1,38 @@
 {
   "repository": "jessetbh/WWFWrestleMania2000Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:31:51.392Z",
   "tag_name": "v0.3.2",
-  "name": "v0.3.2",
+  "name": "WWF WrestleMania 2000: Recompiled v0.3.2",
   "published_at": "2026-11-15T14:55:23.000Z",
   "assets": [
     {
       "name": "Wm2kRecompiled-v0.3.2-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 23562293,
+      "digest": "sha256:eed70bc4c57fcbc0f3331414850f549f50be0b0dae0ff98b89cc58497dc8ffe5",
       "browser_download_url": "https://github.com/jessetbh/WWFWrestleMania2000Recomp/releases/download/v0.3.2/Wm2kRecompiled-v0.3.2-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b0ffa599bd6ab51703a921cd454664aff74b101cf5b0457ac074e828813cf579\"",
+    "fetched_at": "2026-12-11T07:31:51.392Z",
+    "description": "Native PC port of WWF WrestleMania 2000 (N64) via static recompilation. No game assets included - bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "aki",
+      "game-preservation",
+      "n64",
+      "n64recomp",
+      "rt64",
+      "static-recompilation",
+      "windows",
+      "wrestling",
+      "wwf"
+    ],
+    "pushed_at": "2026-11-24T22:18:56.000Z",
+    "archived": false
+  }
 }

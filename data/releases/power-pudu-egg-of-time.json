@@ -1,32 +1,49 @@
 {
   "repository": "power-pudu/egg-of-time",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4cb1995d16ea6d2ff0851e82a3989c44bd7c83dc262c190fef0a56f5c3b42880\"",
+  "fetched_at": "2026-12-11T07:37:58.236Z",
   "tag_name": "v1.7.6",
-  "name": "v1.7.6",
+  "name": "Egg of Time v1.7.6: Android optimizations",
   "published_at": "2026-12-10T07:06:55.000Z",
   "assets": [
     {
       "name": "EggOfTime-v1.7.6-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 133377872,
+      "digest": "sha256:ee893d63db3ec46427daa2da019e3dd529bbca5841edc7152137bfb8bf5b695a",
       "browser_download_url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.6/EggOfTime-v1.7.6-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "EggOfTime-v1.7.6-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 130528752,
+      "digest": "sha256:cca73bceb6a47825aa5f75e9dfec8ecfb8e97cebace685334dfd30b43fccea9f",
       "browser_download_url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.6/EggOfTime-v1.7.6-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
+      "name": "EggOfTime-v1.7.6-macos-arm64.zip",
+      "size": 107977509,
+      "digest": "sha256:caa069e505fc8f9dafae428b3c551309b713beb0738a796b2e77cb987d7be8b3",
+      "browser_download_url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.6/EggOfTime-v1.7.6-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "EggOfTime-v1.7.6-android-beta.apk",
-      "size": null,
-      "digest": null,
+      "size": 12747214,
+      "digest": "sha256:6cc4c3d3816624f19726d0bfa571df102f9ffd24f47fa32c766bc75648be21a8",
       "browser_download_url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.6/EggOfTime-v1.7.6-android-beta.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"81c71f120bace1f959a0a109f2380efba29bb33b9c741756b81b30e9d52288d1\"",
+    "fetched_at": "2026-12-11T07:37:58.236Z",
+    "description": "Native PC port of Chrono Trigger (DS) by static recompilation. Bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T03:20:59.000Z",
+    "archived": false
+  }
 }

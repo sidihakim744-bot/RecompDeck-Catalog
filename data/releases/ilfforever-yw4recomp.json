@@ -1,18 +1,30 @@
 {
   "repository": "ILFforever/YW4Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v2.4.1",
-  "name": "v2.4.1",
-  "published_at": "2026-12-04T18:38:13.000Z",
-  "assets": [
-    {
-      "name": "yw4recomp-game-2.4.1.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/ILFforever/YW4Recomp/releases/download/v2.4.1/yw4recomp-game-2.4.1.zip",
-      "platform": "windows"
-    }
-  ],
-  "source": "upstream-import"
+  "etag": "W/\"bb32a61f9255ccb39151d9407c573addfc9f802b82a949d8192fcc5eb66763a4\"",
+  "fetched_at": "2026-12-11T07:31:06.425Z",
+  "tag_name": "launcher-v1.7.1",
+  "name": "YW4 Recomp Launcher 1.7.1",
+  "published_at": "2026-11-26T06:36:25.000Z",
+  "assets": [],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d056a44866e90abb2730f6e39410d6e2af356260ded04b567f6e93bcf332a6e9\"",
+    "fetched_at": "2026-12-11T07:31:06.425Z",
+    "description": "Yo-kai Watch 4++ statically recompiled into native Windows and Linux builds. w/120++ fps, ultrawide support, DLSS FSR XeSS + Framegen, Keyboard and Mouse, Online and Mod support. Bring your own dump: no game files or keys included.",
+    "homepage": "https://ilfforever.github.io/YW4Recomp/",
+    "license": null,
+    "topics": [
+      "aarch64",
+      "decompilation",
+      "recompilation",
+      "reverse-enginnering",
+      "static-recompilation",
+      "switch",
+      "vulkan",
+      "yo-kaiwatch",
+      "yokai-watch"
+    ],
+    "pushed_at": "2026-12-10T21:29:15.000Z",
+    "archived": false
+  }
 }

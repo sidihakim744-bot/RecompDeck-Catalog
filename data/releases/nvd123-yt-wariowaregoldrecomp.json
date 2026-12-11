@@ -1,32 +1,42 @@
 {
   "repository": "nvd123-YT/WarioWareGoldRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"46ca8a92e9c34c8d66c927e54e13e4bc0867efad6a962918bd208f6a560712fe\"",
+  "fetched_at": "2026-12-11T07:36:23.045Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "WarioWare Gold Recomp v1.0.0",
   "published_at": "2026-11-16T01:33:29.000Z",
   "assets": [
     {
       "name": "warioware-gold-recomp-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8881259,
+      "digest": "sha256:83b7a7895b1b424a5db750d6f2260ed6f5ffd4db613e55023484731bf3e89575",
       "browser_download_url": "https://github.com/nvd123-YT/WarioWareGoldRecomp/releases/download/v1.0.0/warioware-gold-recomp-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "warioware-gold-recomp-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 40645925,
+      "digest": "sha256:526c3dbdd770d34ac1df3b00ccb4a0fbd159257482c96bb0959b7a281f7680ce",
       "browser_download_url": "https://github.com/nvd123-YT/WarioWareGoldRecomp/releases/download/v1.0.0/warioware-gold-recomp-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "warioware-gold-recomp-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11726703,
+      "digest": "sha256:1246faf868d37b7aa0e25fbabda667507e65c93b976c0ef34bf7aa8e3c687f87",
       "browser_download_url": "https://github.com/nvd123-YT/WarioWareGoldRecomp/releases/download/v1.0.0/warioware-gold-recomp-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b079666b126c888069828223733418c31799efc6bab3046dc90ac6af391df63e\"",
+    "fetched_at": "2026-12-11T07:36:23.045Z",
+    "description": "Recomp of WarioWare Gold",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T01:33:28.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "mstan/MarioTennisVirtualBoyRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"be1b39844dcf3f58e7bb0f02dcdc9eee7fdc40fa65dc40f333fbb397d18dc4e8\"",
+  "fetched_at": "2026-12-11T07:35:15.525Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "Mario's Tennis 0.3.0",
   "published_at": "2026-12-02T22:21:28.000Z",
   "assets": [
     {
       "name": "MarioTennisVirtualBoyRecomp-0.3.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 8666773,
+      "digest": "sha256:9c0ac1641e393661aeabd948b69f720246195e14194306a75095e521d7a73921",
       "browser_download_url": "https://github.com/mstan/MarioTennisVirtualBoyRecomp/releases/download/v0.3.0/MarioTennisVirtualBoyRecomp-0.3.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MarioTennisVirtualBoyRecomp-0.3.0-linux-x86_64.AppImage",
+      "size": 8837624,
+      "digest": "sha256:6425bcb3cd6f55d3935f905d6798c9e7a3d5576e76448f2e2d16e825e54fabe4",
+      "browser_download_url": "https://github.com/mstan/MarioTennisVirtualBoyRecomp/releases/download/v0.3.0/MarioTennisVirtualBoyRecomp-0.3.0-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a00263f7f44e02baec565ab63371606176d0526c09041173d8f53aa9f6d01070\"",
+    "fetched_at": "2026-12-11T07:35:15.525Z",
+    "description": "Mario's Tennis recompiled for the Virtual Boy using vbrecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T02:33:29.000Z",
+    "archived": false
+  }
 }

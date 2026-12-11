@@ -1,18 +1,35 @@
 {
   "repository": "Real-Gecko/Rock-n-Roll-Racing-Genesis-",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5a74761c8c9e60e5902da05be0878b1074c31d1cb6d4425ec8fa8a70472f2c70\"",
+  "fetched_at": "2026-12-11T07:38:43.145Z",
   "tag_name": "1.0.1",
   "name": "1.0.1",
   "published_at": "2026-12-07T10:16:07.000Z",
   "assets": [
     {
       "name": "rrr-1.0.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2697298,
+      "digest": "sha256:d4b9067daed311621e672126776776e5511d5249fb7d46d7ce55ef152c57c8c7",
       "browser_download_url": "https://github.com/Real-Gecko/Rock-n-Roll-Racing-Genesis-/releases/download/1.0.1/rrr-1.0.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "rrr-1.0.1-Linux-x64.tar.gz",
+      "size": 334692,
+      "digest": "sha256:5b30cd3ad702b11d44d2d1902ddb13649a93a4e1cb0cdf4d18ff910b941e281d",
+      "browser_download_url": "https://github.com/Real-Gecko/Rock-n-Roll-Racing-Genesis-/releases/download/1.0.1/rrr-1.0.1-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"30709fba030aac7bd47b3a1698f7a7df73d728c3721cf0ea7d1052af2c360bcb\"",
+    "fetched_at": "2026-12-11T07:38:43.145Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T10:14:30.000Z",
+    "archived": false
+  }
 }

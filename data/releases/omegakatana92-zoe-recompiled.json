@@ -1,18 +1,28 @@
 {
   "repository": "omegakatana92/ZOE-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9e60bf88e690a411640d0fbbf0c18e19983ee3bdae665a2e40dd6af81c673918\"",
+  "fetched_at": "2026-12-11T07:36:40.973Z",
   "tag_name": "linux-v0.1.0",
-  "name": "linux-v0.1.0",
+  "name": "ZOE-Recompiled - Linux / Steam Deck v0.1.0",
   "published_at": "2026-10-30T22:18:02.000Z",
   "assets": [
     {
       "name": "ZOE-Recompiled-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 46040024,
+      "digest": "sha256:cdce97a8624aa1d76684a32689a1734c0de40ba8a53165eedbbbbc3679c5e8f5",
       "browser_download_url": "https://github.com/omegakatana92/ZOE-Recompiled/releases/download/linux-v0.1.0/ZOE-Recompiled-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5e7c84dee82d1e80b72563ff32dd15e315ac4753269c2a6149e7156f3a27a05e\"",
+    "fetched_at": "2026-12-11T07:36:40.973Z",
+    "description": "Zone of the Enders - Static Recompilation Project for PC, and steam deck",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-30T22:18:02.000Z",
+    "archived": false
+  }
 }

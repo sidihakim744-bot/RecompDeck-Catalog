@@ -1,18 +1,35 @@
 {
   "repository": "Dima353/heroes_lore_decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e1cffa1596d1d329223414ca3f4ff8a26887e4a0b5448f23db51cdd2d14ad040\"",
+  "fetched_at": "2026-12-11T07:27:57.650Z",
   "tag_name": "v0.9.3",
-  "name": "v0.9.3",
+  "name": "Heroes Lore 0.9.3",
   "published_at": "2026-11-13T19:38:56.000Z",
   "assets": [
     {
       "name": "HeroesLore-0.9.3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7424781,
+      "digest": "sha256:766d0cc67ebe33dc91836b93c688685f74518ce2129b18c14ea83980f8ccc4bf",
       "browser_download_url": "https://github.com/Dima353/heroes_lore_decomp/releases/download/v0.9.3/HeroesLore-0.9.3-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "HeroesLore-0.9.3-Linux-x86_64.AppImage",
+      "size": 11291128,
+      "digest": "sha256:432d45fd32b2cebb3909a8c0ae86f3576ffd5593d9ec7cdd168a95536b3650ec",
+      "browser_download_url": "https://github.com/Dima353/heroes_lore_decomp/releases/download/v0.9.3/HeroesLore-0.9.3-Linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e618c51b181244fec13379f44a78381a2f505548e55f1cb7b84810234030847a\"",
+    "fetched_at": "2026-12-11T07:27:57.650Z",
+    "description": "A decompilation-based native port of the J2ME action RPG Heroes Lore: Wind of Soltia",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-13T19:33:19.000Z",
+    "archived": false
+  }
 }

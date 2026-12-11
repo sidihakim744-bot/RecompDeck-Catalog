@@ -1,25 +1,35 @@
 {
   "repository": "opensims2/opensims2-public",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:37:03.557Z",
   "tag_name": "v0.6.0",
-  "name": "v0.6.0",
+  "name": "opensims2 0.6.0 (test build)",
   "published_at": "2026-10-19T21:52:39.000Z",
   "assets": [
     {
       "name": "opensims2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 46708646,
+      "digest": "sha256:8d27ec7e2189c8bba0c92d4818a69bebd673ec0bbe8430ac4c37ef62db12b056",
       "browser_download_url": "https://github.com/opensims2/opensims2-public/releases/download/v0.6.0/opensims2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "opensims2-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3832762,
+      "digest": "sha256:5ca25f470456976208a8e3528dc45812f80e36d940bc2d796297793e3d843462",
       "browser_download_url": "https://github.com/opensims2/opensims2-public/releases/download/v0.6.0/opensims2-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d48df95217bb5a781d1fb33c572d900974627f50d46e24f35d4db4b23055601c\"",
+    "fetched_at": "2026-12-11T07:37:03.557Z",
+    "description": "Native reimplementation of The Sims 2 (2004) engine in C++ for 64-bit macOS (Metal) and 64-bit Windows (Direct3D 12). Code only, no game files.",
+    "homepage": null,
+    "license": "MPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-19T21:52:39.000Z",
+    "archived": false
+  }
 }

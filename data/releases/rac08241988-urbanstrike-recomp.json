@@ -1,18 +1,28 @@
 {
   "repository": "rac08241988/UrbanStrike-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e1528406ac51a2c3c4de1dc31be205cdaae4b0e60540b2d67be84d62b422d14b\"",
+  "fetched_at": "2026-12-11T07:38:17.991Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Urban Strike SNES Recomp v1.0.0",
   "published_at": "2026-11-10T04:06:34.000Z",
   "assets": [
     {
       "name": "UrbanStrike-SNESRecomp-windows-x64-v1.0.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 34479111,
+      "digest": "sha256:6b0657bf2ba2949beda30622bd0d209ca0927f96a665ef05a08d5434ccaf2ec6",
       "browser_download_url": "https://github.com/rac08241988/UrbanStrike-Recomp/releases/download/v1.0.0/UrbanStrike-SNESRecomp-windows-x64-v1.0.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e52ce378a9a753d88103d138ef4481be31b7598f200ad83c19eba26892241e73\"",
+    "fetched_at": "2026-12-11T07:38:17.991Z",
+    "description": "Unofficial Windows PC port of Urban Strike (SNES). You supply your own ROM; no game code is shipped.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-10T04:06:34.000Z",
+    "archived": false
+  }
 }

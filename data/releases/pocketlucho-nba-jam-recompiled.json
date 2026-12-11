@@ -1,18 +1,35 @@
 {
   "repository": "PocketLucho/NBA-JAM---Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b4021c12575f3073b92595e098fc73d358c6cedf17aa0f9885f6bfa8305994b5\"",
+  "fetched_at": "2026-12-11T07:37:50.546Z",
   "tag_name": "v2026.12.04",
-  "name": "v2026.12.04",
+  "name": "NBA JAM Recomp 2026.12.04",
   "published_at": "2026-12-04T21:11:07.000Z",
   "assets": [
     {
       "name": "NBAJamRecomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9448596,
+      "digest": "sha256:1ba47e69ffcf72e5950fe3d9f0d8243be43c20da8fe4255261b72e3a81411e4e",
       "browser_download_url": "https://github.com/PocketLucho/NBA-JAM---Recompiled/releases/download/v2026.12.04/NBAJamRecomp-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "NBAJamRecomp-linux-x64.tar.gz",
+      "size": 8736363,
+      "digest": "sha256:7972e9d121932a1d3b8cf05d2100c571bfc34d80bd516cb551b96cd9159cd034",
+      "browser_download_url": "https://github.com/PocketLucho/NBA-JAM---Recompiled/releases/download/v2026.12.04/NBAJamRecomp-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b16f643101daaa56cab70b0130179125361fe11d281619f92a1e04c5d89ea055\"",
+    "fetched_at": "2026-12-11T07:37:50.546Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T21:11:06.000Z",
+    "archived": false
+  }
 }

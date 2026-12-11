@@ -1,18 +1,28 @@
 {
   "repository": "gumilastik/DKC1Recomp-Coop",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"73a16bb9cdd6e8b76fc030d3dd432b0624f4873f56948a6c183796322d20cee4\"",
+  "fetched_at": "2026-12-11T07:30:22.991Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "DKC1Recomp Co-op v0.1.0 - Windows x64",
   "published_at": "2026-10-15T00:47:30.000Z",
   "assets": [
     {
       "name": "DKC1Recomp-Coop-v0.1.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10067231,
+      "digest": "sha256:9c32dc1a6a1dd3dad21b3d45ee4fc3f51318aa1106d4c3318792ae980b0f7747",
       "browser_download_url": "https://github.com/gumilastik/DKC1Recomp-Coop/releases/download/v0.1.0/DKC1Recomp-Coop-v0.1.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cdf45413603c742cc89b729a7cd10844715ec6a9b658a40dbcc1aab85c34fee9\"",
+    "fetched_at": "2026-12-11T07:30:22.991Z",
+    "description": "Static recompilation of Donkey Kong Country (SNES USA v1.0) with native widescreen presentation and deterministic debugging tools",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-15T00:55:33.000Z",
+    "archived": false
+  }
 }

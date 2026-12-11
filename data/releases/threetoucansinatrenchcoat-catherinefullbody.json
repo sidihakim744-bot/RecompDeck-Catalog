@@ -1,18 +1,35 @@
 {
   "repository": "ThreeToucansInATrenchcoat/catherinefullbody",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"271ebe3bb1494ee06baea4d433c236e6ad6d06d72526ab65df1c4d8665b82786\"",
+  "fetched_at": "2026-12-11T07:42:15.115Z",
   "tag_name": "v1.2.2",
-  "name": "v1.2.2",
+  "name": "1.2.2",
   "published_at": "2026-12-07T22:29:14.000Z",
   "assets": [
     {
       "name": "Catherine-Full-Body-PC-1.2.2-Windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 89159996,
+      "digest": "sha256:63b00b533c03c903260f9f3c7206dd020ff782af10d146639bc38bb3d3a034b5",
       "browser_download_url": "https://github.com/ThreeToucansInATrenchcoat/catherinefullbody/releases/download/v1.2.2/Catherine-Full-Body-PC-1.2.2-Windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Catherine-Full-Body-PC-1.2.2-Linux-x86_64.tar.gz",
+      "size": 89465409,
+      "digest": "sha256:a74258de220fc0374881d5cce0371c053fd9c3de98702fd8ea068cb21263fe33",
+      "browser_download_url": "https://github.com/ThreeToucansInATrenchcoat/catherinefullbody/releases/download/v1.2.2/Catherine-Full-Body-PC-1.2.2-Linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"548fd5fe91cbbefd8da1356794aeeeb354988649d0a0b9b3c64d19aa15d28aef\"",
+    "fetched_at": "2026-12-11T07:42:15.115Z",
+    "description": "Catherine Full Body, now on PC! Uncapped framerate too!",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T05:16:32.000Z",
+    "archived": false
+  }
 }

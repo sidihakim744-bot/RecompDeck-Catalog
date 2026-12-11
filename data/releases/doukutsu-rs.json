@@ -1,18 +1,52 @@
 {
   "repository": "doukutsu-rs/doukutsu-rs",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"03f6f8c29496334991557b16cdd1ff3b9ad7941e16e3f9af08a328d65818540b\"",
+  "fetched_at": "2026-12-11T07:28:13.167Z",
   "tag_name": "1.0.0",
-  "name": "1.0.0",
+  "name": null,
   "published_at": "2026-06-03T21:48:02.000Z",
   "assets": [
     {
       "name": "doukutsu-rs_windows_1.0.0.i686.exe",
-      "size": null,
-      "digest": null,
+      "size": 7437824,
+      "digest": "sha256:0f326f8ed2e755286a265202a8b8adf880929daac7751d87a24d044568c2e520",
       "browser_download_url": "https://github.com/doukutsu-rs/doukutsu-rs/releases/download/1.0.0/doukutsu-rs_windows_1.0.0.i686.exe",
       "platform": "windows"
+    },
+    {
+      "name": "doukutsu-rs_macos_1.0.0.arm64.zip",
+      "size": 3958896,
+      "digest": "sha256:0a7491f7c68e8a438160a67a4152fcca6619ce7a3e6db9aec46f8505c99ab1fd",
+      "browser_download_url": "https://github.com/doukutsu-rs/doukutsu-rs/releases/download/1.0.0/doukutsu-rs_macos_1.0.0.arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "doukutsu-rs_android_1.0.0.universal.apk",
+      "size": 25464237,
+      "digest": "sha256:fae4e1629c81a911a01677d2979ed53e03b86cad18b08b0ce4d7287f9affe275",
+      "browser_download_url": "https://github.com/doukutsu-rs/doukutsu-rs/releases/download/1.0.0/doukutsu-rs_android_1.0.0.universal.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"33c8da5555e8c453977274b3b451b7e101c4c05df49015c52aafaf97be03d7fd\"",
+    "fetched_at": "2026-12-11T07:28:13.167Z",
+    "description": "A faithful and open-source remake of Cave Story's engine written in Rust",
+    "homepage": "https://doukutsu.rs",
+    "license": "MIT",
+    "topics": [
+      "cave-story",
+      "cavestory",
+      "doukutsu-monogatari",
+      "hacktoberfest",
+      "hacktoberfest2022",
+      "metroidvania",
+      "rust",
+      "rust-lang",
+      "studio-pixel"
+    ],
+    "pushed_at": "2026-12-10T19:47:19.000Z",
+    "archived": false
+  }
 }

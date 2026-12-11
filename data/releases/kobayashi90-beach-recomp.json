@@ -1,18 +1,35 @@
 {
   "repository": "kobayashi90/beach_recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"afed7930dd509873968181033b544dfb9e6418949dfb8f725b2cdb60471fcbda\"",
+  "fetched_at": "2026-12-11T07:33:06.005Z",
   "tag_name": "v1.0.8",
-  "name": "v1.0.8",
+  "name": "Beach Spikers 1.0.8",
   "published_at": "2026-11-12T10:28:35.000Z",
   "assets": [
     {
       "name": "BeachSpikers-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 146182880,
+      "digest": "sha256:d0c58530cbb4d4a846c928f540f7a53df398211fdca4c78f4bdda9aa6561a094",
       "browser_download_url": "https://github.com/kobayashi90/beach_recomp/releases/download/v1.0.8/BeachSpikers-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BeachSpikers-1.0.8-x86_64.AppImage",
+      "size": 25881080,
+      "digest": "sha256:d373f25a3b76ac715c559bd694728114d6fe18be7aca25d9d80a0e95fdda3845",
+      "browser_download_url": "https://github.com/kobayashi90/beach_recomp/releases/download/v1.0.8/BeachSpikers-1.0.8-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5e25f0e15869784bbb922a5a28330bd7f9579bf33dc342945b9b000c5b45a70b\"",
+    "fetched_at": "2026-12-11T07:33:06.005Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-16T22:09:52.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,48 @@
 {
   "repository": "timboat/demons-souls-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5b41ea03dabd1e85c32618f665fdb7d0c94129a0912fb1c5e5356e3d8b2c9d65\"",
+  "fetched_at": "2026-12-11T07:42:18.378Z",
   "tag_name": "v2026.12.05",
-  "name": "v2026.12.05",
+  "name": "Demon's Souls PC port — 2026-12-05 (mods folder, update 1.04 for Asia / Japan, install folder choice)",
   "published_at": "2026-12-05T22:42:13.000Z",
   "assets": [
     {
       "name": "DemonsSoulsRecomp-v2026.12.05-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 2703493,
+      "digest": "sha256:b56682a95a303ccfe6eb9495ac52e56c7ef9bb69ea93e73326f6f934eedddca4",
       "browser_download_url": "https://github.com/timboat/demons-souls-recomp/releases/download/v2026.12.05/DemonsSoulsRecomp-v2026.12.05-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DemonsSoulsRecomp_v2026.12.05-Linux.zip",
+      "size": 2540438,
+      "digest": "sha256:f50003a37fb0e436ab90fbaac9fb197b1cd9664bfee97688df21eefdf74b31fd",
+      "browser_download_url": "https://github.com/timboat/demons-souls-recomp/releases/download/v2026.12.05/DemonsSoulsRecomp_v2026.12.05-Linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "DemonsSoulsRecomp_v2026.12.05-macOS.zip",
+      "size": 3633762,
+      "digest": "sha256:c1d8a0a133064a41a04b4f56938f4ea7a618e697dcbd680c2b7193af54df9b31",
+      "browser_download_url": "https://github.com/timboat/demons-souls-recomp/releases/download/v2026.12.05/DemonsSoulsRecomp_v2026.12.05-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1cb1c7bd1820acf1bb45b95ff4d990f33f8aa63fc5c32c7f7be80d4bccf63f1d\"",
+    "fetched_at": "2026-12-11T07:42:18.378Z",
+    "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "demons-souls",
+      "pc-port",
+      "ps3",
+      "ps3recomp",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-10T00:04:12.000Z",
+    "archived": false
+  }
 }

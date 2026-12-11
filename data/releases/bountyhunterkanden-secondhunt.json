@@ -1,10 +1,35 @@
 {
   "repository": "BountyHunterKanden/SecondHunt",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4b151736086033242bb9543d03c906837107434e7c405641f58800be2dcf1d83\"",
+  "fetched_at": "2026-12-11T07:26:03.941Z",
   "tag_name": "v0.6.2-beta",
-  "name": "v0.6.2-beta",
+  "name": "Second Hunt Beta 6.2 (0.6.2-beta)",
   "published_at": "2026-12-09T03:15:38.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "SecondHunt-0.6.2-beta-windows-x64.zip",
+      "size": 85187288,
+      "digest": "sha256:776356d4974dbcbe1ff79d9de124d48a41bf49e6cc007b8d3451b0ad1962bf3e",
+      "browser_download_url": "https://github.com/BountyHunterKanden/SecondHunt/releases/download/v0.6.2-beta/SecondHunt-0.6.2-beta-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "SecondHunt-0.6.2-beta.apk",
+      "size": 77227613,
+      "digest": "sha256:665e2f2b02069a39415becd9363186655eeee931820787df407b79884303bc48",
+      "browser_download_url": "https://github.com/BountyHunterKanden/SecondHunt/releases/download/v0.6.2-beta/SecondHunt-0.6.2-beta.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"10c003484d1afe97f35e4afcfee7f53bc366b0c61fc11bb54fa4afe2982179ff\"",
+    "fetched_at": "2026-12-11T07:26:03.941Z",
+    "description": "Metroid Prime Hunters rebuilt as a native Windows and Android app. Does not include any game data. Fork of MphRead.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T03:15:38.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/alundra-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"cbdd88ce94c89ea5d33b0dee364a12202397b7e0f362051a40ce62ccbc71ad6b\"",
+  "fetched_at": "2026-12-11T07:24:24.414Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "alundra- Recompiled v0.3.8",
   "published_at": "2026-11-15T15:54:03.000Z",
   "assets": [
     {
       "name": "Alundra-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47970194,
+      "digest": "sha256:0431f764bf7283d8cc06c1e04891c9f81c20dae9fcad83867d01d2a08cb00907",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/alundra-recomp/releases/download/v0.3.8/Alundra-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Alundra-Recomp-0.3.8-linux-x64.zip",
+      "size": 45776064,
+      "digest": "sha256:dc536bba1ea172c83331425750a1dd17c2c275e7ba8b69fc66302adbe13862b2",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/alundra-recomp/releases/download/v0.3.8/Alundra-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Alundra-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43056178,
+      "digest": "sha256:17f9597aff161b6b67a20b7e4d806f8f3bb3c14e74967df027e956c508cd4ca6",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/alundra-recomp/releases/download/v0.3.8/Alundra-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1b754f9cd0f7a5492bf305fbacde20b5ae13646f5a2ddc72f6f850f108260846\"",
+    "fetched_at": "2026-12-11T07:24:24.414Z",
+    "description": "Source-only Windows setup host for Alundra; Wave 2 release draft.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:18:40.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "hk21x/pgr1-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1383737f8698e33c42402bba5e6d7e38851776045e65108870c5c83e894581d6\"",
+  "fetched_at": "2026-12-11T07:30:49.897Z",
   "tag_name": "v1.8",
-  "name": "v1.8",
+  "name": "Project Gotham Racing PC port 1.8",
   "published_at": "2026-11-21T18:28:20.000Z",
   "assets": [
     {
       "name": "PGR1Launcher.exe",
-      "size": null,
-      "digest": null,
+      "size": 2509824,
+      "digest": "sha256:072d27e597e8a8dbce38b6fde21e872de21a2a62e0431e9893dc055ff99bd73d",
       "browser_download_url": "https://github.com/hk21x/pgr1-recomp/releases/download/v1.8/PGR1Launcher.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"862d0c68e9bf3f64b171bd523d8fae098d50302b3007f86a9d0c55e52be5f4d7\"",
+    "fetched_at": "2026-12-11T07:30:49.897Z",
+    "description": "Project Gotham Racing recompilation for a native PC port.",
+    "homepage": "https://discord.gg/PQjkKsdtc",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-21T15:16:52.000Z",
+    "archived": false
+  }
 }

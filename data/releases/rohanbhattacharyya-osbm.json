@@ -1,32 +1,52 @@
 {
   "repository": "RohanBhattacharyya/oSBM",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1b210e8b14835dc980752f44ead04b6f32d3f1e23bfb31cb11905f91f009ce37\"",
+  "fetched_at": "2026-12-11T07:39:05.603Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "v1.1 oSBM Release (OpenStarbound Mobile)",
   "published_at": "2026-07-24T02:06:27.000Z",
   "assets": [
     {
       "name": "oSBM-1.1-pc-launcher-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 19634010,
+      "digest": "sha256:c29e9cd2cc100edf81a10a18cb0c0c52e79560955227feba8c11e3e3a131f199",
       "browser_download_url": "https://github.com/RohanBhattacharyya/oSBM/releases/download/v1.1/oSBM-1.1-pc-launcher-windows.zip",
       "platform": "windows"
     },
     {
       "name": "oSBM-1.1-pc-launcher-linux.zip",
-      "size": null,
-      "digest": null,
+      "size": 30876817,
+      "digest": "sha256:af25d74bff5ce31263cfab5a26ce817c0f43f6ad5e17638007907d92d178a883",
       "browser_download_url": "https://github.com/RohanBhattacharyya/oSBM/releases/download/v1.1/oSBM-1.1-pc-launcher-linux.zip",
       "platform": "linux"
     },
     {
       "name": "oSBM-1.1-android-universal.apk",
-      "size": null,
-      "digest": null,
+      "size": 64284239,
+      "digest": "sha256:8e252e46d593482d88d920e01590094d7279d2f1ac2496e0e9f82f5d5360319c",
       "browser_download_url": "https://github.com/RohanBhattacharyya/oSBM/releases/download/v1.1/oSBM-1.1-android-universal.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"841d8a18a5a47bbc30e6b72bf58a7a24476a6ab04beed26ac7ae9335c8c27aea\"",
+    "fetched_at": "2026-12-11T07:39:05.603Z",
+    "description": "An OpenStarbound port to mobile devices.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "android",
+      "apk",
+      "game",
+      "ios",
+      "ipa",
+      "mobile-port",
+      "nintendo-switch",
+      "starbound",
+      "switch"
+    ],
+    "pushed_at": "2026-12-02T07:14:23.000Z",
+    "archived": false
+  }
 }

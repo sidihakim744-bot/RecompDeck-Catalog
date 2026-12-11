@@ -1,18 +1,42 @@
 {
   "repository": "TawhidI-602/The-House-of-the-Dead-ReWrithe",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4a1cb12e3c47e7588b491ed314458d15401475507a7721a30193275bf6c966dc\"",
+  "fetched_at": "2026-12-11T07:41:14.556Z",
   "tag_name": "v1.4.1",
-  "name": "v1.4.1",
+  "name": "The House of the Dead: ReWrithe v1.4.1",
   "published_at": "2026-11-14T02:30:21.000Z",
   "assets": [
     {
       "name": "hotd-rewrithe-v1.4.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 33099607,
+      "digest": "sha256:5a510ee9ce2215c52043f2e5a44f6ee2d75843dab5e97497758a2f2e11c5cfe7",
       "browser_download_url": "https://github.com/TawhidI-602/The-House-of-the-Dead-ReWrithe/releases/download/v1.4.1/hotd-rewrithe-v1.4.1-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "hotd-rewrithe-v1.4.1-linux-x86_64.tar.gz",
+      "size": 32930261,
+      "digest": "sha256:97bfa70da54464dce45f18ab2feded1d6d4388fce09ffde2bdcf3fe6a7d9adcc",
+      "browser_download_url": "https://github.com/TawhidI-602/The-House-of-the-Dead-ReWrithe/releases/download/v1.4.1/hotd-rewrithe-v1.4.1-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "hotd-rewrithe-v1.4.1-macos-universal.zip",
+      "size": 37209606,
+      "digest": "sha256:21d8508db2c7a34a2ce03252ca98591c0f3599289b7c73ce8ceb2c1a2d1694a4",
+      "browser_download_url": "https://github.com/TawhidI-602/The-House-of-the-Dead-ReWrithe/releases/download/v1.4.1/hotd-rewrithe-v1.4.1-macos-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5da64219bb005a339d4eccd87d2dcd80955068bc377e8e2a243f1caac1313884\"",
+    "fetched_at": "2026-12-11T07:41:14.556Z",
+    "description": "The House of the Dead: ReWrithe - a rewrite of the arcade game and its 1998 PC port combined",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-14T02:30:20.000Z",
+    "archived": false
+  }
 }

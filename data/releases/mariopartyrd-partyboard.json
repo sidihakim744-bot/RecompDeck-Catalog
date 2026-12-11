@@ -1,18 +1,28 @@
 {
   "repository": "mariopartyrd/partyboard",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:34:07.841Z",
   "tag_name": "partyboard_0.2.0",
-  "name": "partyboard_0.2.0",
+  "name": "Party Board Alpha 0.2.0",
   "published_at": "2026-05-08T17:16:57.000Z",
   "assets": [
     {
       "name": "partyboard_alpha_0.2.0_x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 21011196,
+      "digest": "sha256:dfe86213483280ec7b0f0dd2cd297aed2a7920e7605aa528a7f6e6838b426873",
       "browser_download_url": "https://github.com/mariopartyrd/partyboard/releases/download/partyboard_0.2.0/partyboard_alpha_0.2.0_x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d4f51fa445c9727a93621d2ee8673231404067ba4a7cd491fa6214f592b372e5\"",
+    "fetched_at": "2026-12-11T07:34:07.841Z",
+    "description": "A WIP PC port of Mario Party 4.",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-11-01T02:15:14.000Z",
+    "archived": false
+  }
 }

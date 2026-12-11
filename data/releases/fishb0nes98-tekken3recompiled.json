@@ -1,18 +1,35 @@
 {
   "repository": "FishB0nes98/Tekken3Recompiled",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:29:16.907Z",
   "tag_name": "v0.1.4",
-  "name": "v0.1.4",
+  "name": "Tekken 3 Recompiled v0.1.4",
   "published_at": "2026-09-23T15:07:44.000Z",
   "assets": [
     {
       "name": "Tekken3Recompiled-v0.1.4-Easy-Setup.zip",
-      "size": null,
-      "digest": null,
+      "size": 137351363,
+      "digest": "sha256:fc00d31f439b89ad3df32fe6d11833d417706f1f726275daafadbc00b86476be",
       "browser_download_url": "https://github.com/FishB0nes98/Tekken3Recompiled/releases/download/v0.1.4/Tekken3Recompiled-v0.1.4-Easy-Setup.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"473b90dd8b98be072afa8e7e53a039df547b8437354b29a567f16ad0ebeda272\"",
+    "fetched_at": "2026-12-11T07:29:16.907Z",
+    "description": "Tekken 3 hybrid recompilation preview with Jun Kazama, widescreen, custom skins and local asset import tools.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "jun-kazama",
+      "modding",
+      "psxrecomp",
+      "recompilation",
+      "tekken-3",
+      "windows"
+    ],
+    "pushed_at": "2026-09-23T15:07:43.000Z",
+    "archived": false
+  }
 }

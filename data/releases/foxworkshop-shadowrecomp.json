@@ -1,18 +1,35 @@
 {
   "repository": "FoxWorkshop/ShadowRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9c225a524c3c501e72a25c089ba8a68be1e6dde09f8cc088aefa83d81d693d1e\"",
+  "fetched_at": "2026-12-11T07:29:22.808Z",
   "tag_name": "v1.0.1",
   "name": "v1.0.1",
   "published_at": "2026-11-23T01:20:08.000Z",
   "assets": [
     {
       "name": "ShadowRecomp-Windows-x64-v1.0.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 30749796,
+      "digest": "sha256:e8cf3cd210e8ba44e10980b0a3587644db715b782ce72dc7c773c07ba81767a3",
       "browser_download_url": "https://github.com/FoxWorkshop/ShadowRecomp/releases/download/v1.0.1/ShadowRecomp-Windows-x64-v1.0.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ShadowRecomp-Linux-x86_64-v1.0.1.tar.gz",
+      "size": 35344331,
+      "digest": "sha256:0f7d08392b8be32b7040ec77c3335cf73be4f43caa5c8fa04e2707c1c5a31322",
+      "browser_download_url": "https://github.com/FoxWorkshop/ShadowRecomp/releases/download/v1.0.1/ShadowRecomp-Linux-x86_64-v1.0.1.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ace5639f9507970c26905502237c7740a51aaad0dcde226e883ea61b2685096f\"",
+    "fetched_at": "2026-12-11T07:29:22.808Z",
+    "description": "An unofficial PC port of the Xbox version of Shadow the Hedgehog, created through the process of static recompilation.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T02:31:17.000Z",
+    "archived": false
+  }
 }

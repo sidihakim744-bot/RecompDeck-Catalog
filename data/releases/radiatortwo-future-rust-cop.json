@@ -1,25 +1,42 @@
 {
   "repository": "RadiatorTwo/future_rust_cop",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0775bbd371ca7577499965688fcf891add6a819a8752b63dcf2f7a9281d7ca14\"",
+  "fetched_at": "2026-12-11T07:38:22.295Z",
   "tag_name": "v0.18.0",
   "name": "v0.18.0",
   "published_at": "2026-12-08T23:42:30.000Z",
   "assets": [
     {
       "name": "fcop-v0.18.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7541798,
+      "digest": "sha256:2c66ee263d6c220340879a9174fdd74820859d6ff5da386313a96825b9be13e9",
       "browser_download_url": "https://github.com/RadiatorTwo/future_rust_cop/releases/download/v0.18.0/fcop-v0.18.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "fcop-v0.18.0-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9909086,
+      "digest": "sha256:ffcf8e6e0e4e3d1fba916ca6b5081af803b25adcb46564eb42fa38cda794a59e",
       "browser_download_url": "https://github.com/RadiatorTwo/future_rust_cop/releases/download/v0.18.0/fcop-v0.18.0-linux-x64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "fcop-v0.18.0-macos-arm64.dmg",
+      "size": 4007824,
+      "digest": "sha256:bdbd173488f0c5df1a002be24c64c769c18f42e79977cf0f095ed7744cde9e93",
+      "browser_download_url": "https://github.com/RadiatorTwo/future_rust_cop/releases/download/v0.18.0/fcop-v0.18.0-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8ece16d5b7cf5261237682462a0d724feb27acfc31cdb579b2b6a55f573d26bc\"",
+    "fetched_at": "2026-12-11T07:38:22.295Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T23:23:00.000Z",
+    "archived": false
+  }
 }

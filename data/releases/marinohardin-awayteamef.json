@@ -1,18 +1,63 @@
 {
   "repository": "marinohardin/AwayTeamEF",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0f652a296425e9dcff7f39503435441a5c88002ef813dd78f05155fbca2607b5\"",
+  "fetched_at": "2026-12-11T07:34:06.479Z",
   "tag_name": "macos-v1.5.1",
-  "name": "macos-v1.5.1",
+  "name": "AwayTeamEF 1.5.1",
   "published_at": "2026-12-01T01:17:11.000Z",
   "assets": [
     {
       "name": "EliteForce-Marino-1.5.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8824149,
+      "digest": "sha256:618f31b4586e1e265d0aa4dbdd3fd369d10d1add56e141b0a0bf2bcd6370d81c",
       "browser_download_url": "https://github.com/marinohardin/AwayTeamEF/releases/download/macos-v1.5.1/EliteForce-Marino-1.5.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "EliteForce-Marino-1.5.1-x86_64.AppImage",
+      "size": 18139640,
+      "digest": "sha256:dfdd45b8aee48bd628624e6c82c0b899d791e006337da517cbb1a8676fce6a1a",
+      "browser_download_url": "https://github.com/marinohardin/AwayTeamEF/releases/download/macos-v1.5.1/EliteForce-Marino-1.5.1-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "EliteForce-MacOS-Marino-1.5.1-arm64.dmg",
+      "size": 8157299,
+      "digest": "sha256:5728d383061f21e8fcc3fd461b4bc8fc1d1fd5a60a2fad6ff3e0f7ebad0afb21",
+      "browser_download_url": "https://github.com/marinohardin/AwayTeamEF/releases/download/macos-v1.5.1/EliteForce-MacOS-Marino-1.5.1-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"081bb348f8d5f3a15f9bf4a1264a352e3078c6d664377d673bc1787b09664221\"",
+    "fetched_at": "2026-12-11T07:34:06.479Z",
+    "description": "Star Trek: Voyager - Elite Force, AwayTeam Edition: Single player, Co-Op Campaign, and Holomatch multiplayer in one app on Mac/Windows/Linux, with native feel and modern networking. Unofficial; fork of VoyagerSP-Android. Requires the retail game data.",
+    "homepage": "https://marinoh.com/",
+    "license": "GPL-2.0",
+    "topics": [
+      "apple-silicon",
+      "co-op",
+      "co-op-game",
+      "co-op-gaming",
+      "game",
+      "gamedev",
+      "games",
+      "gaming",
+      "holomatch",
+      "macos",
+      "quake3-engine",
+      "recomp",
+      "scifi",
+      "star-trek",
+      "star-trek-elite-force",
+      "star-trek-game",
+      "startrek",
+      "startrek-tng",
+      "steam-deck",
+      "voyager"
+    ],
+    "pushed_at": "2026-12-07T01:08:26.000Z",
+    "archived": false
+  }
 }

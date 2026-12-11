@@ -1,18 +1,28 @@
 {
   "repository": "Starkka15/spyro-anb-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"0da5e39b4faee089c01e785406cd8957762c273390753ba233ea94d105e4127a\"",
+  "fetched_at": "2026-12-11T07:40:45.663Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "1.1.0",
   "published_at": "2026-11-12T17:14:26.000Z",
   "assets": [
     {
       "name": "SpyroANB-PC-1.1.0-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 9034927,
+      "digest": "sha256:63a30c11bd7461fb850593c08dbeaf5795bfb57520dbe973c8d820f9d5a17b1e",
       "browser_download_url": "https://github.com/Starkka15/spyro-anb-pc/releases/download/v1.1.0/SpyroANB-PC-1.1.0-Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c9f6e93e151317cd8dbbb0f1b3af8ba5af24265994fe244257f2c2811c9f4ae1\"",
+    "fetched_at": "2026-12-11T07:40:45.663Z",
+    "description": "Native PC port of The Legend of Spyro: A New Beginning (Xbox), statically recompiled. Bring your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-02T00:43:46.000Z",
+    "archived": false
+  }
 }

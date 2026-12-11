@@ -1,18 +1,35 @@
 {
   "repository": "slex2jf/STRITORAIGE",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9c6acfa54598be1839083ef5a9d6eb8c5551eab1f9e4d34e5621831c90bbd0ec\"",
+  "fetched_at": "2026-12-11T07:40:10.053Z",
   "tag_name": "v0.1.0-experimental",
-  "name": "v0.1.0-experimental",
+  "name": "STRITORAIGE v0.1.0 Experimental",
   "published_at": "2026-10-21T17:37:19.000Z",
   "assets": [
     {
       "name": "STRITORAIGE-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 9417992,
+      "digest": "sha256:b48e982351e03da81c0e4754f58991f5879a20cbc36ff21bf16f1e70ef80ffee",
       "browser_download_url": "https://github.com/slex2jf/STRITORAIGE/releases/download/v0.1.0-experimental/STRITORAIGE-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "STRITORAIGE-Linux.zip",
+      "size": 8281484,
+      "digest": "sha256:35f73d717be38c33231aaf7c10bf883b9057662a0612108647ddc14a6fc49e7b",
+      "browser_download_url": "https://github.com/slex2jf/STRITORAIGE/releases/download/v0.1.0-experimental/STRITORAIGE-Linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"51a6315bf84c4c5f0856a08b37699059ad67105d7f5da98b1774b901d9e1aead\"",
+    "fetched_at": "2026-12-11T07:40:10.053Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-27T06:10:59.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,54 @@
 {
   "repository": "JACoders/OpenJK",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e1de56949971daf42fc7a29ad9d4acb9b87a443b0ed3d4d566e63ce1901faf56\"",
+  "fetched_at": "2026-12-11T07:31:32.299Z",
   "tag_name": "latest",
-  "name": "latest",
+  "name": "Latest Build",
   "published_at": "2026-12-01T22:24:27.000Z",
   "assets": [
     {
       "name": "OpenJK-windows-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 6070222,
+      "digest": "sha256:746ff0415a6f52de10cd80b14da205a585e1d77bea8957f9e96694d91a1239fe",
       "browser_download_url": "https://github.com/JACoders/OpenJK/releases/download/latest/OpenJK-windows-x86.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenJK-linux-x86.tar.gz",
+      "size": 8320787,
+      "digest": "sha256:3cda3fc9026131d3cc6f2ba73bef84a95de019b6e3e0c30567cdc7001f0295e3",
+      "browser_download_url": "https://github.com/JACoders/OpenJK/releases/download/latest/OpenJK-linux-x86.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9ac60378b8b3198cef739a7a77ea1d3748c7adb90ea9725eddb0174020a3fcfe\"",
+    "fetched_at": "2026-12-11T07:31:32.299Z",
+    "description": "Community effort to maintain and improve Jedi Academy (SP & MP) + Jedi Outcast (SP only) released by Raven Software",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "c",
+      "c-plus-plus",
+      "fps",
+      "game",
+      "game-development",
+      "game-engine",
+      "jedi-academy",
+      "jedi-outcast",
+      "linux",
+      "macos",
+      "multi-platform",
+      "multiplayer-game",
+      "openjk",
+      "openjk-mod",
+      "singleplayer-game",
+      "star-wars",
+      "tps",
+      "windows"
+    ],
+    "pushed_at": "2026-12-01T22:24:25.000Z",
+    "archived": false
+  }
 }

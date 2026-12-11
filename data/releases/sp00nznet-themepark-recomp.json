@@ -1,32 +1,50 @@
 {
   "repository": "sp00nznet/themepark-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"93c93a600e79622342181d0ceec745742f6a47eba1c7c57ebe6369040d169682\"",
+  "fetched_at": "2026-12-11T07:40:28.269Z",
   "tag_name": "v0.7.1",
-  "name": "v0.7.1",
+  "name": "Theme Park recomp 0.7.1",
   "published_at": "2026-11-12T06:41:49.000Z",
   "assets": [
     {
       "name": "ThemePark-Recomp-Installer-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 19240448,
+      "digest": "sha256:59466114ceceb382e85def2c186b4282b04ef7a89addbddba645cd4c7bd99304",
       "browser_download_url": "https://github.com/sp00nznet/themepark-recomp/releases/download/v0.7.1/ThemePark-Recomp-Installer-windows-x64.exe",
       "platform": "windows"
     },
     {
       "name": "ThemePark-Recomp-Installer-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9664616,
+      "digest": "sha256:88565d5a02622bf2a4439fcc6040f8d990466f9463ca1e8958cd915396cca92f",
       "browser_download_url": "https://github.com/sp00nznet/themepark-recomp/releases/download/v0.7.1/ThemePark-Recomp-Installer-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "ThemePark-Recomp-Installer-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9586054,
+      "digest": "sha256:4c7131b407bf449ed2da5e637094c9b1fda6e59cff22f24c5341b206ce732137",
       "browser_download_url": "https://github.com/sp00nznet/themepark-recomp/releases/download/v0.7.1/ThemePark-Recomp-Installer-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"eb65c37cbf19e5985d8da5ebe3fa13fa39a1fe4e25e256d7337bdf1df4028337\"",
+    "fetched_at": "2026-12-11T07:40:28.269Z",
+    "description": "Static recompilation of Bullfrog's Theme Park (DOS, 1994) to native Windows with pcrecomp. Bring your own GOG copy.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "bullfrog",
+      "dos",
+      "dos4gw",
+      "pcrecomp",
+      "recompilation",
+      "static-recompilation",
+      "theme-park"
+    ],
+    "pushed_at": "2026-11-28T15:38:42.000Z",
+    "archived": false
+  }
 }

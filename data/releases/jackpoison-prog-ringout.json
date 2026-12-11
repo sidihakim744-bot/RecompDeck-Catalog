@@ -1,18 +1,35 @@
 {
   "repository": "jackpoison-prog/RingOut",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"dfc1f04d9e064b3104f86e82c880850ed662a2937edcecd23fdcd9bf57eaf09e\"",
+  "fetched_at": "2026-12-11T07:31:30.875Z",
   "tag_name": "v2.0.3",
-  "name": "v2.0.3",
+  "name": "RingOut 2.0.3",
   "published_at": "2026-12-07T19:03:53.000Z",
   "assets": [
     {
       "name": "RingOut-2.0.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 246457508,
+      "digest": "sha256:f0017d4a6ce1ff65f5cb3466d0d54cd427bb185d9e52a28db7764a3d7d447924",
       "browser_download_url": "https://github.com/jackpoison-prog/RingOut/releases/download/v2.0.3/RingOut-2.0.3-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "RingOut-2.0.3-linux-x86_64.zip",
+      "size": 70681091,
+      "digest": "sha256:c42f42da659cd6f6cea6fd494ce44d0d8872834910d55a94b28a0dfb2b8e4005",
+      "browser_download_url": "https://github.com/jackpoison-prog/RingOut/releases/download/v2.0.3/RingOut-2.0.3-linux-x86_64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"27021f513e8f8feadc11d2c7aa3bbb605f41cc1169a05e1608db272a449ce4ef\"",
+    "fetched_at": "2026-12-11T07:31:30.875Z",
+    "description": "Native PC port of a GameCube fighting game via static recompilation - PowerPC translated to C, run as native x86-64 on a Dolphin-derived runtime",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T01:57:37.000Z",
+    "archived": false
+  }
 }

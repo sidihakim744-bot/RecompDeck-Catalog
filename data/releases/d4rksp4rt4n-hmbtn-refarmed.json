@@ -1,18 +1,35 @@
 {
   "repository": "d4rksp4rt4n/HMBTN-ReFarmed",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"11aaf06090737e2c5869b13925ad73bbb9004cb6fbd6fa1bd8ddc0855b8867fe\"",
+  "fetched_at": "2026-12-11T07:27:17.536Z",
   "tag_name": "v1.18.0",
-  "name": "v1.18.0",
+  "name": "Launcher v1.18.0",
   "published_at": "2026-12-06T04:03:38.000Z",
   "assets": [
     {
       "name": "HarvestMoonBTN-v1.18.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 22023308,
+      "digest": "sha256:40de4148fec5ab5cc1255308bf59d62879521da90ca6ca82cb41844ece6712b7",
       "browser_download_url": "https://github.com/d4rksp4rt4n/HMBTN-ReFarmed/releases/download/v1.18.0/HarvestMoonBTN-v1.18.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "HarvestMoonBTN-v1.18.0-Linux-x64.tar.gz",
+      "size": 37246574,
+      "digest": "sha256:e67a1dd0a7ee250e986a0786e1f4a87ee4ad259fea4bebfda29ad18af982bb3d",
+      "browser_download_url": "https://github.com/d4rksp4rt4n/HMBTN-ReFarmed/releases/download/v1.18.0/HarvestMoonBTN-v1.18.0-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"db7c470bb52ff09f72eb07e197e43435a8ce93c96cde0287ec79b794f97f3c4a\"",
+    "fetched_at": "2026-12-11T07:27:17.536Z",
+    "description": "Harvest Moon: Back to Nature as a native PC game. 2-8x resolution, PGXP, widescreen, 60 fps camera, texture packs, mods, online co-op and QOL options. The launcher builds the game from your own disc and updates itself.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T01:45:57.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "n64hub/paper-mario-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"458398ebbad26633939675e9b57f2584c6393494a9716d4995d9520494cc0caa\"",
+  "fetched_at": "2026-12-11T07:35:37.346Z",
   "tag_name": "v0.1.18",
-  "name": "v0.1.18",
+  "name": "Paper Mario: Recompiled v0.1.18",
   "published_at": "2026-12-02T08:12:14.000Z",
   "assets": [
     {
       "name": "PaperMarioRecompiled-v0.1.18-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 25029535,
+      "digest": "sha256:08e4543b25a477007a903f4a4ce1c4848adc359b27a06f20c1b7e6dd3c7c889e",
       "browser_download_url": "https://github.com/n64hub/paper-mario-recomp/releases/download/v0.1.18/PaperMarioRecompiled-v0.1.18-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "PaperMarioRecompiled-v0.1.18-linux-x64.tar.gz",
+      "size": 16798480,
+      "digest": "sha256:eb8445b246917fd7c996ae25e809a9edfef79db9682ce76979221e815905231b",
+      "browser_download_url": "https://github.com/n64hub/paper-mario-recomp/releases/download/v0.1.18/PaperMarioRecompiled-v0.1.18-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ad12d3e7e67053343f8394bdc143fe27eeefcca3f9803e6250fb91498a860532\"",
+    "fetched_at": "2026-12-11T07:35:37.346Z",
+    "description": "AI-written static recompilation of Paper Mario (N64, USA) for PC and the web. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T08:15:59.000Z",
+    "archived": false
+  }
 }

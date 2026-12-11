@@ -1,18 +1,42 @@
 {
   "repository": "TechnicallyComputers/Marvel-vs.-Capcom-Clash-of-Super-Heroes-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"18d4c8ba2db2af053cf031c4843002619698c88be0612833595f424577e4bbb8\"",
+  "fetched_at": "2026-12-11T07:41:21.139Z",
   "tag_name": "v0.3.19",
-  "name": "v0.3.19",
+  "name": "Marvel vs. Capcom: Clash of Super Heroes Recompiled v0.3.19",
   "published_at": "2026-10-01T06:24:13.000Z",
   "assets": [
     {
       "name": "mccsh-0.3.19-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 31999116,
+      "digest": "sha256:1b2005c636d5d1631dae1d2e430524e60772d3e91b2b70e667c794f6b4816575",
       "browser_download_url": "https://github.com/TechnicallyComputers/Marvel-vs.-Capcom-Clash-of-Super-Heroes-Recomp/releases/download/v0.3.19/mccsh-0.3.19-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "mccsh-0.3.19-linux-x64.zip",
+      "size": 54532407,
+      "digest": "sha256:f8ab2e8a6b3cfbd43186980a2739e4e7c817b10a33f0b5368f1cfbe1978bcd96",
+      "browser_download_url": "https://github.com/TechnicallyComputers/Marvel-vs.-Capcom-Clash-of-Super-Heroes-Recomp/releases/download/v0.3.19/mccsh-0.3.19-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "mccsh-0.3.19-macos-arm64.zip",
+      "size": 29505455,
+      "digest": "sha256:166359d4d6cc77eda28e041416d4655b0ca51dbdb45dbcf7c34b7758bc8d3826",
+      "browser_download_url": "https://github.com/TechnicallyComputers/Marvel-vs.-Capcom-Clash-of-Super-Heroes-Recomp/releases/download/v0.3.19/mccsh-0.3.19-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"324c1b1d4acd92924077e3ce7e739c972c8713753cd67a4d257c6020b892849c\"",
+    "fetched_at": "2026-12-11T07:41:21.139Z",
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-10T07:57:22.000Z",
+    "archived": false
+  }
 }

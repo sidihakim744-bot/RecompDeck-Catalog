@@ -1,25 +1,42 @@
 {
   "repository": "ps4star/WhiteRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.0.36",
-  "name": "v0.0.36",
-  "published_at": "2026-12-09T13:07:48.000Z",
+  "etag": "W/\"9ab2947609a44aeeeaf1ba64d5634b9bd98bd5d3abe359c7265eabefd908e029\"",
+  "fetched_at": "2026-12-11T07:38:06.686Z",
+  "tag_name": "v0.0.37",
+  "name": "WhiteRecomp v0.0.37",
+  "published_at": "2026-12-10T19:54:28.000Z",
   "assets": [
     {
       "name": "WhiteRecompLauncher_windows.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/ps4star/WhiteRecomp/releases/download/v0.0.36/WhiteRecompLauncher_windows.exe",
+      "size": 86624768,
+      "digest": "sha256:ab35c55f6bfeb867600104dfcd2fe77d61f95f9988667daf46b3616e0c17e691",
+      "browser_download_url": "https://github.com/ps4star/WhiteRecomp/releases/download/v0.0.37/WhiteRecompLauncher_windows.exe",
       "platform": "windows"
     },
     {
-      "name": "WhiteRecomp-v0.0.36-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/ps4star/WhiteRecomp/releases/download/v0.0.36/WhiteRecomp-v0.0.36-linux-x64.tar.gz",
+      "name": "WhiteRecomp-v0.0.37-linux-x64.tar.gz",
+      "size": 79042020,
+      "digest": "sha256:a4c1d491ef2c3863e8808cb00965c4b5d100857bd6e7df0810e7afecb40853df",
+      "browser_download_url": "https://github.com/ps4star/WhiteRecomp/releases/download/v0.0.37/WhiteRecomp-v0.0.37-linux-x64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "WhiteRecompLauncher_macos.zip",
+      "size": 305916387,
+      "digest": "sha256:3ace0bb7fcfb7e2c7fb2904f09d8620340a0fde72452aafd6713cfc59d938062",
+      "browser_download_url": "https://github.com/ps4star/WhiteRecomp/releases/download/v0.0.37/WhiteRecompLauncher_macos.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4f78e437e923526c175995238238ff720f21957e89effdd105face431ed5a034\"",
+    "fetched_at": "2026-12-11T07:38:06.686Z",
+    "description": "WhiteRecomp: builds FINAL FANTASY XIII from your Steam copy. Compiles for native Windows, macOS, Linux (ARM64 Supported), or Android.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T22:01:07.000Z",
+    "archived": false
+  }
 }

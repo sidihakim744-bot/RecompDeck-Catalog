@@ -1,18 +1,28 @@
 {
   "repository": "RenanQueiroz/mcla-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"daf275f53d24a3fc2f9c5a6c2fab9bf25371d15a8a7f53a975198d503e852d6c\"",
+  "fetched_at": "2026-12-11T07:38:50.625Z",
   "tag_name": "v0.3.18",
   "name": "v0.3.18",
   "published_at": "2026-12-02T00:38:28.000Z",
   "assets": [
     {
       "name": "MCLA-Launcher-v0.3.18-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 70371151,
+      "digest": "sha256:c6e752d8253b1a6d15d52ae609a267445e4fe5efaed9e6c998310f7b93ab4dc4",
       "browser_download_url": "https://github.com/RenanQueiroz/mcla-recomp/releases/download/v0.3.18/MCLA-Launcher-v0.3.18-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dfcde6738a6ff85472aae13b1808823a52dabe1a6e7dd521823b44dbffc30aff\"",
+    "fetched_at": "2026-12-11T07:38:50.625Z",
+    "description": "Static recompilation of Midnight Club: Los Angeles (Xbox 360) for PC and PS5. No game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-02T00:38:28.000Z",
+    "archived": false
+  }
 }

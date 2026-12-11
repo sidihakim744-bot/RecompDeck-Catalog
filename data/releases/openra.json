@@ -1,18 +1,58 @@
 {
   "repository": "OpenRA/OpenRA",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6c9f91cda97922a6fac3dbfea9403c706bed10e4001291835b21f85e9bbf246b\"",
+  "fetched_at": "2026-12-11T07:37:00.296Z",
   "tag_name": "release-20250330",
-  "name": "release-20250330",
+  "name": null,
   "published_at": "2025-03-30T17:36:43.000Z",
   "assets": [
     {
       "name": "OpenRA-release-20250330-x64-winportable.zip",
-      "size": null,
+      "size": 73079233,
       "digest": null,
       "browser_download_url": "https://github.com/OpenRA/OpenRA/releases/download/release-20250330/OpenRA-release-20250330-x64-winportable.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenRA-Dune-2000-x86_64.AppImage",
+      "size": 47892984,
+      "digest": null,
+      "browser_download_url": "https://github.com/OpenRA/OpenRA/releases/download/release-20250330/OpenRA-Dune-2000-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenRA-release-20250330.dmg",
+      "size": 159559841,
+      "digest": null,
+      "browser_download_url": "https://github.com/OpenRA/OpenRA/releases/download/release-20250330/OpenRA-release-20250330.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e0f4138dadb4dbc04df1a7db7dce529eb1d53430f4b17804888e42d97990a1b8\"",
+    "fetched_at": "2026-12-11T07:37:00.296Z",
+    "description": "Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.",
+    "homepage": "https://www.openra.net",
+    "license": "GPL-3.0",
+    "topics": [
+      "command-and-conquer",
+      "cross-platform",
+      "csharp",
+      "dotnet",
+      "dune-2000",
+      "engine",
+      "game",
+      "game-engine",
+      "hacktoberfest",
+      "openra",
+      "real-time-strategy",
+      "red-alert",
+      "rts",
+      "strategy-game-engine",
+      "tiberian-dawn"
+    ],
+    "pushed_at": "2026-11-22T14:04:08.000Z",
+    "archived": false
+  }
 }

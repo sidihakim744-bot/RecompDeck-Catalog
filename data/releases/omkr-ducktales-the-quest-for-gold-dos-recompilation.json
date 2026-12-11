@@ -1,18 +1,28 @@
 {
   "repository": "OMKR/DuckTales-The-Quest-for-Gold-Dos-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"af4290901470dd2fc22828ba3edaf26632254c964c84f538b3fc8ce396d3028a\"",
+  "fetched_at": "2026-12-11T07:36:43.594Z",
   "tag_name": "v.0.9.6",
-  "name": "v.0.9.6",
+  "name": "DuckTales-The-Quest-for-Gold-Dos-Recompilation v.0.96",
   "published_at": "2026-10-31T22:58:29.000Z",
   "assets": [
     {
       "name": "DuckTalesDOS.zip",
-      "size": null,
-      "digest": null,
+      "size": 1781423,
+      "digest": "sha256:6b541a9a57bedaa470065639f4babc2413a5cd44fdeb3f4ed31902bc782dbedf",
       "browser_download_url": "https://github.com/OMKR/DuckTales-The-Quest-for-Gold-Dos-Recompilation/releases/download/v.0.9.6/DuckTalesDOS.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ce4d905baef05ee6e33be18aed24878ee955a5cb2961250b53371733ed749b41\"",
+    "fetched_at": "2026-12-11T07:36:43.594Z",
+    "description": "Small recompilation project for Ducktales Dos using Cloud",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-31T22:58:29.000Z",
+    "archived": false
+  }
 }

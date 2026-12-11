@@ -1,25 +1,35 @@
 {
   "repository": "saulob/shadow-of-the-beast-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"47bf3cdf105f3a43efa435b165fcc91827a07493112a6b6332195ddf5ebd4802\"",
+  "fetched_at": "2026-12-11T07:39:33.635Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Shadow of the Beast PC v0.1.0",
   "published_at": "2026-11-26T17:25:20.000Z",
   "assets": [
     {
       "name": "ShadowOfTheBeastPC-v0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15735352,
+      "digest": "sha256:9a69c65c67f9e235800adab9de05879b5371d09c5c45cd1a59de5a899444ae73",
       "browser_download_url": "https://github.com/saulob/shadow-of-the-beast-pc/releases/download/v0.1.0/ShadowOfTheBeastPC-v0.1.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "ShadowOfTheBeastPC-v0.1.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 13793600,
+      "digest": "sha256:e996843278eef4837bdbb2f3b41f6bc4372cbee3e0128fd22eacb43337e63f12",
       "browser_download_url": "https://github.com/saulob/shadow-of-the-beast-pc/releases/download/v0.1.0/ShadowOfTheBeastPC-v0.1.0-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"79dca744e690da992c7c01311548645844d96ab87dc4b291a091934981f8a33d\"",
+    "fetched_at": "2026-12-11T07:39:33.635Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-26T18:35:33.000Z",
+    "archived": false
+  }
 }

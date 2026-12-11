@@ -1,25 +1,35 @@
 {
   "repository": "danielgomesvieira2000/wave-race-64-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d7e8af88af1dde9e58d034704fab26caf5153c05d761b29c51311222a3b6cc0f\"",
+  "fetched_at": "2026-12-11T07:27:30.758Z",
   "tag_name": "v1.0.2",
-  "name": "v1.0.2",
+  "name": "1.0.2 — HUD fixes",
   "published_at": "2026-09-14T10:02:23.000Z",
   "assets": [
     {
       "name": "WaveRace64Recomp-1.0.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 17397538,
+      "digest": "sha256:8603e582e7a549f1f3a02c108d1453ad61e7f5df03b2f3232f9939323b044583",
       "browser_download_url": "https://github.com/danielgomesvieira2000/wave-race-64-recomp/releases/download/v1.0.2/WaveRace64Recomp-1.0.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "WaveRace64Recomp-1.0.2-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 6296691,
+      "digest": "sha256:5ea07206731b1afde10f52909443a50b64b6ebd113634d383a5538f86437e60f",
       "browser_download_url": "https://github.com/danielgomesvieira2000/wave-race-64-recomp/releases/download/v1.0.2/WaveRace64Recomp-1.0.2-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"edc0f74a2921026c8efb6a3c04646f49c61a8771b3229607343f830be3c36520\"",
+    "fetched_at": "2026-12-11T07:27:30.758Z",
+    "description": "An AI-coded PC port of the Nintendo 64 game 'Wave Race 64'.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-15T09:45:27.000Z",
+    "archived": false
+  }
 }

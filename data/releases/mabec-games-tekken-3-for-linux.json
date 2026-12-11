@@ -1,18 +1,38 @@
 {
   "repository": "Mabec-games/Tekken-3-for-Linux",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"aecdcfb256cf70a78025d46c27299d97023363f8d48025e7fb743bb79a564a7e\"",
+  "fetched_at": "2026-12-11T07:33:55.139Z",
   "tag_name": "v1.0.2",
-  "name": "v1.0.2",
+  "name": "Tekken 3 for Linux v1.0.2",
   "published_at": "2026-12-05T22:06:03.000Z",
   "assets": [
     {
       "name": "Tekken_3_for_Linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 81394168,
+      "digest": "sha256:4a26933b3eb803c88bc6ffdbbb1d22114bf7488425636dd19ec16a709976aaba",
       "browser_download_url": "https://github.com/Mabec-games/Tekken-3-for-Linux/releases/download/v1.0.2/Tekken_3_for_Linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cf3c30a3043d840d804a9f81c192125a485f5cbe6c9d4a562e3da05d5f09ea5b\"",
+    "fetched_at": "2026-12-11T07:33:55.139Z",
+    "description": "Tekken 3 for Linux - Native x86_64 Static Recompilation with True 16:9 Widescreen at 60 FPS, Built-In Mod Manager, and P2P Rollback Netplay",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "linux",
+      "netplay",
+      "p2p",
+      "playstation",
+      "ps1",
+      "ps1-recomp",
+      "recompilation",
+      "tekken3",
+      "widescreen-fix"
+    ],
+    "pushed_at": "2026-12-05T22:06:02.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "Okxmir/luigis-mansion-2-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"172068d967fae83c9d40a0bd882cf4e3fc102dec7fd62255561d67a474676d6c\"",
+  "fetched_at": "2026-12-11T07:36:34.162Z",
   "tag_name": "v1.0.6",
-  "name": "v1.0.6",
+  "name": "Luigi's Mansion 2 Recompiled 1.0.6 (Windows and Linux)",
   "published_at": "2026-11-14T23:46:11.000Z",
   "assets": [
     {
       "name": "Luigis-Mansion-2-Windows-x64-v1.0.6.rar",
-      "size": null,
-      "digest": null,
+      "size": 13013979,
+      "digest": "sha256:b1e35b767ab3c701e68c199a4537ef6bf8f874470e5b0187ce231841c8e75ad2",
       "browser_download_url": "https://github.com/Okxmir/luigis-mansion-2-recompiled/releases/download/v1.0.6/Luigis-Mansion-2-Windows-x64-v1.0.6.rar",
       "platform": "windows"
+    },
+    {
+      "name": "Luigis-Mansion-Linux-x64-v1.0.6.rar",
+      "size": 89537,
+      "digest": "sha256:90fd31c4683ef2fbf2da4a9f355fc4115ed31a39259ba5d2ec3c504306012022",
+      "browser_download_url": "https://github.com/Okxmir/luigis-mansion-2-recompiled/releases/download/v1.0.6/Luigis-Mansion-Linux-x64-v1.0.6.rar",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"12668049279deafd8bd6b0fe8728e6718ee8c07e8cee0be489184cb84a392212\"",
+    "fetched_at": "2026-12-11T07:36:34.162Z",
+    "description": "Experimental native Windows and Linux x64 recompilation of Luigi's Mansion 2 3DS using your own European Rom",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-18T23:05:55.000Z",
+    "archived": false
+  }
 }

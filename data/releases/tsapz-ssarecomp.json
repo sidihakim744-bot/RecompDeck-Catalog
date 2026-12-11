@@ -1,18 +1,44 @@
 {
   "repository": "tsapZ/SSARecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.10.0-beta.1",
-  "name": "v0.10.0-beta.1",
-  "published_at": "2026-12-10T08:59:56.000Z",
+  "fetched_at": "2026-12-11T07:42:36.635Z",
+  "tag_name": "v0.10.0-beta.2",
+  "name": "Spyro's Adventure Recompiled 0.10.0-beta.2",
+  "published_at": "2026-12-10T21:29:30.000Z",
   "assets": [
     {
-      "name": "SSARecompSetup-0.10.0-beta.1.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.10.0-beta.1/SSARecompSetup-0.10.0-beta.1.exe",
+      "name": "SSARecompSetup-0.10.0-beta.2.exe",
+      "size": 20439990,
+      "digest": "sha256:823986100b378a066676b4e0db0543daccf6ca790646978ca161560d1f344e3f",
+      "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.10.0-beta.2/SSARecompSetup-0.10.0-beta.2.exe",
       "platform": "windows"
+    },
+    {
+      "name": "SSARecomp-linux-amd64.tar.gz",
+      "size": 41530721,
+      "digest": "sha256:4acd17a9c3677200154850fdc8b20ba89410b90e8158c74b8e4d924b2b58c36e",
+      "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.10.0-beta.2/SSARecomp-linux-amd64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"27fc9eee98274a0ba436e97ef439907fe9145885f4491c83824d683fee9f1b37\"",
+    "fetched_at": "2026-12-11T07:42:36.635Z",
+    "description": "Unofficial native Windows port of Skylanders: Spyro's Adventure (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "pc-port",
+      "portal-of-power",
+      "recompilation",
+      "rexglue",
+      "skylanders",
+      "static-recompilation",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-11T02:52:27.000Z",
+    "archived": false
+  }
 }

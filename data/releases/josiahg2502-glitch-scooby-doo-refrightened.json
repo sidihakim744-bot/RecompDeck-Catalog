@@ -1,18 +1,28 @@
 {
   "repository": "josiahg2502-glitch/Scooby-Doo-Refrightened",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"34ae98a6b72e7ebb2d93d5c00ca8038b628631fc037059ec77932e6eb28c759e\"",
+  "fetched_at": "2026-12-11T07:32:17.860Z",
   "tag_name": "v1.0.2",
-  "name": "v1.0.2",
+  "name": "Scooby-Doo: Refrightened v1.0.2",
   "published_at": "2026-10-18T12:39:39.000Z",
   "assets": [
     {
       "name": "ScoobyDooRefrightened.zip",
-      "size": null,
-      "digest": null,
+      "size": 693354313,
+      "digest": "sha256:57d887112a8637c7371bcae0a6f0f9c0ac1371c21b0c49a9b77e4a1d46a73287",
       "browser_download_url": "https://github.com/josiahg2502-glitch/Scooby-Doo-Refrightened/releases/download/v1.0.2/ScoobyDooRefrightened.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e73499f29643a6501845a73c49ce45d13438650b9f76160cace8d351cf98ee25\"",
+    "fetched_at": "2026-12-11T07:32:17.860Z",
+    "description": "No longer updated: continued as FrightWorks (github.com/FrightWorks/FrightWorks-no100f). Statically recompiled PC port of Scooby-Doo! Night of 100 Frights (GameCube).",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-07T16:01:01.000Z",
+    "archived": false
+  }
 }

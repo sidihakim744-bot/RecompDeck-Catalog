@@ -1,18 +1,28 @@
 {
   "repository": "LetsPlaymaker/vs4-2006-enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"93bb862b279d97e77b69ae710c0ba8a8ff9f937ab821f7b57198867057d9c85c\"",
+  "fetched_at": "2026-12-11T07:33:26.727Z",
   "tag_name": "v1.2",
-  "name": "v1.2",
+  "name": "VS4 v.2006 Enhanced 1.2",
   "published_at": "2026-12-04T14:12:46.000Z",
   "assets": [
     {
       "name": "VS4-2006-Enhanced-v1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7943161,
+      "digest": "sha256:adb8f051e2b7ccc34f3ea27d7d637cb46e184c8877c0e6d8f3885cd8585f25fd",
       "browser_download_url": "https://github.com/LetsPlaymaker/vs4-2006-enhanced/releases/download/v1.2/VS4-2006-Enhanced-v1.2-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3f7c4148577d9c19a715b0eaeff003fc5d5217769db9c20c3aa0a976fc4174e3\"",
+    "fetched_at": "2026-12-11T07:33:26.727Z",
+    "description": "Play Virtua Striker 4 Ver.2006 on a Windows PC, from your own disc image. Fan project, not affiliated with SEGA.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-04T14:12:29.000Z",
+    "archived": false
+  }
 }

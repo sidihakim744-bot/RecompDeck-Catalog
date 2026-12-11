@@ -1,18 +1,28 @@
 {
   "repository": "Thiago86/CAB2",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d0fd10fe318d344f4f46c1b9eed92b894014ca91947fd30e0eb9a6b528fb2557\"",
+  "fetched_at": "2026-12-11T07:42:08.964Z",
   "tag_name": "v15zzzg",
-  "name": "v15zzzg",
+  "name": "CAB2Ver4",
   "published_at": "2026-11-21T04:17:58.000Z",
   "assets": [
     {
       "name": "CAB2.zip",
-      "size": null,
-      "digest": null,
+      "size": 9887747,
+      "digest": "sha256:4d7fa3571cac4eb86c2f0c5dd67d4e72db0e850a55943ea5380e7164877f5ac5",
       "browser_download_url": "https://github.com/Thiago86/CAB2/releases/download/v15zzzg/CAB2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"04335c3fc1d88f07092d9b0bff69ed641600239ff914713d056c11ee86de442b\"",
+    "fetched_at": "2026-12-11T07:42:08.964Z",
+    "description": "CAB2 is a Crazy Taxi 2 (Dreamcast) - Windows port via static recompilation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-21T04:28:03.000Z",
+    "archived": false
+  }
 }

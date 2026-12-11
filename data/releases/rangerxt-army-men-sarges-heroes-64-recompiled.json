@@ -1,18 +1,28 @@
 {
   "repository": "RangerXT/Army-Men-Sarges-Heroes-64-Recompiled",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:38:34.765Z",
   "tag_name": "v0.1.0-alpha.2",
-  "name": "v0.1.0-alpha.2",
+  "name": "Army Men: Sarge's Heroes 64 Recompiled v0.1.0-alpha.2",
   "published_at": "2026-09-12T17:24:06.000Z",
   "assets": [
     {
       "name": "ArmyMenSargesHeroes64Recompiled-0.1.0-alpha.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 70072218,
+      "digest": "sha256:3335bbc88e1388e8fd1755004cd2f5ca5f45939ef9c92c55e7f11816118bf49d",
       "browser_download_url": "https://github.com/RangerXT/Army-Men-Sarges-Heroes-64-Recompiled/releases/download/v0.1.0-alpha.2/ArmyMenSargesHeroes64Recompiled-0.1.0-alpha.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"473e0575a523cf567131d9d53041362a80ce245b75d7324d89a525d6882d762b\"",
+    "fetched_at": "2026-12-11T07:38:34.765Z",
+    "description": "Army Men: Sarge's Heroes 64 Recompiled — an unofficial N64Recomp-based PC port. Requires a user-supplied North American N64 ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-09-12T17:22:02.000Z",
+    "archived": false
+  }
 }

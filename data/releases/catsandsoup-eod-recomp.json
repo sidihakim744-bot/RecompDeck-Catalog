@@ -1,25 +1,47 @@
 {
   "repository": "catsandsoup/eod-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1ee0443c32abd73bd3122b7ae3e83878f46caa4862d254bb6905ccdce338c0bd\"",
+  "fetched_at": "2026-12-11T07:26:33.460Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "Eve of Destruction Remaster 1.0",
   "published_at": "2026-11-08T12:28:29.000Z",
   "assets": [
     {
       "name": "Eve-of-Destruction-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12084697,
+      "digest": "sha256:fd1106239af266ea939d600921bda80765f49eac89260085042081b147b34337",
       "browser_download_url": "https://github.com/catsandsoup/eod-recomp/releases/download/v1.0/Eve-of-Destruction-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Eve-of-Destruction-macOS-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16411701,
+      "digest": "sha256:788ffc604ae5be33270ff5deba9bd7a5d0b70b03894b2de9c18957762039f1d0",
       "browser_download_url": "https://github.com/catsandsoup/eod-recomp/releases/download/v1.0/Eve-of-Destruction-macOS-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"051bcf137d9fa2571023973b9469ab38605f3e07b1b54e416c64a844295c0ba6\"",
+    "fetched_at": "2026-12-11T07:26:33.460Z",
+    "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "fan-project",
+      "filament",
+      "game",
+      "gamedev",
+      "macos",
+      "playstation-2",
+      "recomp",
+      "recompilation",
+      "remaster",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-07T09:49:44.000Z",
+    "archived": false
+  }
 }

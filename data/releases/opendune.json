@@ -1,18 +1,28 @@
 {
   "repository": "OpenDUNE/OpenDUNE",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"11aa0bab21cbdce7bcfadf969432eb6f928f1da3b5d983fb329148fe55eec21a\"",
+  "fetched_at": "2026-12-11T07:36:51.142Z",
   "tag_name": "0.9",
   "name": "0.9",
   "published_at": "2018-05-25T12:51:19.000Z",
   "assets": [
     {
       "name": "opendune-0.9-windows-win64.zip",
-      "size": null,
+      "size": 312205,
       "digest": null,
       "browser_download_url": "https://github.com/OpenDUNE/OpenDUNE/releases/download/0.9/opendune-0.9-windows-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1304d74d581f2e7c990e7c66b0845d57b6363dfee7820b5ced1a12ed031802ea\"",
+    "fetched_at": "2026-12-11T07:36:51.142Z",
+    "description": "DUNE, REINVENTED",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-28T23:41:45.000Z",
+    "archived": false
+  }
 }

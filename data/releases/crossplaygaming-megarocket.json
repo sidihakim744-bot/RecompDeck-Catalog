@@ -1,25 +1,43 @@
 {
   "repository": "CrossplayGaming/megarocket",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d9c11e8aa0fa4b1d9ab861b1775b073a1cae32b73078491972a1069e97dd55ef\"",
+  "fetched_at": "2026-12-11T07:27:10.372Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "Megarocket 2.0.0",
   "published_at": "2026-10-18T02:58:27.000Z",
   "assets": [
     {
       "name": "Megarocket-2.0.0-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 40080158,
+      "digest": "sha256:2c1ce003de56100521b820bbf21ce4a3a2c5274856fcb819e9cc68e670eee3ff",
       "browser_download_url": "https://github.com/CrossplayGaming/megarocket/releases/download/v2.0.0/Megarocket-2.0.0-Windows.zip",
       "platform": "windows"
     },
     {
       "name": "Megarocket-2.0.0-Android.apk",
-      "size": null,
-      "digest": null,
+      "size": 59060506,
+      "digest": "sha256:c33c84740ac55b0bae21554311ca2129a115f12fde477f70e47cc6065ec6da37",
       "browser_download_url": "https://github.com/CrossplayGaming/megarocket/releases/download/v2.0.0/Megarocket-2.0.0-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7234ad7309673919d99e4192f5556b113e5179c89d525dd557623ce8475ea1f0\"",
+    "fetched_at": "2026-12-11T07:27:10.372Z",
+    "description": "All seven Commander Keen games in one app for Windows and Android - a native port checked against the DOS originals, with widescreen, smooth motion, quicksave, Keen Maker level builder, Keen's Closet and asset packs. Plays YOUR game files; ships none.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "android",
+      "commander-keen",
+      "dos-games",
+      "godot",
+      "level-editor",
+      "retro-gaming",
+      "source-port"
+    ],
+    "pushed_at": "2026-10-18T02:58:05.000Z",
+    "archived": false
+  }
 }

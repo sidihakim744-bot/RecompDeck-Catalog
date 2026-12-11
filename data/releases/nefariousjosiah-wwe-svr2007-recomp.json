@@ -1,18 +1,28 @@
 {
   "repository": "nefariousjosiah/WWE-SVR2007-RECOMP",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3cd9409464146366a7beb6655af21bf14e415ef14f73582fb006bec4f3f13cf3\"",
+  "fetched_at": "2026-12-11T07:35:48.737Z",
   "tag_name": "v3.0",
   "name": "v3.0",
   "published_at": "2026-11-28T20:21:47.000Z",
   "assets": [
     {
       "name": "SVR2007-NATIVE.zip",
-      "size": null,
-      "digest": null,
+      "size": 43770232,
+      "digest": "sha256:de0054ef83c19dd9ef3cef1c900ce2b0aa581038c760490cb6fe5dee09f48552",
       "browser_download_url": "https://github.com/nefariousjosiah/WWE-SVR2007-RECOMP/releases/download/v3.0/SVR2007-NATIVE.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e5453bf2041612d3e2ebc5a36452b4593bb112fc68ab3ad7fc0648e60d0010c8\"",
+    "fetched_at": "2026-12-11T07:35:48.737Z",
+    "description": "A native PC port of WWE SmackDown vs. Raw 2007, working on Windows & Linux.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T20:51:20.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,48 @@
 {
   "repository": "saulob/13-sentinels-aegis-rim-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"b5430af9dc0ac8f218e72d28661e4b2e6036c01462c3161d4acc833995a66ae0\"",
+  "fetched_at": "2026-12-11T07:39:28.182Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "13 Sentinels: Aegis Rim PC Port v0.1.0",
   "published_at": "2026-11-09T00:35:23.000Z",
   "assets": [
     {
       "name": "13SentinelsAegisRimPC-v0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 63614016,
+      "digest": "sha256:38eae395367bef6e65e32d9897e69732b877d3669f787ccefe571c0ee72c6ce3",
       "browser_download_url": "https://github.com/saulob/13-sentinels-aegis-rim-pc/releases/download/v0.1.0/13SentinelsAegisRimPC-v0.1.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "13SentinelsAegisRimPC-v0.1.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 20748608,
+      "digest": "sha256:2f902c70be6a83ba69b7ff96938ed8149302464c0efda8026c95bf9f6b62b83a",
       "browser_download_url": "https://github.com/saulob/13-sentinels-aegis-rim-pc/releases/download/v0.1.0/13SentinelsAegisRimPC-v0.1.0-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"db8251f6dc9407241a3e321a16967a38524afb0d99259f59f18b8a94f5ab5c82\"",
+    "fetched_at": "2026-12-11T07:39:28.182Z",
+    "description": "13 Sentinels: Aegis Rim native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "13-sentinels",
+      "13-sentinels-aegis-rim",
+      "linux",
+      "native-port",
+      "native-ports",
+      "pc-port",
+      "playstation",
+      "playstation-4",
+      "ps4",
+      "steam-deck",
+      "vanillaware",
+      "windows"
+    ],
+    "pushed_at": "2026-11-09T01:29:41.000Z",
+    "archived": false
+  }
 }

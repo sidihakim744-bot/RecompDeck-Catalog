@@ -1,18 +1,42 @@
 {
   "repository": "cheviman/segasonic-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bbc498aab2c8c4121f7c3bebbb6064e727b7cba7be1e4883840bf3773e446fec\"",
+  "fetched_at": "2026-12-11T07:26:40.977Z",
   "tag_name": "v1.5.0",
-  "name": "v1.5.0",
+  "name": "SegaSonic v1.5.0",
   "published_at": "2026-11-27T20:45:53.000Z",
   "assets": [
     {
       "name": "segasonic-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12129652,
+      "digest": "sha256:5118b5ac444eec2c53d3a0ac0ce6c20959d64d25be9f59ad833cd82ca750eaaa",
       "browser_download_url": "https://github.com/cheviman/segasonic-port/releases/download/v1.5.0/segasonic-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "segasonic-linux-x64.tar.gz",
+      "size": 15657349,
+      "digest": "sha256:67b169941c84370c70cefdd4ef5682ba3dcae211ab88bc43000d51daa8e0b8b1",
+      "browser_download_url": "https://github.com/cheviman/segasonic-port/releases/download/v1.5.0/segasonic-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "segasonic-macos-universal.zip",
+      "size": 19888758,
+      "digest": "sha256:0682c1429e01dbaf4536fd17f96294698a06f1abb909d1e0cbb5ab80ee754687",
+      "browser_download_url": "https://github.com/cheviman/segasonic-port/releases/download/v1.5.0/segasonic-macos-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1ccd605cc3335147ea64a2be3ca17c17ff53d3f2d8ea0ef0fd3beb12d4594432\"",
+    "fetched_at": "2026-12-11T07:26:40.977Z",
+    "description": "Native port of SegaSonic The Hedgehog (Sega arcade, 1993) for PC and consoles, built on the verified C decompilation cheviman/segasonic-decomp. Bring your own ROM.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-11-27T20:38:54.000Z",
+    "archived": false
+  }
 }

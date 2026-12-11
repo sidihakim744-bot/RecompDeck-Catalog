@@ -1,18 +1,47 @@
 {
   "repository": "neuromancer/wc2-re",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6f4f61a0e61d6b93648fd30237d59c439fa449ad3b15945399c59f7b31421bdf\"",
+  "fetched_at": "2026-12-11T07:35:55.841Z",
   "tag_name": "v1.0.0-rc4",
   "name": "v1.0.0-rc4",
   "published_at": "2026-12-01T14:35:33.000Z",
   "assets": [
     {
       "name": "wc2-re-v1.0.0-rc4-windows-x86_64-sdl2.zip",
-      "size": null,
-      "digest": null,
+      "size": 10541805,
+      "digest": "sha256:2b2799a54fb75b3cbfce7a6d77c33012bce9cea0b4f5e85cc12fe6b4d7504c00",
       "browser_download_url": "https://github.com/neuromancer/wc2-re/releases/download/v1.0.0-rc4/wc2-re-v1.0.0-rc4-windows-x86_64-sdl2.zip",
       "platform": "windows"
+    },
+    {
+      "name": "wc2-re-v1.0.0-rc4-linux-x86_64-sdl2.zip",
+      "size": 14845078,
+      "digest": "sha256:47b50eadbc90ded996c3f4384f68763c8875d30d59dfda70b03bf4d920daa294",
+      "browser_download_url": "https://github.com/neuromancer/wc2-re/releases/download/v1.0.0-rc4/wc2-re-v1.0.0-rc4-linux-x86_64-sdl2.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "wc2-re-v1.0.0-rc4-macos-arm64-sdl2.zip",
+      "size": 9153251,
+      "digest": "sha256:ecdb78769a203eb045601d432603faddf93a15310dc836d02a0dc11182afb5e6",
+      "browser_download_url": "https://github.com/neuromancer/wc2-re/releases/download/v1.0.0-rc4/wc2-re-v1.0.0-rc4-macos-arm64-sdl2.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"37924021ba259a3e01022eb29968096d01906d930b2e5186da0dc2031d2d5cd7\"",
+    "fetched_at": "2026-12-11T07:35:55.841Z",
+    "description": "Wing Commander 2 source reconstruction and SDL2 port",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "dos-gaming",
+      "reverse-engineering",
+      "source-code-recovery",
+      "wing-commander"
+    ],
+    "pushed_at": "2026-12-08T11:52:11.000Z",
+    "archived": false
+  }
 }

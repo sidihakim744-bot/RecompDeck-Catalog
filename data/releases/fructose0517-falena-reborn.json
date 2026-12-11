@@ -1,18 +1,28 @@
 {
   "repository": "Fructose0517/falena-reborn",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"66bf819ebc77c3f9180987c7b2ac87898e5de5d0e7f6d86b137a9d8038e0bcb3\"",
+  "fetched_at": "2026-12-11T07:29:31.252Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "Falena Reborn v0.5.0",
   "published_at": "2026-12-09T07:56:23.000Z",
   "assets": [
     {
       "name": "FalenaReborn-v0.5.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 66274263,
+      "digest": "sha256:50cd9f122853462e30868eee832e20d970e95a3bb5bcf3aef29589ec3e54c4fa",
       "browser_download_url": "https://github.com/Fructose0517/falena-reborn/releases/download/v0.5.0/FalenaReborn-v0.5.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"29d259c8eb76a024a515249d9ffe2c7d9872c63a814b3cf54e2913ad593ad80a\"",
+    "fetched_at": "2026-12-11T07:29:31.252Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T18:54:09.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,52 @@
 {
   "repository": "evolis-game/donkey-kong-bananza-pc-lowspec",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"2dc1a531c7c89bf376336275eeb5a852c8a072abfc14c92c82edc5286eb00f52\"",
+  "fetched_at": "2026-12-11T07:29:05.372Z",
   "tag_name": "v1.3.4",
-  "name": "v1.3.4",
+  "name": "v1.3.4 — 4 GB dGPU Anti-Stutter, Instant FG Recovery & Steam Deck 60 FPS",
   "published_at": "2026-12-10T01:06:17.000Z",
   "assets": [
     {
       "name": "DKB-LowSpec-Setup-v1.3.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 138959975,
+      "digest": "sha256:737f6925bdf1b5cbcde09fa85a366d70a5772867e8f7124734bf444443240d1f",
       "browser_download_url": "https://github.com/evolis-game/donkey-kong-bananza-pc-lowspec/releases/download/v1.3.4/DKB-LowSpec-Setup-v1.3.4-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "DKB-LowSpec-Setup-v1.3.4-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 247611932,
+      "digest": "sha256:648be6486fe1ebd7da7dad82ddaf05fc2ce36b30ac08f77b2d5201600560e29b",
       "browser_download_url": "https://github.com/evolis-game/donkey-kong-bananza-pc-lowspec/releases/download/v1.3.4/DKB-LowSpec-Setup-v1.3.4-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d27636ef88f059aba3ffc14207174d87427ca98727e095990d24d91afa1d9230\"",
+    "fetched_at": "2026-12-11T07:29:05.372Z",
+    "description": "Donkey Kong Bananza Native PC Recompilation - Low-Spec Optimization for Low-End PCs, Laptops and Integrated GPUs (Intel UHD, Iris Xe, AMD Vega). No Dedicated GPU Required.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "amd-vega",
+      "dkb-recomp",
+      "donkey-kong-bananza",
+      "donkey-kong-bananza-pc",
+      "igpu",
+      "integrated-graphics",
+      "intel-iris-xe",
+      "intel-uhd",
+      "low-end-pc",
+      "low-spec",
+      "no-dedicated-gpu",
+      "pc-port",
+      "pc-recompilation",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-10T01:00:15.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,39 @@
 {
   "repository": "TheBozos/DC_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"96be1053ad78531aeb9f33c0fb109f8246ab8cf947ed3042d310dd5a8c6c0711\"",
+  "fetched_at": "2026-12-11T07:41:44.785Z",
   "tag_name": "v0.8.4",
-  "name": "v0.8.4",
+  "name": "DC_Recomp 0.8.4",
   "published_at": "2026-12-08T11:57:37.000Z",
   "assets": [
     {
       "name": "DC_Recomp-0.8.4-linux.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 16314663,
+      "digest": "sha256:fa394984e88a88b71c4eaf509f3202f25adb50a58142eed121431c16dfa2af5c",
       "browser_download_url": "https://github.com/TheBozos/DC_Recomp/releases/download/v0.8.4/DC_Recomp-0.8.4-linux.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"81cf01d9633ef8cf666f7c100c24c649eccd9ebfccf54d6351a5ee439ad18a7c\"",
+    "fetched_at": "2026-12-11T07:41:44.785Z",
+    "description": "Dark Cloud (NTSC-U, SCUS-97111) static recompilation with PS2Recomp: configs, scripts, notes (no game data)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "bozo-engine",
+      "cpp",
+      "dark-cloud",
+      "game-preservation",
+      "native-port",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "recompilation",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-08T11:23:12.000Z",
+    "archived": false
+  }
 }

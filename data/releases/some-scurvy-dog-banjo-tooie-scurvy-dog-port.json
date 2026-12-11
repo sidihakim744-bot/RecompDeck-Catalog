@@ -1,18 +1,36 @@
 {
   "repository": "some-scurvy-dog/banjo-tooie-scurvy-dog-port",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:40:18.744Z",
   "tag_name": "v0.1.0-alpha.5",
-  "name": "v0.1.0-alpha.5",
+  "name": "Alpha 5",
   "published_at": "2026-11-29T23:11:21.000Z",
   "assets": [
     {
       "name": "BanjoTooieScurvyDogPort-Alpha5-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16911845,
+      "digest": "sha256:715e773e69dec8a6ea8b4a78c9759c4f6ef88ea73581b899ee41e8aa52fd0620",
       "browser_download_url": "https://github.com/some-scurvy-dog/banjo-tooie-scurvy-dog-port/releases/download/v0.1.0-alpha.5/BanjoTooieScurvyDogPort-Alpha5-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"72ab2c110dfa0b77d9a61f52c81465d9e5ef7589712b9f94bc1695d9666de25a\"",
+    "fetched_at": "2026-12-11T07:40:18.744Z",
+    "description": "Banjo-Tooie Scurvy Dog Port: a static PC recompilation of Banjo-Tooie. **Not affiliated with the Banjo: Recompiled team**",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "banjo-tooie",
+      "n64",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "rt64",
+      "windows"
+    ],
+    "pushed_at": "2026-11-29T23:09:59.000Z",
+    "archived": false
+  }
 }

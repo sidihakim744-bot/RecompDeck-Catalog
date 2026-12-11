@@ -1,25 +1,35 @@
 {
   "repository": "mstan/SuperMetroidRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
-  "tag_name": "v0.4.18",
-  "name": "v0.4.18",
-  "published_at": "2026-12-08T20:17:15.000Z",
+  "etag": "W/\"80db76d98c8e294a97a6bd935f5e9994ca3469cf872237bd3e843304fbc761b4\"",
+  "fetched_at": "2026-12-11T07:35:25.378Z",
+  "tag_name": "v0.4.17",
+  "name": "v0.4.17",
+  "published_at": "2026-12-07T18:09:03.000Z",
   "assets": [
     {
-      "name": "supermetroid-0.4.18-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/SuperMetroidRecomp/releases/download/v0.4.18/supermetroid-0.4.18-windows-x64.zip",
+      "name": "supermetroid-0.4.17-windows-x64.zip",
+      "size": 19772584,
+      "digest": "sha256:71a0f4c084aa674884339fdf4cc6f12b56a1f4312528e7e20e70b09a928f899b",
+      "browser_download_url": "https://github.com/mstan/SuperMetroidRecomp/releases/download/v0.4.17/supermetroid-0.4.17-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "supermetroid-0.4.17-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/SuperMetroidRecomp/releases/download/v0.4.18/supermetroid-0.4.17-linux-x64.tar.gz",
+      "size": 20325706,
+      "digest": "sha256:22599d2c1004346d720f00096a6416708d42776ac6f898ebe06db3c6e5e4b10d",
+      "browser_download_url": "https://github.com/mstan/SuperMetroidRecomp/releases/download/v0.4.17/supermetroid-0.4.17-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b805e079e69a312a85407b82ccfe9ef483462e0fc67f2bc7cf5128725e92b1a5\"",
+    "fetched_at": "2026-12-11T07:35:25.378Z",
+    "description": "Super Metroid recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T07:12:37.000Z",
+    "archived": false
+  }
 }

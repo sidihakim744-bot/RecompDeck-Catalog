@@ -1,18 +1,28 @@
 {
   "repository": "RyGT-Team/rygt7",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c99842dbacf11c969a0cdb87284ea5dc1456c5c6a77277a392fd2c2da237b13b\"",
+  "fetched_at": "2026-12-11T07:39:12.558Z",
   "tag_name": "gt7-2026-11-16",
-  "name": "gt7-2026-11-16",
+  "name": "RyGT7 2026-11-16 (no Polyphony keys in RyGT7, PS4 Pro mode, HDR, DLSS packaging)",
   "published_at": "2026-11-17T00:29:43.000Z",
   "assets": [
     {
       "name": "RyGT7-2026-11-16.zip",
-      "size": null,
-      "digest": null,
+      "size": 101963567,
+      "digest": "sha256:6b5308f03c8b712913b7641ada32d2f93e0be979b87e9c7af4359489d6add0c0",
       "browser_download_url": "https://github.com/RyGT-Team/rygt7/releases/download/gt7-2026-11-16/RyGT7-2026-11-16.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4e91c0e465b9ef9cbce19f1eeb34d05dbc63adb3953aa9cee348ee765e3935fa\"",
+    "fetched_at": "2026-12-11T07:39:12.558Z",
+    "description": "Mirror of https://gitlab.com/rygt-team/rygt7",
+    "homepage": "https://gitlab.com/rygt-team/rygt7",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-04T00:49:44.000Z",
+    "archived": true
+  }
 }

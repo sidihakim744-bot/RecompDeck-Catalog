@@ -1,18 +1,34 @@
 {
   "repository": "DCRecomp/HeadHunterRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:27:42.269Z",
   "tag_name": "v0.12.1",
-  "name": "v0.12.1",
+  "name": "Head Hunter Recompiled 0.12.1 (pré-lançamento)",
   "published_at": "2026-11-28T19:41:01.000Z",
   "assets": [
     {
       "name": "HeadHunter-Builder-v0.12.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9333828,
+      "digest": "sha256:49699f927d7513acece0a6b8c5af8620d2a3a0040cd6f91938fb904328f0faf7",
       "browser_download_url": "https://github.com/DCRecomp/HeadHunterRecomp/releases/download/v0.12.1/HeadHunter-Builder-v0.12.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"998b655d50873394716e51bf1d1422dded5c835df162f3d53bc94eb7a5a345a6\"",
+    "fetched_at": "2026-12-11T07:27:42.269Z",
+    "description": "Open-source static recompilation of Head Hunter (Dreamcast, SH-4) into native Windows x64 C++20. No game data: builds from your own discs.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "dreamcast",
+      "game-preservation",
+      "recompilation",
+      "sh4",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-28T19:40:41.000Z",
+    "archived": false
+  }
 }

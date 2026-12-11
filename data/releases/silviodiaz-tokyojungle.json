@@ -1,18 +1,28 @@
 {
   "repository": "SilvioDiaz/tokyojungle",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"f8787d20f6f959b9563750b968db8a26a2a3ec9d356550b5d4708de263748728\"",
+  "fetched_at": "2026-12-11T07:40:02.099Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "v0.2.0 — RecompLauncher, updates that rebuild, no more freeze",
   "published_at": "2026-11-10T17:23:38.000Z",
   "assets": [
     {
       "name": "BUILD.bat",
-      "size": null,
-      "digest": null,
+      "size": 1964,
+      "digest": "sha256:b9e026c33d00f1d59572dfc20a97404670530e613b48a3bfb140c390ded68db5",
       "browser_download_url": "https://github.com/SilvioDiaz/tokyojungle/releases/download/v0.2.0/BUILD.bat",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ca5fcb5ff62cf8c046a652fab5da9048d7f618198c49820105ce4af27fc01c2c\"",
+    "fetched_at": "2026-12-11T07:40:02.099Z",
+    "description": "Tokyo Jungle Recompiled",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-10T17:23:37.000Z",
+    "archived": false
+  }
 }

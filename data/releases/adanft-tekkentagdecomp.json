@@ -1,25 +1,35 @@
 {
   "repository": "adanft/TekkenTagDecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c0c07d8bd949632edba0e87fbd3e619ee23372487daa109a6829e1905c628109\"",
+  "fetched_at": "2026-12-11T07:24:00.086Z",
   "tag_name": "v0.1.9",
   "name": "v0.1.9",
   "published_at": "2026-12-08T22:43:26.000Z",
   "assets": [
     {
       "name": "ttt-v0.1.9-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3479501,
+      "digest": "sha256:5f2bab1697ee9b95a973a0038a7f907e6975fa396d6a438e343ce5c04a5f6f9e",
       "browser_download_url": "https://github.com/adanft/TekkenTagDecomp/releases/download/v0.1.9/ttt-v0.1.9-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "ttt-v0.1.9-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 1737308,
+      "digest": "sha256:a6dd29fef7515e82da81888b73632f919861dc9622813576e8e30529aca0b70d",
       "browser_download_url": "https://github.com/adanft/TekkenTagDecomp/releases/download/v0.1.9/ttt-v0.1.9-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"94cfeae88fc31181d8c3c19033d9fca8b636aef7c05dc231fe95f8d12a69f0bc\"",
+    "fetched_at": "2026-12-11T07:24:00.086Z",
+    "description": "Matching decompilation and native PC port of Tekken Tag Tournament (PS2). Contains no game data.",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T22:43:17.000Z",
+    "archived": false
+  }
 }

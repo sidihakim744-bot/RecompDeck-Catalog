@@ -1,18 +1,35 @@
 {
   "repository": "josiahg2502-glitch/NewSuperPaperBros",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"8f75c4bbaa576189cd54563dcaeef710b736cc79d9625cb5415524b4c22f3da8\"",
+  "fetched_at": "2026-12-11T07:32:17.355Z",
   "tag_name": "v1.0.8",
   "name": "v1.0.8",
   "published_at": "2026-11-01T18:03:49.000Z",
   "assets": [
     {
       "name": "NewSuperPaperBros.zip",
-      "size": null,
-      "digest": null,
+      "size": 373391295,
+      "digest": "sha256:2acd168996f603be77fafc797959d6fd5dfd69ea220d9c9aa684efef7f52e99e",
       "browser_download_url": "https://github.com/josiahg2502-glitch/NewSuperPaperBros/releases/download/v1.0.8/NewSuperPaperBros.zip",
       "platform": "windows"
+    },
+    {
+      "name": "NewSuperPaperBros-linux.tar.gz",
+      "size": 350679045,
+      "digest": "sha256:4f9ec19b50aca768397c747f4c2fc1870bcf1414080108931f91bab28f5a314b",
+      "browser_download_url": "https://github.com/josiahg2502-glitch/NewSuperPaperBros/releases/download/v1.0.8/NewSuperPaperBros-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"261cd5a74aae7d43fbc7c682be1705b6cecd81656da68f154219146190a7b5f8\"",
+    "fetched_at": "2026-12-11T07:32:17.355Z",
+    "description": "Native PC port of Super Paper Mario (Wii) by static recompilation: 4K, cinematic widescreen, 120 fps, HQ music, HD textures, gamepad and pointer support. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-01T18:03:28.000Z",
+    "archived": false
+  }
 }

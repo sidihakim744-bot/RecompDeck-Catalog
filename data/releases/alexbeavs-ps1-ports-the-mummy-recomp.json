@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/the-mummy-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"fbfc276dd934d682303372141b2af9ca9bdb4c213fd1135cbec939f0527e7313\"",
+  "fetched_at": "2026-12-11T07:24:43.260Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "the-mummy- Recompiled v0.3.8",
   "published_at": "2026-11-15T18:30:12.000Z",
   "assets": [
     {
       "name": "The-Mummy-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47974163,
+      "digest": "sha256:06f88d8d7ccad4e20604cc0f788929d8ab3adeae57a4a55a70e6b2c9d88cd215",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/the-mummy-recomp/releases/download/v0.3.8/The-Mummy-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "The-Mummy-Recomp-0.3.8-linux-x64.zip",
+      "size": 45779267,
+      "digest": "sha256:b68bf02fb3f87f5e92ce70644da4ddb5c5a48902c2c1867e10197a928f80634e",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/the-mummy-recomp/releases/download/v0.3.8/The-Mummy-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "The-Mummy-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43059443,
+      "digest": "sha256:7f8ff25c043db5204c51b676212ccaf9979d873db6ec7479499a6cd14ce62ad3",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/the-mummy-recomp/releases/download/v0.3.8/The-Mummy-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"be0d4b258450f7bd96b86b5db6a1591e4aae047475d77dddb6536a992b9200a0\"",
+    "fetched_at": "2026-12-11T07:24:43.260Z",
+    "description": "Source-only Windows setup host for The Mummy; Wave 2 release draft.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:23:54.000Z",
+    "archived": false
+  }
 }

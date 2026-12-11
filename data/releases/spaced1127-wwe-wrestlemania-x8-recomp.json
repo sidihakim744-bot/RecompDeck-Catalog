@@ -1,18 +1,28 @@
 {
   "repository": "Spaced1127/WWE-WrestleMania-X8-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a6100261bb9eb0c670d8d00b5f185e6b422774c0edef8231c9233f89d73cf782\"",
+  "fetched_at": "2026-12-11T07:40:31.120Z",
   "tag_name": "v0.1.4",
-  "name": "v0.1.4",
+  "name": "WWE WrestleMania X8 Recomp v0.1.4 - generic controller system",
   "published_at": "2026-11-17T02:50:27.000Z",
   "assets": [
     {
       "name": "WrestleManiaX8Recomp-v0.1.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 19581786,
+      "digest": "sha256:36e1da3c27aebd52e0f0f466ae57996177b08d85ad6efdd3f8d50ddda54662a1",
       "browser_download_url": "https://github.com/Spaced1127/WWE-WrestleMania-X8-Recomp/releases/download/v0.1.4/WrestleManiaX8Recomp-v0.1.4-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8b02a9d0dfbcad0eb515f48930cc89fa6d672491b6fab51de09f6735e5f29146\"",
+    "fetched_at": "2026-12-11T07:40:31.120Z",
+    "description": "Static recompilation of WWE WrestleMania X8 (GameCube, GW3E78) for Windows. DolRecomp + ModernGekko. No game data.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-17T02:50:19.000Z",
+    "archived": false
+  }
 }

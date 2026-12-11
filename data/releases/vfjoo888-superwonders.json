@@ -1,18 +1,35 @@
 {
   "repository": "vfjoo888/SuperWonders",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"06c7c1ff255965638e33ec15cb0cc1620d72e54925006ae06831117fdbbb1bd4\"",
+  "fetched_at": "2026-12-11T07:43:04.136Z",
   "tag_name": "v1.1.2",
-  "name": "v1.1.2",
+  "name": "SuperWonders v1.1.2 - Linux / AMD RADV Fix, Minor bugs fixed & QoL",
   "published_at": "2026-12-08T03:03:56.000Z",
   "assets": [
     {
       "name": "SuperWonders-v1.1.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 148743888,
+      "digest": "sha256:19944eeb7b920aa35dc516b4dc512a52fa2d16a0fc9d6feaabf268750902621b",
       "browser_download_url": "https://github.com/vfjoo888/SuperWonders/releases/download/v1.1.2/SuperWonders-v1.1.2-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SuperWonders-v1.1.2-Linux-x64.tar.gz",
+      "size": 309496373,
+      "digest": "sha256:5836507b76410fbc727c6b30c67ea409473482a24e2cf2550169b50ac6c66d52",
+      "browser_download_url": "https://github.com/vfjoo888/SuperWonders/releases/download/v1.1.2/SuperWonders-v1.1.2-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3031c38a000e9345ae0d4a467fc526a355410b4a31a7822cde6f1b3755aebf75\"",
+    "fetched_at": "2026-12-11T07:43:04.136Z",
+    "description": "A static recompilation of Super Mario Wonders for switch 1",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T03:03:56.000Z",
+    "archived": false
+  }
 }

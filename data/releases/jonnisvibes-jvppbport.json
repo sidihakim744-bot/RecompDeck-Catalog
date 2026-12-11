@@ -1,10 +1,35 @@
 {
   "repository": "jonnisvibes/jvppbport",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"5299b229baee7a45ef7994f3353b4b4c05e7afc2ef2392aba4c923eaedaf5567\"",
+  "fetched_at": "2026-12-11T07:32:08.795Z",
   "tag_name": "v0.4.0",
   "name": "v0.4.0",
   "published_at": "2026-12-07T22:01:20.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "JVPPBPort-0.4.0-windows.zip",
+      "size": 2338024,
+      "digest": "sha256:3c356762b4cc25734af576afcecc5c37c54a32701af0f305f85876745acaf601",
+      "browser_download_url": "https://github.com/jonnisvibes/jvppbport/releases/download/v0.4.0/JVPPBPort-0.4.0-windows.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "JVPPBPort-0.4.0-android.apk",
+      "size": 10884119,
+      "digest": "sha256:d1db5c0e9880630e54794866e18e1d11409d3442539eaa8da43244ac2136ae3c",
+      "browser_download_url": "https://github.com/jonnisvibes/jvppbport/releases/download/v0.4.0/JVPPBPort-0.4.0-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7a97f891e46ca12b213cfb3f7900702d34b94dfa16aec55770b28bd662ee6b36\"",
+    "fetched_at": "2026-12-11T07:32:08.795Z",
+    "description": "A static camera, full table view port of PPB Ruby and Sapphire for the GBA on PC and Android!",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T22:01:19.000Z",
+    "archived": false
+  }
 }

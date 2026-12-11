@@ -1,25 +1,49 @@
 {
   "repository": "SecondCoat/second-coat-london",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:39:41.545Z",
   "tag_name": "v0.6.3",
-  "name": "v0.6.3",
+  "name": "0.6.3",
   "published_at": "2026-12-03T20:33:28.000Z",
   "assets": [
     {
       "name": "getaway-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 160519466,
+      "digest": "sha256:811c27895651b40fd81283049e4619264640d3882a90634aff950aac58c54261",
       "browser_download_url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-windows-x86_64.zip",
       "platform": "windows"
     },
     {
+      "name": "getaway-linux-x86_64.tar.gz",
+      "size": 159233441,
+      "digest": "sha256:75fc6af52b9b3f18a1eeb31b2c587a0bb783d64405f9565af1723702ea833503",
+      "browser_download_url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "getaway-macos-universal.zip",
+      "size": 199687347,
+      "digest": "sha256:4f4e08271a507539f357fd5a1445568804445f496bfb3492cbaca7fcf8097ee1",
+      "browser_download_url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-macos-universal.zip",
+      "platform": "macos"
+    },
+    {
       "name": "getaway-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 136251105,
+      "digest": "sha256:697c763845bff775c4bd986b50b63f202c752e6b447426844c0c93cf20b31abe",
       "browser_download_url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e1ad35915eb9f94e6cb3bb26f4b61f9798a71440db98481bf7c86944a66a7129\"",
+    "fetched_at": "2026-12-11T07:39:41.545Z",
+    "description": "A new and free engine for the game The Getaway (PS2)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T21:03:27.000Z",
+    "archived": false
+  }
 }

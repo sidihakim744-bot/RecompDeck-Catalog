@@ -1,18 +1,28 @@
 {
   "repository": "dennisabalo18-bot/yugioh-tdod-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c7c249d507e01a40110e19ac8b0bb55d8370240ae27f6900d36b47d86ad43a4b\"",
+  "fetched_at": "2026-12-11T07:27:47.206Z",
   "tag_name": "v1,5",
-  "name": "v1,5",
+  "name": "Yu-Gi-Oh TDOD PC v1.5",
   "published_at": "2026-12-02T18:23:23.000Z",
   "assets": [
     {
       "name": "YuGiOh-TDOD-PC.zip",
-      "size": null,
-      "digest": null,
+      "size": 43489097,
+      "digest": "sha256:ef72ddcfa7f6f0f5c2acc606d6e2b7dd3bbbc74645db6dde84763686f62105ac",
       "browser_download_url": "https://github.com/dennisabalo18-bot/yugioh-tdod-pc/releases/download/v1%2C5/YuGiOh-TDOD-PC.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2d773e84055965513a5e8be131eaa60d8f056ef23068ff00e79b5e5c28d5b92f\"",
+    "fetched_at": "2026-12-11T07:27:47.206Z",
+    "description": "Yu-Gi-Oh! The Dawn of Destiny (Xbox, PAL/Europe version) running natively on PC — static recompilation port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T05:18:41.000Z",
+    "archived": false
+  }
 }

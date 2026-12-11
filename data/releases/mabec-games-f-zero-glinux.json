@@ -1,18 +1,39 @@
 {
   "repository": "Mabec-games/F-ZERO-GLINUX",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9e8a7138bfad16f7930aa24e80c3f1ff2fad6ee5c75b20b1a164a2d8c045b247\"",
+  "fetched_at": "2026-12-11T07:33:53.233Z",
   "tag_name": "v0.9.5",
-  "name": "v0.9.5",
+  "name": "F-ZERO GLINUX v0.9.5",
   "published_at": "2026-11-27T16:39:54.000Z",
   "assets": [
     {
       "name": "F-ZERO-GLINUX-0.9.5-glibc2.35-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 32979448,
+      "digest": "sha256:9cdd75ef87b16119c7d6a6f5836b701a1326868211a199dd3b706c7489c43905",
       "browser_download_url": "https://github.com/Mabec-games/F-ZERO-GLINUX/releases/download/v0.9.5/F-ZERO-GLINUX-0.9.5-glibc2.35-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7b0fbbd4e792905d1be75ce385f391ae40b70ed4e5fc0159a97abe1944f72e0d\"",
+    "fetched_at": "2026-12-11T07:33:53.233Z",
+    "description": "F-ZERO GX on Linux & Windows: controller-friendly launcher, Full Widescreen support with AA & FXAA, Online gameplay and more!",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "appimage",
+      "dolphin",
+      "f-zero-gx",
+      "flatpak",
+      "gamecube",
+      "linux",
+      "mabec",
+      "online",
+      "widescreen",
+      "windows"
+    ],
+    "pushed_at": "2026-11-27T16:22:34.000Z",
+    "archived": false
+  }
 }

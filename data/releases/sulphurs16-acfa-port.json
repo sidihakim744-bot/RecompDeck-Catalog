@@ -1,18 +1,39 @@
 {
   "repository": "SulphurS16/ACFA-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"e6abccb78094a653edafa315ada4e7af0e8ad57b58a8194e767a393bf9a3da76\"",
+  "fetched_at": "2026-12-11T07:40:55.416Z",
   "tag_name": "v0.7.6",
-  "name": "v0.7.6",
+  "name": "ARMORED CORE for Answer PC port 0.7.6",
   "published_at": "2026-11-14T11:11:52.000Z",
   "assets": [
     {
       "name": "ACFA-Port-0.7.6.zip",
-      "size": null,
-      "digest": null,
+      "size": 2074778,
+      "digest": "sha256:5ef0018d19df27e3e9ab814324034fa361e77f140bc025e1f182c5bfd96731a0",
       "browser_download_url": "https://github.com/SulphurS16/ACFA-Port/releases/download/v0.7.6/ACFA-Port-0.7.6.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b3c020ded65c32bce484d9fa8ef53eba5b1d415ab89724237fb3e207e88489b3\"",
+    "fetched_at": "2026-12-11T07:40:55.416Z",
+    "description": "Unofficial native Windows port of ARMORED CORE for Answer (PS3), built from your own copy of the game. Part of Project Glintburn.",
+    "homepage": "https://project-glintburn.com/",
+    "license": "MIT",
+    "topics": [
+      "acfa",
+      "armored-core",
+      "armored-core-for-answer",
+      "direct3d11",
+      "fromsoftware",
+      "game-port",
+      "pc-port",
+      "ps3",
+      "recompiler",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-14T11:11:52.000Z",
+    "archived": false
+  }
 }

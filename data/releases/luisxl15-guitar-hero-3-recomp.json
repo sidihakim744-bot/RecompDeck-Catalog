@@ -1,18 +1,28 @@
 {
   "repository": "luisxl15/Guitar-Hero-3-Recomp-",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"75c43d7de28ce81017f51256e51f79ef71302bc65146fc04f2c6f3dfd0fffd21\"",
+  "fetched_at": "2026-12-11T07:33:48.041Z",
   "tag_name": "1.0",
-  "name": "1.0",
+  "name": "Guitar Hero 3 Recomp",
   "published_at": "2026-08-31T14:02:19.000Z",
   "assets": [
     {
       "name": "Guitar.Hero.3.Recomp.zip",
-      "size": null,
-      "digest": null,
+      "size": 144915889,
+      "digest": "sha256:283202881fa91b3a5542bf3343cd843c06ff5e42313d38faf56fe50b12412721",
       "browser_download_url": "https://github.com/luisxl15/Guitar-Hero-3-Recomp-/releases/download/1.0/Guitar.Hero.3.Recomp.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aa5454793f0ea71e352d9ee7018d82247433fb6cc688be7254d728546d9bac6c\"",
+    "fetched_at": "2026-12-11T07:33:48.041Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-31T14:02:19.000Z",
+    "archived": false
+  }
 }

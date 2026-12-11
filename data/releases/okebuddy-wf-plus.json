@@ -1,32 +1,60 @@
 {
   "repository": "okeBUDDY/wf-plus",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"32bfdc308f5bf17f7c319d95d5109a61858a36a891e0f7876dd45af9ed9d9302\"",
+  "fetched_at": "2026-12-11T07:36:32.672Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "Warning Forever+ 1.2.0",
   "published_at": "2026-11-24T02:10:48.000Z",
   "assets": [
     {
       "name": "warning-forever-plus-1.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6743289,
+      "digest": "sha256:df1b601ef98e275c67c91079274c68af9b95494a35683891185e2ea575492897",
       "browser_download_url": "https://github.com/okeBUDDY/wf-plus/releases/download/v1.2.0/warning-forever-plus-1.2.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "warning-forever-plus-1.2.0-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 5381224,
+      "digest": "sha256:0d172825775fb7cf0cbb725533522f7c74424a93fd7eb60449f0ecad6241a4c0",
       "browser_download_url": "https://github.com/okeBUDDY/wf-plus/releases/download/v1.2.0/warning-forever-plus-1.2.0-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "warning-forever-plus-1.2.0-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 30952338,
+      "digest": "sha256:2fadddbfc726ff43b8cf37ad506be17775d2a4dacc5779e4155f79472fb9a4c9",
       "browser_download_url": "https://github.com/okeBUDDY/wf-plus/releases/download/v1.2.0/warning-forever-plus-1.2.0-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a3cc93617e667cec60f6ce7636034425320efc23730099bd473498430afeb859\"",
+    "fetched_at": "2026-12-11T07:36:32.672Z",
+    "description": "Unofficial Rust port of Warning Forever 1.08 for Windows and Android.",
+    "homepage": "https://okebuddy.github.io/wf-plus/",
+    "license": null,
+    "topics": [
+      "android",
+      "boss-rush",
+      "bullet-hell",
+      "decompilation",
+      "freeware-games",
+      "game-port",
+      "gpu-rendering",
+      "retro-games",
+      "reverse-engineering",
+      "rust",
+      "sdl3",
+      "shmup",
+      "shoot-em-up",
+      "vector-graphics",
+      "warning-forever",
+      "wgpu",
+      "windows"
+    ],
+    "pushed_at": "2026-11-24T02:10:48.000Z",
+    "archived": false
+  }
 }

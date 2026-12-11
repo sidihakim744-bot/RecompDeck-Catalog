@@ -1,18 +1,42 @@
 {
   "repository": "junminlee2004/GR2port",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"854653503aea615fae13a7336ab4202269d7e86ae10f2b237f2fd089052a202b\"",
+  "fetched_at": "2026-12-11T07:32:33.527Z",
   "tag_name": "v1.21",
-  "name": "v1.21",
+  "name": "GR2port v1.21: crash fixes, bug fixes, new features",
   "published_at": "2026-12-07T23:30:27.000Z",
   "assets": [
     {
       "name": "GR2port.build.ae695738.Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 140494632,
+      "digest": "sha256:15242c7016e167f3688300f7b818c221ea46dbd5af3cea54f394cb333313b5ca",
       "browser_download_url": "https://github.com/junminlee2004/GR2port/releases/download/v1.21/GR2port.build.ae695738.Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GR2port.build.ae695738.Linux.zip",
+      "size": 101639744,
+      "digest": "sha256:bdf7f654ce2648cd9c285bf7aaf7eaff803abfea3a5303784d00b3fc3cd2c60c",
+      "browser_download_url": "https://github.com/junminlee2004/GR2port/releases/download/v1.21/GR2port.build.ae695738.Linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "GR2port.build.ae695738.macOS.zip",
+      "size": 74409515,
+      "digest": "sha256:745868c080ebd9463d3552c123ef17388074fc97729a94026cb03bbd18b3baf7",
+      "browser_download_url": "https://github.com/junminlee2004/GR2port/releases/download/v1.21/GR2port.build.ae695738.macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f63a7c4c250280bc6dcdcc01a45d82c94d0b10ad1b7570d4b848509393d6d808\"",
+    "fetched_at": "2026-12-11T07:32:33.527Z",
+    "description": "An unofficial, full-native port for Gravity Rush 2 on Windows (x86-64), Linux (x86-64, ARM64), macOS (ARM64), and Android (ARM64)",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T04:23:52.000Z",
+    "archived": false
+  }
 }

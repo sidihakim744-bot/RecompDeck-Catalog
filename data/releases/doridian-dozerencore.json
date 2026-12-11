@@ -1,18 +1,42 @@
 {
   "repository": "Doridian/DozerEncore",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4678fd9533788ca993b0d7f5c000da0537e29316779ef563670e012ec01adeaf\"",
+  "fetched_at": "2026-12-11T07:28:09.195Z",
   "tag_name": "v0.11.0",
   "name": "v0.11.0",
   "published_at": "2026-11-28T21:55:20.000Z",
   "assets": [
     {
       "name": "dozerencore-windows-x86_64.exe",
-      "size": null,
-      "digest": null,
+      "size": 7186944,
+      "digest": "sha256:0e660ef19b56baf589d643a1cc072df23eaf247bdc5fb7991d4212a115bc3db3",
       "browser_download_url": "https://github.com/Doridian/DozerEncore/releases/download/v0.11.0/dozerencore-windows-x86_64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "dozerencore-x86_64.AppImage",
+      "size": 5331448,
+      "digest": "sha256:8fe21bcdb6d157cf15ace6224d8c09d5891c746adfd2516493b3a7284678315d",
+      "browser_download_url": "https://github.com/Doridian/DozerEncore/releases/download/v0.11.0/dozerencore-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "dozerencore-macos-arm64.dmg",
+      "size": 2060328,
+      "digest": "sha256:eac98e46652162c2c173ddf2539ecd59e892924dfbfa05b7b6d186c71a22ca49",
+      "browser_download_url": "https://github.com/Doridian/DozerEncore/releases/download/v0.11.0/dozerencore-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3ce34810fbe52c934ae8a1a775587594f143c2f13de2b8ebbabbadec0f36aa85\"",
+    "fetched_at": "2026-12-11T07:28:09.195Z",
+    "description": "A Blast Corps decompilation/port",
+    "homepage": "https://doridian.github.io/DozerEncore/",
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-28T21:53:24.000Z",
+    "archived": false
+  }
 }

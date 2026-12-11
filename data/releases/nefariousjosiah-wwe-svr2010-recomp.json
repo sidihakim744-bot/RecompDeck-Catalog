@@ -1,18 +1,28 @@
 {
   "repository": "nefariousjosiah/WWE-SVR2010-RECOMP",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1cf0e41f57440fed73d328f5ca56e65728882724d1cb019fffc34314da16ff77\"",
+  "fetched_at": "2026-12-11T07:35:50.006Z",
   "tag_name": "v3.0.1",
   "name": "v3.0.1",
   "published_at": "2026-12-05T19:00:12.000Z",
   "assets": [
     {
       "name": "SVR2010-NATIVE.zip",
-      "size": null,
-      "digest": null,
+      "size": 59460057,
+      "digest": "sha256:9603870c213d0efda152661915369466da04dfd2f714d29f19f6e14acd388d9b",
       "browser_download_url": "https://github.com/nefariousjosiah/WWE-SVR2010-RECOMP/releases/download/v3.0.1/SVR2010-NATIVE.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a10f71f05dc72d914ed082bdf602fa120432939571fa4aef64d46821b3edc54b\"",
+    "fetched_at": "2026-12-11T07:35:50.006Z",
+    "description": "A native PC port of WWE SmackDown vs. Raw 2010, working on Windows & Linux.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T20:51:28.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,34 @@
 {
   "repository": "GetLostIn/CTR-NitroFueled-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"4f80dec8f9234949d853f17115db5885218898bc43a3a0cfc3fbdd1f9d3b3b38\"",
+  "fetched_at": "2026-12-11T07:29:46.216Z",
   "tag_name": "v0.4",
-  "name": "v0.4",
+  "name": "v0.4 - new launcher with Controls and Achievements, European edition, FSR 4, frame generation and ultrawide",
   "published_at": "2026-10-19T05:02:09.000Z",
   "assets": [
     {
       "name": "CTR-NitroFueled-PC-portable-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 140293286,
+      "digest": "sha256:3f20aa19094cb11d4d86c798a21f117ae9013e9c5d061c422c08b5bbe5560fe5",
       "browser_download_url": "https://github.com/GetLostIn/CTR-NitroFueled-PC/releases/download/v0.4/CTR-NitroFueled-PC-portable-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2a27dec08e4b7a05f26a1f85376d8bd075a7470b7ea3bcf3d2f3e1f06971dc3f\"",
+    "fetched_at": "2026-12-11T07:29:46.216Z",
+    "description": "Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows fork of SacredFire, built on bbport and shadPS4. No game files included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "crash-team-racing",
+      "ctr",
+      "shadps4",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-10-19T04:57:14.000Z",
+    "archived": false
+  }
 }

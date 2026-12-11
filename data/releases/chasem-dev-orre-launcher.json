@@ -1,25 +1,42 @@
 {
   "repository": "chasem-dev/orre-launcher",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"aa932fb245861c0ccdcb36100ae168ec18c7fbd51a4db38bf7f77813903eca91\"",
+  "fetched_at": "2026-12-11T07:26:39.231Z",
   "tag_name": "v0.7.0",
   "name": "v0.7.0",
   "published_at": "2026-12-09T17:44:23.000Z",
   "assets": [
     {
       "name": "Colosseum-Launcher-0.7.0-win-portable.exe",
-      "size": null,
-      "digest": null,
+      "size": 127869695,
+      "digest": "sha256:067467535cdd7062c4ed648fb43be454449c2d4889c99af4944da5a93ac3f5fa",
       "browser_download_url": "https://github.com/chasem-dev/orre-launcher/releases/download/v0.7.0/Colosseum-Launcher-0.7.0-win-portable.exe",
       "platform": "windows"
     },
     {
       "name": "Colosseum-Launcher.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 125964974,
+      "digest": "sha256:85739f4820c2765dc978c76ea8024f8934215cd0992333ff16cf022128606a32",
       "browser_download_url": "https://github.com/chasem-dev/orre-launcher/releases/download/v0.7.0/Colosseum-Launcher.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "Colosseum-Launcher-0.7.0-mac-universal.zip",
+      "size": 233320408,
+      "digest": "sha256:8e2cc822ca03745889de2e0a3e7b6c577c91b46bf1872e0a0422122e2e5958ed",
+      "browser_download_url": "https://github.com/chasem-dev/orre-launcher/releases/download/v0.7.0/Colosseum-Launcher-0.7.0-mac-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"754e42db33027782d3ff1e0e0cbd82eac589d006d2ea86685acbdee544fca1d5\"",
+    "fetched_at": "2026-12-11T07:26:39.231Z",
+    "description": "Pokémon Colosseum + XD PC Port Launcher",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T04:14:10.000Z",
+    "archived": false
+  }
 }

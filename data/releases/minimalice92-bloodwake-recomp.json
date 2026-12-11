@@ -1,18 +1,39 @@
 {
   "repository": "minimalice92/bloodwake-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"64fc95b523bea259ec4c180074178d3cc1288f12102ef8c766fc39a92cd9e785\"",
+  "fetched_at": "2026-12-11T07:34:44.900Z",
   "tag_name": "v0.3.3",
-  "name": "v0.3.3",
+  "name": "Blood Wake Recomp 0.3.3",
   "published_at": "2026-11-08T10:47:12.000Z",
   "assets": [
     {
       "name": "BloodWakeRecomp-Setup-0.3.3.exe",
-      "size": null,
-      "digest": null,
+      "size": 4386876,
+      "digest": "sha256:421e4aede3bd0cf03e79dd6fa6d992037c92051fef51a11c97daf52947e9a8ca",
       "browser_download_url": "https://github.com/minimalice92/bloodwake-recomp/releases/download/v0.3.3/BloodWakeRecomp-Setup-0.3.3.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7bec15a9434fb766e3b790f26b9705a8452ea539580d29bec8d1c87b7560e2db\"",
+    "fetched_at": "2026-12-11T07:34:44.900Z",
+    "description": "Blood Wake (Xbox, 2001) as a native Windows game: a static recompilation you build from your own disc. Original + Remastered (4K, ultrawide, high frame rate, 17 original bugs fixed).",
+    "homepage": "https://github.com/minimalice92/bloodwake-recomp/releases/latest",
+    "license": null,
+    "topics": [
+      "blood-wake",
+      "directx11",
+      "game-preservation",
+      "original-xbox",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox",
+      "xboxrecomp"
+    ],
+    "pushed_at": "2026-11-08T10:47:12.000Z",
+    "archived": false
+  }
 }

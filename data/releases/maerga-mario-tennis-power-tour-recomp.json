@@ -1,18 +1,28 @@
 {
   "repository": "MaErGa/mario-tennis-power-tour-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"be228162f29892b5e9af01ca1d7e6536b7d7f6041cfbdd65ef19ef99a9cfebd4\"",
+  "fetched_at": "2026-12-11T07:34:02.065Z",
   "tag_name": "v0.7.0",
-  "name": "v0.7.0",
+  "name": "V.0.7.0",
   "published_at": "2026-11-28T18:02:10.000Z",
   "assets": [
     {
       "name": "v0.7.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 340542,
+      "digest": "sha256:2f2e52502c9e5dd5fc3beaee5cc564e839096c880b5613cfd5e647d8fdd39090",
       "browser_download_url": "https://github.com/MaErGa/mario-tennis-power-tour-recomp/releases/download/v0.7.0/v0.7.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"42eedb37558cb101635244e6ab6ac71c128b5ad071d934499655dec128211f87\"",
+    "fetched_at": "2026-12-11T07:34:02.065Z",
+    "description": "Versión nativa para PC de Mario Tennis: Power Tour (GBA, Europa) por recompilación estática con gbarecomp. Trae tu propia ROM: no incluye ROM, BIOS de Nintendo ni recursos del juego. Proyecto no oficial, sin ánimo de lucro.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-28T18:02:10.000Z",
+    "archived": false
+  }
 }

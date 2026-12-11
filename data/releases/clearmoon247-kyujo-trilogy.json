@@ -1,18 +1,28 @@
 {
   "repository": "clearmoon247/kyujo-trilogy",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a6bdc2b2c711b60accc329f2fb812a2073897f84dff3d1e4e8bdd41ed8ef44ea\"",
+  "fetched_at": "2026-12-11T07:26:50.748Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Initial Release",
   "published_at": "2026-11-28T01:29:42.000Z",
   "assets": [
     {
       "name": "KyujoTrilogy-v1.0.0-Setup-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 5172301,
+      "digest": "sha256:730ce5045a9775ee23f83ea3e03a8a97f01a9214a9470365b128f3a607826f24",
       "browser_download_url": "https://github.com/clearmoon247/kyujo-trilogy/releases/download/v1.0.0/KyujoTrilogy-v1.0.0-Setup-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0c7d26f1af9d7b73905a96ad596bc7b3b87e0419fcfa4f8e2b5106f589068d5a\"",
+    "fetched_at": "2026-12-11T07:26:50.748Z",
+    "description": "Native port of the original Pokémon Stadium trilogy released as in a bundled application for Windows, Linux, Android and Switch. Bring your own ROMs.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-28T01:29:42.000Z",
+    "archived": false
+  }
 }

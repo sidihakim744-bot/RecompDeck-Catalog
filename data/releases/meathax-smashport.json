@@ -1,25 +1,35 @@
 {
   "repository": "meathax/smashport",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"267c405fe898c3416362a95480ba480458b82df67249843b9d75b025bd1e65c6\"",
+  "fetched_at": "2026-12-11T07:34:33.047Z",
   "tag_name": "v1.0.23",
-  "name": "v1.0.23",
+  "name": "Smash T.V. 1.0.23",
   "published_at": "2026-12-09T20:34:26.000Z",
   "assets": [
     {
       "name": "SmashTV-1.0.23-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 132532026,
+      "digest": "sha256:09486c058391ccad9d38432ad794035894ebab77b2799b79ca168c16a52a1e58",
       "browser_download_url": "https://github.com/meathax/smashport/releases/download/v1.0.23/SmashTV-1.0.23-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "SmashTV-1.0.23-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 4891748,
+      "digest": "sha256:8759fe8a70aaeb6ef4cf78011bc6d24f4bd1f2c59cb56f3af44fb25e1836067b",
       "browser_download_url": "https://github.com/meathax/smashport/releases/download/v1.0.23/SmashTV-1.0.23-Linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"12e65a45d41e9c1f88acfe71a0f670bcbb67c1c7e3b994e502e3f751d5131af1\"",
+    "fetched_at": "2026-12-11T07:34:33.047Z",
+    "description": "Native Windows port of Smash TV for the retail L8 ROM set | Discord: https://discord.gg/aeMXqasU5",
+    "homepage": "https://www.patreon.com/c/Meathax",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T20:34:09.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,45 @@
 {
   "repository": "galarianpikachu2021-hue/Racing-8-DX-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1cba3969cd373e47925a1a394f4c9bdb8a5a62ddc9907b49848229a55078fc37\"",
+  "fetched_at": "2026-12-11T07:29:40.269Z",
   "tag_name": "v0.2.6",
-  "name": "v0.2.6",
+  "name": "Racing 8 DX Recomp v0.2.6",
   "published_at": "2026-12-10T14:51:48.000Z",
   "assets": [
     {
       "name": "KartRecomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 214474328,
+      "digest": "sha256:f1cb769e88605320afe56f20d94bf8c4c7a145d8b58258389fca586b544208aa",
       "browser_download_url": "https://github.com/galarianpikachu2021-hue/Racing-8-DX-Recomp/releases/download/v0.2.6/KartRecomp-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Racing_8_DX_Recomp-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 205703672,
+      "digest": "sha256:bfd80a5a2884d8cc48886054169212d9619e69f30b31e1512107a60982b097d0",
       "browser_download_url": "https://github.com/galarianpikachu2021-hue/Racing-8-DX-Recomp/releases/download/v0.2.6/Racing_8_DX_Recomp-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3c6849701376ea8d0cbfcb6a397333762fa5dd7cfb31758718fdb050c4cc9bea\"",
+    "fetched_at": "2026-12-11T07:29:40.269Z",
+    "description": "Mario Kart 8 Deluxe recompiled to run natively on your PC: no JIT, FSR 3.1 + frame generation, experimental DLSS, 720p to 4K output, HDR10. Bring your own game files.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "dlss",
+      "frame-generation",
+      "fsr3",
+      "hdr",
+      "mario",
+      "mariokart8",
+      "recompilation",
+      "static-recompilation",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-10T15:55:50.000Z",
+    "archived": false
+  }
 }

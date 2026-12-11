@@ -1,25 +1,42 @@
 {
   "repository": "Ajustor/dq9Recomp-releases",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"3229232da6dc052d2c8ff9b28b189510016e462155b9a3ee17965949774c9ae7\"",
+  "fetched_at": "2026-12-11T07:24:12.995Z",
   "tag_name": "v2.0.557",
-  "name": "v2.0.557",
+  "name": "dq9Recomp 2.0.557",
   "published_at": "2026-12-05T09:13:32.000Z",
   "assets": [
     {
       "name": "dq9recomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9570947,
+      "digest": "sha256:ac572d5adb178da0dea58fdc9de29d0be37eb6a95a3532f5c06130783b290298",
       "browser_download_url": "https://github.com/Ajustor/dq9Recomp-releases/releases/download/v2.0.557/dq9recomp-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "dq9recomp-linux-x64.tar.gz",
+      "size": 13256921,
+      "digest": "sha256:721d25d579c95ea32d1fb758de058e91e216e806ba101f24aef68abbe60e8e08",
+      "browser_download_url": "https://github.com/Ajustor/dq9Recomp-releases/releases/download/v2.0.557/dq9recomp-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "dq9recomp-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 20956014,
+      "digest": "sha256:9ba6b917116d8196e7613fc7aea6227fb85706e1d323bd14fc84760342273162",
       "browser_download_url": "https://github.com/Ajustor/dq9Recomp-releases/releases/download/v2.0.557/dq9recomp-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f564da0bd2b02f48b1135f9b8b282ae4a1a662bbab448019668be0e67c05a917\"",
+    "fetched_at": "2026-12-11T07:24:12.995Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-05T09:13:32.000Z",
+    "archived": false
+  }
 }

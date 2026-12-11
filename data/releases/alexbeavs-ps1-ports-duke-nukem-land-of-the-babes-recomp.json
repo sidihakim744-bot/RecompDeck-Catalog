@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/duke-nukem-land-of-the-babes-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"a94925f36a05e1c995ce826fbf851fa953481b98dc3cf1ae597c0fd271ffc1ec\"",
+  "fetched_at": "2026-12-11T07:24:32.084Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "duke-nukem-land-of-the-babes- Recompiled v0.3.8",
   "published_at": "2026-11-15T17:24:11.000Z",
   "assets": [
     {
       "name": "Duke-Nukem-Land-of-the-Babes-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47972307,
+      "digest": "sha256:b024617c2ce9476c4b5086202f7138c43848da69a0d3837aba59c8fb4ca16d62",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/duke-nukem-land-of-the-babes-recomp/releases/download/v0.3.8/Duke-Nukem-Land-of-the-Babes-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Duke-Nukem-Land-of-the-Babes-Recomp-0.3.8-linux-x64.zip",
+      "size": 45777055,
+      "digest": "sha256:ae68a811ba9bf168b76ce949ab1570f04a724d287227c45e226a8aaf99c8894f",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/duke-nukem-land-of-the-babes-recomp/releases/download/v0.3.8/Duke-Nukem-Land-of-the-Babes-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Duke-Nukem-Land-of-the-Babes-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43057618,
+      "digest": "sha256:1e6e1d5460206c0f0a42507384bf526769da3379666b7906b56159bcb915f04a",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/duke-nukem-land-of-the-babes-recomp/releases/download/v0.3.8/Duke-Nukem-Land-of-the-Babes-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e7485874dfacdaa3e0a7539d3aeb70b91e50e514a087ddb0885115c7501fe4f9\"",
+    "fetched_at": "2026-12-11T07:24:32.084Z",
+    "description": "Source-only Windows setup host for Duke Nukem: Land of the Babes; Wave 2 release draft.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:20:17.000Z",
+    "archived": false
+  }
 }

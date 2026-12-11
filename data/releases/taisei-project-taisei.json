@@ -1,18 +1,93 @@
 {
   "repository": "taisei-project/taisei",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"dbb3de66a1ff25e6333eaf1c3a9a3fc4f88ea46f637bbd6bbfa5475d1f3de69c\"",
+  "fetched_at": "2026-12-11T07:41:10.259Z",
   "tag_name": "v1.4.6",
   "name": "v1.4.6",
   "published_at": "2026-08-02T15:58:31.000Z",
   "assets": [
     {
       "name": "Taisei-1.4.6-setup-x86_64.exe",
-      "size": null,
-      "digest": null,
+      "size": 212986673,
+      "digest": "sha256:b0dce96b538f16ad6e351117a2682878af32ca1b9d8f5358e114f468b8a4daa9",
       "browser_download_url": "https://github.com/taisei-project/taisei/releases/download/v1.4.6/Taisei-1.4.6-setup-x86_64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "Taisei-1.4.6-emscripten-wasm32.tar.xz",
+      "size": 200035100,
+      "digest": "sha256:a6b742b6db2dd835f8cf199b4fa4e6a213eb09e68e50e89dd55a5254a39298af",
+      "browser_download_url": "https://github.com/taisei-project/taisei/releases/download/v1.4.6/Taisei-1.4.6-emscripten-wasm32.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "Taisei-1.4.6-linux-x86_64-debugsyms.tar.xz",
+      "size": 17426204,
+      "digest": "sha256:1845332b345f3d16b3b5f56d2a432265bf952716d4452557304df26cb528ac72",
+      "browser_download_url": "https://github.com/taisei-project/taisei/releases/download/v1.4.6/Taisei-1.4.6-linux-x86_64-debugsyms.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "Taisei-1.4.6-linux-x86_64.tar.xz",
+      "size": 211059468,
+      "digest": "sha256:a7a2e42e93f904d8d609c3dd1cbe0903ca0d1d6d485d8bd735f8e430d0a341c6",
+      "browser_download_url": "https://github.com/taisei-project/taisei/releases/download/v1.4.6/Taisei-1.4.6-linux-x86_64.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "Taisei-1.4.6-macOS-aarch64-debugsyms.tar.xz",
+      "size": 204800,
+      "digest": "sha256:29d9a4cff0eb92a4207a93b813a32d87dd618d78b23383946f0a62a611511253",
+      "browser_download_url": "https://github.com/taisei-project/taisei/releases/download/v1.4.6/Taisei-1.4.6-macOS-aarch64-debugsyms.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "Taisei-1.4.6-macOS-x86_64-debugsyms.tar.xz",
+      "size": 197512,
+      "digest": "sha256:37c91e7186f4a8e2fcd3c04f3c15d3366a3a89ce9988bd839fc9cfd0e3293f24",
+      "browser_download_url": "https://github.com/taisei-project/taisei/releases/download/v1.4.6/Taisei-1.4.6-macOS-x86_64-debugsyms.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "Taisei-1.4.6-windows-x86_64-debugsyms.tar.xz",
+      "size": 16716716,
+      "digest": "sha256:d0840f7f11e87a05e6f017c0109d094cfc3a86af90a23ab993cba6fb898e3b59",
+      "browser_download_url": "https://github.com/taisei-project/taisei/releases/download/v1.4.6/Taisei-1.4.6-windows-x86_64-debugsyms.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "taisei-1.4.6.tar.xz",
+      "size": 307144568,
+      "digest": "sha256:18d03c67dcc8c7faff22e8defdafc3a734b46c591618d1a678e6e914846889d9",
+      "browser_download_url": "https://github.com/taisei-project/taisei/releases/download/v1.4.6/taisei-1.4.6.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "Taisei-1.4.6-universal.dmg",
+      "size": 220638746,
+      "digest": "sha256:6b5f9dd511999992b96bc20dc01fcc922d673828480d48d354860abecd41240b",
+      "browser_download_url": "https://github.com/taisei-project/taisei/releases/download/v1.4.6/Taisei-1.4.6-universal.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"23392740322fa99c3b872a242300f9e4e2d54b64c49164013a261c0779f1871e\"",
+    "fetched_at": "2026-12-11T07:41:10.259Z",
+    "description": "A free and open-source Touhou Project fangame",
+    "homepage": "https://taisei-project.org/",
+    "license": null,
+    "topics": [
+      "c",
+      "danmaku",
+      "game",
+      "glsl",
+      "opengl",
+      "sdl",
+      "shmup",
+      "touhou"
+    ],
+    "pushed_at": "2026-12-11T07:24:11.000Z",
+    "archived": false
+  }
 }

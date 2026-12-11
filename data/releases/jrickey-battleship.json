@@ -1,18 +1,49 @@
 {
   "repository": "JRickey/BattleShip",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d814cf4000a2d1f1327f864112ba2c4e82f8afdd145692f4e0bbf038cbed9e54\"",
+  "fetched_at": "2026-12-11T07:32:21.720Z",
   "tag_name": "v1.6",
   "name": "v1.6",
   "published_at": "2026-08-12T03:19:33.000Z",
   "assets": [
     {
       "name": "BattleShip-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 8818427,
+      "digest": "sha256:a0c2ef997e7f561dc02da19b0e1134ecb9bfaac1d577d65ff04db3c7e27eadb4",
       "browser_download_url": "https://github.com/JRickey/BattleShip/releases/download/v1.6/BattleShip-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BattleShip-x86_64.AppImage",
+      "size": 15120888,
+      "digest": "sha256:c7b909e82c991cc8947acce0f3b4702959b4cdbd9781fc199b0dcf8015b87f35",
+      "browser_download_url": "https://github.com/JRickey/BattleShip/releases/download/v1.6/BattleShip-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "BattleShip.dmg",
+      "size": 13140489,
+      "digest": "sha256:7e4d6c6e0e8d3ece9ca56d715024512aae401ae300260d54d1d56da207171d36",
+      "browser_download_url": "https://github.com/JRickey/BattleShip/releases/download/v1.6/BattleShip.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "BattleShip-android.apk",
+      "size": 129968791,
+      "digest": "sha256:310f2ff55454faf6b8cfb9a3088beba3ef98cefb75b92c7b6bc8183a108648b8",
+      "browser_download_url": "https://github.com/JRickey/BattleShip/releases/download/v1.6/BattleShip-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bda4be57e9d1d776d2a8e2cbb6f20f2c551d7edbee4bfdd337403161c2cb171f\"",
+    "fetched_at": "2026-12-11T07:32:21.720Z",
+    "description": "A smashin' port for PC, Mac, and Linux!",
+    "homepage": "https://discord.gg/bAE73kxKXY",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T01:38:48.000Z",
+    "archived": false
+  }
 }

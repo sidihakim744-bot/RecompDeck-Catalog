@@ -1,32 +1,42 @@
 {
   "repository": "nvd123-YT/PokemonPinballRecompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"91262856288a168920859d9845ab0075f0958b7cfeebad3a469dab3f3454ddcd\"",
+  "fetched_at": "2026-12-11T07:36:21.614Z",
   "tag_name": "build-48",
-  "name": "build-48",
+  "name": "Build",
   "published_at": "2026-11-12T03:23:00.000Z",
   "assets": [
     {
       "name": "PokemonPinballRecompiled.exe",
-      "size": null,
-      "digest": null,
+      "size": 153884467,
+      "digest": "sha256:a1e4b6627133817c66c642d478654d89efa8a38dc0088ee80a2edd2a108b749e",
       "browser_download_url": "https://github.com/nvd123-YT/PokemonPinballRecompiled/releases/download/build-48/PokemonPinballRecompiled.exe",
       "platform": "windows"
     },
     {
       "name": "PokemonPinballRecompiled-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 163251392,
+      "digest": "sha256:2534d51f8c1f798396b42d3edb9441a7b83ed66b88d395d8478b0a83e3883980",
       "browser_download_url": "https://github.com/nvd123-YT/PokemonPinballRecompiled/releases/download/build-48/PokemonPinballRecompiled-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "PokemonPinballRecompiled-macos-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 136368370,
+      "digest": "sha256:683dbbc508aea5795e84d71d0dfc389c136461db39e058b3f08bbaa882a0bac4",
       "browser_download_url": "https://github.com/nvd123-YT/PokemonPinballRecompiled/releases/download/build-48/PokemonPinballRecompiled-macos-arm64.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ebc64b00b3360106f463e1f2a3cf5ea79725d32075ee6f0c82964753b7a4c379\"",
+    "fetched_at": "2026-12-11T07:36:21.614Z",
+    "description": "test to see just how fast a fully playable recomp can be created! game boy color game POKEMON PINBALL",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-12T03:23:00.000Z",
+    "archived": false
+  }
 }

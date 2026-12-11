@@ -1,18 +1,28 @@
 {
   "repository": "GTTeancum/SpideyPS1recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"9e412f12c498dc47e81c44ff8a0d43cbdd64fc17a72d7238cba0c5501a165a00\"",
+  "fetched_at": "2026-12-11T07:30:17.500Z",
   "tag_name": "sm2-v1.2",
-  "name": "sm2-v1.2",
+  "name": "Spider-Man 2: Enter Electro 1.2",
   "published_at": "2026-11-25T15:50:28.000Z",
   "assets": [
     {
       "name": "Spider-Man-2-1.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 171999887,
+      "digest": "sha256:e6ef4965abe8a377c2b114836a3762e0492a4ccc8c7bcab080343b98ccd9e9ef",
       "browser_download_url": "https://github.com/GTTeancum/SpideyPS1recomp/releases/download/sm2-v1.2/Spider-Man-2-1.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"34c993ba13fddf77e1b96ac4b04ed0df16dba2bc19582c1b83cde7ea3be00bb4\"",
+    "fetched_at": "2026-12-11T07:30:17.500Z",
+    "description": "[No longer updated] Native recompilations of Neversoft's PlayStation Spider-Man games, built with RecompOne. Preserved as-is.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-25T15:48:11.000Z",
+    "archived": false
+  }
 }

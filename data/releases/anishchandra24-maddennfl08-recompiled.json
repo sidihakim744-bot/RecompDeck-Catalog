@@ -1,18 +1,39 @@
 {
   "repository": "anishchandra24/MaddenNFL08-Recompiled",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:25:02.295Z",
   "tag_name": "v0.2.0",
   "name": "v0.2.0",
   "published_at": "2026-11-07T20:02:03.000Z",
   "assets": [
     {
       "name": "MaddenNFL08-Recompiled-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 531968,
+      "digest": "sha256:1c839f5660b21fe90f95175f25d99e645fc91929dcfd13466807aac0381f84b1",
       "browser_download_url": "https://github.com/anishchandra24/MaddenNFL08-Recompiled/releases/download/v0.2.0/MaddenNFL08-Recompiled-Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0b4039ed2caba268ff09fc8aa006d738236dc3a1e9cf837e8d04b902647c0c62\"",
+    "fetched_at": "2026-12-11T07:25:02.295Z",
+    "description": "Native PC static recompilation of Madden NFL 08 (Xbox 360) using ReXGlue. No game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "madden",
+      "madden-nfl",
+      "madden-nfl-08",
+      "nfl",
+      "pc-port",
+      "rexglue",
+      "rexglue-recomp",
+      "static-recompilation",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-11-15T01:56:00.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,42 @@
 {
   "repository": "VuloB1/MegaManLegendsRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"57f9e9eedd2bacbd114b8f7fb3c3e7b0d22f2cba78754350930ad337f8e08769\"",
+  "fetched_at": "2026-12-11T07:43:22.351Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Mega Man Legends Recompiled v0.1.0",
   "published_at": "2026-10-15T07:33:59.000Z",
   "assets": [
     {
       "name": "mml-0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26564712,
+      "digest": "sha256:2401593132f2b18a63d9b503c20b296bd503d8d68428e08c8bb13ab2c2bc2c25",
       "browser_download_url": "https://github.com/VuloB1/MegaManLegendsRecomp/releases/download/v0.1.0/mml-0.1.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "mml-0.1.0-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 48772640,
+      "digest": "sha256:93e925367bdd68f3cc7b7aa8302b9b64f9e6dfdbbbcf3d3bef08d050237749cc",
       "browser_download_url": "https://github.com/VuloB1/MegaManLegendsRecomp/releases/download/v0.1.0/mml-0.1.0-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "mml-0.1.0-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 25269009,
+      "digest": "sha256:f078e9b6cba6da45fdeaf1e8a3e56a7576b6a64bfee7069159c4319902f285a3",
       "browser_download_url": "https://github.com/VuloB1/MegaManLegendsRecomp/releases/download/v0.1.0/mml-0.1.0-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e0e2e509c41652198373ed03c49245c463e497429dfe7d7549c37d5c30938495\"",
+    "fetched_at": "2026-12-11T07:43:22.351Z",
+    "description": "Mega Man Legends (SLUS-00603) static recompilation with widescreen, modern controls, high frame rate and PGXP, built on psxrecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-15T07:33:52.000Z",
+    "archived": false
+  }
 }

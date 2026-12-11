@@ -1,18 +1,35 @@
 {
   "repository": "djultra64/ISS2000",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"c2e995777e25633b9e169b4d2485ec74ea744ef5b5ac0069aed5645dfbcd7665\"",
+  "fetched_at": "2026-12-11T07:28:03.448Z",
   "tag_name": "v0.7.1",
-  "name": "v0.7.1",
+  "name": "ISS2000 Recompiled 0.7.1",
   "published_at": "2026-10-22T02:55:09.000Z",
   "assets": [
     {
       "name": "ISS2000-Windows-0.7.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 16075250,
+      "digest": "sha256:8e9eaf669d18fe5a956fb81dc830d4712c3ccb31c461474a72fa657a6949c9e8",
       "browser_download_url": "https://github.com/djultra64/ISS2000/releases/download/v0.7.1/ISS2000-Windows-0.7.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ISS2000-Linux-0.7.1.zip",
+      "size": 8480235,
+      "digest": "sha256:aedc6de60577614877af8a19ddc1ae49f47f8c2bfafdc6b51bdfd39ee58c448f",
+      "browser_download_url": "https://github.com/djultra64/ISS2000/releases/download/v0.7.1/ISS2000-Linux-0.7.1.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2aa8f647b617eb462ccda4c13d414fa7cc703c6101376088ee8df30c6ad63f25\"",
+    "fetched_at": "2026-12-11T07:28:03.448Z",
+    "description": "Native PC recompilation of International Superstar Soccer 2000 for Linux and Windows. Requires a user-supplied PAL ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-23T14:53:48.000Z",
+    "archived": false
+  }
 }

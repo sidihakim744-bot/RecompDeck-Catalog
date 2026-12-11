@@ -1,18 +1,46 @@
 {
   "repository": "OpenReliant/openreliant",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"bbda34f4429b5a2ca8d8d80a61b5b982c421a3e40c0b461e7d6ffa5bb999d976\"",
+  "fetched_at": "2026-12-11T07:37:02.460Z",
   "tag_name": "v1.0.2",
   "name": "v1.0.2",
   "published_at": "2026-11-30T18:25:30.000Z",
   "assets": [
     {
       "name": "openreliant-v1.0.2-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10147193,
+      "digest": "sha256:ba768cefc5faa4f1933b5c80a977821b2728636255cf20f8c0127ae774d42dc7",
       "browser_download_url": "https://github.com/OpenReliant/openreliant/releases/download/v1.0.2/openreliant-v1.0.2-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "openreliant-v1.0.2-linux-x86_64.tar.gz",
+      "size": 10448693,
+      "digest": "sha256:ccda1d978ee0bcc732809cc7929ab19d41731d0168f5c26f897091f313bfdceb",
+      "browser_download_url": "https://github.com/OpenReliant/openreliant/releases/download/v1.0.2/openreliant-v1.0.2-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"abcad9ad02edb470e4b9d206d47fff7b9781c060e94b3e24c23b4579d8480bbe\"",
+    "fetched_at": "2026-12-11T07:37:02.460Z",
+    "description": "An open-source reimplementation of StarLancer's engine, in Zig on SDL3. Needs your own copy of the game.",
+    "homepage": "https://openreliant.space/",
+    "license": "MPL-2.0",
+    "topics": [
+      "game-engine",
+      "modding",
+      "open-source-game",
+      "reimplementation",
+      "sdl3",
+      "source-port",
+      "space-sim",
+      "starlancer",
+      "vulkan",
+      "zig"
+    ],
+    "pushed_at": "2026-12-06T22:52:12.000Z",
+    "archived": false
+  }
 }

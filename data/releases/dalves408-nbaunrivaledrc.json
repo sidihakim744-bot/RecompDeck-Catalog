@@ -1,18 +1,28 @@
 {
   "repository": "dalves408/nbaunrivaledrc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"caad1d4a1f26fa51d2479450bbbf578d27cc7ef2c9ea6489ebd17b39b7799dd4\"",
+  "fetched_at": "2026-12-11T07:27:23.336Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "NBA Unrivaled Recompiled 1.0.0",
   "published_at": "2026-11-16T06:39:30.000Z",
   "assets": [
     {
       "name": "NBAUnrivaled-Recompiled-v1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8922315,
+      "digest": "sha256:9b2d8bac0ddd5ebc0879bdacd3445822548c62d205e8d97086ea58d2cad00027",
       "browser_download_url": "https://github.com/dalves408/nbaunrivaledrc/releases/download/v1.0.0/NBAUnrivaled-Recompiled-v1.0.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c25ae3c6813820fa315301a60106d955c3ea67fc12b8795e6d493e9f1532e95b\"",
+    "fetched_at": "2026-12-11T07:27:23.336Z",
+    "description": "Unofficial native Windows recompilation of NBA Unrivaled",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-16T07:08:28.000Z",
+    "archived": false
+  }
 }

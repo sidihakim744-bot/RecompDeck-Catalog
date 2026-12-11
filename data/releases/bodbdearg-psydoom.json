@@ -1,18 +1,42 @@
 {
   "repository": "BodbDearg/PsyDoom",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"305c43421b1bbe388fcc9f17d416c38b7eebeaaf2acaed79108e39ff37ac781d\"",
+  "fetched_at": "2026-12-11T07:26:01.568Z",
   "tag_name": "releases/1.1.1",
-  "name": "releases/1.1.1",
+  "name": "1.1.1",
   "published_at": "2023-06-13T06:50:01.000Z",
   "assets": [
     {
       "name": "PsyDoom_1.1.1_Windows_x86_64.zip",
-      "size": null,
+      "size": 1540884,
       "digest": null,
       "browser_download_url": "https://github.com/BodbDearg/PsyDoom/releases/download/releases/1.1.1/PsyDoom_1.1.1_Windows_x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "PsyDoom_1.1.1_Linux_x86_64.AppImage",
+      "size": 5498024,
+      "digest": null,
+      "browser_download_url": "https://github.com/BodbDearg/PsyDoom/releases/download/releases/1.1.1/PsyDoom_1.1.1_Linux_x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "PsyDoom_1.1.1_MacOS_x86_64_Arm64.zip",
+      "size": 8962145,
+      "digest": null,
+      "browser_download_url": "https://github.com/BodbDearg/PsyDoom/releases/download/releases/1.1.1/PsyDoom_1.1.1_MacOS_x86_64_Arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2d2a2eb64ab375448c90f1de9c86fda3b7ef44ce7bfa46525d310cca3b242372\"",
+    "fetched_at": "2026-12-11T07:26:01.568Z",
+    "description": "A backport of PSX Doom to PC",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2025-10-05T05:06:23.000Z",
+    "archived": false
+  }
 }

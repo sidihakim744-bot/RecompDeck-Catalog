@@ -1,18 +1,28 @@
 {
   "repository": "Heromachine/Burnout-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"800aeed48da59c56e2c700e641c17476051bd1646f334ae8271db65b3616ede5\"",
+  "fetched_at": "2026-12-11T07:30:42.280Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "v0.1.0: first release, Windows launcher with Options and up to 3× resolution",
   "published_at": "2026-10-14T23:36:04.000Z",
   "assets": [
     {
       "name": "Burnout-Recompilation-v0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 143526891,
+      "digest": "sha256:b5def55015493a318570a1238bbc82274f676911a3df53b3dc1f22aa9b0e79a2",
       "browser_download_url": "https://github.com/Heromachine/Burnout-Recompilation/releases/download/v0.1.0/Burnout-Recompilation-v0.1.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f9d73856df099a4a0b259473cdc83b69f0c40f5abc8c1ac77af219ef2cc4c645\"",
+    "fetched_at": "2026-12-11T07:30:42.280Z",
+    "description": "Static recompilation of Burnout (Xbox, Criterion 2002) to a native Windows build. Ships the tool, not the game: you supply your own disc image.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-14T23:36:04.000Z",
+    "archived": false
+  }
 }

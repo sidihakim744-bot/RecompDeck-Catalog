@@ -1,18 +1,35 @@
 {
   "repository": "Hotwire114/jailbreak-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"48c9a600ddf2d6a64d2af86241718abfb53fe6df34b506c9b9e1d5d60512b784\"",
+  "fetched_at": "2026-12-11T07:30:53.684Z",
   "tag_name": "v1.2.9",
-  "name": "v1.2.9",
+  "name": "Jailbreak Recomp 1.2.9",
   "published_at": "2026-12-08T08:41:16.000Z",
   "assets": [
     {
       "name": "JailbreakRecomp_1.2.9.zip",
-      "size": null,
-      "digest": null,
+      "size": 6310633,
+      "digest": "sha256:c95d0d6d72ad7a19b331556f620ec63fb42a245be01cdc2ce34087e0a4e08416",
       "browser_download_url": "https://github.com/Hotwire114/jailbreak-recomp/releases/download/v1.2.9/JailbreakRecomp_1.2.9.zip",
       "platform": "windows"
+    },
+    {
+      "name": "JailbreakRecomp_1.2.9_Linux.tar.gz",
+      "size": 5453792,
+      "digest": "sha256:b94573444926c6157dd87ff4f221b4b01d3adbd20e46f964bf035dc8c868cf6c",
+      "browser_download_url": "https://github.com/Hotwire114/jailbreak-recomp/releases/download/v1.2.9/JailbreakRecomp_1.2.9_Linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"368a6a681f3af61c45dd9bd9729bdbbd15bad2c56b5c840b725bf77f09383da2\"",
+    "fetched_at": "2026-12-11T07:30:53.684Z",
+    "description": "Unofficial native PC port of Road Rash: Jailbreak (PS1) by static recompilation. Bring your own disc image.",
+    "homepage": null,
+    "license": "LGPL-2.1",
+    "topics": [],
+    "pushed_at": "2026-12-08T08:41:15.000Z",
+    "archived": false
+  }
 }

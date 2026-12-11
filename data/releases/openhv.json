@@ -1,18 +1,51 @@
 {
   "repository": "OpenHV/OpenHV",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"6762c1c98ebc0c9f30e34968e02f01196f80223aa1fcd53e322a4a8f5c4ea4ad\"",
+  "fetched_at": "2026-12-11T07:36:54.262Z",
   "tag_name": "20250725",
-  "name": "20250725",
+  "name": null,
   "published_at": "2025-07-25T15:49:24.000Z",
   "assets": [
     {
       "name": "OpenHV-20250725-x64-winportable.zip",
-      "size": null,
-      "digest": null,
+      "size": 151927007,
+      "digest": "sha256:857275bb6343213a4638735920cba9b9b2fe708f756bc0667f07d6fc598259f1",
       "browser_download_url": "https://github.com/OpenHV/OpenHV/releases/download/20250725/OpenHV-20250725-x64-winportable.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenHV-20250725-x86_64.AppImage",
+      "size": 144714232,
+      "digest": "sha256:01b1bf1cf86500f61d833e22055a035e56d07b3ddbc83b91446d684b35921aa3",
+      "browser_download_url": "https://github.com/OpenHV/OpenHV/releases/download/20250725/OpenHV-20250725-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenHV-20250725.dmg",
+      "size": 188606685,
+      "digest": "sha256:7ccb58351554bbabf2181c6330cfabd139ba555b7f71ee91d9880c7c8110c60f",
+      "browser_download_url": "https://github.com/OpenHV/OpenHV/releases/download/20250725/OpenHV-20250725.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bf05ab23c0f3ba3baa8617356e5f3dd32733d48f12d9793bebe3fc390559e89d\"",
+    "fetched_at": "2026-12-11T07:36:54.262Z",
+    "description": "An Open Source Pixelart Science-Fiction Real-Time-Strategy game",
+    "homepage": "https://www.openhv.net",
+    "license": "GPL-3.0",
+    "topics": [
+      "game",
+      "mod",
+      "multiplayer",
+      "openra",
+      "pixelart",
+      "retro",
+      "rts",
+      "sci-fi"
+    ],
+    "pushed_at": "2026-11-08T15:57:53.000Z",
+    "archived": false
+  }
 }

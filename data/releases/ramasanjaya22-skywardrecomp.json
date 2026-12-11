@@ -1,25 +1,53 @@
 {
   "repository": "Ramasanjaya22/SkywardRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"61336e72743b4eea847ddabbd1e0bc2f110b4883f2ab8cab33625bf60671dfcf\"",
+  "fetched_at": "2026-12-11T07:38:32.070Z",
   "tag_name": "v0.9.0",
-  "name": "v0.9.0",
+  "name": "SkywardRecomp v0.9.0",
   "published_at": "2026-12-09T07:14:42.000Z",
   "assets": [
     {
       "name": "SkywardRecomp-v0.9.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 168524516,
+      "digest": "sha256:1b51959a166b89e0f3286fbe548700d45c95c4877e499d539812204ce3211943",
       "browser_download_url": "https://github.com/Ramasanjaya22/SkywardRecomp/releases/download/v0.9.0/SkywardRecomp-v0.9.0-windows.zip",
       "platform": "windows"
     },
     {
       "name": "SkywardRecomp-v0.9.0-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 140397048,
+      "digest": "sha256:8e05b76c821d3e4270984f31e314b769938192959b4f19526ddb4bee8647a894",
       "browser_download_url": "https://github.com/Ramasanjaya22/SkywardRecomp/releases/download/v0.9.0/SkywardRecomp-v0.9.0-linux-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "SkywardRecomp-v0.9.0-macOS.dmg",
+      "size": 104770633,
+      "digest": "sha256:b929638f12beb24b27ab56b5ffe38594878cc30304e755d9bbbc59d928ed6471",
+      "browser_download_url": "https://github.com/Ramasanjaya22/SkywardRecomp/releases/download/v0.9.0/SkywardRecomp-v0.9.0-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d0f443855004d64d81a084aff27c5569b454cd131a6cd30e46b9dcf46fc1115b\"",
+    "fetched_at": "2026-12-11T07:38:32.070Z",
+    "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "fsr",
+      "game-preservation",
+      "metal",
+      "nintendo-switch-games",
+      "pc-port",
+      "recompilation",
+      "skyward-sword",
+      "static-recompilation",
+      "vulkan",
+      "zelda"
+    ],
+    "pushed_at": "2026-12-09T21:01:46.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Katon17/nfsmw-linux",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"d6590cb6dd82f622a6c74cdae22b88e2b0c833c9246ea50678b1a3888a37a9b4\"",
+  "fetched_at": "2026-12-11T07:32:44.989Z",
   "tag_name": "v0.1.17",
-  "name": "v0.1.17",
+  "name": "v0.1.17: Clean HUD Layout Editor, Native 16:10 & Steam Deck Audio Fix",
   "published_at": "2026-12-04T13:22:21.000Z",
   "assets": [
     {
       "name": "nfsmw-linux_0.1.17_x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 6882496,
+      "digest": "sha256:254b7000f1b7d11096906297975df87891a1ace04cc6faa5c3f5602660250122",
       "browser_download_url": "https://github.com/Katon17/nfsmw-linux/releases/download/v0.1.17/nfsmw-linux_0.1.17_x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a5785f5a59a09b5db1e9fb13a41419861e0ed92e98f892a947fe5641081b1c00\"",
+    "fetched_at": "2026-12-11T07:32:44.989Z",
+    "description": "Native Linux desktop (x86_64) port of Need for Speed: Most Wanted Black Edition (2005) Xbox",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-04T13:26:48.000Z",
+    "archived": false
+  }
 }

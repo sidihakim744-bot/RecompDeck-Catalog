@@ -1,10 +1,49 @@
 {
   "repository": "MotaviaWorks/PSIVRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "fetched_at": "2026-12-11T07:34:55.303Z",
   "tag_name": "v0.9.0-beta",
-  "name": "v0.9.0-beta",
+  "name": "PSIV Recomp 0.9.0-beta (a new launcher, buttons of your own, 21:9 ultrawide, the workshops)",
   "published_at": "2026-12-05T09:57:31.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "PSIV-Recomp-0.9.0-beta-windows-x64.zip",
+      "size": 7229998,
+      "digest": "sha256:c9d21a1393bd956ad18a5128aeb3d2a734e784ad4e7bff69710adeea95f2f8fb",
+      "browser_download_url": "https://github.com/MotaviaWorks/PSIVRecomp/releases/download/v0.9.0-beta/PSIV-Recomp-0.9.0-beta-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "PSIV-Recomp-0.9.0-beta-linux-x86_64.tar.gz",
+      "size": 9575031,
+      "digest": "sha256:eb4a332baebf759b71f65450e84b92f84a8c8a7385c19767b97271f3eeaec613",
+      "browser_download_url": "https://github.com/MotaviaWorks/PSIVRecomp/releases/download/v0.9.0-beta/PSIV-Recomp-0.9.0-beta-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "PSIV-Recomp-0.9.0-beta-macos-arm64.zip",
+      "size": 7744132,
+      "digest": "sha256:9855ffdf9af7c00491ce58b8366d2851a5999d8096a6833dbe6c33d4e64b6a2b",
+      "browser_download_url": "https://github.com/MotaviaWorks/PSIVRecomp/releases/download/v0.9.0-beta/PSIV-Recomp-0.9.0-beta-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "PSIV-Recomp-0.9.0-beta-android-arm64.apk",
+      "size": 8123594,
+      "digest": "sha256:e1421fe26118d3e0a743a571fbb8d957cfa27b67925b1567661b3131be34dfbf",
+      "browser_download_url": "https://github.com/MotaviaWorks/PSIVRecomp/releases/download/v0.9.0-beta/PSIV-Recomp-0.9.0-beta-android-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fd12b56e39c1f3d591c8780db0313106a41cde7acfecedb6ccde3eb4e27ccba3\"",
+    "fetched_at": "2026-12-11T07:34:55.303Z",
+    "description": "A native port of Phantasy Star IV: the game's own code, recompiled. Widescreen, modern text, rewind and more. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T19:21:12.000Z",
+    "archived": false
+  }
 }

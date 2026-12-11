@@ -1,18 +1,42 @@
 {
   "repository": "elyosh/OpenXvT",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"eff7803e89b7737d144f32c50363c741bb3bc6dc18b483519ade1046e3383df2\"",
+  "fetched_at": "2026-12-11T07:28:53.204Z",
   "tag_name": "v0.0.6",
-  "name": "v0.0.6",
+  "name": "OpenXvT v0.0.6",
   "published_at": "2026-11-12T15:43:02.000Z",
   "assets": [
     {
       "name": "openxvt-0.0.6-windows-x86_64-release.zip",
-      "size": null,
-      "digest": null,
+      "size": 11152915,
+      "digest": "sha256:9e2a4a138c15e20e6fb0bdfa7affba9b911cb1979dc6af6e6e677504cd7a1ade",
       "browser_download_url": "https://github.com/elyosh/OpenXvT/releases/download/v0.0.6/openxvt-0.0.6-windows-x86_64-release.zip",
       "platform": "windows"
+    },
+    {
+      "name": "openxvt-0.0.6-linux-x86_64-release.tar.xz",
+      "size": 5221940,
+      "digest": "sha256:b1355070926ac0f4a50715d848c7bf11a209f71f8d3e00d21f783455ddc76de6",
+      "browser_download_url": "https://github.com/elyosh/OpenXvT/releases/download/v0.0.6/openxvt-0.0.6-linux-x86_64-release.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "openxvt-0.0.6-macos-arm64-release.dmg",
+      "size": 7594569,
+      "digest": "sha256:40c50dd046db3ce9e6e33859a79dacaab36a3333b889c34127cb130b3761b154",
+      "browser_download_url": "https://github.com/elyosh/OpenXvT/releases/download/v0.0.6/openxvt-0.0.6-macos-arm64-release.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"88d42a8397e45361cdd662ffad888b4ce7db0e2154a599315de6cff21d6ebd81\"",
+    "fetched_at": "2026-12-11T07:28:53.204Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T21:13:40.000Z",
+    "archived": false
+  }
 }

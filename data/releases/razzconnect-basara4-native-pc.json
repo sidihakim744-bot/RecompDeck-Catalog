@@ -1,18 +1,28 @@
 {
   "repository": "razzconnect/basara4-native-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"21535e9b794c61e09b47062f3644e685ff2c7bec05766fc98a7675650e265299\"",
+  "fetched_at": "2026-12-11T07:38:39.191Z",
   "tag_name": "v1.0.9",
-  "name": "v1.0.9",
+  "name": "Sengoku Basara 4 Sumeragi PC Port v1.0.9",
   "published_at": "2026-11-21T12:28:01.000Z",
   "assets": [
     {
       "name": "basara4-windows-v1.0.9.zip",
-      "size": null,
-      "digest": null,
+      "size": 86836311,
+      "digest": "sha256:338d785251cb39bad82b5788158acd0b60acc83f46a12a93913c90c9f30d1305",
       "browser_download_url": "https://github.com/razzconnect/basara4-native-pc/releases/download/v1.0.9/basara4-windows-v1.0.9.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a77d488653b3f76726829dca6af262ac4775d00cfb0abfcea83491a9add15c31\"",
+    "fetched_at": "2026-12-11T07:38:39.191Z",
+    "description": "Sengoku Basara 4 Sumeragi Native PC Port & Launcher. Direct x86-64 CPU Execution, Re-implemented PS4 System Contracts & Vulkan Translation by Razz",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-21T06:49:24.000Z",
+    "archived": false
+  }
 }

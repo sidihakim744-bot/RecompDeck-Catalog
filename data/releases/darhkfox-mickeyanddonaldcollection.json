@@ -1,18 +1,42 @@
 {
   "repository": "Darhkfox/MickeyAndDonaldCollection",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"7fe360de4ab627cffc3908521eccf9abb7c67a06de72210d342c72ea93759caf\"",
+  "fetched_at": "2026-12-11T07:27:33.964Z",
   "tag_name": "v1.3.1",
-  "name": "v1.3.1",
+  "name": "Mickey & Donald Collection V1.3.1 (Windows, Linux & Android)",
   "published_at": "2026-11-25T15:23:07.000Z",
   "assets": [
     {
       "name": "Mickey-and-Donald-Collection-v1.3.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6348939,
+      "digest": "sha256:dd9f9223fde9167060f015c3aa066c6189b52ffada162e36de95c7ad09c80e9f",
       "browser_download_url": "https://github.com/Darhkfox/MickeyAndDonaldCollection/releases/download/v1.3.1/Mickey-and-Donald-Collection-v1.3.1-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Mickey-and-Donald-Collection-v1.3.1-x86_64.AppImage",
+      "size": 5958136,
+      "digest": "sha256:92504c1c043a4d0e36b005e971cbb21cb412871634c0be2b47177246490d8e3d",
+      "browser_download_url": "https://github.com/Darhkfox/MickeyAndDonaldCollection/releases/download/v1.3.1/Mickey-and-Donald-Collection-v1.3.1-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Mickey-and-Donald-Collection-Android-v1.3.1.apk",
+      "size": 7080457,
+      "digest": "sha256:f20534728d24ebcd94c681f40a8c92bfebb78b1b9f5d3aff9a6a34221c25af28",
+      "browser_download_url": "https://github.com/Darhkfox/MickeyAndDonaldCollection/releases/download/v1.3.1/Mickey-and-Donald-Collection-Android-v1.3.1.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"38156af660241bc140d29b62edefc9fff14605d77ca0571649063feec45c395b\"",
+    "fetched_at": "2026-12-11T07:27:33.964Z",
+    "description": "Windows PC port of Castle of Illusion, QuackShot and World of Illusion (Sega Mega Drive / Genesis) with a launcher, true widescreen up to 21:9, HUD re-anchoring, display options, cheats, level select, save states, rewind and music player. Requires your own USA ROMs.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-25T15:40:30.000Z",
+    "archived": false
+  }
 }

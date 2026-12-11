@@ -1,18 +1,35 @@
 {
   "repository": "Piscacho/Persona-5-Dancing-in-Starlight-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"ca349650403c2bc03c7bf2de200978bca409a312fcd7c2d15436612898879aff\"",
+  "fetched_at": "2026-12-11T07:37:47.275Z",
   "tag_name": "windows-v1.1.3",
-  "name": "windows-v1.1.3",
+  "name": "v1.1.3 — Muchos DLC",
   "published_at": "2026-11-07T21:45:15.000Z",
   "assets": [
     {
       "name": "Persona-5-Dancing-in-Starlight-PC-v1.1.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 70415808,
+      "digest": "sha256:945ec5bc130019ce6ef26776c773949992be2d086a41bc9157138ef51780320b",
       "browser_download_url": "https://github.com/Piscacho/Persona-5-Dancing-in-Starlight-PC/releases/download/windows-v1.1.3/Persona-5-Dancing-in-Starlight-PC-v1.1.3.zip",
       "platform": "windows"
+    },
+    {
+      "name": "p5d-x86_64.AppImage",
+      "size": 135924216,
+      "digest": "sha256:f049844b03746f2d24faee744ad06ef9f314a806343db824ca0c44bde6bfd6f3",
+      "browser_download_url": "https://github.com/Piscacho/Persona-5-Dancing-in-Starlight-PC/releases/download/windows-v1.1.3/p5d-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"46bcd472eaab57837afc921c59d2e3bcb38b68d32a20cd7634d28417c9f2d2f2\"",
+    "fetched_at": "2026-12-11T07:37:47.275Z",
+    "description": "Persona 5 Dancing in Starlight (PS4) for Windows (experimental AppImage). No game files included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-09T02:08:05.000Z",
+    "archived": false
+  }
 }

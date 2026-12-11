@@ -1,25 +1,51 @@
 {
   "repository": "carbiecarbie/psmodern",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"1b77367966d4f2be2300073108ba84fd183afa5ebb3459e43ebacc34d562da2b\"",
+  "fetched_at": "2026-12-11T07:26:29.913Z",
   "tag_name": "v1.10.2",
-  "name": "v1.10.2",
+  "name": "PSModern 1.10.2",
   "published_at": "2026-12-10T10:11:14.000Z",
   "assets": [
     {
       "name": "PSModern-1.10.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5666704,
+      "digest": "sha256:32e0b851ce9295b34e3a625e68145527832ba8916e2655cd7ece2edfb34baeec",
       "browser_download_url": "https://github.com/carbiecarbie/psmodern/releases/download/v1.10.2/PSModern-1.10.2-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "PSModern-1.10.2-macos-universal.zip",
+      "size": 5580666,
+      "digest": "sha256:ff54ee7671c2ad970679d4e4aebff026d3ff9d37e168fe935cc089f38b65a74c",
+      "browser_download_url": "https://github.com/carbiecarbie/psmodern/releases/download/v1.10.2/PSModern-1.10.2-macos-universal.zip",
+      "platform": "macos"
+    },
+    {
       "name": "PSModern-1.10.2-android-arm.apk",
-      "size": null,
-      "digest": null,
+      "size": 22472570,
+      "digest": "sha256:a639ee1050ba941f0de556afbe5a384291023f21fa1eb3cd2a77c04993c406bc",
       "browser_download_url": "https://github.com/carbiecarbie/psmodern/releases/download/v1.10.2/PSModern-1.10.2-android-arm.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"836b0847a1098c568438b123cdcf1ce7b3d825c1a3cdcce81b0aae015dd26cca\"",
+    "fetched_at": "2026-12-11T07:26:29.913Z",
+    "description": "Open-source C++ reimplementation of Phantasy Star (Sega Master System) for Windows and Android — no Z80 emulator",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "cpp",
+      "master-system",
+      "phantasy-star",
+      "reimplementation",
+      "retrogaming",
+      "sdl2",
+      "sega-master-system"
+    ],
+    "pushed_at": "2026-12-10T10:11:59.000Z",
+    "archived": false
+  }
 }

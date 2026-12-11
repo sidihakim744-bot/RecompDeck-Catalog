@@ -1,18 +1,35 @@
 {
   "repository": "MarcPique/mario-kart-wii-pc-builder",
-  "etag": null,
-  "fetched_at": "2026-12-10T18:32:53.000Z",
+  "etag": "W/\"df4a7301db48b2ad9d78c38c6daaa6db07c4dc756bd1676d859a8d5bf82b2534\"",
+  "fetched_at": "2026-12-11T07:34:05.534Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "1.2.0 · Online y controles Nintendo",
   "published_at": "2026-11-04T19:02:06.000Z",
   "assets": [
     {
       "name": "MKWii-PC-Builder.exe",
-      "size": null,
-      "digest": null,
+      "size": 63718803,
+      "digest": "sha256:58ff70213e9880d281b913ee4cfaded762be4f0d8936c8737f3add48a0ce5b27",
       "browser_download_url": "https://github.com/MarcPique/mario-kart-wii-pc-builder/releases/download/v1.2.0/MKWii-PC-Builder.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"59d910caac60393755d25f9d6e076ca18c5848fba32b25717c1191dd070dea78\"",
+    "fetched_at": "2026-12-11T07:34:05.534Z",
+    "description": "Compila tu disco PAL de Mario Kart Wii para Windows: opciones nativas, idioma en vivo y Retro WFC. No incluye ROM.",
+    "homepage": "https://github.com/MarcPique/mario-kart-wii-pc-builder/releases/latest",
+    "license": "GPL-3.0",
+    "topics": [
+      "installer",
+      "mario-kart-wii",
+      "recompilation",
+      "retro-rewind",
+      "wiicompiled",
+      "windows"
+    ],
+    "pushed_at": "2026-11-04T19:54:40.000Z",
+    "archived": false
+  }
 }
