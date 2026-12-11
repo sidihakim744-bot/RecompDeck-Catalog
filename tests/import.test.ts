@@ -30,6 +30,11 @@ function upstreamFixture(overrides: Record<string, unknown> = {}): Record<string
     downloads: 123456,
     features: ["Widescreen", "", "  Save states  ", "widescreen"],
     hero: "https://example.com/hero.jpg",
+    media: [
+      { host: "YouTube", type: "youtube", url: "https://www.youtube.com/watch?v=abc123" },
+      { host: "discord.gg", type: "link", url: "https://discord.gg/xyz" },
+    ],
+    icon: "https://example.com/icon.png",
     credits: "Alice\nBob",
     released: "2024-03-02",
     tags: ["Mods", "HD Textures", "mods"],
@@ -47,9 +52,63 @@ test("normalizeUpstreamEntry maps genre, players, downloads, features, hero, cre
   assert.equal(result.project.downloads, 123456);
   assert.deepEqual(result.project.features, ["Widescreen", "Save states"]);
   assert.equal(result.project.hero, "https://example.com/hero.jpg");
+  assert.deepEqual(result.project.media, [
+    "https://www.youtube.com/watch?v=abc123",
+    "https://discord.gg/xyz",
+  ]);
+  assert.equal(result.project.icon, "https://example.com/icon.png");
   assert.equal(result.project.credits, "Alice\nBob");
   assert.equal(result.project.released, "2024-03-02");
   assert.deepEqual(result.project.tags, ["Mods", "HD Textures"]);
+});
+
+test("normalizeUpstreamEntry filters non-http(s) media URLs, de-duplicates and caps at 12", () => {
+  const many = Array.from({ length: 15 }, (_, i) => ({
+    host: "example.com",
+    type: "link",
+    url: `https://example.com/media/${i}`,
+  }));
+  const result = normalizeUpstreamEntry(
+    upstreamFixture({
+      media: [
+        { host: "YouTube", type: "youtube", url: "https://www.youtube.com/watch?v=abc123" },
+        { host: "files", type: "link", url: "ftp://example.com/file.zip" },
+        { host: "evil", type: "link", url: "javascript:alert(1)" },
+        { host: "relative", type: "link", url: "/local/page" },
+        { host: "nourl", type: "link" },
+        { host: "badurl", type: "link", url: 42 },
+        "https://example.com/bare-string-entry",
+        "http://example.com/plain-http-allowed",
+        { host: "YouTube", type: "youtube", url: "https://www.youtube.com/watch?v=abc123" },
+        ...many,
+      ],
+      icon: "http://example.com/icon-plain-http.png",
+    }),
+    UPSTREAM_URL,
+  );
+  assert.ok(result.ok);
+  assert.equal(result.project.media.length, 12, "media is capped at the schema maximum of 12");
+  assert.deepEqual(result.project.media.slice(0, 3), [
+    "https://www.youtube.com/watch?v=abc123",
+    "https://example.com/bare-string-entry",
+    "http://example.com/plain-http-allowed",
+  ]);
+  assert.ok(!result.project.media.some((url) => url.startsWith("ftp:") || url.startsWith("javascript:")));
+  assert.equal(result.project.icon, "http://example.com/icon-plain-http.png");
+});
+
+test("normalizeUpstreamEntry nulls a non-http(s) icon and empties unusable media", () => {
+  const result = normalizeUpstreamEntry(
+    upstreamFixture({ media: [{ url: "ftp://example.com/x" }, 42, null], icon: "ftp://example.com/i.png" }),
+    UPSTREAM_URL,
+  );
+  assert.ok(result.ok);
+  assert.deepEqual(result.project.media, []);
+  assert.equal(result.project.icon, null);
+  const missing = normalizeUpstreamEntry(upstreamFixture({ media: undefined, icon: "" }), UPSTREAM_URL);
+  assert.ok(missing.ok);
+  assert.deepEqual(missing.project.media, []);
+  assert.equal(missing.project.icon, null);
 });
 
 test("normalizeUpstreamEntry keeps a bare released year verbatim", () => {
@@ -115,6 +174,8 @@ test("convertUpstreamCatalog counts filled fields on the deduped projects", () =
           downloads: null,
           features: [],
           hero: "",
+          media: [],
+          icon: "",
           credits: "",
           released: "",
           tags: [],
@@ -131,6 +192,8 @@ test("convertUpstreamCatalog counts filled fields on the deduped projects", () =
     downloads: 1,
     features: 1,
     hero: 1,
+    media: 1,
+    icon: 1,
     credits: 1,
     released: 1,
   });
@@ -169,6 +232,7 @@ test("preservedCache carries repository metadata into a fresh seed", () => {
     license: "MIT",
     topics: ["n64"],
     pushed_at: null,
+    archived: false,
   };
   const outcome = preservedCache({ ...seedCache(), repository_meta: meta }, seedCache(), "owner/game");
   assert.equal(outcome.preserved, "repository-meta");

@@ -55,6 +55,8 @@ export interface RepositoryMetaCache {
   license: string | null;
   topics: string[];
   pushed_at: string | null;
+  /** True when the GitHub repository is archived (read-only upstream). */
+  archived: boolean;
 }
 
 /** Per-project cache on disk (data/releases/<id>.json). */
@@ -86,6 +88,10 @@ export interface Project {
   cover: string | null;
   /** Hero artwork URL (http or https, as provided upstream), else null. */
   hero: string | null;
+  /** Media URLs (http(s), de-duplicated, at most 12) extracted from upstream `media[]` entries, else []. */
+  media: string[];
+  /** Project icon URL (http or https, as provided upstream), else null. */
+  icon: string | null;
   /** Genre slugs (upstream `genre`/`genres`). */
   genres: string[];
   /** Tags: upstream `tags` at import, filled from GitHub topics at build when empty. */

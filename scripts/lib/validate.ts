@@ -125,6 +125,31 @@ function checkHttpsField(value: string | null, label: string, errors: string[]):
 
 const DIGEST_PATTERN = /^sha256:[a-f0-9]{64}$/;
 
+/**
+ * media/icon are http(s) (unlike cover/homepage they may keep an upstream
+ * plain-http scheme, like `hero`). The schema additionally caps `media`
+ * at 12 unique items; these semantic checks give actionable messages for
+ * the URL shape in both projects.json and the built catalog.json (an
+ * override could introduce a bad value into the catalog only).
+ */
+function checkMediaIcon(project: Project, label: string, errors: string[]): void {
+  if (project.icon !== null && project.icon !== undefined && !isHttpOrHttpsUrl(project.icon)) {
+    errors.push(`${label} icon: must be an http(s) URL or null, got "${project.icon}"`);
+  }
+  if (Array.isArray(project.media)) {
+    for (const url of project.media) {
+      if (typeof url !== "string" || !isHttpOrHttpsUrl(url)) {
+        errors.push(`${label} media: every entry must be an http(s) URL, got "${String(url)}"`);
+      }
+    }
+    if (project.media.length > 12) {
+      errors.push(`${label} media: at most 12 entries allowed, got ${project.media.length}`);
+    }
+  } else if (project.media !== undefined) {
+    errors.push(`${label} media: must be an array of http(s) URLs`);
+  }
+}
+
 function checkProjectsSemantics(projects: Project[], errors: string[]): void {
   for (const project of projects) {
     if (typeof project?.id !== "string") {
@@ -142,6 +167,7 @@ function checkProjectsSemantics(projects: Project[], errors: string[]): void {
     if (project.hero !== null && project.hero !== undefined && !isHttpOrHttpsUrl(project.hero)) {
       errors.push(`${label} hero: must be an http(s) URL, got "${project.hero}"`);
     }
+    checkMediaIcon(project, label, errors);
     for (const countField of ["players", "downloads"] as const) {
       const value = project[countField];
       if (typeof value === "number" && (!Number.isFinite(value) || value < 0)) {
@@ -176,6 +202,7 @@ function checkCatalogSemantics(projects: Project[], errors: string[]): void {
       continue;
     }
     const label = `catalog.json: project "${project.id}"`;
+    checkMediaIcon(project, label, errors);
     if (!("release" in project)) {
       errors.push(`${label}: missing "release" key (must be an object or null in catalog.json)`);
       continue;

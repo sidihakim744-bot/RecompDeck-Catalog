@@ -199,6 +199,8 @@ export interface GithubRepository {
   license: string | null;
   topics: string[];
   pushed_at: string | null;
+  /** True when GET /repos/{owner}/{repo} reports `"archived": true`. */
+  archived: boolean;
 }
 
 /**
@@ -245,6 +247,7 @@ export function parseGithubRepository(payload: unknown): GithubRepository | null
     pushed_at: normalizeTimestamp(
       typeof payload.pushed_at === "string" ? payload.pushed_at : null,
     ),
+    archived: payload.archived === true,
   };
 }
 
@@ -262,6 +265,7 @@ export function buildRepositoryMeta(
     license: parsed.license,
     topics: [...parsed.topics],
     pushed_at: parsed.pushed_at,
+    archived: parsed.archived === true,
   };
 }
 
@@ -270,9 +274,10 @@ export const REPOSITORY_META_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 
 /**
  * A cached repository block is only trustworthy when every field our writer
- * stores is present with the expected type. Hand-edited or legacy partial
- * blocks count as absent, so the next resolve refetches them (without
- * sending their possibly stale ETag).
+ * stores is present with the expected type (including the boolean
+ * `archived`). Hand-edited or legacy partial blocks — e.g. pre-archived
+ * blocks stored before `archived` existed — count as absent, so the next
+ * resolve refetches them (without sending their possibly stale ETag).
  */
 export function isRepositoryMetaComplete(
   meta: RepositoryMetaCache | null | undefined,
@@ -292,6 +297,9 @@ export function isRepositoryMetaComplete(
     if (!(typeof value === "string" || value === null)) {
       return false;
     }
+  }
+  if (typeof record.archived !== "boolean") {
+    return false;
   }
   return Array.isArray(record.topics) && record.topics.every((topic) => typeof topic === "string");
 }

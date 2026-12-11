@@ -76,6 +76,8 @@
         "original_game",
         "cover",
         "hero",
+        "media",
+        "icon",
         "genres",
         "tags",
         "players",
@@ -140,6 +142,23 @@
           "pattern": "^https?://\\S+$",
           "format": "uri",
           "description": "Hero artwork URL as provided upstream (http or https). Unlike cover/homepage it is not forced to https."
+        },
+        "media": {
+          "type": "array",
+          "maxItems": 12,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^https?://\\S+$",
+            "format": "uri"
+          },
+          "description": "Media page URLs (http or https) extracted from the upstream media entries, de-duplicated and capped at 12. Empty when upstream carries none."
+        },
+        "icon": {
+          "type": ["string", "null"],
+          "pattern": "^https?://\\S+$",
+          "format": "uri",
+          "description": "Project icon URL as provided upstream (http or https), else null."
         },
         "genres": {
           "type": "array",

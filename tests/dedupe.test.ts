@@ -62,6 +62,24 @@ test("colliding slugs from different repositories get a deterministic suffix", (
   assert.equal(result.idRenames.length, 1);
 });
 
+test("merged media is the de-duplicated union (capped at 12) and icon is first non-null", () => {
+  const many = Array.from({ length: 10 }, (_, i) => `https://example.com/b/${i}`);
+  const first = makeProject({
+    media: ["https://example.com/a", "https://example.com/shared"],
+    icon: null,
+  });
+  const second = makeProject({
+    media: ["https://example.com/shared", ...many],
+    icon: "https://example.com/icon.png",
+  });
+  const result = dedupeProjects([first, second]);
+  const merged = result.projects[0] as (typeof result.projects)[number];
+  assert.equal(merged.media.length, 12);
+  assert.equal(new Set(merged.media).size, 12);
+  assert.deepEqual(merged.media.slice(0, 2), ["https://example.com/a", "https://example.com/shared"]);
+  assert.equal(merged.icon, "https://example.com/icon.png");
+});
+
 test("requires_original_game ORs and the strongest status wins", () => {
   const first = makeProject({ requires_original_game: false, status: "unknown" });
   const second = makeProject({ requires_original_game: true, status: "experimental" });

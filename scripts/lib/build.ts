@@ -24,6 +24,8 @@ const PROJECT_FIELDS = new Set([
   "original_game",
   "cover",
   "hero",
+  "media",
+  "icon",
   "genres",
   "tags",
   "players",
@@ -107,6 +109,19 @@ function isBlankText(value: string | null | undefined): boolean {
  * - tags: filled only when the curated list is empty; GitHub topics do not
  *   merge into a non-empty curated tag list.
  * - last_checked_at: advanced to the repo's pushed_at when that is newer.
+ * - status (archived-repository derivation, build-only — projects.json is
+ *   never rewritten): when the repository is archived, a curated
+ *   "available" becomes "abandoned" in catalog.json. Precedence for
+ *   `status` is: manual override > archived derivation > curated value.
+ *   The derivation therefore never touches a project whose `status` a
+ *   manual override fixes (`protectedFields` contains "status"). It also
+ *   only ever downgrades "available": a curated "experimental",
+ *   "abandoned" or "unknown" is left exactly as curated — an archived
+ *   repo never makes a project look more abandoned than curation already
+ *   says, and "unknown" is not upgraded on this signal alone. A legacy
+ *   cached meta block without an `archived` flag derives nothing.
+ * - media/icon are NOT enriched here: they pass through from the curated
+ *   entry (import), and a manual override may replace them wholesale.
  *
  * Only github projects with a cache for the same repository are enriched.
  */
@@ -150,6 +165,17 @@ export function enrichProjectFromRepository(
       }
     }
     enriched.tags = topics;
+  }
+  // Archived-repository status derivation (see the doc comment above):
+  // override > derived "abandoned" > curated, and only "available" is
+  // downgraded. `meta.archived === true` keeps legacy caches that predate
+  // the flag (undefined at runtime) from deriving anything.
+  if (
+    !protectedFields.has("status") &&
+    meta.archived === true &&
+    enriched.status === "available"
+  ) {
+    enriched.status = "abandoned";
   }
   if (!protectedFields.has("last_checked_at") && !isBlankText(meta.pushed_at)) {
     const pushed = normalizeTimestamp(meta.pushed_at);
@@ -241,6 +267,8 @@ export function orderProject(project: Project, release: Release | null, includeR
     original_game: project.original_game,
     cover: project.cover,
     hero: project.hero ?? null,
+    media: [...(project.media ?? [])],
+    icon: project.icon ?? null,
     genres: [...(project.genres ?? [])],
     tags: [...(project.tags ?? [])],
     players: project.players ?? null,

@@ -24,6 +24,11 @@
 //   original_game  game
 //   cover     cover (https only)
 //   hero      hero (http or https, scheme kept as provided upstream)
+//   media     media[] entry URLs: upstream entries are objects
+//             ({host, type, url, ...}) whose `url` is kept; plain string
+//             entries are also accepted. Only http(s) URLs survive,
+//             de-duplicated (first-seen order), capped at 12
+//   icon      icon (http or https, scheme kept as provided upstream)
 //   genres    genres, else the single upstream `genre` ([genre])
 //   tags      tags (upstream tag list)
 //   players   players (finite number >= 0, floored), else null
@@ -131,6 +136,42 @@ function dedupeTextList(values: string[]): string[] {
     if (!seen.has(key)) {
       seen.add(key);
       out.push(value);
+    }
+  }
+  return out;
+}
+
+/** Schema cap for `media` (mirrored in schema/catalog.schema.json). */
+export const MEDIA_MAX_ITEMS = 12;
+
+/**
+ * Extract media URLs from the upstream `media` field. Its real shape is a
+ * list of objects (`{ host, type, url, id?, title? }`); a bare string entry
+ * or a bare string field is also accepted defensively. Only http(s) URLs
+ * survive (anything else — ftp:, javascript:, relative paths, objects
+ * without a string `url` — is dropped), de-duplicated in first-seen order
+ * and capped at MEDIA_MAX_ITEMS.
+ */
+export function mediaUrls(value: unknown): string[] {
+  const candidates: unknown[] =
+    typeof value === "string" ? [value] : Array.isArray(value) ? value : [];
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const candidate of candidates) {
+    const raw =
+      typeof candidate === "string"
+        ? candidate
+        : isRecord(candidate)
+          ? candidate.url
+          : null;
+    const url = nonEmptyString(raw);
+    if (url === null || !isHttpOrHttpsUrl(url) || seen.has(url)) {
+      continue;
+    }
+    seen.add(url);
+    out.push(url);
+    if (out.length >= MEDIA_MAX_ITEMS) {
+      break;
     }
   }
   return out;
@@ -255,6 +296,9 @@ export function normalizeUpstreamEntry(
   const cover = coverValue !== null && isHttpsUrl(coverValue) ? coverValue : null;
   const heroValue = nonEmptyString(entry.hero);
   const hero = heroValue !== null && isHttpOrHttpsUrl(heroValue) ? heroValue : null;
+  const media = mediaUrls(entry.media);
+  const iconValue = nonEmptyString(entry.icon);
+  const icon = iconValue !== null && isHttpOrHttpsUrl(iconValue) ? iconValue : null;
   const listedGenres = textList(entry.genres);
   const genres = dedupeTextList(listedGenres.length > 0 ? listedGenres : textList(entry.genre));
   const tags = dedupeTextList(textList(entry.tags));
@@ -323,6 +367,8 @@ export function normalizeUpstreamEntry(
     original_game: nonEmptyString(entry.game),
     cover,
     hero,
+    media,
+    icon,
     genres,
     tags,
     players,
@@ -353,6 +399,8 @@ export const FILLED_FIELDS = [
   "downloads",
   "features",
   "hero",
+  "media",
+  "icon",
   "credits",
   "released",
 ] as const;

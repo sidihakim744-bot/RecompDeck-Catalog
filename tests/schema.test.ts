@@ -140,12 +140,57 @@ test("the richer metadata fields accept valid values", () => {
     downloads: 123456,
     features: ["Save states"],
     hero: "https://example.com/hero.jpg",
+    media: ["https://www.youtube.com/watch?v=abc123", "http://example.com/plain-http"],
+    icon: "https://example.com/icon.png",
     credits: "Alice\nBob",
     released: "2024-03-02",
   });
   const files = validFiles(project);
   const report = validateData(files.projectsFile, files.catalogFile, files.candidatesFile, files.overridesFile);
   assert.deepEqual(report.errors, []);
+});
+
+test("a non-http(s) icon or media entry is rejected", () => {
+  const badIcon = makeProject({ icon: "ftp://example.com/icon.png" });
+  const iconFiles = validFiles(badIcon);
+  const iconReport = validateData(
+    iconFiles.projectsFile,
+    iconFiles.catalogFile,
+    iconFiles.candidatesFile,
+    iconFiles.overridesFile,
+  );
+  assert.ok(iconReport.errors.length > 0, "ftp icon should be rejected");
+  assert.ok(iconReport.errors.some((error) => error.includes("icon")));
+
+  const badMedia = makeProject({ media: ["https://example.com/ok", "ftp://example.com/no"] });
+  const mediaFiles = validFiles(badMedia);
+  const mediaReport = validateData(
+    mediaFiles.projectsFile,
+    mediaFiles.catalogFile,
+    mediaFiles.candidatesFile,
+    mediaFiles.overridesFile,
+  );
+  assert.ok(mediaReport.errors.length > 0, "ftp media entry should be rejected");
+  assert.ok(mediaReport.errors.some((error) => error.includes("media")));
+});
+
+test("media is capped at 12 unique entries", () => {
+  const tooMany = makeProject({
+    media: Array.from({ length: 13 }, (_, i) => `https://example.com/m/${i}`),
+  });
+  const files = validFiles(tooMany);
+  const report = validateData(files.projectsFile, files.catalogFile, files.candidatesFile, files.overridesFile);
+  assert.ok(report.errors.length > 0, "13 media entries should be rejected");
+
+  const duplicated = makeProject({ media: ["https://example.com/m", "https://example.com/m"] });
+  const dupFiles = validFiles(duplicated);
+  const dupReport = validateData(
+    dupFiles.projectsFile,
+    dupFiles.catalogFile,
+    dupFiles.candidatesFile,
+    dupFiles.overridesFile,
+  );
+  assert.ok(dupReport.errors.length > 0, "duplicate media entries should be rejected");
 });
 
 test("negative players/downloads are rejected", () => {

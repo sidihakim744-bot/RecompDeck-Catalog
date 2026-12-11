@@ -15,7 +15,7 @@
 // - If-None-Match from the cache: a 304 keeps the cache file untouched.
 // - Same pass, per GitHub project: repository metadata
 //   (GET /repos/{owner}/{repo}: description, homepage, SPDX license,
-//   topics, pushed_at) is cached under `repository_meta` in the same cache
+//   topics, pushed_at, archived) is cached under `repository_meta` in the same cache
 //   file, with its own ETag/fetched_at separate from the release fields.
 //   It is refetched only when absent/incomplete or at least 7 days old, so
 //   steady-state runs spend no extra API budget on it. A 304 keeps the
@@ -350,6 +350,7 @@ async function resolveRepositoryMeta(
         license: ownedMeta.license,
         topics: [...ownedMeta.topics],
         pushed_at: ownedMeta.pushed_at,
+        archived: ownedMeta.archived === true,
       },
       ownedMeta.etag,
       ctx.now,

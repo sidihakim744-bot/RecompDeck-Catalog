@@ -7,6 +7,8 @@
 // - scalar fields: first non-null value wins
 // - aliases: union, plus the names of merged-away entries
 // - genres / tags / features: union preserving first-seen order
+// - media: union preserving first-seen order, capped at 12 (schema cap)
+// - icon: first non-null wins (scalar rule below)
 // - platforms / release_policy: union per platform
 // - requires_original_game: OR;  status: highest rank wins
 //   (available > experimental > abandoned > unknown)
@@ -181,6 +183,8 @@ function mergeGroup(members: Project[]): Project {
     original_game: firstNonNull(members.map((member) => member.original_game)),
     cover: firstNonNull(members.map((member) => member.cover)),
     hero: firstNonNull(members.map((member) => member.hero)),
+    media: mergeStringLists(members, (member) => member.media).slice(0, 12),
+    icon: firstNonNull(members.map((member) => member.icon)),
     genres: mergeStringLists(members, (member) => member.genres),
     tags: mergeStringLists(members, (member) => member.tags),
     players: firstNonNull(members.map((member) => member.players)),

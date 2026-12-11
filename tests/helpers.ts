@@ -20,6 +20,8 @@ export function makeProject(overrides: Partial<Project> = {}): Project {
     original_game: "Game (original)",
     cover: null,
     hero: null,
+    media: [],
+    icon: null,
     genres: [],
     tags: [],
     players: null,

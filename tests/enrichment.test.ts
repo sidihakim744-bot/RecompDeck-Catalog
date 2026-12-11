@@ -17,6 +17,7 @@ function metaFixture(overrides: Partial<RepositoryMetaCache> = {}): RepositoryMe
     license: "GPL-3.0-only",
     topics: ["n64", "decompilation"],
     pushed_at: "2026-05-01T10:20:30.000Z",
+    archived: false,
     ...overrides,
   };
 }
@@ -118,6 +119,63 @@ test("enrichment is skipped without metadata, for other providers, and on reposi
   assert.equal(enrichProjectFromRepository(gitlab, cacheWithMeta(metaFixture())).description, null);
   const moved = cacheWithMeta(metaFixture(), { repository: "Someone/Elsewhere" });
   assert.equal(enrichProjectFromRepository(project, moved).description, null);
+});
+
+test("an archived repository downgrades only a curated available status (build-only derivation)", () => {
+  const project = makeProject({ status: "available" });
+  const built = builtProject(project, cacheWithMeta(metaFixture({ archived: true })));
+  assert.equal(built.status, "abandoned");
+  // The curated projects.json entry itself is never rewritten by the build.
+  assert.equal(project.status, "available");
+  // Not archived: nothing changes.
+  assert.equal(builtProject(makeProject({ status: "available" }), cacheWithMeta(metaFixture())).status, "available");
+});
+
+test("the archived derivation never touches curated experimental/abandoned/unknown", () => {
+  for (const status of ["experimental", "abandoned", "unknown"] as const) {
+    const built = builtProject(
+      makeProject({ status }),
+      cacheWithMeta(metaFixture({ archived: true })),
+    );
+    assert.equal(built.status, status, `curated ${status} must stand`);
+  }
+});
+
+test("a manual override fixing status wins over the archived derivation", () => {
+  const meta = cacheWithMeta(metaFixture({ archived: true }));
+  const keptAvailable = builtProject(makeProject({ status: "available" }), meta, {
+    "owner-game": { status: "available" },
+  });
+  assert.equal(keptAvailable.status, "available");
+  const setExperimental = builtProject(makeProject({ status: "available" }), meta, {
+    "owner-game": { status: "experimental" },
+  });
+  assert.equal(setExperimental.status, "experimental");
+});
+
+test("a legacy meta block without an archived flag derives nothing", () => {
+  const legacy = metaFixture() as unknown as Record<string, unknown>;
+  delete legacy.archived;
+  const built = builtProject(
+    makeProject({ status: "available" }),
+    cacheWithMeta(legacy as unknown as RepositoryMetaCache),
+  );
+  assert.equal(built.status, "available");
+});
+
+test("media and icon pass through the build and can be overridden wholesale", () => {
+  const project = makeProject({
+    media: ["https://www.youtube.com/watch?v=abc123"],
+    icon: "https://example.com/icon.png",
+  });
+  const built = builtProject(project, cacheWithMeta(metaFixture()));
+  assert.deepEqual(built.media, ["https://www.youtube.com/watch?v=abc123"]);
+  assert.equal(built.icon, "https://example.com/icon.png");
+  const overridden = builtProject(project, cacheWithMeta(metaFixture()), {
+    "owner-game": { media: [], icon: null },
+  });
+  assert.deepEqual(overridden.media, []);
+  assert.equal(overridden.icon, null);
 });
 
 test("topics do not merge into a non-empty curated tag list", () => {

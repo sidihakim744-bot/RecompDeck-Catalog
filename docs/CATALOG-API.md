@@ -44,7 +44,9 @@ Project fields:
 | `requires_original_game` | boolean | Heuristic at import: a `recomplauncher.json` manifest is present or setup is required. Curate via overrides when wrong. |
 | `original_game` | string \| null | Title of the original game the player must supply. |
 | `cover` | string \| null | Cover artwork URL, https only. |
-| `hero` | string \| null | Hero artwork URL as provided upstream, http or https (the only field allowed a plain http URL; everything else is https). |
+| `hero` | string \| null | Hero artwork URL as provided upstream, http or https (kept as provided; see also `media`/`icon`). |
+| `media` | string[] | Media page URLs extracted from the upstream `media[]` entries (`{host, type, url, …}` objects — their `url` is kept; bare string entries are also accepted). http(s) only, de-duplicated, at most 12. Empty when upstream carries none. Manual overrides may replace the list wholesale. |
+| `icon` | string \| null | Project icon URL as provided upstream, http or https. Manual overrides may replace it wholesale. |
 | `genres` | string[] | Genre slugs from the upstream `genre`/`genres`. May contain the upstream `other` bucket verbatim. |
 | `tags` | string[] | Display tags: the upstream `tags` list at import; at build, filled from GitHub repository topics when the curated list is empty (see precedence below). |
 | `players` | number \| null | Upstream player count, ≥ 0. |
@@ -97,6 +99,21 @@ order (highest first), per field:
    - `tags`: filled from the repo's `topics` only when the curated list is
      empty. Topics never merge into a non-empty curated tag list.
    - `last_checked_at`: advanced to the repo's `pushed_at` when newer.
+   - `status` (archived derivation, build-only — `projects.json` is never
+     rewritten): when the repository is archived, `status` becomes
+     `"abandoned"` in `catalog.json`. Precedence for `status` is **manual
+     override > archived derivation > curated value**: an override that
+     fixes `status` always wins, and the derivation only ever downgrades
+     a curated `"available"`. A curated `"experimental"`, `"abandoned"`
+     or `"unknown"` stands as-is — an archived repo never makes a project
+     look more abandoned than curation already says, and `"unknown"` is
+     not upgraded on this signal alone. A cached meta block without an
+     `archived` flag derives nothing (it is refetched as incomplete; see
+     Rate limits).
+
+  `media`/`icon` are not repository-enriched: they pass through from the
+  curated entry (filled by the import from upstream), and a manual
+  override may replace them wholesale.
 
 The metadata block has its **own** ETag and `fetched_at`, separate from the
 release fields in the same cache file (the cache's plain `repository`
@@ -122,7 +139,9 @@ GitHub Search API ──discover──▶ data/candidates.json   (side queue, ne
    RecompLauncher public catalog (`https://recomplauncher.com/pc-catalog.json`,
    taken from `list_url()` in the launcher's `catalog.rs`) into normalised
    projects — including `genres` (from `genre`/`genres`), `tags`, `players`,
-   `downloads`, `features`, `hero`, `credits` and `released` — de-duplicates
+   `downloads`, `features`, `hero`, `media` (URLs extracted from the
+   upstream `media[]` objects, http(s)-filtered, de-duplicated, capped at
+   12), `icon`, `credits` and `released` — de-duplicates
    same-repository entries (`scripts/dedupe.ts`), writes
    `data/projects.json` (the summary counts how many projects each new field
    filled) and seeds `data/releases/<id>.json` from upstream tag/version +
@@ -202,9 +221,9 @@ import gets wrong repeatedly or that only curation knows.
 - When `digest` is present, clients **should verify** the downloaded
   file's SHA-256 against it before use. When it is absent, there is
   nothing to verify against — say so in the UI rather than pretending.
-- All URLs in the catalog are https, except `hero` artwork URLs, which
-  keep the http(s) scheme provided upstream. This catalog distributes no
-  game files and no setup/input files of any kind.
+- All URLs in the catalog are https, except `hero`, `media` and `icon`
+  URLs, which keep the http(s) scheme provided upstream. This catalog
+  distributes no game files and no setup/input files of any kind.
 
 ## Adding or fixing a project
 
@@ -263,7 +282,23 @@ scope forever: only official project releases are referenced.
   checks are then conditional `304`s), and steady-state runs inside the
   7-day window spend nothing on metadata. If the first run exhausts the
   hourly budget it simply stops cleanly; the next runs continue where it
-  left off, project by project.
+  left off, project by project. The `archived` flag rides along in the
+  same `GET /repos/{owner}/{repo}` payload, so tracking archived
+  repositories costs **no extra request**; the one-off exception is a
+  meta block cached before `archived` existed (13 projects when the flag
+  landed): those count as incomplete, are refetched once on the next
+  resolve without sending their stale ETag, and then return to the
+  weekly cadence.
+- Failed validation on a scheduled/manual update run opens (or comments
+  on) a single `Catalog validation failing` issue via `gh`
+  (`scripts/validation-alert.ts`, job permission `issues: write`); the
+  next green scheduled run closes it. Detection is an exact-title match
+  (`gh issue list --state open`, lowest issue number wins on duplicates),
+  so runs never pile up duplicate alert issues. When validation is green
+  nothing is created and the commit step behaves exactly as before; a red
+  validation still fails the run and is never committed. `validate.yml`
+  (push/PR) has no such step on purpose: failures there are already
+  visible on the PR.
 - `--check-remote` costs one API request per GitHub project on top of
   the resolver's. It is therefore manual-dispatch-only in
   `validate.yml`, never part of the 6-hour update.

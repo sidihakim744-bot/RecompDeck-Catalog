@@ -15,6 +15,11 @@ permissions:
 
 jobs:
   update:
+    # issues: write lets the validation step open/update/close the single
+    # "Catalog validation failing" alert issue via gh (see below).
+    permissions:
+      contents: write
+      issues: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -35,12 +40,38 @@ jobs:
       # Local validation only: the resolver just proved the GitHub
       # repositories exist, and --check-remote would spend the same API
       # budget a second time within the hour.
+      # continue-on-error records the outcome without stopping the job, so
+      # the alert steps below can run; the final step re-fails the run.
+      # When validation is green (the normal case) nothing below changes:
+      # no issue is created and the commit step runs exactly as before.
       - name: Validate catalog
-        run: npm run validate
+        id: validate
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          npm run validate 2>&1 | tee validation-output.log
+      # Alert on a scheduled/manual run only: keep ONE open issue titled
+      # "Catalog validation failing" — created on first failure, commented
+      # (with the fresh output and run link) on subsequent failures, never
+      # duplicated (exact-title match in scripts/validation-alert.ts).
+      # validate.yml deliberately has no such step: push/PR failures are
+      # already visible on the PR, and an auto-issue there would spam.
+      - name: Open or update validation alert issue
+        if: steps.validate.outcome == 'failure' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npx tsx scripts/validation-alert.ts --mode failure --log validation-output.log
+      # Back to green on a scheduled run: close the alert issue if open.
+      - name: Close validation alert issue when green again
+        if: steps.validate.outcome == 'success' && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npx tsx scripts/validation-alert.ts --mode success
       # The build is deterministic (generated_at is derived from the data),
       # so a plain staged diff is exactly "something changed" — no special
       # normalisation needed before deciding to commit.
       - name: Commit updated catalog data
+        if: steps.validate.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "4189824+github-actions[bot]@users.noreply.github.com"
@@ -51,3 +82,10 @@ jobs:
           fi
           git commit -m "Catalog: resolve latest releases and rebuild catalog.json"
           git push
+      # Re-fail the run after alerting: a red validation must stay red
+      # (and, per the commit step's condition above, never gets committed).
+      - name: Fail when validation failed
+        if: always() && steps.validate.outcome == 'failure'
+        run: |
+          echo "::error::Catalog validation failed — see the Validate catalog step output; the 'Catalog validation failing' issue tracks it."
+          exit 1

@@ -112,6 +112,7 @@ function repositoryFixture(overrides: Record<string, unknown> = {}): Record<stri
     license: { key: "mit", name: "MIT License", spdx_id: "MIT", url: "https://api.github.com/licenses/mit" },
     topics: ["n64", "decompilation", "  ", "N64", 42],
     pushed_at: "2026-05-01T10:20:30Z",
+    archived: true,
     ...overrides,
   };
 }
@@ -124,6 +125,15 @@ test("parseGithubRepository reads description, homepage, SPDX license, topics, p
   assert.equal(parsed.license, "MIT");
   assert.deepEqual(parsed.topics, ["n64", "decompilation"]);
   assert.equal(parsed.pushed_at, "2026-05-01T10:20:30.000Z");
+});
+
+test("parseGithubRepository reads the archived flag strictly (only literal true counts)", () => {
+  assert.equal(parseGithubRepository(repositoryFixture({ archived: true }))?.archived, true);
+  assert.equal(parseGithubRepository(repositoryFixture({ archived: false }))?.archived, false);
+  assert.equal(parseGithubRepository(repositoryFixture({ archived: "true" }))?.archived, false);
+  const missing = repositoryFixture();
+  delete missing.archived;
+  assert.equal(parseGithubRepository(missing)?.archived, false);
 });
 
 test('parseGithubRepository maps NOASSERTION and missing licenses to null', () => {
@@ -158,6 +168,7 @@ function metaFixture(overrides: Partial<RepositoryMetaCache> = {}): RepositoryMe
     license: "MIT",
     topics: ["n64"],
     pushed_at: "2025-12-01T00:00:00.000Z",
+    archived: false,
     ...overrides,
   };
 }
@@ -174,6 +185,7 @@ test("buildRepositoryMeta stores the etag and fetched_at beside the parsed field
     license: "MIT",
     topics: ["n64", "decompilation"],
     pushed_at: "2026-05-01T10:20:30.000Z",
+    archived: true,
   });
 });
 
@@ -188,6 +200,14 @@ test("shouldFetchRepositoryMeta fetches when the cache is absent or incomplete",
   );
   const badDate = metaFixture({ fetched_at: "not-a-date" });
   assert.equal(shouldFetchRepositoryMeta(badDate, "2026-01-02T00:00:00.000Z"), true);
+  // Legacy blocks stored before `archived` existed are incomplete: the
+  // next resolve refetches them (one-off cost, then the weekly cadence).
+  const legacy = metaFixture() as unknown as Record<string, unknown>;
+  delete legacy.archived;
+  assert.equal(
+    shouldFetchRepositoryMeta(legacy as unknown as RepositoryMetaCache, "2026-01-02T00:00:00.000Z"),
+    true,
+  );
 });
 
 test("shouldFetchRepositoryMeta waits 7 days between fetches", () => {
