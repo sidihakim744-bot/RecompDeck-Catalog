@@ -108,6 +108,19 @@ test("status available without a release or asset pattern is rejected", () => {
   assert.ok(report.errors.some((error) => error.includes('status "available"')));
 });
 
+test("status soon is accepted by the schema and passes without any release", () => {
+  const project = makeProject({ status: "soon", release_policy: { match: {}, exclude: [] } });
+  const catalogFile = {
+    schema_version: 1,
+    generated_at: "2026-01-01T00:00:00.000Z",
+    projects: [{ ...project, release: null }],
+  };
+  const projectsFile = { schema_version: 1, projects: [project] };
+  const files = validFiles();
+  const report = validateData(projectsFile, catalogFile, files.candidatesFile, {});
+  assert.deepEqual(report.errors, []);
+});
+
 test("a release key inside projects.json is rejected", () => {
   const project = catalogProject(makeProject());
   const files = validFiles();

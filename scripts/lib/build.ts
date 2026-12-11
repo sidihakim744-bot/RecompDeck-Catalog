@@ -4,7 +4,7 @@
 // always produce the same bytes, with no wall clock involved.
 
 import { PLATFORMS, type ManualOverrides, type Project, type Release, type ReleaseCache } from "./types.js";
-import { compareStrings, normalizeTimestamp } from "./repository.js";
+import { compareStrings, isHttpsUrl, normalizeTimestamp } from "./repository.js";
 
 export const EPOCH_GENERATED_AT = "1970-01-01T00:00:00.000Z";
 
@@ -119,7 +119,12 @@ function isBlankText(value: string | null | undefined): boolean {
  *   "abandoned" or "unknown" is left exactly as curated — an archived
  *   repo never makes a project look more abandoned than curation already
  *   says, and "unknown" is not upgraded on this signal alone. A legacy
- *   cached meta block without an `archived` flag derives nothing.
+ *   cached meta block without an `archived` flag derives nothing. A
+ *   curated "soon" project first upgraded to "available" by
+ *   deriveAvailableFromSoon (applied before this enrichment in
+ *   buildCatalog) is then downgraded here when its repository is
+ *   archived, so the net precedence for `status` is: manual override >
+ *   archived derivation > soon derivation > curated value.
  * - media/icon are NOT enriched here: they pass through from the curated
  *   entry (import), and a manual override may replace them wholesale.
  *
@@ -185,6 +190,40 @@ export function enrichProjectFromRepository(
     }
   }
   return enriched;
+}
+
+/**
+ * "Soon" status derivation (build-only — projects.json is never
+ * rewritten): a curated "soon" project whose release cache holds at
+ * least one downloadable asset becomes "available" in catalog.json.
+ * "Downloadable" means an asset with a non-empty https
+ * `browser_download_url`; a bare tag or an asset without a URL (a
+ * release that exists but publishes nothing a client can fetch) does
+ * not upgrade the project. A manual override naming `status` always
+ * wins, in both directions: the derivation is skipped entirely for
+ * protected projects, so an override can keep a project "soon" despite
+ * a downloadable asset, or pin it to any other status. Only a cache
+ * naming the same repository counts. Applied before the repository
+ * enrichment in buildCatalog, so an archived repository still
+ * downgrades the upgraded "available" to "abandoned".
+ */
+export function deriveAvailableFromSoon(
+  project: Project,
+  cache: ReleaseCache | undefined,
+  protectedFields: ReadonlySet<string> = new Set<string>(),
+): Project {
+  if (
+    protectedFields.has("status") ||
+    project.status !== "soon" ||
+    cache === undefined ||
+    cache.repository.trim().toLowerCase() !== project.repository.trim().toLowerCase() ||
+    !cache.assets.some(
+      (asset) => asset.browser_download_url !== null && isHttpsUrl(asset.browser_download_url),
+    )
+  ) {
+    return { ...project };
+  }
+  return { ...project, status: "available" };
 }
 
 /**
@@ -313,6 +352,12 @@ function orderedSourceRefs(project: Project): Project["source_refs"] {
   if (project.source_refs.upstream_url !== undefined) {
     refs.upstream_url = project.source_refs.upstream_url;
   }
+  if (project.source_refs.discovery_query !== undefined) {
+    refs.discovery_query = project.source_refs.discovery_query;
+  }
+  if (project.source_refs.discovered_at !== undefined) {
+    refs.discovered_at = project.source_refs.discovered_at;
+  }
   return refs;
 }
 
@@ -331,7 +376,12 @@ export function buildCatalog(
     const protectedFields = new Set(
       Object.keys(overrideFields).filter((field) => PROJECT_FIELDS.has(field)),
     );
-    const enriched = enrichProjectFromRepository(project, cache, protectedFields);
+    // Soon derivation first, then repository enrichment: an upgraded
+    // "available" from a soon project can still be downgraded to
+    // "abandoned" by the archived-repository derivation, while a
+    // manual status override (protected) blocks both derivations.
+    const soonDerived = deriveAvailableFromSoon(project, cache, protectedFields);
+    const enriched = enrichProjectFromRepository(soonDerived, cache, protectedFields);
     return orderProject(enriched, embeddedRelease(cache), true);
   });
   withReleases.sort(compareProjectsById);

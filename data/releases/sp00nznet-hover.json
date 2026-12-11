@@ -1,0 +1,42 @@
+{
+  "repository": "sp00nznet/hover",
+  "etag": null,
+  "fetched_at": "2026-12-11T13:16:32.327Z",
+  "tag_name": "v0.1.0-alpha.2",
+  "name": "v0.1.0-alpha.2",
+  "published_at": "2026-10-21T05:15:23.000Z",
+  "assets": [
+    {
+      "name": "Hover-Recomp-Installer-windows-x64.exe",
+      "size": 19188224,
+      "digest": "sha256:a7d6c051df213d1f282a6b5176243dc1647799ff4b5d32e6e8751c7aa78021b0",
+      "browser_download_url": "https://github.com/sp00nznet/hover/releases/download/v0.1.0-alpha.2/Hover-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "Hover-Recomp-Installer-linux-x64.tar.gz",
+      "size": 9634961,
+      "digest": "sha256:9792c20f5d960fac709cb0e9507aff215965852adf16411342429acb10de836b",
+      "browser_download_url": "https://github.com/sp00nznet/hover/releases/download/v0.1.0-alpha.2/Hover-Recomp-Installer-linux-x64.tar.gz",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2b31d1e72f3ce7d00e11b116ca88a63bb8eef94d098d7bff34be819a88a6fb42\"",
+    "fetched_at": "2026-12-11T13:16:32.327Z",
+    "description": "Static recompilation of Microsoft Hover! (1995) to native C, on the pcrecomp toolkit. Bring your own copy; no game files or generated source in the repo.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "game-preservation",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows-95"
+    ],
+    "pushed_at": "2026-10-21T21:34:41.000Z",
+    "archived": false
+  }
+}

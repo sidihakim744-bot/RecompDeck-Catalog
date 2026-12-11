@@ -6,7 +6,7 @@ export const PLATFORMS = ["windows", "linux", "macos", "android", "ios"] as cons
 export type Platform = (typeof PLATFORMS)[number];
 
 export type Provider = "github" | "gitlab" | "codeberg" | "other";
-export type ProjectStatus = "available" | "experimental" | "abandoned" | "unknown";
+export type ProjectStatus = "available" | "experimental" | "soon" | "abandoned" | "unknown";
 
 export type JsonObject = Record<string, unknown>;
 
@@ -20,6 +20,10 @@ export interface ReleasePolicy {
 export interface SourceRefs {
   upstream_id?: string | null;
   upstream_url?: string | null;
+  /** GitHub Search query that discovered this project (curated additions). */
+  discovery_query?: string | null;
+  /** ISO date-time when this project was discovered for curation. */
+  discovered_at?: string | null;
 }
 
 export interface ReleaseAsset {

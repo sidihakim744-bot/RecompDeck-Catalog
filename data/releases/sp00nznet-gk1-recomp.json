@@ -1,0 +1,37 @@
+{
+  "repository": "sp00nznet/gk1-recomp",
+  "etag": "W/\"c7d5edf884e80f9a699de5a092426dfda0ac399954dec18feeb6e8650e9968e6\"",
+  "fetched_at": "2026-12-11T13:16:29.567Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-11-21T02:56:54.000Z",
+  "assets": [
+    {
+      "name": "GK1-Recomp-Installer-windows-x64.exe",
+      "size": 19208704,
+      "digest": "sha256:1a10b81d2c55b792fad129d8ab60103e6a2798608c5f16254a0b3ba9a2a70be0",
+      "browser_download_url": "https://github.com/sp00nznet/gk1-recomp/releases/download/v0.1.0/GK1-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2190517ade444610c9a2f2e901f62001a71581ef59a186e46a34397abe38a259\"",
+    "fetched_at": "2026-12-11T13:16:29.567Z",
+    "description": "Static recompilation of Gabriel Knight: Sins of the Fathers (DOS CD, 1993): Sierra's SCI interpreter lifted to native code with pcrecomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "adventure-game",
+      "dos",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "sci",
+      "sierra",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-28T20:20:40.000Z",
+    "archived": false
+  }
+}

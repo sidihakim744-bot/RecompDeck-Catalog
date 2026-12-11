@@ -1,0 +1,59 @@
+{
+  "repository": "abedegno/underworld-exhumed",
+  "etag": "W/\"0785f2b0fd187a3f27cca3aa0fcb713a4859384d5042244c5652e9f635234d17\"",
+  "fetched_at": "2026-12-11T13:15:57.918Z",
+  "tag_name": "uw2-v1.2.5",
+  "name": "Ultima Underworld II port 1.2.5",
+  "published_at": "2026-12-10T21:28:58.000Z",
+  "assets": [
+    {
+      "name": "UW2-v1.2.5-windows-x86_64.zip",
+      "size": 3733968,
+      "digest": "sha256:a4930d3eb1e5750a6a83c48e7be5751833e65b2a49dd647fc8efa838353d47fa",
+      "browser_download_url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.5/UW2-v1.2.5-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "UW2-v1.2.5-linux-x86_64.AppImage",
+      "size": 3267064,
+      "digest": "sha256:a8e40f701c64d6ad869a6cf977a8007bff71ccfc4ad45af719b4ec9d833f6d84",
+      "browser_download_url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.5/UW2-v1.2.5-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "UW2-v1.2.5-linux-x86_64.tar.gz",
+      "size": 2564533,
+      "digest": "sha256:4f89a767e7a30d56da7a6668077c760fa5c8cfd8639a199c1a642bdb9dd37963",
+      "browser_download_url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.5/UW2-v1.2.5-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "UW2-v1.2.5-macos.zip",
+      "size": 5086101,
+      "digest": "sha256:fb5363cf4913de18c84db40d8d1d8a71b51d8cebb6114d40a92d2d8b5f6b9707",
+      "browser_download_url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.5/UW2-v1.2.5-macos.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d6f69654f99419d2880202053a6a4b0cc25bdda066c0a52f94ef6513565c5755\"",
+    "fetched_at": "2026-12-11T13:15:57.918Z",
+    "description": "Underworld Exhumed: Ultima Underworld I and II as byte-matching source code and native ports for macOS, Windows and Linux",
+    "homepage": "https://abedegno.github.io/underworld-exhumed-web/",
+    "license": "MIT",
+    "topics": [
+      "decompilation",
+      "dos",
+      "game-preservation",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "source-port",
+      "ultima",
+      "ultima-underworld"
+    ],
+    "pushed_at": "2026-12-10T22:16:07.000Z",
+    "archived": false
+  }
+}

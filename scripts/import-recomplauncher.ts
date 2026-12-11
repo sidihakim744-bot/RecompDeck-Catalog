@@ -42,7 +42,11 @@
 //   released  released verbatim (date or year), empty => null
 //   platforms systems ∪ platforms with a non-empty assets pattern
 //   release_policy.match  assets.{windows,linux,macos,android,ios} string patterns
-//   status    available when assets or a tag are present, else unknown
+//   status    available when assets or a tag are present, else soon
+//             (a known project with nothing downloadable yet — clients show
+//             it as "Coming Soon"; "unknown" is no longer emitted here and
+//             stays only for hand-curated entries whose repository itself
+//             is unusable, a case the import skips instead of emitting)
 //   launcher  upstream `launcher` object verbatim; else `ours.profile`
 //             (the catalog-owned manifest) when only that exists
 //   source_refs { upstream_id: upstream id, upstream_url }
@@ -341,6 +345,44 @@ export function deriveConsole(origin: unknown, platforms: unknown): ConsoleDeriv
   return { console: null, source: "none" };
 }
 
+/**
+ * Reclassification of an `other` project from its upstream platforms.
+ * Returns the single console slug only when there is proof: the current
+ * console is exactly "other", at least one platform label is present, and
+ * *every* label maps through CONSOLE_ALIASES to one and the same slug
+ * (other than "other" itself). Any unmapped label, any second distinct
+ * mapped slug, an empty/absent list, or a non-"other" current console
+ * yields null (no reclassification) — an explicit non-other origin is
+ * never overwritten, and a lone mappable label among unmapped ones is
+ * not proof (e.g. ["Commodore C64/128/MAX", "Amiga"] stays "other").
+ * Pure; used to curate manual overrides for projects imported as "other".
+ */
+export function otherConsoleReclassification(
+  currentConsole: unknown,
+  platforms: unknown,
+): string | null {
+  if (currentConsole !== "other") {
+    return null;
+  }
+  const labels = platformLabels(platforms);
+  if (labels.length === 0) {
+    return null;
+  }
+  let slug: string | null = null;
+  for (const label of labels) {
+    const mapped = mappedConsoleSlug(label);
+    if (mapped === null || mapped === "other") {
+      return null;
+    }
+    if (slug === null) {
+      slug = mapped;
+    } else if (slug !== mapped) {
+      return null;
+    }
+  }
+  return slug;
+}
+
 /** Schema cap for `media` (mirrored in schema/catalog.schema.json). */
 export const MEDIA_MAX_ITEMS = 12;
 
@@ -562,7 +604,7 @@ export function normalizeUpstreamEntry(
     repository: parsed.repository,
     homepage,
     license: nonEmptyString(entry.license),
-    status: hasAssetPatterns || hasAssetList || tag !== null ? "available" : "unknown",
+    status: hasAssetPatterns || hasAssetList || tag !== null ? "available" : "soon",
     requires_original_game: requiresOriginalGame,
     original_game: nonEmptyString(entry.game),
     cover,

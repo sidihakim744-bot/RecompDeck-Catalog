@@ -1,0 +1,36 @@
+{
+  "repository": "sp00nznet/pod-recomp",
+  "etag": "W/\"6085ccf4271593ca15e627c867aad178a680d8a39f82e30b231337c9e1b9d842\"",
+  "fetched_at": "2026-12-11T13:16:36.836Z",
+  "tag_name": "v0.1.0",
+  "name": "POD Gold recomp v0.1.0",
+  "published_at": "2026-11-03T06:49:29.000Z",
+  "assets": [
+    {
+      "name": "POD-Gold-Recomp-Installer-windows-x64.exe",
+      "size": 19238912,
+      "digest": "sha256:bf239f738bfa890866f486ab1ebea4dce1e42c9d97ff8d04c639b13b91e4c93a",
+      "browser_download_url": "https://github.com/sp00nznet/pod-recomp/releases/download/v0.1.0/POD-Gold-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c6c9d1d4a80ffd3e0ff8aedcbc16bc4eb442851a39c587893f325344730e42ee\"",
+    "fetched_at": "2026-12-11T13:16:36.836Z",
+    "description": "Static recompilation of POD Gold (Ubi Soft, 1997): the MMX build, PODMMX.EXE, lifted to C with pcrecomp and running on a current PC. Bring your own disc.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "decompilation",
+      "game-preservation",
+      "mmx",
+      "pcrecomp",
+      "pod",
+      "static-recompilation",
+      "ubisoft"
+    ],
+    "pushed_at": "2026-11-03T06:47:52.000Z",
+    "archived": false
+  }
+}

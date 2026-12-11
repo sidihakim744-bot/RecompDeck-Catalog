@@ -1,0 +1,58 @@
+{
+  "repository": "Qilin1066/MetropolisStreetRacer--QilinRecomp",
+  "etag": "W/\"324a3849cff8bd454ca6d11c3844a834d82a1606a0e1f3d0657a28d4d5d96899\"",
+  "fetched_at": "2026-12-11T13:16:16.868Z",
+  "tag_name": "v0.13.0",
+  "name": "Metropolis Street Racer QilinRecomp 0.13.0",
+  "published_at": "2026-12-10T14:40:12.000Z",
+  "assets": [
+    {
+      "name": "MetropolisStreetRacer--QilinRecomp-0.13.0-windows-x64.zip",
+      "size": 84599650,
+      "digest": "sha256:70594417b21677c654ede96374719842163923fa75dbf3397eaf6c12251d206c",
+      "browser_download_url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/download/v0.13.0/MetropolisStreetRacer--QilinRecomp-0.13.0-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "MetropolisStreetRacer--QilinRecomp-0.13.0-linux-arm64.tar.gz",
+      "size": 100209339,
+      "digest": "sha256:3d2e75ee153df309881941d6fc1efc176ee35182be75ef64f70aa16ae753dfb0",
+      "browser_download_url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/download/v0.13.0/MetropolisStreetRacer--QilinRecomp-0.13.0-linux-arm64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "MetropolisStreetRacer--QilinRecomp-0.13.0-linux-x86_64.tar.gz",
+      "size": 103874239,
+      "digest": "sha256:eae4d6581d73c27014510bdb5ec45f1c6d3c3ec3d6e570b8f4e3617dd0c75aa6",
+      "browser_download_url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/download/v0.13.0/MetropolisStreetRacer--QilinRecomp-0.13.0-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "MetropolisStreetRacer--QilinRecomp-0.13.0-macos.dmg",
+      "size": 22754634,
+      "digest": "sha256:692196a68d8c0f9c9d860dfc73a2b0cc73940eeafc7dc44824b2389f2ea1c6ab",
+      "browser_download_url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/download/v0.13.0/MetropolisStreetRacer--QilinRecomp-0.13.0-macos.dmg",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dced13ff5ca5a1659f74d920cd70ee76695bb30d84b3c740725b23695438b91f\"",
+    "fetched_at": "2026-12-11T13:16:16.868Z",
+    "description": "Native PC, Mac, Linux and iPad/iPhone port of Metropolis Street Racer (Dreamcast) by static recompilation: races at 60 fps and beyond, up to 8x resolution, MSAA, SMAA, FSR 1.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cpp23",
+      "dreamcast",
+      "game-preservation",
+      "ios",
+      "ipad",
+      "recompilation",
+      "static-recompilation",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-11T11:12:20.000Z",
+    "archived": false
+  }
+}

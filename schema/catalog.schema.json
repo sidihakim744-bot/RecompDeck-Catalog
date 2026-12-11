@@ -128,7 +128,7 @@
         "license": { "type": ["string", "null"] },
         "status": {
           "type": "string",
-          "enum": ["available", "experimental", "abandoned", "unknown"]
+          "enum": ["available", "experimental", "soon", "abandoned", "unknown"]
         },
         "requires_original_game": { "type": "boolean" },
         "original_game": { "type": ["string", "null"] },
@@ -221,6 +221,14 @@
               "type": ["string", "null"],
               "pattern": "^https://\\S+$",
               "format": "uri"
+            },
+            "discovery_query": {
+              "type": ["string", "null"],
+              "minLength": 1
+            },
+            "discovered_at": {
+              "type": ["string", "null"],
+              "format": "date-time"
             }
           }
         },

@@ -1,0 +1,35 @@
+{
+  "repository": "sp00nznet/wingcommander-recomp",
+  "etag": "W/\"a8221dbb244e87e473b432d05c24704344f2267bc0eba39de68cce78054bd310\"",
+  "fetched_at": "2026-12-11T13:16:45.844Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-11-21T02:57:09.000Z",
+  "assets": [
+    {
+      "name": "WingCommander-Recomp-Installer-windows-x64.exe",
+      "size": 19208704,
+      "digest": "sha256:6de45de851be379cfbc3bb5df8308db9415f4ddb2106c825fee31ce08090b3d2",
+      "browser_download_url": "https://github.com/sp00nznet/wingcommander-recomp/releases/download/v0.1.0/WingCommander-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c864ef13f9e3054055f5cfd4915eaecf43de59250e4f0ac2baf3d158e6463287\"",
+    "fetched_at": "2026-12-11T13:16:45.844Z",
+    "description": "Static recompilation of Wing Commander (Origin, 1990; DOS) to native Windows C, on pcrecomp: VROOMM overlays resident, run-time-unpacked drivers lifted. Bring your own game.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "dos",
+      "pcrecomp",
+      "reverse-engineering",
+      "space-sim",
+      "static-recompilation",
+      "wing-commander"
+    ],
+    "pushed_at": "2026-11-30T08:47:05.000Z",
+    "archived": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "repository": "codepdbh/nfsu2-recompiled",
+  "etag": "W/\"26c6617b652ac7b7068ada83223f4f91bc97508cd7ff57ccae3afbc72ec4e3e2\"",
+  "fetched_at": "2026-12-11T13:16:01.814Z",
+  "tag_name": "v0.14.19",
+  "name": "Need for Speed Underground 2 Android Evolved v0.14.19",
+  "published_at": "2026-12-07T16:34:00.000Z",
+  "assets": [
+    {
+      "name": "NFSU2-AndroidEvolved-v0.14.19-arm64.apk",
+      "size": 70500831,
+      "digest": "sha256:70b17d3afbe742b1d21bfad8466bd042e521c83fcc00b89fcc79d6e1ca6e990c",
+      "browser_download_url": "https://github.com/codepdbh/nfsu2-recompiled/releases/download/v0.14.19/NFSU2-AndroidEvolved-v0.14.19-arm64.apk",
+      "platform": "android"
+    },
+    {
+      "name": "NFSU2-AndroidEvolved-v0.14.19-armeabi-v7a.apk",
+      "size": 80880169,
+      "digest": "sha256:15ac485d126ab00043958e3dcf96dd85462bc7862493ca4289d4d2c68a156a63",
+      "browser_download_url": "https://github.com/codepdbh/nfsu2-recompiled/releases/download/v0.14.19/NFSU2-AndroidEvolved-v0.14.19-armeabi-v7a.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cd89292dc0fc64dabaa25c803df432dfc812e1e142c281756d11a6c6a6d18370\"",
+    "fetched_at": "2026-12-11T13:16:01.814Z",
+    "description": "Static recompilation of Need for Speed Underground 2 (SPEED2.EXE x86-32 -> C) with pcrecomp. Bring your own game; no game code or data included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T16:33:59.000Z",
+    "archived": false
+  }
+}

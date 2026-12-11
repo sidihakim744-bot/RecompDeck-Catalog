@@ -1,0 +1,36 @@
+{
+  "repository": "sp00nznet/shogo-recomp",
+  "etag": "W/\"4a29f131dda0ccf9314fcd852f24a32a6ce80f40945a368e023dc468d51a000e\"",
+  "fetched_at": "2026-12-11T13:16:40.931Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-11-21T02:57:23.000Z",
+  "assets": [
+    {
+      "name": "Shogo-Recomp-Installer-windows-x64.exe",
+      "size": 19239424,
+      "digest": "sha256:8be636949f41e895e2d939fa73747ae141dd3dae38c592dd3cb2a39851fcc047",
+      "browser_download_url": "https://github.com/sp00nznet/shogo-recomp/releases/download/v0.1.0/Shogo-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6483e8e4c45b316b708dd8d86f8df2f6fb956d18fba0ba2f472331cf3078a4d7\"",
+    "fetched_at": "2026-12-11T13:16:40.931Z",
+    "description": "Shogo: Mobile Armor Division 2.2 (LithTech 1.0) statically recompiled to native Win32 with pcrecomp (pcrecomp-lithtech branch). Plays into the first mission.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "lithtech",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "shogo",
+      "static-recompilation",
+      "win32"
+    ],
+    "pushed_at": "2026-11-30T03:27:34.000Z",
+    "archived": false
+  }
+}

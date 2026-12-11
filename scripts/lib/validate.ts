@@ -177,6 +177,10 @@ function checkProjectsSemantics(projects: Project[], errors: string[]): void {
     if (project.last_checked_at !== null && !isValidTimestamp(project.last_checked_at)) {
       errors.push(`${label}: last_checked_at is not a date-time: "${project.last_checked_at}"`);
     }
+    const discoveredAt = project.source_refs?.discovered_at;
+    if (discoveredAt !== null && discoveredAt !== undefined && !isValidTimestamp(discoveredAt)) {
+      errors.push(`${label}: source_refs.discovered_at is not a date-time: "${discoveredAt}"`);
+    }
     for (const pattern of project.release_policy?.exclude ?? []) {
       if (pattern.trim().length === 0) {
         errors.push(`${label}: release_policy.exclude contains an empty pattern`);

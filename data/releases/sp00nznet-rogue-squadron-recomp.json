@@ -1,0 +1,49 @@
+{
+  "repository": "sp00nznet/rogue-squadron-recomp",
+  "etag": null,
+  "fetched_at": "2026-12-11T13:16:37.857Z",
+  "tag_name": "v0.1.0-alpha.1",
+  "name": "v0.1.0-alpha.1",
+  "published_at": "2026-10-20T02:41:05.000Z",
+  "assets": [
+    {
+      "name": "Rogue-Squadron-Recomp-Installer-windows-x64.exe",
+      "size": 19153920,
+      "digest": "sha256:4ddc0ad090275e974280ab9bb2cbaf37ac5ac9cb3652ae032955e4b1d7743675",
+      "browser_download_url": "https://github.com/sp00nznet/rogue-squadron-recomp/releases/download/v0.1.0-alpha.1/Rogue-Squadron-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "Rogue-Squadron-Recomp-Installer-linux-x64.tar.gz",
+      "size": 9634537,
+      "digest": "sha256:9652fe45a605ba7a1b80a6392e2db8b79cf578bd9e1596b1b4cdaea82f9ce803",
+      "browser_download_url": "https://github.com/sp00nznet/rogue-squadron-recomp/releases/download/v0.1.0-alpha.1/Rogue-Squadron-Recomp-Installer-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Rogue-Squadron-Recomp-Installer-macos-arm64.zip",
+      "size": 9516122,
+      "digest": "sha256:b02564391cbbad36429a89e0d32b6196ed3eb116a9ba1fa6a7f83b7d8555c447",
+      "browser_download_url": "https://github.com/sp00nznet/rogue-squadron-recomp/releases/download/v0.1.0-alpha.1/Rogue-Squadron-Recomp-Installer-macos-arm64.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c95b157bf57041bf83146d73b9cd8410bf20d0f2fa6587abf5fb65322ca769c4\"",
+    "fetched_at": "2026-12-11T13:16:37.857Z",
+    "description": "Star Wars: Rogue Squadron 3D (1998 PC), statically recompiled with pcrecomp: windowed, no mode changes, F10 cheat menu",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "decompilation",
+      "game-preservation",
+      "pcrecomp",
+      "rogue-squadron",
+      "star-wars",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-10-20T09:47:25.000Z",
+    "archived": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "repository": "sp00nznet/gta2-recomp",
+  "etag": "W/\"3afaf499a7ded5f14a588b6b97eca624b63a2adafcabcd1f6c02556f8be7ddcb\"",
+  "fetched_at": "2026-12-11T13:16:30.484Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-12-05T08:17:44.000Z",
+  "assets": [
+    {
+      "name": "GTA2-Recomp-Installer-windows-x64.exe",
+      "size": 19270656,
+      "digest": "sha256:5b37c87c11cf4b4e8729d6ad5df02286257c9382e3da3ed940c9c704446841f8",
+      "browser_download_url": "https://github.com/sp00nznet/gta2-recomp/releases/download/v0.1.0/GTA2-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5609223efb6114a509f273c8b4536828e67042b8ea6da499bc26c976de91f75c\"",
+    "fetched_at": "2026-12-11T13:16:30.484Z",
+    "description": "Static recompilation of Grand Theft Auto 2 (DMA Design, 1999) to native C with pcrecomp. Bring your own copy.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "game-preservation",
+      "grand-theft-auto",
+      "gta2",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-05T08:16:23.000Z",
+    "archived": false
+  }
+}

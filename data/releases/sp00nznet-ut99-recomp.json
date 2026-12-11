@@ -1,0 +1,34 @@
+{
+  "repository": "sp00nznet/ut99-recomp",
+  "etag": "W/\"47d6a1a8b1200bde079e8316c19ce7d2ae87c9a183d92615f92f2e5cdd45a2dc\"",
+  "fetched_at": "2026-12-11T13:16:43.711Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-10-22T10:28:59.000Z",
+  "assets": [
+    {
+      "name": "UnrealTournament-Recomp-Installer-windows-x64.exe",
+      "size": 19208704,
+      "digest": "sha256:df1267875a3eaaafabc1f8ad3cf00f973d90851d9c53412a784daaac5fe7e46c",
+      "browser_download_url": "https://github.com/sp00nznet/ut99-recomp/releases/download/v0.1.0/UnrealTournament-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ec951a99fba312172ba7a91bbe9c92ec5dbd7fda394dba005b5a2f57436d9880\"",
+    "fetched_at": "2026-12-11T13:16:43.711Z",
+    "description": "Static recompilation of Unreal Tournament (Epic, 1999; Steam v436) to native C, headed for a modern makeover: its own presenter, widescreen, a modern render device. Built on pcrecomp.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "remaster",
+      "reverse-engineering",
+      "static-recompilation",
+      "unreal-engine",
+      "unreal-tournament"
+    ],
+    "pushed_at": "2026-11-03T17:39:44.000Z",
+    "archived": false
+  }
+}

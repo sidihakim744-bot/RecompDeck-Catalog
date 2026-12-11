@@ -1,0 +1,90 @@
+{
+  "repository": "fthomys/ReSettlered2",
+  "etag": "W/\"8761c69db7e30e17a52136a0a053c8361845689c8b7c4b49a4b22123ced8b0b9\"",
+  "fetched_at": "2026-12-11T13:16:03.760Z",
+  "tag_name": "v1.2.8",
+  "name": "ReSettlered II v1.2.8",
+  "published_at": "2026-12-10T16:59:43.000Z",
+  "assets": [
+    {
+      "name": "ReSettlered2-v1.2.8-windows-x86_64-setup.exe",
+      "size": 22496693,
+      "digest": "sha256:b6055b9767f9853a54729b8ca2c624886b0585d145d1aa0f0f2b683452af90a4",
+      "browser_download_url": "https://github.com/fthomys/ReSettlered2/releases/download/v1.2.8/ReSettlered2-v1.2.8-windows-x86_64-setup.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "ReSettlered2-v1.2.8-windows-x86_64.zip",
+      "size": 29960583,
+      "digest": "sha256:11ea2f043a3cfcaf788bfce165d757df8c3b0e8d9fcf3e3022e8f4ffebc73bc3",
+      "browser_download_url": "https://github.com/fthomys/ReSettlered2/releases/download/v1.2.8/ReSettlered2-v1.2.8-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "ReSettlered2-v1.2.8-linux-x86_64.AppImage",
+      "size": 21584376,
+      "digest": "sha256:732746ba938d22bc64148f1065d039564f5caea240820262c9ea335fcf417d0a",
+      "browser_download_url": "https://github.com/fthomys/ReSettlered2/releases/download/v1.2.8/ReSettlered2-v1.2.8-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "ReSettlered2-v1.2.8-linux-x86_64.tar.gz",
+      "size": 22306695,
+      "digest": "sha256:272952bdbcc278a2ebd8253560a2c9fda536caa48daaeec20128203a11c9f1ef",
+      "browser_download_url": "https://github.com/fthomys/ReSettlered2/releases/download/v1.2.8/ReSettlered2-v1.2.8-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "ReSettlered2-v1.2.8-macos-arm64.dmg",
+      "size": 3464718,
+      "digest": "sha256:3106469e86c0c7245524b08c1eab6e35169078d55ed20bece30727bca585d9c3",
+      "browser_download_url": "https://github.com/fthomys/ReSettlered2/releases/download/v1.2.8/ReSettlered2-v1.2.8-macos-arm64.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "ReSettlered2-v1.2.8-android-arm64.apk",
+      "size": 71283298,
+      "digest": "sha256:b5f53cdaa9db5bbb38f59037030d246f375d128e0a8c60a4c8cfd329b5b08b83",
+      "browser_download_url": "https://github.com/fthomys/ReSettlered2/releases/download/v1.2.8/ReSettlered2-v1.2.8-android-arm64.apk",
+      "platform": "android"
+    },
+    {
+      "name": "ReSettlered2-v1.2.8-android-x86_64.apk",
+      "size": 73344614,
+      "digest": "sha256:1caafe450f2f6056caa3ab08eface9364f29628f18efca9da15e3dbb810d1b8d",
+      "browser_download_url": "https://github.com/fthomys/ReSettlered2/releases/download/v1.2.8/ReSettlered2-v1.2.8-android-x86_64.apk",
+      "platform": "android"
+    },
+    {
+      "name": "ReSettlered2-v1.2.8-android.apk",
+      "size": 142169966,
+      "digest": "sha256:d8d9e0d52c5acce76a519344a97a7e75a0d2827965764549db174d3df717d1cf",
+      "browser_download_url": "https://github.com/fthomys/ReSettlered2/releases/download/v1.2.8/ReSettlered2-v1.2.8-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1315091121bc75e63991fca0455d3a243727ff4ff990296cd8d8a9a659886725\"",
+    "fetched_at": "2026-12-11T13:16:03.760Z",
+    "description": "ReSettlered II: static recompilation of The Settlers II Gold Edition (Die Siedler II Gold Edition) to native C with SDL3",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "dos",
+      "dos-game",
+      "game-preservation",
+      "linux",
+      "recompiler",
+      "reverse-engineering",
+      "sdl3",
+      "settlers",
+      "settlers-2",
+      "static-recompilation",
+      "the-settlers",
+      "x86"
+    ],
+    "pushed_at": "2026-12-10T16:59:14.000Z",
+    "archived": false
+  }
+}

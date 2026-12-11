@@ -1,0 +1,45 @@
+{
+  "repository": "sp00nznet/epicpinball",
+  "etag": null,
+  "fetched_at": "2026-12-11T13:16:26.857Z",
+  "tag_name": "v0.2.0-alpha.2",
+  "name": "v0.2.0-alpha.2",
+  "published_at": "2026-10-22T08:05:03.000Z",
+  "assets": [
+    {
+      "name": "EpicPinball-Recomp-Installer-windows-x64.exe",
+      "size": 19209216,
+      "digest": "sha256:e0166405361d700172241aad539bd3981e38f39c472371d99b82dbf2f7e49fae",
+      "browser_download_url": "https://github.com/sp00nznet/epicpinball/releases/download/v0.2.0-alpha.2/EpicPinball-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "EpicPinball-Recomp-Installer-linux-x64.tar.gz",
+      "size": 9642558,
+      "digest": "sha256:16f4a8ecee038360e3dc96623d9af48fc0f3293d43756063dcf066028115e278",
+      "browser_download_url": "https://github.com/sp00nznet/epicpinball/releases/download/v0.2.0-alpha.2/EpicPinball-Recomp-Installer-linux-x64.tar.gz",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fc99d112fcb710aea10231b76ac0b72600c466cf692d8ecf02385a1552e46068\"",
+    "fetched_at": "2026-12-11T13:16:26.857Z",
+    "description": "Static recompilation of Epic Pinball (DOS, 1993) with pcrecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "dos",
+      "epic-pinball",
+      "game-preservation",
+      "pcrecomp",
+      "pinball",
+      "recomp",
+      "remaster",
+      "reverse-engineering",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-03T17:38:50.000Z",
+    "archived": false
+  }
+}

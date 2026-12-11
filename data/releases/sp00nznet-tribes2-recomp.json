@@ -1,0 +1,48 @@
+{
+  "repository": "sp00nznet/tribes2-recomp",
+  "etag": "W/\"6da538c3aa3bb31273d954df33a1e1773dd2f166576ddd20aab3cef0782b82b6\"",
+  "fetched_at": "2026-12-11T13:16:42.775Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-11-21T02:57:03.000Z",
+  "assets": [
+    {
+      "name": "Tribes2-Recomp-Installer-windows-x64.exe",
+      "size": 19239424,
+      "digest": "sha256:fd8ca6c5867243ffa461b7c8b605d8897bb91b5def8cec85316a5fd3054ff5ba",
+      "browser_download_url": "https://github.com/sp00nznet/tribes2-recomp/releases/download/v0.1.0/Tribes2-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "Tribes2-Recomp-Installer-linux-x64.tar.gz",
+      "size": 9662802,
+      "digest": "sha256:8be812402943b928248b73fff48f2316a553231c5c7659370129528243f75281",
+      "browser_download_url": "https://github.com/sp00nznet/tribes2-recomp/releases/download/v0.1.0/Tribes2-Recomp-Installer-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Tribes2-Recomp-Installer-macos-arm64.zip",
+      "size": 9584021,
+      "digest": "sha256:00d0ebc29c6ca50d73eb4836baa29658345b861428357e3e067285fc0f7cb0f2",
+      "browser_download_url": "https://github.com/sp00nznet/tribes2-recomp/releases/download/v0.1.0/Tribes2-Recomp-Installer-macos-arm64.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"72ca6e8bbb0858e2f16a87fe14e4c468e31e08f3f1462dafb852fc830fa5be01\"",
+    "fetched_at": "2026-12-11T13:16:42.775Z",
+    "description": "Static recompilation of Tribes 2 (2001, Torque engine) to native C on pcrecomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "pcrecomp",
+      "recomp",
+      "static-recompilation",
+      "torque",
+      "tribes2"
+    ],
+    "pushed_at": "2026-11-30T04:46:48.000Z",
+    "archived": false
+  }
+}

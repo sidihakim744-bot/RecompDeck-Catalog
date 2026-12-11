@@ -80,6 +80,22 @@ test("merged media is the de-duplicated union (capped at 12) and icon is first n
   assert.equal(merged.icon, "https://example.com/icon.png");
 });
 
+test("soon outranks unknown but not available when merging statuses", () => {
+  const soonVsUnknown = dedupeProjects([
+    makeProject({ status: "unknown" }),
+    makeProject({ status: "soon" }),
+  ]);
+  assert.equal((soonVsUnknown.projects[0] as (typeof soonVsUnknown.projects)[number]).status, "soon");
+  const soonVsAvailable = dedupeProjects([
+    makeProject({ status: "soon" }),
+    makeProject({ status: "available" }),
+  ]);
+  assert.equal(
+    (soonVsAvailable.projects[0] as (typeof soonVsAvailable.projects)[number]).status,
+    "available",
+  );
+});
+
 test("requires_original_game ORs and the strongest status wins", () => {
   const first = makeProject({ requires_original_game: false, status: "unknown" });
   const second = makeProject({ requires_original_game: true, status: "experimental" });

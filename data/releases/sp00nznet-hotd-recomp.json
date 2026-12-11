@@ -1,0 +1,32 @@
+{
+  "repository": "sp00nznet/hotd-recomp",
+  "etag": "W/\"4b48e74038437f0f10b198968d1effafd284ab575eea8f348b3acef0947917f2\"",
+  "fetched_at": "2026-12-11T13:16:31.410Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-10-25T10:28:24.000Z",
+  "assets": [
+    {
+      "name": "HouseOfTheDead-Recomp-Installer-windows-x64.exe",
+      "size": 19222528,
+      "digest": "sha256:df35c0b26b380fb0d504d3fe5eb2cca555d5b7c39b298f39977c462178ec4b01",
+      "browser_download_url": "https://github.com/sp00nznet/hotd-recomp/releases/download/v0.1.0/HouseOfTheDead-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9f47732f30819417e1e5567432db2930d2b70c1ceffc2d1282e9c6fbabc138ab\"",
+    "fetched_at": "2026-12-11T13:16:31.410Z",
+    "description": "Static recompilation of SEGA's The House of the Dead (1998, Windows) to native C, on pcrecomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "house-of-the-dead",
+      "pcrecomp",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-10-25T11:23:36.000Z",
+    "archived": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "repository": "sp00nznet/fury3",
+  "etag": "W/\"5c35f5675d4a9d4e2534556bb96c050e4cf93a424bc26cf03537fb96672bbe33\"",
+  "fetched_at": "2026-12-11T13:16:28.438Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-12-06T09:55:25.000Z",
+  "assets": [
+    {
+      "name": "Fury3-Recomp-Installer-windows-x64.exe",
+      "size": 19272704,
+      "digest": "sha256:9b2cc348a6660590946a71034e6b93d56bde18f55d446ac426dc8677e7abf5ce",
+      "browser_download_url": "https://github.com/sp00nznet/fury3/releases/download/v0.1.0/Fury3-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "Fury3-Recomp-Installer-linux-x64.tar.gz",
+      "size": 9674545,
+      "digest": "sha256:8533eda8ae108c888bfbb9e18b30a13afccacf5d1caec92f875ea656fb80d1c2",
+      "browser_download_url": "https://github.com/sp00nznet/fury3/releases/download/v0.1.0/Fury3-Recomp-Installer-linux-x64.tar.gz",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"98904d693c4a8045aaf98ac151c71ad0f9d48e8bce103e3c7505d425d5aae102\"",
+    "fetched_at": "2026-12-11T13:16:28.438Z",
+    "description": "Static recompilation of Fury3 (1995), Microsoft's Win95 voxel flight shooter, into native C. Part of the pcrecomp family.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T09:54:17.000Z",
+    "archived": false
+  }
+}

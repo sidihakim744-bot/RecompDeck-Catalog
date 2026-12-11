@@ -1,0 +1,35 @@
+{
+  "repository": "sp00nznet/kotor-recomp",
+  "etag": "W/\"bb6f9a2b5fdfe63b22528c5e70a25a28be5d97269d515703200b3c1732a47113\"",
+  "fetched_at": "2026-12-11T13:16:34.887Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-10-24T09:04:05.000Z",
+  "assets": [
+    {
+      "name": "KotOR-Recomp-Installer-windows-x64.exe",
+      "size": 19222528,
+      "digest": "sha256:16c1aa2b789649cac004e9723b0dc7b92051f92df38c64f267c645787ec31d7e",
+      "browser_download_url": "https://github.com/sp00nznet/kotor-recomp/releases/download/v0.1.0/KotOR-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1fc00c9c083979868f05e9cda6cca7a26aefc505573d1e06bb4c1e669c8d46d9\"",
+    "fetched_at": "2026-12-11T13:16:34.887Z",
+    "description": "Static recompilation of Star Wars: Knights of the Old Republic (PC) to native C, on pcrecomp - fixing the engine's modern-PC problems in its own code",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "kotor",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "win32"
+    ],
+    "pushed_at": "2026-10-24T09:02:31.000Z",
+    "archived": false
+  }
+}

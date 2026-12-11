@@ -1,0 +1,39 @@
+{
+  "repository": "pablocpas/CMR2Decomp",
+  "etag": null,
+  "fetched_at": "2026-12-11T13:15:09.184Z",
+  "tag_name": null,
+  "name": null,
+  "published_at": null,
+  "assets": [],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"68438296aad5ec44a3d0599dcd18870b937c67b7e3339176836568304c04581d\"",
+    "fetched_at": "2026-12-11T13:15:09.184Z",
+    "description": "Matching decompilation of Colin McRae Rally 2.0 (PC, 2000), rebuilt with MSVC6 and verified byte-for-byte with reccmp. Playable; SDL3 port planned.",
+    "homepage": "https://decomp.dev/pablocpas/CMR2Decomp",
+    "license": "GPL-3.0",
+    "topics": [
+      "codemasters",
+      "colin-mcrae-rally",
+      "cpp",
+      "decompilation",
+      "directx7",
+      "matching-decompilation",
+      "msvc6",
+      "racing-game",
+      "rally",
+      "reccmp",
+      "reverse-engineering",
+      "sdl3",
+      "win32"
+    ],
+    "pushed_at": "2026-12-08T15:03:47.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T13:15:09.184Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
+}

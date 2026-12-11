@@ -40,7 +40,7 @@ Project fields:
 | `repository` | string | `owner/repo` for github/codeberg, possibly nested `group/sub/repo` for gitlab, free-form (no whitespace) for other. |
 | `homepage` | string \| null | Project homepage, https only. |
 | `license` | string \| null | License of the recompilation project, as written upstream. |
-| `status` | enum | `available`, `experimental`, `abandoned`, `unknown`. `available` must have a resolved release or a non-empty asset pattern (validator-enforced). |
+| `status` | enum | `available`, `experimental`, `soon`, `abandoned`, `unknown`. `soon` = a known project with nothing downloadable yet (no exploitable asset/tag at import, or no downloadable asset in the release cache); clients list it as “Coming Soon” instead of excluding it. `available` must have a resolved release or a non-empty asset pattern (validator-enforced); `soon` requires neither. `unknown` is legacy: the import no longer emits it (entries without a usable repository are skipped, entries without assets/tag become `soon`), it is retained only so hand-curated entries with an unusable repository remain representable. |
 | `requires_original_game` | boolean | Heuristic at import: a `recomplauncher.json` manifest is present or setup is required. Curate via overrides when wrong. |
 | `original_game` | string \| null | Title of the original game the player must supply. |
 | `cover` | string \| null | Cover artwork URL, https only. |
@@ -57,7 +57,7 @@ Project fields:
 | `platforms` | enum[] | Subset of `windows`, `linux`, `macos`, `android`, `ios`. |
 | `release_policy` | object | `{ match: { <platform>: [glob, …] }, exclude: [glob, …] }`. Simple `*`/`?` globs, case-insensitive. |
 | `last_checked_at` | string \| null | ISO date-time of the last manual check, if any. At build it is advanced to the GitHub repo's `pushed_at` when that is newer (see precedence below). |
-| `source_refs` | object | Provenance: `{ upstream_id?, upstream_url? }` pointing at the RecompLauncher catalog entry this project was imported from. |
+| `source_refs` | object | Provenance: `{ upstream_id?, upstream_url? }` pointing at the RecompLauncher catalog entry this project was imported from, or `{ discovery_query?, discovered_at? }` for projects curated from GitHub Search discovery. |
 | `manual_notes` | string \| null | Optional (absent allowed). Free-form curator notes; not shown as player text by convention. |
 | `launcher` | object \| null | The project's `recomplauncher.json` manifest passed through **verbatim** (free-form object owned by the launcher standard) so Easy Setup works from this catalog alone. |
 | `release` | object \| null | Build output only. `{ tag_name, name, published_at, assets[] }` resolved from the project's official releases; `null` when none is known. |
@@ -102,14 +102,31 @@ order (highest first), per field:
    - `status` (archived derivation, build-only — `projects.json` is never
      rewritten): when the repository is archived, `status` becomes
      `"abandoned"` in `catalog.json`. Precedence for `status` is **manual
-     override > archived derivation > curated value**: an override that
-     fixes `status` always wins, and the derivation only ever downgrades
-     a curated `"available"`. A curated `"experimental"`, `"abandoned"`
-     or `"unknown"` stands as-is — an archived repo never makes a project
-     look more abandoned than curation already says, and `"unknown"` is
-     not upgraded on this signal alone. A cached meta block without an
-     `archived` flag derives nothing (it is refetched as incomplete; see
-     Rate limits).
+     override > archived derivation > soon derivation > curated value**:
+     an override that fixes `status` always wins, and the derivation only
+     ever downgrades a curated `"available"` (including one upgraded from
+     `"soon"` by the derivation below). A curated `"experimental"`,
+     `"abandoned"` or `"unknown"` stands as-is — an archived repo never
+     makes a project look more abandoned than curation already says, and
+     `"unknown"` is not upgraded on this signal alone. A cached meta
+     block without an `archived` flag derives nothing (it is refetched as
+     incomplete; see Rate limits).
+   - `status` (soon derivation, build-only — `projects.json` is never
+     rewritten): the import stamps `"soon"` on an upstream entry with no
+     asset pattern, asset list or tag (status is born at import, like the
+     other import classifications). At build, a curated `"soon"` project
+     whose release cache holds at least one downloadable asset (a
+     non-empty https `browser_download_url`) becomes `"available"` in
+     `catalog.json`; a bare tag, or assets without a URL, is not enough —
+     a release that publishes nothing downloadable keeps the project
+     `"soon"`. A manual override naming `status` wins over this
+     derivation in both directions: it can keep a project `"soon"`
+     despite a downloadable asset, or pin any other status regardless of
+     the cache. The derivation applies only when the cache names the
+     same repository, and it runs before the archived derivation above,
+     so an archived `"soon"` project with a downloadable asset ends up
+     `"abandoned"`, not `"available"`. A project curated `"available"`
+     without a resolved release remains a validation error, as before.
 
   `media`/`icon` are not repository-enriched: they pass through from the
   curated entry (filled by the import from upstream), and a manual
@@ -208,6 +225,9 @@ import gets wrong repeatedly or that only curation knows.
   fallback. `generated_at` is informational only — it is derived from the
   data, not from when the file was served.
 - `release` may be `null`, and `digest` may be `null`: degrade gracefully.
+- `status: "soon"` projects are listed, not excluded: show them in a
+  “Coming Soon” surface. Their `release` may still carry a tag with no
+  downloadable assets — that is exactly what “soon” means.
 
 ## Trust model
 

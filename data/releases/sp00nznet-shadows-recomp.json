@@ -1,0 +1,42 @@
+{
+  "repository": "sp00nznet/shadows-recomp",
+  "etag": null,
+  "fetched_at": "2026-12-11T13:16:39.495Z",
+  "tag_name": "v0.1.0-alpha.1",
+  "name": "v0.1.0-alpha.1",
+  "published_at": "2026-10-19T21:50:37.000Z",
+  "assets": [
+    {
+      "name": "Shadows-Recomp-Installer-windows-x64.exe",
+      "size": 19153920,
+      "digest": "sha256:2545a242fe4beccda6fd5189f4c9c4e976db0a6ca33bb48b234da32bec63cca0",
+      "browser_download_url": "https://github.com/sp00nznet/shadows-recomp/releases/download/v0.1.0-alpha.1/Shadows-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "Shadows-Recomp-Installer-linux-x64.tar.gz",
+      "size": 9634492,
+      "digest": "sha256:49407f0d7a37d14c516f52026822709e05fcba32e76fa112a86c2af2c57f93cd",
+      "browser_download_url": "https://github.com/sp00nznet/shadows-recomp/releases/download/v0.1.0-alpha.1/Shadows-Recomp-Installer-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Shadows-Recomp-Installer-macos-arm64.zip",
+      "size": 9516158,
+      "digest": "sha256:7dcca46389e93b0997c068d7f49d2cb20185b74d8379df30213df4ac753ec42e",
+      "browser_download_url": "https://github.com/sp00nznet/shadows-recomp/releases/download/v0.1.0-alpha.1/Shadows-Recomp-Installer-macos-arm64.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3f6d3de6aebcb585152ab2cf46e7b740001675f1731ff84e9c9bcc092b3ddb82\"",
+    "fetched_at": "2026-12-11T13:16:39.495Z",
+    "description": "Star Wars: Shadows of the Empire (1997 PC), statically recompiled with pcrecomp: modern controls, F10 menu, widescreen",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-28T06:40:06.000Z",
+    "archived": false
+  }
+}

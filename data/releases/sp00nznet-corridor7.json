@@ -1,0 +1,37 @@
+{
+  "repository": "sp00nznet/corridor7",
+  "etag": "W/\"ed65127830eb5f45db56002adf246bc858dc41911e509b59b90b07fcb1ea398e\"",
+  "fetched_at": "2026-12-11T13:16:25.769Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-11-21T02:57:29.000Z",
+  "assets": [
+    {
+      "name": "Corridor7-Recomp-Installer-windows-x64.exe",
+      "size": 19208704,
+      "digest": "sha256:f73d12594ecd6da8a022043f0dc304611371542e200091116b8aaa9e93c5137c",
+      "browser_download_url": "https://github.com/sp00nznet/corridor7/releases/download/v0.1.0/Corridor7-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"062f0aacc3e57a84bb30b5b093e146dc1b3134eb05dfbbbe97cc3cc4e5ab64c3\"",
+    "fetched_at": "2026-12-11T13:16:25.769Z",
+    "description": "Static recompilation of Corridor 7: Alien Invasion (DOS CD, 1994) to native C for Windows: no DOSBox, no emulator. Built on pcrecomp.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "corridor-7",
+      "dos",
+      "pcrecomp",
+      "recomp",
+      "retro-gaming",
+      "reverse-engineering",
+      "static-recompilation",
+      "wolfenstein-engine"
+    ],
+    "pushed_at": "2026-11-30T08:20:11.000Z",
+    "archived": false
+  }
+}

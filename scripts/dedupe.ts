@@ -11,7 +11,7 @@
 // - icon: first non-null wins (scalar rule below)
 // - platforms / release_policy: union per platform
 // - requires_original_game: OR;  status: highest rank wins
-//   (available > experimental > abandoned > unknown)
+//   (available > experimental > abandoned > soon > unknown)
 // - launcher / source_refs / manual_notes: first present wins
 //   (manual_notes of several entries are joined with newlines)
 // - last_checked_at: latest wins
@@ -48,9 +48,10 @@ export interface DedupeResult {
 
 const STATUS_RANK: Record<ProjectStatus, number> = {
   unknown: 0,
-  abandoned: 1,
-  experimental: 2,
-  available: 3,
+  soon: 1,
+  abandoned: 2,
+  experimental: 3,
+  available: 4,
 };
 
 function firstNonNull<T>(values: Array<T | null | undefined>): T | null {
@@ -158,6 +159,14 @@ function mergeSourceRefs(members: Project[]): Project["source_refs"] {
   }
   if (upstreamUrl !== null) {
     refs.upstream_url = upstreamUrl;
+  }
+  const discoveryQuery = firstNonNull(members.map((member) => member.source_refs.discovery_query));
+  if (discoveryQuery !== null) {
+    refs.discovery_query = discoveryQuery;
+  }
+  const discoveredAt = firstNonNull(members.map((member) => member.source_refs.discovered_at));
+  if (discoveredAt !== null) {
+    refs.discovered_at = discoveredAt;
   }
   return refs;
 }

@@ -13,6 +13,7 @@ import {
   mappedConsoleSlug,
   normalizeConsoleLabel,
   normalizeUpstreamEntry,
+  otherConsoleReclassification,
   preservedCache,
 } from "../scripts/import-recomplauncher.js";
 import { slugify } from "../scripts/lib/repository.js";
@@ -65,6 +66,27 @@ test("normalizeUpstreamEntry maps genre, players, downloads, features, hero, cre
   assert.equal(result.project.credits, "Alice\nBob");
   assert.equal(result.project.released, "2024-03-02");
   assert.deepEqual(result.project.tags, ["Mods", "HD Textures"]);
+});
+
+test("normalizeUpstreamEntry stamps soon when an entry has no asset pattern, asset list or tag", () => {
+  const noAssets = normalizeUpstreamEntry(upstreamFixture({ assets: undefined }), UPSTREAM_URL);
+  assert.ok(noAssets.ok);
+  assert.equal(noAssets.project.status, "soon");
+  const emptyAssets = normalizeUpstreamEntry(upstreamFixture({ assets: {} }), UPSTREAM_URL);
+  assert.ok(emptyAssets.ok);
+  assert.equal(emptyAssets.project.status, "soon");
+});
+
+test("normalizeUpstreamEntry stamps available when an asset pattern or a tag is present", () => {
+  const withPattern = normalizeUpstreamEntry(upstreamFixture(), UPSTREAM_URL);
+  assert.ok(withPattern.ok);
+  assert.equal(withPattern.project.status, "available");
+  const withTag = normalizeUpstreamEntry(
+    upstreamFixture({ assets: undefined, tag: "v1.2.3" }),
+    UPSTREAM_URL,
+  );
+  assert.ok(withTag.ok);
+  assert.equal(withTag.project.status, "available");
 });
 
 test("normalizeUpstreamEntry filters non-http(s) media URLs, de-duplicates and caps at 12", () => {
@@ -396,6 +418,35 @@ test("console alias table has no slug claimed by two different consoles", () => 
       claimed.set(key, slug);
     }
   }
+});
+
+test("otherConsoleReclassification: only a single proven console reclassifies an other", () => {
+  // Proof: every platform label maps to one and the same slug.
+  assert.equal(otherConsoleReclassification("other", ["Atari 2600"]), "atari-2600");
+  assert.equal(otherConsoleReclassification("other", ["Arcade"]), "arcade");
+  assert.equal(otherConsoleReclassification("other", ["Game Boy"]), "gb");
+  assert.equal(otherConsoleReclassification("other", "Atari 2600"), "atari-2600");
+  // Several labels for the same console still count as one console.
+  assert.equal(otherConsoleReclassification("other", ["PlayStation", "PS1", "ps1"]), "ps1");
+  assert.equal(otherConsoleReclassification("other", ["Sega Mega Drive/Genesis", "Genesis"]), "genesis");
+  // Several distinct mapped consoles: no reclassification.
+  assert.equal(otherConsoleReclassification("other", ["PC (Microsoft Windows)", "Xbox 360"]), null);
+  assert.equal(otherConsoleReclassification("other", ["PlayStation 4", "Xbox One"]), null);
+  // An unmapped label alongside a mappable one is not proof either.
+  assert.equal(otherConsoleReclassification("other", ["Commodore C64/128/MAX", "Amiga"]), null);
+  assert.equal(otherConsoleReclassification("other", ["Atari ST/STE", "Amiga"]), null);
+  assert.equal(otherConsoleReclassification("other", ["ColecoVision", "Atari 2600"]), null);
+  // No mappable platform at all.
+  assert.equal(otherConsoleReclassification("other", ["Sega CD"]), null);
+  assert.equal(otherConsoleReclassification("other", ["PC-9800 Series"]), null);
+  assert.equal(otherConsoleReclassification("other", ["Leapster"]), null);
+  assert.equal(otherConsoleReclassification("other", []), null);
+  assert.equal(otherConsoleReclassification("other", null), null);
+  assert.equal(otherConsoleReclassification("other", undefined), null);
+  // "Other" itself never reclassifies, and a non-other console is never overwritten.
+  assert.equal(otherConsoleReclassification("other", ["Other"]), null);
+  assert.equal(otherConsoleReclassification("n64", ["Atari 2600"]), null);
+  assert.equal(otherConsoleReclassification(null, ["Atari 2600"]), null);
 });
 
 test("convertUpstreamCatalog counts console derivations (pre-dedupe)", () => {

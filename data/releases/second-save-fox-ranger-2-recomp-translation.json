@@ -1,0 +1,42 @@
+{
+  "repository": "second-save/fox-ranger-2-recomp-translation",
+  "etag": "W/\"6b339e5e36149787e4ef91604b32f491127b4a72241dd1ceb941276315f7318a\"",
+  "fetched_at": "2026-12-11T13:16:20.245Z",
+  "tag_name": "v1.0.0",
+  "name": "Fox Ranger II v1.0.0",
+  "published_at": "2026-11-21T05:19:49.000Z",
+  "assets": [
+    {
+      "name": "FoxRanger2-1.0.0-windows-x64.zip",
+      "size": 9811711,
+      "digest": "sha256:f7c036219bd792bf35915bc222f77522191132a90d3dabfdf83ab22969980f77",
+      "browser_download_url": "https://github.com/second-save/fox-ranger-2-recomp-translation/releases/download/v1.0.0/FoxRanger2-1.0.0-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "FoxRanger2-1.0.0-linux-x64.tar.gz",
+      "size": 10102220,
+      "digest": "sha256:072dcff6df1b9b5fa7c235f81d72a16b5229e97bebfe406ba483f9cb7f0c6bb9",
+      "browser_download_url": "https://github.com/second-save/fox-ranger-2-recomp-translation/releases/download/v1.0.0/FoxRanger2-1.0.0-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "FoxRanger2-1.0.0-macOS.zip",
+      "size": 13577998,
+      "digest": "sha256:ce95420cf24b2216a288b67511cba8e6e88e3c29150bb33f29590ce834471888",
+      "browser_download_url": "https://github.com/second-save/fox-ranger-2-recomp-translation/releases/download/v1.0.0/FoxRanger2-1.0.0-macOS.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bb6704f2943d38c67096fb5963bcee156eeb11234fb73ded26d874213bbbbcd5\"",
+    "fetched_at": "2026-12-11T13:16:20.245Z",
+    "description": "Static recompilation + English translation of Fox Ranger II: Second Mission (폭스레인저 2, Soft Action, 1993, DOS) to native C for macOS / Linux / Windows. Bring your own game files.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-21T05:26:39.000Z",
+    "archived": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "repository": "sp00nznet/wackywheels-recomp",
+  "etag": "W/\"c6c8a565a83224d5e96a859f0a0109ba715b62114330459b0e152733b8a7dcd4\"",
+  "fetched_at": "2026-12-11T13:16:44.820Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-11-21T02:57:20.000Z",
+  "assets": [
+    {
+      "name": "WackyWheels-Recomp-Installer-windows-x64.exe",
+      "size": 19208704,
+      "digest": "sha256:258dc1005d74e6761751a9d906e8ed8e60ac90fdbbc70341eec3a6509a3145ec",
+      "browser_download_url": "https://github.com/sp00nznet/wackywheels-recomp/releases/download/v0.1.0/WackyWheels-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"60f5fa7b48b8d2d9021ed19a1de4adc316c4914b6ca0afac96b9b597b150c3e9\"",
+    "fetched_at": "2026-12-11T13:16:44.820Z",
+    "description": "Static recompilation of Wacky Wheels (Beavis Soft / Apogee, DOS, 1994) to native code: the DOS/4G kart racer lifted to C with pcrecomp. It races.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "apogee",
+      "dos",
+      "kart-racing",
+      "pcrecomp",
+      "recomp",
+      "reverse-engineering",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-28T18:25:18.000Z",
+    "archived": false
+  }
+}

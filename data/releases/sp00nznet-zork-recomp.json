@@ -1,0 +1,37 @@
+{
+  "repository": "sp00nznet/zork-recomp",
+  "etag": "W/\"3f0f712ef7688229b455477bcbe86a9436f92462756d63b6791a77d86c3e4a1d\"",
+  "fetched_at": "2026-12-11T13:16:47.893Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-12-05T07:22:26.000Z",
+  "assets": [
+    {
+      "name": "Zork-Recomp-Installer-windows-x64.exe",
+      "size": 19270144,
+      "digest": "sha256:1325bc80b44ae9e8bd10415e247325f026a24bda3440b17028384d5fb655f369",
+      "browser_download_url": "https://github.com/sp00nznet/zork-recomp/releases/download/v0.1.0/Zork-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1526b7885ca46b7c0c22824e51a07a13af665541d0bc41cfb0028cbad00fc124\"",
+    "fetched_at": "2026-12-11T13:16:47.893Z",
+    "description": "Zork I recompiled to C twice: its Z-code story lifted by zrecomp, and Infocom's own IBM PC interpreter lifted with pcrecomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "dos",
+      "infocom",
+      "interactive-fiction",
+      "pcrecomp",
+      "recompilation",
+      "static-recompilation",
+      "z-machine",
+      "zork"
+    ],
+    "pushed_at": "2026-12-05T07:29:12.000Z",
+    "archived": false
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "repository": "second-save/fox-ranger-recomp-translation",
+  "etag": "W/\"818c1723bc6be8504312144b070492db2664a37584440017bc5f900903d7ef29\"",
+  "fetched_at": "2026-12-11T13:16:21.477Z",
+  "tag_name": "v1.0.0",
+  "name": "v1.0.0",
+  "published_at": "2026-11-08T13:35:09.000Z",
+  "assets": [
+    {
+      "name": "FoxRanger-1.0.0-win64.zip",
+      "size": 358724,
+      "digest": "sha256:a8a3050f3a931155b54fd4df9bbff510b2a3def10f574d1098085ecbd00ef670",
+      "browser_download_url": "https://github.com/second-save/fox-ranger-recomp-translation/releases/download/v1.0.0/FoxRanger-1.0.0-win64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "FoxRanger-1.0.0-Linux.tar.gz",
+      "size": 632348,
+      "digest": "sha256:0604db27099eed64b4596cc4bf63bc1be396512bce0786165b3e06675171806f",
+      "browser_download_url": "https://github.com/second-save/fox-ranger-recomp-translation/releases/download/v1.0.0/FoxRanger-1.0.0-Linux.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "FoxRanger-1.0.0-Linux.zip",
+      "size": 636840,
+      "digest": "sha256:a7a013d0d476e76f15f87114d686e51882aa99cdb5d27c165f54613c85ed49b2",
+      "browser_download_url": "https://github.com/second-save/fox-ranger-recomp-translation/releases/download/v1.0.0/FoxRanger-1.0.0-Linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "FoxRanger-1.0.0-Darwin.zip",
+      "size": 1585810,
+      "digest": "sha256:6e85c0c0114d29489185f7b41f7929837f92ed38c5499ffded9f423d912cff36",
+      "browser_download_url": "https://github.com/second-save/fox-ranger-recomp-translation/releases/download/v1.0.0/FoxRanger-1.0.0-Darwin.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7b95dde399f8ca20c005de7456a8f8411c3ab47f9035aa56f1b7c62578df6119\"",
+    "fetched_at": "2026-12-11T13:16:21.477Z",
+    "description": "Static recompilation + English translation of Fox Ranger (폭스레인저, Soft Action, 1992, DOS) to native C for macOS / Linux / Windows. Bring your own game files.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-09T11:56:07.000Z",
+    "archived": false
+  }
+}

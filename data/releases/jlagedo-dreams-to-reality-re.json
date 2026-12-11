@@ -1,0 +1,41 @@
+{
+  "repository": "jlagedo/dreams-to-reality-re",
+  "etag": null,
+  "fetched_at": "2026-12-11T13:16:04.886Z",
+  "tag_name": "v0.2.0",
+  "name": "Dreams to Reality for Windows 0.2.0 (pre-release)",
+  "published_at": "2026-10-13T23:18:20.000Z",
+  "assets": [
+    {
+      "name": "DreamsToReality-v0.2.0-windows-x64.zip",
+      "size": 10563197,
+      "digest": "sha256:241a061dde9b273e20d8f72e3400872147aaddb3857edf9cfaa8deb12dc9a12b",
+      "browser_download_url": "https://github.com/jlagedo/dreams-to-reality-re/releases/download/v0.2.0/DreamsToReality-v0.2.0-windows-x64.zip",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1de7d2b5156790794ad5e1565896805ca8442941c6446cc273a3e31c61072860\"",
+    "fetched_at": "2026-12-11T13:16:04.886Z",
+    "description": "Static recompilation of Dreams to Reality (Cryo, 1997) for modern PCs: the Windows game lifted to C, with a GPU renderer, SDL3, a disc-image launcher, smooth motion, Cryo's restored level editor and a browser demo. Bring your own discs.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cryo-interactive",
+      "dreams-to-reality",
+      "game-preservation",
+      "ghidra",
+      "pcrecomp",
+      "recompilation",
+      "retrocomputing",
+      "reverse-engineering",
+      "sdl3",
+      "static-recompilation",
+      "watcom",
+      "webassembly"
+    ],
+    "pushed_at": "2026-10-14T06:04:35.000Z",
+    "archived": false
+  }
+}

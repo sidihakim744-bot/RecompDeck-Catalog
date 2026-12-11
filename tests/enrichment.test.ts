@@ -131,8 +131,8 @@ test("an archived repository downgrades only a curated available status (build-o
   assert.equal(builtProject(makeProject({ status: "available" }), cacheWithMeta(metaFixture())).status, "available");
 });
 
-test("the archived derivation never touches curated experimental/abandoned/unknown", () => {
-  for (const status of ["experimental", "abandoned", "unknown"] as const) {
+test("the archived derivation never touches curated experimental/abandoned/unknown/soon", () => {
+  for (const status of ["experimental", "abandoned", "unknown", "soon"] as const) {
     const built = builtProject(
       makeProject({ status }),
       cacheWithMeta(metaFixture({ archived: true })),
@@ -176,6 +176,69 @@ test("media and icon pass through the build and can be overridden wholesale", ()
   });
   assert.deepEqual(overridden.media, []);
   assert.equal(overridden.icon, null);
+});
+
+const DOWNLOADABLE_ASSET = {
+  name: "Game-v1.0.0-Windows.zip",
+  size: 1234,
+  digest: null,
+  browser_download_url: "https://github.com/Owner/Game/releases/download/v1.0.0/Game-v1.0.0-Windows.zip",
+  platform: "windows" as const,
+};
+
+test("a soon project with a downloadable asset in its cache builds as available (build-only)", () => {
+  const project = makeProject({ status: "soon" });
+  const built = builtProject(project, cacheWithMeta(metaFixture(), { assets: [DOWNLOADABLE_ASSET] }));
+  assert.equal(built.status, "available");
+  // The curated projects.json entry itself is never rewritten by the build.
+  assert.equal(project.status, "soon");
+});
+
+test("a soon project without a downloadable asset stays soon", () => {
+  const project = makeProject({ status: "soon" });
+  // No assets at all (tag present in the cache is not enough).
+  assert.equal(builtProject(project, cacheWithMeta(metaFixture())).status, "soon");
+  // An asset without a download URL is not downloadable.
+  const noUrl = cacheWithMeta(metaFixture(), {
+    assets: [{ ...DOWNLOADABLE_ASSET, browser_download_url: null }],
+  });
+  assert.equal(builtProject(project, noUrl).status, "soon");
+  // A cache for a different repository never upgrades the project.
+  const otherRepo = cacheWithMeta(metaFixture(), {
+    repository: "Someone/Elsewhere",
+    assets: [DOWNLOADABLE_ASSET],
+  });
+  assert.equal(builtProject(project, otherRepo).status, "soon");
+});
+
+test("a manual status override wins over the soon derivation in both directions", () => {
+  const withAsset = cacheWithMeta(metaFixture(), { assets: [DOWNLOADABLE_ASSET] });
+  // Override pins soon/experimental despite the downloadable asset.
+  assert.equal(
+    builtProject(makeProject({ status: "soon" }), withAsset, { "owner-game": { status: "soon" } }).status,
+    "soon",
+  );
+  assert.equal(
+    builtProject(makeProject({ status: "soon" }), withAsset, {
+      "owner-game": { status: "experimental" },
+    }).status,
+    "experimental",
+  );
+  // Override pins available despite the missing asset.
+  assert.equal(
+    builtProject(makeProject({ status: "soon" }), cacheWithMeta(metaFixture()), {
+      "owner-game": { status: "available" },
+    }).status,
+    "available",
+  );
+});
+
+test("an archived soon project with a downloadable asset ends abandoned, not available", () => {
+  const built = builtProject(
+    makeProject({ status: "soon" }),
+    cacheWithMeta(metaFixture({ archived: true }), { assets: [DOWNLOADABLE_ASSET] }),
+  );
+  assert.equal(built.status, "abandoned");
 });
 
 test("topics do not merge into a non-empty curated tag list", () => {

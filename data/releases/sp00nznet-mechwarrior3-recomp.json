@@ -1,0 +1,37 @@
+{
+  "repository": "sp00nznet/mechwarrior3-recomp",
+  "etag": "W/\"f0358c4dc69c3d853968bf9e1061f849cb813179f73188937952042cabb1376e\"",
+  "fetched_at": "2026-12-11T13:16:35.811Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-12-08T07:05:32.000Z",
+  "assets": [
+    {
+      "name": "MW3-Recomp-Installer-windows-x64.exe",
+      "size": 19272704,
+      "digest": "sha256:cf2e366b4e993226d9277587f9156e83312239f693cd28a86073e97d83519b82",
+      "browser_download_url": "https://github.com/sp00nznet/mechwarrior3-recomp/releases/download/v0.1.0/MW3-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"62cf2bead61cf6e297ab3d86fae0c645280617823762651e887567c35f807c63\"",
+    "fetched_at": "2026-12-11T13:16:35.811Z",
+    "description": "Static recompilation of MechWarrior 3 (1999) to native C on pcrecomp. Bring your own disc; no game files or generated code included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "directx",
+      "game-preservation",
+      "mechwarrior",
+      "mechwarrior-3",
+      "pcrecomp",
+      "recompilation",
+      "static-recompilation",
+      "win32"
+    ],
+    "pushed_at": "2026-12-08T07:04:13.000Z",
+    "archived": false
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "repository": "sp00nznet/civ3",
+  "etag": "W/\"208a0db5c49102d501d332e71b525d488a88b8861383113a53bbbda2d99129ab\"",
+  "fetched_at": "2026-12-11T13:16:24.605Z",
+  "tag_name": "v0.1.0",
+  "name": "v0.1.0",
+  "published_at": "2026-11-03T17:33:15.000Z",
+  "assets": [
+    {
+      "name": "Civ3-Recomp-Installer-windows-x64.exe",
+      "size": 19238912,
+      "digest": "sha256:464bc7c2f2804e4257bdd778a738af24d6638152200b58d2971d280835959529",
+      "browser_download_url": "https://github.com/sp00nznet/civ3/releases/download/v0.1.0/Civ3-Recomp-Installer-windows-x64.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "Civ3-Recomp-Installer-linux-x64.tar.gz",
+      "size": 9663153,
+      "digest": "sha256:fb9076d7248882ba806b8f2d62ef345c3475c1095c265bf2d1f7bd89fec82baf",
+      "browser_download_url": "https://github.com/sp00nznet/civ3/releases/download/v0.1.0/Civ3-Recomp-Installer-linux-x64.tar.gz",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c9dba7ba538649e302bd8b1367f5ce15d28b6e8b075aa9e742fd11383365d0c1\"",
+    "fetched_at": "2026-12-11T13:16:24.605Z",
+    "description": "Static recompilation of Sid Meier's Civilization III: Conquests (Steam) into native C. Boots and plays. No emulation.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "civilization",
+      "pcrecomp",
+      "preservation",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "win32"
+    ],
+    "pushed_at": "2026-11-03T17:31:13.000Z",
+    "archived": false
+  }
+}
