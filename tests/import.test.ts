@@ -7,10 +7,15 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
+  CONSOLE_ALIASES,
   convertUpstreamCatalog,
+  deriveConsole,
+  mappedConsoleSlug,
+  normalizeConsoleLabel,
   normalizeUpstreamEntry,
   preservedCache,
 } from "../scripts/import-recomplauncher.js";
+import { slugify } from "../scripts/lib/repository.js";
 import type { ReleaseCache } from "../scripts/lib/types.js";
 
 const UPSTREAM_URL = "https://recomplauncher.com/pc-catalog.json";
@@ -253,4 +258,186 @@ test("preservedCache falls back to the seed for other repositories or plain seed
   assert.equal(plain.preserved, null);
   const missing = preservedCache(null, seedCache(), "Owner/Game");
   assert.equal(missing.preserved, null);
+});
+
+// --- Console derivation: origin wins, about.platforms only as fallback ---
+
+test("deriveConsole: a present origin always wins over about.platforms", () => {
+  assert.deepEqual(deriveConsole("n64", ["Wii", "Nintendo 64"]), {
+    console: "n64",
+    source: "origin",
+  });
+  const result = normalizeUpstreamEntry(
+    upstreamFixture({ origin: "gc", about: { platforms: ["Wii"] } }),
+    UPSTREAM_URL,
+  );
+  assert.ok(result.ok);
+  assert.equal(result.project.console, "gc");
+  assert.equal(result.consoleSource, "origin");
+});
+
+test("deriveConsole: long origin names normalise through the alias table", () => {
+  assert.equal(deriveConsole("Nintendo 64", []).console, "n64");
+  assert.equal(deriveConsole("PlayStation", []).console, "ps1");
+  assert.equal(deriveConsole("Super Nintendo", []).console, "snes");
+  assert.equal(deriveConsole("Xbox Series X|S", []).console, "xseries");
+  assert.equal(deriveConsole("TurboGrafx-16", []).console, "pce");
+  assert.equal(deriveConsole("CD-i", []).console, "cdi");
+  assert.equal(deriveConsole("Sega Mega Drive/Genesis", []).console, "genesis");
+  // Unknown origins keep their kebab slug rather than becoming null.
+  assert.equal(deriveConsole("Commodore 64", []).console, "commodore-64");
+});
+
+test("deriveConsole: upstream short codes are never renamed", () => {
+  const upstreamCodes = [
+    "pc", "x360", "ps1", "xbox", "n64", "ps2", "switch", "ps4", "snes", "ps3",
+    "gc", "arcade", "wii", "gba", "mobile", "psp", "3ds", "ds", "nes",
+    "switch2", "genesis", "dc", "other", "gb", "amiga", "vita", "cdi", "wiiu",
+    "ps5", "gbc", "saturn", "pce", "s32x", "vb", "gg", "xone", "xseries",
+  ];
+  for (const code of upstreamCodes) {
+    assert.equal(normalizeConsoleLabel(code), code, code);
+    assert.equal(deriveConsole(code, []).console, code, code);
+  }
+});
+
+test("deriveConsole: without origin, the first mappable platform wins", () => {
+  assert.deepEqual(deriveConsole(null, ["Nintendo GameCube"]), {
+    console: "gc",
+    source: "derived-mapped",
+  });
+  assert.deepEqual(deriveConsole("", ["Wii", "Nintendo 64"]), {
+    console: "wii",
+    source: "derived-mapped",
+  });
+  // Unmappable labels are skipped in favour of a later mappable one.
+  assert.deepEqual(deriveConsole(undefined, ["Totally Imaginary Console", "Nintendo 64"]), {
+    console: "n64",
+    source: "derived-mapped",
+  });
+  const result = normalizeUpstreamEntry(
+    upstreamFixture({ origin: "", about: { platforms: ["Super Nintendo Entertainment System"] } }),
+    UPSTREAM_URL,
+  );
+  assert.ok(result.ok);
+  assert.equal(result.project.console, "snes");
+  assert.equal(result.consoleSource, "derived-mapped");
+});
+
+test("deriveConsole: wholly unmapped platforms fall back to the first kebab slug", () => {
+  assert.deepEqual(deriveConsole(null, ["Commodore C64/128/MAX", "Amstrad CPC"]), {
+    console: "commodore-c64-128-max",
+    source: "derived-unmapped",
+  });
+  assert.equal(deriveConsole(null, ["Some New Console"]).console, "some-new-console");
+});
+
+test("deriveConsole: no origin and no platforms stays null", () => {
+  for (const origin of [null, undefined, "", "   ", 42]) {
+    for (const platforms of [undefined, null, [], "  ", [42, null], ["!!!"]]) {
+      assert.deepEqual(deriveConsole(origin, platforms), { console: null, source: "none" });
+    }
+  }
+  // An origin with no usable slug also falls through to platforms/null.
+  assert.deepEqual(deriveConsole("!!!", ["Nintendo 64"]), {
+    console: "n64",
+    source: "derived-mapped",
+  });
+  const result = normalizeUpstreamEntry(
+    upstreamFixture({ origin: undefined, about: undefined }),
+    UPSTREAM_URL,
+  );
+  assert.ok(result.ok);
+  assert.equal(result.project.console, null);
+  assert.equal(result.consoleSource, "none");
+});
+
+test("console aliases converge: same console, same final slug", () => {
+  const groups: Array<[string, string[]]> = [
+    ["n64", ["Nintendo 64", "n64", "N64"]],
+    ["ps1", ["PlayStation", "PS1", "ps1"]],
+    ["psp", ["PSP", "PlayStation Portable"]],
+    ["vita", ["PS Vita", "PlayStation Vita", "vita"]],
+    ["snes", ["Super Nintendo", "Super Nintendo Entertainment System", "SNES", "Super Famicom"]],
+    ["genesis", ["Genesis", "Sega Mega Drive/Genesis", "Mega Drive"]],
+    ["nes", ["NES", "Nintendo Entertainment System", "Family Computer"]],
+    ["gc", ["GameCube", "Nintendo GameCube", "gc"]],
+    ["dc", ["Dreamcast", "Sega Dreamcast", "dc"]],
+    ["saturn", ["Saturn", "Sega Saturn"]],
+    ["pce", ["TurboGrafx-16", "PC Engine", "pce"]],
+    ["s32x", ["32X", "Sega 32X", "s32x"]],
+    ["vb", ["Virtual Boy", "vb"]],
+    ["gg", ["Game Gear", "Sega Game Gear", "gg"]],
+    ["cdi", ["CD-i", "Philips CD-i", "cdi"]],
+    ["switch2", ["Nintendo Switch 2", "switch2"]],
+    ["xseries", ["Xbox Series X|S", "xseries"]],
+    ["3ds", ["Nintendo 3DS", "3ds", "New Nintendo 3DS"]],
+    ["pc", ["PC", "PC (Microsoft Windows)"]],
+    ["mobile", ["Mobile", "Android", "iOS"]],
+  ];
+  for (const [expected, labels] of groups) {
+    for (const label of labels) {
+      assert.equal(normalizeConsoleLabel(label), expected, label);
+      assert.equal(mappedConsoleSlug(label), expected, label);
+    }
+  }
+});
+
+test("console alias table has no slug claimed by two different consoles", () => {
+  const claimed = new Map<string, string>();
+  for (const [slug, aliases] of Object.entries(CONSOLE_ALIASES)) {
+    for (const alias of aliases) {
+      const key = slugify(alias);
+      const previous = claimed.get(key);
+      assert.ok(
+        previous === undefined || previous === slug,
+        `"${alias}" (slug "${key}") claimed by both "${previous}" and "${slug}"`,
+      );
+      claimed.set(key, slug);
+    }
+  }
+});
+
+test("convertUpstreamCatalog counts console derivations (pre-dedupe)", () => {
+  const result = convertUpstreamCatalog(
+    {
+      updated: "2026-01-01T00:00:00Z",
+      apps: [
+        upstreamFixture(),
+        upstreamFixture({
+          id: "derived",
+          repo: "Owner/Derived",
+          name: "Derived Game",
+          origin: "",
+          about: { platforms: ["Nintendo 64"] },
+        }),
+        upstreamFixture({
+          id: "unmapped",
+          repo: "Owner/Unmapped",
+          name: "Unmapped Game",
+          origin: undefined,
+          about: { platforms: ["Commodore C64/128/MAX"] },
+        }),
+        upstreamFixture({
+          id: "none",
+          repo: "Owner/None",
+          name: "None Game",
+          origin: undefined,
+          about: undefined,
+        }),
+      ],
+    },
+    UPSTREAM_URL,
+  );
+  assert.deepEqual(result.stats.consoleDerivation, {
+    origin: 1,
+    "derived-mapped": 1,
+    "derived-unmapped": 1,
+    none: 1,
+  });
+  const byId = new Map(result.projects.map((project) => [project.id, project.console]));
+  assert.equal(byId.get("owner-game"), "n64");
+  assert.equal(byId.get("owner-derived"), "n64");
+  assert.equal(byId.get("owner-unmapped"), "commodore-c64-128-max");
+  assert.equal(byId.get("owner-none"), null);
 });
