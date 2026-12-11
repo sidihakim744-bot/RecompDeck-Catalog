@@ -1,18 +1,28 @@
 {
   "repository": "BrewSparrow/ArmyOfTwoTDC-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"05ca5eecfb78fa5a7aa8b6a2dbd55d7dd2848b3674467388038170f95b0927e7\"",
+  "fetched_at": "2026-12-11T13:08:11.638Z",
   "tag_name": "1.6",
-  "name": "1.6",
+  "name": "1.6-FSR",
   "published_at": "2026-11-24T02:18:55.000Z",
   "assets": [
     {
       "name": "Ao2TDC-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 130189854,
+      "digest": "sha256:3f883e9c673dfec168b1390f1323f9a77066d058396014fdaee1f7d500f766cc",
       "browser_download_url": "https://github.com/BrewSparrow/ArmyOfTwoTDC-Recomp/releases/download/1.6/Ao2TDC-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4c5a76e28eaa17ad5536e6ab1df908971dc36fd89fabffcd80c1c188a33f4277\"",
+    "fetched_at": "2026-12-11T07:26:06.763Z",
+    "description": "Army of Two The Devil's Cartel Xbox 360 Recomp Project",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-24T02:18:54.000Z",
+    "archived": false
+  }
 }

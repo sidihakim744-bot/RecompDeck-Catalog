@@ -1,18 +1,28 @@
 {
   "repository": "mstan/JerseyDevilRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"029bcdfadc491c2c15be52ba6d4944edf89937f87e517ff16266bf8d602b2e2c\"",
+  "fetched_at": "2026-12-11T13:11:52.717Z",
   "tag_name": "v0.3.3",
-  "name": "v0.3.3",
+  "name": "Jersey Devil v0.3.3",
   "published_at": "2026-10-31T00:30:04.000Z",
   "assets": [
     {
       "name": "JerseyDevilRecomp-v0.3.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 32523794,
+      "digest": "sha256:5dd21f77b15d986c816fade9d0deebf7469e4c6069cac90eda33c88bf743ebcd",
       "browser_download_url": "https://github.com/mstan/JerseyDevilRecomp/releases/download/v0.3.3/JerseyDevilRecomp-v0.3.3-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8e708935c675fd2e49538432a31b6b78d7c56eeb2d66b9f0c7be0687d47e5094\"",
+    "fetched_at": "2026-12-11T07:35:14.092Z",
+    "description": "Jersey Devil (PS1, SCUS-94907) recompiled to native code with psxrecomp. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T05:30:50.000Z",
+    "archived": false
+  }
 }

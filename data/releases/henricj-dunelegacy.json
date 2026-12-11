@@ -1,18 +1,28 @@
 {
   "repository": "henricj/dunelegacy",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5eb6192197f4b5f41085aacbc2135c5d63b7ff17a577726432379691706289b5\"",
+  "fetched_at": "2026-12-11T13:10:01.464Z",
   "tag_name": "v0.96.4-0.1.4",
   "name": "v0.96.4-0.1.4",
   "published_at": "2022-04-06T09:41:31.000Z",
   "assets": [
     {
       "name": "dunelegacy-x64-avx2-v0.96.4-0.1.4.zip",
-      "size": null,
+      "size": 3581799,
       "digest": null,
       "browser_download_url": "https://github.com/henricj/dunelegacy/releases/download/v0.96.4-0.1.4/dunelegacy-x64-avx2-v0.96.4-0.1.4.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f3acb946a821882baf49348a989150739eff2267e5707fcb82d6196fd91ad915\"",
+    "fetched_at": "2026-12-11T07:30:40.412Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-13T20:14:01.000Z",
+    "archived": false
+  }
 }

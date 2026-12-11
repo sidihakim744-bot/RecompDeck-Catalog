@@ -1,18 +1,28 @@
 {
   "repository": "mstan/DrMarioNesRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bca5455568c71b0a45587bb1dcb94f7fb1a439c85a34fce2c693c482aa95dfea\"",
+  "fetched_at": "2026-12-11T13:11:52.254Z",
   "tag_name": "v1.4.0",
-  "name": "v1.4.0",
+  "name": "v1.4.0 - USA and Europe in one download",
   "published_at": "2026-12-02T16:45:23.000Z",
   "assets": [
     {
       "name": "DrMarioRecomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9319684,
+      "digest": "sha256:e0153b24b6cb6dbf52bd245ad53b2f2b60b4f540166acb541082c00beb0175ab",
       "browser_download_url": "https://github.com/mstan/DrMarioNesRecomp/releases/download/v1.4.0/DrMarioRecomp-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"922ba9632e643f3a5823759f36bc807120e1f50dc989f0876605f290fef1d6c1\"",
+    "fetched_at": "2026-12-11T07:35:12.653Z",
+    "description": "Dr. Mario recompiled for the NES using nesrecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-02T16:45:23.000Z",
+    "archived": false
+  }
 }

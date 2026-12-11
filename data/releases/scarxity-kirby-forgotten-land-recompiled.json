@@ -1,18 +1,35 @@
 {
   "repository": "scarxity/kirby-forgotten-land-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d33ab05ca091a8fd9dddff2eb10ced3b6f5516c381d0dfd15a83021e0692041e\"",
+  "fetched_at": "2026-12-11T13:13:37.934Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "Forgotten Land Recomp 0.5.0",
   "published_at": "2026-12-04T07:17:28.000Z",
   "assets": [
     {
       "name": "ForgottenLandRecomp-0.5.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 90810582,
+      "digest": "sha256:96dd334dbaf1c29608544681e59aacd59d87c430e7c371b9481658ff5bd46575",
       "browser_download_url": "https://github.com/scarxity/kirby-forgotten-land-recompiled/releases/download/v0.5.0/ForgottenLandRecomp-0.5.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ForgottenLandRecomp-0.5.0-Linux-x86_64.AppImage",
+      "size": 93043192,
+      "digest": "sha256:7675b710429b2873d6b550f20f14113dfaed39c69168e9812ad570a901fb02a5",
+      "browser_download_url": "https://github.com/scarxity/kirby-forgotten-land-recompiled/releases/download/v0.5.0/ForgottenLandRecomp-0.5.0-Linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"931db18baa5fc2c002b32505547d162bfe1acba56944791da9f8b52eeaed9831\"",
+    "fetched_at": "2026-12-11T07:39:36.065Z",
+    "description": "A static recompilation of Kirby and the Forgotten Land (Nintendo Switch) for Windows. Not an emulator. No game files included: you need your own copy.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T07:17:06.000Z",
+    "archived": false
+  }
 }

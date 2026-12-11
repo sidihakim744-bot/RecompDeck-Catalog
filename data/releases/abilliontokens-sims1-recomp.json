@@ -1,18 +1,35 @@
 {
   "repository": "abilliontokens/sims1-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3eba675013ab513164d4c338e0db797722bd9cb25c4791ce30d30f264db9a934\"",
+  "fetched_at": "2026-12-11T13:07:19.528Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "v0.2.0 — The Sims (Xbox) recompiled: 175-244 fps",
   "published_at": "2026-10-21T08:32:14.000Z",
   "assets": [
     {
       "name": "Sims1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5010874,
+      "digest": "sha256:911059a82def04cfb7421bee95572724a2efd02688f3f21b759b3974c943afc7",
       "browser_download_url": "https://github.com/abilliontokens/sims1-recomp/releases/download/v0.2.0/Sims1-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Sims1-linux-x64.tar.zst",
+      "size": 9024841,
+      "digest": "sha256:1d54f7545bb5c796edde1487315249aa6ee4e28c804e090dd39924e816e15a38",
+      "browser_download_url": "https://github.com/abilliontokens/sims1-recomp/releases/download/v0.2.0/Sims1-linux-x64.tar.zst",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6f95ff8c7378bca32ffade02cf72a181918e0eb839534359713c474392b78588\"",
+    "fetched_at": "2026-12-11T07:23:58.276Z",
+    "description": "The Sims (original Xbox) statically recompiled for Linux and Windows — native Vulkan/SDL3 and D3D12/XAudio2, XDK 5233",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-21T09:08:44.000Z",
+    "archived": false
+  }
 }

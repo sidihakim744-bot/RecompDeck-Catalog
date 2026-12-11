@@ -1,18 +1,35 @@
 {
   "repository": "citrongames/Dora64",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1f18bd99f61d7ff0c38e3d499d6efdf2e7c650846f86b55e8f3bacf4f479150f\"",
+  "fetched_at": "2026-12-11T13:08:28.075Z",
   "tag_name": "v1.0.4",
-  "name": "v1.0.4",
+  "name": "Dora64 1.0.5 — Windows / Linux + Android 1.0.3",
   "published_at": "2026-09-25T16:42:49.000Z",
   "assets": [
     {
       "name": "Dora64-1.0.5-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15225415,
+      "digest": "sha256:1602bbe7cf5a0791851880a6c360fbf068270bc84da1f5aba597fbc8c76773ae",
       "browser_download_url": "https://github.com/citrongames/Dora64/releases/download/v1.0.4/Dora64-1.0.5-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Dora64-1.0.5-Linux-x86_64.tar.gz",
+      "size": 5216098,
+      "digest": "sha256:e77cd0bce581a43eda077213049b1914c0250bd2503c6989d06b32948270941e",
+      "browser_download_url": "https://github.com/citrongames/Dora64/releases/download/v1.0.4/Dora64-1.0.5-Linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1ebc46a13019dfc93a6d207f9767718804e3302b71f79de94cc0d5ac6a3df343\"",
+    "fetched_at": "2026-12-11T07:26:47.782Z",
+    "description": "Dora64 native PC recompilation with ROM-based source generation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-26T09:50:52.000Z",
+    "archived": false
+  }
 }

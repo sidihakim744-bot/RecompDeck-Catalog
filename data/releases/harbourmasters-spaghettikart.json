@@ -1,18 +1,42 @@
 {
   "repository": "HarbourMasters/SpaghettiKart",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e704f08db9211c787b9fed1f602420f8c1844422b9bd22ed9348de9e1c370f95\"",
+  "fetched_at": "2026-12-11T13:09:58.813Z",
   "tag_name": "1.0.0",
-  "name": "1.0.0",
+  "name": "Bolognese Alfa 1.0.0",
   "published_at": "2026-02-25T02:26:04.000Z",
   "assets": [
     {
       "name": "spaghetti-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 7806456,
+      "digest": "sha256:bf7bd7cdb5f412c7b370af92949b9431ce7503968631f8cacd607933fb32aff3",
       "browser_download_url": "https://github.com/HarbourMasters/SpaghettiKart/releases/download/1.0.0/spaghetti-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "spaghetti-linux.zip",
+      "size": 12395451,
+      "digest": "sha256:54e249bd4aa71e55c63239c9c1c0eb522b07497d85f2ede193907059e4de250c",
+      "browser_download_url": "https://github.com/HarbourMasters/SpaghettiKart/releases/download/1.0.0/spaghetti-linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "spaghetti-mac-arm64.zip",
+      "size": 7542558,
+      "digest": "sha256:d40314ed0cd8932c359239fb6dcd8554d4dd48e85be3c460c044004a88a03e80",
+      "browser_download_url": "https://github.com/HarbourMasters/SpaghettiKart/releases/download/1.0.0/spaghetti-mac-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1de12c614530fbefd4016b2a5843f49fa63c56971c039c387f5c217f0fa05e27\"",
+    "fetched_at": "2026-12-11T07:30:32.705Z",
+    "description": "I have spaghetti, now i just need a kart",
+    "homepage": "https://harbourmasters.github.io/SpaghettiKart/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-22T15:55:20.000Z",
+    "archived": false
+  }
 }

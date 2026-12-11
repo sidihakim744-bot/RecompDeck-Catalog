@@ -1,18 +1,28 @@
 {
   "repository": "kirakazeshin/DragonQuest8Recomp-3DS",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1f5ebe5dbb4d290ef982e93d0855feb5fed190a7d43d83e2292fb080337d2119\"",
+  "fetched_at": "2026-12-11T13:10:58.045Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "DragonQuest8 Recomp v.0.2.1",
   "published_at": "2026-11-10T22:54:40.000Z",
   "assets": [
     {
       "name": "Dragon.Quest.VIII.PC.Port.Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 55584768,
+      "digest": "sha256:d06263eb79c7f7ae055837f0021dd54d147fab196e0e166332f8f0e1afb56ca9",
       "browser_download_url": "https://github.com/kirakazeshin/DragonQuest8Recomp-3DS/releases/download/v0.2.1/Dragon.Quest.VIII.PC.Port.Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9ea850834eb34f0800d12326d45f65125182607b8ea98a343477fc1b47ffd6d4\"",
+    "fetched_at": "2026-12-11T07:33:00.358Z",
+    "description": "Pc port recomp of the 3DS version of Dragon Quest 8 based on Europe version",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-11T16:34:19.000Z",
+    "archived": false
+  }
 }

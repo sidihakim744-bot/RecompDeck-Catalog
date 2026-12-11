@@ -1,18 +1,28 @@
 {
   "repository": "ggMartinez/CastlevaniaLOI-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b5c0fe2c4177d2999ff9b1216336401b1f1abad957cc507680827ae9101b92b0\"",
+  "fetched_at": "2026-12-11T13:09:41.992Z",
   "tag_name": "0.5.0",
-  "name": "0.5.0",
+  "name": "Version 0.5.0",
   "published_at": "2026-11-08T19:54:59.000Z",
   "assets": [
     {
       "name": "CastlevaniaLoI-dev-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 97511335,
+      "digest": "sha256:76659c0a2c2ee483f860abbbd1328553ea7b7326d84eb4d6f68c2b4fbc01e56c",
       "browser_download_url": "https://github.com/ggMartinez/CastlevaniaLOI-PC/releases/download/0.5.0/CastlevaniaLoI-dev-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"34d463c0a1d8491e2dfa1ab889a4cd4399317be762dabb1dd4484b157638568f\"",
+    "fetched_at": "2026-12-11T07:29:46.620Z",
+    "description": "Castlevania: Lament of Innocence ported to PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-16T03:52:26.000Z",
+    "archived": false
+  }
 }

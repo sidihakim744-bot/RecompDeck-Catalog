@@ -1,18 +1,42 @@
 {
   "repository": "xander-haj/Z3R-Launcher",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9a92ca93bd7f7d4348a16bef239d1e7f9e036353aa7ceb30cdde51ee90b8fd68\"",
+  "fetched_at": "2026-12-11T13:15:31.303Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Z3R Launcher v0.1.1",
   "published_at": "2026-06-28T01:45:49.000Z",
   "assets": [
     {
       "name": "Z3R-Launcher-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 23129749,
+      "digest": "sha256:3b344d2135b605ef8650e90e39f9c4b76d98c7e84acff269cb8eff5dc093a46d",
       "browser_download_url": "https://github.com/xander-haj/Z3R-Launcher/releases/download/v0.1.1/Z3R-Launcher-windows-x64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "Z3R-Launcher-linux-x64.AppImage",
+      "size": 12129472,
+      "digest": "sha256:6428b2e9e9cf7a3614c31c122ab76742b249bfcf832aeb4f528388650f53b0c0",
+      "browser_download_url": "https://github.com/xander-haj/Z3R-Launcher/releases/download/v0.1.1/Z3R-Launcher-linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Z3R-Launcher-macos-apple-silicon.dmg",
+      "size": 21425088,
+      "digest": "sha256:7298024772b08b098ec44a48c9f1e0d42824c6056d6dd7debc305f3e1cde76fa",
+      "browser_download_url": "https://github.com/xander-haj/Z3R-Launcher/releases/download/v0.1.1/Z3R-Launcher-macos-apple-silicon.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7e06c04cead9863fca1add57e0e4f138f1a8720fe6f43ea50118f8197a54c23b\"",
+    "fetched_at": "2026-12-11T13:15:31.303Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-06-28T01:42:36.000Z",
+    "archived": false
+  }
 }

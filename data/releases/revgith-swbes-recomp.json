@@ -1,18 +1,34 @@
 {
   "repository": "Revgith/swbes-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4ac7abe3ca5578ccdad791970fe67dcfa2857c8f25860564ac71c16137ea84a2\"",
+  "fetched_at": "2026-12-11T13:13:21.339Z",
   "tag_name": "v0.1.10",
   "name": "v0.1.10",
   "published_at": "2026-12-08T21:11:37.000Z",
   "assets": [
     {
       "name": "swbes-0.1.10.zip",
-      "size": null,
-      "digest": null,
+      "size": 37103848,
+      "digest": "sha256:7e076593cb4c00db14d13fba6f55dcb424072e0be0d6990d7c684892f41b7198",
       "browser_download_url": "https://github.com/Revgith/swbes-recomp/releases/download/v0.1.10/swbes-0.1.10.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b561727ddfbd9313af8e3d57933c802567d2ca73c29fcfc65e4683a0cd5e1d4b\"",
+    "fetched_at": "2026-12-11T07:38:54.951Z",
+    "description": "Unofficial PC recompilation of Star Wars Battlefront: Elite Squadron (PSP). Bring your own ISO.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "battlefront",
+      "pc-port",
+      "psp",
+      "recompilation",
+      "star-wars"
+    ],
+    "pushed_at": "2026-12-08T21:11:16.000Z",
+    "archived": false
+  }
 }

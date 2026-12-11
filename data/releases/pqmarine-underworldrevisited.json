@@ -1,25 +1,51 @@
 {
   "repository": "PQMarine/UnderworldRevisited",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1fd61fb210527ff87bba15cf5485770a24777c234862174c98bd84e26dc45015\"",
+  "fetched_at": "2026-12-11T13:12:59.095Z",
   "tag_name": "v0.31.2",
-  "name": "v0.31.2",
+  "name": "0.31.2 - Combat log",
   "published_at": "2026-12-09T01:32:51.000Z",
   "assets": [
     {
       "name": "UnderworldRevisited-0.31.2-TranslationKit-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30750561,
+      "digest": "sha256:470a31072be521043b8d165e5d1fe0e51be7f18a651a61353a62cd270e31bf30",
       "browser_download_url": "https://github.com/PQMarine/UnderworldRevisited/releases/download/v0.31.2/UnderworldRevisited-0.31.2-TranslationKit-win64.zip",
       "platform": "windows"
     },
     {
+      "name": "UnderworldRevisited-0.31.2-linux64.tar.gz",
+      "size": 69885659,
+      "digest": "sha256:439e37d7b755bc55c48e633263755e52ec9b3e13250b4705dc2f3c3847fd0fcb",
+      "browser_download_url": "https://github.com/PQMarine/UnderworldRevisited/releases/download/v0.31.2/UnderworldRevisited-0.31.2-linux64.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "UnderworldRevisited-0.31.2-TranslationKit-linux64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 30452994,
+      "digest": "sha256:8f2231738a9f53ed6c684cbb36ac7c354a10199bdbece665bfff53b2bec9db35",
       "browser_download_url": "https://github.com/PQMarine/UnderworldRevisited/releases/download/v0.31.2/UnderworldRevisited-0.31.2-TranslationKit-linux64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"060a772b7212c6e5ab2466b5208cce6cf38dc9088b255649e0bbbe70a93240fc\"",
+    "fetched_at": "2026-12-11T07:37:58.686Z",
+    "description": "An open-source reimplementation of Ultima Underworld I and II (UW1 and UW2) in Unity, faithful to the originals' rules. The first game is complete, the second in beta. Needs the GOG, Steam or EA version; no game data included.",
+    "homepage": "https://pqmarine.github.io/",
+    "license": "MIT",
+    "topics": [
+      "csharp",
+      "dungeon-crawler",
+      "retro-gaming",
+      "rpg",
+      "ultima",
+      "ultima-underworld",
+      "underworld",
+      "unity"
+    ],
+    "pushed_at": "2026-12-09T01:32:51.000Z",
+    "archived": false
+  }
 }

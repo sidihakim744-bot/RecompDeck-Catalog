@@ -1,18 +1,35 @@
 {
   "repository": "meteo-dream/mf-community-edition",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a88f2baeb597ea4405c293c7480752d83c60390d1490643e06e1929d5d86537f\"",
+  "fetched_at": "2026-12-11T13:11:37.827Z",
   "tag_name": "v2.2.2",
-  "name": "v2.2.2",
+  "name": "v2.2.2 Release",
   "published_at": "2026-09-30T15:45:40.000Z",
   "assets": [
     {
       "name": "Mario.Forever.Community.Edition.2.2.2.Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 299660649,
+      "digest": "sha256:27c459b423101040e92e5f13ea835cb91a9989e7934814942c8385db992341af",
       "browser_download_url": "https://github.com/meteo-dream/mf-community-edition/releases/download/v2.2.2/Mario.Forever.Community.Edition.2.2.2.Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Mario.Forever.Community.Edition.2.2.2.Linux.zip",
+      "size": 290843984,
+      "digest": "sha256:fa4ef7b8e876580d79f9c28e3f35d1924548f3dc00a8c8a167e8b8950e668bad",
+      "browser_download_url": "https://github.com/meteo-dream/mf-community-edition/releases/download/v2.2.2/Mario.Forever.Community.Edition.2.2.2.Linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"36347d0de7b048a852baebf9acd47a56c56e31c13478d1395e8fd6d03531d630\"",
+    "fetched_at": "2026-12-11T07:34:37.187Z",
+    "description": "Mario Forever: Community Edition project home",
+    "homepage": "https://mfce.marioforever.space",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-25T18:38:07.000Z",
+    "archived": false
+  }
 }

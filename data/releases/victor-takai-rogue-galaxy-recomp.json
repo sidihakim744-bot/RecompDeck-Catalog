@@ -1,18 +1,35 @@
 {
   "repository": "victor-takai/rogue-galaxy-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.3.0",
-  "name": "v0.3.0",
-  "published_at": "2026-11-13T00:22:16.000Z",
+  "fetched_at": "2026-12-11T13:15:05.198Z",
+  "tag_name": "v0.4.0",
+  "name": "Rogue Galaxy Recompiled 0.4.0",
+  "published_at": "2026-12-05T19:27:24.000Z",
   "assets": [
     {
-      "name": "RogueGalaxy-0.3.0.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/victor-takai/rogue-galaxy-recomp/releases/download/v0.3.0/RogueGalaxy-0.3.0.zip",
+      "name": "RogueGalaxy-0.4.0.zip",
+      "size": 10795107,
+      "digest": "sha256:825ea7693b88575cfe6068b6d6ba74c6095a5892d9a9a92c7736d601920a8bcb",
+      "browser_download_url": "https://github.com/victor-takai/rogue-galaxy-recomp/releases/download/v0.4.0/RogueGalaxy-0.4.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"581e07c9b331257d0f7d86e071dddff74c38283a092469d4cb038cc0419f667a\"",
+    "fetched_at": "2026-12-11T07:43:06.701Z",
+    "description": "Rogue Galaxy (PS2) as a native Windows game: a static recompilation on PS2Recomp, built from your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "pc-port",
+      "playstation2",
+      "ps2",
+      "recompilation",
+      "rogue-galaxy",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-11T00:43:18.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "ThatGuyMcd/Rocket-R",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a6044dc6ebf1187c5eba15c11aa1098298129ee629ae9daab43cc5781f64c802\"",
+  "fetched_at": "2026-12-11T13:14:28.436Z",
   "tag_name": "v.1.0.1",
-  "name": "v.1.0.1",
+  "name": "Rocket-R v1.0.1 Public Release",
   "published_at": "2026-09-27T22:48:32.000Z",
   "assets": [
     {
       "name": "Rocket-R-1.0.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 22735057,
+      "digest": "sha256:d47ba319b8aa6bc3a348258a8cd1a5cf0f693eb129c87b2fc895d6f15dd87db1",
       "browser_download_url": "https://github.com/ThatGuyMcd/Rocket-R/releases/download/v.1.0.1/Rocket-R-1.0.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Rocket-R-1.0.1-Linux-x86_64.AppImage",
+      "size": 21637624,
+      "digest": "sha256:82048c0d7a8ab5555ea5f663cde7cec1563f799913ed390b12d0f6e35d9618ee",
+      "browser_download_url": "https://github.com/ThatGuyMcd/Rocket-R/releases/download/v.1.0.1/Rocket-R-1.0.1-Linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Rocket-R-1.0.1-Android-arm64-v8a.apk",
+      "size": 10428559,
+      "digest": "sha256:b722905b73e40238ac46d9e227a0052beec7f633374ee85c85cb86facca7af87",
+      "browser_download_url": "https://github.com/ThatGuyMcd/Rocket-R/releases/download/v.1.0.1/Rocket-R-1.0.1-Android-arm64-v8a.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"462f592ed46a71b5115a2755d1e4e56f68e1341954ac12a2b99c3763a0fa8634\"",
+    "fetched_at": "2026-12-11T07:41:39.958Z",
+    "description": "Rocket: Robot on Wheels - Recompiled by ThatGuyMcd",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-06T15:06:13.000Z",
+    "archived": false
+  }
 }

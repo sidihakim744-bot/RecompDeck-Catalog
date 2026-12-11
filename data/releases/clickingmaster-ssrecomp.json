@@ -1,18 +1,42 @@
 {
   "repository": "ClickingMaster/ssrecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2c6fd6b388a343b250ae9cf5eb2f76e6046a8616be56b452d8dcd58fe2683cf3\"",
+  "fetched_at": "2026-12-11T13:08:29.934Z",
   "tag_name": "v0.4.2",
-  "name": "v0.4.2",
+  "name": "v0.4.2 — Faster widescreen",
   "published_at": "2026-10-18T08:12:50.000Z",
   "assets": [
     {
       "name": "ssrecomp-setup-windows-x86_64.exe",
-      "size": null,
-      "digest": null,
+      "size": 17165433,
+      "digest": "sha256:b9fdd815d3e2e8f4516d91c79241bba3f4bc4bbb7ad0ea1dee534f2cf6e6dc5d",
       "browser_download_url": "https://github.com/ClickingMaster/ssrecomp/releases/download/v0.4.2/ssrecomp-setup-windows-x86_64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "ssrecomp-setup-linux-x86_64",
+      "size": 30874904,
+      "digest": "sha256:42f8c5b8fc687f0438ae514fd29b03bf4e16170cb5119ac3381cc7a56d335932",
+      "browser_download_url": "https://github.com/ClickingMaster/ssrecomp/releases/download/v0.4.2/ssrecomp-setup-linux-x86_64",
+      "platform": "linux"
+    },
+    {
+      "name": "ssrecomp-setup-macos-arm64.zip",
+      "size": 16016952,
+      "digest": "sha256:8af3533d192fe2cd43ae9118d36c7bfcf42d9233f69d2ac03d7ef04aeadd91d4",
+      "browser_download_url": "https://github.com/ClickingMaster/ssrecomp/releases/download/v0.4.2/ssrecomp-setup-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"37687387be2851195b90e1ae63c8c84fff43d7fa5921e1f146ad7f613e22db80\"",
+    "fetched_at": "2026-12-11T07:26:52.807Z",
+    "description": "A recomp of Pokemon Soul Silver for single screen devices. macOS support thanks to DarthMDev.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-05T18:14:09.000Z",
+    "archived": false
+  }
 }

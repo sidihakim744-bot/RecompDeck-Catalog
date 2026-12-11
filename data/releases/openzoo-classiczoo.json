@@ -1,18 +1,31 @@
 {
   "repository": "OpenZoo/ClassicZoo",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"15cf72114c2f7c7036cba17fc0760ecac672112d71d5b26d504fbc401d3d234b\"",
+  "fetched_at": "2026-12-11T13:12:38.759Z",
   "tag_name": "czoo440",
-  "name": "czoo440",
+  "name": "ClassicZoo 4.40",
   "published_at": "2025-02-05T18:57:43.000Z",
   "assets": [
     {
       "name": "czoo440-win64.zip",
-      "size": null,
+      "size": 2527257,
       "digest": null,
       "browser_download_url": "https://github.com/OpenZoo/ClassicZoo/releases/download/czoo440/czoo440-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bb1dc352c2706990e82e5f27bb4b45b9b71d9cb1d41164abfc98f278544f7188\"",
+    "fetched_at": "2026-12-11T07:37:08.518Z",
+    "description": "A maintained version of the original (\"classic\") Pascal codebase for ZZT.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "turbo-pascal",
+      "zzt"
+    ],
+    "pushed_at": "2026-03-11T16:21:53.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "itsbybanshee/wwe2k14-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ecf06f9fedb66956d7151e03ec36b71cd051e7b2b1803958f441b3599d418927\"",
+  "fetched_at": "2026-12-11T13:10:18.884Z",
   "tag_name": "v1.2.2",
-  "name": "v1.2.2",
+  "name": "WWE 2K14 PC v1.2.2",
   "published_at": "2026-11-05T00:47:12.000Z",
   "assets": [
     {
       "name": "WWE2K14-PC-v1.2.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 98785099,
+      "digest": "sha256:884b443c10579071014b5c1ec6452fd1294e1bb8a2b331701a8ef1da4b1da598",
       "browser_download_url": "https://github.com/itsbybanshee/wwe2k14-pc/releases/download/v1.2.2/WWE2K14-PC-v1.2.2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e4b6f7bb45543e115166a4a2798a454e684b144c1c5c6bde7d234b3b87c52d9e\"",
+    "fetched_at": "2026-12-11T07:31:23.157Z",
+    "description": "WWE 2K14 on PC recomp!",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-05T05:08:44.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "Zaydme/openaok",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:15:58.084Z",
   "tag_name": "v0.7.1",
-  "name": "v0.7.1",
+  "name": "OpenAoK v0.7.1",
   "published_at": "2026-12-05T01:05:11.000Z",
   "assets": [
     {
       "name": "OpenAoK-windows-v0.7.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 5525263,
+      "digest": "sha256:f1b79349337d3cf99acc840e0fe448540bb4cefa8223cedff747919a023dbbdf",
       "browser_download_url": "https://github.com/Zaydme/openaok/releases/download/v0.7.1/OpenAoK-windows-v0.7.1.zip",
       "platform": "windows"
     },
     {
       "name": "OpenAoK-v0.7.1.apk",
-      "size": null,
-      "digest": null,
+      "size": 8665088,
+      "digest": "sha256:a455dbf15e6c344da86624d4d82c29050049aea4e99815f0f6790ca9fa087ebc",
       "browser_download_url": "https://github.com/Zaydme/openaok/releases/download/v0.7.1/OpenAoK-v0.7.1.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3dfc393eced77a4554dae0858cc40b29b5c217b06539a13bc54ab79e45e6989b\"",
+    "fetched_at": "2026-12-11T13:15:58.084Z",
+    "description": "A free, open-source engine for Age of Empires II: The Age of Kings, on your desktop and in your pocket.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-05T01:03:22.000Z",
+    "archived": false
+  }
 }

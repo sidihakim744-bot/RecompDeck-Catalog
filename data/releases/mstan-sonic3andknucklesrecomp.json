@@ -1,18 +1,28 @@
 {
   "repository": "mstan/Sonic3AndKnucklesRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9ef08883ad2a019001e6ac18a526d8253347b066cc0bfd98e23964420deef25c\"",
+  "fetched_at": "2026-12-11T13:11:55.091Z",
   "tag_name": "v0.8.24",
-  "name": "v0.8.24",
+  "name": "Sonic3AndKnucklesRecomp v0.8.24",
   "published_at": "2026-12-05T03:43:28.000Z",
   "assets": [
     {
-      "name": "Sonic3KRecomp-linux-x86_64-v0.8.22.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/Sonic3AndKnucklesRecomp/releases/download/v0.8.24/Sonic3KRecomp-linux-x86_64-v0.8.22.AppImage",
-      "platform": "linux"
+      "name": "Sonic3AndKnucklesRecomp-0.8.24-Windows-x64.zip",
+      "size": 58075312,
+      "digest": "sha256:85b1f18cdea17647a0065a41db9346a4be1cab55f69f98bf64aa77c875f90774",
+      "browser_download_url": "https://github.com/mstan/Sonic3AndKnucklesRecomp/releases/download/v0.8.24/Sonic3AndKnucklesRecomp-0.8.24-Windows-x64.zip",
+      "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c1571ba4146b4516bfdba8fb40473006bd7e62014187901bfe5a446360b350db\"",
+    "fetched_at": "2026-12-11T07:35:20.517Z",
+    "description": "Sonic 3 & Knuckles recompiled for the Sega Genesis using segagenesisrecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T22:55:04.000Z",
+    "archived": false
+  }
 }

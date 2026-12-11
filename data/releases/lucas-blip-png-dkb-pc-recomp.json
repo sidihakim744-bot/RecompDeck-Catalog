@@ -1,18 +1,53 @@
 {
   "repository": "Lucas-blip-png/dkb-pc-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4fa294a6fcfe5817c0fdf400464c110f95159b3de1cc1d5a4d5a9c1c823fea77\"",
+  "fetched_at": "2026-12-11T13:11:16.557Z",
   "tag_name": "v0.6.0",
-  "name": "v0.6.0",
+  "name": "DKB Recomp v0.6.0",
   "published_at": "2026-12-07T04:21:02.000Z",
   "assets": [
     {
       "name": "DKB-Setup-0.6.0+3dacca73-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 132630247,
+      "digest": "sha256:862d1b2d51d827dcda7961d64a5485a389ee01f557dcfd9b8985dc450ec1d454",
       "browser_download_url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/download/v0.6.0/DKB-Setup-0.6.0%2B3dacca73-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DKB-Setup-0.6.0+3dacca73-linux-x86_64.tar.gz",
+      "size": 4700219,
+      "digest": "sha256:0941cc620ee7ae063f872d45dc0df2a3a86b34933138aec3af3b0340e85eeff5",
+      "browser_download_url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/download/v0.6.0/DKB-Setup-0.6.0%2B3dacca73-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "DKB-Setup-0.6.0+3dacca73-macos-arm64.zip",
+      "size": 5207820,
+      "digest": "sha256:b0a2af3b7733ad02b3110fcadea72125b0597af58ea92129cba36ae8d632b20f",
+      "browser_download_url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/download/v0.6.0/DKB-Setup-0.6.0%2B3dacca73-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b9f6b730decfe5814df706f3dea81eac509316844b379fda83b18a21dad860eb\"",
+    "fetched_at": "2026-12-11T07:33:44.961Z",
+    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.6.0 out: handheld profiles (Steam Deck, ROG Ally, Legion Go, MSI Claw), a mod manager with code patches, one-click bug reports, macOS on MoltenVK. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
+    "homepage": "https://ko-fi.com/lucasblippng",
+    "license": "GPL-3.0",
+    "topics": [
+      "arm64",
+      "donkey-kong",
+      "game-port",
+      "nintendo-switch-2",
+      "nvn",
+      "recompilation",
+      "reverse-engineering",
+      "spir-v",
+      "static-recompilation",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-11T06:13:31.000Z",
+    "archived": false
+  }
 }

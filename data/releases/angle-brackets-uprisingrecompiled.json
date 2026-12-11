@@ -1,25 +1,63 @@
 {
   "repository": "Angle-Brackets/UprisingRecompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4fc700ee9eda742cbb2109c7a8981d1c3d1c389d3579cda863595634c967ea23\"",
+  "fetched_at": "2026-12-11T13:07:45.654Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "Kid Icarus: Uprising Recompiled v0.4.0 — Together At Last",
   "published_at": "2026-12-10T17:47:26.000Z",
   "assets": [
     {
       "name": "uprising-recompiled-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 19157614,
+      "digest": "sha256:b9d56a988789925a1d116f3e22332665b7e287bd2f84ccb7a5446d28369ea948",
       "browser_download_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.0/uprising-recompiled-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "uprising-recompiled-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 19886299,
+      "digest": "sha256:e871bb4bc516b3a659b5eb7af388193ca9391a8bb549197e14cbdd3a260d21e4",
       "browser_download_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.0/uprising-recompiled-linux-x64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "uprising-recompiled-macos-arm64.dmg",
+      "size": 20011374,
+      "digest": "sha256:0055a16580618f26d102255135961d613f643367b96bd15fd5c2e53c95bb9bfe",
+      "browser_download_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.0/uprising-recompiled-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2343679d7f13ee1c793501912d55f87e2188f82b31ff007fcdecc006bd4a772b\"",
+    "fetched_at": "2026-12-11T07:25:01.048Z",
+    "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
+    "homepage": "https://recomplauncher.com/game/uprisingrecompiled",
+    "license": null,
+    "topics": [
+      "aarch64",
+      "android",
+      "aot-compiler",
+      "apple-silicon",
+      "game-port",
+      "homebrew",
+      "kid-icarus-uprising",
+      "libnx",
+      "linux",
+      "macos",
+      "nintendo-3ds",
+      "nintendo-switch",
+      "pc-port",
+      "recompilation",
+      "rust",
+      "steam-deck",
+      "vulkan",
+      "windows",
+      "x86-64",
+      "zakuro"
+    ],
+    "pushed_at": "2026-12-10T17:04:14.000Z",
+    "archived": false
+  }
 }

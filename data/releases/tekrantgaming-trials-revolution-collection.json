@@ -1,18 +1,28 @@
 {
   "repository": "TekRantGaming/Trials-ReVolution-Collection",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e1bce23f8647e23458a1cade70e12666c0a23b012a6582a9754cd12127079975\"",
+  "fetched_at": "2026-12-11T13:14:25.124Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Trials: ReVolution Collection v1.0.0",
   "published_at": "2026-10-30T16:30:07.000Z",
   "assets": [
     {
       "name": "TrialsCollection-v1.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 77582691,
+      "digest": "sha256:23dc80121a14902c67358b56fd50895575e0ae3b2bc48c655cac987da869ba8c",
       "browser_download_url": "https://github.com/TekRantGaming/Trials-ReVolution-Collection/releases/download/v1.0.0/TrialsCollection-v1.0.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c96b2f5b22b7b79b7dd58da7af780e2d8f9bcbbadf809e90731e8f3d6e3aff15\"",
+    "fetched_at": "2026-12-11T07:41:32.249Z",
+    "description": "Trials HD, Trials Evolution and Trials Fusion on PC, recompiled from the Xbox 360 games, with their DLC, in one launcher",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-03T21:12:13.000Z",
+    "archived": false
+  }
 }

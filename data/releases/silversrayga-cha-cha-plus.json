@@ -1,18 +1,35 @@
 {
   "repository": "SilversRayGA/Cha-Cha-Plus",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"764d9798a52d80681e7f748395d15a2e9ae960235c7929b61ba878fc5f976591\"",
+  "fetched_at": "2026-12-11T13:13:48.761Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "v0.4.0 - ultrawide, GamePad touch, Charm Table Fix (experimental)",
   "published_at": "2026-11-11T04:58:26.000Z",
   "assets": [
     {
       "name": "Cha-Cha-0.4.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 25398722,
+      "digest": "sha256:31260fc9f480d60b12aa8b7d7344459ca2850afd258cfabf4df733cd4f8357b4",
       "browser_download_url": "https://github.com/SilversRayGA/Cha-Cha-Plus/releases/download/v0.4.0/Cha-Cha-0.4.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Cha-Cha-0.4.0-linux-x86_64.tar.gz",
+      "size": 76729502,
+      "digest": "sha256:76e7067cac05833332153e5812829eee31162ddddf481cf06dd8e1ab67452267",
+      "browser_download_url": "https://github.com/SilversRayGA/Cha-Cha-Plus/releases/download/v0.4.0/Cha-Cha-0.4.0-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6b87edfb4dd746645d37b85d9c2c90e89a88d8d9916b6ebbeb1a10d473c7c20c\"",
+    "fetched_at": "2026-12-11T07:40:00.727Z",
+    "description": "Cha-Cha Fork adding Mod support, optional Mods, local coop and more. Bring your own dump.  AI Assisted",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-14T20:36:53.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "jorio/OttoMatic",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"aa9f721f8acf890157b3638d1e6826d9506dfcdb9bd0228b357f7f0b5933b4cb\"",
+  "fetched_at": "2026-12-11T13:10:39.354Z",
   "tag_name": "4.0.1",
-  "name": "4.0.1",
+  "name": "Otto Matic 4.0.1",
   "published_at": "2023-01-31T22:46:58.000Z",
   "assets": [
     {
       "name": "OttoMatic-4.0.1-windows-x64.zip",
-      "size": null,
+      "size": 150333604,
       "digest": null,
       "browser_download_url": "https://github.com/jorio/OttoMatic/releases/download/4.0.1/OttoMatic-4.0.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OttoMatic-4.0.1-linux-aarch64.AppImage",
+      "size": 147633344,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/OttoMatic/releases/download/4.0.1/OttoMatic-4.0.1-linux-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "OttoMatic-4.0.1-mac.dmg",
+      "size": 154645035,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/OttoMatic/releases/download/4.0.1/OttoMatic-4.0.1-mac.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"870d505e0c7af043c458b6536082c14f08860b1d9173765b503a006f55cd6765\"",
+    "fetched_at": "2026-12-11T07:32:13.034Z",
+    "description": "Pangea Software’s Otto Matic 🤖",
+    "homepage": "https://pangeasoft.net/otto",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2025-09-28T10:53:35.000Z",
+    "archived": false
+  }
 }

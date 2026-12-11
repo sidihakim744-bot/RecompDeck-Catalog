@@ -1,18 +1,37 @@
 {
   "repository": "tsapZ/ImaginatorsRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.9.0-beta.9",
-  "name": "v0.9.0-beta.9",
-  "published_at": "2026-12-10T09:03:23.000Z",
+  "fetched_at": "2026-12-11T13:14:50.729Z",
+  "tag_name": "v0.10.0-beta.1",
+  "name": "Imaginators Recompiled 0.10.0-beta.1",
+  "published_at": "2026-12-11T09:34:26.000Z",
   "assets": [
     {
-      "name": "ImaginatorsRecompSetup-0.9.0-beta.9.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/tsapZ/ImaginatorsRecomp/releases/download/v0.9.0-beta.9/ImaginatorsRecompSetup-0.9.0-beta.9.exe",
+      "name": "ImaginatorsRecompSetup-0.10.0-beta.1.exe",
+      "size": 30710606,
+      "digest": "sha256:3ef590f6ec7fb7d6dfb1db846f4bbda5d52996e8b2f42101808ccbeb4a48c20a",
+      "browser_download_url": "https://github.com/tsapZ/ImaginatorsRecomp/releases/download/v0.10.0-beta.1/ImaginatorsRecompSetup-0.10.0-beta.1.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"72092df5e60a261f9e137dea317e763d1048beccfe7c1d92b081ff946a5540c8\"",
+    "fetched_at": "2026-12-11T07:42:34.858Z",
+    "description": "Unofficial native Windows port of Skylanders: Imaginators (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "pc-port",
+      "portal-of-power",
+      "recompilation",
+      "rexglue",
+      "skylanders",
+      "static-recompilation",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-10T09:03:22.000Z",
+    "archived": false
+  }
 }

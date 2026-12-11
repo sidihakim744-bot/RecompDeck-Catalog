@@ -1,25 +1,35 @@
 {
   "repository": "salman95/BattleHunterRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c8dc82d003f4eba77f3fcd389800c8f5c8d0e236744af29a4bf51b9169b7d4bd\"",
+  "fetched_at": "2026-12-11T13:13:31.150Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "Battle Hunter Recompiled v0.2.2",
   "published_at": "2026-11-11T02:45:11.000Z",
   "assets": [
     {
       "name": "bh-0.2.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30460732,
+      "digest": "sha256:1d61f0969ed3a6d5df64ea109ae4478749a90be1914c9de8ca852152bd9e3ca9",
       "browser_download_url": "https://github.com/salman95/BattleHunterRecomp/releases/download/v0.2.2/bh-0.2.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "bh-0.2.2-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 52533051,
+      "digest": "sha256:2534e993e96b5e64b014ccbc63bf02a1af46de5aa0dd106c882c0af6235845a8",
       "browser_download_url": "https://github.com/salman95/BattleHunterRecomp/releases/download/v0.2.2/bh-0.2.2-linux-x64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9c7ef3d445f95b20d7894215c75b1b69d35d438462795b9d74f78862bdace25f\"",
+    "fetched_at": "2026-12-11T07:39:18.694Z",
+    "description": "A recompilation of an underrated game for the PS1. Recompiles from MIPS to C using psxrecomp.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-11T02:32:26.000Z",
+    "archived": false
+  }
 }

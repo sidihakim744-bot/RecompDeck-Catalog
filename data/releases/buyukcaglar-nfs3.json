@@ -1,18 +1,28 @@
 {
   "repository": "Buyukcaglar/NFS3",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2acbf3e74635865579a4ea93044e86a50d50b4b521f29c0def525221ca1845fe\"",
+  "fetched_at": "2026-12-11T13:08:15.308Z",
   "tag_name": "v1.3.1",
-  "name": "v1.3.1",
+  "name": "NFS3 v1.3.1: headlights without stripes",
   "published_at": "2026-12-07T23:23:48.000Z",
   "assets": [
     {
       "name": "NFS3-v1.3.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7252491,
+      "digest": "sha256:6f61e9ecea882184d8502fb5cacf61b8688d9cd169e37e112cf75169eb1617d0",
       "browser_download_url": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.1/NFS3-v1.3.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"02f085ec96ea95c8513c76b94983c1a3f587908023750db679a57b200f17da43\"",
+    "fetched_at": "2026-12-11T07:26:16.337Z",
+    "description": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-07T23:23:47.000Z",
+    "archived": false
+  }
 }

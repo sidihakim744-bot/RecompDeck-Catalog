@@ -1,18 +1,45 @@
 {
   "repository": "murkantor/Project-Midas",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b6c1c02bd8693009714c4f166dc9e9411b06efd9de2b1b0d713606b6a5119648\"",
+  "fetched_at": "2026-12-11T13:11:59.511Z",
   "tag_name": "1.0.2b",
-  "name": "1.0.2b",
+  "name": "Project Midas 1.0.2b",
   "published_at": "2026-10-23T10:15:03.000Z",
   "assets": [
     {
       "name": "ProjectMidas-v1.0.2b-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 7208857,
+      "digest": "sha256:447b95c7f4947ad692fee9f4072509ecb055fc3cbe9862c7b5ca7a3ba555e16f",
       "browser_download_url": "https://github.com/murkantor/Project-Midas/releases/download/1.0.2b/ProjectMidas-v1.0.2b-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ProjectMidas-v1.0.2b-steamdeck.zip",
+      "size": 6786725,
+      "digest": "sha256:9e51f70cc4d42de16d31aacf0137e3096c5d38e00530555419ef347b472a4613",
+      "browser_download_url": "https://github.com/murkantor/Project-Midas/releases/download/1.0.2b/ProjectMidas-v1.0.2b-steamdeck.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"be86e5fffb685150f1ea8e074e202e57b2af041e0bcaf922ef135ee3f208e921\"",
+    "fetched_at": "2026-12-11T07:35:31.188Z",
+    "description": "PC port of GE for Windows and Linux, built from the N64 decompilation. Widescreen, mouse look, modern controller support and in-game settings. Co-op, netplay and mods in development.",
+    "homepage": "https://discord.gg/Hb8tUsaHrW",
+    "license": null,
+    "topics": [
+      "decompilation",
+      "game-port",
+      "goldeneye",
+      "goldeneye-007",
+      "n64",
+      "opengl",
+      "pc-port",
+      "retrogaming",
+      "sdl2"
+    ],
+    "pushed_at": "2026-11-08T03:07:50.000Z",
+    "archived": false
+  }
 }

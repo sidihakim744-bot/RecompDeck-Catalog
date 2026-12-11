@@ -1,18 +1,50 @@
 {
   "repository": "chrissotraidis/bluewake",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5609f6391f2ac748fc91465e5f76411d4b3ea6180ee45c197aaaf8c91feded0b\"",
+  "fetched_at": "2026-12-11T13:08:26.392Z",
   "tag_name": "v0.13.0",
-  "name": "v0.13.0",
+  "name": "BlueWake 0.13.0",
   "published_at": "2026-12-01T08:42:03.000Z",
   "assets": [
     {
       "name": "BlueWake-v0.13.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 232616283,
+      "digest": "sha256:04d187463d0117590a57c7fac0fce4deb9b32a76dbf7c48f74ec2c6bf77f7972",
       "browser_download_url": "https://github.com/chrissotraidis/bluewake/releases/download/v0.13.0/BlueWake-v0.13.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BlueWake-v0.13.0-linux-x86_64.AppImage",
+      "size": 261474808,
+      "digest": "sha256:674753d8a4a7c9cfd28b314436a33e4ad20474179fee195a5a08cca4678151b8",
+      "browser_download_url": "https://github.com/chrissotraidis/bluewake/releases/download/v0.13.0/BlueWake-v0.13.0-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e9ab4b54261df21ee814254809d8b95903fb5737941d12e7c54a9bbfb7bc458f\"",
+    "fetched_at": "2026-12-11T07:26:43.629Z",
+    "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
+    "homepage": "https://github.com/chrissotraidis/bluewake/releases/latest",
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "game-port",
+      "gamecube",
+      "ios",
+      "ipad",
+      "ipados",
+      "iphone",
+      "linux",
+      "macos",
+      "padmint",
+      "static-recompilation",
+      "wind-waker",
+      "windows",
+      "zelda"
+    ],
+    "pushed_at": "2026-12-11T07:20:58.000Z",
+    "archived": false
+  }
 }

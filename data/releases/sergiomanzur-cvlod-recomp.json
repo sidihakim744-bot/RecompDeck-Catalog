@@ -1,25 +1,35 @@
 {
   "repository": "sergiomanzur/cvlod_recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bc83dd6218a85f533d2e2d5d84b06723df9b2674cff1435cd10de1abcfdbbf5e\"",
+  "fetched_at": "2026-12-11T13:13:41.614Z",
   "tag_name": "v0.2.31",
-  "name": "v0.2.31",
+  "name": "v0.2.31 - Android S24 fixes + Windows build",
   "published_at": "2026-09-29T21:36:59.000Z",
   "assets": [
     {
       "name": "LodRecomp-v0.2.31-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 29538398,
+      "digest": "sha256:24ae3fe6f9768b33a9eb1f41e7f3be0b6aa92ed491d3a0287fd0359db6ac82fe",
       "browser_download_url": "https://github.com/sergiomanzur/cvlod_recomp/releases/download/v0.2.31/LodRecomp-v0.2.31-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "LodRecomp-v0.2.31-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 87859195,
+      "digest": "sha256:231eddb4da8616e6fde1b9948fe774ac128c80eafd04099c70c79bd32bb91eeb",
       "browser_download_url": "https://github.com/sergiomanzur/cvlod_recomp/releases/download/v0.2.31/LodRecomp-v0.2.31-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"97e01149d7ca822b6a9165838a172f51adabc211d8d344f77a661c5a61cf352a\"",
+    "fetched_at": "2026-12-11T07:39:44.830Z",
+    "description": "Recompile Castlevania: Legacy of Darkness (N64) into a native executable using N64Recomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-09-29T21:37:38.000Z",
+    "archived": false
+  }
 }

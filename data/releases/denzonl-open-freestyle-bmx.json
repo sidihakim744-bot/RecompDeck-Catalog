@@ -1,25 +1,35 @@
 {
   "repository": "DenzoNL/open-freestyle-bmx",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"051ac32223baa5eae28d031c8723eeb7aefb6a1cff8f97dff5af106e32043231\"",
+  "fetched_at": "2026-12-11T13:08:53.251Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Open Freestyle BMX 0.1.0",
   "published_at": "2026-11-09T17:21:12.000Z",
   "assets": [
     {
       "name": "OpenFreestyleBMX-0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2868050,
+      "digest": "sha256:3113f078c703e4899ece16f5ddd6708d27ee3ac393771d0a72fe96ba1604fc33",
       "browser_download_url": "https://github.com/DenzoNL/open-freestyle-bmx/releases/download/v0.1.0/OpenFreestyleBMX-0.1.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "OpenFreestyleBMX-0.1.0-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 19525620,
+      "digest": "sha256:febb4c7c2f7912d690f8651704f3dfcbdcd7ab02c40a88eb4cdb5d01c186d477",
       "browser_download_url": "https://github.com/DenzoNL/open-freestyle-bmx/releases/download/v0.1.0/OpenFreestyleBMX-0.1.0-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"22fc7bcf5b745d6688f5c5a87657bbb455d0c1e8b3b3cdc898f61f4f2ddf63eb\"",
+    "fetched_at": "2026-12-11T07:27:48.043Z",
+    "description": "A native, open-source port of the 2000 PC BMX classic: fully rewritten in C, verified against the original, 64-bit, SDL3. Windows and Android, any resolution and frame rate. Requires your own copy of the game.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-09T17:20:56.000Z",
+    "archived": false
+  }
 }

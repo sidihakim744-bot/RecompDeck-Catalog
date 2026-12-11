@@ -1,18 +1,28 @@
 {
   "repository": "Fraudware/FUA3",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c24a032620b5544139c6e4dcc0e421f55113c2d9436bfb2d7af8d615f33a4c0c\"",
+  "fetched_at": "2026-12-11T13:09:34.719Z",
   "tag_name": "v1.1.4",
-  "name": "v1.1.4",
+  "name": "FUA3 1.1.4",
   "published_at": "2026-12-06T22:52:33.000Z",
   "assets": [
     {
-      "name": "FUA3-dev-libs.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Fraudware/FUA3/releases/download/v1.1.4/FUA3-dev-libs.zip",
+      "name": "FUA3-1.1.4.zip",
+      "size": 344344307,
+      "digest": "sha256:388276c2abf14043774b91cd5039ada881dd2d799952d34d61119e0902b84cdc",
+      "browser_download_url": "https://github.com/Fraudware/FUA3/releases/download/v1.1.4/FUA3-1.1.4.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"87f3c9edc9e0e2fde606cb97059b11a9472418e54856a9923f6b29f077e89000\"",
+    "fetched_at": "2026-12-11T07:29:27.164Z",
+    "description": "Fraudware's Ultimate Alliance 3: a native Windows PC version of Marvel Ultimate Alliance 3 (bring your own game dump)",
+    "homepage": null,
+    "license": "Apache-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T22:52:32.000Z",
+    "archived": false
+  }
 }

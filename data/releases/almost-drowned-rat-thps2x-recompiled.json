@@ -1,18 +1,49 @@
 {
   "repository": "almost-drowned-rat/THPS2X-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"511220ca927eb9fcea55313e662b3ec29af859b5e05d28b12decb92c916dd357\"",
+  "fetched_at": "2026-12-11T13:07:40.620Z",
   "tag_name": "v2.0.2",
-  "name": "v2.0.2",
+  "name": "THPS 2X Recompiled v2.0.2",
   "published_at": "2026-11-25T11:49:26.000Z",
   "assets": [
     {
       "name": "THPS2X-Recompiled-v2.0.2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 97148600,
+      "digest": "sha256:3c391aabb7b56f479e5a98c06a0678a391fdf5a24f6e768764d5e257fc13f8f0",
       "browser_download_url": "https://github.com/almost-drowned-rat/THPS2X-Recompiled/releases/download/v2.0.2/THPS2X-Recompiled-v2.0.2-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "THPS2X-Recompiled-v2.0.2-Linux-x86_64.tar.gz",
+      "size": 74499750,
+      "digest": "sha256:5a3b2ecc1295b5a147f5e731e877f637803de4761101ba23b5733bbba9c8f575",
+      "browser_download_url": "https://github.com/almost-drowned-rat/THPS2X-Recompiled/releases/download/v2.0.2/THPS2X-Recompiled-v2.0.2-Linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8ad185dcf22ca9f90724f040020eaed3d5c506d79510f5d8887f3d87acee3875\"",
+    "fetched_at": "2026-12-11T07:24:49.347Z",
+    "description": "Static recompilation of Tony Hawk's Pro Skater 2X (Xbox, USA) to native PC code with a Vulkan renderer",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "linux",
+      "recomp",
+      "retro-gaming",
+      "sdl3",
+      "source-port",
+      "static-recompilation",
+      "thps",
+      "thps2x",
+      "tony-hawk",
+      "tony-hawks-pro-skater",
+      "vulkan",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-04T11:55:22.000Z",
+    "archived": false
+  }
 }

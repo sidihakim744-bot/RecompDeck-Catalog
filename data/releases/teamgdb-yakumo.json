@@ -1,18 +1,59 @@
 {
   "repository": "TeamGDB/Yakumo",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fbcb6752b5da1e16548f03b2216c37f2f758f135f0fabbd2b25c69b146c1090f\"",
+  "fetched_at": "2026-12-11T13:14:19.481Z",
   "tag_name": "v0.7.5",
-  "name": "v0.7.5",
+  "name": "Yakumo v0.7.5",
   "published_at": "2026-10-13T03:23:39.000Z",
   "assets": [
     {
       "name": "yakumo-0.7.5-windows-x86_64-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 220399914,
+      "digest": "sha256:7927e3f1e30afcd6f908038ced4a9c99ca58c92510920ec9f36a7b2b1d2ed69c",
       "browser_download_url": "https://github.com/TeamGDB/Yakumo/releases/download/v0.7.5/yakumo-0.7.5-windows-x86_64-portable.zip",
       "platform": "windows"
+    },
+    {
+      "name": "yakumo-0.7.5-linux-x86_64.flatpak",
+      "size": 100104488,
+      "digest": "sha256:9a048b957da2b60cada6591e7d02365ee432f6db015c4e435bf9b6d04498be62",
+      "browser_download_url": "https://github.com/TeamGDB/Yakumo/releases/download/v0.7.5/yakumo-0.7.5-linux-x86_64.flatpak",
+      "platform": "linux"
+    },
+    {
+      "name": "yakumo-0.7.5-macos-arm64.zip",
+      "size": 202846463,
+      "digest": "sha256:28749ee93895a11d778107db74fc69818e474f409f4922f5c64009eec9c3641f",
+      "browser_download_url": "https://github.com/TeamGDB/Yakumo/releases/download/v0.7.5/yakumo-0.7.5-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "yakumo-0.7.5-android-arm64.apk",
+      "size": 203370327,
+      "digest": "sha256:75b90649a419336d1fa8d9b6d88c9f2226ab1506975f931dad5ac9d53c9bb7aa",
+      "browser_download_url": "https://github.com/TeamGDB/Yakumo/releases/download/v0.7.5/yakumo-0.7.5-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b6e31819555a27e4dc34d60ee5c50b694da6d3b1fcc075f568fb1904ead5311e\"",
+    "fetched_at": "2026-12-11T07:41:18.195Z",
+    "description": "Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of the game.",
+    "homepage": "https://teamgdb.github.io/Yakumo/",
+    "license": "MIT",
+    "topics": [
+      "allegrex",
+      "cpp20",
+      "mips",
+      "playstation-portable",
+      "psp",
+      "recompilation",
+      "sdl3",
+      "static-recompilation",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-10T18:35:04.000Z",
+    "archived": false
+  }
 }

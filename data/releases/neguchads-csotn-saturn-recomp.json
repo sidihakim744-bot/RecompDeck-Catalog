@@ -1,18 +1,28 @@
 {
   "repository": "Neguchads/csotn-saturn-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:12:08.278Z",
   "tag_name": "v0.1.0-preview",
-  "name": "v0.1.0-preview",
+  "name": "v0.1.0-preview — Windows source/bootstrap developer package",
   "published_at": "2026-11-22T00:22:13.000Z",
   "assets": [
     {
       "name": "Csotn-Saturn-v0.1.0-preview-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8345123,
+      "digest": "sha256:22962b0e086e560770a2ba84c72093f6ed8518c8197e37892f0c021aad6c5247",
       "browser_download_url": "https://github.com/Neguchads/csotn-saturn-recomp/releases/download/v0.1.0-preview/Csotn-Saturn-v0.1.0-preview-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fd95f0c3f45a4f77e3c256702112df2f31f9f7623b0ddb0462f86132ec0e4665\"",
+    "fetched_at": "2026-12-11T07:35:52.957Z",
+    "description": "Port experimental nativo de Castlevania Symphony of the Night Saturn: motor, recompilador, ferramentas e testes; sem arquivos do jogo.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T02:05:25.000Z",
+    "archived": false
+  }
 }

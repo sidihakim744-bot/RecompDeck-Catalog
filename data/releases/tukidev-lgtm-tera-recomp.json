@@ -1,18 +1,35 @@
 {
   "repository": "tukidev-lgtm/Tera-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"060a714db99f4a8a13c70ea52b2ea34217709e8ab7969e2673afd72c8aaac453\"",
+  "fetched_at": "2026-12-11T13:14:54.446Z",
   "tag_name": "v0.5.1",
-  "name": "v0.5.1",
+  "name": "Tera Recomp 0.5.1",
   "published_at": "2026-11-27T02:30:55.000Z",
   "assets": [
     {
       "name": "Tera-Setup-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 145267971,
+      "digest": "sha256:55dcfb49b5f47f5e68ae0a322b26c3eceedf4a04dbff932c89c5b788f2337461",
       "browser_download_url": "https://github.com/tukidev-lgtm/Tera-recomp/releases/download/v0.5.1/Tera-Setup-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Tera-Setup-x86_64.AppImage",
+      "size": 228755960,
+      "digest": "sha256:2254831f2816a84a296aee72d96fe8d1ad8a8e51e720f3438a3a67ebdc6eeef4",
+      "browser_download_url": "https://github.com/tukidev-lgtm/Tera-recomp/releases/download/v0.5.1/Tera-Setup-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"348ffbfe7af45b5f87c44c21d294e9e2a3b5f23f1f76a00d6b3615167eb77895\"",
+    "fetched_at": "2026-12-11T07:42:40.577Z",
+    "description": "pokemon scarlet native port",
+    "homepage": "https://x.com/Tukidev",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-27T02:30:54.000Z",
+    "archived": false
+  }
 }

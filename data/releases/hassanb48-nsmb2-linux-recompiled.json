@@ -1,18 +1,38 @@
 {
   "repository": "HassanB48/nsmb2-linux-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3e4b43da81b5e88b340498fc97c818065b3b1103866f6bed908569800c873bb3\"",
+  "fetched_at": "2026-12-11T13:09:59.477Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Linux build v1.0.0",
   "published_at": "2026-11-22T21:34:56.000Z",
   "assets": [
     {
       "name": "NSMB2-Linux-x64-1.0.0.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 77139,
+      "digest": "sha256:fdb04e17f19fc8cfcd805cf903c880eebafe23688608c27504b22f0c8e1a29a7",
       "browser_download_url": "https://github.com/HassanB48/nsmb2-linux-recompiled/releases/download/v1.0.0/NSMB2-Linux-x64-1.0.0.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6aa95dff323a0d534c0e27ffa092a0809a7c3455c3d739a050eac786233dec80\"",
+    "fetched_at": "2026-12-11T07:30:34.720Z",
+    "description": "Linux build of the New Super Mario Bros. 2 recompiled port (European 3DS release): cross-compiles the Windows x64 game with LLVM-MinGW and plays it through Proton or Wine. Bring your own cartridge — no game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "cross-compilation",
+      "linux",
+      "llvm-mingw",
+      "new-super-mario-bros-2",
+      "nintendo-3ds",
+      "proton",
+      "recompilation",
+      "recomplauncher",
+      "wine"
+    ],
+    "pushed_at": "2026-11-22T22:16:25.000Z",
+    "archived": false
+  }
 }

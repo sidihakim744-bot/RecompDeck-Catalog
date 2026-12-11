@@ -1,25 +1,35 @@
 {
   "repository": "team-hippodrome/stadion",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b4c4129d08b1d405643ead1b9ff9a6a89931c85f597662022be4dceb8093a8e1\"",
+  "fetched_at": "2026-12-11T13:14:19.114Z",
   "tag_name": "v0.0.20",
   "name": "v0.0.20",
   "published_at": "2026-12-03T16:04:33.000Z",
   "assets": [
     {
       "name": "stadion-windows-x64-v0.0.20.zip",
-      "size": null,
-      "digest": null,
+      "size": 10185054,
+      "digest": "sha256:9a84b5cb2caaaba2da1ea0213741e0fed84758796828dbb0d1e0bf797f355e0d",
       "browser_download_url": "https://github.com/team-hippodrome/stadion/releases/download/v0.0.20/stadion-windows-x64-v0.0.20.zip",
       "platform": "windows"
     },
     {
-      "name": "stadion-android-arm64-v0.0.17-debug.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/team-hippodrome/stadion/releases/download/v0.0.20/stadion-android-arm64-v0.0.17-debug.apk",
-      "platform": "android"
+      "name": "stadion-linux-x86_64-v0.0.20.AppImage",
+      "size": 30448120,
+      "digest": "sha256:dae62e58382f790f54224d884f9fd9a379a98691a5f601a84f16208ebad2eeb3",
+      "browser_download_url": "https://github.com/team-hippodrome/stadion/releases/download/v0.0.20/stadion-linux-x86_64-v0.0.20.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ffd28adace2886f4b6e35af7298c99fcc170c5f45e505d5ab304aa57acca783d\"",
+    "fetched_at": "2026-12-11T07:41:17.304Z",
+    "description": "stadion: a native N64 game port for Windows, macOS, Linux and Android, with local multiplayer, Transfer Pak support and a built-in Game Boy Tower.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T05:36:58.000Z",
+    "archived": false
+  }
 }

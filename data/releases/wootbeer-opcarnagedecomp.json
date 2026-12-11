@@ -1,41 +1,42 @@
 {
   "repository": "wootbeer/opcarnagedecomp",
-  "etag": "W/\"27929355b5416e77f1d3fcfe0c40a57050f63669647bae3cba75440de0f062ce\"",
-  "fetched_at": "2026-12-10T21:43:24.284Z",
-  "tag_name": "v0.3.2",
-  "name": "0.3.2",
-  "published_at": "2026-11-28T18:35:40.000Z",
+  "etag": "W/\"7e85e350eb83497058e329a8f717e614b3942c25d0524f8fb8abd12a299a0730\"",
+  "fetched_at": "2026-12-11T13:15:25.103Z",
+  "tag_name": "v0.3.3",
+  "name": "0.3.3",
+  "published_at": "2026-12-11T00:34:16.000Z",
   "assets": [
     {
-      "name": "opcarnage-0.3.2-windows-x64.zip",
-      "size": 1338064,
-      "digest": "sha256:a329a308d2d02d4ed277f397e3e09b6228bdaa27b1159b4f15d5c68aceecae04",
-      "browser_download_url": "https://github.com/wootbeer/opcarnagedecomp/releases/download/v0.3.2/opcarnage-0.3.2-windows-x64.zip",
+      "name": "opcarnage-0.3.3-windows-x64.zip",
+      "size": 1340056,
+      "digest": "sha256:dd1405e5f59d4f34ac0888b77a498e82a8a78151b3558896de0d17e9807e7df9",
+      "browser_download_url": "https://github.com/wootbeer/opcarnagedecomp/releases/download/v0.3.3/opcarnage-0.3.3-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "opcarnage-0.3.2-linux-x64.tar.gz",
-      "size": 1308068,
-      "digest": "sha256:3d1aa127acd5662b9c4feaef1a32d203304852b7531a19a97301dd8ba758575c",
-      "browser_download_url": "https://github.com/wootbeer/opcarnagedecomp/releases/download/v0.3.2/opcarnage-0.3.2-linux-x64.tar.gz",
+      "name": "opcarnage-0.3.3-linux-x64.tar.gz",
+      "size": 1308856,
+      "digest": "sha256:07ce57ec4b143bbd79c0470f85c9cab6199aaba1df1b8259e6e25221ee14c913",
+      "browser_download_url": "https://github.com/wootbeer/opcarnagedecomp/releases/download/v0.3.3/opcarnage-0.3.3-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "opcarnage-0.3.2-arm64-v8a-release.apk",
-      "size": 444976,
-      "digest": "sha256:95ce2b30ed1a318d3240bd9b51031ee82cf8ec52a47661b4370075197c54b12b",
-      "browser_download_url": "https://github.com/wootbeer/opcarnagedecomp/releases/download/v0.3.2/opcarnage-0.3.2-arm64-v8a-release.apk",
+      "name": "opcarnage-0.3.3-arm64-v8a-release.apk",
+      "size": 466306,
+      "digest": "sha256:8a8d2857005572005c22ec5b35c23c9cc74efd7274ff367e3a74d3853e24455e",
+      "browser_download_url": "https://github.com/wootbeer/opcarnagedecomp/releases/download/v0.3.3/opcarnage-0.3.3-arm64-v8a-release.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"469457c1b516fb4ea50f9149752f869e2d332ebdc845a0b3131c8d2f15307e9e\"",
-    "fetched_at": "2026-12-10T21:43:24.284Z",
+    "etag": "W/\"1cda9cd2a8961792a73686667e5e4a3413394caf04794a2315300e811e7db8a8\"",
+    "fetched_at": "2026-12-11T13:15:25.103Z",
     "description": "Operation Carnage DOS Decomp and Port",
     "homepage": null,
     "license": null,
     "topics": [],
-    "pushed_at": "2026-11-28T18:35:40.000Z"
+    "pushed_at": "2026-12-11T00:34:16.000Z",
+    "archived": false
   }
 }

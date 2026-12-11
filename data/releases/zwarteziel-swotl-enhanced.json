@@ -1,18 +1,28 @@
 {
   "repository": "Zwarteziel/SWOTL.Enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b21b875cc868be371060b70be9289c070c289a0259fe7cdbba86ee5994d38ed0\"",
+  "fetched_at": "2026-12-11T13:16:14.866Z",
   "tag_name": "v01.39",
-  "name": "v01.39",
+  "name": "SWOTL Enhanced v0.1.39",
   "published_at": "2026-11-28T18:19:41.000Z",
   "assets": [
     {
       "name": "SWOTL-Enhanced-v0.1.39.zip",
-      "size": null,
-      "digest": null,
+      "size": 1379951,
+      "digest": "sha256:9fc05a8fc296cd2cde393a9ede05d38b66b788ff4feed26672500d9752e780a3",
       "browser_download_url": "https://github.com/Zwarteziel/SWOTL.Enhanced/releases/download/v01.39/SWOTL-Enhanced-v0.1.39.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c3a082a62715be791930817dc132d7c4fb72fe74eea179bf5ac27e6d427bb696\"",
+    "fetched_at": "2026-12-11T13:16:14.866Z",
+    "description": "SWOTL Enhanced enables you to use your own files to play the 1991 MS-DOS game Secret Weapons of the Luftwaffe on Windows.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-28T18:38:53.000Z",
+    "archived": false
+  }
 }

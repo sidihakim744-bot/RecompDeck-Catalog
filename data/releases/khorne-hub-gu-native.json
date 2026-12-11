@@ -1,25 +1,35 @@
 {
   "repository": "khorne-hub/gu-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5d7b0ae0477b3ae2509836857b71a8d7dfd8110cc788b1f48842c7d179db850a\"",
+  "fetched_at": "2026-12-11T13:10:56.586Z",
   "tag_name": "v1.0.2.7",
-  "name": "v1.0.2.7",
+  "name": "1.0.2.7",
   "published_at": "2026-12-10T02:32:44.000Z",
   "assets": [
     {
       "name": "MHGU-PC-1.0.2.7.zip",
-      "size": null,
-      "digest": null,
+      "size": 72878915,
+      "digest": "sha256:cf287e0db00d647867c99f408af1c54049f1f5df73c0d592d25f2b94d2a39bbe",
       "browser_download_url": "https://github.com/khorne-hub/gu-native/releases/download/v1.0.2.7/MHGU-PC-1.0.2.7.zip",
       "platform": "windows"
     },
     {
       "name": "MHGU-1.0.2.7.apk",
-      "size": null,
-      "digest": null,
+      "size": 8748948,
+      "digest": "sha256:1a195e551ca2ae69ca274a3c6576592459b22a9b5b3e9fb909e4cdf2fe55adfb",
       "browser_download_url": "https://github.com/khorne-hub/gu-native/releases/download/v1.0.2.7/MHGU-1.0.2.7.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c7637ce232d37fa4338e9ba949c8dd576c0ae774150a08aec981227e9b2e4dfa\"",
+    "fetched_at": "2026-12-11T07:32:56.716Z",
+    "description": "Native Android port with touch controls. Bring your own copy of the game.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T02:32:31.000Z",
+    "archived": false
+  }
 }

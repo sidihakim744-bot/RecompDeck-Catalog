@@ -1,18 +1,48 @@
 {
   "repository": "finalpantasy/new-pokemon-snap-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.4.0",
-  "name": "v1.4.0",
-  "published_at": "2026-11-21T14:59:39.000Z",
+  "etag": "W/\"258f8e6596ccb75463e1e4ae57b59b42d60f4798db49d7681d5ba74331a29711\"",
+  "fetched_at": "2026-12-11T13:09:30.414Z",
+  "tag_name": "v1.5.0",
+  "name": "Snap Recomp 1.5.0",
+  "published_at": "2026-12-10T18:38:43.000Z",
   "assets": [
     {
       "name": "SnapRecomp.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/finalpantasy/new-pokemon-snap-recomp/releases/download/v1.4.0/SnapRecomp.exe",
+      "size": 64970293,
+      "digest": "sha256:5a8e983ca1bcfa6b041e218887ee2a2dfe2692e3b70f35b7aefd9a3b55a23265",
+      "browser_download_url": "https://github.com/finalpantasy/new-pokemon-snap-recomp/releases/download/v1.5.0/SnapRecomp.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6a86afac87c7a1f5f63be882c299a6c74127212054dc94cb62e354941764229b\"",
+    "fetched_at": "2026-12-11T07:29:16.495Z",
+    "description": "New Pokémon Snap Switch Recomp: native Windows PC static recompilation (recomp) that works with your own copy of the game, version 2.0.1. 4K, 144 fps, DLSS/FSR, HD texture upscaling and mods. Code only: no game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "4k",
+      "aarch64",
+      "decompilation",
+      "dlss",
+      "fsr",
+      "hd-textures",
+      "native-port",
+      "new-pokemon-snap",
+      "nintendo-switch",
+      "pc-port",
+      "pokemon",
+      "pokemon-snap",
+      "pokemon-snap-recomp",
+      "recomp",
+      "reverse-engineering",
+      "static-recompilation",
+      "switch-recomp",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T20:22:42.000Z",
+    "archived": false
+  }
 }

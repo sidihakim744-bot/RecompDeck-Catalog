@@ -1,18 +1,48 @@
 {
   "repository": "HayatoG/tlg_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e2a563aaf735b4eb6f78a57a7e87692fe93c27af80a73bf1d9f91524a07f87c2\"",
+  "fetched_at": "2026-12-11T13:10:00.043Z",
   "tag_name": "v2026.11.14-ee3327d",
-  "name": "v2026.11.14-ee3327d",
+  "name": "v2026.11.14-ee3327d (2026-11-14 · ee3327d)",
   "published_at": "2026-11-14T21:30:45.000Z",
   "assets": [
     {
       "name": "tlg-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 146560878,
+      "digest": "sha256:08fdff781d79ec1d9ed0351b7010024e850b3fbd37257eff70f3876a7be2863c",
       "browser_download_url": "https://github.com/HayatoG/tlg_pc/releases/download/v2026.11.14-ee3327d/tlg-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "tlg-linux-x86_64.tar.gz",
+      "size": 81011793,
+      "digest": "sha256:0b78a7c301fe40339d022cc93affde14675c1284bdbc7c1c90329b5238df3753",
+      "browser_download_url": "https://github.com/HayatoG/tlg_pc/releases/download/v2026.11.14-ee3327d/tlg-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a9c6fe532bdbeab22da08b07a4f7d06c8be503d23667af0eeea6f19cac39c2ae\"",
+    "fetched_at": "2026-12-11T07:30:36.217Z",
+    "description": "Native PC port (Linux/Windows) of The Last Guardian (PS4, CUSA03627) — runs your own game dump; no game or firmware files included. Mouse/keyboard, optional 60 FPS, SMAA/CAS filters. | Port nativo para PC de The Last Guardian — usa o seu próprio dump.",
+    "homepage": "https://www.youtube.com/@hayatog-dev",
+    "license": null,
+    "topics": [
+      "game-preservation",
+      "homebrew",
+      "japan-studio",
+      "linux",
+      "native-port",
+      "pc-port",
+      "playstation-4",
+      "ps4",
+      "shadps4",
+      "the-last-guardian",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-04T04:31:07.000Z",
+    "archived": false
+  }
 }

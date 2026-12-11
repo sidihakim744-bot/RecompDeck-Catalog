@@ -1,18 +1,28 @@
 {
   "repository": "wanszai/Scud-Race",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5443198c0f895e3414f901f47136a8339ad504f9c886278bfd22c140f5419eff\"",
+  "fetched_at": "2026-12-11T13:15:12.806Z",
   "tag_name": "0.0.17",
   "name": "0.0.17",
   "published_at": "2026-11-07T21:39:37.000Z",
   "assets": [
     {
       "name": "ScudRace-PC.zip",
-      "size": null,
-      "digest": null,
+      "size": 8183203,
+      "digest": "sha256:b8e697589c2cb017995fe0246276c9a9abc86cc694cc75c3a04d5f446296bc5e",
       "browser_download_url": "https://github.com/wanszai/Scud-Race/releases/download/0.0.17/ScudRace-PC.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a3b77cd376f2170d3edc6adee492a483f228658f46e392d8fe8937209b814015\"",
+    "fetched_at": "2026-12-11T07:43:26.184Z",
+    "description": "Scud Race PC, X360 and XSX.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-07T21:39:37.000Z",
+    "archived": false
+  }
 }

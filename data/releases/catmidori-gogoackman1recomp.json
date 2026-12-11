@@ -1,18 +1,35 @@
 {
   "repository": "catmidori/gogoackman1recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b54660610d878f9f8343f8754cffa6ed66722b9ac7b1e97ab95e568f9605eebe\"",
+  "fetched_at": "2026-12-11T13:08:21.773Z",
   "tag_name": "v1.0.1",
   "name": "v1.0.1",
   "published_at": "2026-11-20T21:59:01.000Z",
   "assets": [
     {
       "name": "GoGoAckmanRecompiled-1.0.1-Windows-x86-64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4158100,
+      "digest": "sha256:af38342a618fa45c64dfa5c5f153589008936235d282369750e0c6f1a7e73492",
       "browser_download_url": "https://github.com/catmidori/gogoackman1recomp/releases/download/v1.0.1/GoGoAckmanRecompiled-1.0.1-Windows-x86-64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GoGoAckmanRecompiled-1.0.1-Linux-x86_64.flatpak",
+      "size": 3282112,
+      "digest": "sha256:995ee47bfc219e177f347b1827b1831ff504ba70583444dd307953d972d45e80",
+      "browser_download_url": "https://github.com/catmidori/gogoackman1recomp/releases/download/v1.0.1/GoGoAckmanRecompiled-1.0.1-Linux-x86_64.flatpak",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f650e48d88afe036af10d4d981759908958d188ca97ffc1d82b5888e02c08d6d\"",
+    "fetched_at": "2026-12-11T07:26:33.019Z",
+    "description": "Static recompilation version of Go Go Ackman for the SNES made using the Snesercomp project, from https://github.com/RetroPortingToolKit/snesrecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-20T21:59:01.000Z",
+    "archived": false
+  }
 }

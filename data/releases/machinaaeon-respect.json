@@ -1,18 +1,28 @@
 {
   "repository": "MachinaAeon/RESPeCt",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2e220c5ba422ee19611b611f95242b6d933d623630bdca6ff7eb5f2f88bbcd63\"",
+  "fetched_at": "2026-12-11T13:11:21.025Z",
   "tag_name": "v0.4.5",
-  "name": "v0.4.5",
+  "name": "RESPeCt v0.4.5",
   "published_at": "2026-12-07T07:17:17.000Z",
   "assets": [
     {
       "name": "RESPeCt.zip",
-      "size": null,
-      "digest": null,
+      "size": 1843836,
+      "digest": "sha256:c0b6e2ffeb72e76763db8475449192c3be41a40fdfa1d0d1dab5afd78836ad65",
       "browser_download_url": "https://github.com/MachinaAeon/RESPeCt/releases/download/v0.4.5/RESPeCt.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5d0a0ccf4b20c7e008cfe155c6892f6515975f5d7e69c1bd002f637e150f8390\"",
+    "fetched_at": "2026-12-11T07:33:56.311Z",
+    "description": "Unofficial PC port of Resident Evil Survivor (PS1) with mouse aiming, full 3d movement, widescreen and high resolutions. Bring your own disc; no game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T05:30:17.000Z",
+    "archived": false
+  }
 }

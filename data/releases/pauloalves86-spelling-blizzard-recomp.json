@@ -1,18 +1,28 @@
 {
   "repository": "pauloalves86/spelling-blizzard-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4bdb9b73395a49785feec67137777e765dd24264a38d1b0079d7be144599705d\"",
+  "fetched_at": "2026-12-11T13:12:47.889Z",
   "tag_name": "v0.1.1",
   "name": "v0.1.1",
   "published_at": "2026-11-27T21:32:26.000Z",
   "assets": [
     {
       "name": "SpellingBlizzard-v0.1.1-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 2761817,
+      "digest": "sha256:2e0014326a000be3ac9865166460cbd95d3401942c05d3e0abb940a313e21aef",
       "browser_download_url": "https://github.com/pauloalves86/spelling-blizzard-recomp/releases/download/v0.1.1/SpellingBlizzard-v0.1.1-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0ed25c0f040ccd36f8eac4ac295c99c9061e43fb5933d24c8cc9dbb1f216d58b\"",
+    "fetched_at": "2026-12-11T07:37:30.596Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-27T21:29:58.000Z",
+    "archived": false
+  }
 }

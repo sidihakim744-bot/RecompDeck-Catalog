@@ -1,18 +1,48 @@
 {
   "repository": "gustavomorinaga/project-vekta",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:09:55.233Z",
   "tag_name": "v0.8.2",
   "name": "v0.8.2",
   "published_at": "2026-12-08T06:57:19.000Z",
   "assets": [
     {
       "name": "project-vekta-0.8.2-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 213209144,
+      "digest": "sha256:a90c9ff66c1b5aa4983e6e25864c260a78465a03ae693672a2ae6179d1f92af1",
       "browser_download_url": "https://github.com/gustavomorinaga/project-vekta/releases/download/v0.8.2/project-vekta-0.8.2-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "project-vekta-0.8.2-linux.tar.xz",
+      "size": 106698260,
+      "digest": "sha256:7a99ff91c10fc1c1b67a907b33ca312076a1f3c30fe57c089d46e6dc04704dc7",
+      "browser_download_url": "https://github.com/gustavomorinaga/project-vekta/releases/download/v0.8.2/project-vekta-0.8.2-linux.tar.xz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"68896188a8dcd7035247a305534f03f61478d314b9b32ae19988553f50be415c\"",
+    "fetched_at": "2026-12-11T07:30:24.690Z",
+    "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
+    "homepage": "https://gustavomorinaga.github.io/project-vekta/",
+    "license": "MIT",
+    "topics": [
+      "ai-assisted",
+      "game-port",
+      "killzone",
+      "linux",
+      "proton",
+      "ps3",
+      "ps3recomp",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "wine"
+    ],
+    "pushed_at": "2026-12-11T05:41:45.000Z",
+    "archived": false
+  }
 }

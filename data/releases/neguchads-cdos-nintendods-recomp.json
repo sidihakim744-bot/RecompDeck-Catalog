@@ -1,18 +1,47 @@
 {
   "repository": "Neguchads/cdos-nintendods-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1c5dda1162ab1d86730bf39c50abcff1f348288a2b62274ce027dedec3c92044\"",
+  "fetched_at": "2026-12-11T13:12:08.094Z",
   "tag_name": "v1.4.1",
-  "name": "v1.4.1",
+  "name": "Castlevania: Dawn of Sorrow: Recompiled v1.4.1",
   "published_at": "2026-12-02T22:15:13.000Z",
   "assets": [
     {
       "name": "CastlevaniaDawnOfSorrowRecomp-v1.4.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 76173398,
+      "digest": "sha256:91e682e8268df2aefb50eb793f572fd2f6e3c877c39a551e2b699aa1ee88748e",
       "browser_download_url": "https://github.com/Neguchads/cdos-nintendods-recomp/releases/download/v1.4.1/CastlevaniaDawnOfSorrowRecomp-v1.4.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CastlevaniaDawnOfSorrowRecomp-v1.4.1-License-Notices.tar.gz",
+      "size": 44546,
+      "digest": "sha256:3e514e4627bb0e50bfd1da498bb65ae5cdce5a324e4ddc0c2f2153b7f48509f1",
+      "browser_download_url": "https://github.com/Neguchads/cdos-nintendods-recomp/releases/download/v1.4.1/CastlevaniaDawnOfSorrowRecomp-v1.4.1-License-Notices.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b8ca560b7594c2ee94ff2a9d7c3fdd544d6e076955654295b51b3f8078bf795d\"",
+    "fetched_at": "2026-12-11T07:35:52.523Z",
+    "description": "Static AOT recompilation of Castlevania: Dawn of Sorrow (Nintendo DS / ACVE) with Direct3D 12 & Vulkan GPU shaders, Dear ImGui menu, in-memory PT-BR patch, and RecompLauncher support.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "castlevania",
+      "dawn-of-sorrow",
+      "directx12",
+      "imgui",
+      "ndsrecomp",
+      "nintendo-ds",
+      "pt-br",
+      "recomplauncher",
+      "sdl3",
+      "static-recompilation",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-08T02:06:30.000Z",
+    "archived": false
+  }
 }

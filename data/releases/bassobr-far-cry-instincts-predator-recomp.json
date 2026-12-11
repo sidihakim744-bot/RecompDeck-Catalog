@@ -1,18 +1,28 @@
 {
   "repository": "bassobr/Far-Cry-Instincts-Predator-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"419814e85422604423b6dbe8790462d762d3648cc2f9179766f04dbab4f2f2ec\"",
+  "fetched_at": "2026-12-11T13:08:00.248Z",
   "tag_name": "v0.9.1",
   "name": "v0.9.1",
   "published_at": "2026-11-16T17:46:51.000Z",
   "assets": [
     {
       "name": "Far-Cry-Instincts-Predator-Recomp-v0.9.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 92844863,
+      "digest": "sha256:54d3752ab6a2c246b6cbf99843d12e86ca1a1f49170204c3714e70d16eb6d340",
       "browser_download_url": "https://github.com/bassobr/Far-Cry-Instincts-Predator-Recomp/releases/download/v0.9.1/Far-Cry-Instincts-Predator-Recomp-v0.9.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0fcd0d19d214f5a3dc0f2660b77fbdc946a5fce1ae28405f482b60beeb8523d4\"",
+    "fetched_at": "2026-12-11T07:25:36.640Z",
+    "description": "Unofficial static recompilation of Far Cry Instincts Predator (Xbox 360) for Windows. Bring your own copy of the game.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-16T17:32:44.000Z",
+    "archived": false
+  }
 }

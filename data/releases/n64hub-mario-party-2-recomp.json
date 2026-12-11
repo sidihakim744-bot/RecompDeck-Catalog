@@ -1,18 +1,35 @@
 {
   "repository": "n64hub/mario-party-2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.2.54",
-  "name": "v0.2.54",
-  "published_at": "2026-12-08T14:06:22.000Z",
+  "etag": "W/\"20844041523499876f362384efced7e9a155457c76130292c608e165bc6b661a\"",
+  "fetched_at": "2026-12-11T13:12:01.457Z",
+  "tag_name": "v0.2.55",
+  "name": "Mario Party 2: Recompiled v0.2.55",
+  "published_at": "2026-12-11T10:41:32.000Z",
   "assets": [
     {
-      "name": "MarioParty2Recompiled-v0.2.54-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/n64hub/mario-party-2-recomp/releases/download/v0.2.54/MarioParty2Recompiled-v0.2.54-windows-x64.zip",
+      "name": "MarioParty2Recompiled-v0.2.55-windows-x64.zip",
+      "size": 25554322,
+      "digest": "sha256:f5dc69785666cc7da4e34f02be6709dddc6ac329d232ee5bded635b1b5ac0927",
+      "browser_download_url": "https://github.com/n64hub/mario-party-2-recomp/releases/download/v0.2.55/MarioParty2Recompiled-v0.2.55-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MarioParty2Recompiled-v0.2.55-linux-x64.tar.gz",
+      "size": 17280730,
+      "digest": "sha256:8b3163542b24c524645d2335d2364f88cd36179a439f17bcdd1e64e58f6ad5ce",
+      "browser_download_url": "https://github.com/n64hub/mario-party-2-recomp/releases/download/v0.2.55/MarioParty2Recompiled-v0.2.55-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e521b498275f0eccb74fa5d795f6d170524673a883e22ce421d551d33eea7bf8\"",
+    "fetched_at": "2026-12-11T07:35:35.903Z",
+    "description": "AI-written static recompilation of Mario Party 2 (N64, USA) for PC and the web. Bring your own ROM.",
+    "homepage": "https://n64hub.com/mario-party-2/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T18:59:12.000Z",
+    "archived": false
+  }
 }

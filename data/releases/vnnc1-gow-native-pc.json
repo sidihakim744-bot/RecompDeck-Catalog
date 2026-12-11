@@ -1,18 +1,49 @@
 {
   "repository": "Vnnc1/gow-native-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"98c0cc6f55dddfc71e6e3d19d9b0d05cb1d2d610beed2286bc66da7007596c06\"",
+  "fetched_at": "2026-12-11T13:15:08.941Z",
   "tag_name": "v0.6.1",
-  "name": "v0.6.1",
+  "name": "v0.6.1 — Stable in-game menu, native save slots, shipped PGO and reliable keyboard QTEs",
   "published_at": "2026-11-14T04:01:30.000Z",
   "assets": [
     {
       "name": "gow-native-pc-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 41283774,
+      "digest": "sha256:f79cc00d87a2abe5f78f9bbbea19bb16dd75dcefb257d0f3f4bcec78573863ec",
       "browser_download_url": "https://github.com/Vnnc1/gow-native-pc/releases/download/v0.6.1/gow-native-pc-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "gow-native-pc-linux-x86_64-ubuntu26.04-experimental.tar.gz",
+      "size": 5520034,
+      "digest": "sha256:215655788d8bdb6a8595fe6491e31be9d7876cedc972dcc1a35bb4828e8baa20",
+      "browser_download_url": "https://github.com/Vnnc1/gow-native-pc/releases/download/v0.6.1/gow-native-pc-linux-x86_64-ubuntu26.04-experimental.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b90e30d994ed4b0eb54edf6bc6ba03e1199a4d94ba79fda7d28cb1007a270d27\"",
+    "fetched_at": "2026-12-11T07:43:16.587Z",
+    "description": "Native Windows PC port of God of War (PS2), built by statically recompiling MIPS R5900 code to C++ with PS2Recomp. Includes an installer launcher, one-click build, fan-translation support and a 60 fps target. No game files included: you need your own copy.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "cpp",
+      "emulation",
+      "game-port",
+      "god-of-war",
+      "launcher",
+      "mips",
+      "native-port",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "recompilation",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-11-29T02:23:55.000Z",
+    "archived": false
+  }
 }

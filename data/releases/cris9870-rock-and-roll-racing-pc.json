@@ -1,18 +1,45 @@
 {
   "repository": "Cris9870/rock-and-roll-racing-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b2eca726819b30d775d7f49a0bb032e8bc14e445eb5c96f4e0ffe5cb1c187a36\"",
+  "fetched_at": "2026-12-11T13:08:37.391Z",
   "tag_name": "v1.0.4",
-  "name": "v1.0.4",
+  "name": "Rock & Roll Racing PC 1.0.4 · Windows, widescreen, 4K",
   "published_at": "2026-11-06T15:56:08.000Z",
   "assets": [
     {
       "name": "RockAndRollRacingPC-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 2230296,
+      "digest": "sha256:9d40f04a4bd2324051198312529b136fe74aaf8155f249d314e29e7bad8860fd",
       "browser_download_url": "https://github.com/Cris9870/rock-and-roll-racing-pc/releases/download/v1.0.4/RockAndRollRacingPC-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"34934723279eade04162054c6d84a4a7b78063426c44e6cc630273dfd9491d18\"",
+    "fetched_at": "2026-12-11T07:27:09.850Z",
+    "description": "Rock n' Roll Racing (SNES) native PC port for Windows: widescreen 16:9 / 21:9 ultrawide, 4K, 144 Hz smooth motion, shaders, Xbox controller, save states. Bring your own ROM. En español.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "4k",
+      "pc-port",
+      "racing-game",
+      "retro-gaming",
+      "rock-and-roll-racing",
+      "rock-n-roll-racing",
+      "save-states",
+      "sdl3",
+      "shaders",
+      "snes",
+      "snesrecomp",
+      "static-recompilation",
+      "super-nintendo",
+      "ultrawide",
+      "widescreen",
+      "windows"
+    ],
+    "pushed_at": "2026-11-06T15:55:53.000Z",
+    "archived": false
+  }
 }

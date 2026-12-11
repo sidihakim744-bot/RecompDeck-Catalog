@@ -1,18 +1,33 @@
 {
   "repository": "drakolordx7/switch2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e5321046d20fb199cbeb827872f3dc1d8df7403ebd28ac42ddc67e65944f4072\"",
+  "fetched_at": "2026-12-11T13:09:06.805Z",
   "tag_name": "v0.2.0",
   "name": "v0.2.0",
   "published_at": "2026-11-04T20:05:33.000Z",
   "assets": [
     {
       "name": "PokopiaRecomp-0.2.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 171179854,
+      "digest": "sha256:fd2630b439917a874676ed8bea53d6aff95ece443ab999568633a1acc716572a",
       "browser_download_url": "https://github.com/drakolordx7/switch2-recomp/releases/download/v0.2.0/PokopiaRecomp-0.2.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f10dd2e83ad58af8b71f5e68c4d0952a924fde7b332abd89371cab5d54ce8358\"",
+    "fetched_at": "2026-12-11T07:28:17.393Z",
+    "description": "Nintendo Switch 2 games recompiled to run natively on PC.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "recompilation",
+      "static-recompilation",
+      "switch2",
+      "windows"
+    ],
+    "pushed_at": "2026-11-04T20:05:33.000Z",
+    "archived": false
+  }
 }

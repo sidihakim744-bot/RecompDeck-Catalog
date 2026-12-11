@@ -1,18 +1,35 @@
 {
   "repository": "ZDoom/gzdoom",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"12f0d78fa2b0ce53e47df0ae4c13c8aed1f0af2b9edb8f5fe558405319bfb147\"",
+  "fetched_at": "2026-12-11T13:15:58.888Z",
   "tag_name": "g4.14.2",
-  "name": "g4.14.2",
+  "name": "GZDoom g4.14.2",
   "published_at": "2025-05-03T10:10:18.000Z",
   "assets": [
     {
       "name": "gzdoom-4-14-2-windows.zip",
-      "size": null,
+      "size": 21879627,
       "digest": null,
       "browser_download_url": "https://github.com/ZDoom/gzdoom/releases/download/g4.14.2/gzdoom-4-14-2-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "gzdoom-4-14-2-macos.zip",
+      "size": 36442242,
+      "digest": null,
+      "browser_download_url": "https://github.com/ZDoom/gzdoom/releases/download/g4.14.2/gzdoom-4-14-2-macos.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2d48a8ae4a4374c71218b20642329b38045ed4f69696c52774829f705569831c\"",
+    "fetched_at": "2026-12-11T13:15:58.888Z",
+    "description": "GZDoom is a feature centric port for all Doom engine games, based on ZDoom, adding an OpenGL renderer and powerful scripting capabilities",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-08-10T17:23:39.000Z",
+    "archived": false
+  }
 }

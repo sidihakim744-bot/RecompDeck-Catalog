@@ -1,18 +1,46 @@
 {
   "repository": "VantageEX/infamous-first-light-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"44e6d6b6fdea068a48e0a1153cffd5d5e040fe0aafa8fa1d778ad30ec8ed1d14\"",
+  "fetched_at": "2026-12-11T13:15:00.810Z",
   "tag_name": "v0.3.8",
   "name": "v0.3.8",
   "published_at": "2026-10-25T20:35:46.000Z",
   "assets": [
     {
       "name": "inFAMOUS-First-Light-PC-v0.3.8.zip",
-      "size": null,
-      "digest": null,
+      "size": 140533448,
+      "digest": "sha256:c63a864d5103d4f06c44d10057aac87c95eed1583e132ed50a1ed548daaad208",
       "browser_download_url": "https://github.com/VantageEX/infamous-first-light-pc/releases/download/v0.3.8/inFAMOUS-First-Light-PC-v0.3.8.zip",
       "platform": "windows"
+    },
+    {
+      "name": "inFAMOUS-First-Light-PC-linux-x86_64.tar.gz",
+      "size": 105274266,
+      "digest": "sha256:64eb1ec13e58cb51fb26e02ba3049d62f3494ebc7d9127cbc8e14336a1354b13",
+      "browser_download_url": "https://github.com/VantageEX/infamous-first-light-pc/releases/download/v0.3.8/inFAMOUS-First-Light-PC-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d41779b88ea025a0a809eff3733149708e9c610f40f5761d714376703cd57a9e\"",
+    "fetched_at": "2026-12-11T07:42:57.070Z",
+    "description": "Unofficial native PC port of inFAMOUS First Light (PS4). Bring your own game dump - no game files included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "emulation",
+      "infamous",
+      "infamous-first-light",
+      "native",
+      "native-port",
+      "pc-port",
+      "ps4",
+      "shadps4",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-10-26T15:08:52.000Z",
+    "archived": false
+  }
 }

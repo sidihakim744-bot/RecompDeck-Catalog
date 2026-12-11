@@ -1,18 +1,28 @@
 {
   "repository": "retroreplay82/Legendary-Wings-NES-to-PC",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:13:20.730Z",
   "tag_name": "v0.1.0-beta.1",
-  "name": "v0.1.0-beta.1",
+  "name": "Legendary Wings NES to PC — Remaster Beta 1",
   "published_at": "2026-10-05T21:24:06.000Z",
   "assets": [
     {
       "name": "LegendaryWings-windows-x64-beta.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 67201039,
+      "digest": "sha256:4dc2ea45c4bd0a5512136a8d37bdef02e8165b68756e0b08916a4eacc8381ff0",
       "browser_download_url": "https://github.com/retroreplay82/Legendary-Wings-NES-to-PC/releases/download/v0.1.0-beta.1/LegendaryWings-windows-x64-beta.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"09c4586d607a915736e85bdd0f669b06d7b298d9784250eb01ab782eb84ecbcc\"",
+    "fetched_at": "2026-12-11T07:38:53.838Z",
+    "description": "A native Windows port of Legendary Wings with revamped artwork and faithful gameplay. Requires your own compatible NES ROM; no ROM or extracted ROM assets included.",
+    "homepage": "https://retro-replay.com/legendary-wings-nes-to-pc-beta-1-release/",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-05T22:02:00.000Z",
+    "archived": false
+  }
 }

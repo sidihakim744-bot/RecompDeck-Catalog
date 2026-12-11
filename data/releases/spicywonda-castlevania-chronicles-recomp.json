@@ -1,18 +1,42 @@
 {
   "repository": "Spicywonda/castlevania-chronicles-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"04b72b84bca222de849c8bb6a30603be8f21bbf3193a06107112287d33f31c6c\"",
+  "fetched_at": "2026-12-11T13:14:02.793Z",
   "tag_name": "v0.3.11",
-  "name": "v0.3.11",
+  "name": "Castlevania Chronicles Recomp 0.3.11",
   "published_at": "2026-11-24T05:43:12.000Z",
   "assets": [
     {
       "name": "CastlevaniaChronicles-0.3.11-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 98451794,
+      "digest": "sha256:a9ca063c85c627174f7bbd9f7a17e1153d120f54defc4d125e56c2f73022a9c1",
       "browser_download_url": "https://github.com/Spicywonda/castlevania-chronicles-recomp/releases/download/v0.3.11/CastlevaniaChronicles-0.3.11-win-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CastlevaniaChronicles-0.3.11-linux-x64.tar.gz",
+      "size": 98340151,
+      "digest": "sha256:a004cd8a7d8064fbf15b3c505a64faea74ebaf7ea0ccaf9e6025ba78de774ace",
+      "browser_download_url": "https://github.com/Spicywonda/castlevania-chronicles-recomp/releases/download/v0.3.11/CastlevaniaChronicles-0.3.11-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "CastlevaniaChronicles-0.3.11-osx-arm64.zip",
+      "size": 95768003,
+      "digest": "sha256:50abeba595f115e004ae315ec4b32fd3775a33dcbdfb7a589bcf49511b73a43e",
+      "browser_download_url": "https://github.com/Spicywonda/castlevania-chronicles-recomp/releases/download/v0.3.11/CastlevaniaChronicles-0.3.11-osx-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0e56e9483dd7186d6729ce33465db9b4422c6cbc74fbd444615d38d6c2d14941\"",
+    "fetched_at": "2026-12-11T07:40:37.945Z",
+    "description": "Experimental Castlevania Chronicles PS1 recompilation with RecompOne. macOS development, Windows build tooling, original disc required.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-24T05:42:32.000Z",
+    "archived": false
+  }
 }

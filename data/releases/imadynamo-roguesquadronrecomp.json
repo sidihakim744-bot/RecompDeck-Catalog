@@ -1,18 +1,28 @@
 {
   "repository": "Imadynamo/RogueSquadronRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c011820b66d9b0c44eb469936088c08c1bafe764cbef15f6c6acbb8338991f3e\"",
+  "fetched_at": "2026-12-11T13:10:12.708Z",
   "tag_name": "v1.0.2",
   "name": "v1.0.2",
   "published_at": "2026-12-10T05:22:57.000Z",
   "assets": [
     {
       "name": "RogueSquadronRecompiled-v1.0.2-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 16755896,
+      "digest": "sha256:97b04ef5ac63c4306e94b1b57f65b1c7eeff9b2101bfd7a8261a3d43d1b71a3a",
       "browser_download_url": "https://github.com/Imadynamo/RogueSquadronRecomp/releases/download/v1.0.2/RogueSquadronRecompiled-v1.0.2-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bf3174d02a1f1550d3cdd613a7bcbf017fa94547f3f78024bc9f5a108b1502b2\"",
+    "fetched_at": "2026-12-11T07:31:07.820Z",
+    "description": "Star Wars: Rogue Squadron (N64) static recompilation port (no game assets included)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T05:22:57.000Z",
+    "archived": false
+  }
 }

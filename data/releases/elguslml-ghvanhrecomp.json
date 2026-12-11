@@ -1,18 +1,43 @@
 {
   "repository": "ElGuslml/GHVanHRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"401c4e5edac5a53d5cb32defef719409e60adc15a57c2ddfe7c7419e16a207c3\"",
+  "fetched_at": "2026-12-11T13:09:17.478Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "GHVanHRecomp v1.0.0",
   "published_at": "2026-11-28T05:50:56.000Z",
   "assets": [
     {
       "name": "GHVanHRecomp-v1.0.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26417253,
+      "digest": "sha256:37850e1a3c2830e9334e03601a6b9ad58d9e56fa6e0287a2862203ea2e634329",
       "browser_download_url": "https://github.com/ElGuslml/GHVanHRecomp/releases/download/v1.0.0/GHVanHRecomp-v1.0.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b657aadc5306c8a04cc5c68750daecd75bd7692208a4d56f6abacfa0155b3e45\"",
+    "fetched_at": "2026-12-11T07:28:42.774Z",
+    "description": "Guitar Hero: Van Halen (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, and a launcher that installs the game from your own ISO.",
+    "homepage": "https://github.com/ElGuslml/ElGusRecomps",
+    "license": null,
+    "topics": [
+      "game-preservation",
+      "ghvanhalen",
+      "guitar-hero",
+      "guitar-hero-van-halen",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rhythm-game",
+      "static-recompilation",
+      "van-halen",
+      "vulkan",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-28T05:50:10.000Z",
+    "archived": false
+  }
 }

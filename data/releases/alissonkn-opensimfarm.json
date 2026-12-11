@@ -1,18 +1,35 @@
 {
   "repository": "alissonkn/opensimfarm",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"633204b3258d43e057160b3385df4c32bc2b8112c40d27749c6235231f01a7e1\"",
+  "fetched_at": "2026-12-11T13:07:39.037Z",
   "tag_name": "v0.8.3",
-  "name": "v0.8.3",
+  "name": "OpenSimFarm 0.8.3",
   "published_at": "2026-11-25T17:45:34.000Z",
   "assets": [
     {
       "name": "OpenSimFarm-0.8.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3377820,
+      "digest": "sha256:a1788a139a8c75fba607b6234c6269284d5fac7fde4875cafe29fcb0a14e1981",
       "browser_download_url": "https://github.com/alissonkn/opensimfarm/releases/download/v0.8.3/OpenSimFarm-0.8.3-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenSimFarm-0.8.3-linux-x64.tar.gz",
+      "size": 1333666,
+      "digest": "sha256:620a884eccd79fa6b30a14233d209367c799a496d76b501388d2847ce98d24a2",
+      "browser_download_url": "https://github.com/alissonkn/opensimfarm/releases/download/v0.8.3/OpenSimFarm-0.8.3-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"123725fc338e5542956da420f7f108277bf23e2d609120d547405980754570da\"",
+    "fetched_at": "2026-12-11T07:24:45.635Z",
+    "description": "Open SimFarm",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T10:07:30.000Z",
+    "archived": false
+  }
 }

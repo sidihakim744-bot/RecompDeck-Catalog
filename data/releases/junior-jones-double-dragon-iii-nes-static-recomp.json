@@ -1,18 +1,43 @@
 {
   "repository": "Junior-Jones/Double-Dragon-III-NES-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e7c4cf92282e89878dc0c9a4c4b44bd579cade75d21d828fc33ca9543ef91610\"",
+  "fetched_at": "2026-12-11T13:10:44.997Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Double Dragon III (NES) Static Recomp 1.0.0",
   "published_at": "2026-10-19T02:27:26.000Z",
   "assets": [
     {
       "name": "Double-Dragon-III-NES-Static-Recomp-1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1832674,
+      "digest": "sha256:7edefd9e2e72849ecb3d79df299caec9a9988f16c3f1d4ba78ebe4c5c8632627",
       "browser_download_url": "https://github.com/Junior-Jones/Double-Dragon-III-NES-Static-Recomp/releases/download/v1.0.0/Double-Dragon-III-NES-Static-Recomp-1.0.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"55581c725935bdc8713735a95705c301707eea066567103bfffa7444544e5fb8\"",
+    "fetched_at": "2026-12-11T07:32:28.424Z",
+    "description": "Static recompilation of Double Dragon III - The Sacred Stones (NES) for Windows 10 and 11. ROM not included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "c",
+      "cpp",
+      "double-dragon-iii",
+      "game-preservation",
+      "nes",
+      "nintendo-entertainment-system",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "static-recomp",
+      "static-recompilation",
+      "windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "pushed_at": "2026-11-09T07:57:38.000Z",
+    "archived": false
+  }
 }

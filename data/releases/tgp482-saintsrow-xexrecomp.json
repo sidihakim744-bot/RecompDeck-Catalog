@@ -1,18 +1,33 @@
 {
   "repository": "TGP482/SaintsRow-XEXRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1c67c307db6fdaee8c50aa21da8ab76f9370a45f3a59f9a2580fa3141c42c63c\"",
+  "fetched_at": "2026-12-11T13:14:27.753Z",
   "tag_name": "V1",
-  "name": "V1",
+  "name": "SaintsRow XEXRecomp V1",
   "published_at": "2026-12-05T22:46:28.000Z",
   "assets": [
     {
       "name": "SaintsRow-XEXRecomp.zip",
-      "size": null,
-      "digest": null,
+      "size": 117603061,
+      "digest": "sha256:fd9d3f38c967380088731de5225b5d9a5cf2925730db6fbfd89ae0d2d74b7844",
       "browser_download_url": "https://github.com/TGP482/SaintsRow-XEXRecomp/releases/download/V1/SaintsRow-XEXRecomp.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8d7a39cbfe7238534e3ce987ff923c49e42c5e231c5bd930797655d20e53f18f\"",
+    "fetched_at": "2026-12-11T07:41:38.211Z",
+    "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "recompilation",
+      "saints-row",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-09T17:53:28.000Z",
+    "archived": false
+  }
 }

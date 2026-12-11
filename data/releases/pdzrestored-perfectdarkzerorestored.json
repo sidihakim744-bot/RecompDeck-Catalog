@@ -1,18 +1,28 @@
 {
   "repository": "PDZRestored/PerfectDarkZeroRestored",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4786d8e7804c1185f06372a25a68c57e3dbba1e12b3eda8b5556322a8034cc85\"",
+  "fetched_at": "2026-12-11T13:12:48.410Z",
   "tag_name": "v1.0.5",
-  "name": "v1.0.5",
+  "name": "PDZ Restored v1.0.5",
   "published_at": "2026-12-05T10:42:29.000Z",
   "assets": [
     {
       "name": "PDZRestored-1.0.5.zip",
-      "size": null,
-      "digest": null,
+      "size": 51397807,
+      "digest": "sha256:1188679a6a876b969f68c6717c189b46f6efdeee304a38c71a0808c981f362aa",
       "browser_download_url": "https://github.com/PDZRestored/PerfectDarkZeroRestored/releases/download/v1.0.5/PDZRestored-1.0.5.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dd68e6767ea083be230af2c6a33bf7b5f203d6e5adc599cc26bf800bea12601b\"",
+    "fetched_at": "2026-12-11T07:37:32.093Z",
+    "description": "A native PC port of Perfect Dark Zero featuring a native Direct X 12 renderer, optional graphics improvements and restored gameplay features.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-05T10:22:02.000Z",
+    "archived": false
+  }
 }

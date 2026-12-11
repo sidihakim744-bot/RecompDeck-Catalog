@@ -1,18 +1,43 @@
 {
   "repository": "andrebrumdev/gow2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6a4bac68e4d74709af0acacdda281167bcce44d111c6cf61331456d98f095f79\"",
+  "fetched_at": "2026-12-11T13:07:44.536Z",
   "tag_name": "kit-macos-20260930",
-  "name": "kit-macos-20260930",
+  "name": "Kit macOS 2026-09-30 — mais rápido (ideias do runtime do Go)",
   "published_at": "2026-09-30T19:28:53.000Z",
   "assets": [
     {
       "name": "gow2-recomp-kit-macos-20260930-b323750.zip",
-      "size": null,
-      "digest": null,
+      "size": 15233983,
+      "digest": "sha256:3dd2e8fd01c5a396a15e6181f871970b19b12ef91677238c81fac014c22e2388",
       "browser_download_url": "https://github.com/andrebrumdev/gow2-recomp/releases/download/kit-macos-20260930/gow2-recomp-kit-macos-20260930-b323750.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c67ec87e607d481ccbca6da3ab7c35d2668e9d5dc8df7b23b0091651a2b80ce8\"",
+    "fetched_at": "2026-12-11T07:24:58.165Z",
+    "description": "God of War II HD static recompilation — curated work artifacts (lift boundaries, SPU lift sources, scripts, findings). Game data & build artifacts excluded.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "android",
+      "apple-silicon",
+      "game-preservation",
+      "god-of-war",
+      "ios",
+      "macos",
+      "metal",
+      "playstation-3",
+      "ps3",
+      "ps3-recompilation",
+      "recomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-10-19T21:26:01.000Z",
+    "archived": false
+  }
 }

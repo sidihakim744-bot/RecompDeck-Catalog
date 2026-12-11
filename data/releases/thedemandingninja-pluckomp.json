@@ -1,18 +1,28 @@
 {
   "repository": "TheDemandingNinja/Pluckomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.2.2",
-  "name": "v0.2.2",
-  "published_at": "2026-12-10T00:18:32.000Z",
+  "etag": "W/\"8b5e6970e05558d654cb1231ad9f808e52da4e5a9de5a718d518eaae914d0242\"",
+  "fetched_at": "2026-12-11T13:14:33.255Z",
+  "tag_name": "v0.3.0",
+  "name": "Pluckomp 0.3.0",
+  "published_at": "2026-12-11T01:14:34.000Z",
   "assets": [
     {
       "name": "pluckomp-toolchain-2c3f48bb31e410c6-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/TheDemandingNinja/Pluckomp/releases/download/v0.2.2/pluckomp-toolchain-2c3f48bb31e410c6-windows-x64.zip",
+      "size": 193952660,
+      "digest": "sha256:da533e4f753d9f4b0e993daf7be8bc3991b503745cac9c911cdeba00d44b8606",
+      "browser_download_url": "https://github.com/TheDemandingNinja/Pluckomp/releases/download/v0.3.0/pluckomp-toolchain-2c3f48bb31e410c6-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4913cb1b4aa9fb3cc640c36bd3465b34b551cd86b0d0a23ccb72403015d71faa\"",
+    "fetched_at": "2026-12-11T07:41:51.907Z",
+    "description": "Static recompilation of Pikmin 4 to native x86-64 with a Vulkan renderer",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T01:08:57.000Z",
+    "archived": false
+  }
 }

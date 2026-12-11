@@ -1,25 +1,55 @@
 {
   "repository": "aidrum/peggle-enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b9570f28800cf09f5cf58d6f9842efdbf81585952db151abddb40c61ef17130b\"",
+  "fetched_at": "2026-12-11T13:07:23.530Z",
   "tag_name": "1.3",
   "name": "1.3",
   "published_at": "2026-11-11T01:29:41.000Z",
   "assets": [
     {
       "name": "PeggleHD-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 231858019,
+      "digest": "sha256:65cdf8f7163dad4d1365cc4779847f582eda91a53b818c293fd1d2c77f756ee3",
       "browser_download_url": "https://github.com/aidrum/peggle-enhanced/releases/download/1.3/PeggleHD-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "PeggleHD-linux-x64.tar.gz",
+      "size": 262802160,
+      "digest": "sha256:aaf1a5a49ee410258c8a8b82cd968dc3a86c27727f585c494418dadedc87ffd0",
+      "browser_download_url": "https://github.com/aidrum/peggle-enhanced/releases/download/1.3/PeggleHD-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "PeggleHD-macOS-osx-arm64.zip",
+      "size": 262414460,
+      "digest": "sha256:08eede8ce9ed892c254d8905faf179521d3e1b42b292134b01b47ab8d974a098",
+      "browser_download_url": "https://github.com/aidrum/peggle-enhanced/releases/download/1.3/PeggleHD-macOS-osx-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "PeggleHD-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 267722583,
+      "digest": "sha256:82ca37ffa9ab9cf111682d4e185f1406293c2d3ae0b1fa4cf6b3345992f899a0",
       "browser_download_url": "https://github.com/aidrum/peggle-enhanced/releases/download/1.3/PeggleHD-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cb8784178439fa09ac70e4b70cb3d1bc0eca3b07645e877b958f6ebf2da5840b\"",
+    "fetched_at": "2026-12-11T07:24:08.263Z",
+    "description": "An enhanced Peggle iOS decompilation ported to MonoGame for Android, iOS, Windows, Linux and MacOS.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cross-platform",
+      "monogame",
+      "peggle",
+      "peggle-enhanced",
+      "popcap"
+    ],
+    "pushed_at": "2026-11-11T01:29:41.000Z",
+    "archived": false
+  }
 }

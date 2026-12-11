@@ -1,18 +1,42 @@
 {
   "repository": "qurious-pixel/SMAS_Launcher",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4bc0b4c5b0b870a8867c644a2f485064023be4ce1353663f75f4cf2045d72651\"",
+  "fetched_at": "2026-12-11T13:13:04.737Z",
   "tag_name": "launcher",
-  "name": "launcher",
+  "name": "SMAS_Launcher",
   "published_at": "2023-10-19T12:27:06.000Z",
   "assets": [
     {
       "name": "SMAS_LAUNCHER_Windows.zip",
-      "size": null,
+      "size": 51532477,
       "digest": null,
       "browser_download_url": "https://github.com/qurious-pixel/SMAS_Launcher/releases/download/launcher/SMAS_LAUNCHER_Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SMAS_LAUNCHER_Linux.zip",
+      "size": 54942275,
+      "digest": null,
+      "browser_download_url": "https://github.com/qurious-pixel/SMAS_Launcher/releases/download/launcher/SMAS_LAUNCHER_Linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "SMAS_LAUNCHER_macOS.zip",
+      "size": 44928728,
+      "digest": null,
+      "browser_download_url": "https://github.com/qurious-pixel/SMAS_Launcher/releases/download/launcher/SMAS_LAUNCHER_macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"77b027baf10bbdf6123ef515e03e64789213687b5d84e1904192d2f806769b0f\"",
+    "fetched_at": "2026-12-11T07:38:13.784Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2023-11-03T23:22:49.000Z",
+    "archived": false
+  }
 }

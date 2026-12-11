@@ -1,18 +1,28 @@
 {
   "repository": "Jazzneo/Marvel-Ultimate-Alliance-3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"977d68217b2b119b452cfe68ea98d7a1f9727f332f46c4d06fd2f69538ea9006\"",
+  "fetched_at": "2026-12-11T13:10:25.585Z",
   "tag_name": "v8.4",
-  "name": "v8.4",
+  "name": "MUA3 Recomp Linux / Steam Deck — v8.4",
   "published_at": "2026-11-25T23:39:45.000Z",
   "assets": [
     {
       "name": "MUA3-Recomp-v8.4-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 94087190,
+      "digest": "sha256:c33f1829d6c931c5f0215d6249095d140ca2ad85044e090f33443fc252880a05",
       "browser_download_url": "https://github.com/Jazzneo/Marvel-Ultimate-Alliance-3-recomp/releases/download/v8.4/MUA3-Recomp-v8.4-Linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"20aa311a653d9ca43f981f1d73ab78b9ca949ac6c18e6b77f3c01345f18794ba\"",
+    "fetched_at": "2026-12-11T07:31:40.689Z",
+    "description": "I made MUA3 Recomp Linux build  From VirtuaQuest  Marvel-Ultimate-Alliance-3-recomp Window verison",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-25T23:39:45.000Z",
+    "archived": false
+  }
 }

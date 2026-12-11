@@ -1,18 +1,41 @@
 {
   "repository": "CaiusCodes/Hexic-HD-XBLA-PC-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2b6613d5b51377aa4e01813856b817613bca23eed8a8dfa9d8811da57718ce34\"",
+  "fetched_at": "2026-12-11T13:08:18.135Z",
   "tag_name": "v0.9a",
-  "name": "v0.9a",
+  "name": "Hexic HD XBLA PC Recomp v0.9a",
   "published_at": "2026-11-12T13:53:22.000Z",
   "assets": [
     {
       "name": "Hexic-HD-PC-v0.9a.zip",
-      "size": null,
-      "digest": null,
+      "size": 9921423,
+      "digest": "sha256:809a70dc68a13651cf77d5d1ccf5dee99b40b16dd4ef86dca119dcf1f96647bd",
       "browser_download_url": "https://github.com/CaiusCodes/Hexic-HD-XBLA-PC-Recomp/releases/download/v0.9a/Hexic-HD-PC-v0.9a.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0b85d9144ae49db8d0f0e3369cedc112aab1d9e939bd9bf4dc1c1f7e6d8e1aea\"",
+    "fetched_at": "2026-12-11T07:26:23.894Z",
+    "description": "Native Windows PC recompilation of Hexic HD (Xbox 360 XBLA) using ReXGlue. Requires your own copy.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "game-preservation",
+      "hexic",
+      "pc-port",
+      "puzzle",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rexglue-recomp",
+      "static-recompilation",
+      "windows",
+      "xbla",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-12T13:58:07.000Z",
+    "archived": false
+  }
 }

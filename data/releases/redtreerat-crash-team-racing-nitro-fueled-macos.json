@@ -1,18 +1,28 @@
 {
   "repository": "redtreerat/Crash-Team-Racing-Nitro-Fueled-MacOS",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3a114e7cc90129468365c2d43d601e24e855bf282aa48e1d99ee8dd5f8047faa\"",
+  "fetched_at": "2026-12-11T13:13:18.556Z",
   "tag_name": "Beta2",
-  "name": "Beta2",
+  "name": "Beta 2! No More Rosetta 2!",
   "published_at": "2026-12-07T18:58:00.000Z",
   "assets": [
     {
       "name": "Crash-Team-Racing-Nitro-Fueled-macOS.dmg",
-      "size": null,
-      "digest": null,
+      "size": 47137992,
+      "digest": "sha256:4e11d59aa2244e94e8cba56bff892872b9137b8cc41fb090668b3b5cb7384be2",
       "browser_download_url": "https://github.com/redtreerat/Crash-Team-Racing-Nitro-Fueled-MacOS/releases/download/Beta2/Crash-Team-Racing-Nitro-Fueled-macOS.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9f81ba17de8aa765ff8e8029215d7d4282045ce5019bf15da465d9aa6aa3ba8f\"",
+    "fetched_at": "2026-12-11T07:38:48.696Z",
+    "description": "A port of the Crash Team Racing Nitro Fueled for MacOS! Based after the PC port https://github.com/Ryu7w7/OCTR-NitroFueled-PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T03:36:14.000Z",
+    "archived": false
+  }
 }

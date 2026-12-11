@@ -1,18 +1,33 @@
 {
   "repository": "beatrixzy/PGR4-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"be2fcb4862a8bbf982bc57eef29b906794e28a1fa688bd0d94e8da029e0cf475\"",
+  "fetched_at": "2026-12-11T13:08:01.979Z",
   "tag_name": "v2.0.2",
-  "name": "v2.0.2",
+  "name": "v2.0.2 - i actually fixed things",
   "published_at": "2026-11-23T07:39:48.000Z",
   "assets": [
     {
       "name": "PGR4-Recomp-v2.0.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 43900394,
+      "digest": "sha256:853416bed60e6d075c4289338b54cdb372458ae69cb97f7158aa81484ddecb4d",
       "browser_download_url": "https://github.com/beatrixzy/PGR4-Recomp/releases/download/v2.0.2/PGR4-Recomp-v2.0.2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4de70377771fd50fc7b9a5bb679de748302617a8e73f27e8f5cd3ccf4fab2e06\"",
+    "fetched_at": "2026-12-11T07:25:41.162Z",
+    "description": "A Recompilation of Project Gotham Racing 4",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "project-gotham-racing",
+      "rexglue",
+      "rexglue-recomp",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-28T18:45:11.000Z",
+    "archived": false
+  }
 }

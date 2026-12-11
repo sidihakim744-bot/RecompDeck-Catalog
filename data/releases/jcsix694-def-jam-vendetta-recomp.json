@@ -1,18 +1,28 @@
 {
   "repository": "jcsix694/def-jam-vendetta-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7d664091c6005e3c5ffda412efb42fe6c2bf0b008752d60e0fbe68fb6a9d7653\"",
+  "fetched_at": "2026-12-11T13:10:26.587Z",
   "tag_name": "v0.7.3",
-  "name": "v0.7.3",
+  "name": "Def Jam Vendetta Recompiled 0.7.3",
   "published_at": "2026-11-19T21:02:21.000Z",
   "assets": [
     {
       "name": "Def-Jam-Vendetta-Recompiled-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 176180623,
+      "digest": "sha256:8f92a2cc795f2513805289ad82549fbdb33be067577b7b49c4542a4ee20eebb6",
       "browser_download_url": "https://github.com/jcsix694/def-jam-vendetta-recomp/releases/download/v0.7.3/Def-Jam-Vendetta-Recompiled-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"99467a4702462371cb404c773ddfae2074c3ca9da76fb009219523f93f014976\"",
+    "fetched_at": "2026-12-11T07:31:43.442Z",
+    "description": "Def Jam Vendetta (PS2) recompiled for PC with PS2Recomp — source only, build from your own disc",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-19T21:01:18.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "ThiagoLira/trouble-makers-pc-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:14:40.432Z",
   "tag_name": "v0.8.4",
-  "name": "v0.8.4",
+  "name": "Trouble Makers v0.8.4",
   "published_at": "2026-10-05T04:00:19.000Z",
   "assets": [
     {
       "name": "TroubleMakers-Windows-X64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15788857,
+      "digest": "sha256:88e4aae2acf0ff56754034ca3594fe604c1cf870c6b696244bab93dfced25ef6",
       "browser_download_url": "https://github.com/ThiagoLira/trouble-makers-pc-recomp/releases/download/v0.8.4/TroubleMakers-Windows-X64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TroubleMakers-x86_64.AppImage",
+      "size": 8919544,
+      "digest": "sha256:35479e72644081ca3ecc27c5257c856c6047421d74d8f160c067b2637fe036f2",
+      "browser_download_url": "https://github.com/ThiagoLira/trouble-makers-pc-recomp/releases/download/v0.8.4/TroubleMakers-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9dad81f1b3402c1967fe87faf823f60d780e9d78d4b7b6d6ef9f0158b56fa18b\"",
+    "fetched_at": "2026-12-11T07:42:10.437Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-05T03:50:47.000Z",
+    "archived": false
+  }
 }

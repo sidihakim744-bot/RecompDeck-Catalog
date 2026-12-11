@@ -1,18 +1,28 @@
 {
   "repository": "mstan/SuperMarioRPGRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"898f3b3ae2aae6705a7a1e24686453719348bcaa59e02c40193d0e513b0a7c23\"",
+  "fetched_at": "2026-12-11T13:11:56.958Z",
   "tag_name": "v0.0.7",
-  "name": "v0.0.7",
+  "name": "Super Mario RPG 0.0.7",
   "published_at": "2026-12-08T20:16:09.000Z",
   "assets": [
     {
       "name": "smrpg-0.0.7-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7708037,
+      "digest": "sha256:ca367a6ce4bca2a284b588168ec54cf103f3eb125e836115539fc8b8ece7b619",
       "browser_download_url": "https://github.com/mstan/SuperMarioRPGRecomp/releases/download/v0.0.7/smrpg-0.0.7-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"16a00aa788e5d56838183dfa15d708e8a4458b0665757c24859dd13259300b9b\"",
+    "fetched_at": "2026-12-11T07:35:24.485Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T20:16:05.000Z",
+    "archived": false
+  }
 }

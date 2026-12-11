@@ -1,18 +1,28 @@
 {
   "repository": "omegakatana92/Battle-Arena-Toshinden-GB-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b0b6a44180ce775db08f4036094243f73991e7b04113d9141c08a72c1fcaf1af\"",
+  "fetched_at": "2026-12-11T13:12:25.694Z",
   "tag_name": "Battle_Arena_Toshiden_G_B",
-  "name": "Battle_Arena_Toshiden_G_B",
+  "name": null,
   "published_at": "2026-08-25T18:46:13.000Z",
   "assets": [
     {
       "name": "Battle.Arena.Toshinden.1.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 25463889,
+      "digest": "sha256:ab14a345735105e0ea6d4f129de7cfc3aa14910ad9efcb0d5dd0d9a2d3265882",
       "browser_download_url": "https://github.com/omegakatana92/Battle-Arena-Toshinden-GB-Recomp/releases/download/Battle_Arena_Toshiden_G_B/Battle.Arena.Toshinden.1.2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d863e3f47b55b9dc23f4524a2d7cfdee5538b933cb23150a935c549a85fc3583\"",
+    "fetched_at": "2026-12-11T07:36:37.350Z",
+    "description": "A fan-made recompilation of the Game Boy version of Battle Arena Toshinden. Requires users to provide their own ROM. Windows is officially supported, with experimental Wine/Proton compatibility for Linux and Steam Deck users.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-08-30T22:44:58.000Z",
+    "archived": false
+  }
 }

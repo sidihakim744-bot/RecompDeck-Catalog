@@ -1,18 +1,28 @@
 {
   "repository": "danielgomesvieira2000/beetle-adventure-racing-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e63113a9e36d9389aee327468a8cb778aa59c6ec91a3762f8cdbc3960172fc92\"",
+  "fetched_at": "2026-12-11T13:08:44.908Z",
   "tag_name": "v0.4.2-alpha",
-  "name": "v0.4.2-alpha",
+  "name": "v0.4.2-alpha — Wicked Woods fixes",
   "published_at": "2026-09-20T11:01:55.000Z",
   "assets": [
     {
       "name": "beetle-adventure-racing-recomp-v0.4.2-alpha-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 18595622,
+      "digest": "sha256:b7ad13d3518f6645d32b66bea2c8832595cfea76838299d800e20bf943a704d4",
       "browser_download_url": "https://github.com/danielgomesvieira2000/beetle-adventure-racing-recomp/releases/download/v0.4.2-alpha/beetle-adventure-racing-recomp-v0.4.2-alpha-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"46d5628032a0e632825890fb5f2003f2c426bace5da621efabb852e816f847b1\"",
+    "fetched_at": "2026-12-11T07:27:28.284Z",
+    "description": "Static recompilation port of Beetle Adventure Racing (N64) to native PC, with widescreen, high-FPS and modern input support. Requires your own ROM.",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-09-20T12:17:37.000Z",
+    "archived": false
+  }
 }

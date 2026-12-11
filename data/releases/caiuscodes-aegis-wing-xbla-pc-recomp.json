@@ -1,25 +1,50 @@
 {
   "repository": "CaiusCodes/Aegis-Wing-XBLA-PC-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6604f546088ddbcc753c434c05bdc5043f638218838bbfe2537115d0b4a88113\"",
+  "fetched_at": "2026-12-11T13:08:17.515Z",
   "tag_name": "v0.9.2",
-  "name": "v0.9.2",
+  "name": "Aegis Wing XBLA PC Recomp v0.9.2",
   "published_at": "2026-12-09T04:24:58.000Z",
   "assets": [
     {
       "name": "Aegis-Wing-XBLA-Recomp-v0.9.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12537585,
+      "digest": "sha256:edaffeec47925a3b7244dbe01d93b31f18bd4637555bbdca45637a3532dee6ef",
       "browser_download_url": "https://github.com/CaiusCodes/Aegis-Wing-XBLA-PC-Recomp/releases/download/v0.9.2/Aegis-Wing-XBLA-Recomp-v0.9.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Aegis-Wing-XBLA-Recomp-v0.9.2-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 12841854,
+      "digest": "sha256:05b6b3831c56b1940cea886b5693caa59e23e1946bcf06269dd0fe20f8fa28f5",
       "browser_download_url": "https://github.com/CaiusCodes/Aegis-Wing-XBLA-PC-Recomp/releases/download/v0.9.2/Aegis-Wing-XBLA-Recomp-v0.9.2-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"640556714229e3b1b8fd31ecb8c36c178ae89f665299d60cdd1f0f95469e4be0\"",
+    "fetched_at": "2026-12-11T07:26:22.151Z",
+    "description": "Native Windows PC recompilation of Aegis Wing for Xbox 360/XBLA using ReXGlue. Requires your own copy of the game.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "aegis-wing",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rexglue-recomp",
+      "shmup",
+      "shmups",
+      "static-recompilation",
+      "windows",
+      "xbla",
+      "xbox",
+      "xbox-360",
+      "xbox-live-arcade"
+    ],
+    "pushed_at": "2026-12-09T04:24:52.000Z",
+    "archived": false
+  }
 }

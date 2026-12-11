@@ -1,18 +1,28 @@
 {
   "repository": "JEschete/VS-NativePort",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3bc1145488ec60a1f41b3f9f636500f958a575aaa35da4f4f7a4862e20ee7bcd\"",
+  "fetched_at": "2026-12-11T13:10:28.167Z",
   "tag_name": "0.0.11",
-  "name": "0.0.11",
+  "name": "Alpha-Testing 0.0.11",
   "published_at": "2026-11-01T03:13:02.000Z",
   "assets": [
     {
       "name": "VS-NativePort-0.0.11-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6505717,
+      "digest": "sha256:2a5e1861c92ccbf12d63141d1a754c1ca404e9151480a414552bbd23fc68e4d5",
       "browser_download_url": "https://github.com/JEschete/VS-NativePort/releases/download/0.0.11/VS-NativePort-0.0.11-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3daf28d3b3e5d06292130758f3765881530f11b14430aace8872e641e9f77e63\"",
+    "fetched_at": "2026-12-11T07:31:47.088Z",
+    "description": null,
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T06:14:23.000Z",
+    "archived": false
+  }
 }

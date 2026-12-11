@@ -1,18 +1,28 @@
 {
   "repository": "PiratesAhoy/storm-engine",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:12:53.377Z",
   "tag_name": "pa15.0.0-beta.6+4",
   "name": "pa15.0.0-beta.6+4",
   "published_at": "2025-10-25T07:17:10.000Z",
   "assets": [
     {
       "name": "storm-engine.release-steam-false.zip",
-      "size": null,
-      "digest": null,
+      "size": 23069239,
+      "digest": "sha256:2e7bd06303ece0ca4f7a5fdc1115cf991e160ca86712048ce1bc7419161ebde8",
       "browser_download_url": "https://github.com/PiratesAhoy/storm-engine/releases/download/pa15.0.0-beta.6%2B4/storm-engine.release-steam-false.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0b0b3e5d5c1437b121200af98b465b7940f5e8d46c08783a5f9e943a17df813d\"",
+    "fetched_at": "2026-12-11T07:37:45.057Z",
+    "description": "Game engine behind Sea Dogs, Pirates of the Caribbean and Age of Pirates games.",
+    "homepage": "https://storm-devs.github.io/storm-engine",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-07-22T17:28:15.000Z",
+    "archived": false
+  }
 }

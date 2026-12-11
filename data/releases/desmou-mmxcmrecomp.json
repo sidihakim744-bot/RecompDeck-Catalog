@@ -1,18 +1,36 @@
 {
   "repository": "desmou/MMXCMRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.1.1",
-  "name": "v0.1.1",
-  "published_at": "2026-12-01T05:42:27.000Z",
+  "etag": "W/\"0df7b28b40c439957f473e375dbb7b86e339f2c2bc4ca12949108e5a9dcc6ee6\"",
+  "fetched_at": "2026-12-11T13:08:54.382Z",
+  "tag_name": "v0.1.4",
+  "name": "Command Mission Recomp v0.1.4 — Button prompts",
+  "published_at": "2026-12-11T00:02:18.000Z",
   "assets": [
     {
       "name": "Command-Mission-Recomp-Windows-x64.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/desmou/MMXCMRecomp/releases/download/v0.1.1/Command-Mission-Recomp-Windows-x64.exe",
+      "size": 3004416,
+      "digest": "sha256:e0e910bbe9c230acaadc046127bede0aba3db1797c604a76ed9b63bbca375e0d",
+      "browser_download_url": "https://github.com/desmou/MMXCMRecomp/releases/download/v0.1.4/Command-Mission-Recomp-Windows-x64.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"76a4f6d81e123fe9651e0c8af3b13097b15981aceabb0f276f20b3feb0cc490a\"",
+    "fetched_at": "2026-12-11T07:27:49.905Z",
+    "description": "Mega Man X: Command Mission (GameCube) running natively on PC, built from your own disc. Windows x64.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "gamecube",
+      "mega-man",
+      "mega-man-x-command-mission",
+      "pc-port",
+      "recomp",
+      "static-recompilation",
+      "widescreen"
+    ],
+    "pushed_at": "2026-12-10T23:20:26.000Z",
+    "archived": false
+  }
 }

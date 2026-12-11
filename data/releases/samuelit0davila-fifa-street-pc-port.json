@@ -1,18 +1,45 @@
 {
   "repository": "samuelit0davila/fifa-street-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"090621c16af95a5c4daec3976530508564c8a36272e7dd5062b1bda366e1ac2a\"",
+  "fetched_at": "2026-12-11T13:13:32.906Z",
   "tag_name": "v2.1.5-online-beta",
-  "name": "v2.1.5-online-beta",
+  "name": "ReStreet 2.1.5 — Online beta",
   "published_at": "2026-11-14T22:10:27.000Z",
   "assets": [
     {
       "name": "ReStreet-2.1.5-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 453799435,
+      "digest": "sha256:51a69d52dcdfb4207b15292a67db8e155d8ba4ea5a35ac0bedd157cb2ee37dee",
       "browser_download_url": "https://github.com/samuelit0davila/fifa-street-pc-port/releases/download/v2.1.5-online-beta/ReStreet-2.1.5-Setup.exe",
       "platform": "windows"
+    },
+    {
+      "name": "ReStreet-Linux-launcher.tar.gz",
+      "size": 33693554,
+      "digest": "sha256:854a3229772cc2e02421a98273e5c026958b60e7aa9841a83027fa26877db745",
+      "browser_download_url": "https://github.com/samuelit0davila/fifa-street-pc-port/releases/download/v2.1.5-online-beta/ReStreet-Linux-launcher.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2fbf2aedca44ad561ef8ae4235ae4a85bbb5e0aa7ea536648aec83dfa617c19b\"",
+    "fetched_at": "2026-12-11T07:39:22.516Z",
+    "description": "ReStreet: FIFA Street (2012) recompiled for Windows PC, with online play, a launcher with friends, chat and rooms. Bring your own game.",
+    "homepage": "https://samuelit0davila.github.io/fifa-street-pc-port/",
+    "license": "MIT",
+    "topics": [
+      "fifa",
+      "fifa-street",
+      "game-preservation",
+      "launcher",
+      "online-multiplayer",
+      "recomp",
+      "recompilation",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-14T22:10:27.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "yanm1103/mikisworld",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"659a03dea13f52be0bf92d5ad9e8e3741aa91ec0b0c5317bdbe84644d3fa2bc9\"",
+  "fetched_at": "2026-12-11T13:15:42.378Z",
   "tag_name": "v1.3.0",
-  "name": "v1.3.0",
+  "name": "Miki's World PC Collection 1.3",
   "published_at": "2026-11-10T14:08:36.000Z",
   "assets": [
     {
       "name": "MikisWorldCollection.exe",
-      "size": null,
-      "digest": null,
+      "size": 36203081,
+      "digest": "sha256:58af24ea10bc9b5e6a967d757b3523858bd1d56c57136550484d0c9ffe826a80",
       "browser_download_url": "https://github.com/yanm1103/mikisworld/releases/download/v1.3.0/MikisWorldCollection.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"17860ee1a2f2c9565feba99a5172c95dac2dd761cfc490389e5b1305e309bc24\"",
+    "fetched_at": "2026-12-11T13:15:42.378Z",
+    "description": "Decomp and PC port of J2ME games \"Miki's World 1\" and \"Miki's World 2\"",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-10T14:08:31.000Z",
+    "archived": false
+  }
 }

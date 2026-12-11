@@ -1,18 +1,28 @@
 {
   "repository": "Okxmir/new-super-mario-bros-2-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e9d4d151422c76ce108c207b11a78e2107c76a9c59f9500e77e773799d555813\"",
+  "fetched_at": "2026-12-11T13:12:24.711Z",
   "tag_name": "v1.1.4",
-  "name": "v1.1.4",
+  "name": "windows-x64 V1.1.4",
   "published_at": "2026-11-17T19:52:24.000Z",
   "assets": [
     {
       "name": "New-Super-Mario-Bros-2-Windows-x64-v1.1.4.rar",
-      "size": null,
-      "digest": null,
+      "size": 580395,
+      "digest": "sha256:383e1f344a9b716fb099de77fb9d8ddba7b816263eba07f4820a867815e869bb",
       "browser_download_url": "https://github.com/Okxmir/new-super-mario-bros-2-recompiled/releases/download/v1.1.4/New-Super-Mario-Bros-2-Windows-x64-v1.1.4.rar",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"999e4db19664a6078a0118af7854defd53fabb6a28073f5999d30bc4340d0cb4\"",
+    "fetched_at": "2026-12-11T07:36:34.640Z",
+    "description": "Native Windows x64 recompilation of New Super Mario Bros. 2 from a local European 3DS cartridge image.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-17T19:52:24.000Z",
+    "archived": false
+  }
 }

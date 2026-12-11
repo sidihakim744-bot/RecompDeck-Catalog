@@ -1,18 +1,35 @@
 {
   "repository": "provector/goship2000-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6f45ff7e23ac7d3896305b7bdcdbfffc4d05d5a1d3c85857379c4bee17224ed4\"",
+  "fetched_at": "2026-12-11T13:13:01.600Z",
   "tag_name": "1.RC1-W6.0",
-  "name": "1.RC1-W6.0",
+  "name": "GoShip2000-port 1.RC1-W6.0",
   "published_at": "2026-12-04T21:21:15.000Z",
   "assets": [
     {
       "name": "goship2000-prod-windows-amd64-v1.RC1-W6.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 40146143,
+      "digest": "sha256:38c578bd22e49bbaf300d525dc0e694a366707fd8b2f25c52a6d59344c3a1601",
       "browser_download_url": "https://github.com/provector/goship2000-port/releases/download/1.RC1-W6.0/goship2000-prod-windows-amd64-v1.RC1-W6.0.zip",
       "platform": "windows"
+    },
+    {
+      "name": "goship2000-prod-linux-amd64-v1.RC1-W6.0.tar.gz",
+      "size": 40296862,
+      "digest": "sha256:c1dad38812b9981a77c72a4c8924b09b171103445c0229f2296813df6d75ebe8",
+      "browser_download_url": "https://github.com/provector/goship2000-port/releases/download/1.RC1-W6.0/goship2000-prod-linux-amd64-v1.RC1-W6.0.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a759d1dea2b360f1230df0afa2059d4abe30e9acc7ebd1268f9fda18d4db59a4\"",
+    "fetched_at": "2026-12-11T07:38:05.646Z",
+    "description": "A modern golang port of \"Gunship 2000\" from 1991.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-05T16:26:22.000Z",
+    "archived": false
+  }
 }

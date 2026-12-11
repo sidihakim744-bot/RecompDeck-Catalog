@@ -1,18 +1,35 @@
 {
   "repository": "jmars125/xcx-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8a9c47eb72eea65d58ecba58263994af250bcb1fadaaa63b9e2520631d3eb06d\"",
+  "fetched_at": "2026-12-11T13:10:35.134Z",
   "tag_name": "v0.1.23",
-  "name": "v0.1.23",
+  "name": "XCX Recomp 0.1.23",
   "published_at": "2026-12-03T11:10:59.000Z",
   "assets": [
     {
       "name": "XCX-Setup-0.1.23-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 146855514,
+      "digest": "sha256:35a8ef6b6dae9f3138a258fa14b5ae8dfa38edbae3c933945482922779a1f272",
       "browser_download_url": "https://github.com/jmars125/xcx-recomp/releases/download/v0.1.23/XCX-Setup-0.1.23-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "XCX-Setup-0.1.23-linux.AppImage",
+      "size": 231442936,
+      "digest": "sha256:001109a5836855b8f56db7c2b73b5fea51ed3d6d09c05c0840d31392445e9b1b",
+      "browser_download_url": "https://github.com/jmars125/xcx-recomp/releases/download/v0.1.23/XCX-Setup-0.1.23-linux.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0a27856a3b29ea3a70a0dd32a395150793daa2e1ab00b50e3c2901e18342f00e\"",
+    "fetched_at": "2026-12-11T07:32:02.343Z",
+    "description": "Static recompilation of Xenoblade Chronicles X : Definitive Edition to native Windows x86-64, with a Vulkan renderer. Game files not included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-09T21:07:28.000Z",
+    "archived": false
+  }
 }

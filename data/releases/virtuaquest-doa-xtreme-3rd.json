@@ -1,18 +1,28 @@
 {
   "repository": "VirtuaQuest/DOA-Xtreme-3rd",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1c0114ff7017c362486425a32289114b679375c03a643d5604b32ed64565bfe6\"",
+  "fetched_at": "2026-12-11T13:15:06.730Z",
   "tag_name": "v0.1.7",
-  "name": "v0.1.7",
+  "name": "DOAX3 Recomp v0.1.7 Body settings",
   "published_at": "2026-12-06T18:48:05.000Z",
   "assets": [
     {
       "name": "DOAX3Recomp-v0.1.7-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7356335,
+      "digest": "sha256:0b6c383f8786bd0c96c5e0362ef67b637da60a80fea4d4f9b3460742523041ac",
       "browser_download_url": "https://github.com/VirtuaQuest/DOA-Xtreme-3rd/releases/download/v0.1.7/DOAX3Recomp-v0.1.7-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d0abe8d8fd1d836233318ae49825d3318d0444c84b3d106ae19d4a4ae4f8a1fe\"",
+    "fetched_at": "2026-12-11T07:43:10.869Z",
+    "description": "A recomp of the switch version of Dead or Alive Xtreme 3",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-06T18:48:04.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "jmars125/xc3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a75d79cd22d78618e2d4bf4e56de65be4945eca83c33bf77007dccc3726e2f1e\"",
+  "fetched_at": "2026-12-11T13:10:34.908Z",
   "tag_name": "v0.2.22",
-  "name": "v0.2.22",
+  "name": "XC3 Recomp 0.2.22",
   "published_at": "2026-12-01T12:07:12.000Z",
   "assets": [
     {
       "name": "XC3-Setup-0.2.22-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 179275573,
+      "digest": "sha256:7940df8eb7ec4ee8beb0ad40d1af530c4622ab7e4943168cd150f3a60f2f4da7",
       "browser_download_url": "https://github.com/jmars125/xc3-recomp/releases/download/v0.2.22/XC3-Setup-0.2.22-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "XC3-Setup-0.2.22-linux.AppImage",
+      "size": 225090040,
+      "digest": "sha256:12f8a04d527cfc49a2d4f6c2feba47d752cc4b4041a011892081ef29228b05cd",
+      "browser_download_url": "https://github.com/jmars125/xc3-recomp/releases/download/v0.2.22/XC3-Setup-0.2.22-linux.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aa13073e6103539385ef7e98867ec1841c4aa8c2e497491eed0b315f48d9949e\"",
+    "fetched_at": "2026-12-11T07:32:01.875Z",
+    "description": "Static recompilation of Xenoblade Chronicles 3 to PC",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-01T14:35:54.000Z",
+    "archived": false
+  }
 }

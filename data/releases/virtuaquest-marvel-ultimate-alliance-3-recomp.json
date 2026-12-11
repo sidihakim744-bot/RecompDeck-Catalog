@@ -1,18 +1,28 @@
 {
   "repository": "VirtuaQuest/Marvel-Ultimate-Alliance-3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d948c6d0ce5c3d4693b48f60bcc7b4d5128c4be7e0d3f0aa1bdafefc895a83bf\"",
+  "fetched_at": "2026-12-11T13:15:06.892Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "MUA3 Recomp v0.1.1: smoother play and cutscenes",
   "published_at": "2026-11-15T07:09:20.000Z",
   "assets": [
     {
       "name": "MUA3-Recomp-v0.1.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 89313234,
+      "digest": "sha256:2bdffd9ff54537240e6cbd8fdc09883b50947545dffe09782d303ab0a22a523e",
       "browser_download_url": "https://github.com/VirtuaQuest/Marvel-Ultimate-Alliance-3-recomp/releases/download/v0.1.1/MUA3-Recomp-v0.1.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ccd7896ae6be7c711ae5858e249a78fd0b2c3ecb7dd8ca7d395565edd286926a\"",
+    "fetched_at": "2026-12-11T07:43:11.348Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-16T03:40:16.000Z",
+    "archived": false
+  }
 }

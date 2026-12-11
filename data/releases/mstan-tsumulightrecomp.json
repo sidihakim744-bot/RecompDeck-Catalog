@@ -1,18 +1,49 @@
 {
   "repository": "mstan/TsumuLightRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"08038f0bf29fb46758164ce21c24ff6bcafa73571acaa83ea83b482869cc0e56\"",
+  "fetched_at": "2026-12-11T13:11:57.930Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "Tsumu Light v0.1.2",
   "published_at": "2026-11-23T15:43:15.000Z",
   "assets": [
     {
+      "name": "TsumuLightRecomp-v0.1.2-playtest-windows-x64.zip",
+      "size": 30573881,
+      "digest": "sha256:c91ab11426b831b3e552957f9e0f68a96f96830dc861e27b73143674a89dd04d",
+      "browser_download_url": "https://github.com/mstan/TsumuLightRecomp/releases/download/v0.1.2/TsumuLightRecomp-v0.1.2-playtest-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
       "name": "TsumuLightRecomp-v0.1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30573884,
+      "digest": "sha256:3228debf1b43385a0411fcad7a2299d3bee5dfeb6f1d57d1bb2788e0bbf0465f",
       "browser_download_url": "https://github.com/mstan/TsumuLightRecomp/releases/download/v0.1.2/TsumuLightRecomp-v0.1.2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TsumuLightRecomp-v0.1.2-linux-x86_64.AppImage",
+      "size": 38455800,
+      "digest": "sha256:602d285d7ccc4c5d1319b1f5a751c813c6fc1480e82d3d79eaeda07c99877821",
+      "browser_download_url": "https://github.com/mstan/TsumuLightRecomp/releases/download/v0.1.2/TsumuLightRecomp-v0.1.2-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "TsumuLightRecomp-v0.1.2-playtest-linux-x86_64.AppImage",
+      "size": 38455800,
+      "digest": "sha256:2ae6143b0a109ff722615317cd5098897aa3080a229592f7245cd227aed9dc1a",
+      "browser_download_url": "https://github.com/mstan/TsumuLightRecomp/releases/download/v0.1.2/TsumuLightRecomp-v0.1.2-playtest-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9da994ed48d4141c73149da748f1087c47e90ea8e537be40cf35bffae2a347fa\"",
+    "fetched_at": "2026-12-11T07:35:27.311Z",
+    "description": "Tsumu Light (Japan) recompiled for the Sony PlayStation using psxrecomp, with an English fan-translation · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T09:11:19.000Z",
+    "archived": false
+  }
 }

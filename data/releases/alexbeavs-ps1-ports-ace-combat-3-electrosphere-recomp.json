@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/ace-combat-3-electrosphere-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0e6d316ac8927c00dd741b3dc38abec16bda33872e0434522d0cd5619f8a0f20\"",
+  "fetched_at": "2026-12-11T13:07:29.491Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "ace-combat-3-electrosphere- Recompiled v0.3.8",
   "published_at": "2026-11-15T15:33:34.000Z",
   "assets": [
     {
       "name": "Ace-Combat-3-Electrosphere-Japan-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47970482,
+      "digest": "sha256:a9a0d4193ff67d5a8e757f83ff284b547291423891dcda38a1199de44cd403a1",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-recomp/releases/download/v0.3.8/Ace-Combat-3-Electrosphere-Japan-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Ace-Combat-3-Electrosphere-Japan-Recomp-0.3.8-linux-x64.zip",
+      "size": 45775421,
+      "digest": "sha256:bd4aa03eafc0159adb433a3658f72ecddf10c2d1895ae22a1b208879d5ed0300",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-recomp/releases/download/v0.3.8/Ace-Combat-3-Electrosphere-Japan-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Ace-Combat-3-Electrosphere-Japan-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43055899,
+      "digest": "sha256:7e287847ca37cd54963b2310d2b73b88b57885cc752d66ffc63886adcbf8902b",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/ace-combat-3-electrosphere-recomp/releases/download/v0.3.8/Ace-Combat-3-Electrosphere-Japan-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ad38fa9bd8e2f1650ff035b02c7ea18df89146d91d0e4b69ec9694f6db547e60\"",
+    "fetched_at": "2026-12-11T07:24:22.506Z",
+    "description": "Source-only Windows setup host for Ace Combat 3: Electrosphere (Japan); Wave 2 release draft.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:18:29.000Z",
+    "archived": false
+  }
 }

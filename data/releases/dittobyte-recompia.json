@@ -1,25 +1,58 @@
 {
   "repository": "Dittobyte/Recompia",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.24.1",
-  "name": "v0.24.1",
-  "published_at": "2026-12-08T19:01:26.000Z",
+  "etag": "W/\"a29dbc8339e6766e05c2e02bd75d7a113b29df40ca7cc35826b73764d4bfe6d5\"",
+  "fetched_at": "2026-12-11T13:08:58.438Z",
+  "tag_name": "v0.25.3",
+  "name": "Recompia 0.25.3 (build C: Cerberus Hotfix a3)",
+  "published_at": "2026-12-11T04:23:51.000Z",
   "assets": [
     {
-      "name": "Recompia-0.24.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.24.1/Recompia-0.24.1-windows-x64.zip",
+      "name": "Recompia-0.25.3-windows-x64.zip",
+      "size": 206300095,
+      "digest": "sha256:f2a483ddf0b9d91841dae8bb01f8448bb83e3c3e47c066d747edee234b1c3af0",
+      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.25.3/Recompia-0.25.3-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "Recompia-0.24.1-android-arm64.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.24.1/Recompia-0.24.1-android-arm64.apk",
+      "name": "Recompia-0.25.3-linux-x86_64.tar.gz",
+      "size": 175085085,
+      "digest": "sha256:e7d322f230507f9995eba3d7179e7b85e3b05ff2be3114fa15a532069689add8",
+      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.25.3/Recompia-0.25.3-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Recompia-0.25.3-macos-aarch64.zip",
+      "size": 82201956,
+      "digest": "sha256:06ee5ad7738868a78d2c267bbf572f129cce331e24a6f531bc32c528f213ff96",
+      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.25.3/Recompia-0.25.3-macos-aarch64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "Recompia-0.25.3-android-arm64.apk",
+      "size": 74146074,
+      "digest": "sha256:7998293c73e5c57b5920332964b256dbba2680a6f2e1d0fef1ef40597cd0d058",
+      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.25.3/Recompia-0.25.3-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b7dc25f613805f7d33d88844ab8e483580584c9b5d0f9a18188c5f983f74eda9\"",
+    "fetched_at": "2026-12-11T07:27:59.456Z",
+    "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
+    "homepage": "https://discord.gg/VyRcUUQNKH",
+    "license": "GPL-3.0",
+    "topics": [
+      "linux",
+      "macos",
+      "native",
+      "recomp",
+      "recompia",
+      "recompilation",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T05:30:34.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,46 @@
 {
   "repository": "teclilla18/sonic-riders-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.13.7",
-  "name": "v0.13.7",
-  "published_at": "2026-12-10T16:29:49.000Z",
+  "etag": "W/\"57b63b29c1ed6d8fd48767f9a53490b92ae70714efcfc59a72d4baf1aacb12a4\"",
+  "fetched_at": "2026-12-11T13:14:22.109Z",
+  "tag_name": "v0.14.1",
+  "name": "v0.14.1 · Shadow the Hedgehog",
+  "published_at": "2026-12-11T04:16:40.000Z",
   "assets": [
     {
-      "name": "SonicRiders-PC-Setup-v0.13.7.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.13.7/SonicRiders-PC-Setup-v0.13.7.zip",
+      "name": "SonicRiders-PC-Setup-v0.14.1.zip",
+      "size": 17835221,
+      "digest": "sha256:207f28061be38e17d7254f44a49a846e4d0d42b861d304060133b3faa0b4e776",
+      "browser_download_url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.14.1/SonicRiders-PC-Setup-v0.14.1.zip",
       "platform": "windows"
     },
     {
-      "name": "SonicRiders-Linux-Setup-v0.13.7.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.13.7/SonicRiders-Linux-Setup-v0.13.7.zip",
+      "name": "SonicRiders-Linux-Setup-v0.14.1.zip",
+      "size": 16834492,
+      "digest": "sha256:dc6b6918862375030d6d5ea01e4cbfe37195ae8ac75f816adb724f0bb7d4223f",
+      "browser_download_url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.14.1/SonicRiders-Linux-Setup-v0.14.1.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"793a05af42e1d4040bb16031be5eb25a388497f74ca4dceb9b40db21f864ef8a\"",
+    "fetched_at": "2026-12-11T07:41:24.454Z",
+    "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
+    "homepage": null,
+    "license": "MPL-2.0",
+    "topics": [
+      "android",
+      "gamecube",
+      "homebrew",
+      "ios",
+      "nintendo-switch",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "sonic-riders",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-11T07:35:32.000Z",
+    "archived": false
+  }
 }

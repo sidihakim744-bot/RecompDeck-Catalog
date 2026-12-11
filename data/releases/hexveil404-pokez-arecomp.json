@@ -1,25 +1,35 @@
 {
   "repository": "Hexveil404/PokeZ-ARecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ff28ca98aeb449209ed7390b1bcf7a9a4da335ef7ca71f5bcf61113673a81ffc\"",
+  "fetched_at": "2026-12-11T13:10:02.814Z",
   "tag_name": "v0.1.31",
-  "name": "v0.1.31",
+  "name": "ZA Recomp v0.1.31",
   "published_at": "2026-12-09T02:27:24.000Z",
   "assets": [
     {
       "name": "ZA-Recomp-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 191574978,
+      "digest": "sha256:42b64c21108b13d9371eb83832481403451c6f20485281f4017348e9080b7626",
       "browser_download_url": "https://github.com/Hexveil404/PokeZ-ARecomp/releases/download/v0.1.31/ZA-Recomp-windows.zip",
       "platform": "windows"
     },
     {
       "name": "ZA-Recomp-v0.1.31-linux-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 170278693,
+      "digest": "sha256:408cd927f1d48b7e0a34e5d6e7759810ad49437abcc4dc56f1b6582eae9afb44",
       "browser_download_url": "https://github.com/Hexveil404/PokeZ-ARecomp/releases/download/v0.1.31/ZA-Recomp-v0.1.31-linux-x86_64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"30ef0a5c2064e8e5569a704c599f586b29155650cbb481964a029273042d74a7\"",
+    "fetched_at": "2026-12-11T07:30:43.693Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T02:27:24.000Z",
+    "archived": false
+  }
 }

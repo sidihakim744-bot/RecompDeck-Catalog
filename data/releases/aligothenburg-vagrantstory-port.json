@@ -1,32 +1,49 @@
 {
   "repository": "AliGothenburg/VagrantStory-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.5.0",
-  "name": "v0.5.0",
-  "published_at": "2026-12-10T00:05:49.000Z",
+  "etag": "W/\"5c12c27f9a1f52e26e98d1ab1de29ced66ec57b0be052d39ab88355c14b7f6cb\"",
+  "fetched_at": "2026-12-11T13:07:38.831Z",
+  "tag_name": "v0.5.2",
+  "name": "v0.5.2",
+  "published_at": "2026-12-10T21:19:47.000Z",
   "assets": [
     {
-      "name": "VagrantStory-Port-v0.5.0-win64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/AliGothenburg/VagrantStory-Port/releases/download/v0.5.0/VagrantStory-Port-v0.5.0-win64.zip",
+      "name": "VagrantStory-Port-v0.5.2-win64.zip",
+      "size": 483125,
+      "digest": "sha256:fcae4ebe4ba8023997075ae95e807dd066f9d0f30a27d390c9b016a9ac11d3fa",
+      "browser_download_url": "https://github.com/AliGothenburg/VagrantStory-Port/releases/download/v0.5.2/VagrantStory-Port-v0.5.2-win64.zip",
       "platform": "windows"
     },
     {
-      "name": "VagrantStory-Port-v0.5.0-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/AliGothenburg/VagrantStory-Port/releases/download/v0.5.0/VagrantStory-Port-v0.5.0-linux-x64.tar.gz",
+      "name": "VagrantStory-Port-v0.5.2-linux-x64.tar.gz",
+      "size": 2713053,
+      "digest": "sha256:2b739dd90d513367bdca5fa40e657d03647b53c596f4ddb8420ce2a6edaca8e2",
+      "browser_download_url": "https://github.com/AliGothenburg/VagrantStory-Port/releases/download/v0.5.2/VagrantStory-Port-v0.5.2-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "VagrantStory-Port-v0.5.0-android.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/AliGothenburg/VagrantStory-Port/releases/download/v0.5.0/VagrantStory-Port-v0.5.0-android.apk",
+      "name": "VagrantStory-Port-v0.5.2-android.apk",
+      "size": 8762637,
+      "digest": "sha256:fbbe336fa0a9db7e7504d3ceb492382913ba55b6784ad6e36ab1a9171e973977",
+      "browser_download_url": "https://github.com/AliGothenburg/VagrantStory-Port/releases/download/v0.5.2/VagrantStory-Port-v0.5.2-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"10a47f3389649c830a95dd1ba6cac3398f864a05a762772bf0abd1ca28700055\"",
+    "fetched_at": "2026-12-11T07:24:45.217Z",
+    "description": "Native C++20 port and static recompiler for Vagrant Story (PS1) - Windows, Linux, Steam Deck and Android. English / Turkish.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cpp20",
+      "emulation",
+      "playstation",
+      "ps1",
+      "static-recompilation",
+      "vagrant-story"
+    ],
+    "pushed_at": "2026-12-10T21:18:11.000Z",
+    "archived": false
+  }
 }

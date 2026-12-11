@@ -1,18 +1,42 @@
 {
   "repository": "zolaware/reblue",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"731b98c490d14e41b3f08650502121c0300d7512c6c2d0b1c9c4cf2b52d6d264\"",
+  "fetched_at": "2026-12-11T13:16:11.339Z",
   "tag_name": "v1.4.1",
-  "name": "v1.4.1",
+  "name": "reblue v1.4.1",
   "published_at": "2026-12-04T23:14:44.000Z",
   "assets": [
     {
       "name": "reblue-1.4.1-win-amd64.zip",
-      "size": null,
-      "digest": null,
+      "size": 40302182,
+      "digest": "sha256:63afddf4660f132d32ed1110f540a340ff372cd2919650a8e6f3f7a9ea935380",
       "browser_download_url": "https://github.com/zolaware/reblue/releases/download/v1.4.1/reblue-1.4.1-win-amd64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "reblue-1.4.1-x86_64.AppImage",
+      "size": 33921528,
+      "digest": "sha256:7d3d6b81e15e841c081824c18befb197342c83ec152f2c605b396e7bc13120d5",
+      "browser_download_url": "https://github.com/zolaware/reblue/releases/download/v1.4.1/reblue-1.4.1-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "reblue-1.4.1-mac-arm64.zip",
+      "size": 22351227,
+      "digest": "sha256:50f946ad65247bc984760545efd481e9a8f19e86d3134b8f95314acc372ca73e",
+      "browser_download_url": "https://github.com/zolaware/reblue/releases/download/v1.4.1/reblue-1.4.1-mac-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fde7149531af51ad1a037b837da723f88d5cb374449b10898a5b48e8503f0777\"",
+    "fetched_at": "2026-12-11T13:16:11.339Z",
+    "description": "Recompilation of Blue Dragon",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-12-10T01:16:16.000Z",
+    "archived": false
+  }
 }

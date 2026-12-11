@@ -1,25 +1,35 @@
 {
   "repository": "djultra64/Max-Spin",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1174967c70a2cb81700b8cf3fa6eb3039a0a948dab8fccbfaff13ace258e62b9\"",
+  "fetched_at": "2026-12-11T13:09:00.174Z",
   "tag_name": "v0.1.4",
-  "name": "v0.1.4",
+  "name": "Max Spin v0.1.4 — Portable Xbox ISO installer",
   "published_at": "2026-10-31T23:06:47.000Z",
   "assets": [
     {
       "name": "Max-Spin-v0.1.4-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 235603328,
+      "digest": "sha256:93f964e3c9e5d838fa071687534f5d440593b24b40d1e041400d4b8cea0540ec",
       "browser_download_url": "https://github.com/djultra64/Max-Spin/releases/download/v0.1.4/Max-Spin-v0.1.4-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "Max-Spin-v0.1.4-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 256156909,
+      "digest": "sha256:5e7024a2c4ef44b6a71e5c4c48303af0f9d5e510707ab17b1e5b9ada8a2c807e",
       "browser_download_url": "https://github.com/djultra64/Max-Spin/releases/download/v0.1.4/Max-Spin-v0.1.4-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"85dfe82c7f10497feda86acb5174577878055d9a24ce94ffb7993bc8889554fc\"",
+    "fetched_at": "2026-12-11T07:28:03.931Z",
+    "description": "Experimental native PC recompilation of the original Xbox Top Spin for Linux and Windows. Requires original game files.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-31T23:19:04.000Z",
+    "archived": false
+  }
 }

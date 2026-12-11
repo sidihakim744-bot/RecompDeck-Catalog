@@ -1,18 +1,42 @@
 {
   "repository": "jorio/Nanosaur2",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"52d7903a1ccc53735b18e0064d46c6a4f17c5f76a84627256774f0f6dbe95646\"",
+  "fetched_at": "2026-12-11T13:10:39.157Z",
   "tag_name": "v2.1.0",
-  "name": "v2.1.0",
+  "name": "Nanosaur 2 v2.1.0",
   "published_at": "2022-12-17T22:06:40.000Z",
   "assets": [
     {
       "name": "Nanosaur2-2.1.0-windows-x64.zip",
-      "size": null,
+      "size": 118060759,
       "digest": null,
       "browser_download_url": "https://github.com/jorio/Nanosaur2/releases/download/v2.1.0/Nanosaur2-2.1.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Nanosaur2-2.1.0-linux-aarch64.AppImage",
+      "size": 110716096,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/Nanosaur2/releases/download/v2.1.0/Nanosaur2-2.1.0-linux-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Nanosaur2-2.1.0-mac.dmg",
+      "size": 120061397,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/Nanosaur2/releases/download/v2.1.0/Nanosaur2-2.1.0-mac.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ae0e37ab5f81e748cf8476d5eaaed24e40698eb40607bd2649370887b9a628b6\"",
+    "fetched_at": "2026-12-11T07:32:12.595Z",
+    "description": "Pangea Software’s Nanosaur II for modern systems",
+    "homepage": "https://jorio.itch.io/nanosaur2",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-06-06T09:47:00.000Z",
+    "archived": false
+  }
 }

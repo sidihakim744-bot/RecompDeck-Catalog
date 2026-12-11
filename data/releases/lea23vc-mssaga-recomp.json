@@ -1,18 +1,35 @@
 {
   "repository": "Lea23VC/mssaga-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"321939646d942eb1cef67626077798d47f82e129a2ea1ac4c393d5acff2c8e21\"",
+  "fetched_at": "2026-12-11T13:11:05.466Z",
   "tag_name": "v0.1.15",
   "name": "v0.1.15",
   "published_at": "2026-12-01T17:00:10.000Z",
   "assets": [
     {
       "name": "mssaga-recomp-v0.1.15-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 70639685,
+      "digest": "sha256:1792c21d826347eb3e739c5f2c06dea894c86b7a0e5bc0a026defca2893a694c",
       "browser_download_url": "https://github.com/Lea23VC/mssaga-recomp/releases/download/v0.1.15/mssaga-recomp-v0.1.15-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "mssaga-recomp-v0.1.15-linux-x64.tar.gz",
+      "size": 73062474,
+      "digest": "sha256:997c599a67b4b6c1890e7b141d638b1807ed18caad242cc503178d914664b550",
+      "browser_download_url": "https://github.com/Lea23VC/mssaga-recomp/releases/download/v0.1.15/mssaga-recomp-v0.1.15-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a5ff85f53843f70808d474ced823e1d1ce6af5090537c244fdfb6bdbfe3b130f\"",
+    "fetched_at": "2026-12-11T07:33:18.920Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-01T17:00:00.000Z",
+    "archived": false
+  }
 }

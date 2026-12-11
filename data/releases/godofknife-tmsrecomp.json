@@ -1,25 +1,44 @@
 {
   "repository": "godofknife/TMSRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"18a240b9598780ec66c1afd0dae761f1d6e7405e9d6cb9738150baee8a2d8afe\"",
+  "fetched_at": "2026-12-11T13:09:47.399Z",
   "tag_name": "v0.2.4-beta",
-  "name": "v0.2.4-beta",
+  "name": "TMSRecomp v0.2.4 beta",
   "published_at": "2026-12-08T22:56:29.000Z",
   "assets": [
     {
       "name": "TMSRecomp-v0.2.4.zip",
-      "size": null,
-      "digest": null,
+      "size": 158913835,
+      "digest": "sha256:9c794d9e44f67631becb35f1714ffb7d96401ee6e0ef8b9ed752f86efd34c58e",
       "browser_download_url": "https://github.com/godofknife/TMSRecomp/releases/download/v0.2.4-beta/TMSRecomp-v0.2.4.zip",
       "platform": "windows"
     },
     {
       "name": "TMSRecomp-v0.2.4-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 271079787,
+      "digest": "sha256:d64accfe0081265cfe1a7104aaf6b5c6ae89516866e8722f5fe871372cf49eb5",
       "browser_download_url": "https://github.com/godofknife/TMSRecomp/releases/download/v0.2.4-beta/TMSRecomp-v0.2.4-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3772b8b671874a98fc8246635f1afd7a66036523cb2e93373623e1192b96471b\"",
+    "fetched_at": "2026-12-11T07:30:01.762Z",
+    "description": "Tokyo Mirage Sessions #FE Encore, recompiled to run natively on Windows and Linux / Steam Deck (experimental) (static recompilation, Vulkan, no emulator). Bring your own game.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "linux",
+      "nintendo-switch",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "steam-deck",
+      "tokyo-mirage-sessions",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-08T22:56:06.000Z",
+    "archived": false
+  }
 }

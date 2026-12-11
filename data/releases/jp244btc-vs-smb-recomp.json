@@ -1,25 +1,42 @@
 {
   "repository": "jp244btc/vs-smb-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0de2a04f67ec37e95d6d6fd12bc6db3bf2893ab54039560e7683aabfe0e61956\"",
+  "fetched_at": "2026-12-11T13:10:42.404Z",
   "tag_name": "v1.3.5",
-  "name": "v1.3.5",
+  "name": "VS. Super Mario Bros. native port 1.3.5",
   "published_at": "2026-11-12T21:12:25.000Z",
   "assets": [
     {
       "name": "vssmb-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1988626,
+      "digest": "sha256:f6c60e60d05e4183bdd9c72c06c26e8fc7ca9d2870e1a760c5f06e7ee0223977",
       "browser_download_url": "https://github.com/jp244btc/vs-smb-recomp/releases/download/v1.3.5/vssmb-win64.zip",
       "platform": "windows"
     },
     {
+      "name": "vssmb-steamdeck.tar.gz",
+      "size": 1881957,
+      "digest": "sha256:28e112b98dfef1414bf0066a04da99e483225e49f4638051f74dc73d401a4dbe",
+      "browser_download_url": "https://github.com/jp244btc/vs-smb-recomp/releases/download/v1.3.5/vssmb-steamdeck.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "vssmb-android-handheld.apk",
-      "size": null,
-      "digest": null,
+      "size": 2585716,
+      "digest": "sha256:5b118f0c2948501b1dba64019508cae15809cad38d9cfa0dba5470b4dece2d08",
       "browser_download_url": "https://github.com/jp244btc/vs-smb-recomp/releases/download/v1.3.5/vssmb-android-handheld.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"37fe7039885796accc03076aa2b5abfceb948a70795160aaae60e87cd5b0cdfd\"",
+    "fetched_at": "2026-12-11T07:32:21.248Z",
+    "description": "Moved to github.com/jsp244/vs-smb-recomp. Kept here only so copies of 1.3.4 and older can update themselves.",
+    "homepage": "https://github.com/jsp244/vs-smb-recomp",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-14T02:20:33.000Z",
+    "archived": false
+  }
 }

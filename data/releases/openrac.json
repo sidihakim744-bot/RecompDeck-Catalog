@@ -1,10 +1,55 @@
 {
   "repository": "OpenRAC/OpenRAC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0d86eec1e73364f9659b99e2e16ee22ef96f22d8043cfa69163e1376b1cba573\"",
+  "fetched_at": "2026-12-11T13:12:35.544Z",
   "tag_name": "launcher-v1.2.0",
-  "name": "launcher-v1.2.0",
+  "name": "v1.2.0",
   "published_at": "2026-12-06T19:35:11.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "OpenRAC.Launcher_1.2.0_x64_en-US.msi",
+      "size": 202398577,
+      "digest": "sha256:908c64a1b611bbff8a35f5d2d1adacb26e5557b74c14a0437f8c93b3da817b62",
+      "browser_download_url": "https://github.com/OpenRAC/OpenRAC/releases/download/launcher-v1.2.0/OpenRAC.Launcher_1.2.0_x64_en-US.msi",
+      "platform": "windows"
+    },
+    {
+      "name": "OpenRAC.Launcher_1.2.0_amd64.AppImage",
+      "size": 349428216,
+      "digest": "sha256:a3d54bc8170d011b764d83a6bdcc1f1c1a5585e2723cf4baea64415fe778b1f5",
+      "browser_download_url": "https://github.com/OpenRAC/OpenRAC/releases/download/launcher-v1.2.0/OpenRAC.Launcher_1.2.0_amd64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenRAC.Launcher_1.2.0_universal.dmg",
+      "size": 232533821,
+      "digest": "sha256:8f1ef182d481c6a1e70820dbea4a01489e11aefb0a7d01e8c7be5792b1094d78",
+      "browser_download_url": "https://github.com/OpenRAC/OpenRAC/releases/download/launcher-v1.2.0/OpenRAC.Launcher_1.2.0_universal.dmg",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"df22907d1f591c63a1f1409e8258d20f13f8d9c4e5a02fa2a846c86bed529622\"",
+    "fetched_at": "2026-12-11T07:37:01.423Z",
+    "description": "A matching decompilation and PC port for the Ratchet & Clank series",
+    "homepage": "https://openrac.dev/",
+    "license": null,
+    "topics": [
+      "c",
+      "cpp",
+      "game-engine",
+      "launcher",
+      "native-port",
+      "opengl",
+      "openrac",
+      "pc-port",
+      "ps2-decompilation",
+      "ratchet-and-clank",
+      "reverse-engineering",
+      "tauri"
+    ],
+    "pushed_at": "2026-12-11T07:00:15.000Z",
+    "archived": false
+  }
 }

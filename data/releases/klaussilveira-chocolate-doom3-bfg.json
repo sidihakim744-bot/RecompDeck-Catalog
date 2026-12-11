@@ -1,25 +1,40 @@
 {
   "repository": "klaussilveira/chocolate-doom3-bfg",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9c0d60c24cec1634910a9242618028dc76b0cf39c1cfb5014245618f91a6db42\"",
+  "fetched_at": "2026-12-11T13:10:59.419Z",
   "tag_name": "1.0.0",
   "name": "1.0.0",
   "published_at": "2026-02-21T16:50:53.000Z",
   "assets": [
     {
       "name": "ChocDoom3BFG-windows-1.0.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 6795610,
+      "digest": "sha256:1acf9ce13b91c37848a67fb3876daf44204bde48ea3d9b4aad51b3e9db3afa16",
       "browser_download_url": "https://github.com/klaussilveira/chocolate-doom3-bfg/releases/download/1.0.0/ChocDoom3BFG-windows-1.0.0.zip",
       "platform": "windows"
     },
     {
       "name": "ChocDoom3BFG-1.0.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 9157112,
+      "digest": "sha256:d3de42a8fa675ae5500d9bf8890cfa9611c90826febd66c096dbd64ad0d00d0e",
       "browser_download_url": "https://github.com/klaussilveira/chocolate-doom3-bfg/releases/download/1.0.0/ChocDoom3BFG-1.0.0-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9e14e9797d34bab91b083067c6dcd228ac45569d27ea0ebb0f2226342075c90c\"",
+    "fetched_at": "2026-12-11T07:33:04.021Z",
+    "description": "Doom 3 BFG source port focused on preserving the original BFG experience",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "doom3",
+      "game-engine",
+      "gaming",
+      "linux"
+    ],
+    "pushed_at": "2026-09-27T13:09:56.000Z",
+    "archived": false
+  }
 }

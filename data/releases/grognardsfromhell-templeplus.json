@@ -1,18 +1,34 @@
 {
   "repository": "GrognardsFromHell/TemplePlus",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d7b30fc98e2add7eebd7e22de2260a0208b8994ba1373b883825a027f33d49fa\"",
+  "fetched_at": "2026-12-11T13:09:51.508Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "TemplePlus 1.1.1",
   "published_at": "2026-11-27T04:49:51.000Z",
   "assets": [
     {
       "name": "TemplePlus-1.1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 23705709,
+      "digest": "sha256:a8ad0471fa653e35ba5403a8dd0ed5bf14240196f5694e8a16a894b571a27c9f",
       "browser_download_url": "https://github.com/GrognardsFromHell/TemplePlus/releases/download/v1.1.1/TemplePlus-1.1.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"311e20e21d1b5a1dee001ca8795cddbb38f8e2a6810abf79b96dd81e69abce33\"",
+    "fetched_at": "2026-12-11T07:30:14.053Z",
+    "description": "ToEE hooks, extensions and fixes",
+    "homepage": "https://github.com/GrognardsFromHell/DllDocumentation/wiki",
+    "license": "MIT",
+    "topics": [
+      "engine-mod",
+      "hook",
+      "mod",
+      "rpg-game",
+      "toee"
+    ],
+    "pushed_at": "2026-12-09T08:00:26.000Z",
+    "archived": false
+  }
 }

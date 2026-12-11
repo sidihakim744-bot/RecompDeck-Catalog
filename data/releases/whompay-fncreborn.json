@@ -1,18 +1,28 @@
 {
   "repository": "whompay/FNCReborn",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"aac347513cd8697e0099b1ccfb861b4033c1bb8821b13b3de2b8543c39ec6c8a\"",
+  "fetched_at": "2026-12-11T13:15:16.442Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "FNC Reborn 1.0",
   "published_at": "2026-10-07T00:54:34.000Z",
   "assets": [
     {
       "name": "FNCReborn-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 12608512,
+      "digest": "sha256:d7d52424b54bab7236bc1f2c420dda48469669d39306ba6bee0f7c3d93b47d76",
       "browser_download_url": "https://github.com/whompay/FNCReborn/releases/download/v1.0/FNCReborn-Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"507abfb7e59ad03d036a81c9a3d38631b2d834cb6de2a85e78af82f43bc8dba2\"",
+    "fetched_at": "2026-12-11T07:43:34.143Z",
+    "description": null,
+    "homepage": null,
+    "license": "Apache-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-07T00:54:34.000Z",
+    "archived": false
+  }
 }

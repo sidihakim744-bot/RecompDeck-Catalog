@@ -1,18 +1,42 @@
 {
   "repository": "LeithSilver/mgsm",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:06.869Z",
   "tag_name": "v0.1",
-  "name": "v0.1",
+  "name": "Metal Gear Solid Mobile 0.1",
   "published_at": "2026-10-17T23:33:14.000Z",
   "assets": [
     {
       "name": "MGS_Mobile_0.1_Windows_x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9884393,
+      "digest": "sha256:c6058474c8b545efb8cc7743843fefee36604c2eb38292365af378609889d4c8",
       "browser_download_url": "https://github.com/LeithSilver/mgsm/releases/download/v0.1/MGS_Mobile_0.1_Windows_x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MGS_Mobile_0.1_Linux_x64.tar.gz",
+      "size": 9035129,
+      "digest": "sha256:753af0a9eff4993d412d0373dc7b5fe3f2ad30f427178a988d3091a2490f998c",
+      "browser_download_url": "https://github.com/LeithSilver/mgsm/releases/download/v0.1/MGS_Mobile_0.1_Linux_x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "MGS_Mobile_0.1_Android_arm64.apk",
+      "size": 6612432,
+      "digest": "sha256:525e5c2666944ede5dc798b2991f634d2db43cbf3b11d70a3937a372cb2e18ed",
+      "browser_download_url": "https://github.com/LeithSilver/mgsm/releases/download/v0.1/MGS_Mobile_0.1_Android_arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ffe43a168f1a893fc7b7d08229acc81104f93f7dd1e7dbf686a3bb3a18e8a06b\"",
+    "fetched_at": "2026-12-11T07:33:21.931Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-17T23:33:14.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,31 @@
 {
   "repository": "TGP482/BLACK-XBERecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"110197d59f0ebfe34070248ae549fe61173fc9022a8006c7bf31cf21feb6480f\"",
+  "fetched_at": "2026-12-11T13:14:27.228Z",
   "tag_name": "V3",
-  "name": "V3",
+  "name": "BLACK XBERecomp V3",
   "published_at": "2026-10-29T14:24:11.000Z",
   "assets": [
     {
       "name": "BLACK-XBERecomp.zip",
-      "size": null,
-      "digest": null,
+      "size": 70913135,
+      "digest": "sha256:dd4409e195fb2566c9efe5c7cabee72b8541fdd18dc4a5af21143ea7804b05e9",
       "browser_download_url": "https://github.com/TGP482/BLACK-XBERecomp/releases/download/V3/BLACK-XBERecomp.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b0f60379e79f67b460511c497e5d457541c1aa86f7f3bf44b4f2a5541a247e11\"",
+    "fetched_at": "2026-12-11T07:41:36.915Z",
+    "description": "An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.",
+    "homepage": "https://discord.gg/8dAn4ZSsap",
+    "license": null,
+    "topics": [
+      "original-xbox",
+      "recompilation"
+    ],
+    "pushed_at": "2026-10-29T15:04:00.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,31 @@
 {
   "repository": "defaultdotcfg/rr2n",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1536fbbcaa3ad77c5f0c4f16cfca8f0731e69232ab9c918cae44a74a8b604d91\"",
+  "fetched_at": "2026-12-11T13:08:52.144Z",
   "tag_name": "v0.1",
-  "name": "v0.1",
+  "name": "v0.1.0",
   "published_at": "2026-11-22T14:05:43.000Z",
   "assets": [
     {
       "name": "RR2N_v0.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 67942857,
+      "digest": "sha256:78918b448f3b778f72d138de9f47078ce12fee7f602f19861294ae2d595fa2f6",
       "browser_download_url": "https://github.com/defaultdotcfg/rr2n/releases/download/v0.1/RR2N_v0.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7d51d187f69d51555fa4b27e64b089acd5699b544ded1662bad9ac78fa4c4ed5\"",
+    "fetched_at": "2026-12-11T07:27:45.433Z",
+    "description": "RR2N — Real Racing 2 para Windows (Mach-O x64 native Windows loader & launcher for Mac 1.1.2)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "realracing2",
+      "recompilation"
+    ],
+    "pushed_at": "2026-11-30T01:22:44.000Z",
+    "archived": false
+  }
 }

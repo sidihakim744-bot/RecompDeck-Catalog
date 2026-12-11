@@ -1,25 +1,35 @@
 {
   "repository": "camybiohazard/Project-Veronica",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"35dacd3d72ad33eb60075fb5ca0e0d4ed65456362c8f3401d48e718158ea4e9f\"",
+  "fetched_at": "2026-12-11T13:08:19.708Z",
   "tag_name": "1.1.6",
-  "name": "1.1.6",
+  "name": "VRR, Gsync, Freesync Support",
   "published_at": "2026-12-09T09:50:17.000Z",
   "assets": [
     {
       "name": "cvx-port-1.1.6-windows-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 3500945,
+      "digest": "sha256:2ea273cbc0cbb1523f7ca3964520c79e68bff9702be6bc51b5b285da9d9bdd86",
       "browser_download_url": "https://github.com/camybiohazard/Project-Veronica/releases/download/1.1.6/cvx-port-1.1.6-windows-x86.zip",
       "platform": "windows"
     },
     {
       "name": "cvx-port-1.1.6-linux-i686.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 3404407,
+      "digest": "sha256:eb3045fa2cfffae27e6c3f2b721e2c302f9d8e9e72d4d543497612ee53d1e3de",
       "browser_download_url": "https://github.com/camybiohazard/Project-Veronica/releases/download/1.1.6/cvx-port-1.1.6-linux-i686.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9bec189b4d2d4063f214d46ec862eb62ed3a61115715bb8bf0ec9838f1154bd3\"",
+    "fetched_at": "2026-12-11T07:26:27.375Z",
+    "description": "Enhanced RE CVX port/recompilation including enhanced rendering options",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-09T09:50:17.000Z",
+    "archived": false
+  }
 }

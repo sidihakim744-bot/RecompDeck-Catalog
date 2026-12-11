@@ -1,18 +1,28 @@
 {
   "repository": "jessicanataliagta/BackStabRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8d44909a46c7d4e883600045675280ced8e3b8d393337401e8b513f8e93a17a4\"",
+  "fetched_at": "2026-12-11T13:10:31.050Z",
   "tag_name": "0.1",
-  "name": "0.1",
+  "name": "Backstab Recomp 0.1",
   "published_at": "2026-07-31T08:15:00.000Z",
   "assets": [
     {
       "name": "BackstabRecomp.0.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 2023123,
+      "digest": "sha256:7e6f9f19696bc882a92d481ee66b4523935c11179b65438ae2c71ad5e1b0b2ed",
       "browser_download_url": "https://github.com/jessicanataliagta/BackStabRecomp/releases/download/0.1/BackstabRecomp.0.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fd799d5bfd18a9565d6833a780036a8077cfc228ade16bec84c5bc128dc42798\"",
+    "fetched_at": "2026-12-11T07:31:52.178Z",
+    "description": "A Windows x64 port of the Android ARMv7 version of BackStab HD, powered by AndroidRecomp.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-07-31T08:48:50.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "Zorkats/G-Diffuser",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f5e26f5b79e87678ea80e260561b9a9dc750fffbde3589fd8c0d06accfede577\"",
+  "fetched_at": "2026-12-11T13:16:12.421Z",
   "tag_name": "v1.2.3",
-  "name": "v1.2.3",
+  "name": "G-Diffuser 1.2.3 - Course Editor Hotfix",
   "published_at": "2026-11-04T17:16:00.000Z",
   "assets": [
     {
       "name": "G-Diffuser-v1.2.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8127887,
+      "digest": "sha256:fd92ab7998a32a3d6d8adab7e6c1d399d62ed6ef32320ddba8fd0d4a137d5d72",
       "browser_download_url": "https://github.com/Zorkats/G-Diffuser/releases/download/v1.2.3/G-Diffuser-v1.2.3-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "G-Diffuser-v1.2.3-linux-x64.tar.gz",
+      "size": 11232874,
+      "digest": "sha256:8ee7086bb255a350539572e6b148db46ffd4dce9f5d5e518a67427446b51f2bb",
+      "browser_download_url": "https://github.com/Zorkats/G-Diffuser/releases/download/v1.2.3/G-Diffuser-v1.2.3-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "G-Diffuser-v1.2.3-android-arm64.apk",
+      "size": 26249591,
+      "digest": "sha256:b7793f936f0b44e548298096e4f89ea3462f4aa384aa25456e18fe64a4a43a78",
+      "browser_download_url": "https://github.com/Zorkats/G-Diffuser/releases/download/v1.2.3/G-Diffuser-v1.2.3-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f1da6d7a446f4559e118d758259e2a4be20f8b2db586588c59a47c3ccc9b301f\"",
+    "fetched_at": "2026-12-11T13:16:12.421Z",
+    "description": "Unofficial PC Port of F-Zero X based on the decompilation of inspectredc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T15:35:36.000Z",
+    "archived": false
+  }
 }

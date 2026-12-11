@@ -1,25 +1,35 @@
 {
   "repository": "haegemonia76/fepor-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4fec7ec28bf6bcc80fc14b87d550e9df7129d371113326e8bc6932899943ad6f\"",
+  "fetched_at": "2026-12-11T13:09:57.687Z",
   "tag_name": "v0.3.4",
   "name": "v0.3.4",
   "published_at": "2026-12-10T12:51:07.000Z",
   "assets": [
     {
       "name": "fepor-recomp-0.3.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11315246,
+      "digest": "sha256:e52152677b4e5af124ac57895913c37a0b0cefa5ce6169d676719a5ee70127c1",
       "browser_download_url": "https://github.com/haegemonia76/fepor-recomp/releases/download/v0.3.4/fepor-recomp-0.3.4-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "fepor-recomp-0.3.4-linux-x64.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 9942184,
+      "digest": "sha256:91a89a6e56d92976e6641c2bae8281c57e2726dbf9fde2ecbdb09a7be071742c",
       "browser_download_url": "https://github.com/haegemonia76/fepor-recomp/releases/download/v0.3.4/fepor-recomp-0.3.4-linux-x64.tar.xz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fca6e73dac965af7f7d6fd2a95a83419ecd874c21a5101b5b97d7d40ba936202\"",
+    "fetched_at": "2026-12-11T07:30:29.832Z",
+    "description": "Static recompilation of Fire Emblem: Path of Radiance (GameCube, GFEP01). Read-only mirror of the Gitea repository.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T02:09:10.000Z",
+    "archived": false
+  }
 }

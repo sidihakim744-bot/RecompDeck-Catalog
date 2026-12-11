@@ -1,18 +1,35 @@
 {
   "repository": "OpokXeno/xenogears-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:12:38.909Z",
   "tag_name": "v0.11.3",
-  "name": "v0.11.3",
+  "name": "XenogearsRecomp v0.11.3",
   "published_at": "2026-10-29T18:05:53.000Z",
   "assets": [
     {
       "name": "XenogearsRecomp-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 49169454,
+      "digest": "sha256:c31f39d94308a785464f8b60e1b2cfe649597956f999b212a50303569ae3e7b5",
       "browser_download_url": "https://github.com/OpokXeno/xenogears-recomp/releases/download/v0.11.3/XenogearsRecomp-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "XenogearsRecomp-linux-x86_64.tar.gz",
+      "size": 36517191,
+      "digest": "sha256:65f03c3d7d4b9af6bdf9021be5effb099e3d61df40c770e4a857395aeaf27644",
+      "browser_download_url": "https://github.com/OpokXeno/xenogears-recomp/releases/download/v0.11.3/XenogearsRecomp-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c8093acda3c53e1322745790caad21bd266593879b3dc891f2d72fcc3890e58e\"",
+    "fetched_at": "2026-12-11T07:37:09.096Z",
+    "description": "Static recompilation of Xenogears for PC",
+    "homepage": "https://discord.gg/kQvTKu93kx",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-24T11:10:18.000Z",
+    "archived": false
+  }
 }

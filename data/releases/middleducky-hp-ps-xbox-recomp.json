@@ -1,25 +1,35 @@
 {
   "repository": "MiddleDucky/HP-PS-Xbox-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"192d99f817677703dbe47647028175b2c0ec16d4167566bf4f4499282dd758fd\"",
+  "fetched_at": "2026-12-11T13:11:39.047Z",
   "tag_name": "v0.11.0",
-  "name": "v0.11.0",
+  "name": "v0.11.0 Release",
   "published_at": "2026-12-09T00:38:06.000Z",
   "assets": [
     {
       "name": "HPPS-0.11.0-PAL_win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 22857936,
+      "digest": "sha256:49604d477cdda65b4f416d8aab2f01f26d3cfe7d5afb71cfc1320aeb09f3b5c0",
       "browser_download_url": "https://github.com/MiddleDucky/HP-PS-Xbox-Recomp/releases/download/v0.11.0/HPPS-0.11.0-PAL_win64.zip",
       "platform": "windows"
     },
     {
       "name": "HPPS_0.11.0_PAL_X86_64_LINUX_APPIMAGE.zip",
-      "size": null,
-      "digest": null,
+      "size": 22219329,
+      "digest": "sha256:20f524104a5ee036d5950ca7eeeebc23c85acb3f0aed3f7d76ff99ddce54c866",
       "browser_download_url": "https://github.com/MiddleDucky/HP-PS-Xbox-Recomp/releases/download/v0.11.0/HPPS_0.11.0_PAL_X86_64_LINUX_APPIMAGE.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1528cb643f1a4ede034608d3acae94070ddc7309b86cdcc14ff9c9c7d7573336\"",
+    "fetched_at": "2026-12-11T07:34:40.695Z",
+    "description": "Recompilation of Harry Potter and the Philosopher's Stone (Xbox) for PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T00:54:06.000Z",
+    "archived": false
+  }
 }

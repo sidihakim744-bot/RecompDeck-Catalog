@@ -1,18 +1,28 @@
 {
   "repository": "goodshepherd23/AstroBoy-OmegaFactor-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"eb0fa0f50ed11d237923ab712f36a812ae8c4ec020918bb1863805247e5b7a26\"",
+  "fetched_at": "2026-12-11T13:09:47.901Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-11-04T17:05:42.000Z",
   "assets": [
     {
       "name": "AstroBoy-OmegaFactor-Recomp-v0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 49382,
+      "digest": "sha256:81b5f8173240ac37a795071c8a06c165a1c6a711f02fc95fb294cd10bc915715",
       "browser_download_url": "https://github.com/goodshepherd23/AstroBoy-OmegaFactor-Recomp/releases/download/v0.1.0/AstroBoy-OmegaFactor-Recomp-v0.1.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"defb6e506e7feecafce28a99624b5589840c04d41edef93501c3e0fb98ec0f1c\"",
+    "fetched_at": "2026-12-11T07:30:03.394Z",
+    "description": "Astro Boy: Omega Factor (GBA) as a native Windows program: a build-from-your-own-ROM kit for mstan's gbarecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-19T21:47:31.000Z",
+    "archived": false
+  }
 }

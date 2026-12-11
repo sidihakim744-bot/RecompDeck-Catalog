@@ -1,32 +1,58 @@
 {
   "repository": "kroplabeskidu/flipendo",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b53ed02d730b734a5fd119a943c31a06dea2245df52a3b38690c54917fe8f901\"",
+  "fetched_at": "2026-12-11T13:11:01.546Z",
   "tag_name": "v1.11",
-  "name": "v1.11",
+  "name": "Flipendo 1.11",
   "published_at": "2026-11-22T05:56:07.000Z",
   "assets": [
     {
       "name": "flipendo-v1.11-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 6076540,
+      "digest": "sha256:b6c0bc15b6634d82f01a1288d2a7b68c9f7a99de4db8c8f370cbaa8127ba5641",
       "browser_download_url": "https://github.com/kroplabeskidu/flipendo/releases/download/v1.11/flipendo-v1.11-windows.zip",
       "platform": "windows"
     },
     {
       "name": "flipendo-v1.11-linux.zip",
-      "size": null,
-      "digest": null,
+      "size": 8803719,
+      "digest": "sha256:ba906b385e31418d88525922a56e3bee6742dd0d5accb487992ede8109f4ff76",
       "browser_download_url": "https://github.com/kroplabeskidu/flipendo/releases/download/v1.11/flipendo-v1.11-linux.zip",
       "platform": "linux"
     },
     {
       "name": "flipendo-v1.11-macos.zip",
-      "size": null,
-      "digest": null,
+      "size": 10493923,
+      "digest": "sha256:f53b46b061c8574845361182c9aba7d337dbf50dd17371020f715697526719c4",
       "browser_download_url": "https://github.com/kroplabeskidu/flipendo/releases/download/v1.11/flipendo-v1.11-macos.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"192edbf07f2706199d82a58665e1e24e403b42f11e035b87612a6c6621ca1515\"",
+    "fetched_at": "2026-12-11T07:33:09.646Z",
+    "description": "Open-source engine for Harry Potter and the Philosopher's Stone / Sorcerer's Stone (2001 PC): widescreen, any resolution, no SafeDisc. Built on SurrealEngine. Requires your own game files.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "cpp",
+      "game-engine",
+      "game-preservation",
+      "harry-potter",
+      "harry-potter-and-the-philosophers-stone",
+      "harry-potter-and-the-sorcerers-stone",
+      "knowwonder",
+      "open-source-game",
+      "reimplementation",
+      "retro-gaming",
+      "reverse-engineering",
+      "surrealengine",
+      "ue1",
+      "unreal-engine-1",
+      "windows"
+    ],
+    "pushed_at": "2026-11-28T16:40:19.000Z",
+    "archived": false
+  }
 }

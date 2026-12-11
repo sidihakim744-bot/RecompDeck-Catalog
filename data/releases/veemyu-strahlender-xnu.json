@@ -1,18 +1,42 @@
 {
   "repository": "Veemyu/strahlender-xnu",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5318c5309a02964abe3817ebc738cb89d98ac367330479061d55315fe293b2a3\"",
+  "fetched_at": "2026-12-11T13:15:02.243Z",
   "tag_name": "installer-v0.1.6",
-  "name": "installer-v0.1.6",
+  "name": "Strahlender Installer 0.1.6",
   "published_at": "2026-11-05T09:20:03.000Z",
   "assets": [
     {
       "name": "Strahlender-Installer-x86_64.exe",
-      "size": null,
-      "digest": null,
+      "size": 102484729,
+      "digest": "sha256:d4995abf65d21c65f4326caf7eca72169d5fd92054c10527d241278437c66399",
       "browser_download_url": "https://github.com/Veemyu/strahlender-xnu/releases/download/installer-v0.1.6/Strahlender-Installer-x86_64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "Strahlender-Installer-aarch64.AppImage",
+      "size": 63285768,
+      "digest": "sha256:1c190656771cef888946e333cc973a2e7af35a404079c5c7cbab6a3c08abf985",
+      "browser_download_url": "https://github.com/Veemyu/strahlender-xnu/releases/download/installer-v0.1.6/Strahlender-Installer-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Strahlender-Installer-macOS-universal.zip",
+      "size": 109667455,
+      "digest": "sha256:a3a1cdb4e9f7ea45c5433c9c1c7d9b8d9eb61bce445f179c9514f61a479e8983",
+      "browser_download_url": "https://github.com/Veemyu/strahlender-xnu/releases/download/installer-v0.1.6/Strahlender-Installer-macOS-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"08fede6789b54bfeb417136f4593bc001a7990a8c5813ff303afc0845f7b16dd\"",
+    "fetched_at": "2026-12-11T07:43:00.329Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-05T10:37:21.000Z",
+    "archived": false
+  }
 }

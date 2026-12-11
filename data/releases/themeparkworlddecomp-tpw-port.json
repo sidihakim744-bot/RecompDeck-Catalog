@@ -1,32 +1,35 @@
 {
   "repository": "ThemeParkWorldDecomp/tpw-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6b588a6c3470e784cf7f184a88ecf5c91d2845540319b92d8d4063d26b667da9\"",
+  "fetched_at": "2026-12-11T13:14:36.217Z",
   "tag_name": "v0.6.5",
-  "name": "v0.6.5",
+  "name": "STP/TPW Launcher 0.6.5",
   "published_at": "2026-11-29T00:53:55.000Z",
   "assets": [
     {
       "name": "STP-TPW-Launcher-0.6.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8127452,
+      "digest": "sha256:6d9e98b8f8aafe3987e4913da57a08f06fb3a81a37ca6e4d327a018ffcb1fcb0",
       "browser_download_url": "https://github.com/ThemeParkWorldDecomp/tpw-port/releases/download/v0.6.5/STP-TPW-Launcher-0.6.5-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "STP-TPW-Launcher-0.6.5-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 9165304,
+      "digest": "sha256:4a4f82130dea592ec0f58c6574b9480697f8f15217d2970a38136f741623d027",
       "browser_download_url": "https://github.com/ThemeParkWorldDecomp/tpw-port/releases/download/v0.6.5/STP-TPW-Launcher-0.6.5-x86_64.AppImage",
       "platform": "linux"
-    },
-    {
-      "name": "STP-TPW-Launcher-0.6.5-macos-arm64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/ThemeParkWorldDecomp/tpw-port/releases/download/v0.6.5/STP-TPW-Launcher-0.6.5-macos-arm64.tar.gz",
-      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f7a263633f659deb10468349b5514e92d458e18d0b97b80cc37d0374a6268d6c\"",
+    "fetched_at": "2026-12-11T07:41:59.827Z",
+    "description": "Sim Theme Park (AKA Theme Park World, 1999) playable port for Apple Silicon Macs and 64-bit Windows: host platform layer, launcher and the port's fixes over the tpw-decomp submodule (100% of functions translated).",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-29T03:24:40.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "mstan/BlinxRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.5.9",
-  "name": "v0.5.9",
-  "published_at": "2026-12-08T06:17:10.000Z",
+  "etag": "W/\"a9fb99c06184d4acd87628964fa46d46c4a31d9de04bfeda5ffeb685c1bc0d7a\"",
+  "fetched_at": "2026-12-11T13:11:51.575Z",
+  "tag_name": "v0.5.8",
+  "name": "BlinxRecomp v0.5.8",
+  "published_at": "2026-11-29T20:39:47.000Z",
   "assets": [
     {
-      "name": "BlinxRecomp-windows-x64-0.5.9.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/BlinxRecomp/releases/download/v0.5.9/BlinxRecomp-windows-x64-0.5.9.zip",
+      "name": "BlinxRecomp-windows-x64-0.5.8.zip",
+      "size": 55290174,
+      "digest": "sha256:90f66f3dc44a4b53402cd2ee2f06eb56081d6a259d34266f452c2210665facb9",
+      "browser_download_url": "https://github.com/mstan/BlinxRecomp/releases/download/v0.5.8/BlinxRecomp-windows-x64-0.5.8.zip",
       "platform": "windows"
     },
     {
       "name": "BlinxRecomp-linux-x86_64-0.5.8.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/BlinxRecomp/releases/download/v0.5.9/BlinxRecomp-linux-x86_64-0.5.8.AppImage",
+      "size": 110447096,
+      "digest": "sha256:2f2e6cd6fdb6821986ac7704e97654176af7783b048fb6bbac7f1591e547e3a1",
+      "browser_download_url": "https://github.com/mstan/BlinxRecomp/releases/download/v0.5.8/BlinxRecomp-linux-x86_64-0.5.8.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"58620d00c95de136f970079e6e4238dccb9835dc6319633dcaef74a5db383cfa\"",
+    "fetched_at": "2026-12-11T07:35:10.779Z",
+    "description": "Blinx: The Time Sweeper native Windows public alpha. Tested through World 2; end-to-end play is not guaranteed.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T19:52:06.000Z",
+    "archived": false
+  }
 }

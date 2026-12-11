@@ -1,18 +1,37 @@
 {
   "repository": "petrishevgeorgii-debug/prototype-pc-slop",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"71cc510a1b8f368a2c3850b09b402d3e9a9b135c7e6d8900b2066f7eca56d44b\"",
+  "fetched_at": "2026-12-11T13:12:51.593Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "PROJECT ZEUS v2.0.0",
   "published_at": "2026-12-02T13:49:41.000Z",
   "assets": [
     {
       "name": "PROJECT-ZEUS-v2.0.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 88265060,
+      "digest": "sha256:50fe576063c50812ab2a535205a59751be3bb289a510cad5d207157bcd867151",
       "browser_download_url": "https://github.com/petrishevgeorgii-debug/prototype-pc-slop/releases/download/v2.0.0/PROJECT-ZEUS-v2.0.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7364638c7ab665fd72ec4c0a2e3ca391cec31500d4bb8659a28c08a500b67f45\"",
+    "fetched_at": "2026-12-11T07:37:40.192Z",
+    "description": "PROJECT ZEUS: the native PC port of PROTOTYPE (and PROTOTYPE 2, experimental) from the PS4 PROTOTYPE BIOHAZARD BUNDLE. Keyboard and mouse, FSR 3.1/4, up to 4K and 240 FPS, DualSense haptics, Beta 2008 and Alpha mods. No game files included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "fsr",
+      "game-port",
+      "pc-port",
+      "project-zeus",
+      "prototype",
+      "ps4",
+      "shadps4",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-02T15:20:31.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "cdetv/conker-live-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.9.1",
-  "name": "v0.9.1",
-  "published_at": "2026-12-04T02:45:05.000Z",
+  "etag": "W/\"87331e022ba740ed6c440b9d9abb07978f272e98071a3bc9dea886a532509be3\"",
+  "fetched_at": "2026-12-11T13:08:22.140Z",
+  "tag_name": "v1.0.0",
+  "name": "Conker: Live & Recompiled 1.0.0",
+  "published_at": "2026-12-10T20:12:46.000Z",
   "assets": [
     {
-      "name": "conker-live-recompiled-0.9.1.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/cdetv/conker-live-recompiled/releases/download/v0.9.1/conker-live-recompiled-0.9.1.zip",
+      "name": "conker-live-recompiled-1.0.0.zip",
+      "size": 47981273,
+      "digest": "sha256:cdbe13e09e53eea07622cf383c2840bb2a658ce71b7c59ff0a543782e27355bb",
+      "browser_download_url": "https://github.com/cdetv/conker-live-recompiled/releases/download/v1.0.0/conker-live-recompiled-1.0.0.zip",
       "platform": "windows"
+    },
+    {
+      "name": "conker-lr-recomp-linux-x64-1.0.0.tar.gz",
+      "size": 45613428,
+      "digest": "sha256:e27522b2ee79282a5eaec9ea01fa1c4c0eb9ca84997ff807561a4b9cad4edc54",
+      "browser_download_url": "https://github.com/cdetv/conker-live-recompiled/releases/download/v1.0.0/conker-lr-recomp-linux-x64-1.0.0.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"001103144f7616e07dc1ffec6dc8d0c075e8eea47c27744c876b99b2ad90c32f\"",
+    "fetched_at": "2026-12-11T07:26:33.934Z",
+    "description": "A native Windows/Linux PC version of Conker: Live & Reloaded, made by statically recompiling the original Xbox game. No game files included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T21:00:55.000Z",
+    "archived": false
+  }
 }

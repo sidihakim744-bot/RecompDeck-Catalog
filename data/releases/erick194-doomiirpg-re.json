@@ -1,18 +1,28 @@
 {
   "repository": "Erick194/DoomIIRPG-RE",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"cebb792f7d20247ca0f778840130d9e5d7d72aee2cb6076d2c71af84511dcfa4\"",
+  "fetched_at": "2026-12-11T13:09:23.297Z",
   "tag_name": "v.0.1",
-  "name": "v.0.1",
+  "name": "Doom II RPG Version 0.1",
   "published_at": "2023-12-11T03:10:17.000Z",
   "assets": [
     {
       "name": "DoomIIRPG.v0.1.zip",
-      "size": null,
+      "size": 1124693,
       "digest": null,
       "browser_download_url": "https://github.com/Erick194/DoomIIRPG-RE/releases/download/v.0.1/DoomIIRPG.v0.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cd222ee280d74331c9cd7420adc3a07af6cf9313e129a535814a7712bc5a1022\"",
+    "fetched_at": "2026-12-11T07:28:58.907Z",
+    "description": "Doom II RPG Reverse Engineering By [GEC]",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2025-07-09T18:54:45.000Z",
+    "archived": false
+  }
 }

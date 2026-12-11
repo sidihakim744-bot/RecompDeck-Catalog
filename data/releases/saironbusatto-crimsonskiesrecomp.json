@@ -1,10 +1,28 @@
 {
   "repository": "saironbusatto/CrimsonSkiesRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ee500ac4aab82afd6b3f63c7fb22ca12e5781b68585f48f6c5bea0158a41f739\"",
+  "fetched_at": "2026-12-11T13:13:30.295Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "Crimson Skies: High Road to Revenge - v1.1.0 Native PC Port",
   "published_at": "2026-11-06T11:32:12.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "crimsonskies-v1.1.0-linux-x86_64.tar.gz",
+      "size": 8588122,
+      "digest": "sha256:3dc9e13dbf0116115c9c24559a8f87d1000feb3395a1036e4976e4e5c07ae8e3",
+      "browser_download_url": "https://github.com/saironbusatto/CrimsonSkiesRecomp/releases/download/v1.1.0/crimsonskies-v1.1.0-linux-x86_64.tar.gz",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6c3220aaff805820a5cc3d543c3578217423c80451c0a0f5a766fb50a36784e8\"",
+    "fetched_at": "2026-12-11T07:39:16.549Z",
+    "description": "Static recompilation of Crimson Skies: High Road to Revenge (Original Xbox) for modern PC (Linux ELF & Windows PE 64-bit)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-07T18:41:03.000Z",
+    "archived": false
+  }
 }

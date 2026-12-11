@@ -1,18 +1,28 @@
 {
   "repository": "TideGear/OpenNighthawk",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"512eb0081520eb6837138df8f2bf3919b7e4e9a40c1bb01c8d1755038f453378\"",
+  "fetched_at": "2026-12-11T13:14:43.079Z",
   "tag_name": "v2026.12.09-2",
-  "name": "v2026.12.09-2",
+  "name": "OpenNighthawk 2026-12-09 (2)",
   "published_at": "2026-12-10T01:11:30.000Z",
   "assets": [
     {
       "name": "OpenNighthawk-setup-20261209-2.zip",
-      "size": null,
-      "digest": null,
+      "size": 5477201,
+      "digest": "sha256:55aa04e925da56626acd871b0bf0538822ea7a9109c6866a2b9f6eb54b0e2122",
       "browser_download_url": "https://github.com/TideGear/OpenNighthawk/releases/download/v2026.12.09-2/OpenNighthawk-setup-20261209-2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5baaae3e54494eec5fb8094adff9f96edccd99b6c45027502d79d3006384d4b0\"",
+    "fetched_at": "2026-12-11T07:42:17.001Z",
+    "description": "F-117A Nighthawk Stealth Fighter 2.0 (PC DOS, 1991) statically recompiled to native Windows code, verified 1:1 against the original. Code only: bring your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T07:41:18.000Z",
+    "archived": false
+  }
 }

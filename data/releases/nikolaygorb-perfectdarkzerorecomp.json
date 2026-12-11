@@ -1,18 +1,36 @@
 {
   "repository": "nikolaygorb/PerfectDarkZeroRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1d55142c583f3f193366d52cf6a7feb01f2b4b2c1be50b135d2916727e2344fc\"",
+  "fetched_at": "2026-12-11T13:12:12.585Z",
   "tag_name": "2.4",
   "name": "2.4",
   "published_at": "2026-12-06T08:44:06.000Z",
   "assets": [
     {
       "name": "PDZrecomp-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 175970922,
+      "digest": "sha256:a2726ff537e8d51ab22fb2ab79c7dabdbf32e372681ea1192b75bcce484eb96c",
       "browser_download_url": "https://github.com/nikolaygorb/PerfectDarkZeroRecomp/releases/download/2.4/PDZrecomp-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f86bcb110b6e543bdb992e7333fb81d02416d3698a66e5e40be582641144582a\"",
+    "fetched_at": "2026-12-11T07:36:03.908Z",
+    "description": "Perfect Dark Zero [Xbox360] game static recompilation project based on RexGlue-SDK",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "perfect-dark",
+      "perfect-dark-zero",
+      "rexglue",
+      "rexglue-recomp",
+      "static-recomp",
+      "static-recompilation",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-06T08:44:05.000Z",
+    "archived": false
+  }
 }

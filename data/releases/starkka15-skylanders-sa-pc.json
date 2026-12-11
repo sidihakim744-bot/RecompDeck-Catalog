@@ -1,18 +1,28 @@
 {
   "repository": "Starkka15/skylanders-sa-pc",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:14:05.559Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "0.1.0",
   "published_at": "2026-11-08T20:01:02.000Z",
   "assets": [
     {
       "name": "skylanders_sa-linux-x86_64-0.1.0.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 69792264,
+      "digest": "sha256:f91dc10df0246bf736a31546738b72a656347e715a52b098742d69af7ad7bcd6",
       "browser_download_url": "https://github.com/Starkka15/skylanders-sa-pc/releases/download/v0.1.0/skylanders_sa-linux-x86_64-0.1.0.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c7ebae05a72e922c2534b75c73d8da505c8288a8b20ac37a7073ea359eed6623\"",
+    "fetched_at": "2026-12-11T07:40:44.450Z",
+    "description": "Native Linux/PC port of Skylanders: Spyro's Adventure (Xbox 360) via ReXGlue static recompilation. A starting point; bring your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-02T00:43:44.000Z",
+    "archived": false
+  }
 }

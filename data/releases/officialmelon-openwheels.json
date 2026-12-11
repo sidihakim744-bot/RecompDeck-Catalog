@@ -1,32 +1,42 @@
 {
   "repository": "officialmelon/OpenWheels",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1657f987ced503dbbfa56af0f1dd5bc211484af3bc63aa0c707b8e133a44aade\"",
+  "fetched_at": "2026-12-11T13:12:22.574Z",
   "tag_name": "v0.5.8",
-  "name": "v0.5.8",
+  "name": "OpenWheels v0.5.8",
   "published_at": "2026-11-22T14:37:00.000Z",
   "assets": [
     {
       "name": "OpenWheels-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 72397978,
+      "digest": "sha256:b83a11d9ad9ddd1acb1a727c13baeb314635e90606cb53838d1911196a2c3b10",
       "browser_download_url": "https://github.com/officialmelon/OpenWheels/releases/download/v0.5.8/OpenWheels-windows.zip",
       "platform": "windows"
     },
     {
       "name": "OpenWheels-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 71107260,
+      "digest": "sha256:45e8b898d15775475035ac34ef53c4ecbae67fca7d7634146ae3262a3dfa0b37",
       "browser_download_url": "https://github.com/officialmelon/OpenWheels/releases/download/v0.5.8/OpenWheels-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "OpenWheels-release.apk",
-      "size": null,
-      "digest": null,
+      "size": 110889157,
+      "digest": "sha256:d42bddeca7fb6b13d8387e0e56a57c897f61273d7672cdbc23082b72debe8a01",
       "browser_download_url": "https://github.com/officialmelon/OpenWheels/releases/download/v0.5.8/OpenWheels-release.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fdf2a28114d8f50a0d194178a9c0f503ce0dcf34b9d03d35a72421de18a668b4\"",
+    "fetched_at": "2026-12-11T07:36:29.384Z",
+    "description": "An open source implementation of the mobile version of Happy Wheels.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-22T14:36:59.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "UZDoom/UZDoom",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1d97c8cdcfc8d0234a6d72807a843ba99015578fad9a0431d023e58ce683728b\"",
+  "fetched_at": "2026-12-11T13:14:59.734Z",
   "tag_name": "5.0.3",
-  "name": "5.0.3",
+  "name": "UZDoom 5.0.3",
   "published_at": "2026-09-23T22:16:48.000Z",
   "assets": [
     {
       "name": "Windows-UZDoom-Release-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 29337585,
+      "digest": "sha256:3a41131845415bc4bb5474f8de301a77736bd858e2ab489926325a2675e8263f",
       "browser_download_url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.3/Windows-UZDoom-Release-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Linux-UZDoom-Release-x86_64.AppImage",
+      "size": 34560504,
+      "digest": "sha256:9c5166febc09cbf80c24612a78829037c953f38c4d986e36f8475ddd507e0228",
+      "browser_download_url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.3/Linux-UZDoom-Release-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "MacOS-UZDoom-Release-ARM64.dmg",
+      "size": 32247467,
+      "digest": "sha256:789465d31dd970c3bff7b929c7f74d090f730d8934a3a0f7aef92befd5582666",
+      "browser_download_url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.3/MacOS-UZDoom-Release-ARM64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ccc572f5ee72674606a285ed8ac24356f5f08aacfa0c1bfd6c2ed13e65a3ce8f\"",
+    "fetched_at": "2026-12-11T07:42:54.252Z",
+    "description": "UZDoom is a feature centric port for all Doom engine games, based on GZDoom, adding an advanced renderer and powerful scripting capabilities",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T04:38:06.000Z",
+    "archived": false
+  }
 }

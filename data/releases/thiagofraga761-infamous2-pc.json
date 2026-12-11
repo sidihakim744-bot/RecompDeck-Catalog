@@ -1,32 +1,49 @@
 {
   "repository": "ThiagoFraga761/infamous2-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"79b530a921d4fab89019b78e4859af1d696702768f03a759738cbc8aa8341221\"",
+  "fetched_at": "2026-12-11T13:14:40.251Z",
   "tag_name": "v0.3.0",
   "name": "v0.3.0",
   "published_at": "2026-11-29T23:54:31.000Z",
   "assets": [
     {
       "name": "infamous2-kit-windows-v0.3.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 9838266,
+      "digest": "sha256:0236896817ab943589a91c40c762b35fa05c7b6b16044fe10c9ad424b6ffdd8a",
       "browser_download_url": "https://github.com/ThiagoFraga761/infamous2-pc/releases/download/v0.3.0/infamous2-kit-windows-v0.3.0.zip",
       "platform": "windows"
     },
     {
       "name": "infamous2-kit-linux-v0.3.0.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9025703,
+      "digest": "sha256:4a942668197343721feada65994f65d69bf6e710f63aad2b581e1b8ab88a6169",
       "browser_download_url": "https://github.com/ThiagoFraga761/infamous2-pc/releases/download/v0.3.0/infamous2-kit-linux-v0.3.0.tar.gz",
       "platform": "linux"
-    },
-    {
-      "name": "infamous2-kit-macos-v0.3.0.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/ThiagoFraga761/infamous2-pc/releases/download/v0.3.0/infamous2-kit-macos-v0.3.0.tar.gz",
-      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4134e998dc23becf59a82113fc2eb51374cec4896cab727f7fa505f818525f01\"",
+    "fetched_at": "2026-12-11T07:42:09.972Z",
+    "description": "inFAMOUS 2 native PC port: PS3 static recompilation to Linux, Vulkan renderer, up to 4K, unlocked fps, no emulator. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "game-preservation",
+      "infamous",
+      "infamous-2",
+      "linux",
+      "native-port",
+      "pc-port",
+      "ps3",
+      "ps3-recompilation",
+      "ps3recom",
+      "rsx",
+      "spu",
+      "static-recompilation",
+      "vulkan"
+    ],
+    "pushed_at": "2026-11-30T00:17:40.000Z",
+    "archived": false
+  }
 }

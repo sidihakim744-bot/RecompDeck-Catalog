@@ -1,18 +1,28 @@
 {
   "repository": "elforeign/nfs-most-wanted-mac",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v4.14.0",
-  "name": "v4.14.0",
-  "published_at": "2026-12-10T03:17:24.000Z",
+  "etag": "W/\"36cdd44f46c318751b8d134de05bb0f54d522fff349a39f048f860a91ababf74\"",
+  "fetched_at": "2026-12-11T13:09:16.582Z",
+  "tag_name": "v4.14.1",
+  "name": "NFS Most Wanted Native 4.14.1",
+  "published_at": "2026-12-11T04:03:20.000Z",
   "assets": [
     {
-      "name": "NFS-Most-Wanted-Native-Setup-v4.14.0.dmg",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.14.0/NFS-Most-Wanted-Native-Setup-v4.14.0.dmg",
+      "name": "NFS-Most-Wanted-Native-Setup-v4.14.1.dmg",
+      "size": 114886771,
+      "digest": "sha256:cc408df4eec2c2581548a4b4101aef8c78d3f147d62f1b609942edb83a869d93",
+      "browser_download_url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.14.1/NFS-Most-Wanted-Native-Setup-v4.14.1.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5bc8e85b43ad45e7fe43f919eccd536dbbb345777b5e3883780d83a8ff0e01e0\"",
+    "fetched_at": "2026-12-11T07:28:40.470Z",
+    "description": "Need for Speed: Most Wanted (2005), native on Apple Silicon Macs by static recompilation. Bring your own PC game.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T04:03:19.000Z",
+    "archived": false
+  }
 }

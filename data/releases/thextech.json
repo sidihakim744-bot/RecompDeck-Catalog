@@ -1,18 +1,39 @@
 {
   "repository": "TheXTech/TheXTech",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.7.4.2-hotfix",
-  "name": "v1.7.4.2-hotfix",
-  "published_at": "2026-10-25T02:34:30.000Z",
+  "etag": "W/\"1fd324650b7ee9988c98bf508acf3fcdcfff14425ef9fb3823b9e9238d0786f4\"",
+  "fetched_at": "2026-12-11T13:14:39.663Z",
+  "tag_name": "v1.7.4.1",
+  "name": "TheXTech v1.7.4.1: A quick update with fixes and limits breaking",
+  "published_at": "2026-10-18T17:26:09.000Z",
   "assets": [
     {
       "name": "thextech-3ds-v1.7.4.2.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.2-hotfix/thextech-3ds-v1.7.4.2.zip",
+      "size": 4227140,
+      "digest": "sha256:3f5942b002ffc35466ef9e8fbc3ead25e00fbda437f4c2145bb5174aa0b00188",
+      "browser_download_url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-3ds-v1.7.4.2.zip",
       "platform": "windows"
+    },
+    {
+      "name": "thextech-android-v1.7.4.1.apk",
+      "size": 28032503,
+      "digest": "sha256:ef7add3f32de450a5ca1115f9adb4e9eae7fd2d4a821a2f6659c5b0f1a02a064",
+      "browser_download_url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-android-v1.7.4.1.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0f739e5bcf4f1dfd933a9ab6a95edfd677eaf9b3f8ff811ae51d5f079d3b7e78\"",
+    "fetched_at": "2026-12-11T07:42:08.429Z",
+    "description": "The full port of the SMBX engine from VB6 into C++ and SDL2, FreeImage and MixerX",
+    "homepage": "https://wohlsoft.ru/projects/TheXTech/",
+    "license": "GPL-3.0",
+    "topics": [
+      "game",
+      "game-development",
+      "game-engine"
+    ],
+    "pushed_at": "2026-12-11T01:00:07.000Z",
+    "archived": false
+  }
 }

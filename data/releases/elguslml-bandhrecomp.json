@@ -1,18 +1,42 @@
 {
   "repository": "ElGuslml/BandHRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a5178da53bcc39ec5d08e383c1c3416f53be9a92a20bca68414969ed71588763\"",
+  "fetched_at": "2026-12-11T13:09:16.766Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "BandHRecomp v0.2.0",
   "published_at": "2026-11-25T18:42:37.000Z",
   "assets": [
     {
       "name": "BandHRecomp-v0.2.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 29421402,
+      "digest": "sha256:2d7ade3b83ce7783324bfc0a606fb51e9ad7d4e9c191c70cc9d398762db8ccb3",
       "browser_download_url": "https://github.com/ElGuslml/BandHRecomp/releases/download/v0.2.0/BandHRecomp-v0.2.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"885e840dddf8c5d2313a371147be08bc37867463d55caa62826627208eca46c1\"",
+    "fetched_at": "2026-12-11T07:28:40.980Z",
+    "description": "Band Hero (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, and a launcher that installs the game from your own ISO.",
+    "homepage": "https://github.com/ElGuslml/ElGusRecomps",
+    "license": null,
+    "topics": [
+      "band-hero",
+      "bandhero",
+      "game-preservation",
+      "guitar-hero",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rhythm-game",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-25T18:42:12.000Z",
+    "archived": false
+  }
 }

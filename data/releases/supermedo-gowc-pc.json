@@ -1,18 +1,28 @@
 {
   "repository": "Supermedo/gowc-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b91608e2471372e756cafac584c70f22170b0718e9f779c8a3110ecc1654f865\"",
+  "fetched_at": "2026-12-11T13:14:12.510Z",
   "tag_name": "v0.1.4",
   "name": "v0.1.4",
   "published_at": "2026-12-10T13:25:21.000Z",
   "assets": [
     {
       "name": "GOWC-PC-v0.1.4.zip",
-      "size": null,
-      "digest": null,
+      "size": 41064122,
+      "digest": "sha256:62555751f6dd15ae544fcd804c43e4338b92cfa182414a4bf88175bbb54840af",
       "browser_download_url": "https://github.com/Supermedo/gowc-pc/releases/download/v0.1.4/GOWC-PC-v0.1.4.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ddf0cd423952bcaf93076e22cd73f050e8cab868552548edc631b20a5dcd69de\"",
+    "fetched_at": "2026-12-11T07:41:00.034Z",
+    "description": "Native PC port of God of War and God of War II from the PS3 God of War Collection, decompiled to C++. Bring your own copy. https://discord.gg/2uVGhvhZNQ",
+    "homepage": "https://www.supermedo.com/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T13:25:20.000Z",
+    "archived": false
+  }
 }

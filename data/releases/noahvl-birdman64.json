@@ -1,18 +1,61 @@
 {
   "repository": "NoahVl/Birdman64",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"80b22bd9a72bef574b33080c495ee9d1324d14fd78dccea666729015439db2c0\"",
+  "fetched_at": "2026-12-11T13:12:14.375Z",
   "tag_name": "v1.5.1",
   "name": "v1.5.1",
   "published_at": "2026-10-21T10:30:45.000Z",
   "assets": [
     {
       "name": "Birdman64-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 66899026,
+      "digest": "sha256:b03ca52fccb59d108854f2b955d0e3b0206a6bce9dbcf82edc2a5f2562232d5c",
       "browser_download_url": "https://github.com/NoahVl/Birdman64/releases/download/v1.5.1/Birdman64-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "birdman64-linux-x64.tar.gz",
+      "size": 91388113,
+      "digest": "sha256:50626333b0622ab95f558f0ad84b6f52fbca84e423364cfbd566e40f8abe8443",
+      "browser_download_url": "https://github.com/NoahVl/Birdman64/releases/download/v1.5.1/birdman64-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Birdman64-android-arm64.apk",
+      "size": 61245551,
+      "digest": "sha256:cae65a36ddae4372fb51b75b20490a2fe2eb8c75fe86c64703d55c5540268942",
+      "browser_download_url": "https://github.com/NoahVl/Birdman64/releases/download/v1.5.1/Birdman64-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f41ff7a2b84bc452b8b4d4577efe78876bbfe2e49edc839c9221568f4ef79404\"",
+    "fetched_at": "2026-12-11T07:36:08.647Z",
+    "description": "Pilotwings 64 as a native PC game for Windows and Linux: widescreen, 144+ FPS, gamepads, multiplayer! Bring your own ROM, no emulator.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "decompilation",
+      "game-port",
+      "high-refresh-rate",
+      "multiplayer",
+      "multiplayer-game",
+      "multiplayer-gaming",
+      "n64",
+      "native-port",
+      "nintendo-64",
+      "pc-port",
+      "pilotwings",
+      "pilotwings-64",
+      "recompilation",
+      "retro-gaming",
+      "rust",
+      "splitscreen",
+      "wgpu",
+      "widescreen"
+    ],
+    "pushed_at": "2026-12-05T16:18:53.000Z",
+    "archived": false
+  }
 }

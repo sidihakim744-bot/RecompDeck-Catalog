@@ -1,18 +1,40 @@
 {
   "repository": "ITSeniy/pvz-console-edition",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:10:19.234Z",
   "tag_name": "v0.7.0",
-  "name": "v0.7.0",
+  "name": "0.7.0 beta",
   "published_at": "2026-10-15T10:32:40.000Z",
   "assets": [
     {
       "name": "pvz-console-edition-0.7.0-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 20707931,
+      "digest": "sha256:6999fd2521c4775c06c086fef080a30f539115b300d8c365e668fa72b750466d",
       "browser_download_url": "https://github.com/ITSeniy/pvz-console-edition/releases/download/v0.7.0/pvz-console-edition-0.7.0-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6cab8abe3d3b5626252766907e8b5b7c4a6c20e1d58a89178fd6403c56c7b5cd\"",
+    "fetched_at": "2026-12-11T07:31:24.075Z",
+    "description": "Unofficial Windows port of the Xbox 360 Plants vs. Zombies, statically recompiled with ReXGlue, with full mouse controls. Bring your own game copy.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "pc-port",
+      "plants-vs-zombies",
+      "popcap",
+      "pvz",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "windows",
+      "xbla",
+      "xbox-360",
+      "xenia"
+    ],
+    "pushed_at": "2026-10-24T02:44:31.000Z",
+    "archived": false
+  }
 }

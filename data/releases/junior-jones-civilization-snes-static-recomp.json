@@ -1,18 +1,45 @@
 {
   "repository": "Junior-Jones/Civilization-SNES-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"477968a47859403502509afb56d0c368ea419c349437dcfbe0ffcf9ad4582584\"",
+  "fetched_at": "2026-12-11T13:10:44.853Z",
   "tag_name": "v1.3.0",
-  "name": "v1.3.0",
+  "name": "Civilization (SNES) Static Recomp v1.3.0",
   "published_at": "2026-09-03T08:36:45.000Z",
   "assets": [
     {
       "name": "Civilization-SNES-Static-Recomp-1.3.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2404963,
+      "digest": "sha256:b8a2f553288a56ccbac69417d7145863bd0c7d61f856a8067583ec91bb61fcea",
       "browser_download_url": "https://github.com/Junior-Jones/Civilization-SNES-Static-Recomp/releases/download/v1.3.0/Civilization-SNES-Static-Recomp-1.3.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"df91de31ed19d44f567bb794c69378fc320799aabd4db64eeeae9908171c41b6\"",
+    "fetched_at": "2026-12-11T07:32:27.981Z",
+    "description": "Static recompilation of Civilization (SNES) for Windows 10 and 11. ROM not included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "c",
+      "civilization",
+      "cpp",
+      "game-preservation",
+      "mods",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "snes",
+      "static-recomp",
+      "static-recompilation",
+      "super-nintendo",
+      "widescreen",
+      "windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "pushed_at": "2026-11-09T07:55:37.000Z",
+    "archived": false
+  }
 }

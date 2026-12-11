@@ -1,18 +1,28 @@
 {
   "repository": "jaylikesbunda/CrashoftheTitans-Wiicomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7bc1d07879fa67c25eeac22682da77257a137357b7dadad58e2dd84cfe1967b5\"",
+  "fetched_at": "2026-12-11T13:10:23.890Z",
   "tag_name": "v0.1.9",
   "name": "v0.1.9",
   "published_at": "2026-11-11T15:02:11.000Z",
   "assets": [
     {
       "name": "CrashLauncher-0.1.9-windows-x64-setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 166360954,
+      "digest": "sha256:04865b5b7d18b9d2ed552798d54d7a9c5226040c5e81d613cbd4f3150b5dfbeb",
       "browser_download_url": "https://github.com/jaylikesbunda/CrashoftheTitans-Wiicomp/releases/download/v0.1.9/CrashLauncher-0.1.9-windows-x64-setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c3b540cac246da4799afdf17299b916dd12f2e04a227f8bd2608d67b0cdd5ef0\"",
+    "fetched_at": "2026-12-11T07:31:36.758Z",
+    "description": "Static recompilation of Crash of the Titans (Wii) for Windows.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-11T14:37:45.000Z",
+    "archived": false
+  }
 }

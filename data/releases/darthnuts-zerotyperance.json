@@ -1,25 +1,35 @@
 {
   "repository": "DarthNuts/ZeroTyperance",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.3.6",
-  "name": "v0.3.6",
-  "published_at": "2026-12-10T17:38:43.000Z",
+  "etag": "W/\"9ddeba56bd3bcdd345d0e3753dc9168ddb04f202d2a835aaf45d4a978c774d83\"",
+  "fetched_at": "2026-12-11T13:08:48.976Z",
+  "tag_name": "v0.3.8",
+  "name": "ZeroTyperance 0.3.8",
+  "published_at": "2026-12-11T12:09:46.000Z",
   "assets": [
     {
-      "name": "ZeroTyperance-0.3.6-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/DarthNuts/ZeroTyperance/releases/download/v0.3.6/ZeroTyperance-0.3.6-Windows-x64.zip",
+      "name": "ZeroTyperance-0.3.8-Windows-x64.zip",
+      "size": 36056004,
+      "digest": "sha256:fb208108ddef4ba333efd6ad3d7b31232ada66ec8354dd957f5173d755e9c121",
+      "browser_download_url": "https://github.com/DarthNuts/ZeroTyperance/releases/download/v0.3.8/ZeroTyperance-0.3.8-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "zerotyperance.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/DarthNuts/ZeroTyperance/releases/download/v0.3.6/zerotyperance.tar.gz",
+      "size": 750914,
+      "digest": "sha256:4cde026081526dd7553b1963f87f76ecc18786c5be21b2bbe9158065e55fa59e",
+      "browser_download_url": "https://github.com/DarthNuts/ZeroTyperance/releases/download/v0.3.8/zerotyperance.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"05cf00fc4582db5fdc7f0e17735305f27a1b67e9e3431630ec9a16b723a0aebf\"",
+    "fetched_at": "2026-12-11T07:27:38.840Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T17:38:39.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "bitburner-official/bitburner-src",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"08d0567d2b8f6706aa47278fe14bec380da63b0c3f06a1a9bcd312f5267f5aed\"",
+  "fetched_at": "2026-12-11T13:08:06.379Z",
   "tag_name": "v3.0.2",
-  "name": "v3.0.2",
+  "name": "3.0.2",
   "published_at": "2026-11-30T09:07:23.000Z",
   "assets": [
     {
       "name": "bitburner-win32-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 192198634,
+      "digest": "sha256:1b2f8432548af2f6d4ad8965ace5873599a706850191dcb6b1974da91ad6a50a",
       "browser_download_url": "https://github.com/bitburner-official/bitburner-src/releases/download/v3.0.2/bitburner-win32-arm64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "bitburner-linux-arm64.zip",
+      "size": 160900943,
+      "digest": "sha256:38a2ce54d4b77575cfac4f915da1962964bef07b6caaee8449e52ffa2abf936e",
+      "browser_download_url": "https://github.com/bitburner-official/bitburner-src/releases/download/v3.0.2/bitburner-linux-arm64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "bitburner-darwin-universal.zip",
+      "size": 701373023,
+      "digest": "sha256:570f9308f7a4462eea41f15fd41b6f8a639f5838163235ddec7e42e547a92886",
+      "browser_download_url": "https://github.com/bitburner-official/bitburner-src/releases/download/v3.0.2/bitburner-darwin-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8a04d181a5910c8b99bf7901efb559bbbf79a84096d7294d0d23f7f33258dfb7\"",
+    "fetched_at": "2026-12-11T07:25:52.893Z",
+    "description": "Bitburner source code.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-05T23:39:13.000Z",
+    "archived": false
+  }
 }

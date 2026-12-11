@@ -1,18 +1,44 @@
 {
   "repository": "thefixinhixon/SplosionManRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"799ad5de2941d79c5805ddc02183021e1170176dde9a5ccb68b674aaea2d5fde\"",
+  "fetched_at": "2026-12-11T13:14:34.500Z",
   "tag_name": "v2.3.5",
-  "name": "v2.3.5",
+  "name": "SplosionManRecomp v2.3.5 (Windows graphics fix)",
   "published_at": "2026-11-14T18:47:10.000Z",
   "assets": [
     {
       "name": "SplosionMan-Windows-v2.3.5.zip",
-      "size": null,
-      "digest": null,
+      "size": 46309904,
+      "digest": "sha256:fc535b1d9da116c37bb20f7ba7973ee83b5e725a6cb30c4148af917632a5d6bd",
       "browser_download_url": "https://github.com/thefixinhixon/SplosionManRecomp/releases/download/v2.3.5/SplosionMan-Windows-v2.3.5.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SplosionMan-x86_64-v2.3.5.AppImage",
+      "size": 57661944,
+      "digest": "sha256:f9d207e21760dcbdc0149ddf0766483567fec64b31323a9dbbc12eaf960eb9e8",
+      "browser_download_url": "https://github.com/thefixinhixon/SplosionManRecomp/releases/download/v2.3.5/SplosionMan-x86_64-v2.3.5.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f4e126b8e16c62c7045c5dbbd0b04a3542c2af4b43c7313ea92de4ab0d268037\"",
+    "fetched_at": "2026-12-11T07:41:55.106Z",
+    "description": "Native Linux & Windows ports of 'Splosion Man (Xbox 360 XBLA): a ReXGlue recompilation with its own launcher. Bring your own game data.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "linux",
+      "qt",
+      "recompilation",
+      "rexglue",
+      "vulkan",
+      "windows",
+      "xbla",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-14T18:47:10.000Z",
+    "archived": false
+  }
 }

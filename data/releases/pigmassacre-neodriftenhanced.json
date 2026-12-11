@@ -1,18 +1,35 @@
 {
   "repository": "Pigmassacre/neodriftenhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"629152f8eca050773e3f8ed4fbdae1885cd6038169feccf7c501949ad3bd6cd8\"",
+  "fetched_at": "2026-12-11T13:12:52.539Z",
   "tag_name": "v1.1.2",
-  "name": "v1.1.2",
+  "name": "Neo Drift Out Enhanced 1.1.2",
   "published_at": "2026-11-12T07:39:01.000Z",
   "assets": [
     {
       "name": "NeoDriftOutEnhanced-1.1.2-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 38801784,
+      "digest": "sha256:b1acfac93135c5894adeee83f4732000b739f75156bee42615c8e123612a60c1",
       "browser_download_url": "https://github.com/Pigmassacre/neodriftenhanced/releases/download/v1.1.2/NeoDriftOutEnhanced-1.1.2-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "NeoDriftOutEnhanced-1.1.2-linux.zip",
+      "size": 29149921,
+      "digest": "sha256:aecfe33af75cd55fd7c4bfec5455d539c481cb27be08b03a8614004a06970918",
+      "browser_download_url": "https://github.com/Pigmassacre/neodriftenhanced/releases/download/v1.1.2/NeoDriftOutEnhanced-1.1.2-linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c28570490c841a906964f8459f050b7030404f36dd9164c9919479183af4e468\"",
+    "fetched_at": "2026-12-11T07:37:42.879Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-12T07:38:54.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Spaced1127/WMXIX-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"20bcef63488ecdd10583176676f7a662463ac9ed62edb92e0d833fce32205b71\"",
+  "fetched_at": "2026-12-11T13:14:00.291Z",
   "tag_name": "v0.4.4",
-  "name": "v0.4.4",
+  "name": "WWE WrestleMania XIX v0.4.4",
   "published_at": "2026-11-17T07:55:52.000Z",
   "assets": [
     {
       "name": "WMXIX-v0.4.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 33355282,
+      "digest": "sha256:327172e0a8ed78f958c6b7be0e9eada0bc209cd7ec273704c99531e3773c1061",
       "browser_download_url": "https://github.com/Spaced1127/WMXIX-Static-Recomp/releases/download/v0.4.4/WMXIX-v0.4.4-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e80a0f0ec9b40fceeaecb276afefb4536830ba6b4e043493ca7f831c194733e8\"",
+    "fetched_at": "2026-12-11T07:40:30.656Z",
+    "description": "Static recompilation of WWE WrestleMania XIX (GameCube, GW9E78) for Windows. DolRecomp + ModernGekko. No game data.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-17T07:56:48.000Z",
+    "archived": false
+  }
 }

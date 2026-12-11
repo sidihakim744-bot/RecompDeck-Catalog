@@ -1,18 +1,28 @@
 {
   "repository": "Tzeentchnet/MetalGearAcid2-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"da85356a41148df90e819cdcc92ba1ad3363d0c66a6916677729b9300f8eae37\"",
+  "fetched_at": "2026-12-11T13:14:56.277Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Metal Gear Acid 2 Recomp v0.1.1",
   "published_at": "2026-11-27T08:28:25.000Z",
   "assets": [
     {
       "name": "MetalGearAcid2-Recomp-v0.1.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 340753,
+      "digest": "sha256:96a9f5506d79d9b317af3612bcf0a6d319d0d4ee9335051f2fd79a539d966796",
       "browser_download_url": "https://github.com/Tzeentchnet/MetalGearAcid2-Recomp/releases/download/v0.1.1/MetalGearAcid2-Recomp-v0.1.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3d4175168eb7e0038ff04d215b681f1eea9f1f5a759ae022aacdcd313468c03c\"",
+    "fetched_at": "2026-12-11T07:42:45.538Z",
+    "description": "Source-only Metal Gear Acid 2 PSP static recompilation project",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-27T08:27:36.000Z",
+    "archived": false
+  }
 }

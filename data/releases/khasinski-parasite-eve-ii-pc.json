@@ -1,18 +1,49 @@
 {
   "repository": "khasinski/parasite-eve-ii-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f55f2a013f4a78a17316e268515e76496efa805c9f61d39a5a2316567edf6e79\"",
+  "fetched_at": "2026-12-11T13:10:55.831Z",
   "tag_name": "0.4.0",
-  "name": "0.4.0",
+  "name": "Parasite Eve II 0.4.0-alpha · Windows, Linux and macOS",
   "published_at": "2026-12-06T17:08:25.000Z",
   "assets": [
     {
       "name": "Parasite-Eve-II-0.4.0-windows-x86_64-experimental.zip",
-      "size": null,
-      "digest": null,
+      "size": 19055091,
+      "digest": "sha256:9f5c005527fbdc6d9606c5e64428dab596cff33b125ff757e72de82d3ba0d1ef",
       "browser_download_url": "https://github.com/khasinski/parasite-eve-ii-pc/releases/download/0.4.0/Parasite-Eve-II-0.4.0-windows-x86_64-experimental.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Parasite-Eve-II-0.4.0-linux-x86_64.tar.gz",
+      "size": 21273335,
+      "digest": "sha256:d72e8603cc9140e3628c028c6c80692f2f11e04e746955ecdef44ebcb410f4ea",
+      "browser_download_url": "https://github.com/khasinski/parasite-eve-ii-pc/releases/download/0.4.0/Parasite-Eve-II-0.4.0-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Parasite-Eve-II-Save-Editor-0.4.0-linux-x86_64.tar.gz",
+      "size": 7180168,
+      "digest": "sha256:80ec836243a49f5ec34a4410d41708ea9d3a73f7b1093d788bd9a3fb1eb6b8ca",
+      "browser_download_url": "https://github.com/khasinski/parasite-eve-ii-pc/releases/download/0.4.0/Parasite-Eve-II-Save-Editor-0.4.0-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Parasite-Eve-II-0.4.0-macos-arm64.zip",
+      "size": 15688176,
+      "digest": "sha256:b7c4d3b3641c181a41a7e7ad9e4a08531b2e79f6413affd713fd165a33c627f2",
+      "browser_download_url": "https://github.com/khasinski/parasite-eve-ii-pc/releases/download/0.4.0/Parasite-Eve-II-0.4.0-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"75f96c89f5ef1ad174feb247423b7d339575f557f4891a2155f4d1774d9e670e\"",
+    "fetched_at": "2026-12-11T07:32:54.921Z",
+    "description": "Native PC port of Parasite Eve II (PlayStation), built on the matching decompilation and PsyZ",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T17:08:46.000Z",
+    "archived": false
+  }
 }

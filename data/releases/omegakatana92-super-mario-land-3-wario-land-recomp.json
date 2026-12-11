@@ -1,18 +1,28 @@
 {
   "repository": "omegakatana92/Super-Mario-Land-3-Wario-Land-Recomp-",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"83093a56179fc938ca1fd1aed0b054b21889b9bf16a2b51b17b80fed9b20c08c\"",
+  "fetched_at": "2026-12-11T13:12:26.856Z",
   "tag_name": "recomp",
-  "name": "recomp",
+  "name": "Super Mario Land 3: Wario Land — Recomp",
   "published_at": "2026-08-25T19:32:47.000Z",
   "assets": [
     {
       "name": "Super.Mario.Land.3.-.Wario.Land.USA.zip",
-      "size": null,
-      "digest": null,
+      "size": 23970562,
+      "digest": "sha256:bc6ee932b784fbf46eac8553dec694cd09b2e8355d67145257930cfb8fb671b8",
       "browser_download_url": "https://github.com/omegakatana92/Super-Mario-Land-3-Wario-Land-Recomp-/releases/download/recomp/Super.Mario.Land.3.-.Wario.Land.USA.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5c3fc91a60c05cc7965d9526db7e7c1c68b84d415575e9ba5be5f19e9325104d\"",
+    "fetched_at": "2026-12-11T07:36:40.524Z",
+    "description": "A fan-made recompilation of Super Mario Land 3: Wario Land for modern systems. Requires the user to provide their own legally obtained ROM. No copyrighted ROM or Nintendo assets are included. Supports fullscreen with Alt+Enter. Nintendo retains all rights. Switch 2 support may be considered where possible.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-30T23:05:35.000Z",
+    "archived": false
+  }
 }

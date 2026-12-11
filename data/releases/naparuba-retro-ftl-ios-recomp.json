@@ -1,18 +1,35 @@
 {
   "repository": "naparuba-retro/ftl-ios-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"275558b0627fc593d0f2f53063f5d2dd2f33fddcac4c6dfcd4b7495a6b5a1060\"",
+  "fetched_at": "2026-12-11T13:12:04.208Z",
   "tag_name": "v0.3.2",
   "name": "v0.3.2",
   "published_at": "2026-12-06T09:50:31.000Z",
   "assets": [
     {
       "name": "FTL-Recomp-0.3.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 14087798,
+      "digest": "sha256:f4c4c7eb77fe73e78893f21bdbe15fb71e695b8190930edf00be4bd48028237e",
       "browser_download_url": "https://github.com/naparuba-retro/ftl-ios-recomp/releases/download/v0.3.2/FTL-Recomp-0.3.2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "FTL-Recomp-0.3.2-linux-x86_64.AppImage",
+      "size": 60647928,
+      "digest": "sha256:c363c2d6e1fa9f389ae4ec6e41b698eb240276a4f980903897bc5e7ac1f3757b",
+      "browser_download_url": "https://github.com/naparuba-retro/ftl-ios-recomp/releases/download/v0.3.2/FTL-Recomp-0.3.2-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"90f6dd73f7f59666d2920d25eb586dd1be4238d27a2627c56012cabb68142a32\"",
+    "fetched_at": "2026-12-11T07:35:43.237Z",
+    "description": "FTL iOS with touch support, but for PC, steam deck and Android :)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T09:47:26.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "KaikoClanworth1/buffy-chaos-bleeds-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"379aec6dea82ee80e5233bd11cd4aa26811ecc2a0f707309b3f07169437eea8a\"",
+  "fetched_at": "2026-12-11T13:10:48.359Z",
   "tag_name": "v1.0.3",
-  "name": "v1.0.3",
+  "name": "v1.0.3: smooth frames above 60, diagonals, Mali",
   "published_at": "2026-11-16T19:23:47.000Z",
   "assets": [
     {
       "name": "Buffy-Chaos-Bleeds-PC-v1.0.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 32793001,
+      "digest": "sha256:17dc923ad9ed0a4e1378b40b85265387b685a92846da707d2c663b00dc2dc20f",
       "browser_download_url": "https://github.com/KaikoClanworth1/buffy-chaos-bleeds-pc/releases/download/v1.0.3/Buffy-Chaos-Bleeds-PC-v1.0.3.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Buffy-Chaos-Bleeds-Android-v1.0.3.apk",
+      "size": 80922308,
+      "digest": "sha256:038becf0647b6e6e5e869e3b3fe09617f3e4401fece007f85ea35a861ec86007",
+      "browser_download_url": "https://github.com/KaikoClanworth1/buffy-chaos-bleeds-pc/releases/download/v1.0.3/Buffy-Chaos-Bleeds-Android-v1.0.3.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"97a28c1d678b91d3ccf87e1d60fb5bdd534c791ce806afe0f2768ff26ab1f9b4\"",
+    "fetched_at": "2026-12-11T07:32:37.240Z",
+    "description": "Unofficial native PC port of Buffy the Vampire Slayer: Chaos Bleeds (Xbox). Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-16T19:23:29.000Z",
+    "archived": false
+  }
 }

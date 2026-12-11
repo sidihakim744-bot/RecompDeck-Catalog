@@ -1,18 +1,39 @@
 {
   "repository": "ABadGame/nascar-inside-line-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:07:18.201Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "v0.1.1 - Fix build failing on Windows PowerShell 5.1 (test release)",
   "published_at": "2026-11-09T17:51:42.000Z",
   "assets": [
     {
       "name": "nascar-inside-line-recomp-v0.1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 116685,
+      "digest": "sha256:21f4f0f742c4d93b689bdf16450c06ce6fb28b929a3f127f62d1f4491443e9f6",
       "browser_download_url": "https://github.com/ABadGame/nascar-inside-line-recomp/releases/download/v0.1.1/nascar-inside-line-recomp-v0.1.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"78de2c36b660c2242dcbf81220959d1261bec473d4e4b6f3ecaa8baa30a9cfe9\"",
+    "fetched_at": "2026-12-11T07:23:55.205Z",
+    "description": "Native Windows port of NASCAR The Game: Inside Line (Xbox 360) via ReXGlue static recompilation. Bring your own disc - no game content included.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [
+      "directx12",
+      "fsr",
+      "nascar",
+      "pc-port",
+      "racing-game",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "xbox360",
+      "xenia"
+    ],
+    "pushed_at": "2026-11-09T17:51:42.000Z",
+    "archived": false
+  }
 }

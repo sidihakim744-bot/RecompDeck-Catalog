@@ -1,18 +1,36 @@
 {
   "repository": "mvdevs/jk2mv",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7d00651b5ad34e987438b127cc75230e39fb5cb292cb9d73c738cc3d63cf76b5\"",
+  "fetched_at": "2026-12-11T13:11:59.697Z",
   "tag_name": "1.4.1",
-  "name": "1.4.1",
+  "name": "Version 1.4.1 (Bugfix Release)",
   "published_at": "2018-02-15T21:02:16.000Z",
   "assets": [
     {
       "name": "jk2mv-v1.4.1-win32-x64-portable.zip",
-      "size": null,
+      "size": 17335197,
       "digest": null,
       "browser_download_url": "https://github.com/mvdevs/jk2mv/releases/download/1.4.1/jk2mv-v1.4.1-win32-x64-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"12d41f7ac8dbe20790dd572556a53c51a2de09f0d40285d1b318c3f0be2f4d6f\"",
+    "fetched_at": "2026-12-11T07:35:31.737Z",
+    "description": "JK2MV - improved, modernized JK2 client and server",
+    "homepage": "https://jk2mv.org",
+    "license": "GPL-2.0",
+    "topics": [
+      "jedi-outcast",
+      "jk2",
+      "linux",
+      "linux-game",
+      "macos",
+      "star-wars",
+      "windows"
+    ],
+    "pushed_at": "2026-03-02T17:15:27.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,63 @@
 {
   "repository": "EtherAura/xenogears-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1a35045df4c7d115059a6c3e549414f9467dd178bf2bb16aedc8d2db49a8dd48\"",
+  "fetched_at": "2026-12-11T13:09:25.021Z",
   "tag_name": "v2026.12.10.0",
-  "name": "v2026.12.10.0",
+  "name": "xenogears-pc 2026.12.10.0",
   "published_at": "2026-12-10T10:20:35.000Z",
   "assets": [
     {
       "name": "xenogears-pc-2026.12.10.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28619035,
+      "digest": "sha256:390eb991caf892c02e04263017b2510cd7110f6d075a76e33dff43c5bcab469a",
       "browser_download_url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2026.12.10.0/xenogears-pc-2026.12.10.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "xenogears-pc-2026.12.10.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 28624232,
+      "digest": "sha256:fb5488405ae047587fff65d3a534ae904662cf6ee1534615b2326234e74845e0",
       "browser_download_url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2026.12.10.0/xenogears-pc-2026.12.10.0-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "xenogears-pc-2026.12.10.0-android-arm64-v8a.apk",
-      "size": null,
-      "digest": null,
+      "size": 48823909,
+      "digest": "sha256:e4bfd387439da644978638fb830a122d3207c8bec13c84dca85ad6cffb0c4719",
       "browser_download_url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2026.12.10.0/xenogears-pc-2026.12.10.0-android-arm64-v8a.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"844a1a57d16ce1199352002227f973a572bae7e8a6b472b313a479557ccc3166\"",
+    "fetched_at": "2026-12-11T07:29:03.533Z",
+    "description": "Native Xenogears port from matching C. Android, FreeBSD, Linux, and Windows releases.",
+    "homepage": "https://exodus.agartha.digital/",
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "decompilation",
+      "freebsd",
+      "hd-textures",
+      "jrpg",
+      "linux",
+      "native-port",
+      "pc-port",
+      "playstation",
+      "project-exodus",
+      "retro-gaming",
+      "rpg",
+      "sdl3",
+      "source-port",
+      "squaresoft",
+      "texture-packs",
+      "vulkan",
+      "widescreen",
+      "windows",
+      "xenogears"
+    ],
+    "pushed_at": "2026-12-10T16:24:39.000Z",
+    "archived": false
+  }
 }

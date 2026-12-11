@@ -1,18 +1,28 @@
 {
   "repository": "bc160201983/Captain-America-Super-Soldier-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1f2f9d11685574fc38570edd64908c8a8592a0bb3e4ca0f75309e0ae11d66b72\"",
+  "fetched_at": "2026-12-11T13:08:00.923Z",
   "tag_name": "v0.1.3",
-  "name": "v0.1.3",
+  "name": "Captain America: Super Soldier PC v0.1.3",
   "published_at": "2026-10-31T10:45:35.000Z",
   "assets": [
     {
       "name": "CaptainAmerica-SuperSoldier-PC-v0.1.3-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 19700083,
+      "digest": "sha256:75e6ac7f1140cd828d8136777c2e324f038a7d2bae07379e6bf153f5cd1b93d1",
       "browser_download_url": "https://github.com/bc160201983/Captain-America-Super-Soldier-PC/releases/download/v0.1.3/CaptainAmerica-SuperSoldier-PC-v0.1.3-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"29b321a5ca1a00421b5e4fb4665dd88674e53d364534e849c0f58ab63891fc4c\"",
+    "fetched_at": "2026-12-11T07:25:38.483Z",
+    "description": "Captain America: Super Soldier (Xbox 360) native PC port via static recompilation (ReXGlue). Port by BilalReloaded. Bring your own game.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-31T12:15:27.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,32 @@
 {
   "repository": "tools81/flintstones-jetsons-timewarp-static-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8732024b1655c825a78428e8c7f98ff15ed79cd30659a8fd27d8c2fd110f8fd0\"",
+  "fetched_at": "2026-12-11T13:14:46.621Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Flintstones/Jetsons Timewarp 1.0.0",
   "published_at": "2026-11-02T21:27:18.000Z",
   "assets": [
     {
       "name": "Timewarp-1.0.0-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 2347615,
+      "digest": "sha256:ba9cc8036a7840890a4f4861d496fefe3fa036ab262ee0064a32f5ff9326171b",
       "browser_download_url": "https://github.com/tools81/flintstones-jetsons-timewarp-static-recomp/releases/download/v1.0.0/Timewarp-1.0.0-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"26a33ee72ff391e02e2526bd5ed26eb597d7cf4b7be3a2c82c62deaa22e5e34f\"",
+    "fetched_at": "2026-12-11T07:42:25.618Z",
+    "description": "Flintstones/Jetsons Timewarp (Philips CD-i) statically recompiled to a native Windows program, with an HD edition (Cartoon HD upscaling, run-ahead, sprite interpolation, quicksave). Bring your own disc image.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cd-i",
+      "philips-cdi",
+      "recompilation"
+    ],
+    "pushed_at": "2026-11-02T21:27:15.000Z",
+    "archived": false
+  }
 }

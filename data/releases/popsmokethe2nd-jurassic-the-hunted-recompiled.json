@@ -1,18 +1,28 @@
 {
   "repository": "PopSmokeThe2nd/jurassic-the-hunted-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9215ca40246dc48303993e92722bd6d39731c82b369a4f0ffe10a764acaa5a7e\"",
+  "fetched_at": "2026-12-11T13:12:56.964Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "Jurassic: The Hunted Recompiled v2.0.0",
   "published_at": "2026-11-26T00:40:35.000Z",
   "assets": [
     {
       "name": "JurassicTheHunted-v2.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 20096607,
+      "digest": "sha256:57249a3aa88d57647c09dc9b4d8755ae9084ad4716643f2be9f86a511d89b50a",
       "browser_download_url": "https://github.com/PopSmokeThe2nd/jurassic-the-hunted-recompiled/releases/download/v2.0.0/JurassicTheHunted-v2.0.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ddf3992d76015dca210492773f6b30de3df38259c56faa101316d21e950c2071\"",
+    "fetched_at": "2026-12-11T07:37:53.838Z",
+    "description": "Native Windows recompilation of Jurassic: The Hunted (Xbox 360) with ReXGlue. Code only; bring your own game.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-26T00:40:35.000Z",
+    "archived": false
+  }
 }

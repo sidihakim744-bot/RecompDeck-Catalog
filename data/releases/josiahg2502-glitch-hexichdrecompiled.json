@@ -1,18 +1,28 @@
 {
   "repository": "josiahg2502-glitch/HexicHDRecompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b9bed4a83826781890128a83fa40b5e1fb125137106ecb02f6858f55ecfecfa5\"",
+  "fetched_at": "2026-12-11T13:10:40.180Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Hexic HD Recompiled v0.1.0",
   "published_at": "2026-11-01T14:20:30.000Z",
   "assets": [
     {
       "name": "HexicHD-v0.1.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7918865,
+      "digest": "sha256:2a88379fe0d13af74aaabfc613ca76bdeaa458e62dfa71dcb38b291a2385ff15",
       "browser_download_url": "https://github.com/josiahg2502-glitch/HexicHDRecompiled/releases/download/v0.1.0/HexicHD-v0.1.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e0e5ebdfce190ccf41d7742b663d62b4541cb0b867d07e2223b3874e990cff12\"",
+    "fetched_at": "2026-12-11T07:32:15.363Z",
+    "description": "Statically recompiled PC port of Hexic HD (Xbox Live Arcade). Bring your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-01T14:20:29.000Z",
+    "archived": false
+  }
 }

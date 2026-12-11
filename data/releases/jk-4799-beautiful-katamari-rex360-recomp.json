@@ -1,18 +1,28 @@
 {
   "repository": "JK-4799/Beautiful-Katamari-REX360-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4987aabed525ef4087a01badef485cf8be022fa00df575717b4e45f1861655e7\"",
+  "fetched_at": "2026-12-11T13:10:33.419Z",
   "tag_name": "recomp",
-  "name": "recomp",
+  "name": "Beautiful Katamari REX360 Recomp 1.0",
   "published_at": "2026-11-18T09:33:22.000Z",
   "assets": [
     {
       "name": "Beautiful.Katamari.REX360.Recomp.1.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 18672309,
+      "digest": "sha256:5e0648af5dd1681975a6f66ed305ddcc15932d2039d1aecd985d7ffcfc16250f",
       "browser_download_url": "https://github.com/JK-4799/Beautiful-Katamari-REX360-Recomp/releases/download/recomp/Beautiful.Katamari.REX360.Recomp.1.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f6c964497a4ccdbfa3c7139222004c66b34a3591d0b8287e173ee6aa434c529e\"",
+    "fetched_at": "2026-12-11T07:31:58.085Z",
+    "description": "Static Windows recomp of Beautiful Katamari (Xbox 360, USA). Main release contains the game in Beautiful Katamari REX360 Recomp 1.0, along with a folder containing the code generated to make this build for community improvement! Screen has common emulator glitch where the left side is blacked out on menus until an option is selected",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-18T09:36:48.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,38 @@
 {
   "repository": "Harold0777/eagle_five_recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6517893081158bcaf3dd231466a2c284c71eed441f53ee7c807e4738b46b42c3\"",
+  "fetched_at": "2026-12-11T13:09:59.134Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "v0.4.0: Launcher Localization & Patch Engine Fixes",
   "published_at": "2026-11-28T05:59:25.000Z",
   "assets": [
     {
       "name": "EagleFive-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 15829496,
+      "digest": "sha256:290ed04ba4ff876501a4a97ae1b0b90a1a1f9b03d8979ed41e3ca705ab5f23a8",
       "browser_download_url": "https://github.com/Harold0777/eagle_five_recomp/releases/download/v0.4.0/EagleFive-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2330f628777d3990f356e6aec4b27b1101ef1a3ca165f69127b14c34a72eccde\"",
+    "fetched_at": "2026-12-11T07:30:33.674Z",
+    "description": "recompilation of Ace Combat 5: The Unsung War (USA) for Linux",
+    "homepage": null,
+    "license": "Apache-2.0",
+    "topics": [
+      "arm",
+      "arm64",
+      "c",
+      "linux",
+      "port",
+      "ps2",
+      "recomp",
+      "vulkan",
+      "x86-64"
+    ],
+    "pushed_at": "2026-12-05T15:35:36.000Z",
+    "archived": false
+  }
 }

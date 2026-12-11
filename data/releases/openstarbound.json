@@ -1,18 +1,28 @@
 {
   "repository": "OpenStarbound/OpenStarbound",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bf3a006424688ebafb02acd4a41d8ec562e10c6ed85ffd3cd61ee39cc29dab8a\"",
+  "fetched_at": "2026-12-11T13:12:37.790Z",
   "tag_name": "v0.1.15.1",
   "name": "v0.1.15.1",
   "published_at": "2026-09-05T02:23:11.000Z",
   "assets": [
     {
       "name": "OpenStarbound-Windows-Client.zip",
-      "size": null,
-      "digest": null,
+      "size": 109693815,
+      "digest": "sha256:48e7eb90ab003c8cd8ee123f7830a90dab0aa022e029218843701464c6ecdcb0",
       "browser_download_url": "https://github.com/OpenStarbound/OpenStarbound/releases/download/v0.1.15.1/OpenStarbound-Windows-Client.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a00d3f9b4e9184ca50f1509f16e8d2169d6448350ead81122a5bbc7de5ad6dcd\"",
+    "fetched_at": "2026-12-11T07:37:06.128Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T16:04:09.000Z",
+    "archived": false
+  }
 }

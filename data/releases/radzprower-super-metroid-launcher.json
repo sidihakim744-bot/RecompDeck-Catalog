@@ -1,18 +1,28 @@
 {
   "repository": "RadzPrower/Super-Metroid-Launcher",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8b5486fb9597ad0918d7662a711a495c6dbd0508722efab191ac583119b2231b\"",
+  "fetched_at": "2026-12-11T13:13:08.323Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "v1.0.1 Release - .NET Modernization",
   "published_at": "2026-10-23T14:35:06.000Z",
   "assets": [
     {
       "name": "Super_Metroid_Launcher_v1.0.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 2092800,
+      "digest": "sha256:06b4a698f5ec5ddebba55fb5464a9966b37f104c931f5ce7f799baf5db03b3c4",
       "browser_download_url": "https://github.com/RadzPrower/Super-Metroid-Launcher/releases/download/v1.0.1/Super_Metroid_Launcher_v1.0.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"47fa78103a9912ecffc6aab59c3f9dc3869b76224315725900cb69aaeaa34fc8\"",
+    "fetched_at": "2026-12-11T07:38:23.723Z",
+    "description": "Conversion of Zelda 3 Launcher to Super Metroid Launcher",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-23T14:35:06.000Z",
+    "archived": false
+  }
 }

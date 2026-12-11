@@ -1,18 +1,32 @@
 {
   "repository": "tools81/zelda-wand-of-gamelon-static-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"74ac62a693224472774e1171d81bf728465bc013a965f4f24219de76a34309dd\"",
+  "fetched_at": "2026-12-11T13:14:48.119Z",
   "tag_name": "v1.0.0",
   "name": "v1.0.0",
   "published_at": "2026-10-22T16:30:50.000Z",
   "assets": [
     {
       "name": "wand-of-gamelon-1.0.0-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 2312988,
+      "digest": "sha256:c2affd343979228dc903112cda185741d36b41f76c86e4242d0e52d8594ce0e4",
       "browser_download_url": "https://github.com/tools81/zelda-wand-of-gamelon-static-recomp/releases/download/v1.0.0/wand-of-gamelon-1.0.0-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9fdd790591f06dacbf8bc6bcd1aa7fc0fd051fc1fbca54387802be4356497519\"",
+    "fetched_at": "2026-12-11T07:42:29.671Z",
+    "description": "Static recompilation of the Philips CD-i game Zelda: Wand of Gamelon for Windows (bring your own disc image)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cd-i",
+      "philips-cdi",
+      "recompilation"
+    ],
+    "pushed_at": "2026-10-22T16:30:29.000Z",
+    "archived": false
+  }
 }

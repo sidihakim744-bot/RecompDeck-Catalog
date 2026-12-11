@@ -1,18 +1,39 @@
 {
   "repository": "PaulCombal/mw2-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.9.6",
-  "name": "v0.9.6",
-  "published_at": "2026-12-07T20:56:56.000Z",
+  "etag": "W/\"ffc2a626dff42620b9b51fe9a0290f13139c1a3ca4867e60202602102f838c97\"",
+  "fetched_at": "2026-12-11T13:12:47.336Z",
+  "tag_name": "v0.9.7",
+  "name": "v0.9.7",
+  "published_at": "2026-12-10T20:11:17.000Z",
   "assets": [
     {
-      "name": "mw2-v0.9.6-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/PaulCombal/mw2-recompiled/releases/download/v0.9.6/mw2-v0.9.6-windows.zip",
+      "name": "mw2-v0.9.7-windows.zip",
+      "size": 16764483,
+      "digest": "sha256:a7ba2ceb5278e0ecee517c41f6a1fe77047033b51f620b311b6c9096ec4ded6a",
+      "browser_download_url": "https://github.com/PaulCombal/mw2-recompiled/releases/download/v0.9.7/mw2-v0.9.7-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "mw2-v0.9.7-linux.tar.gz",
+      "size": 18224865,
+      "digest": "sha256:625d9a0092990d07d44a17ada85fe49bb1d518bc70891eb41a86c8d88b05e2ea",
+      "browser_download_url": "https://github.com/PaulCombal/mw2-recompiled/releases/download/v0.9.7/mw2-v0.9.7-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5d982a140e772df6ad468e09ff6326bd65aeea854f3907d36d7cff4f27e48e4b\"",
+    "fetched_at": "2026-12-11T07:37:29.210Z",
+    "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "call-of-duty",
+      "game",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-10T23:12:46.000Z",
+    "archived": false
+  }
 }

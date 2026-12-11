@@ -1,18 +1,32 @@
 {
   "repository": "doyaGu/BallancePlayer",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"491944c91e4f2cdaa2ba82446af44490ce1ee3e316bb64f2c5cdc4579b413379\"",
+  "fetched_at": "2026-12-11T13:09:05.213Z",
   "tag_name": "v0.3.9",
-  "name": "v0.3.9",
+  "name": "BallancePlayer v0.3.9",
   "published_at": "2026-09-24T08:07:56.000Z",
   "assets": [
     {
       "name": "BallancePlayer-0.3.9.0-msvc2022-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 92972,
+      "digest": "sha256:01228e93a440444efbdebee30cbe270b31350aa41b5b2206cc0cf4c2a53eddc4",
       "browser_download_url": "https://github.com/doyaGu/BallancePlayer/releases/download/v0.3.9/BallancePlayer-0.3.9.0-msvc2022-x86.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"71d58f83cb898f4608249454dc31e51ee14be889836f5c7760194a353764616d\"",
+    "fetched_at": "2026-12-11T07:28:13.686Z",
+    "description": "The brand-new player for Ballance.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "ballance",
+      "game",
+      "virtools"
+    ],
+    "pushed_at": "2026-12-11T05:55:01.000Z",
+    "archived": false
+  }
 }

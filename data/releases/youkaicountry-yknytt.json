@@ -1,18 +1,53 @@
 {
   "repository": "youkaicountry/yknytt",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e2062e2c84e864682948f5fc379868acbda6c6044ff935ca348c24683e84ef51\"",
+  "fetched_at": "2026-12-11T13:15:50.262Z",
   "tag_name": "0.7.3",
-  "name": "0.7.3",
+  "name": "v0.7.3 beta",
   "published_at": "2026-07-08T17:20:35.000Z",
   "assets": [
     {
       "name": "YKnytt_v0.7.3_win.zip",
-      "size": null,
-      "digest": null,
+      "size": 87472203,
+      "digest": "sha256:870b00e699a4d856b053a49a5851b6b2af9d43cd31f20f683d62488af043baa5",
       "browser_download_url": "https://github.com/youkaicountry/yknytt/releases/download/0.7.3/YKnytt_v0.7.3_win.zip",
       "platform": "windows"
+    },
+    {
+      "name": "YKnytt_v0.7.3_linux.zip",
+      "size": 91638297,
+      "digest": "sha256:e481d7f50b36f5968a73522e352344e31d73f6e1783d44bd4ad6bad443c902ec",
+      "browser_download_url": "https://github.com/youkaicountry/yknytt/releases/download/0.7.3/YKnytt_v0.7.3_linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "YKnytt_v0.7.3_macos.zip",
+      "size": 101529734,
+      "digest": "sha256:9e338df15d1e98114cd77ccde35e37fc951767843d488e4f7645cbae1296a58c",
+      "browser_download_url": "https://github.com/youkaicountry/yknytt/releases/download/0.7.3/YKnytt_v0.7.3_macos.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "YKnytt_v0.7.3.apk",
+      "size": 103275303,
+      "digest": "sha256:fbe261d4bd015724b36fa058fb3625d53e40198b6815d5e57ab5e9f6ad797d89",
+      "browser_download_url": "https://github.com/youkaicountry/yknytt/releases/download/0.7.3/YKnytt_v0.7.3.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2c0cb9f2951b5765a4c6b4be1bb24cac2980e4fb3b415d86a53ae9f6a499554f\"",
+    "fetched_at": "2026-12-11T13:15:50.262Z",
+    "description": "Implementation of Knytt Stories in the Godot engine",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "godot",
+      "knytt-stories",
+      "remake"
+    ],
+    "pushed_at": "2026-11-30T00:16:13.000Z",
+    "archived": false
+  }
 }

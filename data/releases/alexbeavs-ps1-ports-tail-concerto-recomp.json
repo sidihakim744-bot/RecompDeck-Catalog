@@ -1,32 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/tail-concerto-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c938352c158ce261e6a68a8df133a39caf042b7e032742d4537b04b91d109d64\"",
+  "fetched_at": "2026-12-11T13:07:37.726Z",
   "tag_name": "v0.1.3",
   "name": "v0.1.3",
   "published_at": "2026-11-15T16:47:01.000Z",
   "assets": [
     {
       "name": "tailconcerto-0.1.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47747055,
+      "digest": "sha256:04a01f80385d94171f97f01998a96433fa3b719fb6d21bf7bc8b42b76a5f862c",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/tail-concerto-recomp/releases/download/v0.1.3/tailconcerto-0.1.3-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "tailconcerto-0.1.3-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 45634605,
+      "digest": "sha256:6e3fb0f34a3fb4d4a8d2d41e486b5f0e5b8711c492e4ae663a77e3f5057a1068",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/tail-concerto-recomp/releases/download/v0.1.3/tailconcerto-0.1.3-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "tailconcerto-0.1.3-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43991984,
+      "digest": "sha256:7024200087a93b17f46933c8535e2b9ad945d96f680b3f32c5c4d08e24d842a4",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/tail-concerto-recomp/releases/download/v0.1.3/tailconcerto-0.1.3-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0cc215daf6bf9358f8198b95f48e9043feaf38037e3bf7c591bf003a60f1fde3\"",
+    "fetched_at": "2026-12-11T07:24:42.366Z",
+    "description": "Static recompilation of Tail Concerto (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:23:33.000Z",
+    "archived": false
+  }
 }

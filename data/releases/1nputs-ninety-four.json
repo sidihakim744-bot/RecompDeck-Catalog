@@ -1,18 +1,42 @@
 {
   "repository": "1nputs/ninety-four",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"36f55860f39371c6c09446aa50b52ccb6c2b180a7880fb03508d2549f0318bd4\"",
+  "fetched_at": "2026-12-11T13:07:13.485Z",
   "tag_name": "v0.3.6",
-  "name": "v0.3.6",
+  "name": "ninety-four v0.3.6",
   "published_at": "2026-10-22T16:58:37.000Z",
   "assets": [
     {
       "name": "ninety-four-0.3.6-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1360727,
+      "digest": "sha256:8be18b749f68f6e9718666cf0c08b203fef281b95f46369fcb6a1da8d7153423",
       "browser_download_url": "https://github.com/1nputs/ninety-four/releases/download/v0.3.6/ninety-four-0.3.6-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ninety-four-0.3.6-linux-x86_64.tar.gz",
+      "size": 597484,
+      "digest": "sha256:090f2176c4c35c65adcf73810cd1268d00bccafe83324a6803c7e375b53cba46",
+      "browser_download_url": "https://github.com/1nputs/ninety-four/releases/download/v0.3.6/ninety-four-0.3.6-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "ninety-four-0.3.6-macos-universal.zip",
+      "size": 3011309,
+      "digest": "sha256:4a27ece6fd0abe64345df424dcad1c3683ae2eb06d9c4cf9a7cee57ce2f8449d",
+      "browser_download_url": "https://github.com/1nputs/ninety-four/releases/download/v0.3.6/ninety-four-0.3.6-macos-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"62cd3ccc95a4e0c22a7e1ab04278cf48ab16a5a44de0fc94319faf6862c02ba0\"",
+    "fetched_at": "2026-12-11T07:23:44.235Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-22T16:58:36.000Z",
+    "archived": false
+  }
 }

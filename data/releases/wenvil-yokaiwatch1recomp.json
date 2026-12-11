@@ -1,18 +1,28 @@
 {
   "repository": "WenVil/YokaiWatch1Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:15:15.897Z",
   "tag_name": "v1.0.0-beta5",
-  "name": "v1.0.0-beta5",
+  "name": "YokaiWatch1Recomp v1.0.0-beta5",
   "published_at": "2026-12-09T10:33:56.000Z",
   "assets": [
     {
       "name": "YokaiWatch1Recomp-v1.0.0-beta5-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 81330100,
+      "digest": "sha256:cad1a127cb9f65dbbe4732e255d7b2e57c2c4ade4bf570934b66c035830ba827",
       "browser_download_url": "https://github.com/WenVil/YokaiWatch1Recomp/releases/download/v1.0.0-beta5/YokaiWatch1Recomp-v1.0.0-beta5-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f8d84a877f154c61c40ce0cff8675659b84c9e58fb123cf9504ddec4149017c4\"",
+    "fetched_at": "2026-12-11T07:43:32.909Z",
+    "description": "Static recompilation of Yo-kai Watch 1 for Nintendo Switch to Windows PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T10:33:23.000Z",
+    "archived": false
+  }
 }

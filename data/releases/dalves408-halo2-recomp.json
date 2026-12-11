@@ -1,18 +1,34 @@
 {
   "repository": "dalves408/halo2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d993c2e94a158f423cdc7f3610f0ae620ef23aaca898e39dbaa043b21e626b22\"",
+  "fetched_at": "2026-12-11T13:08:42.479Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "Halo 2 Recomp 1.2.0",
   "published_at": "2026-12-09T21:42:17.000Z",
   "assets": [
     {
       "name": "Halo2-Recomp-v1.2.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 23222043,
+      "digest": "sha256:4e4504d5d62178c4ff056779e4fa69dd23fcf73b3c3a23e0618defa84dbdc79f",
       "browser_download_url": "https://github.com/dalves408/halo2-recomp/releases/download/v1.2.0/Halo2-Recomp-v1.2.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"859a5096b3877b570922a79a1e9207aaa687fa6ee623d74954cb2e42d3e23139\"",
+    "fetched_at": "2026-12-11T07:27:21.984Z",
+    "description": "Original Xbox Halo 2 (TU 1.5) statically recompiled to native Windows x64. D3D11, smooth 60 fps, SMAA, true widescreen, mouse and keyboard, learning multiplayer bots, dedicated System Link server (Windows + Linux) with web panel, System Link co-op, Xbox Live via Insignia, XLink Kai, hi-res textures. Bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "halo2",
+      "insignia",
+      "recompilation",
+      "static-recompilation",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-11T01:36:02.000Z",
+    "archived": false
+  }
 }

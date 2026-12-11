@@ -1,18 +1,42 @@
 {
   "repository": "strider973/STRIDER-2-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6cdf62170bdee1640548c6e602ea0b28a20dbabf272aaf3ae0b79eb08e4a18e2\"",
+  "fetched_at": "2026-12-11T13:14:09.361Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "Strider Recompiled v0.1.2",
   "published_at": "2026-08-29T16:05:34.000Z",
   "assets": [
     {
       "name": "strider-0.1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30586725,
+      "digest": "sha256:74b02f018cba656525bcc80320f619c10a47d37ab9560d8e28981c7a990ae5b7",
       "browser_download_url": "https://github.com/strider973/STRIDER-2-Recompiled/releases/download/v0.1.2/strider-0.1.2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "strider-0.1.2-linux-x64.zip",
+      "size": 28549505,
+      "digest": "sha256:6229ffb5fd7091bee96b7cbba6edde7951d1900e25f5380bbaa74ea9d84498e9",
+      "browser_download_url": "https://github.com/strider973/STRIDER-2-Recompiled/releases/download/v0.1.2/strider-0.1.2-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "strider-0.1.2-macos-arm64.zip",
+      "size": 26010282,
+      "digest": "sha256:c74e8eaa14f7274b9f16546118ceb337fa62b5af557b47a5bf198b4ace260459",
+      "browser_download_url": "https://github.com/strider973/STRIDER-2-Recompiled/releases/download/v0.1.2/strider-0.1.2-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ea0dcfaadc3f50d66ebf094e409bc9002a811326ed20c922f2d79bf6a083a388\"",
+    "fetched_at": "2026-12-11T07:40:52.700Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-29T15:57:08.000Z",
+    "archived": false
+  }
 }

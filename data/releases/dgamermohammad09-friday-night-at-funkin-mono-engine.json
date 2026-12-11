@@ -1,25 +1,35 @@
 {
   "repository": "dgamermohammad09/friday-night-at-funkin-mono-engine",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7a9002002e0f0d5a616da0ff03273b61d7f4576bc95287e524081d15be321ff0\"",
+  "fetched_at": "2026-12-11T13:08:55.921Z",
   "tag_name": "alpha-2.3",
-  "name": "alpha-2.3",
+  "name": "Alpha 2.3",
   "published_at": "2026-10-30T18:20:30.000Z",
   "assets": [
     {
       "name": "FNF_MonoEngine-Alpha2.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1433778529,
+      "digest": "sha256:a4c076214372ba018750a2d17abcdc19803fbe59ecff5d7c4c29ee25308164b8",
       "browser_download_url": "https://github.com/dgamermohammad09/friday-night-at-funkin-mono-engine/releases/download/alpha-2.3/FNF_MonoEngine-Alpha2.3-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "FNF_MonoEngine-Alpha2.3-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 1367153576,
+      "digest": "sha256:05379868effc7cdc04050ccddc689aae35093e81b223e8b2cd7fa92fbc1cdb0a",
       "browser_download_url": "https://github.com/dgamermohammad09/friday-night-at-funkin-mono-engine/releases/download/alpha-2.3/FNF_MonoEngine-Alpha2.3-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"024fd121f3fa606c02414fb2d295483396a347c4a7ffc0191d05ad2832170e15\"",
+    "fetched_at": "2026-12-11T07:27:53.367Z",
+    "description": "friday night at funkin base in engine called monoengine the project sill in devolopmnet and its",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-22T06:25:42.000Z",
+    "archived": false
+  }
 }

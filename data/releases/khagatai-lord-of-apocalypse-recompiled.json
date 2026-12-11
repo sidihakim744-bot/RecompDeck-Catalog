@@ -1,18 +1,28 @@
 {
   "repository": "Khagatai/Lord-of-Apocalypse-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c938fd79b1aeee174e7359ce710f1ee2a87edece36eda12b53028b32e86fe4bc\"",
+  "fetched_at": "2026-12-11T13:10:55.522Z",
   "tag_name": "v1.2.0",
   "name": "v1.2.0",
   "published_at": "2026-12-09T21:25:00.000Z",
   "assets": [
     {
       "name": "Lord-of-Apocalypse-Recompiled-v1.2.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 231960802,
+      "digest": "sha256:2f53284e57047e038fcaec57b44bc53699f95618b632b68b0d64656aa2481001",
       "browser_download_url": "https://github.com/Khagatai/Lord-of-Apocalypse-Recompiled/releases/download/v1.2.0/Lord-of-Apocalypse-Recompiled-v1.2.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"181e64b6fb5a4399cc7010c771ca1e04131c6f7dabef2e6ca736ce052672ffd4\"",
+    "fetched_at": "2026-12-11T07:32:53.878Z",
+    "description": "An unofficial native PC port of Lord Of Apocalypse in English",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T21:24:59.000Z",
+    "archived": false
+  }
 }

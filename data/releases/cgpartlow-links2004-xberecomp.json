@@ -1,18 +1,28 @@
 {
   "repository": "cgpartlow/Links2004-XBERecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v2.0.1",
-  "name": "v2.0.1",
-  "published_at": "2026-11-28T23:04:15.000Z",
+  "etag": "W/\"6d9dd03545937c3a1663a8858e4ff6d4c640e544261351f5b10a236d086dabdf\"",
+  "fetched_at": "2026-12-11T13:08:23.583Z",
+  "tag_name": "v2.9.1",
+  "name": "Links 2004 - XBE Recomp v2.9.1 Beta",
+  "published_at": "2026-12-10T20:48:10.000Z",
   "assets": [
     {
-      "name": "Links2004-XBERecomp.v2.0.1.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/cgpartlow/Links2004-XBERecomp/releases/download/v2.0.1/Links2004-XBERecomp.v2.0.1.zip",
+      "name": "Links2004-XBERecomp.v2.9.1.Beta.zip",
+      "size": 71460965,
+      "digest": "sha256:0cfaacfac39e8e6897e0d7b7d807c4f5557038113f9bcc1e4300f7c5330edec2",
+      "browser_download_url": "https://github.com/cgpartlow/Links2004-XBERecomp/releases/download/v2.9.1/Links2004-XBERecomp.v2.9.1.Beta.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bb28e3b70df3481213bac648d7207e0c421fb1a49c34d2db7198b3b9b86e55e4\"",
+    "fetched_at": "2026-12-11T07:26:37.418Z",
+    "description": "A recompilation of Links 2004 for Xbox using the XBERecomp Tool",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T20:43:11.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "new-coke/strikers",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0feb2b01f589240b44ac48667644d0fad496602a9be5722233e18188424eb9eb\"",
+  "fetched_at": "2026-12-11T13:12:10.312Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "v2.0.0 - The Online Multiplayer Update + bunch of QoL changes",
   "published_at": "2026-11-09T14:12:54.000Z",
   "assets": [
     {
       "name": "strikers-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30176733,
+      "digest": "sha256:14888779c899d592358e6d54a392c7ce863d3ec476416f8af7c72602bc7a26c7",
       "browser_download_url": "https://github.com/new-coke/strikers/releases/download/v2.0.0/strikers-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "strikers-linux-x86_64.tar.gz",
+      "size": 12044859,
+      "digest": "sha256:bc87a4ecde176d400745aead7482fdf43472d0279168fa1e9dcb6ad6ea97e3cd",
+      "browser_download_url": "https://github.com/new-coke/strikers/releases/download/v2.0.0/strikers-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8ca67feea7078491cd77d2552373e71a2164cef49e86c3e7b3c53061681eda3b\"",
+    "fetched_at": "2026-12-11T07:35:57.644Z",
+    "description": "Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "aurora",
+      "gamecube",
+      "multiplayer",
+      "next-level-games",
+      "nintendo-gamecube",
+      "super-mario-strikers"
+    ],
+    "pushed_at": "2026-12-06T01:16:31.000Z",
+    "archived": false
+  }
 }

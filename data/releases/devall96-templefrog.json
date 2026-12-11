@@ -1,18 +1,51 @@
 {
   "repository": "devall96/TempleFrog",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b4173b4e2940c793b6cd03ddb323f36c05d674222770275e8f86fb69b5e2c7ac\"",
+  "fetched_at": "2026-12-11T13:08:55.099Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "TempleFrog 0.2.2",
   "published_at": "2026-11-28T21:16:50.000Z",
   "assets": [
     {
       "name": "TempleFrog-0.2.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 87415912,
+      "digest": "sha256:a9a7a6c02c23fbe76ba99c4783767df67729b19641df7b4a3aa37aac8af73455",
       "browser_download_url": "https://github.com/devall96/TempleFrog/releases/download/v0.2.2/TempleFrog-0.2.2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TempleFrog-0.2.2-linux-x86_64.AppImage",
+      "size": 68360696,
+      "digest": "sha256:f42e62bd88bc599424ffa571bcc13c873dd47b22cb4340a1df035b3e1e58ec71",
+      "browser_download_url": "https://github.com/devall96/TempleFrog/releases/download/v0.2.2/TempleFrog-0.2.2-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "templefrog-0.2.2-macos-arm64.zip",
+      "size": 77203462,
+      "digest": "sha256:1f3e5c32ec68b5897463a6f71529e868b05da4e6acbb1cbf4c70ce744b44a767",
+      "browser_download_url": "https://github.com/devall96/TempleFrog/releases/download/v0.2.2/templefrog-0.2.2-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f7989be4eec9a31a37f428fa7952586e770d8c9a46f3dab02284be93ff3bf910\"",
+    "fetched_at": "2026-12-11T07:27:51.677Z",
+    "description": "Frogger's Adventures: Temple of the Frog (GBA) for Windows, Linux, Steam Deck and Mac: a static recompilation with enhanced audio, filters, save states, rewind, controller support and five languages. Bring your own ROM and BIOS. Made with AI (Claude).",
+    "homepage": "https://devall96.github.io/TempleFrog/",
+    "license": null,
+    "topics": [
+      "apple-silicon",
+      "frogger",
+      "gba",
+      "gbarecomp",
+      "macos",
+      "pc-port",
+      "recompilation",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-08T06:25:42.000Z",
+    "archived": false
+  }
 }

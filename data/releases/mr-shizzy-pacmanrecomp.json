@@ -1,18 +1,34 @@
 {
   "repository": "Mr-Shizzy/PacManRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3866c490a28f3eed190f42ce08569d11a523afcb607a23719e6d39d24b27b025\"",
+  "fetched_at": "2026-12-11T13:11:49.697Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "1.1.1",
   "published_at": "2026-10-06T02:59:12.000Z",
   "assets": [
     {
       "name": "PacManRecomp-1.1.1-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 5185666,
+      "digest": "sha256:9d37d46796efdd8690313027f79674cad2a57e5fdf94ef7f11a0c6b86a513796",
       "browser_download_url": "https://github.com/Mr-Shizzy/PacManRecomp/releases/download/v1.1.1/PacManRecomp-1.1.1-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b9b86ec629cc3a81784c8f91b7e2b8f7dd151ac1fd3552a3b8b26f001d78c94b\"",
+    "fetched_at": "2026-12-11T07:35:05.853Z",
+    "description": "Windows-only native recompilation of Pac-Man for the NES (the 1993 Namco release) with a launcher, extras, cheats and beginner-friendly modding. Bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "namco",
+      "nes",
+      "pac-man",
+      "recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-10-06T02:59:10.000Z",
+    "archived": false
+  }
 }

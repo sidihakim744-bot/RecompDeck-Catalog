@@ -1,18 +1,20 @@
 {
   "repository": "parodius-project/parodius-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.5.0",
-  "name": "v1.5.0",
-  "published_at": "2026-12-01T11:54:58.000Z",
-  "assets": [
-    {
-      "name": "ParodiusRecomp-1.5.0-win64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/parodius-project/parodius-recomp/releases/download/v1.5.0/ParodiusRecomp-1.5.0-win64.zip",
-      "platform": "windows"
-    }
-  ],
-  "source": "upstream-import"
+  "etag": "W/\"294216e7bc3428f3848e51e5c751ae23c754f580ef35d8f1c19d96f19e8a006d\"",
+  "fetched_at": "2026-12-11T13:12:46.312Z",
+  "tag_name": "v2.0.0",
+  "name": "v2.0: No Slowdown",
+  "published_at": "2026-12-03T13:00:57.000Z",
+  "assets": [],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f4c2d25a1e45cb0f5f25dd7bec1ff3b3b116dcaa9dc3ff291fb56ce3de3b26ef\"",
+    "fetched_at": "2026-12-11T07:37:26.353Z",
+    "description": "A native recompilation of Jikkyou Oshaberi Parodius for the SNES, built on snesrecomp.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T13:00:57.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "boodyandmustafa-create/MOH-EuropeanAssault-PC-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0776deceed5c241ad53ed42335f7085221d81f7268fcbfffe947160f71a0ccce\"",
+  "fetched_at": "2026-12-11T13:08:09.944Z",
   "tag_name": "v0.9.3-beta",
-  "name": "v0.9.3-beta",
+  "name": "0.9.3-beta",
   "published_at": "2026-11-20T22:58:30.000Z",
   "assets": [
     {
       "name": "MOH-EuropeanAssault-PC-Port-0.9.3-beta.zip",
-      "size": null,
-      "digest": null,
+      "size": 34149340,
+      "digest": "sha256:7fae1638f5bb140862576245bc3b0c7c1ed0e6845874cae19581324815680636",
       "browser_download_url": "https://github.com/boodyandmustafa-create/MOH-EuropeanAssault-PC-Port/releases/download/v0.9.3-beta/MOH-EuropeanAssault-PC-Port-0.9.3-beta.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e8e1b749b261af9ce1d40be91a29c3da68d1e717e33a1596f1b651124098d1e6\"",
+    "fetched_at": "2026-12-11T07:26:02.546Z",
+    "description": "An experimental PC port / recompilation project for Medal of Honor: European Assault Xbox",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-20T22:58:29.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "sp-hy/OpenCross",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2f38ee59c0b6ffffbc196149050425202caa32b142dc752d4e56aacaf247a2ce\"",
+  "fetched_at": "2026-12-11T13:13:58.102Z",
   "tag_name": "v0.8.4",
-  "name": "v0.8.4",
+  "name": "OpenCross v0.8.4",
   "published_at": "2026-12-07T08:28:27.000Z",
   "assets": [
     {
       "name": "opencross.exe",
-      "size": null,
-      "digest": null,
+      "size": 19495424,
+      "digest": "sha256:ffacb851d5859c23c25f5814b38da0f14a3282d21b88cb1731f17945bb569c28",
       "browser_download_url": "https://github.com/sp-hy/OpenCross/releases/download/v0.8.4/opencross.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7b122720e16a8e067f46c1ed8ba09bb1e794c9b6d451f0051930ca99c4c74b9c\"",
+    "fetched_at": "2026-12-11T07:40:24.675Z",
+    "description": "Replacement game engine for Chrono Cross: The Radical Dreamers Edition",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T22:34:32.000Z",
+    "archived": false
+  }
 }

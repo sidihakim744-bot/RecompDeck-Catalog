@@ -1,18 +1,28 @@
 {
   "repository": "thiagofmedeiros/FearEffectRe",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c70f06c48f9d36106aae77beb548d13db09fae323155ff5058ab24ff17329dd5\"",
+  "fetched_at": "2026-12-11T13:14:40.085Z",
   "tag_name": "v1.1.0",
   "name": "v1.1.0",
   "published_at": "2026-12-03T04:22:50.000Z",
   "assets": [
     {
       "name": "FearEffectRe-v1.1.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 84998088,
+      "digest": "sha256:965e6199a829762675fcc0d9cc8c8a6cd0deb6356555890b224452a9a824a465",
       "browser_download_url": "https://github.com/thiagofmedeiros/FearEffectRe/releases/download/v1.1.0/FearEffectRe-v1.1.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0b36d41e4aa197e330f3b1b763968b932527a2890d9688cc249f39715c32bba3\"",
+    "fetched_at": "2026-12-11T07:42:09.499Z",
+    "description": "Fear Effect (PlayStation, 2000, USA release) running natively on Windows, with the improvements a modern PC can give it: sharp high-resolution 3D, widescreen, AI-enlarged movies and backgrounds, optional modern controls and the game's own cheats.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T05:40:22.000Z",
+    "archived": false
+  }
 }

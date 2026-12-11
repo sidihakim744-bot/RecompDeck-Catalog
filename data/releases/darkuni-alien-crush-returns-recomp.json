@@ -1,18 +1,28 @@
 {
   "repository": "darkuni/alien-crush-returns-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bff6e608ebf4777c440a208c477ce3926d5ae65dad7efb681a6f77a079da612e\"",
+  "fetched_at": "2026-12-11T13:08:47.859Z",
   "tag_name": "v0.4",
-  "name": "v0.4",
+  "name": "Alien Crush Returns v0.4",
   "published_at": "2026-10-30T22:32:40.000Z",
   "assets": [
     {
       "name": "AlienCrushReturns-v0.4-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8047828,
+      "digest": "sha256:af1fe43b0a266bdee73fb36c3a41d203b47a133223657d5ba25f6352102a3f4a",
       "browser_download_url": "https://github.com/darkuni/alien-crush-returns-recomp/releases/download/v0.4/AlienCrushReturns-v0.4-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fa0ab2f506531b9aef710343e91bdc65867777bb8abf1c91e94b8f5bbbf5f2a0\"",
+    "fetched_at": "2026-12-11T07:27:35.932Z",
+    "description": "A recompiled version of a WiiWare game.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-30T22:32:39.000Z",
+    "archived": false
+  }
 }

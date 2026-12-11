@@ -1,18 +1,28 @@
 {
   "repository": "meathax/sinandpun",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"132691d31528ed7e889666b8e1cafae27aab3510d2d86ad2bc6a08ec628f0640\"",
+  "fetched_at": "2026-12-11T13:11:36.285Z",
   "tag_name": "v1.0.21",
-  "name": "v1.0.21",
+  "name": "Sin & Punishment: Star Successor Recompiled v1.0.21",
   "published_at": "2026-12-07T07:16:33.000Z",
   "assets": [
     {
       "name": "SinAndPunishmentRecomp-1.0.21-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 564890875,
+      "digest": "sha256:40c48cf8297a36ea44032f4d63b4436acd42387fd597538c516524951982ffed",
       "browser_download_url": "https://github.com/meathax/sinandpun/releases/download/v1.0.21/SinAndPunishmentRecomp-1.0.21-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3bcafaa2b2302cdfcb38eec48ab8b3ad324c25004f19d2997786486d6a71d17a\"",
+    "fetched_at": "2026-12-11T07:34:32.499Z",
+    "description": "Native PC port of Sin & Punishment: Star Successor for the Wii R2VE01 disc | Discord: https://discord.gg/aeMXqasU5",
+    "homepage": "https://www.patreon.com/c/Meathax",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-07T14:09:11.000Z",
+    "archived": false
+  }
 }

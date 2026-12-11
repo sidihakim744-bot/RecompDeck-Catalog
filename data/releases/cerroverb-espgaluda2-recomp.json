@@ -1,18 +1,28 @@
 {
   "repository": "cerroverb/espgaluda2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"be4cb7e0dadfc880ad0190c1dd3f2db08c6434ed96baf5ccfe05aa9507111b35\"",
+  "fetched_at": "2026-12-11T13:08:23.270Z",
   "tag_name": "v1.3.0",
-  "name": "v1.3.0",
+  "name": "v1.3.0: Score Attack, cleaner settings window, smoother wallpaper changes",
   "published_at": "2026-11-02T04:05:15.000Z",
   "assets": [
     {
       "name": "espgaluda2-recomp-linux-amd64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 24518896,
+      "digest": "sha256:f8626fd7ae4feebbf47e55a7bfde8ed49991fa3b6491ffaa14458f28115d60b7",
       "browser_download_url": "https://github.com/cerroverb/espgaluda2-recomp/releases/download/v1.3.0/espgaluda2-recomp-linux-amd64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"620b4d3a25fe5bcf1ec7fa80ac8901118acb773ee7fdb11d4b28858266434eb4\"",
+    "fetched_at": "2026-12-11T07:26:36.568Z",
+    "description": "Native Linux recompilation of Espgaluda II Black Label (Xbox 360) using ReXGlue",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-11-15T20:56:15.000Z",
+    "archived": false
+  }
 }

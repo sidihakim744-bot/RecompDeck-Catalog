@@ -1,18 +1,36 @@
 {
   "repository": "LomoXSoft/ZoidsAssaultRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1fb858aca15aebebe47772bfb6a27ab0ecfb68fe7a234dbc98217ed6dcaca9fd\"",
+  "fetched_at": "2026-12-11T13:11:13.817Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "ZoidsAssaultRecomp v0.1.1 – Recomp Achievements",
   "published_at": "2026-11-15T21:21:45.000Z",
   "assets": [
     {
       "name": "ZoidsAssaultRecomp-v0.1.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1167389,
+      "digest": "sha256:92c7be24c78a15490e9d3ad6bb63debae7ac18016be89d467020a041eb6e5e30",
       "browser_download_url": "https://github.com/LomoXSoft/ZoidsAssaultRecomp/releases/download/v0.1.1/ZoidsAssaultRecomp-v0.1.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9c7ed6805f477aa19efae04db41ed68966587b00d3f7cf6096d0d079c7afa96a\"",
+    "fetched_at": "2026-12-11T07:33:37.606Z",
+    "description": "Unofficial static recompilation of Zoids Assault (Xbox 360) to native Windows x64 with ReXGlue. Source only: bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "decompilation",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "xbox360",
+      "xenia",
+      "zoids"
+    ],
+    "pushed_at": "2026-11-15T21:21:41.000Z",
+    "archived": false
+  }
 }

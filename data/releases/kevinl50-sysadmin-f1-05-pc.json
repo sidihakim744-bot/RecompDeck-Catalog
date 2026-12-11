@@ -1,18 +1,40 @@
 {
   "repository": "KevinL50-sysadmin/F1-05-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c6e211b09831c616f597c7f38d361bb04f5a68d7e298aa9311e5328fc5ada46b\"",
+  "fetched_at": "2026-12-11T13:10:55.014Z",
   "tag_name": "v1.2.1",
-  "name": "v1.2.1",
+  "name": "F1 05 PC v1.2.1",
   "published_at": "2026-12-09T16:26:07.000Z",
   "assets": [
     {
       "name": "F1-05-PC-v1.2.1-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 52400422,
+      "digest": "sha256:9558038c77c22785d2a5dc4f4b92f97ce982759a6a633d1413b65dea7d01256d",
       "browser_download_url": "https://github.com/KevinL50-sysadmin/F1-05-PC/releases/download/v1.2.1/F1-05-PC-v1.2.1-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"82c5d564a1727aded717f3c16bbfc0eff5e490b639be676ff52ee3228db3f1fd\"",
+    "fetched_at": "2026-12-11T07:32:52.596Z",
+    "description": "Native Windows port of Formula One 05 (PS2, PAL) by static recompilation. GPU rendering, available on RecompLauncher. Free fan project, not affiliated; bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "cpp",
+      "fan-project",
+      "game-port",
+      "pc-port",
+      "ps2",
+      "ps2recomp",
+      "racing-game",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-09T16:26:06.000Z",
+    "archived": false
+  }
 }

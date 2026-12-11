@@ -1,18 +1,35 @@
 {
   "repository": "GhostDucky13/Speed-Force-Justice-League-Heroes-Windows-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"246c0fb3d98ce1066afabe5d4cbf7960006904cc523a0558b40130e89ea3e398\"",
+  "fetched_at": "2026-12-11T13:09:42.148Z",
   "tag_name": "v2.1.2",
-  "name": "v2.1.2",
+  "name": "Speed Force 2.1.2",
   "published_at": "2026-11-17T21:52:48.000Z",
   "assets": [
     {
       "name": "SpeedForce-Setup-2.1.2.exe",
-      "size": null,
-      "digest": null,
+      "size": 387920154,
+      "digest": "sha256:8c4152b6880ce3072818a06bd65df51d1526179f685227ce0cadf4ba4e132486",
       "browser_download_url": "https://github.com/GhostDucky13/Speed-Force-Justice-League-Heroes-Windows-Recompilation/releases/download/v2.1.2/SpeedForce-Setup-2.1.2.exe",
       "platform": "windows"
+    },
+    {
+      "name": "SpeedForce-2.1.2-x86_64.AppImage",
+      "size": 513935864,
+      "digest": "sha256:f8ec2362ab7d672845c1596ace72550ec6c70f9a31f7041fc3284eeb1bffcb03",
+      "browser_download_url": "https://github.com/GhostDucky13/Speed-Force-Justice-League-Heroes-Windows-Recompilation/releases/download/v2.1.2/SpeedForce-2.1.2-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f94994d1a019c0f674048f4baf6bb0a4e1da8d35a6a7d06709e59e4408b435ff\"",
+    "fetched_at": "2026-12-11T07:29:47.120Z",
+    "description": "An unofficial native Windows version of Justice League Heroes (2006), built on your PC from your own Xbox and PSP discs.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-17T21:54:37.000Z",
+    "archived": false
+  }
 }

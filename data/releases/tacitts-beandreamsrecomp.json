@@ -1,18 +1,42 @@
 {
   "repository": "Tacitts/BeanDreamsRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"134e0854da6ba304c002e54990c9a6993c154dafd69183786098ed3a257bcb53\"",
+  "fetched_at": "2026-12-11T13:14:15.993Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "Bean Dreams Recomp v1.1.1",
   "published_at": "2026-12-03T04:17:53.000Z",
   "assets": [
     {
       "name": "BeanDreamsRecomp-1.1.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 129427754,
+      "digest": "sha256:ee7283b1b334efbe70ff398fcebfde54e212cd41f2d0618c993a86e0fd22703c",
       "browser_download_url": "https://github.com/Tacitts/BeanDreamsRecomp/releases/download/v1.1.1/BeanDreamsRecomp-1.1.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BeanDreamsRecomp-1.1.1-linux-x64.tar.gz",
+      "size": 62282567,
+      "digest": "sha256:84fc95953195d52d2cb02a56e2c12ebd1881ba1b3a79d3f80a6a54b7c695e3d9",
+      "browser_download_url": "https://github.com/Tacitts/BeanDreamsRecomp/releases/download/v1.1.1/BeanDreamsRecomp-1.1.1-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "BeanDreamsRecomp-1.1.1-macos-arm64.zip",
+      "size": 7585678,
+      "digest": "sha256:45c3fcb6af23b787bd7cec93b69ae63719d33ed1c47bf213137148846367584c",
+      "browser_download_url": "https://github.com/Tacitts/BeanDreamsRecomp/releases/download/v1.1.1/BeanDreamsRecomp-1.1.1-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"762bcf8614cd8687dfc0e4a3753215ac791dc2e02d02a865ddc03ecce014f15c\"",
+    "fetched_at": "2026-12-11T07:41:09.355Z",
+    "description": "Native Windows port of Bean Dreams (Android) via static recompilation. No game files included: you need your own APK.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T21:45:38.000Z",
+    "archived": false
+  }
 }

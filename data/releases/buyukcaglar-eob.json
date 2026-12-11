@@ -1,18 +1,42 @@
 {
   "repository": "Buyukcaglar/eob",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5dc6833fbc20d439ef5fdb5e326b861708918acab33daf8a9c419ccc918a0546\"",
+  "fetched_at": "2026-12-11T13:08:14.974Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "Eye of the Beholder Trilogy 64bit 1.1.0",
   "published_at": "2026-12-07T22:15:36.000Z",
   "assets": [
     {
       "name": "EOB64-v1.1.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5419292,
+      "digest": "sha256:0c2e8cc4a462425e69a678249669b510a208cd658a2684e0c53c908138fe078b",
       "browser_download_url": "https://github.com/Buyukcaglar/eob/releases/download/v1.1.0/EOB64-v1.1.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "EOB64-v1.1.0-Linux-x64.tar.gz",
+      "size": 5862625,
+      "digest": "sha256:a55adf7d4f818f864bf6e2cb32c8028172ab609e6770969eb94b25dc127ada50",
+      "browser_download_url": "https://github.com/Buyukcaglar/eob/releases/download/v1.1.0/EOB64-v1.1.0-Linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "EOB64-v1.1.0-macOS-universal.zip",
+      "size": 6840751,
+      "digest": "sha256:3c837b0da3a3f4add389fcf67bfd9d513232874ef751d372a060121b8d2f4e49",
+      "browser_download_url": "https://github.com/Buyukcaglar/eob/releases/download/v1.1.0/EOB64-v1.1.0-macOS-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b81f9bfee18e18bedfb26c854e2119ae2ee285d3f57d0e2e66afd49ade379c80\"",
+    "fetched_at": "2026-12-11T07:26:15.442Z",
+    "description": "Eye of the Beholder I-III (DOS) as one native 64-bit program. Bring your own game files.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-07T22:15:31.000Z",
+    "archived": false
+  }
 }

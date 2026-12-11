@@ -1,18 +1,28 @@
 {
   "repository": "kingTaven/TreasurePlanetRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8bfd3b6d923251529001e0c761fa001865fa206400082d7d993abe4eee74433a\"",
+  "fetched_at": "2026-12-11T13:10:57.541Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "Treasure Planet Recompiled 0.1.2",
   "published_at": "2026-12-07T06:19:04.000Z",
   "assets": [
     {
       "name": "treasureplanet-0.1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 32013802,
+      "digest": "sha256:6da8cc8d9348a71eff689b60566afef16ecc41974d01b2a31602581c2790beb9",
       "browser_download_url": "https://github.com/kingTaven/TreasurePlanetRecomp/releases/download/v0.1.2/treasureplanet-0.1.2-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d741daec980d39128c784eef8434071e00f31368d48ce65b132b8ddd91e922d1\"",
+    "fetched_at": "2026-12-11T07:32:58.938Z",
+    "description": "Native PC port of Disney's Treasure Planet (PS1) by static recompilation. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T06:32:43.000Z",
+    "archived": false
+  }
 }

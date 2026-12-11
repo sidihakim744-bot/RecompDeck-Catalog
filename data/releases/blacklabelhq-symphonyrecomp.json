@@ -1,18 +1,42 @@
 {
   "repository": "BlackLabelHQ/SymphonyRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ce13fdf9c7ac8c04b6648328804e41b834b73755f9963eada2b556032d3517fd\"",
+  "fetched_at": "2026-12-11T13:08:07.312Z",
   "tag_name": "v1.3.0p",
   "name": "v1.3.0p",
   "published_at": "2026-12-04T01:51:42.000Z",
   "assets": [
     {
       "name": "SymphonyRecomp-v1.3.0p-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 73787686,
+      "digest": "sha256:3675ba93d56adfe71d2b38b9374ab6e383144c4e0fb99bc50a537360cdd8624c",
       "browser_download_url": "https://github.com/BlackLabelHQ/SymphonyRecomp/releases/download/v1.3.0p/SymphonyRecomp-v1.3.0p-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SymphonyRecomp-v1.3.0p-linux-x64.tar.gz",
+      "size": 76045853,
+      "digest": "sha256:8fbfc3cc1413dc92e5c2b9e2b23ffa3518a29c594f6e8fce4b3c36bfa2b045cf",
+      "browser_download_url": "https://github.com/BlackLabelHQ/SymphonyRecomp/releases/download/v1.3.0p/SymphonyRecomp-v1.3.0p-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "SymphonyRecomp-v1.3.0p-macos-arm64.zip",
+      "size": 72863229,
+      "digest": "sha256:bbfc6691dbba65cdd73ad6aa0dd74f082c63a39b46ba344c55aef9be8150c3d4",
+      "browser_download_url": "https://github.com/BlackLabelHQ/SymphonyRecomp/releases/download/v1.3.0p/SymphonyRecomp-v1.3.0p-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1dcb250735eef59d29a13a50944c82c009c0cdf3aa4aba77056f98f5e7743373\"",
+    "fetched_at": "2026-12-11T07:25:55.321Z",
+    "description": "Recompilation project for Castlevania: Symphony of the Night",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T14:17:21.000Z",
+    "archived": false
+  }
 }

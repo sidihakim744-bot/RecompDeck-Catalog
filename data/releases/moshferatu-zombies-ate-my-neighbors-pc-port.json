@@ -1,18 +1,35 @@
 {
   "repository": "moshferatu/zombies-ate-my-neighbors-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b7434d2543c95587f2055bddc50da93b4d9fd86bbd89c5c82c820d724b7e84dc\"",
+  "fetched_at": "2026-12-11T13:11:45.350Z",
   "tag_name": "20261028",
-  "name": "20261028",
+  "name": "Zombies Ate My Neighbors PC Port (Linux Build & More)",
   "published_at": "2026-10-28T20:07:49.000Z",
   "assets": [
     {
       "name": "zamn-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1580223,
+      "digest": "sha256:e4fdfed4e898c939e99fdbc132bda9bcc6a12deba0b84e6e0a0eb099dbffeffb",
       "browser_download_url": "https://github.com/moshferatu/zombies-ate-my-neighbors-pc-port/releases/download/20261028/zamn-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "zamn-linux-x86_64.tar.gz",
+      "size": 2366478,
+      "digest": "sha256:c3b8b84c48925fe2c0e0347b1c835322dc0654695e21c497faa9c52fabb99938",
+      "browser_download_url": "https://github.com/moshferatu/zombies-ate-my-neighbors-pc-port/releases/download/20261028/zamn-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"66f956d7906ca4a37d6e8f508178f46ac22bfb0c549a2876c12f84cab8f2f07a\"",
+    "fetched_at": "2026-12-11T07:34:54.897Z",
+    "description": null,
+    "homepage": "https://moshferatu.dev/moshferatu/zombies-ate-my-neighbors",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T21:49:13.000Z",
+    "archived": false
+  }
 }

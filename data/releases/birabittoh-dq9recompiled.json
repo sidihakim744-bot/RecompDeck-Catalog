@@ -1,10 +1,49 @@
 {
   "repository": "birabittoh/DQ9Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6887bba7390149da4e2eab1867e14b12126f3e1fcc1aca8c5cde8a779191a192\"",
+  "fetched_at": "2026-12-11T13:08:05.808Z",
   "tag_name": "v1.1.4",
-  "name": "v1.1.4",
+  "name": "DQ9Recompiled v1.1.4",
   "published_at": "2026-12-08T21:13:30.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "DQ9Recompiled-v1.1.4-win-amd64.zip",
+      "size": 134765794,
+      "digest": "sha256:e0382d27037f1dbb9d7c221fc4c3e8cffb921786c0c6eaed44ed5ff3295b45d0",
+      "browser_download_url": "https://github.com/birabittoh/DQ9Recompiled/releases/download/v1.1.4/DQ9Recompiled-v1.1.4-win-amd64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "DQ9Recompiled-v1.1.4-linux-amd64.tar.gz",
+      "size": 151876898,
+      "digest": "sha256:0869a378f9a982deeab5db1aea4ef4cec154c22f798dbae69153cf8206e93a88",
+      "browser_download_url": "https://github.com/birabittoh/DQ9Recompiled/releases/download/v1.1.4/DQ9Recompiled-v1.1.4-linux-amd64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "DQ9Recompiled-v1.1.4-mac-arm64.dmg",
+      "size": 134605826,
+      "digest": "sha256:39b028d885532ce9165725f9ccb76d8f1e2f85301cc0687857f900a98815205b",
+      "browser_download_url": "https://github.com/birabittoh/DQ9Recompiled/releases/download/v1.1.4/DQ9Recompiled-v1.1.4-mac-arm64.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "DQ9Recompiled-v1.1.4-android-arm64.apk",
+      "size": 132055011,
+      "digest": "sha256:acf613dc9ebdfd3ebb22a0af475673968351a3696b7af85502de78817186a066",
+      "browser_download_url": "https://github.com/birabittoh/DQ9Recompiled/releases/download/v1.1.4/DQ9Recompiled-v1.1.4-android-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2752b2e2ac97a116dce3d051045d2531e105f3a9e00d40a89e61360d9006fa4b\"",
+    "fetched_at": "2026-12-11T07:25:51.469Z",
+    "description": "Static recompilation of Dragon Quest IX: Sentinels of the Starry Skies.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T21:00:49.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "holdmysocks/rusty-mcla",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3654726c271ff03bdd41dd02bcca331d7b216311325fe5ad14b11b69da6bc78a\"",
+  "fetched_at": "2026-12-11T13:10:06.102Z",
   "tag_name": "v0.25.0",
-  "name": "v0.25.0",
+  "name": "Rusty MCLA 0.25.0",
   "published_at": "2026-11-22T00:09:24.000Z",
   "assets": [
     {
       "name": "RustyMCLA.exe",
-      "size": null,
-      "digest": null,
+      "size": 8888320,
+      "digest": "sha256:1a32ccee65ba2d3898b82e273d2ecbd188a20e6ab45f1a7fcbcf3e3fbfc6d33e",
       "browser_download_url": "https://github.com/holdmysocks/rusty-mcla/releases/download/v0.25.0/RustyMCLA.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0474cb0ceef26a9e0b3411b92ddb38dc9d785dda8396631eb41d2c3412c2eae9\"",
+    "fetched_at": "2026-12-11T07:30:51.845Z",
+    "description": "Unofficial PC port of Midnight Club: Los Angeles (Complete Edition). Bring your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-22T00:09:24.000Z",
+    "archived": false
+  }
 }

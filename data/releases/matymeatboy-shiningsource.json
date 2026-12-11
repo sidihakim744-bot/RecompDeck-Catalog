@@ -1,10 +1,50 @@
 {
   "repository": "MatyMeatBoy/ShiningSource",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"54aa53c46c871136ac669325921f514b0e8be834cf2c2db85064a9850c4b1ef1\"",
+  "fetched_at": "2026-12-11T13:11:31.902Z",
   "tag_name": "v0.9.6",
-  "name": "v0.9.6",
+  "name": "ShiningSource 0.9.6 — achievements on handhelds and Linux, smoother GA36/R36S, R36S tuned for 64-bit",
   "published_at": "2026-11-26T22:17:52.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "ShiningSource-0.9.6-windows-x64.zip",
+      "size": 6983226,
+      "digest": "sha256:e7894c7ee0ad4055b924e90c39ed65f50d89bbe082ea65b43801d26e816aa45c",
+      "browser_download_url": "https://github.com/MatyMeatBoy/ShiningSource/releases/download/v0.9.6/ShiningSource-0.9.6-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "ShiningSource-0.9.6-linux-x64.tar.gz",
+      "size": 3583247,
+      "digest": "sha256:b718c082a14ae65d6e450cf37084db2a18fd6d8c0cd85c7d277b7658ae7f16bd",
+      "browser_download_url": "https://github.com/MatyMeatBoy/ShiningSource/releases/download/v0.9.6/ShiningSource-0.9.6-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "ShiningSource-0.9.6-android.apk",
+      "size": 11801664,
+      "digest": "sha256:f26feeb33c95d05a1e5e8f33000e17172ce24f291ce71fc55f0e00eeae4cfaa2",
+      "browser_download_url": "https://github.com/MatyMeatBoy/ShiningSource/releases/download/v0.9.6/ShiningSource-0.9.6-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7779ca397dca710878954160135d681806e6b6177d2a2d98ef19c090da2734e2\"",
+    "fetched_at": "2026-12-11T07:34:20.504Z",
+    "description": "Shining Soul II (GBA) as a native program, built from its matching decompilation: widescreen, online for 2-4 players, achievements. Windows, Linux, Android. Bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "android",
+      "decompilation",
+      "gba",
+      "netplay",
+      "sdl3",
+      "shining-soul",
+      "source-port"
+    ],
+    "pushed_at": "2026-12-03T22:59:32.000Z",
+    "archived": false
+  }
 }

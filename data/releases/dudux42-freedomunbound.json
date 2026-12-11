@@ -1,18 +1,28 @@
 {
   "repository": "Dudux42/FreedomUnbound",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ebadad7c1bc59be89d89b8caedc0d846d6de1652986a98e29bae1f06f50ee847\"",
+  "fetched_at": "2026-12-11T13:09:11.378Z",
   "tag_name": "v0.1.6-alpha",
-  "name": "v0.1.6-alpha",
+  "name": "Freedom Unbound — Alpha 0.1.6",
   "published_at": "2026-10-31T11:06:00.000Z",
   "assets": [
     {
       "name": "FreedomUnbound-0.1.6-alpha-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 110121118,
+      "digest": "sha256:ea70beb3c2219c1a71186d238dc93e1babb524c08da5d9f97db7017173e0bc0a",
       "browser_download_url": "https://github.com/Dudux42/FreedomUnbound/releases/download/v0.1.6-alpha/FreedomUnbound-0.1.6-alpha-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4751dca5a3a6b60c7461cc0e0c9969e00bf16bcd918bdd619123825ec4619154\"",
+    "fetched_at": "2026-12-11T07:28:28.133Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-31T11:05:39.000Z",
+    "archived": false
+  }
 }

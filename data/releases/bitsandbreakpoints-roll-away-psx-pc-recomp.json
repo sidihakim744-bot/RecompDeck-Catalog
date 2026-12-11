@@ -1,18 +1,28 @@
 {
   "repository": "Bitsandbreakpoints/roll-away-psx-pc-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5f1716fdbc722b2b064d099e9b8030483c8c1c23c14df22c2965ab23f970bf8f\"",
+  "fetched_at": "2026-12-11T13:08:06.973Z",
   "tag_name": "v2.8.0",
-  "name": "v2.8.0",
+  "name": "v2.8.0: a better level editor",
   "published_at": "2026-11-09T17:18:47.000Z",
   "assets": [
     {
       "name": "roll-away-pc.zip",
-      "size": null,
-      "digest": null,
+      "size": 4211362,
+      "digest": "sha256:7a3ec02e3085658b865b81f637d95c0ad63125ea78e8fe7e62fd243dbc09f729",
       "browser_download_url": "https://github.com/Bitsandbreakpoints/roll-away-psx-pc-recomp/releases/download/v2.8.0/roll-away-pc.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"af733542bac51592cddb2a556185883b712e35050173d2f7b88b3695f8424432\"",
+    "fetched_at": "2026-12-11T07:25:54.431Z",
+    "description": "Native Windows port of the PlayStation game Roll Away - bring your own disc. No game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-09T17:18:46.000Z",
+    "archived": false
+  }
 }

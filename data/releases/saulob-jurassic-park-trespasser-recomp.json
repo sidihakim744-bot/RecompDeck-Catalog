@@ -1,18 +1,50 @@
 {
   "repository": "saulob/jurassic-park-trespasser-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9533cbbadae45679297974a8fefa5e8a13d6f01186209c2f131f2bdbd0c3701b\"",
+  "fetched_at": "2026-12-11T13:13:36.518Z",
   "tag_name": "v0.1.6",
-  "name": "v0.1.6",
+  "name": "Jurassic Park: Trespasser Recompiled v0.1.6 - Original Features & Stability Update",
   "published_at": "2026-12-04T13:41:37.000Z",
   "assets": [
     {
       "name": "JurassicParkTrespasserRecompiled-v0.1.6-windows-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 30709735,
+      "digest": "sha256:7bd0560e35e15d81d35813b4850732953405210cf9eb02d4fc3379a1b5f228d3",
       "browser_download_url": "https://github.com/saulob/jurassic-park-trespasser-recomp/releases/download/v0.1.6/JurassicParkTrespasserRecompiled-v0.1.6-windows-x86.zip",
       "platform": "windows"
+    },
+    {
+      "name": "JurassicParkTrespasserRecompiled-v0.1.6-x86_64.AppImage",
+      "size": 50854208,
+      "digest": "sha256:24fd35d726787e0b6630ed553b054a81a9d47a431b8b13ef5ff05a9a0d50d6e0",
+      "browser_download_url": "https://github.com/saulob/jurassic-park-trespasser-recomp/releases/download/v0.1.6/JurassicParkTrespasserRecompiled-v0.1.6-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5cf98a2323b77f8be2bcf5b02fcd065ffc400fdfb4b1d47ca41c8eff8ed9bd93\"",
+    "fetched_at": "2026-12-11T07:39:32.251Z",
+    "description": "Jurassic Park: Trespasser (1998) native PC port via static recompilation, with 4K rendering, true ultrawide, gamepad support, minimap, compass, waypoints, TRG launcher, and experimental Linux/Steam Deck support",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "appimage",
+      "game-preservation",
+      "jurassic-park",
+      "linux-gaming",
+      "native-port",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "static-recompilation",
+      "steamdeck",
+      "trespasser",
+      "ultrawide",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-04T13:38:31.000Z",
+    "archived": false
+  }
 }

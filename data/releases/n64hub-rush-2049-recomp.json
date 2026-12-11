@@ -1,18 +1,35 @@
 {
   "repository": "n64hub/rush-2049-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"cf2334ec42409171da68caa574975595175197d48e7935f262ab4d047a8eb3c8\"",
+  "fetched_at": "2026-12-11T13:12:02.461Z",
   "tag_name": "v0.1.82",
-  "name": "v0.1.82",
+  "name": "Rush 2049 Recompiled v0.1.82",
   "published_at": "2026-12-02T13:30:49.000Z",
   "assets": [
     {
       "name": "Rush2049Recompiled-v0.1.82-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 19072298,
+      "digest": "sha256:daea41016ce8d51ed52ca23f48251622745e0dbf1132e13febb81b51e5a9354a",
       "browser_download_url": "https://github.com/n64hub/rush-2049-recomp/releases/download/v0.1.82/Rush2049Recompiled-v0.1.82-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Rush2049Recompiled-v0.1.82-linux-x64.tar.gz",
+      "size": 11186852,
+      "digest": "sha256:a9978e1191f30fe750ea5b1b02c7dcff7d56f261ae13fd2e7e3b70434050df25",
+      "browser_download_url": "https://github.com/n64hub/rush-2049-recomp/releases/download/v0.1.82/Rush2049Recompiled-v0.1.82-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3d2dc1182ed5a523427cee0969ccd0ffd0f2a4516054e12e5653eeeecdd40abe\"",
+    "fetched_at": "2026-12-11T07:35:38.636Z",
+    "description": "AI-written static recompilation of San Francisco Rush 2049 for N64, for PC and the web. Bring your own ROM.",
+    "homepage": "https://n64hub.com/rush-2049/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T12:36:07.000Z",
+    "archived": false
+  }
 }

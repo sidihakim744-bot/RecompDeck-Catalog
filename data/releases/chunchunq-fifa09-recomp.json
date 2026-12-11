@@ -1,18 +1,28 @@
 {
   "repository": "ChunchunQ/fifa09-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2529a5d091ce766a27e570528d5eaf7b043f6bfba2e9705a1734ce4ba1ab2730\"",
+  "fetched_at": "2026-12-11T13:08:27.317Z",
   "tag_name": "v1.4.0",
-  "name": "v1.4.0",
+  "name": null,
   "published_at": "2026-10-23T01:46:01.000Z",
   "assets": [
     {
       "name": "NOBK-FIFA09-1.4.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 120526810,
+      "digest": "sha256:568c0da19be61f5a25cb91d30378d4632584aa4f3e114660c9d640827cf9113f",
       "browser_download_url": "https://github.com/ChunchunQ/fifa09-recomp/releases/download/v1.4.0/NOBK-FIFA09-1.4.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"80717e6170772edcd9271a49e65572479fe23077d86e7c34df50187fcb834ca5\"",
+    "fetched_at": "2026-12-11T07:26:45.905Z",
+    "description": "FIFA 09 PC Port based on Xbox 360 Version.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-23T01:46:01.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,49 @@
 {
   "repository": "gminustwo/3DNewLand",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"24b5f9a0a3920265238c568127043b6e41d277a977e6bf47f2843fac521b2ff4\"",
+  "fetched_at": "2026-12-11T13:09:44.579Z",
   "tag_name": "v0.1.5",
-  "name": "v0.1.5",
+  "name": "3DNewLand 0.1.5",
   "published_at": "2026-12-10T05:14:50.000Z",
   "assets": [
     {
       "name": "3dnewland-0.1.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10174380,
+      "digest": "sha256:424878c41c80c56370e027dc66d58aeb38144865937448e46c3ff4372a0963a3",
       "browser_download_url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.5/3dnewland-0.1.5-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "3dnewland-0.1.5-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 4938232,
+      "digest": "sha256:63e50ea3a95d224384f00e80332a52667cad39bf7d0281f46484ba7230e52301",
       "browser_download_url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.5/3dnewland-0.1.5-x86_64.AppImage",
       "platform": "linux"
     },
     {
+      "name": "3dnewland-0.1.5-macos-arm64.zip",
+      "size": 6849375,
+      "digest": "sha256:9f6f86cd92f32a7fc784180890bb4e3c6ea76a16d873c4f636be83dd7afd1f0e",
+      "browser_download_url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.5/3dnewland-0.1.5-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "3dnewland-0.1.5-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 6334599,
+      "digest": "sha256:91bd1e360b705b01eb20948937b80e794add611e1e796abb4fd81d73a3e3ab0a",
       "browser_download_url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.5/3dnewland-0.1.5-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cad6c2bc2d678e912169e3d8fac588a9a92091b9931a021312fcc3910166cce2\"",
+    "fetched_at": "2026-12-11T07:29:53.627Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T05:14:50.000Z",
+    "archived": false
+  }
 }

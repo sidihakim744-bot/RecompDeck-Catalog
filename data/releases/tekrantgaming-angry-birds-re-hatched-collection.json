@@ -1,18 +1,35 @@
 {
   "repository": "TekRantGaming/angry-birds-re-hatched-collection",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b964393b0e06c50be984a76193c514f067ddd06f21dd54140afffe0d68746891\"",
+  "fetched_at": "2026-12-11T13:14:22.421Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "Angry Birds: The Re-Hatched Collection v2.0.0",
   "published_at": "2026-12-03T20:43:03.000Z",
   "assets": [
     {
       "name": "AngryBirdsCollection-v2.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 38541261,
+      "digest": "sha256:abc0cd005b6faa9b312b1720b6591eaa455d223384afe062f90d59a85d8c4593",
       "browser_download_url": "https://github.com/TekRantGaming/angry-birds-re-hatched-collection/releases/download/v2.0.0/AngryBirdsCollection-v2.0.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "AngryBirdsCollection-v2.0.0-linux-x86_64.AppImage",
+      "size": 31607288,
+      "digest": "sha256:fb571f087c89935b544b6c3f947ba1634141db445bc5f7cc28447ea7524510f0",
+      "browser_download_url": "https://github.com/TekRantGaming/angry-birds-re-hatched-collection/releases/download/v2.0.0/AngryBirdsCollection-v2.0.0-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8105811b6d2a1231dc629d65e48fd0946ef237f1d16d2eb604b10fa7f86ad8e3\"",
+    "fetched_at": "2026-12-11T07:41:25.400Z",
+    "description": "Native PC ports of Angry Birds Classic, Seasons, Rio and Star Wars (Xbox 360) via static recompilation, in one launcher",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-03T21:12:06.000Z",
+    "archived": false
+  }
 }

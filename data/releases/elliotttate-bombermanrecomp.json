@@ -1,18 +1,28 @@
 {
   "repository": "elliotttate/BombermanRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"25d32f37de3d1eeec0586534ad1f09ebceff86a3243525196f175cea1f67f355\"",
+  "fetched_at": "2026-12-11T13:09:19.456Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "BombermanRecomp v0.1.1",
   "published_at": "2026-08-26T16:01:04.000Z",
   "assets": [
     {
       "name": "BombermanRecomp-windows-x64-v0.1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 1245795,
+      "digest": "sha256:079744154b82c7d89c39e693cc1440ad63c2e4fc71762b436c03eb1a4faa778a",
       "browser_download_url": "https://github.com/elliotttate/BombermanRecomp/releases/download/v0.1.1/BombermanRecomp-windows-x64-v0.1.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8504e53f7daa92aea425fd42e11080adf2cb8cf64db7e0aa359e99c85c421418\"",
+    "fetched_at": "2026-12-11T07:28:48.030Z",
+    "description": "Native recompilation of Super Bomberman (USA) for Windows using snesrecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-26T16:01:04.000Z",
+    "archived": false
+  }
 }

@@ -1,39 +1,49 @@
 {
   "repository": "gminustwo/bros35",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"807d9601efaf6a444d74af4b5e1dda70b66ab4a97459791fad10a96f397360bf\"",
+  "fetched_at": "2026-12-11T13:09:44.724Z",
   "tag_name": "v1.0.3",
-  "name": "v1.0.3",
+  "name": "bros35 v1.0.3",
   "published_at": "2026-11-30T04:56:23.000Z",
   "assets": [
     {
       "name": "bros35-v1.0.3-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 123219968,
+      "digest": "sha256:c026f109b8b687501d737f5db26fe9df5bd11854b7179ff0e212ae96e4228ddf",
       "browser_download_url": "https://github.com/gminustwo/bros35/releases/download/v1.0.3/bros35-v1.0.3-windows.zip",
       "platform": "windows"
     },
     {
       "name": "bros35-v1.0.3-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 87181816,
+      "digest": "sha256:a43c53b976c2679fe486f1e22f0715a4827bcfbd0b9723779753ca93743dec99",
       "browser_download_url": "https://github.com/gminustwo/bros35/releases/download/v1.0.3/bros35-v1.0.3-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "bros35-v1.0.3-macOS.dmg",
-      "size": null,
-      "digest": null,
+      "size": 95175582,
+      "digest": "sha256:f9b36517863a79a5f887e6c9a893ecb5e75adfce4a7cc1cf4d166ecd9ee5732a",
       "browser_download_url": "https://github.com/gminustwo/bros35/releases/download/v1.0.3/bros35-v1.0.3-macOS.dmg",
       "platform": "macos"
     },
     {
       "name": "bros35-v1.0.3-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 22191018,
+      "digest": "sha256:81248f61ecf5f50dc6659f56a62914858b6cce1b16b9082581d57bfcd503e41c",
       "browser_download_url": "https://github.com/gminustwo/bros35/releases/download/v1.0.3/bros35-v1.0.3-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"64b11dc8185383f2d9e0ffe4d451600a0bd6c481304f2b047b39502a9da09fdc\"",
+    "fetched_at": "2026-12-11T07:29:54.107Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T02:37:06.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "GTTeancum/OpenJam",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"11baf62a661ca7d301fe0019cf3fda57ccd7cd60aa7ae3bcb9b7fe5d5bf75c14\"",
+  "fetched_at": "2026-12-11T13:09:52.252Z",
   "tag_name": "v1.2.1",
-  "name": "v1.2.1",
+  "name": "OpenJam v1.2.1",
   "published_at": "2026-11-22T00:04:11.000Z",
   "assets": [
     {
       "name": "OpenJam-v1.2.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 44206989,
+      "digest": "sha256:2f1b22993f766dc2ef4e45339c4b6ae7fe6d4835aabd6afc7841ffb3ea32f6ff",
       "browser_download_url": "https://github.com/GTTeancum/OpenJam/releases/download/v1.2.1/OpenJam-v1.2.1-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenJam-v1.2.1-linux-x86_64.tar.gz",
+      "size": 25635951,
+      "digest": "sha256:e5124e6c711606ea6fe651e9234a77b9128a99958d0ffe4d4b510649ac988a83",
+      "browser_download_url": "https://github.com/GTTeancum/OpenJam/releases/download/v1.2.1/OpenJam-v1.2.1-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d7fd7f923d5faa53f505bf5b87c7774f717ea6095d5d2e88967abe15519ed1cd\"",
+    "fetched_at": "2026-12-11T07:30:15.998Z",
+    "description": "Native PC port of NBA JAM: On Fire Edition (Xbox 360 XBLA) via ReXGlue static recompilation. OpenJam will not receive any further updates.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T19:46:33.000Z",
+    "archived": false
+  }
 }

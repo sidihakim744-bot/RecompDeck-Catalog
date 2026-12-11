@@ -1,18 +1,28 @@
 {
   "repository": "gbsphenx/skproject",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:09:40.727Z",
   "tag_name": "rel-20210703",
   "name": "rel-20210703",
   "published_at": "2021-07-03T08:03:11.000Z",
   "assets": [
     {
       "name": "Setup_skproject_20210703.zip",
-      "size": null,
+      "size": 58945539,
       "digest": null,
       "browser_download_url": "https://github.com/gbsphenx/skproject/releases/download/rel-20210703/Setup_skproject_20210703.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8949a0c7fffa127e2f06e9db97bcac8d891798bf4eb8f00d6fcf362c75ab0bbb\"",
+    "fetched_at": "2026-12-11T07:29:43.462Z",
+    "description": "Dungeon Master ][ Skullkeep, unofficial port for Windows",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-22T16:52:23.000Z",
+    "archived": false
+  }
 }

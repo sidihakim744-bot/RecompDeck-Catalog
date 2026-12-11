@@ -1,25 +1,56 @@
 {
   "repository": "AllenWalkerED/nier-reincarnation-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"cd93c86bccd1f2cba7ce6e23b111d952a9b9b827e16baece7eb54b2c7352837b\"",
+  "fetched_at": "2026-12-11T13:07:39.662Z",
   "tag_name": "v1.4",
-  "name": "v1.4",
+  "name": "1.4: Linux is here",
   "published_at": "2026-11-28T16:49:25.000Z",
   "assets": [
     {
       "name": "NieR-Reincarnation-PC-v1.4.zip",
-      "size": null,
-      "digest": null,
+      "size": 214226210,
+      "digest": "sha256:2974e8e527e1bb0605f54b4245be6b6130ebb61c86cd778c845299de6be026a8",
       "browser_download_url": "https://github.com/AllenWalkerED/nier-reincarnation-pc/releases/download/v1.4/NieR-Reincarnation-PC-v1.4.zip",
       "platform": "windows"
     },
     {
       "name": "NieR-Reincarnation-PC-Linux-v1.4.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 310127325,
+      "digest": "sha256:d00f9b5e8fc903985b32fe7744a08db2d307b5357ecc8bda71bf0b057f267c8d",
       "browser_download_url": "https://github.com/AllenWalkerED/nier-reincarnation-pc/releases/download/v1.4/NieR-Reincarnation-PC-Linux-v1.4.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2ce8eb95c973f3740db4e60981ca811f5276e6573d410d3585f5563c61aea054\"",
+    "fetched_at": "2026-12-11T07:24:47.079Z",
+    "description": "Unofficial native port of NieR Re[in]carnation (Global 3.7.1) for Windows and Linux: local server, Android runtime, launcher. Bring your own game files.",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [
+      "android",
+      "arm64",
+      "binary-translation",
+      "compatibility-layer",
+      "direct3d11",
+      "fan-project",
+      "game-preservation",
+      "linux",
+      "lunar-tear",
+      "nier",
+      "nier-reincarnation",
+      "nierreincarnation",
+      "offline",
+      "pc-port",
+      "private-server",
+      "square-enix",
+      "unity",
+      "unofficial-port",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-11-28T16:41:31.000Z",
+    "archived": false
+  }
 }

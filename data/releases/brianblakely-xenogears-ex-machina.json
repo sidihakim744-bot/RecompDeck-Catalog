@@ -1,10 +1,49 @@
 {
   "repository": "brianblakely/xenogears-ex-machina",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6223ac667468007dc51426f5b053441850cab6eeead7ac4fc896aff39fef67b8\"",
+  "fetched_at": "2026-12-11T13:08:11.977Z",
   "tag_name": "v1.26",
   "name": "v1.26",
   "published_at": "2026-12-08T19:20:15.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "xenogears-ex-machina-v1.26-windows-x86_64.zip",
+      "size": 79856726,
+      "digest": "sha256:fe1392788d47e73e9ad9db6689b305694135266f630512e629d9b33733fcfb36",
+      "browser_download_url": "https://github.com/brianblakely/xenogears-ex-machina/releases/download/v1.26/xenogears-ex-machina-v1.26-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "xenogears-ex-machina-v1.26-linux-aarch64.AppImage",
+      "size": 645944392,
+      "digest": "sha256:bb18f5299138371100b3dc49d47055e4a83e27319b228fe3f3f9fda17bad8934",
+      "browser_download_url": "https://github.com/brianblakely/xenogears-ex-machina/releases/download/v1.26/xenogears-ex-machina-v1.26-linux-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "xenogears-ex-machina-v1.26-macos-aarch64.zip",
+      "size": 31435045,
+      "digest": "sha256:ed37db0877092907b8e061b32e09dbee08dc465bda8fba49666b3e17d13e795b",
+      "browser_download_url": "https://github.com/brianblakely/xenogears-ex-machina/releases/download/v1.26/xenogears-ex-machina-v1.26-macos-aarch64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "xenogears-ex-machina-v1.26-android-horizon.apk",
+      "size": 95933421,
+      "digest": "sha256:23636c4434673cc5688642021e99f1889d05ccf63cace5727c42dfe4cbaf35fa",
+      "browser_download_url": "https://github.com/brianblakely/xenogears-ex-machina/releases/download/v1.26/xenogears-ex-machina-v1.26-android-horizon.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3bc2aa5474188ad7be2a4f35ce529f96c693693305f326de2a8f74f37e4d5159\"",
+    "fetched_at": "2026-12-11T07:26:07.727Z",
+    "description": "Xenogears decomp, enhanced native client, and modding tools.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T18:38:43.000Z",
+    "archived": false
+  }
 }

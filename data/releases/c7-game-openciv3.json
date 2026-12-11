@@ -1,18 +1,51 @@
 {
   "repository": "C7-Game/OpenCiv3",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8bd794de1e148162ba3664890ad250df9b0a585c7f63931e9905d1c09b8660f4\"",
+  "fetched_at": "2026-12-11T13:08:16.961Z",
   "tag_name": "v0.3-dutch-2",
-  "name": "v0.3-dutch-2",
+  "name": "v0.3 Dutch 2",
   "published_at": "2026-10-31T00:09:04.000Z",
   "assets": [
     {
       "name": "OpenCiv3_v0.3-Dutch-2-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 172197206,
+      "digest": "sha256:fc56f7ffdcc26a9fbcd649169a31d4fdfddd5835a98331e4ccbb412dc30e3cd5",
       "browser_download_url": "https://github.com/C7-Game/OpenCiv3/releases/download/v0.3-dutch-2/OpenCiv3_v0.3-Dutch-2-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenCiv3_v0.3-Dutch-2-Linux-x86_64.zip",
+      "size": 161589742,
+      "digest": "sha256:776919130c6d7d02b6c5bdca075c08e31cb19e91b96251a4d89e659f444b52e7",
+      "browser_download_url": "https://github.com/C7-Game/OpenCiv3/releases/download/v0.3-dutch-2/OpenCiv3_v0.3-Dutch-2-Linux-x86_64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenCiv3_v0.3-Dutch-2-Mac.zip",
+      "size": 227918136,
+      "digest": "sha256:a56d93954c2d85604618965d36845f33d078d87a31f37384d3b7b850001d4d64",
+      "browser_download_url": "https://github.com/C7-Game/OpenCiv3/releases/download/v0.3-dutch-2/OpenCiv3_v0.3-Dutch-2-Mac.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"da25ee2a40221d75cad56f275ac855a5760950f8fdfaa625a26ca4b07cbe12c1\"",
+    "fetched_at": "2026-12-11T07:26:20.799Z",
+    "description": "OpenCiv3 is an open-source, cross-platform, mod-oriented, modernized remake of Civilization III by the fan community built with the Godot Engine and C#, with capabilities inspired by the best of the 4X genre and lessons learned from modding Civ3.",
+    "homepage": "https://www.openciv3.org",
+    "license": "MIT",
+    "topics": [
+      "4x-strategy-game",
+      "civilization",
+      "cross-platform",
+      "csharp-game",
+      "game",
+      "godot-game",
+      "remake-game",
+      "strategy-game"
+    ],
+    "pushed_at": "2026-12-07T23:52:20.000Z",
+    "archived": false
+  }
 }

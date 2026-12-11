@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/the-lost-world-jurassic-park-special-edition-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b73ba27cab2259ae16f1fd083d745e6bafdf611ec0c248151207e387b335e690\"",
+  "fetched_at": "2026-12-11T13:07:37.899Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "the-lost-world-jurassic-park-special-edition- Recompiled v0.3.8",
   "published_at": "2026-11-15T18:19:50.000Z",
   "assets": [
     {
       "name": "The-Lost-World-Jurassic-Park-Special-Edition-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47971103,
+      "digest": "sha256:bc6253275b8dc60104d68094f396056e9cee2502cb9ef34bc998d64827ecdbf4",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/the-lost-world-jurassic-park-special-edition-recomp/releases/download/v0.3.8/The-Lost-World-Jurassic-Park-Special-Edition-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "The-Lost-World-Jurassic-Park-Special-Edition-Recomp-0.3.8-linux-x64.zip",
+      "size": 45775302,
+      "digest": "sha256:8ca83ecc00aa5adaaaeae93d116472ffab194de14a92d5e34940e66490843ace",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/the-lost-world-jurassic-park-special-edition-recomp/releases/download/v0.3.8/The-Lost-World-Jurassic-Park-Special-Edition-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "The-Lost-World-Jurassic-Park-Special-Edition-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43056430,
+      "digest": "sha256:5d49095355ba65c7975ed13139b7f136dbe9aacfe40ccf4ed1196f24a92764d7",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/the-lost-world-jurassic-park-special-edition-recomp/releases/download/v0.3.8/The-Lost-World-Jurassic-Park-Special-Edition-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"54cf28dde57ff73c4ce7ca053162a81d2a2e66140723d18e322dfefaa3c89ae0\"",
+    "fetched_at": "2026-12-11T07:24:42.788Z",
+    "description": "Source-only Windows setup host for The Lost World: Jurassic Park Special Edition; Wave 2 release draft.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:23:49.000Z",
+    "archived": false
+  }
 }

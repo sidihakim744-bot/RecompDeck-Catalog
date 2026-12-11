@@ -1,18 +1,28 @@
 {
   "repository": "saironbusatto/MusashiRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:13:30.465Z",
   "tag_name": "v0.2.0-alpha-linux",
-  "name": "v0.2.0-alpha-linux",
+  "name": "Brave Fencer Musashi Recompiled v0.2.0-alpha — Linux x86_64",
   "published_at": "2026-10-29T02:02:57.000Z",
   "assets": [
     {
       "name": "MusashiRecomp-v0.2.0-alpha-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 7539192,
+      "digest": "sha256:398665733fe4bc36bc71d990fef939e409162b5f0779ec3da4fd5fd27f84a917",
       "browser_download_url": "https://github.com/saironbusatto/MusashiRecomp/releases/download/v0.2.0-alpha-linux/MusashiRecomp-v0.2.0-alpha-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7546a4dc1b8438839680c18e8fa4985b96da5f12568f402f212643860918940c\"",
+    "fetched_at": "2026-12-11T07:39:17.077Z",
+    "description": "Static recompilation project for Brave Fencer Musashi (PS1) - making the 1998 Square classic playable on modern PC via PSXRecomp framework",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-29T13:09:54.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "mstan/YoshiNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"76f631856164c05fb50197396b06301511ba29be3057d736527e4252894c314a\"",
+  "fetched_at": "2026-12-11T13:11:58.666Z",
   "tag_name": "v1.3.0",
-  "name": "v1.3.0",
+  "name": "v1.3.0 - rewind and presentation",
   "published_at": "2026-12-02T16:46:19.000Z",
   "assets": [
     {
       "name": "YoshiRecomp-USA-v1.3.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8271193,
+      "digest": "sha256:a80757134a6e84f549b6ccfefa138439dc3fcc1ea7a4315feb07bd77f0e68a09",
       "browser_download_url": "https://github.com/mstan/YoshiNESRecomp/releases/download/v1.3.0/YoshiRecomp-USA-v1.3.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4795c3583fe5e414f10a79c76c16bd0fd063ce8d5d1d44fb864c6ebe51be85b2\"",
+    "fetched_at": "2026-12-11T07:35:28.938Z",
+    "description": "Yoshi recompiled for the NES using nesrecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-02T16:46:19.000Z",
+    "archived": false
+  }
 }

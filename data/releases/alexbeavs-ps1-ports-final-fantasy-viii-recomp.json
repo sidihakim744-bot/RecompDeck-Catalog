@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/final-fantasy-viii-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4e237e09600f1d1a18b1cedc83daaf7c17d950145f9c97406d390688b627669c\"",
+  "fetched_at": "2026-12-11T13:07:34.264Z",
   "tag_name": "v0.1.4",
   "name": "v0.1.4",
   "published_at": "2026-11-15T17:20:32.000Z",
   "assets": [
     {
       "name": "final-fantasy-viii-0.1.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47852216,
+      "digest": "sha256:13c0099eac6e12dd0103720251afa16a57065ba34d660d912ff3828659687179",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/final-fantasy-viii-recomp/releases/download/v0.1.4/final-fantasy-viii-0.1.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "final-fantasy-viii-0.1.4-linux-x64.zip",
+      "size": 45781411,
+      "digest": "sha256:a528b666acd21d24846a84720d42cd0fe6a5b9fa52ca39a9e71d258d6d9b9e4f",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/final-fantasy-viii-recomp/releases/download/v0.1.4/final-fantasy-viii-0.1.4-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "final-fantasy-viii-0.1.4-macos-arm64.zip",
+      "size": 44132954,
+      "digest": "sha256:4a0a2692ad4e2d370f4cefc695a6b2183dee03e807bd31db411cfd3142b41a3a",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/final-fantasy-viii-recomp/releases/download/v0.1.4/final-fantasy-viii-0.1.4-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2accf38c5c4429f7b5e3f6e87f2c38be3cfac57779de8fb419d60a0d53e6a64f\"",
+    "fetched_at": "2026-12-11T07:24:33.981Z",
+    "description": "final-fantasy-viii: source for the standalone setup release candidate",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:20:46.000Z",
+    "archived": false
+  }
 }

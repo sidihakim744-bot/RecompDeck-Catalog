@@ -1,25 +1,35 @@
 {
   "repository": "TheSlackbringer/dbziw-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"58050d8fba1c54cadc0772245d888afae3254e20d71af26954f3a89015417c47\"",
+  "fetched_at": "2026-12-11T13:14:38.253Z",
   "tag_name": "v0.1.0-beta.2",
-  "name": "v0.1.0-beta.2",
+  "name": "DBZIW v0.1.0-beta.2",
   "published_at": "2026-11-08T22:53:37.000Z",
   "assets": [
     {
       "name": "DBZIW-v0.1.0-beta.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 274177658,
+      "digest": "sha256:18f6feaba73b6608f5e6906185ebf46e35fe5a16f4b89c2fb3f757c0d01e7c1b",
       "browser_download_url": "https://github.com/TheSlackbringer/dbziw-recomp/releases/download/v0.1.0-beta.2/DBZIW-v0.1.0-beta.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "DBZIW-RECOMP-v0.1.0-beta.2-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 194677240,
+      "digest": "sha256:4ebeba6d6204059bfa79545553185cd5c860878016500b37fa0c5d4fe271587e",
       "browser_download_url": "https://github.com/TheSlackbringer/dbziw-recomp/releases/download/v0.1.0-beta.2/DBZIW-RECOMP-v0.1.0-beta.2-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"55dc1c1a625ca2880c19cbb5002a1628bd1d7f6bad37e231b48b5a9561e72a4e\"",
+    "fetched_at": "2026-12-11T07:42:04.797Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-13T10:50:18.000Z",
+    "archived": false
+  }
 }

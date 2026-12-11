@@ -1,32 +1,42 @@
 {
   "repository": "zap0xfce2/Kula-World-Rerolled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"03fff24c4a4580dc6006d50a8118e6acdd73f0bfc0a37e944e2dc6af6c2dcb55\"",
+  "fetched_at": "2026-12-11T13:15:56.388Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Kula World Rerolled 1.0.0",
   "published_at": "2026-11-25T09:30:31.000Z",
   "assets": [
     {
       "name": "Kula_World_Rerolled-1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 17827447,
+      "digest": "sha256:4fb5471f6b8dcb20fd4a6ff1effd81728df34e15df28487328eab77de53e0db2",
       "browser_download_url": "https://github.com/zap0xfce2/Kula-World-Rerolled/releases/download/v1.0.0/Kula_World_Rerolled-1.0.0-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Kula_World_Rerolled-1.0.0-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 12862869,
+      "digest": "sha256:f5765025cb6fbd40066e863a3cd89e52c80d03dcb1a0ef32ce73508afc8d3e0b",
       "browser_download_url": "https://github.com/zap0xfce2/Kula-World-Rerolled/releases/download/v1.0.0/Kula_World_Rerolled-1.0.0-Linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "Kula_World_Rerolled-1.0.0-macOS-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 14850005,
+      "digest": "sha256:69324f8be6b6d09386bcbb92762fac81cb06d503d7442e7c2f53b1e160d3dfe6",
       "browser_download_url": "https://github.com/zap0xfce2/Kula-World-Rerolled/releases/download/v1.0.0/Kula_World_Rerolled-1.0.0-macOS-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4cdf565db72ddc3bb19dda28646fad7bae9801840dc6e1dbd663b1f5ffcbe2b5\"",
+    "fetched_at": "2026-12-11T13:15:56.388Z",
+    "description": "Static recompilation of Kula World (PAL, SCES-01000) to native Linux, Windows and macOS using psxrecomp. No game data included – please bring your own disc image.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-28T19:07:29.000Z",
+    "archived": false
+  }
 }

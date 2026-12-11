@@ -1,18 +1,35 @@
 {
   "repository": "marcoscodas/bravely-emerald",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8a9a9b39ef0ba9e146177ca9ff42afcbbaa25019ff0a339f28df91d233162153\"",
+  "fetched_at": "2026-12-11T13:11:24.802Z",
   "tag_name": "v1.0.3",
-  "name": "v1.0.3",
+  "name": "Builder v1.0.3",
   "published_at": "2026-11-29T19:12:26.000Z",
   "assets": [
     {
       "name": "BravelyEmeraldBuilder-win.zip",
-      "size": null,
-      "digest": null,
+      "size": 56622835,
+      "digest": "sha256:e05d321653e7104385c6e762c26d6ce0778478721fe557aab51cd9ac7ff65321",
       "browser_download_url": "https://github.com/marcoscodas/bravely-emerald/releases/download/v1.0.3/BravelyEmeraldBuilder-win.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BravelyEmeraldBuilder-linux-x86_64.tar.gz",
+      "size": 60251896,
+      "digest": "sha256:28d93c4fb5bf73351f0da7e56d63f317a9105191860312b94f2c355a58813a49",
+      "browser_download_url": "https://github.com/marcoscodas/bravely-emerald/releases/download/v1.0.3/BravelyEmeraldBuilder-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cb23ff4818e6a0adfdfe94f9b42cd7da450bf1bd004172bf084acc244a4716da\"",
+    "fetched_at": "2026-12-11T07:34:05.083Z",
+    "description": "Pokémon Emerald, reimagined as a Square Enix HD-2D game",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T19:12:25.000Z",
+    "archived": false
+  }
 }

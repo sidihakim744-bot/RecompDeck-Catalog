@@ -1,18 +1,49 @@
 {
   "repository": "mr-finster/vf3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bc9b45c801959b5eda74dffa4d71b403bb97b435507d40451f540a5fe079dc6a\"",
+  "fetched_at": "2026-12-11T13:11:49.513Z",
   "tag_name": "v0.1.23-alpha",
-  "name": "v0.1.23-alpha",
+  "name": "Virtua Fighter 3 Recomp v0.1.23-alpha: Rooms 2, the winner stays on",
   "published_at": "2026-11-29T07:46:08.000Z",
   "assets": [
     {
       "name": "VirtuaFighter3Recomp-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 8310676,
+      "digest": "sha256:dd57c998183c2f439574fce292d2823a4ab4fe666b1722086616cd3fcec8559b",
       "browser_download_url": "https://github.com/mr-finster/vf3-recomp/releases/download/v0.1.23-alpha/VirtuaFighter3Recomp-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "VirtuaFighter3Recomp-deck.tar.gz",
+      "size": 8180731,
+      "digest": "sha256:1c8af5431a91e389f700c437bfbfd9345bf40f8bd5c2dbb9dedb107e0df8fdc6",
+      "browser_download_url": "https://github.com/mr-finster/vf3-recomp/releases/download/v0.1.23-alpha/VirtuaFighter3Recomp-deck.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "VirtuaFighter3Recomp-mac.zip",
+      "size": 11084980,
+      "digest": "sha256:52fb1a63bc4e66a8950686d8c2f8c3f122fc6f56c7c590fbc32effc9f7929516",
+      "browser_download_url": "https://github.com/mr-finster/vf3-recomp/releases/download/v0.1.23-alpha/VirtuaFighter3Recomp-mac.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f073eda4ff7b076dcab7887b7c3cb18128db41e67b535ca553adfd3801ab8cdd\"",
+    "fetched_at": "2026-12-11T07:35:05.410Z",
+    "description": "Virtua Fighter 3 (Sega Model 3, 1996) for Mac, Windows and Steam Deck: the arcade's PowerPC program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf3.zip.",
+    "homepage": "https://vf3-recomp.pages.dev",
+    "license": null,
+    "topics": [
+      "arcade",
+      "fighting-game",
+      "recompilation",
+      "sega",
+      "sega-model-3",
+      "virtua-fighter"
+    ],
+    "pushed_at": "2026-12-11T03:33:47.000Z",
+    "archived": false
+  }
 }

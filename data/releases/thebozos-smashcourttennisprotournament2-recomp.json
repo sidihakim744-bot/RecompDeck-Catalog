@@ -1,25 +1,28 @@
 {
   "repository": "TheBozos/SmashCourtTennisProTournament2_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bfcf23c2c2c8ae210fefe9b24f9fffeabc4ca27f0dd70ae50cf717ee5690afd0\"",
+  "fetched_at": "2026-12-11T13:14:31.501Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "SmashCourtTennisProTournament2_Recomp 0.2.0",
   "published_at": "2026-12-09T13:28:25.000Z",
   "assets": [
     {
-      "name": "SmashCourtTennisProTournament2_Recomp-0.2.0-sources.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/TheBozos/SmashCourtTennisProTournament2_Recomp/releases/download/v0.2.0/SmashCourtTennisProTournament2_Recomp-0.2.0-sources.zip",
-      "platform": "windows"
-    },
-    {
       "name": "SmashCourtTennisProTournament2_Recomp-0.2.0-linux.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 15836870,
+      "digest": "sha256:21a0088df0153ddc9e5351071ed689d0f089e5adc8cffafd9dce306694d120bf",
       "browser_download_url": "https://github.com/TheBozos/SmashCourtTennisProTournament2_Recomp/releases/download/v0.2.0/SmashCourtTennisProTournament2_Recomp-0.2.0-linux.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8ea514c068edfa2058dca5b4a808ac2cfd30261529b6fd60b4f5ba164614725c\"",
+    "fetched_at": "2026-12-11T07:41:47.221Z",
+    "description": "Smash Court Tennis Pro Tournament 2 (USA) static recompilation with PS2Recomp - configs, overrides, notes (no game data)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T13:16:29.000Z",
+    "archived": false
+  }
 }

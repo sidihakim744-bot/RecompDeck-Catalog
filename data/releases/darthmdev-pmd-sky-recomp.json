@@ -1,25 +1,42 @@
 {
   "repository": "DarthMDev/pmd-sky-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"77e9fa2e7ec33160186eaabf2c0c1ef308d2a2766c5b4f5a6c1970c19879d199\"",
+  "fetched_at": "2026-12-11T13:08:48.746Z",
   "tag_name": "v0.2.3",
-  "name": "v0.2.3",
+  "name": "SkyRecompiled v0.2.3",
   "published_at": "2026-11-12T03:44:02.000Z",
   "assets": [
     {
       "name": "SkyRecompiled-v0.2.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4020406,
+      "digest": "sha256:c74cd15ef0cbff8f11174469c796c8bdc8b66fc1be1b3c76b607ed224a957658",
       "browser_download_url": "https://github.com/DarthMDev/pmd-sky-recomp/releases/download/v0.2.3/SkyRecompiled-v0.2.3-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "SkyRecompiled-v0.2.3-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 3277198,
+      "digest": "sha256:5db235a2edd1e6deb3fba6323e352c960e219f32dd640df1c1dafe9577910d6d",
       "browser_download_url": "https://github.com/DarthMDev/pmd-sky-recomp/releases/download/v0.2.3/SkyRecompiled-v0.2.3-linux-x86_64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "SkyRecompiled-v0.2.3-macos-arm64.zip",
+      "size": 40835398,
+      "digest": "sha256:b9643a43f2c7832cd571c50d8ac25ad2951d996b847f0c478c13946ba844eef1",
+      "browser_download_url": "https://github.com/DarthMDev/pmd-sky-recomp/releases/download/v0.2.3/SkyRecompiled-v0.2.3-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7ca9c05f6315bc094cf2064be05e987cd1905f469dcc5b07bff22c34e3d0d130\"",
+    "fetched_at": "2026-12-11T07:27:38.380Z",
+    "description": "SkyRecompiled is a native ahead-of-time (AOT) static recompilation PC port of Pokémon Mystery Dungeon: Explorers of Sky, built on ndsrecomp and pmdsky-debug",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T23:12:31.000Z",
+    "archived": false
+  }
 }

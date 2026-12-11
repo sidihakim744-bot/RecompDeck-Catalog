@@ -1,18 +1,35 @@
 {
   "repository": "mstan/MegaManX4Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2a8d8e5b3ba6a8beee84406202972e418138d4fadcb13f42b33dbddf1703d6d7\"",
+  "fetched_at": "2026-12-11T13:11:53.537Z",
   "tag_name": "v1.0.33",
-  "name": "v1.0.33",
+  "name": "Mega Man X4 Recomp 1.0.33",
   "published_at": "2026-11-23T11:47:23.000Z",
   "assets": [
     {
       "name": "MegaManX4Recomp-v1.0.33-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 36589755,
+      "digest": "sha256:9041d9e3f8bdf5dbb062f72ded92311cdac7a05e6eee337a5d33896145f656f1",
       "browser_download_url": "https://github.com/mstan/MegaManX4Recomp/releases/download/v1.0.33/MegaManX4Recomp-v1.0.33-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MegaManX4Recomp-v1.0.33-linux-x86_64.AppImage",
+      "size": 44071416,
+      "digest": "sha256:fdb3512068ffb8121b15d3abdac44702985fbbf900a5b632e8d34f890ecef81f",
+      "browser_download_url": "https://github.com/mstan/MegaManX4Recomp/releases/download/v1.0.33/MegaManX4Recomp-v1.0.33-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"44df15db523f637249259d521410bfcd6d5861d9d7fb981e5d96b57f65dbeea4\"",
+    "fetched_at": "2026-12-11T07:35:16.432Z",
+    "description": "Mega Man X4 (USA, SLUS-00561) statically recompiled to a native PC executable with PSXRecomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T09:11:21.000Z",
+    "archived": false
+  }
 }

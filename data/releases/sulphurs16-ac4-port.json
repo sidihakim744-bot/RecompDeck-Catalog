@@ -1,18 +1,39 @@
 {
   "repository": "SulphurS16/AC4-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9d23aa6f1dbbc6f441bd150f7a6156edaa5f37da576b14182593a84c9bb0a955\"",
+  "fetched_at": "2026-12-11T13:14:10.480Z",
   "tag_name": "v0.7.0",
-  "name": "v0.7.0",
+  "name": "ARMORED CORE 4 PC port 0.7.0",
   "published_at": "2026-11-14T11:08:38.000Z",
   "assets": [
     {
       "name": "AC4-Port-0.7.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 1910136,
+      "digest": "sha256:853ca906861631a7090ec926eac849657b575911f1a3ccdf2dd67ec0e9bfffd2",
       "browser_download_url": "https://github.com/SulphurS16/AC4-Port/releases/download/v0.7.0/AC4-Port-0.7.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7877eeda75d31066ba2fdd730ab3e892af155b37672038d967e020a1d06449ca\"",
+    "fetched_at": "2026-12-11T07:40:54.963Z",
+    "description": "Unofficial native Windows port of ARMORED CORE 4 (PS3), built from your own copy of the game. Part of Project Glintburn.",
+    "homepage": "https://project-glintburn.com/",
+    "license": "MIT",
+    "topics": [
+      "armored-core",
+      "armored-core-4",
+      "direct3d11",
+      "fromsoftware",
+      "game-port",
+      "pc-port",
+      "ps3",
+      "recompiler",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-11-14T11:08:37.000Z",
+    "archived": false
+  }
 }

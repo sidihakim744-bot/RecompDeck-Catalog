@@ -1,18 +1,28 @@
 {
   "repository": "moesuito/gt4-staticrecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d3fd029da09b445d4e8b13e6288e5a3f57c22dc03a239345e309128aa00c749b\"",
+  "fetched_at": "2026-12-11T13:11:43.979Z",
   "tag_name": "v1.2.5",
-  "name": "v1.2.5",
+  "name": "GT4Recomp 1.2.5 — Controller response curves",
   "published_at": "2026-10-26T18:32:42.000Z",
   "assets": [
     {
       "name": "GT4Recomp-Setup-1.2.5.exe",
-      "size": null,
-      "digest": null,
+      "size": 29041073,
+      "digest": "sha256:556e7725d11146f1f79613814fbf961e1299000bd56df7c8831a324213003a74",
       "browser_download_url": "https://github.com/moesuito/gt4-staticrecomp/releases/download/v1.2.5/GT4Recomp-Setup-1.2.5.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3125d512b81773196f3e4a140b8f40ed9c97e58fbd53bc4fdba4853915d6a811\"",
+    "fetched_at": "2026-12-11T07:34:51.339Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-17T23:55:39.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,51 @@
 {
   "repository": "spriteice/JSRF-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"96787384fffbebdf0a8e87886c771f2d2f73f0aa274be2dd82b7b19269c3641f\"",
+  "fetched_at": "2026-12-11T13:14:03.989Z",
   "tag_name": "b2.2-hotfix",
-  "name": "b2.2-hotfix",
+  "name": "JSRF-PC beta 2.2 hotfix",
   "published_at": "2026-11-26T14:03:12.000Z",
   "assets": [
     {
+      "name": "JSRF-PC-b2.2-hotfix-windows-x86_64.zip",
+      "size": 5651574,
+      "digest": "sha256:56d9c8e4b8d954599dd2b73f4e2a8d0520cb28a005b467bb19703f770b41aa11",
+      "browser_download_url": "https://github.com/spriteice/JSRF-PC/releases/download/b2.2-hotfix/JSRF-PC-b2.2-hotfix-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
       "name": "JSRF-PC-tools-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 105428881,
+      "digest": "sha256:f85f499157ec8f35c3fd271b8a0639d838d606db468a1963e941bf1204686b3d",
       "browser_download_url": "https://github.com/spriteice/JSRF-PC/releases/download/b2.2-hotfix/JSRF-PC-tools-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "JSRF-PC-b2.2-hotfix-linux-x86_64.tar.gz",
+      "size": 4070343,
+      "digest": "sha256:165be832e26bf879de6592d6aca4d3180cdc590003e9d713bc2ec90231b83dd3",
+      "browser_download_url": "https://github.com/spriteice/JSRF-PC/releases/download/b2.2-hotfix/JSRF-PC-b2.2-hotfix-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "JSRF-PC-tools-linux-x86_64.tar.gz",
+      "size": 95644651,
+      "digest": "sha256:b9d5fbb728d636b50a7c5d0eb11dc1dd6047bfa8955dd92441d18002ecd6df4a",
+      "browser_download_url": "https://github.com/spriteice/JSRF-PC/releases/download/b2.2-hotfix/JSRF-PC-tools-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9f744834080dd2c4ec4e7cc5c2202fdc20124a5ef4769c9c8e930fd7ab61646d\"",
+    "fetched_at": "2026-12-11T07:40:40.660Z",
+    "description": "Jet Set Radio Future for Linux and Windows, with various enhancements and bug fixes.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "jet-set-radio-future"
+    ],
+    "pushed_at": "2026-12-10T13:37:19.000Z",
+    "archived": false
+  }
 }

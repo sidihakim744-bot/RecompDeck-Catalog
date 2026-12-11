@@ -1,25 +1,42 @@
 {
   "repository": "Darhkfox/SuperMarioAllStars",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1aa73e37e21ae55bc618307fb48d2c06df6ece5965f7037ed9dc71c57753a4ae\"",
+  "fetched_at": "2026-12-11T13:08:47.395Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "Super Mario All-Stars PC, Steam Deck & Android Edition V1.1.1",
   "published_at": "2026-11-06T14:59:41.000Z",
   "assets": [
     {
       "name": "SuperMarioAllStars-PC-v1.1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 6373088,
+      "digest": "sha256:774a0fa08d0c697e83ed09b3e563a707edc1feb9f3a085a492216a87bd4d8445",
       "browser_download_url": "https://github.com/Darhkfox/SuperMarioAllStars/releases/download/v1.1.1/SuperMarioAllStars-PC-v1.1.1.zip",
       "platform": "windows"
     },
     {
+      "name": "SuperMarioAllStars-Linux-x86_64.AppImage",
+      "size": 3246584,
+      "digest": "sha256:e4dd33890bd7e2978532bccf3da7128aed2efe7a1cc66d3db62a2686d4620b8f",
+      "browser_download_url": "https://github.com/Darhkfox/SuperMarioAllStars/releases/download/v1.1.1/SuperMarioAllStars-Linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
       "name": "SuperMarioAllStars-Android-v1.1.1.apk",
-      "size": null,
-      "digest": null,
+      "size": 7550867,
+      "digest": "sha256:3376b83ffbb0c54922204eec286d74ca301e576bb2a6dd1ffd4156fbb834b1a8",
       "browser_download_url": "https://github.com/Darhkfox/SuperMarioAllStars/releases/download/v1.1.1/SuperMarioAllStars-Android-v1.1.1.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"508334957b62934c94ca81881d36f392b79dcfafc2e3756152bec5ae8db436a7\"",
+    "fetched_at": "2026-12-11T07:27:34.413Z",
+    "description": "Windows PC & Android port of Super Mario All-Stars (SNES) with true widescreen up to 21:9, simultaneous two-player co-op, 82 achievements, CRT filters and slang shaders, save states, rewind, cheats, level select and music player. Requires your own USA ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-06T15:05:49.000Z",
+    "archived": false
+  }
 }

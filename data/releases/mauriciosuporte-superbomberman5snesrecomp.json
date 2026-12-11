@@ -1,10 +1,48 @@
 {
   "repository": "MauricioSuporte/SuperBomberman5SNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c795b0c577b94ce9f9501397acd1549125bd53b77bc23b5743382dd5046d9b73\"",
+  "fetched_at": "2026-12-11T13:11:32.252Z",
   "tag_name": "v3.2.3",
-  "name": "v3.2.3",
+  "name": "Super Bomberman 5 v3.2.3 — Windows, Linux and Android",
   "published_at": "2026-12-03T02:04:45.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "superbomberman5-3.2.3-windows-x64.zip",
+      "size": 19385149,
+      "digest": "sha256:ddb26c5a1701fe6c5657a695a8aa00350718043fd4468c4b9f93ae83a90aaa7b",
+      "browser_download_url": "https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/releases/download/v3.2.3/superbomberman5-3.2.3-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "superbomberman5-3.2.3-linux-x86_64.AppImage",
+      "size": 18491896,
+      "digest": "sha256:3e854380416bc48073c64a105f6f45bc3a8e3325a1f571f8ca8f1076f78b903a",
+      "browser_download_url": "https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/releases/download/v3.2.3/superbomberman5-3.2.3-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "superbomberman5-3.2.3-android.apk",
+      "size": 14409028,
+      "digest": "sha256:c67a6d7d66fde704189f257e5825189c7b41afaaa7779354d6e1cd1a02fa7abe",
+      "browser_download_url": "https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/releases/download/v3.2.3/superbomberman5-3.2.3-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"106be5c7087e5511dc9c7b1cc6cb382231ac266e1f0f8f8a3bbb5ec67f2c1755\"",
+    "fetched_at": "2026-12-11T07:34:21.417Z",
+    "description": "Unofficial Super Bomberman 5 Windows prototype using SNESRecomp. Partial recompilation, ROM-free setup releases, English and Portuguese docs.",
+    "homepage": "https://discord.gg/xSbEfPNUmd",
+    "license": null,
+    "topics": [
+      "noncommercial",
+      "snes",
+      "static-recompilation",
+      "super-bomberman-5",
+      "windows"
+    ],
+    "pushed_at": "2026-12-03T02:04:45.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,37 @@
 {
   "repository": "Liondarkz/issn_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"06138ee40d3cfa89412d7a4e53a954194d2d4caa0e1d0d0b6c06ead8a6b0f219\"",
+  "fetched_at": "2026-12-11T13:11:12.236Z",
   "tag_name": "windows-v0.3.7.4",
-  "name": "windows-v0.3.7.4",
+  "name": "Test build 0.3.7.4: Paper Trail de volta, reportar bug e voltar versão / Paper Trail is back, report a bug, go back a version",
   "published_at": "2026-11-12T15:12:11.000Z",
   "assets": [
     {
       "name": "issn-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 123215439,
+      "digest": "sha256:e365113de0dc4d1deb6a5786fc54da3592426ef0c91957a8fc5c556247f5adea",
       "browser_download_url": "https://github.com/Liondarkz/issn_pc/releases/download/windows-v0.3.7.4/issn-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0214e61a08ce84ae022f2f8bcf0285f2ab05872a8c0a149594603ea8d3521832\"",
+    "fetched_at": "2026-12-11T07:33:33.724Z",
+    "description": "Port nativo de inFAMOUS Second Son para PC (Windows, Vulkan), com FSR 4, DLSS, mouse 1:1 e suporte a controle. Não inclui arquivos do jogo: use seu próprio dump. / Native PC port of inFAMOUS Second Son (Windows, Vulkan). No game files included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "infamous",
+      "infamous-second-son",
+      "linux",
+      "native",
+      "port",
+      "port-pc",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-11-12T15:12:11.000Z",
+    "archived": false
+  }
 }

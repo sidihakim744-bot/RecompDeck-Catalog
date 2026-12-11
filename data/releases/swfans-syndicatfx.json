@@ -1,18 +1,47 @@
 {
   "repository": "swfans/syndicatfx",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8f7b436d72b1a64aa78c5466f55caf1712748b1ed976f18b0222fd0fa2e12e0c\"",
+  "fetched_at": "2026-12-11T13:14:15.021Z",
   "tag_name": "0.0.6.1022",
-  "name": "0.0.6.1022",
+  "name": "0.0.6.1022 First playable version",
   "published_at": "2025-12-09T12:11:25.000Z",
   "assets": [
     {
       "name": "syndicatfx-0_0_6_1022-win32-patch.zip",
-      "size": null,
-      "digest": null,
+      "size": 4051670,
+      "digest": "sha256:33a6b8fd93ea01d4604433ce45727f2a7bbe034eebb9748b5f851151e1de3632",
       "browser_download_url": "https://github.com/swfans/syndicatfx/releases/download/0.0.6.1022/syndicatfx-0_0_6_1022-win32-patch.zip",
       "platform": "windows"
+    },
+    {
+      "name": "syndicatfx-0_0_6_1022-ubuntu-patch.zip",
+      "size": 438642,
+      "digest": "sha256:7df18f8e8980c88eecf0a52c2d8df19b78a85bd870b75b62e4ce1e8e45ee1f35",
+      "browser_download_url": "https://github.com/swfans/syndicatfx/releases/download/0.0.6.1022/syndicatfx-0_0_6_1022-ubuntu-patch.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6cc1f993d996ab7286d84b60052391a5e52c36ec1db355658c5c9140d49b0fad\"",
+    "fetched_at": "2026-12-11T07:41:06.831Z",
+    "description": "Syndicate Fan Expansion, Open Source implementation of the classic game from Bullfrog, based on Syndicate Plus.",
+    "homepage": "https://discord.gg/cnHmWqe49t",
+    "license": null,
+    "topics": [
+      "1993",
+      "bullfrog",
+      "cyberpunk",
+      "disassembly",
+      "fan-expansion",
+      "fanmade",
+      "game",
+      "mod",
+      "port",
+      "syndicate",
+      "tactical-rts"
+    ],
+    "pushed_at": "2025-12-17T12:48:28.000Z",
+    "archived": false
+  }
 }

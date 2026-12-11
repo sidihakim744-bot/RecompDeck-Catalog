@@ -1,25 +1,46 @@
 {
   "repository": "coasterpop/Project-GeoFortress",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0869211ef8b034be475fe8e2aa73a58b6556e25cd72375e39b09dc06cf7f858f\"",
+  "fetched_at": "2026-12-11T13:08:30.940Z",
   "tag_name": "v0.9.0-beta",
-  "name": "v0.9.0-beta",
+  "name": "Project Geo-Fortress 0.9.0 Beta — Geo RT v2 & High-FPS 3D Interpolation",
   "published_at": "2026-12-10T01:57:44.000Z",
   "assets": [
     {
       "name": "ProjectGeoFortress-v0.9.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 54753790,
+      "digest": "sha256:4fb47680605c88e651354ed38a75d1db68bb5fb6df0c9d287698f8fc1ec0177b",
       "browser_download_url": "https://github.com/coasterpop/Project-GeoFortress/releases/download/v0.9.0-beta/ProjectGeoFortress-v0.9.0-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "ProjectGeoFortress-v0.9.0-Linux-x64-Experimental.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 44840298,
+      "digest": "sha256:f0f32cb31a0c38e1f744b27520cd1a9634b0f863234e8e46a9834cc0c76e5903",
       "browser_download_url": "https://github.com/coasterpop/Project-GeoFortress/releases/download/v0.9.0-beta/ProjectGeoFortress-v0.9.0-Linux-x64-Experimental.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"71c5f2d94b92047c837579f42f5b457959763ae0bf13a0773d12338c644f380b\"",
+    "fetched_at": "2026-12-11T07:26:55.016Z",
+    "description": "Static recompilation & native PC port of Shining Force EXA (USA SLUS-21567 & Japan SLPM-66646) with Vulkan 1.2+ Geo renderer and native 60 FPS.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "linux",
+      "pc-port",
+      "ps2",
+      "ps2recomp",
+      "sdl3",
+      "shining-force-exa",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T03:22:41.000Z",
+    "archived": false
+  }
 }

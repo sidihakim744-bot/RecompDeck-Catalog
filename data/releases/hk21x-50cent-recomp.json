@@ -1,18 +1,28 @@
 {
   "repository": "hk21x/50cent-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"df09a2cd6b6a7c7b05b486ae80cda27eea1268c2f28c104a7ad8d429ea393237\"",
+  "fetched_at": "2026-12-11T13:10:04.932Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "50 Cent: Bulletproof PC port 1.0",
   "published_at": "2026-11-24T06:09:18.000Z",
   "assets": [
     {
       "name": "Bulletproof-package.zip",
-      "size": null,
-      "digest": null,
+      "size": 73559315,
+      "digest": "sha256:23645a2533830e34737810038c802ff1fe14735bc570fcbf253cbe70133eca3e",
       "browser_download_url": "https://github.com/hk21x/50cent-recomp/releases/download/v1.0/Bulletproof-package.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4394dbbaa113855cf43d373e763da5af350c17830dca2e925f8410506113a2c5\"",
+    "fetched_at": "2026-12-11T07:30:48.969Z",
+    "description": "Recompilation of 50 Cent Bulletproof from an Xbox/PS2 original to Native PC Port.",
+    "homepage": "https://discord.gg/PQjkKsdtc",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-25T18:47:24.000Z",
+    "archived": false
+  }
 }

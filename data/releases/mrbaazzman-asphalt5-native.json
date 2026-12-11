@@ -1,18 +1,35 @@
 {
   "repository": "mrbaazzman/Asphalt5-Native",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d172273ba3f7e727c82b12353a5da92e6fb3e20fd43e14ae494f3d2629626f51\"",
+  "fetched_at": "2026-12-11T13:11:50.017Z",
   "tag_name": "v3.0.4",
-  "name": "v3.0.4",
+  "name": "Asphalt 5 Native PC v3.0.4",
   "published_at": "2026-12-06T17:04:48.000Z",
   "assets": [
     {
       "name": "Asphalt5_Installer.exe",
-      "size": null,
-      "digest": null,
+      "size": 98387968,
+      "digest": "sha256:84fcb68e8458caa4f970d4fd6610511ac60ab4109f31239688a89364d67c4617",
       "browser_download_url": "https://github.com/mrbaazzman/Asphalt5-Native/releases/download/v3.0.4/Asphalt5_Installer.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dce5842ab8f07f56a9994c2221d16fb0a8f05ffea29d8742807e63b93dd76c26\"",
+    "fetched_at": "2026-12-11T07:35:06.750Z",
+    "description": "Native x86-64 recompilation of Asphalt 5 ; APK-driven builder, no emulator.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "asphalt5",
+      "gameloft",
+      "native-port",
+      "recompilation",
+      "reverse-engineering",
+      "windows"
+    ],
+    "pushed_at": "2026-12-06T17:04:48.000Z",
+    "archived": false
+  }
 }

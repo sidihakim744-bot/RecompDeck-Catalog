@@ -1,18 +1,35 @@
 {
   "repository": "linkssy2/UrbanChaosRiotResponseBurnerEdition",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7360acbe8d6787bc5fcc7039bfc65c31c4cf5b288c930eef9f4d1f51faad6b31\"",
+  "fetched_at": "2026-12-11T13:11:11.625Z",
   "tag_name": "v0.4.1",
-  "name": "v0.4.1",
+  "name": "v0.4.1 - Steam Deck Setup, Install Options and Mouse Hold to Skip",
   "published_at": "2026-12-07T06:20:19.000Z",
   "assets": [
     {
       "name": "UrbanChaos-BurnerEdition-0.4.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 288109902,
+      "digest": "sha256:cf3338c59e1118cb9bef55a7a93467f0d2f5fc09c76646d8634a46a51243ea0c",
       "browser_download_url": "https://github.com/linkssy2/UrbanChaosRiotResponseBurnerEdition/releases/download/v0.4.1/UrbanChaos-BurnerEdition-0.4.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "UrbanChaos-BurnerEdition-0.4.1-Linux-Proton.tar.gz",
+      "size": 286967055,
+      "digest": "sha256:fe252b8907d6513809073de7517820eb6058651622cd76fbe94ee38ddb1aa6ee",
+      "browser_download_url": "https://github.com/linkssy2/UrbanChaosRiotResponseBurnerEdition/releases/download/v0.4.1/UrbanChaos-BurnerEdition-0.4.1-Linux-Proton.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8555230b306bc2f4a26e0337da1efe9632fd6f577ccb288c1f7659624b0738d1\"",
+    "fetched_at": "2026-12-11T07:33:31.923Z",
+    "description": "Urban Chaos: Riot Response Burner Edition — PC port powered by XboxXBERecomp. Bring your own Xbox ISO.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T06:20:19.000Z",
+    "archived": false
+  }
 }

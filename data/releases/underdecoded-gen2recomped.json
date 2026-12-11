@@ -1,32 +1,49 @@
 {
   "repository": "UNDERdecoded/Gen2Recomped",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.8.66",
-  "name": "v0.8.66",
-  "published_at": "2026-12-10T03:23:17.000Z",
+  "etag": "W/\"50659e3be420ebde2504325d16aa94bc5e70efab2cb70173bccfc0492f764c13\"",
+  "fetched_at": "2026-12-11T13:14:58.889Z",
+  "tag_name": "v0.8.68",
+  "name": "0.8.68",
+  "published_at": "2026-12-11T02:54:49.000Z",
   "assets": [
     {
-      "name": "Gen2Recomped-0.8.66-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.66/Gen2Recomped-0.8.66-windows.zip",
+      "name": "Gen2Recomped-0.8.68-windows.zip",
+      "size": 75928606,
+      "digest": "sha256:b18aadc85e90f8752c08c7158194e6e86749b8d430fc75eeb63aeecf8f8793fe",
+      "browser_download_url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "Gen2Recomped-0.8.66-linux.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.66/Gen2Recomped-0.8.66-linux.zip",
+      "name": "Gen2Recomped-0.8.68-linux.zip",
+      "size": 101283606,
+      "digest": "sha256:503facb40e9913ccfcee54e278035f138fe8900e73dcdf5082d08aecf10eba74",
+      "browser_download_url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-linux.zip",
       "platform": "linux"
     },
     {
-      "name": "Gen2Recomped-0.8.66-android.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.66/Gen2Recomped-0.8.66-android.apk",
+      "name": "Gen2Recomped-0.8.68-macos.zip",
+      "size": 59168893,
+      "digest": "sha256:596c6de605b0d5fc44ddd2e18cbde97b71a31f918109392df0a31fbbf2be6740",
+      "browser_download_url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-macos.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "Gen2Recomped-0.8.68-android.apk",
+      "size": 137195561,
+      "digest": "sha256:3cec0595e81957595695048a03b9b575d548851b84fb6560491bf42c44dcfb27",
+      "browser_download_url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"23fd14da2d0d5590bc34ce705475a6dcb24af2ad9a1e5122f5a32ffe488468d4\"",
+    "fetched_at": "2026-12-11T07:42:51.888Z",
+    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T02:54:49.000Z",
+    "archived": false
+  }
 }

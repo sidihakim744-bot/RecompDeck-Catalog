@@ -1,18 +1,28 @@
 {
   "repository": "spartaque12/c12-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"59392b081bccd58c233cbbe3447b5f31b3a2d299c3201824f966ff238f55f9c2\"",
+  "fetched_at": "2026-12-11T13:14:01.845Z",
   "tag_name": "v1.7",
-  "name": "v1.7",
+  "name": "C-12 Recomp v1.7 — Black screen after reloading fixed, controller camera options",
   "published_at": "2026-12-06T18:13:23.000Z",
   "assets": [
     {
       "name": "C12Recomp-v1.7-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 17361066,
+      "digest": "sha256:dbe5f6b28b35f5d650b928cc4c328e0bb55798a099c189c135b5c0f4a748c583",
       "browser_download_url": "https://github.com/spartaque12/c12-recomp/releases/download/v1.7/C12Recomp-v1.7-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c02dac551429fd941ed40cda13a84ff9b27d355a404ae5b82b54de305c0a9554\"",
+    "fetched_at": "2026-12-11T07:40:35.218Z",
+    "description": "Static recompilation of C-12: Final Resistance (PS1) to native Windows: native 3D renderer, widescreen, smooth 50 fps / high-refresh motion, HD textures, KB+M, save states, first-person and OpenXR VR mods. Bring your own disc.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-06T18:13:22.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "m-x-d/Heretic2R",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0b3031ed21f31a8395b0872a35efc4ea95c5b4b4dc77b0ebd51dc951f3715eaa\"",
+  "fetched_at": "2026-12-11T13:11:18.919Z",
   "tag_name": "R6",
-  "name": "R6",
+  "name": "Heretic2R R6",
   "published_at": "2026-08-03T10:06:35.000Z",
   "assets": [
     {
       "name": "Heretic2R_R6.zip",
-      "size": null,
-      "digest": null,
+      "size": 3337407,
+      "digest": "sha256:8b7d76c323f0829ebb71b83f3599453069b71c18f85b3fe3d51f809b2d266a06",
       "browser_download_url": "https://github.com/m-x-d/Heretic2R/releases/download/R6/Heretic2R_R6.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"43d6daba47fae995950e1309f1463aec2b987b373527023986370ef5fc5ed3c9\"",
+    "fetched_at": "2026-12-11T07:33:50.934Z",
+    "description": "Heretic II (1998, Raven Software) reverse-engineered source port.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-08-21T12:42:22.000Z",
+    "archived": false
+  }
 }

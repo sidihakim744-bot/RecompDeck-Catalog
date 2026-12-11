@@ -1,18 +1,38 @@
 {
   "repository": "hcc35980-ai/FASTFusion-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.1.8",
-  "name": "v0.1.8",
-  "published_at": "2026-12-10T11:29:58.000Z",
+  "etag": "W/\"f5b4eb671ffa197bab2dbc694a8380bb1f35379e13ebaa8cdcee6df43a5c12e7\"",
+  "fetched_at": "2026-12-11T13:10:00.224Z",
+  "tag_name": "v0.1.9",
+  "name": "FAST Fusion Recomp v0.1.9",
+  "published_at": "2026-12-11T09:58:35.000Z",
   "assets": [
     {
-      "name": "FASTFusion-v0.1.8-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/hcc35980-ai/FASTFusion-Recomp/releases/download/v0.1.8/FASTFusion-v0.1.8-Windows-x64.zip",
+      "name": "FASTFusion-v0.1.9-Windows-x64.zip",
+      "size": 88142443,
+      "digest": "sha256:c8280b8ebbb84994974ae273c88aa77c34a4a5ef67b5b10b61376b3820b5d8b5",
+      "browser_download_url": "https://github.com/hcc35980-ai/FASTFusion-Recomp/releases/download/v0.1.9/FASTFusion-v0.1.9-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b2555c2ce71d0b21be0cb09d90833c4bf6e4e7c2c07789dbf956e65cc1b499a2\"",
+    "fetched_at": "2026-12-11T07:30:36.732Z",
+    "description": "FAST Fusion (Nintendo Switch 2) as a native Windows program: a static recompilation with AMD FSR 4, 60 fps and up to 4K. Built on LAS Recomp. Bring your own copy.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "fast-fusion",
+      "fsr",
+      "nintendo-switch-2",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T11:29:46.000Z",
+    "archived": false
+  }
 }

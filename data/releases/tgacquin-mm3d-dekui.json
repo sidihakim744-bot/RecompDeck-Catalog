@@ -1,18 +1,42 @@
 {
   "repository": "tgacquin/mm3d-dekui",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e3b98d5cd4da08eb242b623e8e78e5d915450b33fd96373920de63d6de2670df\"",
+  "fetched_at": "2026-12-11T13:14:26.582Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "DekUI 1.1.0",
   "published_at": "2026-10-25T01:43:59.000Z",
   "assets": [
     {
       "name": "Dekui-1.1.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 86501330,
+      "digest": "sha256:a178af2612c8bc329a629d16f8311657032d2fa569a441db2fedaeca1737cf1c",
       "browser_download_url": "https://github.com/tgacquin/mm3d-dekui/releases/download/v1.1.0/Dekui-1.1.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Dekui-1.1.0-Linux-x86_64.tar.gz",
+      "size": 107697348,
+      "digest": "sha256:b641955c321f41d8d39db0beca0e8f2e818093badd6095a7e92922dce9f97398",
+      "browser_download_url": "https://github.com/tgacquin/mm3d-dekui/releases/download/v1.1.0/Dekui-1.1.0-Linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Dekui-1.1.0-macOS-arm64.zip",
+      "size": 80849671,
+      "digest": "sha256:1a00eba44de21b0cc76f8e6b17f7a1d46a068aec8535fde56f7feedfbbbae64a",
+      "browser_download_url": "https://github.com/tgacquin/mm3d-dekui/releases/download/v1.1.0/Dekui-1.1.0-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"89910fb2023ff309580e7781889246f9ddbdbd5ce17ec8952deb09dc3d11a3a3\"",
+    "fetched_at": "2026-12-11T07:41:35.108Z",
+    "description": "Single screen and frame interpolation for Majora's Mask 3D",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-27T23:19:11.000Z",
+    "archived": false
+  }
 }

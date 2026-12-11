@@ -1,18 +1,47 @@
 {
   "repository": "Buyukcaglar/NFSSE",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e29161384b7ebc654225849fd55c0efa2b69316defa77471aafb61e352ddecde\"",
+  "fetched_at": "2026-12-11T13:08:15.483Z",
   "tag_name": "v1.6.5",
-  "name": "v1.6.5",
+  "name": "v1.6.5 — DUALSHOCK 3 vibration, stronger rumble",
   "published_at": "2026-12-07T12:55:27.000Z",
   "assets": [
     {
       "name": "NFSSE-v1.6.5-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3097845,
+      "digest": "sha256:e95a3b24bb6f5ff2be3b57acd80c8b48deaab896d067fa38601dcd22d9ecb34b",
       "browser_download_url": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.5/NFSSE-v1.6.5-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "NFSSE-v1.6.5-macOS-universal.zip",
+      "size": 5971514,
+      "digest": "sha256:a4219ccbd3dda3da6bf53030d9b26b6e98eb1ef8dfd79a6a79a5a2968fa0a60c",
+      "browser_download_url": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.5/NFSSE-v1.6.5-macOS-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"125c66db45a9f62870680237a47a297eb949ebb8d3293f9a4a25b4ae8052c761\"",
+    "fetched_at": "2026-12-11T07:26:16.713Z",
+    "description": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program. Bring your own game files.",
+    "homepage": "https://github.com/Buyukcaglar/NFSSE/releases/latest",
+    "license": "MIT",
+    "topics": [
+      "force-feedback",
+      "game-preservation",
+      "macos",
+      "native-port",
+      "need-for-speed",
+      "nfsse",
+      "ps3",
+      "psvita",
+      "retrogaming",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-07T20:35:32.000Z",
+    "archived": false
+  }
 }

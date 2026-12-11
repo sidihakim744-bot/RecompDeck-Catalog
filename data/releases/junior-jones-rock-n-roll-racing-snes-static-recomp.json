@@ -1,18 +1,43 @@
 {
   "repository": "Junior-Jones/Rock-N-Roll-Racing-SNES-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6e2cf4f3c59143bad4ab805360260436e754e11d92001fcda85fd2af4843d1a8\"",
+  "fetched_at": "2026-12-11T13:10:45.968Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Rock n' Roll Racing (SNES) Static Recomp v1.0.0",
   "published_at": "2026-09-03T14:08:43.000Z",
   "assets": [
     {
       "name": "Rock-N-Roll-Racing-SNES-Static-Recomp-1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2063686,
+      "digest": "sha256:b37a1b48a979911e06df0b174c1635c01ecdbd718ae61b62e5fd578053731a1f",
       "browser_download_url": "https://github.com/Junior-Jones/Rock-N-Roll-Racing-SNES-Static-Recomp/releases/download/v1.0.0/Rock-N-Roll-Racing-SNES-Static-Recomp-1.0.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b19334ecd441a62febb95e130e66577dd03bdb2b7c4d5b1d13ac974f1f70821c\"",
+    "fetched_at": "2026-12-11T07:32:30.692Z",
+    "description": "Static recompilation of Rock n' Roll Racing (SNES) for Windows 10 and 11. ROM not included.",
+    "homepage": null,
+    "license": "Zlib",
+    "topics": [
+      "c",
+      "cpp",
+      "game-preservation",
+      "retro-gaming",
+      "reverse-engineering",
+      "rock-n-roll-racing",
+      "sdl3",
+      "snes",
+      "static-recomp",
+      "static-recompilation",
+      "super-nintendo",
+      "windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "pushed_at": "2026-11-09T07:57:52.000Z",
+    "archived": false
+  }
 }

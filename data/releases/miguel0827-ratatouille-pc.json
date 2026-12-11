@@ -1,18 +1,35 @@
 {
   "repository": "Miguel0827/Ratatouille-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"15b9ea20e1bc56c311cbc14c4f63969f44a0f22a749fca4382c03fc5ce093dd2\"",
+  "fetched_at": "2026-12-11T13:11:39.764Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "Ratatouille PC v1.1.1",
   "published_at": "2026-11-14T06:41:16.000Z",
   "assets": [
     {
       "name": "Ratatouille-PC-Port-v1.1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 907282,
+      "digest": "sha256:a377dd55275ef469504db962eecc74493508f2d49e60bff8ef602a825d76e5f1",
       "browser_download_url": "https://github.com/Miguel0827/Ratatouille-PC/releases/download/v1.1.1/Ratatouille-PC-Port-v1.1.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Ratatouille-PC-Port-v1.1.1-Linux.tar.gz",
+      "size": 422218,
+      "digest": "sha256:11918f4845cde7e65c6dd9d8fb3d7961a4437d3c1629aef19a5132b7b5b1641e",
+      "browser_download_url": "https://github.com/Miguel0827/Ratatouille-PC/releases/download/v1.1.1/Ratatouille-PC-Port-v1.1.1-Linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"14d388ab71a6565e3a4264bde410197a6d494ea264c88f2b6b07e438ad7784ae\"",
+    "fetched_at": "2026-12-11T07:34:42.521Z",
+    "description": "Native PC port of Disney·Pixar Ratatouille (PS2) for Windows and Linux, built from your own disc. Widescreen, 480p, up to 4x resolution, F1 quick menu.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-14T06:41:16.000Z",
+    "archived": false
+  }
 }

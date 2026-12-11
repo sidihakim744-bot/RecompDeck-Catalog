@@ -1,25 +1,34 @@
 {
   "repository": "WeAreTommyBruh/Mystics",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:15:14.504Z",
   "tag_name": "v0.1.6",
-  "name": "v0.1.6",
+  "name": "v0.1.6 Early Community Playtest",
   "published_at": "2026-12-10T17:52:16.000Z",
   "assets": [
     {
       "name": "Mystics-v0.1.6-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1896475,
+      "digest": "sha256:736f82a728b668f4a257d55bfda5c33da13cbff504a861c1f40dc79a5d31ab0d",
       "browser_download_url": "https://github.com/WeAreTommyBruh/Mystics/releases/download/v0.1.6/Mystics-v0.1.6-Windows-x64.zip",
       "platform": "windows"
-    },
-    {
-      "name": "Mystics-v0.1.3-source-linux.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/WeAreTommyBruh/Mystics/releases/download/v0.1.6/Mystics-v0.1.3-source-linux.zip",
-      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3db86544ac26111f10811b4f7ef0fbec8afd9dbf8299b86d603a9565ba88b178\"",
+    "fetched_at": "2026-12-11T07:43:29.861Z",
+    "description": "Experimental static recomp of Legaia 2: Duel Saga (SLUS-20414)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "legend-of-legaia",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-10T21:53:34.000Z",
+    "archived": false
+  }
 }

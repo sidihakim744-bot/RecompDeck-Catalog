@@ -1,32 +1,42 @@
 {
   "repository": "nvd123-YT/AngryBirdsRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"47fe1d1cc795fa906b42cf2dfd9fa5dc73f9136ce64baf401ca14b540965b068\"",
+  "fetched_at": "2026-12-11T13:12:17.417Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Angry Birds Trilogy v1.0.0",
   "published_at": "2026-11-15T17:34:36.000Z",
   "assets": [
     {
       "name": "angry-birds-trilogy-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8881088,
+      "digest": "sha256:e86877fbe39b5ad42651950deb3a75259305c310b24370b76c4b5ad56be5401c",
       "browser_download_url": "https://github.com/nvd123-YT/AngryBirdsRecomp/releases/download/v1.0.0/angry-birds-trilogy-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "angry-birds-trilogy-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 40645839,
+      "digest": "sha256:75735c8325877d30b983b7ad42b6572fee004feeb1478b84988aef4b1aea4d65",
       "browser_download_url": "https://github.com/nvd123-YT/AngryBirdsRecomp/releases/download/v1.0.0/angry-birds-trilogy-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "angry-birds-trilogy-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11726761,
+      "digest": "sha256:a53ef28bb120340c990bf8275643a207b7a3b855b06d4d510881d34f54e2c2a8",
       "browser_download_url": "https://github.com/nvd123-YT/AngryBirdsRecomp/releases/download/v1.0.0/angry-birds-trilogy-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0135d912028f088187631537075efd5c714ed244acfd33cecf8dae9dab6c0f74\"",
+    "fetched_at": "2026-12-11T07:36:16.565Z",
+    "description": "Recomp of Angry Birds Trilogy for 3DS, modified Zakuro",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T00:54:10.000Z",
+    "archived": false
+  }
 }

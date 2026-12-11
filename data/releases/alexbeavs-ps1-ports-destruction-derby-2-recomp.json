@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/destruction-derby-2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"32f80b26dfe2f8311a22439f9bfce7d481050c2d1b8b0bce1368fc65a133bde1\"",
+  "fetched_at": "2026-12-11T13:07:32.404Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "destruction-derby-2- Recompiled v0.3.8",
   "published_at": "2026-11-15T18:15:20.000Z",
   "assets": [
     {
       "name": "Destruction-Derby-2-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47972195,
+      "digest": "sha256:d14c3719c0c9e07032e81c4beff43b8e7d862212a6937f2c17ac25d484cf1b6e",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/destruction-derby-2-recomp/releases/download/v0.3.8/Destruction-Derby-2-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Destruction-Derby-2-Recomp-0.3.8-linux-x64.zip",
+      "size": 45776441,
+      "digest": "sha256:cc9f7ab495e5873854a21efa890e2c234375fccb06880ac8c19a856760907fbd",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/destruction-derby-2-recomp/releases/download/v0.3.8/Destruction-Derby-2-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Destruction-Derby-2-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43057547,
+      "digest": "sha256:2c2fe481e023c6b540a1932b0468bc7419321c4c5c1dfce815755bb656b7f0a6",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/destruction-derby-2-recomp/releases/download/v0.3.8/Destruction-Derby-2-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e0288dec85335186ab7e7e32d423184bd19faf59cba46684715d1366374aa873\"",
+    "fetched_at": "2026-12-11T07:24:29.241Z",
+    "description": "Source-only Windows setup host for Destruction Derby 2; Wave 2 release draft.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:19:41.000Z",
+    "archived": false
+  }
 }

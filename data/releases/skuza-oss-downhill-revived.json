@@ -1,18 +1,58 @@
 {
   "repository": "skuza-oss/downhill-revived",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"373150d5b5d46cce26d9e1e8d7dd944052b6ecf51e5e5041b6f0669555ce7986\"",
+  "fetched_at": "2026-12-11T13:13:51.598Z",
   "tag_name": "v0.8.13",
-  "name": "v0.8.13",
+  "name": "Downhill Revived 0.8.13",
   "published_at": "2026-11-25T00:36:53.000Z",
   "assets": [
     {
       "name": "DownhillRevived-0.8.13-win.zip",
-      "size": null,
-      "digest": null,
+      "size": 25203531,
+      "digest": "sha256:3c25e5447a95378feccc167de1b1c312f3d3bf8ec123fa7c8e28dbf83ede1d34",
       "browser_download_url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.13/DownhillRevived-0.8.13-win.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DownhillRevived-0.8.13-linux-experimental.AppImage",
+      "size": 97630712,
+      "digest": "sha256:5b32bd0d36fb4c4e70e08ad226f4e0b15a3f07570e203d80dd00b2d539deee5a",
+      "browser_download_url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.13/DownhillRevived-0.8.13-linux-experimental.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "DownhillRevived-0.8.13-mac-experimental.dmg",
+      "size": 19007977,
+      "digest": "sha256:9c22da1af10d75b96e3787740c27a14d0ef9049e415142f4460624d7b58fdaf3",
+      "browser_download_url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.13/DownhillRevived-0.8.13-mac-experimental.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "DownhillRevived-0.8.13-android-experimental.apk",
+      "size": 36796645,
+      "digest": "sha256:99c637a38809d38fed4df7017d14fe16b46103154e9ee0c3cc0615de47c682ed",
+      "browser_download_url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.13/DownhillRevived-0.8.13-android-experimental.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4b96be228a1f869a56b3041f4428eacadb95389259fe9551a0dc3b4f35e7dc5f\"",
+    "fetched_at": "2026-12-11T07:40:08.104Z",
+    "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
+    "homepage": "https://downhill-revived.pages.dev",
+    "license": "GPL-3.0",
+    "topics": [
+      "decompilation",
+      "downhill-domination",
+      "game-port",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "retro-gaming",
+      "reverse-engineering"
+    ],
+    "pushed_at": "2026-11-25T00:36:37.000Z",
+    "archived": false
+  }
 }

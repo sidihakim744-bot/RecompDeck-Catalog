@@ -1,25 +1,48 @@
 {
   "repository": "leoncon99/Spyro-Recomp-Trilogy",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0c9e6ca076e0d856a7746439864f51170ec6ef44b5a2b70bc4329474d944c033\"",
+  "fetched_at": "2026-12-11T13:11:07.737Z",
   "tag_name": "v0.10.1",
-  "name": "v0.10.1",
+  "name": "Spyro Recomp Trilogy 0.10.1",
   "published_at": "2026-12-10T16:08:47.000Z",
   "assets": [
     {
       "name": "SpyroRecompTrilogy-0.10.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 14369225,
+      "digest": "sha256:a2732aa126d6db1425a1e059f803582940f148758da57613a615953e60875039",
       "browser_download_url": "https://github.com/leoncon99/Spyro-Recomp-Trilogy/releases/download/v0.10.1/SpyroRecompTrilogy-0.10.1.zip",
       "platform": "windows"
     },
     {
       "name": "SpyroRecompTrilogy-linux.flatpak",
-      "size": null,
-      "digest": null,
+      "size": 1214688,
+      "digest": "sha256:bb4942d70cec2633d7ca8640a78f6e643765e8cc232b4a190b5bc56e2b56647a",
       "browser_download_url": "https://github.com/leoncon99/Spyro-Recomp-Trilogy/releases/download/v0.10.1/SpyroRecompTrilogy-linux.flatpak",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7775d8bb9ada184137874d544eaccab67ee71200b01483642317157d4eefce33\"",
+    "fetched_at": "2026-12-11T07:33:23.634Z",
+    "description": "A non-commercial fan project dedicated to recompiling all three original Spyro the Dragon games for PlayStation 1, with support for both PAL and NTSC versions.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "native-port",
+      "pc-port",
+      "playstation",
+      "ps1",
+      "psx",
+      "psxrecomp",
+      "recomp",
+      "recompilation",
+      "retro-gaming",
+      "spyro",
+      "spyro-the-dragon",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-10T16:08:46.000Z",
+    "archived": false
+  }
 }

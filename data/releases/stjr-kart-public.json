@@ -1,18 +1,42 @@
 {
   "repository": "STJr/Kart-Public",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"188f9c7222e85b18c552201fafb44a0387817cb43197201da6bad503686c0174\"",
+  "fetched_at": "2026-12-11T13:14:07.880Z",
   "tag_name": "v1.6",
-  "name": "v1.6",
+  "name": "SRB2Kart v1.6",
   "published_at": "2022-11-04T19:13:20.000Z",
   "assets": [
     {
       "name": "srb2kart-v16-Installer.exe",
-      "size": null,
+      "size": 205141819,
       "digest": null,
       "browser_download_url": "https://github.com/STJr/Kart-Public/releases/download/v1.6/srb2kart-v16-Installer.exe",
       "platform": "windows"
+    },
+    {
+      "name": "AssetsLinuxOnly.zip",
+      "size": 220991971,
+      "digest": null,
+      "browser_download_url": "https://github.com/STJr/Kart-Public/releases/download/v1.6/AssetsLinuxOnly.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "SRB2Kart-1.6-macOS.dmg",
+      "size": 225921875,
+      "digest": null,
+      "browser_download_url": "https://github.com/STJr/Kart-Public/releases/download/v1.6/SRB2Kart-1.6-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d269a11e2845413737ffd3c3f13a478b6d74f8feb62654e3a5b187147c6a0635\"",
+    "fetched_at": "2026-12-11T07:40:49.217Z",
+    "description": "SRB2 Kart Public",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2024-12-02T20:26:22.000Z",
+    "archived": false
+  }
 }

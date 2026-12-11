@@ -1,18 +1,45 @@
 {
   "repository": "Elroy1995/starfox-assault-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.2.22",
-  "name": "v0.2.22",
-  "published_at": "2026-12-07T18:09:06.000Z",
+  "etag": "W/\"8aa8129a686afd9e0cf317c9fdf582ea86419132c612c14f619300c1ac65c44d\"",
+  "fetched_at": "2026-12-11T13:09:20.882Z",
+  "tag_name": "v0.2.23",
+  "name": "v0.2.23: the European disc in five languages, and a draw distance setting",
+  "published_at": "2026-12-10T19:57:28.000Z",
   "assets": [
     {
       "name": "sfa-recomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Elroy1995/starfox-assault-recomp/releases/download/v0.2.22/sfa-recomp-windows-x64.zip",
+      "size": 19152846,
+      "digest": "sha256:a5160f3a85aaa844d98ec3ddbc05bd89c79e71ccdd1d127afb8593201c17e3e3",
+      "browser_download_url": "https://github.com/Elroy1995/starfox-assault-recomp/releases/download/v0.2.23/sfa-recomp-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "sfa-recomp-linux-x86_64.tar.gz",
+      "size": 18486112,
+      "digest": "sha256:cd316607a1766599c9a59a8a8c4575a6c6fa9ebd7fc76359618513ffcd1065d1",
+      "browser_download_url": "https://github.com/Elroy1995/starfox-assault-recomp/releases/download/v0.2.23/sfa-recomp-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8aeac281116a8cb41bf5c9a43af19870549eadd469e90364babb62b8a856c12a\"",
+    "fetched_at": "2026-12-11T07:28:52.323Z",
+    "description": "Static recompilation of Star Fox: Assault (GameCube, USA) to native Windows and Linux / Steam Deck. Bring your own disc image.",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [
+      "gamecube",
+      "linux",
+      "pc-port",
+      "recompilation",
+      "star-fox",
+      "starfox-assault",
+      "static-recompilation",
+      "steam-deck",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T19:57:27.000Z",
+    "archived": false
+  }
 }

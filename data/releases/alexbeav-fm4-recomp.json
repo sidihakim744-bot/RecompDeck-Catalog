@@ -1,18 +1,33 @@
 {
   "repository": "Alexbeav/fm4-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3e4c8969168cdc6dd90c1f5b60431a420144970f6e3522817e5f19c75d8ff5a3\"",
+  "fetched_at": "2026-12-11T13:07:29.264Z",
   "tag_name": "v0.1.0-alpha.2",
-  "name": "v0.1.0-alpha.2",
+  "name": "FM4 Recompiled v0.1.0-alpha.2 - win-x64",
   "published_at": "2026-10-15T19:50:44.000Z",
   "assets": [
     {
       "name": "fm4-recomp-0.1.0-alpha.2-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 54753905,
+      "digest": "sha256:b4564292c3c137475de2b05974cb3cd1ba98a9ecd28434f46e3da3bf98f0f02a",
       "browser_download_url": "https://github.com/Alexbeav/fm4-recomp/releases/download/v0.1.0-alpha.2/fm4-recomp-0.1.0-alpha.2-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2b524a4378bf2f5179ff383d30134b2022fc07a56999f8e9e7f39943792a1c53\"",
+    "fetched_at": "2026-12-11T07:24:22.007Z",
+    "description": "Experimental static recompilation of Forza Motorsport 4 using ReXGlue. No game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "forza-motorsport-4",
+      "rexglue",
+      "static-recompilation",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-10-15T23:48:16.000Z",
+    "archived": false
+  }
 }

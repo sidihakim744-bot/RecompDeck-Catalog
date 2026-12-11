@@ -1,18 +1,28 @@
 {
   "repository": "Juansolo457/graw360-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9312083fda2ac93430c521a97ebd20cfcf11cf4e9c7914066002aaaa913c3884\"",
+  "fetched_at": "2026-12-11T13:10:43.787Z",
   "tag_name": "v0.6",
-  "name": "v0.6",
+  "name": "GRAW 360 Recompiled 0.6 (Linux / Steam Deck build; Windows from source)",
   "published_at": "2026-11-03T05:45:41.000Z",
   "assets": [
     {
       "name": "GRAW360-Recompiled-0.6-Linux.zip",
-      "size": null,
-      "digest": null,
+      "size": 111213911,
+      "digest": "sha256:1be25d585c6471c1ec46e1f4f0e43b42ff5bd6c504c0beb9da94043a62982c6b",
       "browser_download_url": "https://github.com/Juansolo457/graw360-recomp/releases/download/v0.6/GRAW360-Recompiled-0.6-Linux.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"91efbca9f10e1b6a39cdde195f0c3e517e5ab9bc4244d70304cc4f79843ba2d3\"",
+    "fetched_at": "2026-12-11T07:32:24.929Z",
+    "description": "Ghost Recon Advanced Warfighter (Xbox 360) statically recompiled to run natively on PC. Reaches the start screen. No game data included; bring your own disc.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-11T05:27:01.000Z",
+    "archived": false
+  }
 }

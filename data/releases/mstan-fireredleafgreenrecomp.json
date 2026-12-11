@@ -1,18 +1,28 @@
 {
   "repository": "mstan/FireRedLeafGreenRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8ac6dda1432ba5c2b81b98bec0af7fe01591513cfdd4874a770036cf45acd559\"",
+  "fetched_at": "2026-12-11T13:11:52.565Z",
   "tag_name": "v0.0.9",
-  "name": "v0.0.9",
+  "name": "Pokémon FireRed and LeafGreen v0.0.9 - Windows x64",
   "published_at": "2026-12-05T18:39:33.000Z",
   "assets": [
     {
       "name": "FireRedRecomp-firered-windows-x64-v0.0.9.zip",
-      "size": null,
-      "digest": null,
+      "size": 82561173,
+      "digest": "sha256:99fdd91c0980cc50403ff316f9d3f1a719281e1ad48f09d0f2c40aeea25b8c03",
       "browser_download_url": "https://github.com/mstan/FireRedLeafGreenRecomp/releases/download/v0.0.9/FireRedRecomp-firered-windows-x64-v0.0.9.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8d1fea049b0b8c428ff3535eb311058f73625d0f4741fee4b61ad240b04dab10\"",
+    "fetched_at": "2026-12-11T07:35:13.576Z",
+    "description": "Pokémon FireRed & LeafGreen recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T07:11:19.000Z",
+    "archived": false
+  }
 }

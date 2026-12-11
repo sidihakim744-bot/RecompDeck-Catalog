@@ -1,18 +1,28 @@
 {
   "repository": "KakaoXI/PlayroomNative",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ec94cf52ea9d3c3b5fcedda35ca5def2604fad37e642e7263e683da391f58129\"",
+  "fetched_at": "2026-12-11T13:10:49.674Z",
   "tag_name": "v0.3.12-preview",
-  "name": "v0.3.12-preview",
+  "name": "v0.3.12-preview — Chinese, Japanese and Korean text, AMD start-up fix, less memory on 16 GB PCs",
   "published_at": "2026-12-08T20:10:29.000Z",
   "assets": [
     {
       "name": "PlayroomNative-v0.3.12-preview-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 248481221,
+      "digest": "sha256:7763dfe760499dbf54fb493c823615f45a2425bd001965cff201845045ff071d",
       "browser_download_url": "https://github.com/KakaoXI/PlayroomNative/releases/download/v0.3.12-preview/PlayroomNative-v0.3.12-preview-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"064429faf9afd724c84bd6614ace7c20a1c3797de8873879228bf74730b02dab\"",
+    "fetched_at": "2026-12-11T07:32:40.665Z",
+    "description": "Astro's Playroom (PS5, PPSA01325) on Windows via AnyKyty: build scripts, game patches and notes. No game files included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T19:03:23.000Z",
+    "archived": false
+  }
 }

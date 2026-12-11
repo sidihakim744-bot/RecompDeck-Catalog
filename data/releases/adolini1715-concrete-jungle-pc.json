@@ -1,18 +1,35 @@
 {
   "repository": "Adolini1715/Concrete-Jungle-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fc4f3d422e2b383e5b8c9f0701b920c65cc499c970673ea065ed1ac6d1970671\"",
+  "fetched_at": "2026-12-11T13:07:21.357Z",
   "tag_name": "v0.2.3",
-  "name": "v0.2.3",
+  "name": "v0.2.3: Hotfix",
   "published_at": "2026-11-25T19:55:36.000Z",
   "assets": [
     {
       "name": "Concrete-Jungle-PC-v0.2.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 22792957,
+      "digest": "sha256:d234f2eaa2248dce26c28f720ae36436673eb247540e16e3711bef59b2cec2f7",
       "browser_download_url": "https://github.com/Adolini1715/Concrete-Jungle-PC/releases/download/v0.2.3/Concrete-Jungle-PC-v0.2.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"98b5c8c962ee054dad4745f182ab7e034cd0be794558eb0f25045baf611047f6\"",
+    "fetched_at": "2026-12-11T07:24:02.775Z",
+    "description": "Native PC port of Predator: Concrete Jungle (Xbox, 2005) by static recompilation. Build it from your own disc with Install.bat. No game data included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "decompilation",
+      "pc-port",
+      "predator",
+      "reverse-engineering",
+      "static-recompilation",
+      "xbox"
+    ],
+    "pushed_at": "2026-11-25T19:55:36.000Z",
+    "archived": false
+  }
 }

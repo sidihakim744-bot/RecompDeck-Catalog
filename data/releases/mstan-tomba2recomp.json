@@ -1,18 +1,35 @@
 {
   "repository": "mstan/Tomba2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"827137ac226b1321835917275e3b08602918c4cd2fdfd2207e58efb378d43130\"",
+  "fetched_at": "2026-12-11T13:11:57.627Z",
   "tag_name": "v0.3.7",
-  "name": "v0.3.7",
+  "name": "Tomba! 2 v0.3.7",
   "published_at": "2026-11-26T02:17:49.000Z",
   "assets": [
     {
       "name": "Tomba2Recomp-v0.3.7-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 142711032,
+      "digest": "sha256:a28dda7b31724247cae7036e5b11c6ddf5ab144aa85eade386ffe2c6463d8eeb",
       "browser_download_url": "https://github.com/mstan/Tomba2Recomp/releases/download/v0.3.7/Tomba2Recomp-v0.3.7-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Tomba2Recomp-v0.3.7-linux-x86_64.AppImage",
+      "size": 122735096,
+      "digest": "sha256:ae0e6e5e6ec9e39b56c18c1cc6a0ea4dd4ed1d63ef27005575957951cb7631f8",
+      "browser_download_url": "https://github.com/mstan/Tomba2Recomp/releases/download/v0.3.7/Tomba2Recomp-v0.3.7-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d0626e8d2eb1f1b30bac37fb1be75dc42b0b2c981b4575c1fc24f1bdaaa650f8\"",
+    "fetched_at": "2026-12-11T07:35:26.480Z",
+    "description": "Tomba! 2: The Evil Swine Return (USA) recompiled for the Sony PlayStation using psxrecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T05:33:09.000Z",
+    "archived": false
+  }
 }

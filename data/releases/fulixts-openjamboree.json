@@ -1,25 +1,35 @@
 {
   "repository": "Fulixts/OpenJamboree",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5d08c29bf36b1e336fb9a31d83eccc060e910283f1e83ff7bc073bd322d99fda\"",
+  "fetched_at": "2026-12-11T13:09:37.097Z",
   "tag_name": "v0.4.15",
-  "name": "v0.4.15",
+  "name": "OpenJamboree v0.4.15",
   "published_at": "2026-12-10T06:51:06.000Z",
   "assets": [
     {
       "name": "OpenJamboree-v0.4.15-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 57290642,
+      "digest": "sha256:b3b26965204b6beca012b89d75caf129a6b1201796e6aaaf73f36f08ad33dee1",
       "browser_download_url": "https://github.com/Fulixts/OpenJamboree/releases/download/v0.4.15/OpenJamboree-v0.4.15-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "OpenJamboree-v0.4.15-Linux-x64.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 28986392,
+      "digest": "sha256:fef3a0307acb6921ece2425a92fe219d791e8f4ee2f1da35e795377f80d1d36a",
       "browser_download_url": "https://github.com/Fulixts/OpenJamboree/releases/download/v0.4.15/OpenJamboree-v0.4.15-Linux-x64.tar.xz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"36c02934f0d45e5d2a1792b5ea8e3d383850f293b530150bce70dfd3e01f0f17\"",
+    "fetched_at": "2026-12-11T07:29:34.271Z",
+    "description": "A static reconciliation of Super Mario Party Jamboree from the Switch. A dumped version of your game is needed for this to work, as the project does not include any assets or trademarked content from Nintendo.",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T11:03:05.000Z",
+    "archived": false
+  }
 }

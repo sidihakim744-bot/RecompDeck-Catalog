@@ -1,25 +1,33 @@
 {
   "repository": "rages4calm/LagoonSNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b97fc23e6cbe126cd810fdbd8f6dad423a18c9f6e75290c62566eb0b8361f3fa\"",
+  "fetched_at": "2026-12-11T13:13:09.926Z",
   "tag_name": "v0.6.12",
-  "name": "v0.6.12",
+  "name": "Lagoon Companion 0.6.12 — RecompLauncher Easy Setup",
   "published_at": "2026-12-07T05:52:10.000Z",
   "assets": [
     {
       "name": "Lagoon-Companion-0.6.12-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 393205417,
+      "digest": "sha256:8a0728f9a7faeba64643bcfbd6f8688ed21a30f3e04ab7d9b50f49ad4e4ae709",
       "browser_download_url": "https://github.com/rages4calm/LagoonSNESRecomp/releases/download/v0.6.12/Lagoon-Companion-0.6.12-win-x64.zip",
       "platform": "windows"
-    },
-    {
-      "name": "Lagoon-Companion-0.5.3-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/rages4calm/LagoonSNESRecomp/releases/download/v0.6.12/Lagoon-Companion-0.5.3-linux-x64.tar.gz",
-      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a814fd782f37ec0aa0382b1c6d8e7547a9389c70c671be3671abd3e3632ce9fb\"",
+    "fetched_at": "2026-12-11T07:38:27.892Z",
+    "description": "Lagoon Companion: native SNES port for Windows/Linux/macOS plus X68000 Enhanced on Windows. Widescreen, zoom, maps, QoL, achievements and in-app Windows updates. Bring your own games. Playthrough: https://www.youtube.com/watch?v=YdY6WtsjzGg",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "lagoon",
+      "native-port",
+      "snesrecomp",
+      "widescreen"
+    ],
+    "pushed_at": "2026-12-07T05:40:15.000Z",
+    "archived": false
+  }
 }

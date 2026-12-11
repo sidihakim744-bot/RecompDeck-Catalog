@@ -1,18 +1,28 @@
 {
   "repository": "Jazzneo/Hulk2008-Recompiler",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f0f67b94b1415fac28aad3248609bec24d66b06ebd13d08148b4ef065e9b4ed5\"",
+  "fetched_at": "2026-12-11T13:10:25.220Z",
   "tag_name": "V1.0.1",
-  "name": "V1.0.1",
+  "name": "# hulk2008 Recompiler 1.0.1",
   "published_at": "2026-12-08T13:35:42.000Z",
   "assets": [
     {
       "name": "hulk2008-recompiler-1.0.1-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 130021740,
+      "digest": "sha256:96284c53808b8e35bf2657268a3202686b63467f7cb65d8697b7fe727463170c",
       "browser_download_url": "https://github.com/Jazzneo/Hulk2008-Recompiler/releases/download/V1.0.1/hulk2008-recompiler-1.0.1-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"15b4fa9bd04699cedb40aa6a2d5e3bbf51bbaaec59358cbf10e7a0c104a08129\"",
+    "fetched_at": "2026-12-11T07:31:39.563Z",
+    "description": "A self-contained recompiler for The Incredible Hulk (2008) on Xbox 360",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T15:54:33.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,43 @@
 {
   "repository": "urxp/dRally",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ca91d59d2a92c425fc6ccea47207b8efca272c26d3f229f550e18ae31c5c807b\"",
+  "fetched_at": "2026-12-11T13:14:59.560Z",
   "tag_name": "v0.2",
-  "name": "v0.2",
+  "name": "dRally-x64",
   "published_at": "2022-01-13T23:11:43.000Z",
   "assets": [
     {
       "name": "dRally_Windows_x64.zip",
-      "size": null,
+      "size": 3106492,
       "digest": null,
       "browser_download_url": "https://github.com/urxp/dRally/releases/download/v0.2/dRally_Windows_x64.zip",
       "platform": "windows"
     },
     {
       "name": "dRally_Linux_x64.zip",
-      "size": null,
+      "size": 855419,
       "digest": null,
       "browser_download_url": "https://github.com/urxp/dRally/releases/download/v0.2/dRally_Linux_x64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9d2855aba73a6f188675d97cd25cc60423d7c6a44ec597ba238278f54fa7c1fd\"",
+    "fetched_at": "2026-12-11T07:42:53.801Z",
+    "description": "Open Source Engine / Death Rally [1996]",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "1996",
+      "code",
+      "death-rally",
+      "game-engine",
+      "linux",
+      "port",
+      "source"
+    ],
+    "pushed_at": "2023-07-26T08:56:53.000Z",
+    "archived": false
+  }
 }

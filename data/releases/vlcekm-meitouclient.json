@@ -1,18 +1,42 @@
 {
   "repository": "VlcekM/MeitouClient",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b9d3b22e630fc3a356a8a810e87ffb53095ca357856122db9b324c2ca1bca19c\"",
+  "fetched_at": "2026-12-11T13:15:08.750Z",
   "tag_name": "launcher-v1.24.1",
-  "name": "launcher-v1.24.1",
+  "name": "Meitou Launcher 1.24.1",
   "published_at": "2026-12-07T00:22:21.000Z",
   "assets": [
     {
       "name": "MeitouLauncher-win-x64-Portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 25768103,
+      "digest": "sha256:b336f59463ecd1b8cfd5157d389914359308ba59446dd214a278ab29b1b05694",
       "browser_download_url": "https://github.com/VlcekM/MeitouClient/releases/download/launcher-v1.24.1/MeitouLauncher-win-x64-Portable.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MeitouLauncher-linux-x64.AppImage",
+      "size": 27314680,
+      "digest": "sha256:2af35deada47c74e8ba2b6d6826f5c5c2c5775d784f7c9cc42fa21e6c554f4a6",
+      "browser_download_url": "https://github.com/VlcekM/MeitouClient/releases/download/launcher-v1.24.1/MeitouLauncher-linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "MeitouLauncher-osx-arm64-Portable.zip",
+      "size": 24439358,
+      "digest": "sha256:6d481cb2662051d98ad6435a4e058a63befd0326ca51e19be57354da06fd146b",
+      "browser_download_url": "https://github.com/VlcekM/MeitouClient/releases/download/launcher-v1.24.1/MeitouLauncher-osx-arm64-Portable.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6149b656198637f2c8114389318c9710d1876c17be9a33637a782e2bbc782f47\"",
+    "fetched_at": "2026-12-11T07:43:16.079Z",
+    "description": "Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.",
+    "homepage": "https://meitou.kenshi.wiki/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T04:14:11.000Z",
+    "archived": false
+  }
 }

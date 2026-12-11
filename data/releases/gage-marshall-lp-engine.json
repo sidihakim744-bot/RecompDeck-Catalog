@@ -1,32 +1,55 @@
 {
   "repository": "gage-marshall/lp-engine",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4a4ccc7322e240b8c5670aee73d6ab6a74a3a2f733d550062ea23c5a659c7fd7\"",
+  "fetched_at": "2026-12-11T13:09:39.282Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "lp-engine 0.1.0",
   "published_at": "2026-10-17T22:00:48.000Z",
   "assets": [
     {
       "name": "LovePlus+-0.1.0-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 16396504,
+      "digest": "sha256:05da6f85b95ebb5110643424c137689e2974a4ba2b27097321267755070027cb",
       "browser_download_url": "https://github.com/gage-marshall/lp-engine/releases/download/v0.1.0/LovePlus%2B-0.1.0-windows-x64.exe",
       "platform": "windows"
     },
     {
       "name": "LovePlus+-0.1.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 7490040,
+      "digest": "sha256:fd57ccb1f6fa7bc5bbf8835ee18f06d89b7404d5a6297c4ad89910c796512ae0",
       "browser_download_url": "https://github.com/gage-marshall/lp-engine/releases/download/v0.1.0/LovePlus%2B-0.1.0-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "LovePlus+-0.1.0-macos.zip",
-      "size": null,
-      "digest": null,
+      "size": 8304898,
+      "digest": "sha256:439cde4349c75454809d2c921d89b8a4f25df8c3b90c6e71ca6a7cbb006dfad8",
       "browser_download_url": "https://github.com/gage-marshall/lp-engine/releases/download/v0.1.0/LovePlus%2B-0.1.0-macos.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"46a012d4b71ad369607b0255e278a036a1c8e66a7a7fd3df021db674bb5eae29\"",
+    "fetched_at": "2026-12-11T07:29:39.758Z",
+    "description": "Native Rust runtime for LovePlus+",
+    "homepage": "https://gage-marshall.github.io/lp-engine/",
+    "license": "MIT",
+    "topics": [
+      "dating-sim",
+      "english-translation",
+      "fan-translation",
+      "game-engine",
+      "game-preservation",
+      "loveplus",
+      "nds",
+      "nintendo-ds",
+      "reverse-engineering",
+      "rust",
+      "visual-novel",
+      "wgpu"
+    ],
+    "pushed_at": "2026-10-18T14:32:42.000Z",
+    "archived": false
+  }
 }

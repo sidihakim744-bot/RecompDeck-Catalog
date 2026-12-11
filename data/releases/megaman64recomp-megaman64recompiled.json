@@ -1,18 +1,42 @@
 {
   "repository": "MegaMan64Recomp/MegaMan64Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c09af655957c4f4e2f5f50fc063241432f026bc538886ea7436c26e42f86b1e2\"",
+  "fetched_at": "2026-12-11T13:11:36.726Z",
   "tag_name": "v0.9.1",
-  "name": "v0.9.1",
+  "name": "Mega Man 64: Recompiled 0.9.1",
   "published_at": "2026-04-30T20:35:04.000Z",
   "assets": [
     {
       "name": "MegaMan64Recompiled-v0.9.1-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 24721093,
+      "digest": "sha256:21e31bda2cb09808c0ed18c63b89faa6c2328c082fd8880c4acbdf3c6390931a",
       "browser_download_url": "https://github.com/MegaMan64Recomp/MegaMan64Recompiled/releases/download/v0.9.1/MegaMan64Recompiled-v0.9.1-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MegaMan64Recompiled-v0.9.1-Flatpak-X64.zip",
+      "size": 9460173,
+      "digest": "sha256:d67a00df95eee121a3a6c9ad49a94664ba122db5d1c96a6c5093e36df697376f",
+      "browser_download_url": "https://github.com/MegaMan64Recomp/MegaMan64Recompiled/releases/download/v0.9.1/MegaMan64Recompiled-v0.9.1-Flatpak-X64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "MegaMan64Recompiled-v0.9.1-macOS.zip",
+      "size": 23688207,
+      "digest": "sha256:d29e9a35616e452eeae1a299b484afabafd164e2aa7d192eba3ee79f5c210a16",
+      "browser_download_url": "https://github.com/MegaMan64Recomp/MegaMan64Recompiled/releases/download/v0.9.1/MegaMan64Recompiled-v0.9.1-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4ce1371f6129b20bf200560f408a5d090f392310747ff3b67b07fbc829cde0f2\"",
+    "fetched_at": "2026-12-11T07:34:33.956Z",
+    "description": "Recompilation of Mega Man 64",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-04-30T20:35:04.000Z",
+    "archived": false
+  }
 }

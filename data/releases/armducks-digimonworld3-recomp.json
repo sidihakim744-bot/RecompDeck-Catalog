@@ -1,25 +1,46 @@
 {
   "repository": "ArmDucks/DigimonWorld3-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3e4aaa0c5b7b8321050272b5968bcba3a4ea05e3856a2410fd7183f7525911ff\"",
+  "fetched_at": "2026-12-11T13:07:51.374Z",
   "tag_name": "v0.0.1",
   "name": "v0.0.1",
   "published_at": "2026-10-22T00:44:40.000Z",
   "assets": [
     {
       "name": "DW3Recomp-v0.0.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 106512704,
+      "digest": "sha256:8cd1367ea7af818bc6adb1013cb6d3b567cc5baac4e96d9b6a7cdbe98fd7458a",
       "browser_download_url": "https://github.com/ArmDucks/DigimonWorld3-Recomp/releases/download/v0.0.1/DW3Recomp-v0.0.1-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "DW3Recomp-v0.0.1-linux-arm64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 98243969,
+      "digest": "sha256:e626e9ff601ca6bb7929047c41ab3496c0202a7d1f587e472eb795fe14ef2eb3",
       "browser_download_url": "https://github.com/ArmDucks/DigimonWorld3-Recomp/releases/download/v0.0.1/DW3Recomp-v0.0.1-linux-arm64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"992a71337a1e015bf3b74037218c7ccc91b40a4078f22b04ba258ba3d2c5aae2\"",
+    "fetched_at": "2026-12-11T07:25:15.163Z",
+    "description": "Static recompilation of Digimon World 3 (PS1) for Windows, Linux and macOS. Widescreen, HD backgrounds, modern settings and gamepad support. Requires your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "d3d1",
+      "digimo",
+      "metal",
+      "playstatio",
+      "ps1",
+      "recomp",
+      "reverse",
+      "sdl3",
+      "static-rec",
+      "vulka"
+    ],
+    "pushed_at": "2026-11-18T04:54:05.000Z",
+    "archived": false
+  }
 }

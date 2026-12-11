@@ -1,18 +1,35 @@
 {
   "repository": "Wrexxial/HarmonyRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7bc4982774a92de10ce0554251ce24cec012e43b86a7163b95b61ae3505b9637\"",
+  "fetched_at": "2026-12-11T13:15:27.048Z",
   "tag_name": "v0.6.0",
-  "name": "v0.6.0",
+  "name": "v0.6.0 – Linux & Steam Deck, widescreen, fullscreen",
   "published_at": "2026-11-08T18:48:30.000Z",
   "assets": [
     {
       "name": "harmonyrecomp-package.zip",
-      "size": null,
-      "digest": null,
+      "size": 25338203,
+      "digest": "sha256:75a7a4273cf7116baae15cb21ff99ce3194950316deebb4eb533296878587814",
       "browser_download_url": "https://github.com/Wrexxial/HarmonyRecomp/releases/download/v0.6.0/harmonyrecomp-package.zip",
       "platform": "windows"
+    },
+    {
+      "name": "harmonyrecomp-linux-package.tar.gz",
+      "size": 19817187,
+      "digest": "sha256:c4eca2f7dca170be1e77bb588c601b2811f19be319794d7fab02d3d70749272c",
+      "browser_download_url": "https://github.com/Wrexxial/HarmonyRecomp/releases/download/v0.6.0/harmonyrecomp-linux-package.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"104c231a40c29caaeb5a6a2a491f6a95de13989e1f476f1213f79e40eb757013\"",
+    "fetched_at": "2026-12-11T13:15:27.048Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-09T23:23:38.000Z",
+    "archived": false
+  }
 }

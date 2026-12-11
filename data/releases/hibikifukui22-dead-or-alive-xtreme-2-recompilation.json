@@ -1,18 +1,28 @@
 {
   "repository": "hibikifukui22/Dead-or-Alive-Xtreme-2-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"984f2eaf9647af515139682385e4a11be5223578d86b85742443bf733d0d1dfc\"",
+  "fetched_at": "2026-12-11T13:10:03.233Z",
   "tag_name": "v1.2.4",
   "name": "v1.2.4",
   "published_at": "2026-12-01T18:31:30.000Z",
   "assets": [
     {
       "name": "DOAX2-Recomp-v1.2.4-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 21090118,
+      "digest": "sha256:b4d830c74a41711b395ed3d3e666402205fe01a943a138e044bc968641ec040b",
       "browser_download_url": "https://github.com/hibikifukui22/Dead-or-Alive-Xtreme-2-Recompilation/releases/download/v1.2.4/DOAX2-Recomp-v1.2.4-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1fd0d1e91354d446c825f15203b86e8b28ea06192b29f7db260b81cffdd516f6\"",
+    "fetched_at": "2026-12-11T07:30:44.762Z",
+    "description": "DOAX 2 Recompilation with RexGlue",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-01T18:51:03.000Z",
+    "archived": false
+  }
 }

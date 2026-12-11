@@ -1,25 +1,42 @@
 {
   "repository": "nxengine/nxengine-evo",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"636eec60dd69445e575c154cfe7873ebd5d9e9eab4d8f8ceb62a19ac13469545\"",
+  "fetched_at": "2026-12-11T13:12:20.390Z",
   "tag_name": "v2.6.5-1",
   "name": "v2.6.5-1",
   "published_at": "2021-07-08T12:01:19.000Z",
   "assets": [
     {
       "name": "NXEngine-Evo-v2.6.5-1-Win64.zip",
-      "size": null,
+      "size": 10902745,
       "digest": null,
       "browser_download_url": "https://github.com/nxengine/nxengine-evo/releases/download/v2.6.5-1/NXEngine-Evo-v2.6.5-1-Win64.zip",
       "platform": "windows"
     },
     {
       "name": "NXEngine-Evo-v2.6.5-1-Linux-x86_64.AppImage",
-      "size": null,
+      "size": 48317632,
       "digest": null,
       "browser_download_url": "https://github.com/nxengine/nxengine-evo/releases/download/v2.6.5-1/NXEngine-Evo-v2.6.5-1-Linux-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "NXEngine-Evo-v2.6.5-1-OSX.dmg",
+      "size": 10164609,
+      "digest": null,
+      "browser_download_url": "https://github.com/nxengine/nxengine-evo/releases/download/v2.6.5-1/NXEngine-Evo-v2.6.5-1-OSX.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"45d28782388f4408016fc3fc7482281847e52c6b1d5d7ab890d005e83673f237\"",
+    "fetched_at": "2026-12-11T07:36:24.278Z",
+    "description": "nxengine refactoring",
+    "homepage": "https://discord.gg/jnwmA7DhQh",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-23T11:02:48.000Z",
+    "archived": false
+  }
 }

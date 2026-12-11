@@ -1,25 +1,35 @@
 {
   "repository": "OpenCommunityEdition/OpenCE",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0600304002f79149b7c510d10d499a3426f30a54c113c861b808d34d9176e7c4\"",
+  "fetched_at": "2026-12-11T13:12:30.520Z",
   "tag_name": "build-534",
-  "name": "build-534",
+  "name": "Build 534 (d75a850)",
   "published_at": "2026-12-09T21:17:00.000Z",
   "assets": [
     {
       "name": "halo-windows-release.zip",
-      "size": null,
-      "digest": null,
+      "size": 20336847,
+      "digest": "sha256:42d9edac23a6d29b444fbeef00012bb396e94735f07894b8105b1b9f8bb5e551",
       "browser_download_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/download/build-534/halo-windows-release.zip",
       "platform": "windows"
     },
     {
       "name": "halo-linux-release.zip",
-      "size": null,
-      "digest": null,
+      "size": 30998610,
+      "digest": "sha256:4493308745627e53472f62b851affd67fffa8bd489216d1463bb8d2415323ae5",
       "browser_download_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/download/build-534/halo-linux-release.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7f88e8d912f4c971dbf8d910a9751208925c0da8dc46477c2ec398991b5386e9\"",
+    "fetched_at": "2026-12-11T07:36:49.600Z",
+    "description": "Halo: Combat Evolved (for original Xbox) ported to Windows, Linux and Android",
+    "homepage": "https://halocombatevolved.com/",
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T06:20:18.000Z",
+    "archived": false
+  }
 }

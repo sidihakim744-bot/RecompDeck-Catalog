@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/duke-nukem-time-to-kill-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"021869a822bcaff364f25760aea43230f8cdfb6773f28e470572a1f518053ab0\"",
+  "fetched_at": "2026-12-11T13:07:33.732Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "duke-nukem-time-to-kill- Recompiled v0.3.8",
   "published_at": "2026-11-15T17:48:09.000Z",
   "assets": [
     {
       "name": "Duke-Nukem-Time-to-Kill-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47976810,
+      "digest": "sha256:a0fa9b4836a26dabf21334cba69a40a95dc26cc914d557ea46cbf3ff35b4e3f7",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/duke-nukem-time-to-kill-recomp/releases/download/v0.3.8/Duke-Nukem-Time-to-Kill-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Duke-Nukem-Time-to-Kill-Recomp-0.3.8-linux-x64.zip",
+      "size": 45781358,
+      "digest": "sha256:6d8397840c50b5726c2a88468a4992d7238b924415fe26a6fea145f55146e08b",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/duke-nukem-time-to-kill-recomp/releases/download/v0.3.8/Duke-Nukem-Time-to-Kill-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Duke-Nukem-Time-to-Kill-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43061885,
+      "digest": "sha256:c6b13f8829654a8ee0305182e0d46361e86c327e9912cb5613d47cab17278147",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/duke-nukem-time-to-kill-recomp/releases/download/v0.3.8/Duke-Nukem-Time-to-Kill-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fd37950c07fb48604fbcae560975f2c83dac0215c0280db4ef24d849786ce08b\"",
+    "fetched_at": "2026-12-11T07:24:32.541Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:20:20.000Z",
+    "archived": false
+  }
 }

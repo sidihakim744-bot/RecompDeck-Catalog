@@ -1,18 +1,39 @@
 {
   "repository": "PC-PORTERS/SplatPC-Splatoon-Native-PC-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"73cf0a21d3ba2940e197e4a9addc62a8d308537640ab919f6bb6ec937d4d76ba\"",
+  "fetched_at": "2026-12-11T13:12:48.233Z",
   "tag_name": "v1.0.11",
-  "name": "v1.0.11",
+  "name": "Splatoon 1 PC Port v1.0.11",
   "published_at": "2026-11-24T18:54:54.000Z",
   "assets": [
     {
       "name": "SplatPC-Builder-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13321022,
+      "digest": "sha256:e05a48610e9c05e3e16cc2522446eedd6f1ad548641119ebf4ad89aa803adc60",
       "browser_download_url": "https://github.com/PC-PORTERS/SplatPC-Splatoon-Native-PC-Port/releases/download/v1.0.11/SplatPC-Builder-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SplatPC-Builder-x86_64.AppImage",
+      "size": 13208056,
+      "digest": "sha256:33e3782e8e293616d969d1b41bcf55f432016cf381ffdfe663c0975237a4a833",
+      "browser_download_url": "https://github.com/PC-PORTERS/SplatPC-Splatoon-Native-PC-Port/releases/download/v1.0.11/SplatPC-Builder-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2894a6366ec14e36fd25095829be8036805ea33579a57fb70c32fbeedf33a174\"",
+    "fetched_at": "2026-12-11T07:37:31.642Z",
+    "description": "SplatPC SPLATOON 1 PORT",
+    "homepage": null,
+    "license": "MPL-2.0",
+    "topics": [
+      "recompilation",
+      "splatoon",
+      "wiiu"
+    ],
+    "pushed_at": "2026-12-10T16:53:35.000Z",
+    "archived": false
+  }
 }

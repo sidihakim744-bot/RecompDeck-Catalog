@@ -1,18 +1,28 @@
 {
   "repository": "Buyukcaglar/TD2",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2adbae23119b3cc5a0f5f388bb4c1f995fe3c373acca954f610d0b98ccf4f8f7\"",
+  "fetched_at": "2026-12-11T13:08:16.129Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "Test Drive II for Windows v1.0",
   "published_at": "2026-10-25T18:56:48.000Z",
   "assets": [
     {
       "name": "TD2-v1.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1825245,
+      "digest": "sha256:6e9e3e7e959e41f375ea343e7110d7599192447eac44662221c6666ed598f03e",
       "browser_download_url": "https://github.com/Buyukcaglar/TD2/releases/download/v1.0/TD2-v1.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2a373bf3a9eb7668b5dfb766b9a718c7104f98b2f9f2297e0d78e86c9acad14b\"",
+    "fetched_at": "2026-12-11T07:26:18.524Z",
+    "description": "Test Drive II (1989) as a native Windows game: EGA, CGA, Hercules and Amiga graphics switchable live, built on the Kylofon SDL3 port",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-29T17:57:23.000Z",
+    "archived": false
+  }
 }

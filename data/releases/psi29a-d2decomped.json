@@ -1,32 +1,42 @@
 {
   "repository": "psi29a/d2decomped",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"de2fea0d8f87602f95c5ac865ccced1d3a187fa486a1d274239fe9d3e7de8ed5\"",
+  "fetched_at": "2026-12-11T13:13:02.122Z",
   "tag_name": "v0.17.0",
-  "name": "v0.17.0",
+  "name": "D2: Decomped - v0.17.0",
   "published_at": "2026-12-10T10:30:37.000Z",
   "assets": [
     {
       "name": "d2d-0.17.0-Windows-AMD64.zip",
-      "size": null,
-      "digest": null,
+      "size": 86277772,
+      "digest": "sha256:4e64dfab5c6fde874b685ea9c4ad323e24ad6768194eee2f489e9e1ed0830b56",
       "browser_download_url": "https://github.com/psi29a/d2decomped/releases/download/v0.17.0/d2d-0.17.0-Windows-AMD64.zip",
       "platform": "windows"
     },
     {
       "name": "d2d-v0.17.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 295221752,
+      "digest": "sha256:534b820b5651326d18bcfabf505d5533a2855b384d8f50cf53c2377a7df6872e",
       "browser_download_url": "https://github.com/psi29a/d2decomped/releases/download/v0.17.0/d2d-v0.17.0-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "d2d-0.17.0-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 43326051,
+      "digest": "sha256:1441754eca0e4323179f9b4f7ac2426bf5e7aa152279c2aad4560ebfbe20aa6b",
       "browser_download_url": "https://github.com/psi29a/d2decomped/releases/download/v0.17.0/d2d-0.17.0-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ead586a5be305535887652f7550273c1a3d6d154da01a769f825b465222ebbcb\"",
+    "fetched_at": "2026-12-11T07:38:07.128Z",
+    "description": "Diablo 2: Decomped",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T23:50:02.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "meathax/inthehunt",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9fed5076571291b25d55c21b5caac49b4c838e2394b086aec3d054c4140fb97d\"",
+  "fetched_at": "2026-12-11T13:11:36.126Z",
   "tag_name": "v0.9.22",
-  "name": "v0.9.22",
+  "name": "In the Hunt v0.9.22",
   "published_at": "2026-11-27T05:14:10.000Z",
   "assets": [
     {
       "name": "InTheHunt-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16923793,
+      "digest": "sha256:e1e745970492fe4b4b4f3a2aad8a8154955bb0f318a375d380da67feffd47eef",
       "browser_download_url": "https://github.com/meathax/inthehunt/releases/download/v0.9.22/InTheHunt-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ea003cdb1f290afc59592986b5b0e5009cc71cd4bc053c5253f6c9e87cb7b7ca\"",
+    "fetched_at": "2026-12-11T07:34:32.066Z",
+    "description": "Native Windows decompilation of In the Hunt, work in progress",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-27T05:14:05.000Z",
+    "archived": false
+  }
 }

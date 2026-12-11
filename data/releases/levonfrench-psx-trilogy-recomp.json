@@ -1,25 +1,35 @@
 {
   "repository": "LevonFrench/PSX-Trilogy-Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:09.282Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "PSX Trilogy Recomp 0.2.0 - Windows and Linux",
   "published_at": "2026-09-08T07:15:35.000Z",
   "assets": [
     {
       "name": "PSXTrilogyRecomp-0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 198744611,
+      "digest": "sha256:87949a2b7f305c20f46c62a6d1679d3782911dca3bf7d9bf8ca2038b10bd7b44",
       "browser_download_url": "https://github.com/LevonFrench/PSX-Trilogy-Recomp/releases/download/v0.2.0/PSXTrilogyRecomp-0.2.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "PSXTrilogyRecomp-0.2.0-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 112706729,
+      "digest": "sha256:27abbabbd9d458f7440bdc435c54111cd9044b1ab2c9b3a7527427d9f53d5ef7",
       "browser_download_url": "https://github.com/LevonFrench/PSX-Trilogy-Recomp/releases/download/v0.2.0/PSXTrilogyRecomp-0.2.0-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4c253a7b5fd7aa1782e3007366c6752ffe6b32bdac8b0163bf0f6b419289b74d\"",
+    "fetched_at": "2026-12-11T07:33:27.191Z",
+    "description": "A PSX Recomp Trilogy of Three Trilogy Games",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-09-08T07:08:48.000Z",
+    "archived": false
+  }
 }

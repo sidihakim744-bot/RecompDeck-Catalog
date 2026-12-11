@@ -1,18 +1,57 @@
 {
   "repository": "OpenLoco/OpenLoco",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"be854b887bc5fca0d26fd61dc5039a9c8672933ad690bcc6c060d60999049cb5\"",
+  "fetched_at": "2026-12-11T13:12:33.206Z",
   "tag_name": "v26.12",
   "name": "v26.12",
   "published_at": "2026-12-06T12:22:32.000Z",
   "assets": [
     {
       "name": "OpenLoco-v26.12-windows-portable-win32.zip",
-      "size": null,
-      "digest": null,
+      "size": 19698218,
+      "digest": "sha256:5e793c3b4b5126bcb83eee002ca3766ea35bc63402a989b433a68140079b3393",
       "browser_download_url": "https://github.com/OpenLoco/OpenLoco/releases/download/v26.12/OpenLoco-v26.12-windows-portable-win32.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenLoco-v26.12-linux-x64.AppImage",
+      "size": 21613048,
+      "digest": "sha256:8320f391625c8b1605dcafeda6f354c3ee9db3efbcc54f70192e6df7aab95afe",
+      "browser_download_url": "https://github.com/OpenLoco/OpenLoco/releases/download/v26.12/OpenLoco-v26.12-linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenLoco-v26.12-macos-arm64.zip",
+      "size": 21726353,
+      "digest": "sha256:6fad2ab01b91200f297acae07f7a28419fb1389c11e61ed341bea8c85a4e5340",
+      "browser_download_url": "https://github.com/OpenLoco/OpenLoco/releases/download/v26.12/OpenLoco-v26.12-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"99a89fef3d70759fbcd6258829553ae7643dcf16d3515b487d3fc3bb37cf3dd1\"",
+    "fetched_at": "2026-12-11T07:36:55.684Z",
+    "description": "An open source re-implementation of Chris Sawyer's Locomotion",
+    "homepage": "https://openloco.io/",
+    "license": "MIT",
+    "topics": [
+      "c-plus-plus",
+      "cmake",
+      "game",
+      "hacktoberfest",
+      "help-wanted",
+      "linux",
+      "locomotion",
+      "macos",
+      "sdl2",
+      "simulation",
+      "trains",
+      "transport",
+      "transport-tycoon",
+      "windows"
+    ],
+    "pushed_at": "2026-12-09T15:46:40.000Z",
+    "archived": false
+  }
 }

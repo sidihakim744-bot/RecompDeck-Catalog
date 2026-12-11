@@ -1,18 +1,40 @@
 {
   "repository": "atsb/BurgerDoom",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d57d52554abc2ad49402e4c4d3b35dc275fd58cbe11d244260cc1e7e2226e432\"",
+  "fetched_at": "2026-12-11T13:07:55.803Z",
   "tag_name": "2.0.0",
-  "name": "2.0.0",
+  "name": "Burger Doom 2.0.0 Released!",
   "published_at": "2026-09-14T19:07:18.000Z",
   "assets": [
     {
       "name": "DOOM3DO-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1245395,
+      "digest": "sha256:5f4728231c3c59423542975e10853e100b99f81abce05005fb4ecb67368dba1d",
       "browser_download_url": "https://github.com/atsb/BurgerDoom/releases/download/2.0.0/DOOM3DO-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DOOM3DO-x86_64.AppImage",
+      "size": 102263288,
+      "digest": "sha256:e89e0f3afc9e56c84b16b6d8019d7c1e1ee5b98afc03985748d29970ab474a86",
+      "browser_download_url": "https://github.com/atsb/BurgerDoom/releases/download/2.0.0/DOOM3DO-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c7ace2d31271747b200ca2d698aed7563f1fbe26a74d82bbb1eb7317d80e3d75\"",
+    "fetched_at": "2026-12-11T07:25:25.210Z",
+    "description": "A faithful port of the original Doom 3DO code.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "3do",
+      "3dodoom",
+      "doom",
+      "doom3do"
+    ],
+    "pushed_at": "2026-09-22T10:12:57.000Z",
+    "archived": false
+  }
 }

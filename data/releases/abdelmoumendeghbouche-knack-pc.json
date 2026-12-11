@@ -1,18 +1,41 @@
 {
   "repository": "AbdelmoumenDeghbouche/knack_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"294bb07c793496037cbbe0c3f3214f70fba291c84429819804bba19f393ef4cc\"",
+  "fetched_at": "2026-12-11T13:07:18.626Z",
   "tag_name": "v0.1.18",
-  "name": "v0.1.18",
+  "name": "Knack v0.1.18 - Linux: Check for updates",
   "published_at": "2026-12-07T14:54:24.000Z",
   "assets": [
     {
       "name": "knack-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 78648904,
+      "digest": "sha256:a179760955b807c8fd6f982ad91661a090be4f0e1f2b073e1414e9f88b6a7b07",
       "browser_download_url": "https://github.com/AbdelmoumenDeghbouche/knack_pc/releases/download/v0.1.18/knack-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "knack-x86_64.AppImage",
+      "size": 137177592,
+      "digest": "sha256:dea3f360aec441a9a96de52f5c37e8a265b0984b7ff537af7750e8fab1f55055",
+      "browser_download_url": "https://github.com/AbdelmoumenDeghbouche/knack_pc/releases/download/v0.1.18/knack-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8bf88f7b965c7a012d72af86d7f94b497113bcc09311ab5de097889ce0f663a4\"",
+    "fetched_at": "2026-12-11T07:23:55.960Z",
+    "description": "Native PC port of Knack (PS4): the game's own x86-64 code runs on the PC, with a PS4 runtime and the shadPS4 Vulkan video core. No emulator. 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "knack",
+      "pc-port",
+      "ps4",
+      "shadps4",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-07T14:54:23.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,37 @@
 {
   "repository": "tsapZ/GiantsRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.9.0-beta.2",
-  "name": "v0.9.0-beta.2",
-  "published_at": "2026-12-07T19:17:34.000Z",
+  "fetched_at": "2026-12-11T13:14:50.167Z",
+  "tag_name": "v0.9.0-beta.6",
+  "name": "Giants Recompiled 0.9.0-beta.6",
+  "published_at": "2026-12-11T09:33:41.000Z",
   "assets": [
     {
-      "name": "GiantsRecompSetup-0.9.0-beta.2.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.9.0-beta.2/GiantsRecompSetup-0.9.0-beta.2.exe",
+      "name": "GiantsRecompSetup-0.9.0-beta.6.exe",
+      "size": 15626120,
+      "digest": "sha256:b2f08b4c34bc7474a23c22eaeb070e539ba08f9ff97733da3e3e3e31e8d02dd9",
+      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.9.0-beta.6/GiantsRecompSetup-0.9.0-beta.6.exe",
       "platform": "windows"
-    },
-    {
-      "name": "GiantsRecomp-linux-amd64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.9.0-beta.2/GiantsRecomp-linux-amd64.tar.gz",
-      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b82f8fabf81373667811fe4dc57fa21e0e1fc90003cf683c5d135e65041a276f\"",
+    "fetched_at": "2026-12-11T07:42:33.808Z",
+    "description": "Unofficial native Windows port of Skylanders: Giants (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "pc-port",
+      "portal-of-power",
+      "recompilation",
+      "rexglue",
+      "skylanders",
+      "static-recompilation",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-10T09:02:41.000Z",
+    "archived": false
+  }
 }

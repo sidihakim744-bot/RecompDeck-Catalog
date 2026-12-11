@@ -1,18 +1,38 @@
 {
   "repository": "segovia-no/GH3-macOS-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"496edf63153d33ed81ed01a20d8ef5a6eddbca6e48d94bd7b960194ac1e8001a\"",
+  "fetched_at": "2026-12-11T13:13:40.975Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "v0.1.0 — First playable",
   "published_at": "2026-11-09T23:27:10.000Z",
   "assets": [
     {
       "name": "GH3-Builder-0.1.0-macOS26-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8525353,
+      "digest": "sha256:96c027a6d672023fa9110e10cea4d2c42b8bd922ff2743b72929c357f958dd05",
       "browser_download_url": "https://github.com/segovia-no/GH3-macOS-Recomp/releases/download/v0.1.0/GH3-Builder-0.1.0-macOS26-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c87c74569889559cdd8cd8cc3e636608216a17d1b2ea27ad7a456849fa2449db\"",
+    "fetched_at": "2026-12-11T07:39:42.926Z",
+    "description": "Native port of Guitar Hero III (PC) for Apple Silicon Macs. Static recompilation built from your own copy, on SwARc: Metal at 120 fps, Xbox 360 wireless guitars without a driver.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "apple-silicon",
+      "game-preservation",
+      "guitar-hero",
+      "macos",
+      "metal",
+      "recompilation",
+      "reverse-engineering",
+      "sdl3",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-09T23:23:19.000Z",
+    "archived": false
+  }
 }

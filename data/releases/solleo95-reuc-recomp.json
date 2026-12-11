@@ -1,18 +1,35 @@
 {
   "repository": "solleo95/reuc-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"66443374115ab8cc8b468bf2c6908738df6bd2c6c06690d8a334c529cbb4af72\"",
+  "fetched_at": "2026-12-11T13:13:55.402Z",
   "tag_name": "0.4.1",
-  "name": "0.4.1",
+  "name": "v0.4.1",
   "published_at": "2026-11-15T03:28:22.000Z",
   "assets": [
     {
       "name": "UC-Windows-0.4.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 141497435,
+      "digest": "sha256:cc9bfe04b610ed84b52b9e491dbe9fe00fcff923aeb96a4d0e339805ec9cd09c",
       "browser_download_url": "https://github.com/solleo95/reuc-recomp/releases/download/0.4.1/UC-Windows-0.4.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "UC-Linux-0.4.1.zip",
+      "size": 36305933,
+      "digest": "sha256:336bf406671b4784187a13cc8769c56877e0d0117998d4411b39a47d75ba7b3e",
+      "browser_download_url": "https://github.com/solleo95/reuc-recomp/releases/download/0.4.1/UC-Linux-0.4.1.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"eec845c9d80cea15a35737a3b6d124c213baec4724198384e63540b23e80808a\"",
+    "fetched_at": "2026-12-11T07:40:18.299Z",
+    "description": "Resident Evil: The Umbrella Chronicles running natively on Windows, Linux and Steam Deck: unlocked FPS, mouse aiming, DLSS / FSR 3.1 + frame generation, ray-traced shadows, HDR, Lua/JS/DLL mods, online co-op. Bring your own NTSC-U (RBUE08) image.",
+    "homepage": "https://discord.gg/njy2CqecyY",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-15T03:28:22.000Z",
+    "archived": false
+  }
 }

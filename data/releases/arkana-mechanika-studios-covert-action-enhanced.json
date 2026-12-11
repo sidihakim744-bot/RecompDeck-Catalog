@@ -1,25 +1,35 @@
 {
   "repository": "Arkana-Mechanika-Studios/covert-action-enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ed169084a40f063180bae997e2c155eee6175694e37af6347c96933244b5d836\"",
+  "fetched_at": "2026-12-11T13:07:50.592Z",
   "tag_name": "v1.4.0",
-  "name": "v1.4.0",
+  "name": "Covert Action 1.4.0",
   "published_at": "2026-12-08T22:45:43.000Z",
   "assets": [
     {
       "name": "CovertAction-1.4.0-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 34629039,
+      "digest": "sha256:9bb8d8db0edfe4c0489da53b57cfd16749fe0ca3d04959aa665029b7ce9c5343",
       "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/covert-action-enhanced/releases/download/v1.4.0/CovertAction-1.4.0-win-x64.zip",
       "platform": "windows"
     },
     {
       "name": "CovertAction-1.4.0-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 35051110,
+      "digest": "sha256:171767c3f6e46aec5cc05b419af3033fc753fccb472991fe3e553b9be2531c23",
       "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/covert-action-enhanced/releases/download/v1.4.0/CovertAction-1.4.0-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c466d2dbdbee03de9fb46d3f1e918af796e55f83998a67b48bfaa4d21c82c59e\"",
+    "fetched_at": "2026-12-11T07:25:12.803Z",
+    "description": "Sid Meier's Covert Action (1990) rewritten in C# as a native Windows program, faithful to the original. Bring your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T22:23:53.000Z",
+    "archived": false
+  }
 }

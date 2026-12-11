@@ -1,18 +1,28 @@
 {
   "repository": "amritadyne/gallian-chronicles",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"36df3b55a982fa55746ae2867c34baa989c7e7fe520b0bdbb43919b0c9fd17de\"",
+  "fetched_at": "2026-12-11T13:07:43.604Z",
   "tag_name": "v1.0.4",
-  "name": "v1.0.4",
+  "name": "Gallian Chronicles 1.0.4",
   "published_at": "2026-12-09T19:48:56.000Z",
   "assets": [
     {
       "name": "GallianChronicles-v1.0.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 211684352,
+      "digest": "sha256:ff1f4d54e077f1eb41afe705a63cc644fd89ba2289d1f5134cf24162dd29ad41",
       "browser_download_url": "https://github.com/amritadyne/gallian-chronicles/releases/download/v1.0.4/GallianChronicles-v1.0.4-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"355b92d5dbb6693638b7e9d2fd540b3afe08c7d254f9e946f35d0d8aa8c223ea\"",
+    "fetched_at": "2026-12-11T07:24:55.832Z",
+    "description": "Native Windows ports of Valkyria Chronicles II and III (PSP) - bring your own disc images",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-09T19:48:55.000Z",
+    "archived": false
+  }
 }

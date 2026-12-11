@@ -1,18 +1,28 @@
 {
   "repository": "mstan/wii-menu-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"766cd48802bb5fa92e2504f99307ae01985537615948ee0e85c56f8496a4c9bd\"",
+  "fetched_at": "2026-12-11T13:11:58.519Z",
   "tag_name": "v0.1.4-unify.1",
-  "name": "v0.1.4-unify.1",
+  "name": "Wii Menu v0.1.4-unify.1",
   "published_at": "2026-12-06T05:52:29.000Z",
   "assets": [
     {
       "name": "WiiMenuRecomp-windows-x86_64-v0.1.4-unify.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 87615120,
+      "digest": "sha256:d2e3350749bd916af045eef5b96e195beeac88b8bc6807bd734879acb554f570",
       "browser_download_url": "https://github.com/mstan/wii-menu-recomp/releases/download/v0.1.4-unify.1/WiiMenuRecomp-windows-x86_64-v0.1.4-unify.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c6524de07fe48efefa020b341171d3302a31c9b8d3461603fef8822340cf7a6f\"",
+    "fetched_at": "2026-12-11T07:35:28.487Z",
+    "description": "Native Wii Menu consumer with adaptive layout; wiillr engine submodule",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T03:19:34.000Z",
+    "archived": false
+  }
 }

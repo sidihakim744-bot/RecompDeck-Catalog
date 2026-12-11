@@ -1,18 +1,28 @@
 {
   "repository": "DuckyNerdball/sr2-recomp-release",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7e2a14ccb4ba4fd7c50be3fc63e407a79503ba1f25f7f51699484b7890fb5e99\"",
+  "fetched_at": "2026-12-11T13:09:10.373Z",
   "tag_name": "v0.1.2",
   "name": "v0.1.2",
   "published_at": "2026-12-06T19:14:41.000Z",
   "assets": [
     {
       "name": "SR2-Recomp-v0.1.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8418,
+      "digest": "sha256:b80daefed90b05b629c1fd5f37ef29bbe194f34a171f28aa4acb8d70fdebd9cc",
       "browser_download_url": "https://github.com/DuckyNerdball/sr2-recomp-release/releases/download/v0.1.2/SR2-Recomp-v0.1.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5454b4155b8c0db801a5812a0f4ba7a7daa99e437f1ef4b816067ab762487cb6\"",
+    "fetched_at": "2026-12-11T07:28:26.052Z",
+    "description": "Saints Row 2 (Xbox 360) PC recompilation: build scripts and RecompLauncher setup. No game files.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T19:14:37.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "fabiangreffrath/taradino",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1f69d8b3d84a722b1691ac10d04e13e0d0eac51fe5ddb57def7e696781eb5df9\"",
+  "fetched_at": "2026-12-11T13:09:27.324Z",
   "tag_name": "20261129",
-  "name": "20261129",
+  "name": "Taradino 2026.11.29",
   "published_at": "2026-11-29T09:59:26.000Z",
   "assets": [
     {
       "name": "taradino-2026.11.29-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1467231,
+      "digest": "sha256:fcafa0a0e3929a8d25e5c46585fe3930aa1c8624f43047e08ad9651d59c4ed11",
       "browser_download_url": "https://github.com/fabiangreffrath/taradino/releases/download/20261129/taradino-2026.11.29-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2ea452cd3e439c3f7af2afce6d2ca135b78e5849a74f46d8a9f1a13c295451b3\"",
+    "fetched_at": "2026-12-11T07:29:08.842Z",
+    "description": "SDL2-Port of Rise of the Triad",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-01T14:37:58.000Z",
+    "archived": false
+  }
 }

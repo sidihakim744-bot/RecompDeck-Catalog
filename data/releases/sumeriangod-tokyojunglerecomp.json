@@ -1,18 +1,28 @@
 {
   "repository": "sumeriangod/TokyoJungleRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b85eabf08b32d8dac226fb3b4f55143d6725a3c6e26f6d51e2d3e40643e931c4\"",
+  "fetched_at": "2026-12-11T13:14:11.424Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "v0.3.0 — European release, new launcher, SMAA",
   "published_at": "2026-12-09T12:29:32.000Z",
   "assets": [
     {
       "name": "TokyoJungle-Recomp-v0.3.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 137527505,
+      "digest": "sha256:acf6bb786b00d6548e9cfa3b75e28d593175c23c44c90b72daf792cf5c49b02d",
       "browser_download_url": "https://github.com/sumeriangod/TokyoJungleRecomp/releases/download/v0.3.0/TokyoJungle-Recomp-v0.3.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"32cdc65499a1cf5fbe4241c4fd80fc6d28ee26575078de1e1da095345059046a\"",
+    "fetched_at": "2026-12-11T07:40:57.223Z",
+    "description": "Tokyo Jungle Recomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T20:50:40.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "khorne-hub/3u-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"41bb4cacb60b8833590cef68108ae7ae229645bd71cfe85dfee211a0b2019ef5\"",
+  "fetched_at": "2026-12-11T13:10:56.228Z",
   "tag_name": "v1.0.2.7",
-  "name": "v1.0.2.7",
+  "name": "1.0.2.7",
   "published_at": "2026-12-10T02:35:08.000Z",
   "assets": [
     {
       "name": "MH3U-PC-1.0.2.7.zip",
-      "size": null,
-      "digest": null,
+      "size": 9802622,
+      "digest": "sha256:2f950b380f7539c2505aa7b2cc047abea2503d68cf9a64165e32da4730ddfed0",
       "browser_download_url": "https://github.com/khorne-hub/3u-native/releases/download/v1.0.2.7/MH3U-PC-1.0.2.7.zip",
       "platform": "windows"
     },
     {
       "name": "MH3U-1.0.2.7.apk",
-      "size": null,
-      "digest": null,
+      "size": 8842387,
+      "digest": "sha256:416df5e7528f244af2dc589cb5ee863354ebfd28d71cb2fde1115c988196d6b7",
       "browser_download_url": "https://github.com/khorne-hub/3u-native/releases/download/v1.0.2.7/MH3U-1.0.2.7.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4456f63f56d251b7358dfd3995e97dcdbbe9dcff2bf29765ab8bcfc9eb580871\"",
+    "fetched_at": "2026-12-11T07:32:55.819Z",
+    "description": "Monster Hunter 3 Ultimate recompiled to native code for Android and PC. Bring your own copy of the game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T02:35:02.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,20 @@
 {
   "repository": "mstan/SuperMarioWorldRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "snes-unify-20261205",
-  "name": "snes-unify-20261205",
-  "published_at": "2026-12-05T21:28:47.000Z",
-  "assets": [
-    {
-      "name": "smw-0.15.14-snes-unify-windows-x86_64-complete-notices.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/SuperMarioWorldRecomp/releases/download/snes-unify-20261205/smw-0.15.14-snes-unify-windows-x86_64-complete-notices.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "SuperMarioWorldRecomp-linux-0.15.14-x86_64.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mstan/SuperMarioWorldRecomp/releases/download/snes-unify-20261205/SuperMarioWorldRecomp-linux-0.15.14-x86_64.AppImage",
-      "platform": "linux"
-    }
-  ],
-  "source": "upstream-import"
+  "etag": "W/\"7c4a48a42a02782f4789f112da49176b1b94cb63c75dbd00a9e2ab889517a076\"",
+  "fetched_at": "2026-12-11T13:11:57.122Z",
+  "tag_name": "v0.15.17",
+  "name": "Super Mario World v0.15.17",
+  "published_at": "2026-12-09T18:21:21.000Z",
+  "assets": [],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8799764adc1e092c24ddff0d078f56b2e7dcb511ce1eafa25ed2eee8e087a2e3\"",
+    "fetched_at": "2026-12-11T07:35:24.951Z",
+    "description": "Super Mario World recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T18:21:20.000Z",
+    "archived": false
+  }
 }

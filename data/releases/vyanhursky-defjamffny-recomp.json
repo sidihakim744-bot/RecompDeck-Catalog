@@ -1,18 +1,61 @@
 {
   "repository": "vyanhursky/DefJamFFNY-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b069589cfc11a6079866082ff2a17c980cb2f4c0b840c051620f337687bd617f\"",
+  "fetched_at": "2026-12-11T13:15:12.030Z",
   "tag_name": "v1.3.2",
-  "name": "v1.3.2",
+  "name": "Def Jam: Fight for NY — Recompiled v1.3.2",
   "published_at": "2026-12-06T22:09:52.000Z",
   "assets": [
     {
       "name": "DefJamRecompiled-1.3.2-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 155492352,
+      "digest": "sha256:38ac7da2fcc370019a95fe9cc9ac2ba22a97c3496835f3c18af9dd044764e84f",
       "browser_download_url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.2/DefJamRecompiled-1.3.2-windows-x64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "DefJamRecompiled-1.3.2-linux-x86_64.AppImage",
+      "size": 205167096,
+      "digest": "sha256:03374ed033205dd1c9fe98b7253b28cde8b9c83bbccd33c51ce3aa7b611b8182",
+      "browser_download_url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.2/DefJamRecompiled-1.3.2-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "DefJamRecompiled-1.3.2-macos-arm64.zip",
+      "size": 72345150,
+      "digest": "sha256:4c34ced8e6e3ecfa1ab322143995c106bc8e370e288ce056e19f717530939fd4",
+      "browser_download_url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.2/DefJamRecompiled-1.3.2-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"85242f7c15787957d87f5d5d562dd6f042455cf9c7dd739ccc59eb649578b461\"",
+    "fetched_at": "2026-12-11T07:43:24.273Z",
+    "description": "Def Jam: Fight for NY PC port — static recompilation of the original Xbox game for native Windows and macOS (Direct3D 11 / Vulkan). Bring your own game dump.",
+    "homepage": "https://vyanhursky.github.io/DefJamFFNY-recomp/",
+    "license": null,
+    "topics": [
+      "apple-silicon",
+      "cpp",
+      "def-jam",
+      "def-jam-fight-for-ny",
+      "direct3d11",
+      "game-port",
+      "game-preservation",
+      "macos",
+      "native-port",
+      "original-xbox",
+      "pc-port",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "xbox",
+      "xbox-recompilation"
+    ],
+    "pushed_at": "2026-12-06T22:14:26.000Z",
+    "archived": false
+  }
 }

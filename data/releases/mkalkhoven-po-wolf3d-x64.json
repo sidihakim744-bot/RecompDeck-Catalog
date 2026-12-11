@@ -1,18 +1,43 @@
 {
   "repository": "mkalkhoven-po/wolf3d-x64",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2e978a1c5deaed59fdd30c53991b5cf18e448ffc5f656a3a8407cf4c01414858\"",
+  "fetched_at": "2026-12-11T13:11:43.606Z",
   "tag_name": "v0.9.0",
-  "name": "v0.9.0",
+  "name": "Wolf3D x64 0.9.0",
   "published_at": "2026-10-11T19:17:20.000Z",
   "assets": [
     {
       "name": "wolf3d-x64-0.9.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1275449,
+      "digest": "sha256:c20308fff54ce7b9f73611cbd0c374543c36e80d3192d8afb94ce87c18f64cd2",
       "browser_download_url": "https://github.com/mkalkhoven-po/wolf3d-x64/releases/download/v0.9.0/wolf3d-x64-0.9.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "wolf3d-x64-0.9.0-linux-x64.tar.gz",
+      "size": 160792,
+      "digest": "sha256:08308ab0f0c7fcd7e5b9fa53f1834ac7d88659c32ef5a77eda84d63c9fd83f9b",
+      "browser_download_url": "https://github.com/mkalkhoven-po/wolf3d-x64/releases/download/v0.9.0/wolf3d-x64-0.9.0-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3768c827ed2cfad4d463002a45e4056e21485464b56531523885525c55aa13dc\"",
+    "fetched_at": "2026-12-11T07:34:50.314Z",
+    "description": "A faithful x64 port of the 1992 Wolfenstein 3-D engine from id's original source: fixed point, 70 Hz, original AI, renderer and screens. Bring your own game files: the shareware or the full version.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "c",
+      "fixed-point",
+      "opl2",
+      "retro-gaming",
+      "sdl2",
+      "source-port",
+      "wolfenstein-3d"
+    ],
+    "pushed_at": "2026-12-10T23:04:21.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,48 @@
 {
   "repository": "Try/OpenGothic",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.92",
-  "name": "v0.92",
-  "published_at": "2026-05-17T18:25:05.000Z",
+  "fetched_at": "2026-12-11T13:14:49.255Z",
+  "tag_name": "opengothic-v1.0.4259",
+  "name": "opengothic-v1.0.4259",
+  "published_at": "2026-12-10T20:47:08.000Z",
   "assets": [
     {
-      "name": "opengothic_1.0.3756_win_x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Try/OpenGothic/releases/download/v0.92/opengothic_1.0.3756_win_x64.zip",
+      "name": "opengothic_1.0.4259_win_x64.zip",
+      "size": 254403676,
+      "digest": "sha256:0b7765a6a2e7c42214d21f3ec1b1599e5474ef171bf53c05dea0f731e91576db",
+      "browser_download_url": "https://github.com/Try/OpenGothic/releases/download/opengothic-v1.0.4259/opengothic_1.0.4259_win_x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "opengothic_1.0.4259_linux_x64.zip",
+      "size": 109984072,
+      "digest": "sha256:8f76e8af4997e9dbcfdea1c966e8cea9c1035590a1681c8476ee35be9faa3470",
+      "browser_download_url": "https://github.com/Try/OpenGothic/releases/download/opengothic-v1.0.4259/opengothic_1.0.4259_linux_x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "opengothic_1.0.4259_osx_arm64.zip",
+      "size": 19170929,
+      "digest": "sha256:8d5e9059b2e95933cca1426274715f0f6b807af422b86b496f39c1d9d4e7dd5b",
+      "browser_download_url": "https://github.com/Try/OpenGothic/releases/download/opengothic-v1.0.4259/opengothic_1.0.4259_osx_arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6cec1d40544d990fa00f2bbde4ec1f72453e715b1613a18b50b00428ea088dc1\"",
+    "fetched_at": "2026-12-11T07:42:32.222Z",
+    "description": "Reimplementation of Gothic 2 Notr",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "gothic",
+      "gothic2",
+      "remake",
+      "rpg-engine",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-10T20:37:10.000Z",
+    "archived": false
+  }
 }

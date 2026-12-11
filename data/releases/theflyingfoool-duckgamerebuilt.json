@@ -1,25 +1,35 @@
 {
   "repository": "TheFlyingFoool/DuckGameRebuilt",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"412654fb101de535584368b9a069b9fed10965c5ae7a8dc0f485209c92abc631\"",
+  "fetched_at": "2026-12-11T13:14:34.972Z",
   "tag_name": "v1.4.8.5",
   "name": "v1.4.8.5",
   "published_at": "2026-11-13T02:12:15.000Z",
   "assets": [
     {
       "name": "DuckGameRebuilt.zip",
-      "size": null,
-      "digest": null,
+      "size": 200077192,
+      "digest": "sha256:2f7c6039242ac8e1a58b647e0c4826ca91d31281d0b25451d0da907f09cba7df",
       "browser_download_url": "https://github.com/TheFlyingFoool/DuckGameRebuilt/releases/download/v1.4.8.5/DuckGameRebuilt.zip",
       "platform": "windows"
     },
     {
       "name": "DuckGameRebuilt.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 228641272,
+      "digest": "sha256:c4ade610b2621b0ac523c5db72efdd9e1332c1243e60cedf695bfae55df94586",
       "browser_download_url": "https://github.com/TheFlyingFoool/DuckGameRebuilt/releases/download/v1.4.8.5/DuckGameRebuilt.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"16b1ceaf9df8be9df7ff1bd270d63e98cd927672d0129331477e8ca05d2676df\"",
+    "fetched_at": "2026-12-11T07:41:56.486Z",
+    "description": "Duck Game decompiled & rebuilt with some added features,",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T02:05:11.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,34 @@
 {
   "repository": "jaylikesbunda/MindOverMutant-Wiicompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e4d73acbe78433e3e19301dd2d13c3ba22781f17eded46ed1d25847a8328603e\"",
+  "fetched_at": "2026-12-11T13:10:24.267Z",
   "tag_name": "v0.1.2",
   "name": "v0.1.2",
   "published_at": "2026-11-15T02:53:12.000Z",
   "assets": [
     {
       "name": "MoMLauncher-0.1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 308149237,
+      "digest": "sha256:5909bf922f3b1737f8b013f0b16895f029d38e0381beda5751bcf2d9de84dd6d",
       "browser_download_url": "https://github.com/jaylikesbunda/MindOverMutant-Wiicompiled/releases/download/v0.1.2/MoMLauncher-0.1.2-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d2c17a167ae56ddffb4b5d04214cc57038fb9ec98076d40b51eec304a3baac91\"",
+    "fetched_at": "2026-12-11T07:31:37.808Z",
+    "description": "Static recompilation of Crash: Mind over Mutant (Wii) for Windows.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "crash-bandicoot",
+      "mind-over-mutant",
+      "recompilation",
+      "wii",
+      "windows"
+    ],
+    "pushed_at": "2026-11-17T00:26:19.000Z",
+    "archived": false
+  }
 }

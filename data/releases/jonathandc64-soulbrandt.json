@@ -1,18 +1,42 @@
 {
   "repository": "JonathanDC64/Soulbrandt",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"63fd3bbb035881cacd3c3664b2d33649b6cceecf72aee81777c536d903202e55\"",
+  "fetched_at": "2026-12-11T13:10:37.623Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "Soulbrandt 0.2.1 (alpha)",
   "published_at": "2026-11-28T20:23:47.000Z",
   "assets": [
     {
       "name": "DemonsSoulsRecomp-0.2.1-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 13169514,
+      "digest": "sha256:bb64e312952ed2c10be72009ad589697d342c0684c58534333e544309a7af349",
       "browser_download_url": "https://github.com/JonathanDC64/Soulbrandt/releases/download/v0.2.1/DemonsSoulsRecomp-0.2.1-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DemonsSoulsRecomp-0.2.1-linux.tar.xz",
+      "size": 13385140,
+      "digest": "sha256:37afe563c9905eb840f919c17fbe3c1046fd55ceac8822aed5376cc2c9d1b178",
+      "browser_download_url": "https://github.com/JonathanDC64/Soulbrandt/releases/download/v0.2.1/DemonsSoulsRecomp-0.2.1-linux.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "DemonsSoulsRecomp-0.2.1-macos.zip",
+      "size": 15816602,
+      "digest": "sha256:e7f82a77d4f86ad842685bd730027512f94053ff3cda86bae26b2c8c30835152",
+      "browser_download_url": "https://github.com/JonathanDC64/Soulbrandt/releases/download/v0.2.1/DemonsSoulsRecomp-0.2.1-macos.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"79b8c232dbbf0c6ac8d3e88427b2ac051a8e3d0941502ba532e551b50412bdd3\"",
+    "fetched_at": "2026-12-11T07:32:08.244Z",
+    "description": "Soulbrandt: Demon's Souls, running natively on PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T05:53:36.000Z",
+    "archived": false
+  }
 }

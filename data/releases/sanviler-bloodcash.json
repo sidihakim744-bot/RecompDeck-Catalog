@@ -1,18 +1,42 @@
 {
   "repository": "sanviler/BloodCash",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"11f1b1f3b2ad955e70db66fe0e356b0b7f6b9be3063eae72e50ffd00826a78a5\"",
+  "fetched_at": "2026-12-11T13:13:33.722Z",
   "tag_name": "v1.0.0",
   "name": "v1.0.0",
   "published_at": "2026-11-10T03:35:46.000Z",
   "assets": [
     {
       "name": "bloodcash-v1.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1531195,
+      "digest": "sha256:0de930a7857d826f7c14daeeeac0546f864d9b817d4f7e8d95c552b23e63b017",
       "browser_download_url": "https://github.com/sanviler/BloodCash/releases/download/v1.0.0/bloodcash-v1.0.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "bloodcash-v1.0.0-linux-x64.tar.gz",
+      "size": 1548351,
+      "digest": "sha256:94cd8330d8efae39c5ccb042c5c1e5856ab98d1f4dcfb892c53e17d62fd00e23",
+      "browser_download_url": "https://github.com/sanviler/BloodCash/releases/download/v1.0.0/bloodcash-v1.0.0-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "bloodcash-v1.0.0-macos.zip",
+      "size": 917818,
+      "digest": "sha256:00b21442ed9cfb8157f2d7d2b14d8a247a91a3ecfaba19573651b72454171499",
+      "browser_download_url": "https://github.com/sanviler/BloodCash/releases/download/v1.0.0/bloodcash-v1.0.0-macos.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ad46f57bdd05419b5b57e35efc0fac8b049813ca141e485b3111b45e17759989\"",
+    "fetched_at": "2026-12-11T07:39:24.690Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-10T03:35:06.000Z",
+    "archived": false
+  }
 }

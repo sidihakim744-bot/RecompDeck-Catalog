@@ -1,18 +1,44 @@
 {
   "repository": "Junior-Jones/Top-Gear-SNES-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5342f2b1487f43ce22b4a0ea09271aafffd7a6ee806d1338bae975eecc92e229\"",
+  "fetched_at": "2026-12-11T13:10:46.633Z",
   "tag_name": "v2.2.0",
-  "name": "v2.2.0",
+  "name": "Top Gear Definitive Edition 2.2.0",
   "published_at": "2026-11-10T13:45:20.000Z",
   "assets": [
     {
       "name": "Top-Gear-Definitive-Edition-2.2.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4625586,
+      "digest": "sha256:d05f83bdc58e46841c401165ff088fdc22df6188d59ea9862852366d2cba12e8",
       "browser_download_url": "https://github.com/Junior-Jones/Top-Gear-SNES-Static-Recomp/releases/download/v2.2.0/Top-Gear-Definitive-Edition-2.2.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"724d4c5e53528e8d007b8bd7f7836ab6da2a7583afbba22fb326645533969a2b\"",
+    "fetched_at": "2026-12-11T07:32:32.550Z",
+    "description": "Static recompilation of Top Gear (SNES) for Windows 10 and 11. ROM not included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "60-fps",
+      "c",
+      "cpp",
+      "game-preservation",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "snes",
+      "static-recomp",
+      "static-recompilation",
+      "super-nintendo",
+      "top-gear",
+      "windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "pushed_at": "2026-11-10T13:53:27.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "papand7/Battlefield-1943-BC-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"abbb138eb3342af5397b77ed8d2add671f595965b39796478931060f65fa6b1e\"",
+  "fetched_at": "2026-12-11T13:12:45.168Z",
   "tag_name": "v0.4.5",
   "name": "v0.4.5",
   "published_at": "2026-12-03T11:27:54.000Z",
   "assets": [
     {
       "name": "BattlefieldLauncher-0.4.5.exe",
-      "size": null,
-      "digest": null,
+      "size": 137314492,
+      "digest": "sha256:ae4cf17556152273c54227b6eb164a1d7b8b19d7b85c29f507b91de8cb4571b3",
       "browser_download_url": "https://github.com/papand7/Battlefield-1943-BC-Recompilation/releases/download/v0.4.5/BattlefieldLauncher-0.4.5.exe",
       "platform": "windows"
+    },
+    {
+      "name": "BattlefieldLauncher-0.4.5-x86_64.AppImage",
+      "size": 154770206,
+      "digest": "sha256:6b3baac8dd094b825be43b7ca1118c0a1e08bac0bd34c647bc26cf4b021d0b10",
+      "browser_download_url": "https://github.com/papand7/Battlefield-1943-BC-Recompilation/releases/download/v0.4.5/BattlefieldLauncher-0.4.5-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "BattlefieldLauncher-0.4.5-arm64.dmg",
+      "size": 146199321,
+      "digest": "sha256:f2b77ee84ef424175b24d58f43382fb49d84de38c415f10c85d531187f3682fb",
+      "browser_download_url": "https://github.com/papand7/Battlefield-1943-BC-Recompilation/releases/download/v0.4.5/BattlefieldLauncher-0.4.5-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f13bcd95467355b26494392f10855743733031744e67f0465bb953cb120048c7\"",
+    "fetched_at": "2026-12-11T07:37:23.640Z",
+    "description": "Native PC ports of Battlefield 1943 and Bad Company (Xbox 360) via static recompilation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T11:27:53.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "LANCommander/TonyWasAProSkater",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"152f65883855dae3f8d4e4a578e07de2fad8a1d8d5dd8a0294ee3b0d8ba08e35\"",
+  "fetched_at": "2026-12-11T13:11:04.865Z",
   "tag_name": "v1.4.0",
   "name": "v1.4.0",
   "published_at": "2026-10-24T06:42:56.000Z",
   "assets": [
     {
       "name": "thps-windows-x64-1.4.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 1572799,
+      "digest": "sha256:baac479aae774445694d8056852b8d16be2fef1d3467e75dd8ebd31968753658",
       "browser_download_url": "https://github.com/LANCommander/TonyWasAProSkater/releases/download/v1.4.0/thps-windows-x64-1.4.0.zip",
       "platform": "windows"
     },
     {
       "name": "thps-linux-x64-1.4.0.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 624518,
+      "digest": "sha256:979263f63e201ed625f10512f96674794b2859bbec7b2b6d9b2055434b1b908f",
       "browser_download_url": "https://github.com/LANCommander/TonyWasAProSkater/releases/download/v1.4.0/thps-linux-x64-1.4.0.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"81c74f9640ddb169d503ad20e10e3b881bd2144e712d430e4bfa5f1649cbc613\"",
+    "fetched_at": "2026-12-11T07:33:17.396Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-24T06:30:31.000Z",
+    "archived": false
+  }
 }

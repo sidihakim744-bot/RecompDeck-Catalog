@@ -1,10 +1,34 @@
 {
   "repository": "redeclipse/base",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1885bf8b4e1c5c1718121c7c7485e1ad49e9c3a1d5ef4705ef6ca3f97a325889\"",
+  "fetched_at": "2026-12-11T13:13:18.146Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "v2.0.0 (Jupiter Edition)",
   "published_at": "2019-12-19T22:11:43.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "redeclipse_2.0.0_win.exe",
+      "size": 925772617,
+      "digest": null,
+      "browser_download_url": "https://github.com/redeclipse/base/releases/download/v2.0.0/redeclipse_2.0.0_win.exe",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"26db8469e9c5e131a0e6189f05d036a59178892c3bbcc83998803d40d037e297\"",
+    "fetched_at": "2026-12-11T07:38:47.705Z",
+    "description": "Base environment for Red Eclipse and associated source files.",
+    "homepage": "https://redeclipse.net/",
+    "license": null,
+    "topics": [
+      "game",
+      "game-engine",
+      "hacktoberfest",
+      "main-project",
+      "source-code"
+    ],
+    "pushed_at": "2026-12-11T04:57:31.000Z",
+    "archived": false
+  }
 }

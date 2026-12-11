@@ -1,18 +1,43 @@
 {
   "repository": "regular-dev/biplanes-revival",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4c2df5569b806ef60cafaa8ec712af2dfefe2d4964a3d255875858a8df7de4b3\"",
+  "fetched_at": "2026-12-11T13:13:19.079Z",
   "tag_name": "v1.2.1",
   "name": "v1.2.1",
   "published_at": "2025-02-17T15:10:14.000Z",
   "assets": [
     {
       "name": "BiplanesRevival-v1.2.1-win32.zip",
-      "size": null,
-      "digest": null,
+      "size": 1498129,
+      "digest": "sha256:83d68c8e15396b952b1c39294a98b1dc61793657a98878e297cea60cc662f683",
       "browser_download_url": "https://github.com/regular-dev/biplanes-revival/releases/download/v1.2.1/BiplanesRevival-v1.2.1-win32.zip",
       "platform": "windows"
+    },
+    {
+      "name": "biplanes-revival-v1.2.1.tar.gz",
+      "size": 330065,
+      "digest": null,
+      "browser_download_url": "https://github.com/regular-dev/biplanes-revival/releases/download/v1.2.1/biplanes-revival-v1.2.1.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"47cea373f8e7d5be2fd211664f5ff17a1b6ec752e638dca0fafd54a13b087457\"",
+    "fetched_at": "2026-12-11T07:38:50.221Z",
+    "description": "An old cellphone arcade recreated for PC",
+    "homepage": "https://regular-dev.org/biplanes-revival",
+    "license": "GPL-3.0",
+    "topics": [
+      "arcade",
+      "biplanes",
+      "cpp",
+      "game",
+      "matchmaking",
+      "multiplayer",
+      "sdl2"
+    ],
+    "pushed_at": "2025-08-12T17:42:46.000Z",
+    "archived": false
+  }
 }

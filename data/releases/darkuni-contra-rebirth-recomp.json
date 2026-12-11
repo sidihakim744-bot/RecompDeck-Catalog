@@ -1,18 +1,28 @@
 {
   "repository": "darkuni/contra-rebirth-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bc547f13219d1d890635d255e90835e3b5040013f555902c22c054d46774d9ae\"",
+  "fetched_at": "2026-12-11T13:08:48.224Z",
   "tag_name": "v0.5",
-  "name": "v0.5",
+  "name": "Contra ReBirth v0.5",
   "published_at": "2026-11-03T03:34:22.000Z",
   "assets": [
     {
       "name": "ContraReBirth-v0.5-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6671140,
+      "digest": "sha256:73f171ec78b3677fdc161803a4ef5cf3d35bd12207f5467bda533611c90e213f",
       "browser_download_url": "https://github.com/darkuni/contra-rebirth-recomp/releases/download/v0.5/ContraReBirth-v0.5-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d73a8f67078d368749dbb33c0ec1b78b7b37e3f496d3c68b04959f0c7799debb\"",
+    "fetched_at": "2026-12-11T07:27:36.974Z",
+    "description": "A recompile of the WiiWare game.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-03T03:34:22.000Z",
+    "archived": false
+  }
 }

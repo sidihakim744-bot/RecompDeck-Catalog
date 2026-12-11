@@ -1,25 +1,35 @@
 {
   "repository": "n64hub/mario-party-3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"88896cde8526bc776346a9df51f1c5783fca8064edca135c4c602ba6249a7f2a\"",
+  "fetched_at": "2026-12-11T13:12:01.597Z",
   "tag_name": "v0.2.74",
-  "name": "v0.2.74",
+  "name": "Mario Party 3: Recompiled v0.2.74",
   "published_at": "2026-12-10T15:17:36.000Z",
   "assets": [
     {
       "name": "MarioParty3Recompiled-v0.2.74-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26794694,
+      "digest": "sha256:5eafd34909550296cff53a2a15854b4e012a01530aaecfda283ee2dc6d7fbf00",
       "browser_download_url": "https://github.com/n64hub/mario-party-3-recomp/releases/download/v0.2.74/MarioParty3Recompiled-v0.2.74-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "MarioParty3Recompiled-v0.2.74-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 18591891,
+      "digest": "sha256:b3e0c7b3e731813bdf45561c9d74a5c4b04b288f0af72ed260db3bd6d098c571",
       "browser_download_url": "https://github.com/n64hub/mario-party-3-recomp/releases/download/v0.2.74/MarioParty3Recompiled-v0.2.74-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0d599ee344287e288f2278b658b7887d192dc5445f5236645af6402ef4e6175b\"",
+    "fetched_at": "2026-12-11T07:35:36.377Z",
+    "description": "AI-written static recompilation of Mario Party 3 (N64, USA) for PC and the web. Bring your own ROM.",
+    "homepage": "https://n64hub.com/mario-party-3/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T15:17:35.000Z",
+    "archived": false
+  }
 }

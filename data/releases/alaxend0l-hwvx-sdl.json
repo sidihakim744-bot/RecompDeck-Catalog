@@ -1,10 +1,49 @@
 {
   "repository": "Alaxend0l/HWVX-SDL",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e3f8756761da5f35717a3aad3f41856bce0bedd50f6a800427f00208b6d7e3a9\"",
+  "fetched_at": "2026-12-11T13:07:27.433Z",
   "tag_name": "v0.5",
   "name": "v0.5",
   "published_at": "2026-12-09T12:16:04.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "hwvx-0.5-windows-x86_64.zip",
+      "size": 4212516,
+      "digest": "sha256:3740d581106e15ebfb4f7bc2d7189ddef5850279698f5294bcc155165ed55f76",
+      "browser_download_url": "https://github.com/Alaxend0l/HWVX-SDL/releases/download/v0.5/hwvx-0.5-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "HWVX-0.5-x86_64.AppImage",
+      "size": 16062968,
+      "digest": "sha256:fd878316eea87092d07c76cdd6e47a82009b02361aa99b2cec9e93d7337e1fd0",
+      "browser_download_url": "https://github.com/Alaxend0l/HWVX-SDL/releases/download/v0.5/HWVX-0.5-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "HWVX-0.5-macos.dmg",
+      "size": 8111923,
+      "digest": "sha256:a170361a7924bc8dfc92abaa21af864a65b86aaba8daf4780b9107e54ac823f7",
+      "browser_download_url": "https://github.com/Alaxend0l/HWVX-SDL/releases/download/v0.5/HWVX-0.5-macos.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "HWVX-0.5-android.apk",
+      "size": 18472348,
+      "digest": "sha256:4217b3f0455c2a90cbf8cf47daef3b1ab65740c5526a4e406ac5c975f1b01c11",
+      "browser_download_url": "https://github.com/Alaxend0l/HWVX-SDL/releases/download/v0.5/HWVX-0.5-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"12c0b34503e8bb9ca93e709558f0230d3e31898dfe565b8d372fef729a6d37cc\"",
+    "fetched_at": "2026-12-11T07:24:17.496Z",
+    "description": "Turning the GC Decompilation of HWVX into a portable codebase for modding and porting!",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-09T12:49:51.000Z",
+    "archived": false
+  }
 }

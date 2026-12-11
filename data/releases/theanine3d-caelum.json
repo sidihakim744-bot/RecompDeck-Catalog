@@ -1,18 +1,35 @@
 {
   "repository": "theanine3D/Caelum",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c6e9a910a2aae974f84ce6d750d63cd4791311d9a796af12819530542e94d2b2\"",
+  "fetched_at": "2026-12-11T13:14:28.775Z",
   "tag_name": "v1.0.4",
-  "name": "v1.0.4",
+  "name": "v1.0.4 Bugfixes",
   "published_at": "2026-12-07T18:05:06.000Z",
   "assets": [
     {
       "name": "caelum-v1.0.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 86038299,
+      "digest": "sha256:8cb7b2f33dac189ab424815263c1cdd0943612c44492a1ece9bfa9fbaf2f75e7",
       "browser_download_url": "https://github.com/theanine3D/Caelum/releases/download/v1.0.4/caelum-v1.0.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "caelum-v1.0.4-linux-x86_64.tar.xz",
+      "size": 52457548,
+      "digest": "sha256:60f3b01e1adbb9034a2027c7eceee41c920b625180f524fb8691e3fe7c9cbd17",
+      "browser_download_url": "https://github.com/theanine3D/Caelum/releases/download/v1.0.4/caelum-v1.0.4-linux-x86_64.tar.xz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ca3822bd1017de234e88740e6ebc37cc8730ceee2768da8287ec9d22961b1de0\"",
+    "fetched_at": "2026-12-11T07:41:40.882Z",
+    "description": "Recompiled PC port of Phantasy Star Online Episode 3 C.A.R.D. Revolution with enhanced visuals, unlocked framerate, extensive modding support, and many quality-of-life features.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-07T23:08:21.000Z",
+    "archived": false
+  }
 }

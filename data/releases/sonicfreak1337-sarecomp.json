@@ -1,18 +1,35 @@
 {
   "repository": "sonicfreak1337/SARecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c1af7b8d4576bfd7d4d4354d6449c3b00376cdff40e150904844e58f9e1cf115\"",
+  "fetched_at": "2026-12-11T13:13:56.901Z",
   "tag_name": "v0.52.1",
-  "name": "v0.52.1",
+  "name": "Sonic Adventure Recompiled 0.52.1 — Linux / Steam Deck hotfix",
   "published_at": "2026-10-18T20:12:45.000Z",
   "assets": [
     {
       "name": "SonicAdventureRecompiled-0.52.1-Linux.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 384739832,
+      "digest": "sha256:1dac0cf457ce1c515071a0d37b06c56da6952bd9da0b608b4835fcf79a2ed900",
       "browser_download_url": "https://github.com/sonicfreak1337/SARecomp/releases/download/v0.52.1/SonicAdventureRecompiled-0.52.1-Linux.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"306f70b180b593e8f966be652777dafcf4e91802a15d0cc20975b88289136b22\"",
+    "fetched_at": "2026-12-11T07:40:21.964Z",
+    "description": "A fully playable, work-in-progress native Sonic Adventure port for Windows, Linux and Steam Deck. Powered by KatanaRecomp.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "linux",
+      "sonic-adventure",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-10-18T20:12:44.000Z",
+    "archived": false
+  }
 }

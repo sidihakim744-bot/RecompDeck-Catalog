@@ -1,25 +1,35 @@
 {
   "repository": "samsixx6/Asphalt-Urban-GT-2-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2ecb342ec0a99ce069b25d057c0a61070feabcb58350421abce26d1e54b60ce6\"",
+  "fetched_at": "2026-12-11T13:13:32.271Z",
   "tag_name": "1.0",
-  "name": "1.0",
+  "name": "- Asphalt Urban GT 2 v1.0",
   "published_at": "2026-11-11T20:58:34.000Z",
   "assets": [
     {
       "name": "Asphalt-Urban-GT-2-v1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26635249,
+      "digest": "sha256:0e88ccba2776d6287c55626424cc2467eefd9b69ee477d366f4edf158aa170b8",
       "browser_download_url": "https://github.com/samsixx6/Asphalt-Urban-GT-2-Recomp/releases/download/1.0/Asphalt-Urban-GT-2-v1.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Asphalt-Urban-GT-2-v1.0.apk",
-      "size": null,
-      "digest": null,
+      "size": 46589059,
+      "digest": "sha256:9a50ac6ae48659b8c88c0cb0b89ef13cc40aaa63c1435a4e4113c20ce8fe909d",
       "browser_download_url": "https://github.com/samsixx6/Asphalt-Urban-GT-2-Recomp/releases/download/1.0/Asphalt-Urban-GT-2-v1.0.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"33e40362c10215898bcb9151739cd0e59a5c4dfddb2f7c6cfa3a33bef208db75\"",
+    "fetched_at": "2026-12-11T07:39:21.342Z",
+    "description": "Native recompilation of Asphalt: Urban GT 2 for Windows and Android.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-12T11:25:43.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,61 @@
 {
   "repository": "open-annihilation/open-annihilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"377fc8b5387c2091d75f33c1987ebf1d85850dd94f53b59ea455d4e6063f7f92\"",
+  "fetched_at": "2026-12-11T13:12:30.006Z",
   "tag_name": "v0.9.6",
-  "name": "v0.9.6",
+  "name": "Open Annihilation v0.9.6",
   "published_at": "2026-12-08T03:17:34.000Z",
   "assets": [
     {
       "name": "open-annihilation-v0.9.6-windows-95-setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 33963443,
+      "digest": "sha256:e45d6ef949e1e1b2fa17bd5447ffee9343e9f040cedfea4a1435db3ca2ae1e91",
       "browser_download_url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-windows-95-setup.exe",
       "platform": "windows"
+    },
+    {
+      "name": "open-annihilation-v0.9.6-linux-arm64.zip",
+      "size": 30679031,
+      "digest": "sha256:2d7d6a5d2728443d3a726873a150b3e2f5514a87627adc6efe3717e280cdd48c",
+      "browser_download_url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-linux-arm64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "open-annihilation-v0.9.6-macos-universal.zip",
+      "size": 46716418,
+      "digest": "sha256:b775e7fc9ac1b3161f1fa9c89431d0e333935c0bc505e1eef2670d82108970fa",
+      "browser_download_url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-macos-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b355e924c785f67f5a15a083e7b99aa8c1129c89701413bf10d5e2926abdd8cf\"",
+    "fetched_at": "2026-12-11T07:36:48.069Z",
+    "description": "Free, open source engine that plays the original Total Annihilation on macOS, Windows, Linux, iPhone, iPad and Steam Deck.",
+    "homepage": "https://play.coreprime.net",
+    "license": "GPL-3.0",
+    "topics": [
+      "cavedog",
+      "cpp20",
+      "game-engine",
+      "gaming",
+      "ios",
+      "linux",
+      "macos",
+      "multiplayer",
+      "open-source-game",
+      "raspberry-pi",
+      "retro-gaming",
+      "rts",
+      "rts-game",
+      "sdl3",
+      "steam-deck",
+      "ta-kingdoms",
+      "total-annihilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T07:04:11.000Z",
+    "archived": false
+  }
 }

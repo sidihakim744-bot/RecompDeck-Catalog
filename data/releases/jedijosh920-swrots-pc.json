@@ -1,18 +1,49 @@
 {
   "repository": "jedijosh920/SWROTS-PC",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:10:27.134Z",
   "tag_name": "v0.6.0",
   "name": "v0.6.0",
   "published_at": "2026-11-07T01:24:38.000Z",
   "assets": [
     {
       "name": "SWROTS-PC-v0.6.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 1994128,
+      "digest": "sha256:88aaff19c722bb5193ebd91d9c51aa40cd3fbcaf391cce11fe90223f9103cdeb",
       "browser_download_url": "https://github.com/jedijosh920/SWROTS-PC/releases/download/v0.6.0/SWROTS-PC-v0.6.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2bbfab60d0635ba3860781420e2f135f37e1a0669c47b46bdef9118dd698f008\"",
+    "fetched_at": "2026-12-11T07:31:44.856Z",
+    "description": "Unofficial native Windows port of Star Wars: Episode III - Revenge of the Sith (Xbox). Bring your own copy.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "cpp",
+      "directx9",
+      "game-modding",
+      "game-port",
+      "game-preservation",
+      "lucasarts",
+      "modding",
+      "native-port",
+      "original-xbox",
+      "pc-port",
+      "retro-gaming",
+      "revenge-of-the-sith",
+      "reverse-engineering",
+      "star-wars",
+      "star-wars-episode-iii",
+      "star-wars-games",
+      "video-games",
+      "windows",
+      "xbox",
+      "xbox-to-pc"
+    ],
+    "pushed_at": "2026-11-07T01:21:54.000Z",
+    "archived": false
+  }
 }

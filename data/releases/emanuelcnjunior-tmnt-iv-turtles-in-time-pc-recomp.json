@@ -1,18 +1,44 @@
 {
   "repository": "emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e642b53eec0e0dd51c2b008738207094332f6c84d4b55b17a0f85a4ae5735950\"",
+  "fetched_at": "2026-12-11T13:09:22.011Z",
   "tag_name": "v1.0.2-linux-preview",
-  "name": "v1.0.2-linux-preview",
+  "name": "TMNT IV PC Recomp v1.0.2 - Windows + Linux experimental",
   "published_at": "2026-11-01T03:14:21.000Z",
   "assets": [
     {
       "name": "TMNT-IV-Turtles-in-Time-PC-Setup-v1.0.2.exe",
-      "size": null,
-      "digest": null,
+      "size": 5695642,
+      "digest": "sha256:a598b2434027b401bb1e683df6ece08afb859f5cd74780f8fe429ba561d1de71",
       "browser_download_url": "https://github.com/emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp/releases/download/v1.0.2-linux-preview/TMNT-IV-Turtles-in-Time-PC-Setup-v1.0.2.exe",
       "platform": "windows"
+    },
+    {
+      "name": "TMNT-IV-Turtles-in-Time-PC-v1.0.2-linux-x86_64.tar.gz",
+      "size": 4668720,
+      "digest": "sha256:a25a571291be3035b0d487333d389624e63e9c3a0beeb1b6479b73a4ceba58fc",
+      "browser_download_url": "https://github.com/emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp/releases/download/v1.0.2-linux-preview/TMNT-IV-Turtles-in-Time-PC-v1.0.2-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"af5f5add039ae7d40d03c2556c719493079a5ff7b382dc7f6308a841d0ad89c7\"",
+    "fetched_at": "2026-12-11T07:28:55.453Z",
+    "description": "Teenage Mutant Ninja Turtles IV -Turtles in Time (PC Recomp)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "pc-port",
+      "port-game",
+      "retro-gaming",
+      "retrocom",
+      "snes",
+      "snes-recomp",
+      "tmnt",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T02:01:45.000Z",
+    "archived": false
+  }
 }

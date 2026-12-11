@@ -1,18 +1,42 @@
 {
   "repository": "LittleBitUA/DownpourRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"df02147b2649bc5f065f0d95f02c3420bf3ea403ae721abfbb68647fe39e60a4\"",
+  "fetched_at": "2026-12-11T13:11:12.395Z",
   "tag_name": "v1.1.8",
-  "name": "v1.1.8",
+  "name": "v1.1.8 - hotfix: Windows 10 / older Windows 11 boot failure (issue #29)",
   "published_at": "2026-09-02T22:18:50.000Z",
   "assets": [
     {
       "name": "DownpourRecomp-v1.1.8.zip",
-      "size": null,
-      "digest": null,
+      "size": 41369153,
+      "digest": "sha256:a07d770f34b95f68a2329b279927d329beb067975406fc64eb69478f7703e810",
       "browser_download_url": "https://github.com/LittleBitUA/DownpourRecomp/releases/download/v1.1.8/DownpourRecomp-v1.1.8.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7eecef078f2c0a89fa9df7ddddbdad037743fc8997bc7f6312592c8e54e2ea58\"",
+    "fetched_at": "2026-12-11T07:33:34.164Z",
+    "description": "Silent Hill: Downpour — native Windows PC port via static recompilation of the Xbox 360 binary. v1.0 stable: 60 FPS unlocked, ROV warm-cache, standalone launcher, DualSense adaptive triggers, portable saves. Tested on USA + Europe X360 dumps.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [
+      "d3d12",
+      "downpour",
+      "konami",
+      "native-port",
+      "pc-port",
+      "recompilation",
+      "rexglue",
+      "silent-hill",
+      "silent-hill-downpour",
+      "static-recompilation",
+      "vatra-games",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-09-02T22:18:50.000Z",
+    "archived": false
+  }
 }

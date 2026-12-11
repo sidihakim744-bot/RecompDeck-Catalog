@@ -1,18 +1,32 @@
 {
   "repository": "parkerallan/doa2u-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:12:45.719Z",
   "tag_name": "netplay-v1.0.1",
-  "name": "netplay-v1.0.1",
+  "name": "DOA2U netplay netplay-v1.0.1",
   "published_at": "2026-10-29T06:35:37.000Z",
   "assets": [
     {
       "name": "DOA2U-netplay-v1.0.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 14705415,
+      "digest": "sha256:3784013e330db7d6e45be39bbba43733a75251d0d821c349d907d2c7fb81cb12",
       "browser_download_url": "https://github.com/parkerallan/doa2u-recomp/releases/download/netplay-v1.0.1/DOA2U-netplay-v1.0.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bf5e82e66360b44656ec3df61cb3b1539fd53f8279bbb47603b367862dcdd9f9\"",
+    "fetched_at": "2026-12-11T07:37:25.193Z",
+    "description": "In Progress Dead or Alive 2 Ultimate PC Port",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "recompilation",
+      "retrogaming",
+      "xbox"
+    ],
+    "pushed_at": "2026-10-31T03:25:20.000Z",
+    "archived": false
+  }
 }

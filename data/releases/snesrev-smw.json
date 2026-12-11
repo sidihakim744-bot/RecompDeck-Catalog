@@ -1,18 +1,28 @@
 {
   "repository": "snesrev/smw",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b0d932ee395a1aa801fe61c08cd1fc447847a86b8c51b886564c0730a4f6fd25\"",
+  "fetched_at": "2026-12-11T13:13:54.569Z",
   "tag_name": "v0.1",
   "name": "v0.1",
   "published_at": "2023-08-16T22:38:38.000Z",
   "assets": [
     {
       "name": "smw_0.1.zip",
-      "size": null,
+      "size": 1742607,
       "digest": null,
       "browser_download_url": "https://github.com/snesrev/smw/releases/download/v0.1/smw_0.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aa1ab9ce2cf65c70aa30b73803b121c38a7386e355a497e7349d752354416386\"",
+    "fetched_at": "2026-12-11T07:40:16.155Z",
+    "description": "Smw",
+    "homepage": "https://discord.gg/AJJbJAzNNJ",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T01:24:18.000Z",
+    "archived": false
+  }
 }

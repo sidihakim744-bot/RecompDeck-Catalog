@@ -1,18 +1,28 @@
 {
   "repository": "HekamiAeon/Sakura-Wars-PS4RT",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4aef7020cee0cfcf1c470c38dcd6a2a4bed10a42ead68b8e8516a67845017148\"",
+  "fetched_at": "2026-12-11T13:10:00.751Z",
   "tag_name": "v1.2",
-  "name": "v1.2",
+  "name": "Sakura Wars PS4RT v1.2",
   "published_at": "2026-11-13T02:55:17.000Z",
   "assets": [
     {
       "name": "Sakura-Wars-PS4RT-b45cfaa-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 38286851,
+      "digest": "sha256:92b1cc6795c3d9d27a40c373ed928e1dd7b32a3641708d4fb42c61a874ecfa3f",
       "browser_download_url": "https://github.com/HekamiAeon/Sakura-Wars-PS4RT/releases/download/v1.2/Sakura-Wars-PS4RT-b45cfaa-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3960a76bdc7fb58e39cfa351d3bf06fdadf23cbc0b8c5e9b495cba2d6f5b41c3\"",
+    "fetched_at": "2026-12-11T07:30:38.264Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-27T05:27:43.000Z",
+    "archived": false
+  }
 }

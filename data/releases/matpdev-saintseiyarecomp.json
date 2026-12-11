@@ -1,18 +1,44 @@
 {
   "repository": "matpdev/SaintSeiyaRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f6ef621983b676c8937e802c57163448b0a71fd1981e4513ef5d463dbfd19ea2\"",
+  "fetched_at": "2026-12-11T13:11:29.541Z",
   "tag_name": "v0.2.12",
-  "name": "v0.2.12",
+  "name": "Saint Seiya: The Hades PC port v0.2.12",
   "published_at": "2026-11-26T20:21:30.000Z",
   "assets": [
     {
       "name": "SaintSeiyaDecomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 75053905,
+      "digest": "sha256:7b827afee68e210d95e48327a94e201a2e9446dd08900e86ee87ae27021e8711",
       "browser_download_url": "https://github.com/matpdev/SaintSeiyaRecomp/releases/download/v0.2.12/SaintSeiyaDecomp-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SaintSeiyaDecomp-x86_64.AppImage",
+      "size": 100575736,
+      "digest": "sha256:c33edd1eb09b1c3cf64c512b221e156de4edd777bac0cef43a84af09619578a1",
+      "browser_download_url": "https://github.com/matpdev/SaintSeiyaRecomp/releases/download/v0.2.12/SaintSeiyaDecomp-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e5ebd55a8250922d9731956b60964c3a1391c23fff462ac48ea2064322429cd9\"",
+    "fetched_at": "2026-12-11T07:34:14.665Z",
+    "description": "Native Linux port of Saint Seiya: The Hades (PS2) by static recompilation: Vulkan, 16:9, 60 Hz. Bring your own disc.",
+    "homepage": "https://sidequest-lab.dev/projetos/saint-seiya-port",
+    "license": "MIT",
+    "topics": [
+      "decompilation",
+      "game",
+      "mips",
+      "playstation-2",
+      "ps2",
+      "reverse-engineering",
+      "static-recompilation",
+      "vulkan"
+    ],
+    "pushed_at": "2026-11-26T20:21:24.000Z",
+    "archived": false
+  }
 }

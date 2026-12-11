@@ -1,25 +1,35 @@
 {
   "repository": "tyscorp/openpete",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"930d565ecc58c40d0270b15a14996e97a92279dd526a6a2c97bbcc5dfd56d055\"",
+  "fetched_at": "2026-12-11T13:14:55.618Z",
   "tag_name": "v0.4.3",
   "name": "v0.4.3",
   "published_at": "2026-11-20T02:28:46.000Z",
   "assets": [
     {
       "name": "openpete-spyro1-v0.4.3-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 124610222,
+      "digest": "sha256:d62ba224c4487068409812e3c5d06ba0184e3a9b50ae5d3d11cb7cf89fa6a59b",
       "browser_download_url": "https://github.com/tyscorp/openpete/releases/download/v0.4.3/openpete-spyro1-v0.4.3-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "OpenPete-v0.4.3-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 92547576,
+      "digest": "sha256:76b5dd20654530b0f2d8c49b885349c519df6a70c1c2579f44aed4db158cceed",
       "browser_download_url": "https://github.com/tyscorp/openpete/releases/download/v0.4.3/OpenPete-v0.4.3-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"763cd3b5e2b5b238ab04048f51dc265c9ea79ce93d412a7e5727f465391d48fa\"",
+    "fetched_at": "2026-12-11T07:42:43.744Z",
+    "description": "Spyro 1/2/3 Recompilation",
+    "homepage": "https://openpete.com",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T21:14:41.000Z",
+    "archived": false
+  }
 }

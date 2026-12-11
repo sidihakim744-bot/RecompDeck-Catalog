@@ -1,18 +1,47 @@
 {
   "repository": "CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f14d8d37e085e9dae928103efccbdccd57c764e0e5cd310adf37408096a05b71\"",
+  "fetched_at": "2026-12-11T13:08:18.481Z",
   "tag_name": "v0.9.3",
-  "name": "v0.9.3",
+  "name": "OutRun Online Arcade XBLA PC Recomp v0.9.3",
   "published_at": "2026-12-08T12:55:05.000Z",
   "assets": [
     {
       "name": "Outrun-Online-Arcade-XBLA-PC-Recomp-v0.9.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 22704808,
+      "digest": "sha256:f770a9c685ecbd8563b17b222b77bc0ddec11ef9682a9b0df5befb21763d1239",
       "browser_download_url": "https://github.com/CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp/releases/download/v0.9.3/Outrun-Online-Arcade-XBLA-PC-Recomp-v0.9.3.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Outrun-Online-Arcade-XBLA-PC-Recomp-v0.9.3-linux-x86_64.tar.gz",
+      "size": 26063795,
+      "digest": "sha256:04f565f71666e590b0948045e57d127a9ebd7a299fa9b79c20604dd314bcf656",
+      "browser_download_url": "https://github.com/CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp/releases/download/v0.9.3/Outrun-Online-Arcade-XBLA-PC-Recomp-v0.9.3-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4198a661d9e203ff3304d2185dcf08cbcae9fb994c9271b3c9bbf0394da86dbe\"",
+    "fetched_at": "2026-12-11T07:26:24.688Z",
+    "description": "Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "game-preservation",
+      "outrun",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "sega",
+      "static-recompilation",
+      "windows",
+      "xbla",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-08T13:21:24.000Z",
+    "archived": false
+  }
 }

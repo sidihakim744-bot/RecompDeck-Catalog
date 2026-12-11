@@ -1,18 +1,28 @@
 {
   "repository": "DrEvil-TitaniumHelix/MegaTraveller-Remaster",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f442215c921bbd7e7470f9f774b473400f15024c01588d756d9357b427b96a98\"",
+  "fetched_at": "2026-12-11T13:09:07.882Z",
   "tag_name": "v0.9.2-beta",
-  "name": "v0.9.2-beta",
+  "name": "MegaTraveller 1 Plus v0.9.2-beta",
   "published_at": "2026-11-16T22:37:10.000Z",
   "assets": [
     {
       "name": "MegaTraveller-1-Plus-v0.9.2-beta-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4325805,
+      "digest": "sha256:36fa14560530f9ef5745f0819bf83efcf09dc8ff41b206634678205640e0e8ea",
       "browser_download_url": "https://github.com/DrEvil-TitaniumHelix/MegaTraveller-Remaster/releases/download/v0.9.2-beta/MegaTraveller-1-Plus-v0.9.2-beta-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"353ac1242fb49747fcd6fc1fa0401e2b4842cfe30f8ff9de8bc6e2ee478dfe84\"",
+    "fetched_at": "2026-12-11T07:28:19.298Z",
+    "description": "MegaTraveller 1 Plus: a remaster of MegaTraveller 1: The Zhodani Conspiracy (1990). You need your own copy of the original game.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T22:37:10.000Z",
+    "archived": false
+  }
 }

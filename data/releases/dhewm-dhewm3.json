@@ -1,18 +1,58 @@
 {
   "repository": "dhewm/dhewm3",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0719342d8e86c1e460be365a746d3f69f712de13b4dc244f5c283d17cac67e87\"",
+  "fetched_at": "2026-12-11T13:08:56.087Z",
   "tag_name": "1.5.5",
-  "name": "1.5.5",
+  "name": "dhewm3 1.5.5",
   "published_at": "2026-06-08T13:46:34.000Z",
   "assets": [
     {
+      "name": "dhewm3-1.5.5_win32.zip",
+      "size": 11382039,
+      "digest": "sha256:7fb23ced41b902c2ca14fa0da37f30f7656a7087310bc70b367f3257ddb0a7f7",
+      "browser_download_url": "https://github.com/dhewm/dhewm3/releases/download/1.5.5/dhewm3-1.5.5_win32.zip",
+      "platform": "windows"
+    },
+    {
       "name": "dhewm3-mods-1.5.5_win32.zip",
-      "size": null,
-      "digest": null,
+      "size": 26349455,
+      "digest": "sha256:06b31ad92be6b32810005c96e38665c625d4d726cbfb58a29b6f54381c86a6c8",
       "browser_download_url": "https://github.com/dhewm/dhewm3/releases/download/1.5.5/dhewm3-mods-1.5.5_win32.zip",
       "platform": "windows"
+    },
+    {
+      "name": "dhewm3-1.5.5_Linux_amd64.tar.gz",
+      "size": 7534656,
+      "digest": "sha256:793f8dbfb523f8e065b99357f438d0f23f8524c85382098264c3278ac8219290",
+      "browser_download_url": "https://github.com/dhewm/dhewm3/releases/download/1.5.5/dhewm3-1.5.5_Linux_amd64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "dhewm3-mods-1.5.5_Linux_amd64.tar.gz",
+      "size": 31430497,
+      "digest": "sha256:c477a59899afb29288042a1dedb92de990054872a5be94b518d9e53049267019",
+      "browser_download_url": "https://github.com/dhewm/dhewm3/releases/download/1.5.5/dhewm3-mods-1.5.5_Linux_amd64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0f59aae8646ce7190f677051e967b4ade58b226cdece660ab66f747c4b60c41c\"",
+    "fetched_at": "2026-12-11T07:27:53.800Z",
+    "description": "dhewm 3 (Doom3 sourceport) main repository",
+    "homepage": "https://dhewm3.org/",
+    "license": "GPL-3.0",
+    "topics": [
+      "doom",
+      "doom3",
+      "game-engine",
+      "gaming",
+      "idtech4",
+      "linux",
+      "opengl",
+      "portable"
+    ],
+    "pushed_at": "2026-11-09T15:32:34.000Z",
+    "archived": false
+  }
 }

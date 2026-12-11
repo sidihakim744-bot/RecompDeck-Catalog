@@ -1,18 +1,47 @@
 {
   "repository": "almost-drowned-rat/ZoneOfTheEnders-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"35cc19ba394acf71698bcb28f98700b541081dfb5fa0772ac641ee51f0269eb7\"",
+  "fetched_at": "2026-12-11T13:07:40.782Z",
   "tag_name": "v0.8.8",
   "name": "v0.8.8",
   "published_at": "2026-12-08T17:18:36.000Z",
   "assets": [
     {
       "name": "ZOE-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 98466110,
+      "digest": "sha256:54b3475123fb6f34c991a2370381686af7e16792d9f89c7f1dc1e9d2e3ac0715",
       "browser_download_url": "https://github.com/almost-drowned-rat/ZoneOfTheEnders-Recompiled/releases/download/v0.8.8/ZOE-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ZOE-linux-x86_64.tar.gz",
+      "size": 134411898,
+      "digest": "sha256:74f325baad64572918752cd307f6d4e377d36396f9c2805127b9081333aac05f",
+      "browser_download_url": "https://github.com/almost-drowned-rat/ZoneOfTheEnders-Recompiled/releases/download/v0.8.8/ZOE-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6fd54a393f8bdf4945974c661373492ebd057d26e31cc5f82545bf78059518c8\"",
+    "fetched_at": "2026-12-11T07:24:49.765Z",
+    "description": "Static recompilation of Zone of the Enders (PS2, USA) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "linux",
+      "playstation-2",
+      "ps2",
+      "recomp",
+      "retro-gaming",
+      "sdl3",
+      "source-port",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "zone-of-the-enders"
+    ],
+    "pushed_at": "2026-12-08T17:15:40.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "Ed1z19/ValkyrieRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9f46b80c977e786f7136a100209055201c246c3507bacfe55860967c39d7b199\"",
+  "fetched_at": "2026-12-11T13:09:15.707Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "ValkyrieRecomp v1.0.1",
   "published_at": "2026-09-04T22:28:14.000Z",
   "assets": [
     {
       "name": "ValkyrieRecomp-1.0.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 34180889,
+      "digest": "sha256:0756a1e79eb7d2b40bac464f9ec24602c983bd3b68c09571d01589eae22c7072",
       "browser_download_url": "https://github.com/Ed1z19/ValkyrieRecomp/releases/download/v1.0.1/ValkyrieRecomp-1.0.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ValkyrieRecomp-1.0.1-linux-x64.zip",
+      "size": 32409620,
+      "digest": "sha256:28ca159f8d6275982ed0839d3bd3122aead6dedc1d928c221e06d9e349a45a8b",
+      "browser_download_url": "https://github.com/Ed1z19/ValkyrieRecomp/releases/download/v1.0.1/ValkyrieRecomp-1.0.1-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "ValkyrieRecomp-1.0.1-macos-arm64.zip",
+      "size": 29846591,
+      "digest": "sha256:ebb78cd4a5b0eee2e45f6fae0a03b81275cd697915900393f12bc84795bb1a36",
+      "browser_download_url": "https://github.com/Ed1z19/ValkyrieRecomp/releases/download/v1.0.1/ValkyrieRecomp-1.0.1-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"106922b857ce04d4bba2d77385643452f499e4517926b1f798a112a72948d8ea\"",
+    "fetched_at": "2026-12-11T07:28:38.093Z",
+    "description": "Native PC recompilation of Valkyrie Profile (PS1) powered by PSXRecomp.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T15:49:58.000Z",
+    "archived": false
+  }
 }

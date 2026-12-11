@@ -1,18 +1,28 @@
 {
   "repository": "Snaity-CORE/pe2-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3ae6e4dd4a1a888954c6b58623c8341c2a7d399fdc9fe66f2e3e61ab103cfee9\"",
+  "fetched_at": "2026-12-11T13:13:54.241Z",
   "tag_name": "v0.9.3",
-  "name": "v0.9.3",
+  "name": "pe2-pc-port v0.9.3",
   "published_at": "2026-12-05T12:30:41.000Z",
   "assets": [
     {
       "name": "pe2-pc-port-v0.9.3-windows-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 19384033,
+      "digest": "sha256:d00c4701a30cc9880df997e6e8de88baf491cfadfbd4cb39e62734a259a36da5",
       "browser_download_url": "https://github.com/Snaity-CORE/pe2-pc-port/releases/download/v0.9.3/pe2-pc-port-v0.9.3-windows-x86.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1b5467a04d9f6042a9c819e65af0e124c91ab6e1869b5f332b20ddb96b3ba4f1\"",
+    "fetched_at": "2026-12-11T07:40:15.236Z",
+    "description": "Parasite Eve II PC Port",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T12:29:10.000Z",
+    "archived": false
+  }
 }

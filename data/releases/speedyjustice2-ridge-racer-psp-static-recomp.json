@@ -1,18 +1,28 @@
 {
   "repository": "SpeedyJustice2/Ridge-Racer-PSP-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2592da92bfb9444c430ef3c6955b030e90715aa235bd2c3a1844920b71e77b38\"",
+  "fetched_at": "2026-12-11T13:14:02.603Z",
   "tag_name": "beta1.4",
-  "name": "beta1.4",
+  "name": "Beta 1.4",
   "published_at": "2026-11-10T23:04:39.000Z",
   "assets": [
     {
       "name": "Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 159950478,
+      "digest": "sha256:45f7348c42cd1d2198eb6a2db7847f7e4afc91f8263d8ddf63b23eb1e5689f78",
       "browser_download_url": "https://github.com/SpeedyJustice2/Ridge-Racer-PSP-Static-Recomp/releases/download/beta1.4/Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"28f52ea7a27821393149e250b2d2ad72edc26552382df2be4ee256680599fad3\"",
+    "fetched_at": "2026-12-11T07:40:37.465Z",
+    "description": "This is a fan made static recomp of Ridge Racer for the PSP!",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-10T23:04:39.000Z",
+    "archived": false
+  }
 }

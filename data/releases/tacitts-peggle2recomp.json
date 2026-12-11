@@ -1,18 +1,28 @@
 {
   "repository": "Tacitts/Peggle2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0f7db99407c5a7e9aa14054a7562c1d099e6f3864073c87e7b55d5154b6df3e9\"",
+  "fetched_at": "2026-12-11T13:14:16.192Z",
   "tag_name": "v0.3.4",
-  "name": "v0.3.4",
+  "name": "Peggle 2 Recompiled v0.3.4",
   "published_at": "2026-12-10T06:37:04.000Z",
   "assets": [
     {
       "name": "Peggle2-v0.3.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 24686759,
+      "digest": "sha256:82cbf0c0c84383c25e05762b233646a947558be495bb5cc21d3336fda8b6743c",
       "browser_download_url": "https://github.com/Tacitts/Peggle2Recomp/releases/download/v0.3.4/Peggle2-v0.3.4-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"63d24f2af54313b7df2d05d1dbf24586cf72af6e749d492eec1f7b51176f653a\"",
+    "fetched_at": "2026-12-11T07:41:09.811Z",
+    "description": "Native Windows port of Peggle 2 (Xbox 360). Playable: 30/60 fps, any resolution, mouse, controller and keyboard, launcher with auto-updates. No game files included: you need your own copy.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T04:18:00.000Z",
+    "archived": false
+  }
 }

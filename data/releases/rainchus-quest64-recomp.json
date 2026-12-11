@@ -1,18 +1,28 @@
 {
   "repository": "Rainchus/Quest64-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"86bdf658de22c9a8d300e623983b0a18fdb74c8c49bd591cfd6cedae5df55eee\"",
+  "fetched_at": "2026-12-11T13:13:10.996Z",
   "tag_name": "v0.1",
   "name": "v0.1",
   "published_at": "2026-01-11T23:08:21.000Z",
   "assets": [
     {
       "name": "Quest64Recompiledv0.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 22220405,
+      "digest": "sha256:7ad69b69c3d83d73edbaa3beb2e0a1cb8d66c022761fd7e61f6c3ed7c4d9fd30",
       "browser_download_url": "https://github.com/Rainchus/Quest64-Recomp/releases/download/v0.1/Quest64Recompiledv0.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"218b63e61a3c54da705e02b8e504d912b699d6aac63455b7d3aa1243c2609ebb\"",
+    "fetched_at": "2026-12-11T07:38:30.662Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-09-29T01:15:22.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "TheBiemGamer/GiantsRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:14:29.814Z",
   "tag_name": "0.1",
-  "name": "0.1",
+  "name": "v0.1.0 - Early test build",
   "published_at": "2026-09-29T09:16:34.000Z",
   "assets": [
     {
       "name": "GiantsRecompSetup.exe",
-      "size": null,
-      "digest": null,
+      "size": 12082126,
+      "digest": "sha256:c7da4e0e02ae8b2181788af24298f29c6a929b0c5fd8b9452e8e605f182d19a1",
       "browser_download_url": "https://github.com/TheBiemGamer/GiantsRecomp/releases/download/0.1/GiantsRecompSetup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ce22301d1e1dbe1b60006e75dd93bd9611015e8da03a1caab0a5a3da3eb98d2f\"",
+    "fetched_at": "2026-12-11T07:41:43.001Z",
+    "description": "Unofficial PC port of Skylanders Giants (Xbox 360), statically recompiled with ReXGlue. Virtual and real USB Portal of Power support, ultrawide, and more.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-30T07:59:41.000Z",
+    "archived": false
+  }
 }

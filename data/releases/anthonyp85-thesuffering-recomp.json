@@ -1,25 +1,42 @@
 {
   "repository": "Anthonyp85/TheSuffering-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e4e0ecc08e1ab5256332dce319bcfa797bc05acf4b15726d49f2bf1e1905be8e\"",
+  "fetched_at": "2026-12-11T13:07:47.723Z",
   "tag_name": "v1.6.3",
-  "name": "v1.6.3",
+  "name": "The Suffering Recomp v1.6.3",
   "published_at": "2026-11-28T10:07:41.000Z",
   "assets": [
     {
       "name": "TheSuffering-Recomp-v1.6.3-win64-launcher.zip",
-      "size": null,
-      "digest": null,
+      "size": 196081655,
+      "digest": "sha256:b9d9829480da63c0ea9c9af56096ec524c5957bf79cfcc9208075a2c6d6197e2",
       "browser_download_url": "https://github.com/Anthonyp85/TheSuffering-Recomp/releases/download/v1.6.3/TheSuffering-Recomp-v1.6.3-win64-launcher.zip",
       "platform": "windows"
     },
     {
       "name": "TheSuffering-Recomp-v1.6.3-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 71816681,
+      "digest": "sha256:6355b107d224241bb1383369334602235cf7baa551b8b0da28022fd910e60d81",
       "browser_download_url": "https://github.com/Anthonyp85/TheSuffering-Recomp/releases/download/v1.6.3/TheSuffering-Recomp-v1.6.3-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"eaf5e81a6723eb628eb8fea97a4dfabcd50d77276cf1798246b45f9a3e90febd\"",
+    "fetched_at": "2026-12-11T07:25:05.115Z",
+    "description": "Unofficial Original Xbox to Native Windows (D3D12) & Linux / Steam Deck (Vulkan + SDL3) static recompilation of The Suffering (USA)",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "directx-12",
+      "recompilation",
+      "sdl3",
+      "steam-deck",
+      "vulkan",
+      "xbox"
+    ],
+    "pushed_at": "2026-11-28T10:11:41.000Z",
+    "archived": false
+  }
 }

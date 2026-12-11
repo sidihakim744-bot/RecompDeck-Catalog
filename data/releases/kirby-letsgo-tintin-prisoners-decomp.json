@@ -1,10 +1,35 @@
 {
   "repository": "kirby-letsgo/tintin-prisoners-decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"574934985b7d734c2f8c0267b77803385f008957094071ee30d0ed4fc0216091\"",
+  "fetched_at": "2026-12-11T13:10:58.390Z",
   "tag_name": "rolling",
-  "name": "rolling",
+  "name": "Latest",
   "published_at": "2026-09-20T10:28:32.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "Tintin-Player-macOS-arm64-c77b05d9c301-35589165251-1.dmg",
+      "size": 9126404,
+      "digest": "sha256:f1c29bbef6bd2e2e60b14a99c7058372328ac1ea355446d91bdc9ec74ce489f5",
+      "browser_download_url": "https://github.com/kirby-letsgo/tintin-prisoners-decomp/releases/download/rolling/Tintin-Player-macOS-arm64-c77b05d9c301-35589165251-1.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "Tintin-Player-Android-arm64-test-signed-c77b05d9c301-35589165251-1.apk",
+      "size": 29657024,
+      "digest": "sha256:3997a1aa400f7e2115f5bd0435b2828082a221c501b907cf9a7c8c83e832bf08",
+      "browser_download_url": "https://github.com/kirby-letsgo/tintin-prisoners-decomp/releases/download/rolling/Tintin-Player-Android-arm64-test-signed-c77b05d9c301-35589165251-1.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ead96da35d3845afc55401be43397600a227cf22b87d2fb65e488c7ad4f35734\"",
+    "fetched_at": "2026-12-11T07:33:01.263Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-21T10:45:30.000Z",
+    "archived": false
+  }
 }

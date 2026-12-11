@@ -1,18 +1,43 @@
 {
   "repository": "SamiEnazi/infamous2-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.6.3",
-  "name": "v0.6.3",
-  "published_at": "2026-11-18T22:13:40.000Z",
+  "etag": "W/\"5579a219a8861695271affecd840f249440c67e8ce562702a6ea0a083790a543\"",
+  "fetched_at": "2026-12-11T13:13:31.731Z",
+  "tag_name": "v0.6.4",
+  "name": "v0.6.4: DLSS + DLAA, FSR, HD textures, older CPUs, up to 14% faster",
+  "published_at": "2026-12-02T06:58:00.000Z",
   "assets": [
     {
-      "name": "inFAMOUS2-port-v0.6.3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/SamiEnazi/infamous2-port/releases/download/v0.6.3/inFAMOUS2-port-v0.6.3-Windows-x64.zip",
+      "name": "inFAMOUS2-port-v0.6.4-Windows-x64.zip",
+      "size": 42277677,
+      "digest": "sha256:6197bdf0216b9f2f37937b11d841ccafe042f255ce04c4310aa70665e909c3ba",
+      "browser_download_url": "https://github.com/SamiEnazi/infamous2-port/releases/download/v0.6.4/inFAMOUS2-port-v0.6.4-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "inFAMOUS2-port-v0.6.4-Linux-x64.zip",
+      "size": 41944896,
+      "digest": "sha256:5e3b4193610a6ef89b9cde63e025c7886aeaf0e1cfddc197d96c069ad83acc09",
+      "browser_download_url": "https://github.com/SamiEnazi/infamous2-port/releases/download/v0.6.4/inFAMOUS2-port-v0.6.4-Linux-x64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5a3760e589cd075eefc8d10d88133b560b67abf6ab97121886f63bd42a1d395a\"",
+    "fetched_at": "2026-12-11T07:39:20.008Z",
+    "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "infamous-2",
+      "linux",
+      "ps3",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-09T14:11:06.000Z",
+    "archived": false
+  }
 }

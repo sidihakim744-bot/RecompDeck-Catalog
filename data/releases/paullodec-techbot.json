@@ -1,18 +1,35 @@
 {
   "repository": "PaulloDEC/techbot",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3831f87f0cc75bd614d1762597fc7087472472accf7ea9dac3d8c60e4cc08f85\"",
+  "fetched_at": "2026-12-11T13:12:47.529Z",
   "tag_name": "v1.0.2",
-  "name": "v1.0.2",
+  "name": "v1.0.2 - Audio-related bugfix from the community",
   "published_at": "2026-12-07T04:59:32.000Z",
   "assets": [
     {
       "name": "techbot-v1.0.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1779118,
+      "digest": "sha256:ec09505c4b04d3e0c4b1c65d1e14733fc6b2eb88ffc521ebde1221ff856666c5",
       "browser_download_url": "https://github.com/PaulloDEC/techbot/releases/download/v1.0.2/techbot-v1.0.2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "techbot-v1.0.2-linux-x64.tar.gz",
+      "size": 1607366,
+      "digest": "sha256:d9d612a8e1da2acd9e7a6056156ca96eea9660e2b89fd03d4341103d2acd5434",
+      "browser_download_url": "https://github.com/PaulloDEC/techbot/releases/download/v1.0.2/techbot-v1.0.2-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"be1b8801974b2a51226e94ec96f589e76262e0adaf3eaea185392bc10a69c99c\"",
+    "fetched_at": "2026-12-11T07:37:29.680Z",
+    "description": "An enhanced PC port of Apogee's \"Duke Nukem\" (plus a level editor!)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T04:51:42.000Z",
+    "archived": false
+  }
 }

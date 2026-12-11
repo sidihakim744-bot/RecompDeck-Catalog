@@ -1,18 +1,28 @@
 {
   "repository": "dalves408/CounterStrikeXB",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"758610c15c36dca2fb495ffceac649058b96e5cb06572cf4c37f7565b46a7163\"",
+  "fetched_at": "2026-12-11T13:08:42.294Z",
   "tag_name": "v1.0.7",
-  "name": "v1.0.7",
+  "name": "Counter-Strike XB 1.0.7",
   "published_at": "2026-11-21T21:16:50.000Z",
   "assets": [
     {
       "name": "CounterStrike-v1.0.7-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15980096,
+      "digest": "sha256:7c727d4f313a115b80e9141f2a52c26a77e7d493b4ed8d60050669fdc20bbcdd",
       "browser_download_url": "https://github.com/dalves408/CounterStrikeXB/releases/download/v1.0.7/CounterStrike-v1.0.7-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"29314142ba5987a2ccad8ff7cfa05834c743ae4d2a74f320f9faf869c9096550\"",
+    "fetched_at": "2026-12-11T07:27:21.566Z",
+    "description": "Original Xbox Counter-Strike (2003), statically recompiled to native Windows x64: D3D11 up to 4K, hi-res texture pack, Xbox and PlayStation controllers, System Link (LAN, VPN, xemu), and Xbox Live through Insignia. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-21T21:16:22.000Z",
+    "archived": false
+  }
 }

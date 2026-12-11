@@ -1,18 +1,35 @@
 {
   "repository": "mstan/ZeroRacersVirtualBoyRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"88c5baf9bc90e2d6ca6778906b49f10329ffa920ff9fdfa09373cb4cd92c9f2b\"",
+  "fetched_at": "2026-12-11T13:11:59.185Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "Zero Racers 0.2.0",
   "published_at": "2026-12-02T22:21:35.000Z",
   "assets": [
     {
       "name": "ZeroRacersVirtualBoyRecomp-0.2.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 8759005,
+      "digest": "sha256:53886a5957f18c2c91a8875b6fe8a54769be0326e9b83fde2ae8428819edc487",
       "browser_download_url": "https://github.com/mstan/ZeroRacersVirtualBoyRecomp/releases/download/v0.2.0/ZeroRacersVirtualBoyRecomp-0.2.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ZeroRacersVirtualBoyRecomp-0.2.0-linux-x86_64.AppImage",
+      "size": 8436216,
+      "digest": "sha256:9d4593a57dcbdf6bf69c39a26488baaff3898b4a65a30d7635d55f3885d1233c",
+      "browser_download_url": "https://github.com/mstan/ZeroRacersVirtualBoyRecomp/releases/download/v0.2.0/ZeroRacersVirtualBoyRecomp-0.2.0-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7f1082676b91742d1d2d977b81a9732522eff352aae8f9c532ecdfda62b4989a\"",
+    "fetched_at": "2026-12-11T07:35:30.205Z",
+    "description": "Zero Racers Virtual Boy native recompilation with recomp-ui and independent cosimulation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T02:33:49.000Z",
+    "archived": false
+  }
 }

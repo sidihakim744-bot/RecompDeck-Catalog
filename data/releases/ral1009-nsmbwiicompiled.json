@@ -1,18 +1,28 @@
 {
   "repository": "ral1009/NSMBWiicompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b79fe37fcaed2fd027c4ae206a8899f7022ca8df61241c6ae473e6eb8e56d4b8\"",
+  "fetched_at": "2026-12-11T13:13:11.335Z",
   "tag_name": "v0.3.1",
   "name": "v0.3.1",
   "published_at": "2026-11-29T23:25:12.000Z",
   "assets": [
     {
       "name": "NSMBWCompiled-v0.3.1-447c527.zip",
-      "size": null,
-      "digest": null,
+      "size": 286017583,
+      "digest": "sha256:faa54adad26ac853bf58b5c2a897f1706f8743d2f4c3e99807523bfdea8f6ba4",
       "browser_download_url": "https://github.com/ral1009/NSMBWiicompiled/releases/download/v0.3.1/NSMBWCompiled-v0.3.1-447c527.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"963ddc25ab2048b434651d5d297db25a620cff48b0f31426f869555abe79cf69\"",
+    "fetched_at": "2026-12-11T07:38:31.617Z",
+    "description": "Static Recompilation of New Super Mario Bros Wii.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T01:12:33.000Z",
+    "archived": false
+  }
 }

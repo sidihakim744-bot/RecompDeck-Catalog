@@ -1,18 +1,35 @@
 {
   "repository": "gabbycat4/DD2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"eff293e441db9439a950d64e020fe82ae09994878f6cbb04e1c7082edd6fa53e\"",
+  "fetched_at": "2026-12-11T13:09:38.566Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "Double Dragon II Recompiled v1.1.0",
   "published_at": "2026-11-21T07:16:55.000Z",
   "assets": [
     {
       "name": "DD2Recomp-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5726658,
+      "digest": "sha256:40e416d36e330dbfbcfa41620ff2ae4fe62131c69cf013ce0e766853848a5c5f",
       "browser_download_url": "https://github.com/gabbycat4/DD2Recomp/releases/download/v1.1.0/DD2Recomp-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DD2Recomp-x86_64.AppImage",
+      "size": 6986232,
+      "digest": "sha256:fd0cf8a3deab0f9b5dc968a4ddb279d5da750e4bb39f6ca0de6910d8fea13406",
+      "browser_download_url": "https://github.com/gabbycat4/DD2Recomp/releases/download/v1.1.0/DD2Recomp-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cef8f6806f3e80b607fbc48f554957c9bfe7d6dd6b17ccee2469545dd734c0c0\"",
+    "fetched_at": "2026-12-11T07:29:37.999Z",
+    "description": "Double Dragon II (NES) recompiled for PC: smooth scrolling, character glide, 180/240 Hz, no flicker",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T12:03:51.000Z",
+    "archived": false
+  }
 }

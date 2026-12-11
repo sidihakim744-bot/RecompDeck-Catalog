@@ -1,18 +1,35 @@
 {
   "repository": "n64hub/turok-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2ec8e4bd06bbedad166102bc0dbf0ffd12a6a232ec3e857183f295ff08c52d3c\"",
+  "fetched_at": "2026-12-11T13:12:03.379Z",
   "tag_name": "v0.2.16",
-  "name": "v0.2.16",
+  "name": "Turok: Recompiled v0.2.16",
   "published_at": "2026-12-01T07:40:41.000Z",
   "assets": [
     {
       "name": "TurokRecompiled-v0.2.16-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 22431938,
+      "digest": "sha256:c5b5007dba93d09b1d7fc9ddbb8e4b318c8a1aa7abb5764af8d3bb6b6240c903",
       "browser_download_url": "https://github.com/n64hub/turok-recomp/releases/download/v0.2.16/TurokRecompiled-v0.2.16-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TurokRecompiled-v0.2.16-linux-x64.tar.gz",
+      "size": 13849442,
+      "digest": "sha256:91907d9af7365b253d3e738c417e03c4452ec90662b4b44a78ef6de30a20d5fa",
+      "browser_download_url": "https://github.com/n64hub/turok-recomp/releases/download/v0.2.16/TurokRecompiled-v0.2.16-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c17fd506a9387fa96ab5149f873d7b1f59f7ce3ce6643d43a64d6c8c04e53bed\"",
+    "fetched_at": "2026-12-11T07:35:40.931Z",
+    "description": "AI-written static recompilation of Turok: Dinosaur Hunter (N64) for PC and the web. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T08:16:09.000Z",
+    "archived": false
+  }
 }

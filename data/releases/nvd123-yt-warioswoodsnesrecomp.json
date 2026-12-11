@@ -1,18 +1,42 @@
 {
   "repository": "nvd123-YT/WariosWoodsNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"304daeed0cd05f3c2e083feedcbf7b3cbeeb0f71ea1976522a35f2ea8698cddb\"",
+  "fetched_at": "2026-12-11T13:12:19.876Z",
   "tag_name": "build-10-1-834194631fb87f8bf1bb8bb31ebdf7200db494b3",
-  "name": "build-10-1-834194631fb87f8bf1bb8bb31ebdf7200db494b3",
+  "name": "Platform launchers #10 (8341946)",
   "published_at": "2026-11-14T17:25:34.000Z",
   "assets": [
     {
       "name": "WariosWoodsRecomp-Windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 105737062,
+      "digest": "sha256:f29613943e1c4819e68cd287417321f6363dc5d5a3d30ec2110632459283d796",
       "browser_download_url": "https://github.com/nvd123-YT/WariosWoodsNESRecomp/releases/download/build-10-1-834194631fb87f8bf1bb8bb31ebdf7200db494b3/WariosWoodsRecomp-Windows-x64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "WariosWoodsRecomp-Linux-x64.AppImage",
+      "size": 142858744,
+      "digest": "sha256:fdd290b374fe9f051a7b69aa786c0dded688d903193a4a4b3e10ed2b4b21fcf8",
+      "browser_download_url": "https://github.com/nvd123-YT/WariosWoodsNESRecomp/releases/download/build-10-1-834194631fb87f8bf1bb8bb31ebdf7200db494b3/WariosWoodsRecomp-Linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "WariosWoodsRecomp-macOS-ARM64.dmg",
+      "size": 106922158,
+      "digest": "sha256:460a6e7293069c53cfeabfa85a4ee0013791971ef5d522214a0e3b55317093e3",
+      "browser_download_url": "https://github.com/nvd123-YT/WariosWoodsNESRecomp/releases/download/build-10-1-834194631fb87f8bf1bb8bb31ebdf7200db494b3/WariosWoodsRecomp-macOS-ARM64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3efdd197fc4a2812578359fbdf9d12d6d803bc0fc88171da7f6a41719a635fd3\"",
+    "fetched_at": "2026-12-11T07:36:22.570Z",
+    "description": "Recompilation of Wario's Woods for NES",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-14T17:25:34.000Z",
+    "archived": false
+  }
 }

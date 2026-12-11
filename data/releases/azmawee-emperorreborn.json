@@ -1,18 +1,46 @@
 {
   "repository": "azmawee/EmperorReborn",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b139be1579816bf529c4550d5985dcccf8fd319073635c264797d526d09960e0\"",
+  "fetched_at": "2026-12-11T13:07:57.650Z",
   "tag_name": "v2.5",
-  "name": "v2.5",
+  "name": "Emperor Reborn v2.5",
   "published_at": "2026-06-17T01:53:18.000Z",
   "assets": [
     {
       "name": "EmperorReborn-v2.5.zip",
-      "size": null,
-      "digest": null,
+      "size": 381362,
+      "digest": "sha256:d029a9c0820b91855504066705fd95ae51cddcfab0a5df6aad4a336a6875fd81",
       "browser_download_url": "https://github.com/azmawee/EmperorReborn/releases/download/v2.5/EmperorReborn-v2.5.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2b27825c195c322135b8bc2ee9481376f43cc3b443dfe0ff6f4bed36d2210db4\"",
+    "fetched_at": "2026-12-11T07:25:29.863Z",
+    "description": "Play Emperor: Battle for Dune on Windows 10 and 11 with real 16:9 widescreen, fullscreen and working multiplayer. Free, open-source launcher and patcher for the Westwood Dune RTS.",
+    "homepage": "https://azmawee.github.io/EmperorReborn/",
+    "license": "MIT-0",
+    "topics": [
+      "battle-for-dune",
+      "command-and-conquer",
+      "compatibility",
+      "dune",
+      "emperor-battle-for-dune",
+      "game-launcher",
+      "game-preservation",
+      "multiplayer",
+      "patcher",
+      "real-time-strategy",
+      "retro-gaming",
+      "rts",
+      "westwood",
+      "westwood-studios",
+      "widescreen",
+      "windows-10",
+      "windows-11"
+    ],
+    "pushed_at": "2026-11-24T12:11:51.000Z",
+    "archived": false
+  }
 }

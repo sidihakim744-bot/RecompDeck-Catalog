@@ -1,18 +1,32 @@
 {
   "repository": "tools81/link-faces-of-evil-static-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5105ec85f0b086eb6ca8f0acb5c6f2c34f299700406f7b8c2b42291754aa3cfe\"",
+  "fetched_at": "2026-12-11T13:14:47.261Z",
   "tag_name": "v1.0.0",
   "name": "v1.0.0",
   "published_at": "2026-10-21T13:31:31.000Z",
   "assets": [
     {
       "name": "LinkFacesOfEvil-v1.0.0-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 2318722,
+      "digest": "sha256:6a29a11cc17c6d461b1f95c172f200050f4c325233efeb9c3c4b0586f9253df6",
       "browser_download_url": "https://github.com/tools81/link-faces-of-evil-static-recomp/releases/download/v1.0.0/LinkFacesOfEvil-v1.0.0-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"17be585b4b62d244e12338c600c287931e923ede6b422356ce381f4b0546d04d\"",
+    "fetched_at": "2026-12-11T07:42:27.377Z",
+    "description": "Static recompilation of the Philips CD-i game Link: The Faces of Evil for Windows (bring your own disc image)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cd-i",
+      "philips-cdi",
+      "recompilation"
+    ],
+    "pushed_at": "2026-10-21T13:31:30.000Z",
+    "archived": false
+  }
 }

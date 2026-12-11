@@ -1,18 +1,28 @@
 {
   "repository": "Bitsandbreakpoints/d-psx-pc-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b45ec7b9b84582dc9aba4bba3872465644b184492b73b17c46fe911cb82e56e8\"",
+  "fetched_at": "2026-12-11T13:08:06.820Z",
   "tag_name": "v1.0.2",
-  "name": "v1.0.2",
+  "name": "D PC port v1.0.2: the knight fight is fixed",
   "published_at": "2026-10-27T19:09:49.000Z",
   "assets": [
     {
       "name": "d-pc.zip",
-      "size": null,
-      "digest": null,
+      "size": 2490090,
+      "digest": "sha256:8507e272d9e08c9ccfc56179b2f0f68d0fffa003371afff583dab07314ffa037",
       "browser_download_url": "https://github.com/Bitsandbreakpoints/d-psx-pc-recomp/releases/download/v1.0.2/d-pc.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"27cc8d56b7639d971f81248ee603170d9071776a4e1e5088f13657abbcdcd034\"",
+    "fetched_at": "2026-12-11T07:25:53.899Z",
+    "description": "Native Windows port of the PlayStation game D (1995) with save states and pause anywhere - bring your own discs. No game files included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-27T19:09:49.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "iirg4x/mp6-native-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"12d810566ebabefb38d54ed0ca254773c0f8c6ead0249b93238fe699d39bb0f1\"",
+  "fetched_at": "2026-12-11T13:10:12.035Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "Starlit Party v0.5.0",
   "published_at": "2026-10-23T15:01:31.000Z",
   "assets": [
     {
       "name": "starlit-party-v0.5.0-61a99d3-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 44270946,
+      "digest": "sha256:c7c8117300fd47f7048a0a282019b2c51fda5ae332d11c791ddb8fdbac7aed16",
       "browser_download_url": "https://github.com/iirg4x/mp6-native-port/releases/download/v0.5.0/starlit-party-v0.5.0-61a99d3-win-x64.zip",
       "platform": "windows"
     },
     {
       "name": "starlit-party-v0.5.0-61a99d3-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 57408038,
+      "digest": "sha256:96308819b11c55ace1ace202cf358b99ec412e0a7a464aab7659c86d1035af7e",
       "browser_download_url": "https://github.com/iirg4x/mp6-native-port/releases/download/v0.5.0/starlit-party-v0.5.0-61a99d3-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dcec44d78fa31ed07ea485b4e72b11855513f929d4c7828c84925706b2766df4\"",
+    "fetched_at": "2026-12-11T07:31:05.937Z",
+    "description": "Native PC (Windows) and Android port of Mario Party 6, built on the byte-accurate GC decompilation. Game files are NOT included — supply your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-01T09:59:15.000Z",
+    "archived": false
+  }
 }

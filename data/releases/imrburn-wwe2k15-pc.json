@@ -1,18 +1,28 @@
 {
   "repository": "iMrBurn/wwe2k15-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9317d2b2c4be255ce2d4bb3a7960f10602944ec72a0ec67b9baadac8aa282849\"",
+  "fetched_at": "2026-12-11T13:10:13.868Z",
   "tag_name": "v0.5.0-beta",
   "name": "v0.5.0-beta",
   "published_at": "2026-11-23T08:24:57.000Z",
   "assets": [
     {
       "name": "WWE2K15-PC-v0.5.0-beta.zip",
-      "size": null,
-      "digest": null,
+      "size": 80101676,
+      "digest": "sha256:15e12d986552796a28d15f6f1b9a3059f941010c36646bd182599731c39b97e0",
       "browser_download_url": "https://github.com/iMrBurn/wwe2k15-pc/releases/download/v0.5.0-beta/WWE2K15-PC-v0.5.0-beta.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fc1cf03c914fb58f906e0ff8208d0b53bf37730fe4170fda8121bee5365cfa75\"",
+    "fetched_at": "2026-12-11T07:31:11.153Z",
+    "description": "Native Windows x64 recompilation and porting project for WWE 2K15 Xbox 360.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-23T08:09:40.000Z",
+    "archived": false
+  }
 }

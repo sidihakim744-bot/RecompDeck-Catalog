@@ -1,25 +1,35 @@
 {
   "repository": "AjncSystem/ShadowOfTheColossus-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2953bb7234ef9cb13af39df00aee6f1fece1d71e63e714ab4d59eeefcc7e74de\"",
+  "fetched_at": "2026-12-11T13:07:25.416Z",
   "tag_name": "v0.80",
-  "name": "v0.80",
+  "name": "v0.80 — Rectangles fixed, SotC Enhance, trophies",
   "published_at": "2026-12-09T13:33:57.000Z",
   "assets": [
     {
       "name": "SotC-PC.zip",
-      "size": null,
-      "digest": null,
+      "size": 99811151,
+      "digest": "sha256:4f75d0b36816e0880866692d142e91166a44fe41a51b180e48f3423aeb12e9cf",
       "browser_download_url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/download/v0.80/SotC-PC.zip",
       "platform": "windows"
     },
     {
       "name": "SotC-PC-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 33806840,
+      "digest": "sha256:ae30223fb2cf0a243f1ee1cabf2c8eca75913b1e1eaba718c374870f573d0620",
       "browser_download_url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/download/v0.80/SotC-PC-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0c46f0782da943e8820059ae5356697cf4ef011ad64b94bf36d089ca30655f04\"",
+    "fetched_at": "2026-12-11T07:24:12.433Z",
+    "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T13:34:35.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,32 @@
 {
   "repository": "erikomis/pes2013-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0ccab2da07a5a86439ba53b9abfcbde8637ef1cb2837f32313b8d94b7e1790c9\"",
+  "fetched_at": "2026-12-11T13:09:24.162Z",
   "tag_name": "v0.1.11",
-  "name": "v0.1.11",
+  "name": "PES 2013 Recomp 0.1.11",
   "published_at": "2026-12-07T11:47:36.000Z",
   "assets": [
     {
       "name": "pes2013-recomp-0.1.11-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5432801,
+      "digest": "sha256:7620d5e1c247aeaef7fdb8aa2e0f1d1faee8d471397c44ca5ca14c76530d810a",
       "browser_download_url": "https://github.com/erikomis/pes2013-recomp/releases/download/v0.1.11/pes2013-recomp-0.1.11-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2b32d9b2a8a97d7b3e16afaef75fdc776c6445a8129ab5b38f2dbaa00156c74f\"",
+    "fetched_at": "2026-12-11T07:29:01.170Z",
+    "description": "Recompilação estática do Pro Evolution Soccer 2013 (PS3, BLUS31029 01.04) para macOS nativo com ps3recomp",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "ps3",
+      "recompilation",
+      "recompiler"
+    ],
+    "pushed_at": "2026-12-07T13:12:20.000Z",
+    "archived": false
+  }
 }

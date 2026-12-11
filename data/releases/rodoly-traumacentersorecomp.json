@@ -1,25 +1,48 @@
 {
   "repository": "RodoLy/TraumaCenterSORecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9cc9beecdb13d6ca2301ce849dd203331570170bb7450e788445af20b23a8549\"",
+  "fetched_at": "2026-12-11T13:13:25.273Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "Trauma Center: Second Opinion v0.2.1",
   "published_at": "2026-12-09T21:53:18.000Z",
   "assets": [
     {
       "name": "TraumaCenterSO-v0.2.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 196808321,
+      "digest": "sha256:e85fc2a90214a2bbcaa08d23076b8b07e5240d7c3e27df353da6528523e054e1",
       "browser_download_url": "https://github.com/RodoLy/TraumaCenterSORecomp/releases/download/v0.2.1/TraumaCenterSO-v0.2.1-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "TraumaCenterSO-v0.2.1-Linux-x64.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 158837868,
+      "digest": "sha256:011da29ecccfdf92bb42f38a6c8ccd2a9f9458d08711f9d7f30f8a53e6895e27",
       "browser_download_url": "https://github.com/RodoLy/TraumaCenterSORecomp/releases/download/v0.2.1/TraumaCenterSO-v0.2.1-Linux-x64.tar.xz",
       "platform": "linux"
+    },
+    {
+      "name": "TraumaCenterSO-v0.2.1-macOS-arm64.zip",
+      "size": 193800096,
+      "digest": "sha256:9ae245456d865811d427527c183f0b9378ca6308bc6f2f4b4c342717645eb88c",
+      "browser_download_url": "https://github.com/RodoLy/TraumaCenterSORecomp/releases/download/v0.2.1/TraumaCenterSO-v0.2.1-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a22157d3fe56c70e19811de7dafaf80ce659b3790e9082f534015567cafade32\"",
+    "fetched_at": "2026-12-11T07:39:04.695Z",
+    "description": "Trauma Center Second Opinion Recompiled PC native",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "inverse-engineering",
+      "recompilation",
+      "recompiled-games",
+      "trauma-center",
+      "wii"
+    ],
+    "pushed_at": "2026-12-11T00:02:01.000Z",
+    "archived": false
+  }
 }

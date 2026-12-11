@@ -1,18 +1,30 @@
 {
   "repository": "nmlgc/ssg",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fd9775ef401ae6fa8b8df45c304dd542e2d6a5da0a47606443e98556dce001ba\"",
+  "fetched_at": "2026-12-11T13:12:14.023Z",
   "tag_name": "P0341",
   "name": "P0341",
   "published_at": "2026-10-06T00:33:01.000Z",
   "assets": [
     {
       "name": "GIAN07-2026-10-05.zip",
-      "size": null,
-      "digest": null,
+      "size": 2840283,
+      "digest": "sha256:4f167f02d52b795740dd33cc102286b5b04463ef6fabb5666af3fe13be90c612",
       "browser_download_url": "https://github.com/nmlgc/ssg/releases/download/P0341/GIAN07-2026-10-05.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dcbbadc16fd99b26bc4e450f6f3652054af616d9a8179ff91ef53e6e51ff1c07\"",
+    "fetched_at": "2026-12-11T07:36:07.685Z",
+    "description": "秋霜玉 / Shuusou Gyoku",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "seihou"
+    ],
+    "pushed_at": "2026-10-05T13:15:43.000Z",
+    "archived": true
+  }
 }

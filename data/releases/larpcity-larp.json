@@ -1,25 +1,35 @@
 {
   "repository": "larpcity/larp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c6e34d4b0212ced34dfdbde82241128244f340ce5f7825f97566129065126036\"",
+  "fetched_at": "2026-12-11T13:11:05.028Z",
   "tag_name": "v1.3.0",
-  "name": "v1.3.0",
+  "name": "LarpCity v1.3.0 - NVIDIA, AMD and Linux",
   "published_at": "2026-12-09T01:12:27.000Z",
   "assets": [
     {
       "name": "larp-v1.3.0-windows-FULL.zip",
-      "size": null,
-      "digest": null,
+      "size": 132928911,
+      "digest": "sha256:4b8e5aa91feb90ff199679624efef402dc9864d11773533fc7d075d734873be7",
       "browser_download_url": "https://github.com/larpcity/larp/releases/download/v1.3.0/larp-v1.3.0-windows-FULL.zip",
       "platform": "windows"
     },
     {
       "name": "larp-v1.3.0-linux-linux-FULL.zip",
-      "size": null,
-      "digest": null,
+      "size": 133494962,
+      "digest": "sha256:42d5b11d2e86e531f76470e1449bd21944e72e65a7ecc9f38112c673b10b13fd",
       "browser_download_url": "https://github.com/larpcity/larp/releases/download/v1.3.0/larp-v1.3.0-linux-linux-FULL.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c8cf8d6ce0504b9b89cb5946bb88b114c080bcebe66f3a78d187c0393e371e79\"",
+    "fetched_at": "2026-12-11T07:33:17.966Z",
+    "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+    "homepage": "https://larpcity.xyz",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T07:29:29.000Z",
+    "archived": false
+  }
 }

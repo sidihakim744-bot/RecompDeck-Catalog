@@ -1,25 +1,42 @@
 {
   "repository": "Roman215/Weltall",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"803250366480f6289e7c9da6fb68fdd722ffff573e3fcdf7fa6458ebde8656a3\"",
+  "fetched_at": "2026-12-11T13:13:25.805Z",
   "tag_name": "v1.0.5",
-  "name": "v1.0.5",
+  "name": "Weltall 1.0.5",
   "published_at": "2026-12-02T16:47:18.000Z",
   "assets": [
     {
       "name": "Weltall-1.0.5-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 88731613,
+      "digest": "sha256:1f2837ff8424dacc71923ae3fe17c755d4f81d917d98ec0827147b45d214c2e6",
       "browser_download_url": "https://github.com/Roman215/Weltall/releases/download/v1.0.5/Weltall-1.0.5-Windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "Weltall-1.0.5-Linux-x64.zip",
+      "size": 99404527,
+      "digest": "sha256:818634c2f227bbcd3fdeae6f2db298b62c49f64e6078194714f00a03fe4c970a",
+      "browser_download_url": "https://github.com/Roman215/Weltall/releases/download/v1.0.5/Weltall-1.0.5-Linux-x64.zip",
+      "platform": "linux"
+    },
+    {
       "name": "Weltall-1.0.5-Android.apk",
-      "size": null,
-      "digest": null,
+      "size": 69841954,
+      "digest": "sha256:9955c79e98800e28da9e3eafad7b1be6ec44d7738e48b40dd5f7aecee79dad9d",
       "browser_download_url": "https://github.com/Roman215/Weltall/releases/download/v1.0.5/Weltall-1.0.5-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e797ba3dbed73ed7f93addecf7497cf42386377e397ba84b52b3b2caa059c9e2\"",
+    "fetched_at": "2026-12-11T07:39:06.060Z",
+    "description": "An Unreal Engine port of Xenogears with additional modern features",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-02T16:47:17.000Z",
+    "archived": false
+  }
 }

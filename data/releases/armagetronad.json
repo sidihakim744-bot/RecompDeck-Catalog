@@ -1,18 +1,56 @@
 {
   "repository": "ArmagetronAd/armagetronad",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5128bfee923fe8a8a1c4254ab6f4a718628e5e0412e82e04915891c0c25102a9\"",
+  "fetched_at": "2026-12-11T13:07:51.193Z",
   "tag_name": "v0.2.9.3.1",
-  "name": "v0.2.9.3.1",
+  "name": "0.2.9.3.1",
   "published_at": "2026-10-10T22:32:46.000Z",
   "assets": [
     {
+      "name": "armagetronad-0.2.9.3.1.win32.exe",
+      "size": 2968326,
+      "digest": "sha256:c4124711021fd421f32e12ae963132ff0a48e90c92df3a426d44c2678ef14f32",
+      "browser_download_url": "https://github.com/ArmagetronAd/armagetronad/releases/download/v0.2.9.3.1/armagetronad-0.2.9.3.1.win32.exe",
+      "platform": "windows"
+    },
+    {
       "name": "armagetronad-dedicated-0.2.9.3.1.win32.exe",
-      "size": null,
-      "digest": null,
+      "size": 2587109,
+      "digest": "sha256:fbecc4675270c0ed134ff39749f1c9498ae0731f3778e2818295e544f7ef2579",
       "browser_download_url": "https://github.com/ArmagetronAd/armagetronad/releases/download/v0.2.9.3.1/armagetronad-dedicated-0.2.9.3.1.win32.exe",
       "platform": "windows"
+    },
+    {
+      "name": "ArmagetronAdvanced.AppImage",
+      "size": 3420136,
+      "digest": "sha256:d715f8abe55460839f8af7724cd3036abc743b59fa6a903d93e6844b48b38dd9",
+      "browser_download_url": "https://github.com/ArmagetronAd/armagetronad/releases/download/v0.2.9.3.1/ArmagetronAdvanced.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "armagetronad-0.2.9.3.1.dmg",
+      "size": 3665545,
+      "digest": "sha256:1d02012a8c214e9a36f5030baffebb2f241fdb3da25d7fb2000f39bc7aeb1fbf",
+      "browser_download_url": "https://github.com/ArmagetronAd/armagetronad/releases/download/v0.2.9.3.1/armagetronad-0.2.9.3.1.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "armagetronad-dedicated-0.2.9.3.1.dmg",
+      "size": 1401564,
+      "digest": "sha256:b14cae355b0cc30010db5e0faa68259ec2a020a7eb8c5359d609af813d00df8b",
+      "browser_download_url": "https://github.com/ArmagetronAd/armagetronad/releases/download/v0.2.9.3.1/armagetronad-dedicated-0.2.9.3.1.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ef8be2012b67c64ce376e1531051f934b1937b41b9687126117a500e6f6c9236\"",
+    "fetched_at": "2026-12-11T07:25:14.656Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-26T23:49:03.000Z",
+    "archived": false
+  }
 }

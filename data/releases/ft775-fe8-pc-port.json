@@ -1,18 +1,28 @@
 {
   "repository": "FT775/fe8-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.24.0",
-  "name": "v1.24.0",
-  "published_at": "2026-11-14T23:53:32.000Z",
+  "etag": "W/\"aecefcf49be573827a2166aaf91a420c5cc0d86dae4b421ef0cd8428cc4705dc\"",
+  "fetched_at": "2026-12-11T13:09:36.411Z",
+  "tag_name": "v1.34.1",
+  "name": "FE8 PC Port v1.34.1",
+  "published_at": "2026-11-27T02:16:37.000Z",
   "assets": [
     {
-      "name": "fe8-pc-port-v1.24.0-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/FT775/fe8-pc-port/releases/download/v1.24.0/fe8-pc-port-v1.24.0-windows.zip",
+      "name": "fe8-pc-port-v1.34.1-windows.zip",
+      "size": 3975024,
+      "digest": "sha256:3c62784f5e1ef1b772714317c53a3279ea0be26267cbda8b20b5cf3ad1ddba26",
+      "browser_download_url": "https://github.com/FT775/fe8-pc-port/releases/download/v1.34.1/fe8-pc-port-v1.34.1-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"99fb0ba625fb68c13a8e575910b16b903f30ab7320a16cb1cc3e59cd8c1b4437\"",
+    "fetched_at": "2026-12-11T07:29:32.341Z",
+    "description": "PC port of Fire Emblem: The Sacred Stones (GBA, USA), built from the fireemblem8u decompilation. Bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-27T02:16:36.000Z",
+    "archived": false
+  }
 }

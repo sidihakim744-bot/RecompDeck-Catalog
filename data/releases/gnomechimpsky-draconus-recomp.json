@@ -1,18 +1,28 @@
 {
   "repository": "GnomeChimpsky/Draconus-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f8862ec71bfb2884777333d650122534d6b55120a7677a9911cabaad4fec54ba\"",
+  "fetched_at": "2026-12-11T13:09:46.886Z",
   "tag_name": "v1.2.7",
-  "name": "v1.2.7",
+  "name": "Draconus Recomped 1.2.7 — HUD fixes",
   "published_at": "2026-12-09T20:22:19.000Z",
   "assets": [
     {
       "name": "DraconusRecomp-1.2.7-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 25013425,
+      "digest": "sha256:a520fd6d436f43056058add9b377d877a401c729b88b3d7ecbcc181a478b7d87",
       "browser_download_url": "https://github.com/GnomeChimpsky/Draconus-Recomp/releases/download/v1.2.7/DraconusRecomp-1.2.7-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"45db00049d454246c2fa7e26ee11e81f6ba9782a352be7a27de2c7eb6c6c4d84\"",
+    "fetched_at": "2026-12-11T07:30:00.159Z",
+    "description": "Static recompilation of the 2000 Dreamcast game Draconus: Cult of the Wyrm (Dragon's Blood)",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T20:09:14.000Z",
+    "archived": false
+  }
 }

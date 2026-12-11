@@ -1,18 +1,35 @@
 {
   "repository": "AksharDP/xc2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1448afe11d37877cc30734d99f4dbb080e1349e35d149989b0bcd9554ee6b478\"",
+  "fetched_at": "2026-12-11T13:07:26.331Z",
   "tag_name": "v0.1.15",
-  "name": "v0.1.15",
+  "name": "XC2 Recomp 0.1.15",
   "published_at": "2026-12-02T22:38:46.000Z",
   "assets": [
     {
       "name": "XC2-Setup-0.1.15-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 191154415,
+      "digest": "sha256:2447234a6887f8cc2f6c8a13cee6d91e6376f37827ebe8aa694c6196ce357387",
       "browser_download_url": "https://github.com/AksharDP/xc2-recomp/releases/download/v0.1.15/XC2-Setup-0.1.15-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "XC2-Setup-0.1.15-linux.AppImage",
+      "size": 235842040,
+      "digest": "sha256:8d513fb2dfd185a191394a151e5f86600e0421214d0ed132e11172418de784c1",
+      "browser_download_url": "https://github.com/AksharDP/xc2-recomp/releases/download/v0.1.15/XC2-Setup-0.1.15-linux.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2221f2ca4db2235ecc8e26ad68e3b24f1e8db4d63b913fe6b4289e645f9f6d0d\"",
+    "fetched_at": "2026-12-11T07:24:14.915Z",
+    "description": "Static recompilation of Xenoblade Chronicles 2 to native Windows x86-64, with a Vulkan renderer. Game files not included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T20:37:56.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Supermedo/prince-of-persia-2-windows",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"119ad2fd6a952b250ee9614996ba16f0a756745df68dfd419e3181ca3c912af2\"",
+  "fetched_at": "2026-12-11T13:14:12.679Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "Prince of Persia 2 - native Windows port v1.0",
   "published_at": "2026-09-23T16:20:41.000Z",
   "assets": [
     {
       "name": "PrinceOfPersia2-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 3494747,
+      "digest": "sha256:56898416fbed784f45fc237336fc26ba332db050bd6385e52528bf8939c3c254",
       "browser_download_url": "https://github.com/Supermedo/prince-of-persia-2-windows/releases/download/v1.0/PrinceOfPersia2-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6e7b9b838b102b028a3ea3c704185d7b33dcd10838b8fb043270a5df12e50f76\"",
+    "fetched_at": "2026-12-11T07:41:00.474Z",
+    "description": "Static recompilation of the DOS Prince of Persia 2 into a native Windows game (recompiler + runtime; needs your own copy of the game)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-23T18:06:33.000Z",
+    "archived": false
+  }
 }

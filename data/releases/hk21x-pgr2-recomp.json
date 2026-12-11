@@ -1,18 +1,28 @@
 {
   "repository": "hk21x/pgr2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6abf2fef3ad209e24cd3457396d59d77c52eca57e5009c0a6a3388620e631fdc\"",
+  "fetched_at": "2026-12-11T13:10:05.496Z",
   "tag_name": "v1.6.4",
-  "name": "v1.6.4",
+  "name": "Project Gotham Racing 2 PC port 1.6.4",
   "published_at": "2026-11-21T18:21:18.000Z",
   "assets": [
     {
       "name": "PGR2Launcher.exe",
-      "size": null,
-      "digest": null,
+      "size": 2491904,
+      "digest": "sha256:0197e1f6ee03d4321e72e7d42b04928447d303a332fc5316aea5e74e6b128da1",
       "browser_download_url": "https://github.com/hk21x/pgr2-recomp/releases/download/v1.6.4/PGR2Launcher.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f2d054c9ed33b8e2712a2fc59dbad9092a640e68efb11de8928ea97c7fce58d0\"",
+    "fetched_at": "2026-12-11T07:30:50.406Z",
+    "description": "Project Gotham Racing 2 recompilation for a native PC port.",
+    "homepage": "https://discord.gg/PQjkKsdtc",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-21T18:21:40.000Z",
+    "archived": false
+  }
 }

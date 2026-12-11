@@ -1,18 +1,28 @@
 {
   "repository": "PromethenDev/wwe13-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"21906d4c9d2a5e1daeac25f2041c5d976fdd21cad81004c5962fa4a65a1ee4b7\"",
+  "fetched_at": "2026-12-11T13:13:01.255Z",
   "tag_name": "v1.7.0",
-  "name": "v1.7.0",
+  "name": "WWE '13 Recomp v1.7.0",
   "published_at": "2026-11-23T08:11:00.000Z",
   "assets": [
     {
       "name": "WWE13-Recomp-v1.7.0-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 246703889,
+      "digest": "sha256:d05731db5c00213669b15314f8321812ee3d13c131faea0cd80b55222e4dc6d3",
       "browser_download_url": "https://github.com/PromethenDev/wwe13-recomp/releases/download/v1.7.0/WWE13-Recomp-v1.7.0-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cff9c85a2964485bc8f734e579f9229b33be66d4e5061ca880446ded46181b35\"",
+    "fetched_at": "2026-12-11T07:38:04.785Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-23T08:10:48.000Z",
+    "archived": false
+  }
 }

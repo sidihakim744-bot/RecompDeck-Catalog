@@ -1,39 +1,47 @@
 {
   "repository": "robbert229/lrr-portable",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:13:24.119Z",
   "tag_name": "v1.0.0-beta3",
-  "name": "v1.0.0-beta3",
+  "name": "lrr-portable 1.0.0-beta3",
   "published_at": "2026-11-26T04:27:09.000Z",
   "assets": [
     {
       "name": "lrr-portable-1.0.0-beta3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2557106,
+      "digest": "sha256:ae6bbb798cbef8fc04d5ecd1d718165663b2e827ed54d4951e8a491b2e560bd9",
       "browser_download_url": "https://github.com/robbert229/lrr-portable/releases/download/v1.0.0-beta3/lrr-portable-1.0.0-beta3-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "lrr-portable-1.0.0-beta3-Linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 3791352,
+      "digest": "sha256:5cd8975924f7c3892a2e08ccf3b717c7dd750b9476b21b577b088a6c0a26f13e",
       "browser_download_url": "https://github.com/robbert229/lrr-portable/releases/download/v1.0.0-beta3/lrr-portable-1.0.0-beta3-Linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "lrr-portable-1.0.0-beta3-Darwin-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 2205929,
+      "digest": "sha256:25fc182842bd299ac326efae3ec7ed5f639a6565137563412c26f58e077ed7d2",
       "browser_download_url": "https://github.com/robbert229/lrr-portable/releases/download/v1.0.0-beta3/lrr-portable-1.0.0-beta3-Darwin-arm64.dmg",
       "platform": "macos"
-    },
-    {
-      "name": "lrr-portable-1.0.0-beta3-Android-debug-test.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/robbert229/lrr-portable/releases/download/v1.0.0-beta3/lrr-portable-1.0.0-beta3-Android-debug-test.apk",
-      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"be73d99bb324b81a61d83cc1597f7cfcbeaad686ef4cbf76580ab96fc071140d\"",
+    "fetched_at": "2026-12-11T07:39:01.950Z",
+    "description": "A port of Lego Rock Raiders (1999) for modern systems. Currently supports Mac, Linux, and Windows",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "decompilation",
+      "game",
+      "game-restoration",
+      "retro"
+    ],
+    "pushed_at": "2026-12-02T22:44:08.000Z",
+    "archived": false
+  }
 }

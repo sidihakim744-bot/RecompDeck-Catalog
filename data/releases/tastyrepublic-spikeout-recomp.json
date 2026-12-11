@@ -1,18 +1,42 @@
 {
   "repository": "tastyrepublic/spikeout-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.2.0-alpha",
-  "name": "v0.2.0-alpha",
-  "published_at": "2026-12-07T23:41:32.000Z",
+  "etag": "W/\"730afc03e42aabf9e4589fe1639a42a62fd4401c2085a8a78522dedff391be90\"",
+  "fetched_at": "2026-12-11T13:14:17.766Z",
+  "tag_name": "v0.2.1",
+  "name": "0.2.1",
+  "published_at": "2026-12-11T10:33:47.000Z",
   "assets": [
     {
-      "name": "spikeout-0.2.0-alpha-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/tastyrepublic/spikeout-recomp/releases/download/v0.2.0-alpha/spikeout-0.2.0-alpha-windows-x64.zip",
+      "name": "spikeout-0.2.1-windows-x64.zip",
+      "size": 27233073,
+      "digest": "sha256:7928344c4c67a741ff2d9c2f26a2840d6dc22a3684e8d20e6251d4f3e14c3a58",
+      "browser_download_url": "https://github.com/tastyrepublic/spikeout-recomp/releases/download/v0.2.1/spikeout-0.2.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "spikeout-0.2.1-linux-x64.tar.gz",
+      "size": 35580938,
+      "digest": "sha256:d36651ddd3eccfc8a674368bd0ebd53b054de54d96472179f7d913cef12cf04a",
+      "browser_download_url": "https://github.com/tastyrepublic/spikeout-recomp/releases/download/v0.2.1/spikeout-0.2.1-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "spikeout-0.2.1-macos-arm64.zip",
+      "size": 25531165,
+      "digest": "sha256:d2f7584e6b3ac3e148d5f2b1a6c8be6c088642d377b6c1b473478f1a0cab87b3",
+      "browser_download_url": "https://github.com/tastyrepublic/spikeout-recomp/releases/download/v0.2.1/spikeout-0.2.1-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dfac439716de5d20ba8b48bfd35ee458d9a009391555db87e66fb3f30d5666c9\"",
+    "fetched_at": "2026-12-11T07:41:14.051Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T11:31:04.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,56 @@
 {
   "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7532ed06bb23f903c7f1f0b5b7b49a20ed2220a23dcda799c30e90a3a92f1a43\"",
+  "fetched_at": "2026-12-11T13:10:20.177Z",
   "tag_name": "v1.2.1",
   "name": "v1.2.1",
   "published_at": "2026-12-09T19:28:51.000Z",
   "assets": [
     {
       "name": "Kenzan-Windows-Japanese.zip",
-      "size": null,
-      "digest": null,
+      "size": 737580605,
+      "digest": "sha256:ade3f11ce69b8ba8d004f1e481d3608964f88e201c4000e74936c23ae4c6f400",
       "browser_download_url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp/releases/download/v1.2.1/Kenzan-Windows-Japanese.zip",
       "platform": "windows"
     },
     {
       "name": "Kenzan-Japanese-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 768944632,
+      "digest": "sha256:5127caf5fb5ca1b427abbd92a5b43e8b43a26cabc765cf99b8b267d7a6cc35bc",
       "browser_download_url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp/releases/download/v1.2.1/Kenzan-Japanese-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"493ec29741eb99b5576dcc0fe029663281ae8cc5b6f5a99d3fea4897d1148fe1\"",
+    "fetched_at": "2026-12-11T07:31:26.280Z",
+    "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "decompilation",
+      "pcport",
+      "port",
+      "ps3",
+      "ps3-recompilation",
+      "ps3dev",
+      "ps3recomp",
+      "recomp",
+      "recompiled",
+      "ryu-ga-gotoku",
+      "yakuza",
+      "yakuza-0",
+      "yakuza-0-review",
+      "yakuza-2-trainer-skill-points",
+      "yakuza-6-combo-karaoke-perfect",
+      "yakuza-extension",
+      "yakuza-kiwami",
+      "yakuza-kiwami-2",
+      "yakuza-kiwami-3",
+      "yakuza-like-a-dragon"
+    ],
+    "pushed_at": "2026-12-09T19:29:26.000Z",
+    "archived": false
+  }
 }

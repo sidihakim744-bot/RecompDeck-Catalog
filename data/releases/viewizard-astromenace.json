@@ -1,18 +1,39 @@
 {
   "repository": "viewizard/astromenace",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d4aee309ec402b4717e384483b73ab80f65e709a959077a824b95651825ae902\"",
+  "fetched_at": "2026-12-11T13:15:05.792Z",
   "tag_name": "v1.4.3",
-  "name": "v1.4.3",
+  "name": "AstroMenace v1.4.3",
   "published_at": "2025-02-09T08:22:22.000Z",
   "assets": [
     {
       "name": "astromenace-win-1.4.3.exe",
-      "size": null,
+      "size": 58059377,
       "digest": null,
       "browser_download_url": "https://github.com/viewizard/astromenace/releases/download/v1.4.3/astromenace-win-1.4.3.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"de17ef0df86e0f0c632ae68fc0ddb5d4e5852811893666ccd1aa03d7fd0659fc\"",
+    "fetched_at": "2026-12-11T07:43:07.864Z",
+    "description": "Hardcore 3D space scroll-shooter with spaceship upgrade possibilities.",
+    "homepage": "https://viewizard.com",
+    "license": null,
+    "topics": [
+      "3d-game",
+      "3d-graphics",
+      "action",
+      "action-game",
+      "arcade",
+      "arcade-game",
+      "game",
+      "scroll-shooter",
+      "shooter",
+      "shooter-game"
+    ],
+    "pushed_at": "2026-08-06T11:00:02.000Z",
+    "archived": false
+  }
 }

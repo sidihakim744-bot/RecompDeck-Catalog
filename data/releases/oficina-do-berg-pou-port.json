@@ -1,18 +1,35 @@
 {
   "repository": "Oficina-do-Berg/POU-PORT",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9670c19fc66b027315ae10a391de86590beb38eb4b14a9d8244d4860f59b4158\"",
+  "fetched_at": "2026-12-11T13:12:23.125Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "Pou PC v1.0.1 (Windows & Linux)",
   "published_at": "2026-12-04T01:50:36.000Z",
   "assets": [
     {
       "name": "PouPC-v1.0.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 38078338,
+      "digest": "sha256:6405620edfbd9e599c873dd791d0e963a09aea2b24947dad86890b5450670b27",
       "browser_download_url": "https://github.com/Oficina-do-Berg/POU-PORT/releases/download/v1.0.1/PouPC-v1.0.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "PouPC-v1.0.1-Linux-x64.tar.gz",
+      "size": 4649038,
+      "digest": "sha256:010faaea70d3c339a2da4bedeac250208790f8a1b67e9178e8584eeeafd057b0",
+      "browser_download_url": "https://github.com/Oficina-do-Berg/POU-PORT/releases/download/v1.0.1/PouPC-v1.0.1-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"32077bd5f22e8ec0a7228d5b6ef337ae21d9eb48f74ba476c6d44af7be0bb098\"",
+    "fetched_at": "2026-12-11T07:36:30.839Z",
+    "description": "Unofficial native desktop port of Pou for Windows & Linux — no Android emulator required. Gamepad support, ultrawide, unlocked FPS & 270 achievements.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T01:50:36.000Z",
+    "archived": false
+  }
 }

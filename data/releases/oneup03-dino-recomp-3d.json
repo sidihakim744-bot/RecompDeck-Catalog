@@ -1,18 +1,35 @@
 {
   "repository": "oneup03/dino-recomp-3D",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4d2c56639b648365015dbf75c5167d93229df393312269cba33298c95ae98189\"",
+  "fetched_at": "2026-12-11T13:12:28.975Z",
   "tag_name": "rolling",
-  "name": "rolling",
+  "name": "Rolling Release",
   "published_at": "2026-09-12T05:37:44.000Z",
   "assets": [
     {
       "name": "DinosaurPlanetRecompiled3D-windows-3149603.zip",
-      "size": null,
-      "digest": null,
+      "size": 20748324,
+      "digest": "sha256:ef50f26c71ce1eb1a34105ef5eb4723b037da610d7177640a420f3eaeeee208a",
       "browser_download_url": "https://github.com/oneup03/dino-recomp-3D/releases/download/rolling/DinosaurPlanetRecompiled3D-windows-3149603.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DinosaurPlanetRecompiled3D-linux-x64-3149603.AppImage",
+      "size": 16665080,
+      "digest": "sha256:1f4851fbe52545d7d8c55c602c06d421c5e0a74668af4cd852c7b8a0391c27d3",
+      "browser_download_url": "https://github.com/oneup03/dino-recomp-3D/releases/download/rolling/DinosaurPlanetRecompiled3D-linux-x64-3149603.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"11217c3efacaed5a41a9c826ff2df09ad212a40fc0fa0df932d5afd891d13c60\"",
+    "fetched_at": "2026-12-11T07:36:45.178Z",
+    "description": "A static recompilation/native port of Dinosaur Planet (Dec 2000 prototype).",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-09-12T05:37:44.000Z",
+    "archived": false
+  }
 }

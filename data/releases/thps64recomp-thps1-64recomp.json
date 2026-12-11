@@ -1,18 +1,43 @@
 {
   "repository": "THPS64Recomp/THPS1-64Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c486fa61976470047606f319916dfdc4767a88d528b8f2d5babc7487cca36f3d\"",
+  "fetched_at": "2026-12-11T13:14:41.827Z",
   "tag_name": "v0.3.0",
   "name": "v0.3.0",
   "published_at": "2026-11-08T01:50:05.000Z",
   "assets": [
     {
       "name": "THPS1-64Recomp-v0.3.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 149158821,
+      "digest": "sha256:d4d0bfefe31e307285759e8fc4120ac79918dd3b04452d39563984dfe094a374",
       "browser_download_url": "https://github.com/THPS64Recomp/THPS1-64Recomp/releases/download/v0.3.0/THPS1-64Recomp-v0.3.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "THPS1-64Recomp-v0.3.0-macOS-universal.zip",
+      "size": 13304169,
+      "digest": "sha256:8c074cd94cd1c99fc1b4d7f37a33162b70ad8859b015fa1b15a622e3915397e9",
+      "browser_download_url": "https://github.com/THPS64Recomp/THPS1-64Recomp/releases/download/v0.3.0/THPS1-64Recomp-v0.3.0-macOS-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"67b4e8f0ec78f56eeba6502fd992ec96579ab18bb83579572b7f4c3755f8f164\"",
+    "fetched_at": "2026-12-11T07:42:13.592Z",
+    "description": "THPS1 64: Recompiled: a native PC port of Tony Hawk's Pro Skater (N64) for macOS and Windows. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "decompilation",
+      "macos",
+      "n64",
+      "n64recomp",
+      "recomp",
+      "tony-hawk",
+      "windows"
+    ],
+    "pushed_at": "2026-11-08T01:50:31.000Z",
+    "archived": false
+  }
 }

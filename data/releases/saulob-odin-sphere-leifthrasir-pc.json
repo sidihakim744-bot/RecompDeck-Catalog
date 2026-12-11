@@ -1,18 +1,42 @@
 {
   "repository": "saulob/odin-sphere-leifthrasir-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d1ac48ec73b6c51d7f31e4ce700980f6ff6d5e25b8b9fdf13daf71eef4956eb1\"",
+  "fetched_at": "2026-12-11T13:13:36.888Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "Odin Sphere Leifthrasir PC v0.3.0",
   "published_at": "2026-11-19T12:25:23.000Z",
   "assets": [
     {
       "name": "OdinSphereLeifthrasirPC-v0.3.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 35784576,
+      "digest": "sha256:2ee353cbc9b7abb18852192a35ce3c8b09b7c981a293f8cf2cd5218b2a557a7b",
       "browser_download_url": "https://github.com/saulob/odin-sphere-leifthrasir-pc/releases/download/v0.3.0/OdinSphereLeifthrasirPC-v0.3.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OdinSphereLeifthrasirPC-v0.3.0-x86_64.AppImage",
+      "size": 31357248,
+      "digest": "sha256:551a81ccd688e1581e9c18cad148116c091fc7da05e2eb3ff2d0ed0e0cad0799",
+      "browser_download_url": "https://github.com/saulob/odin-sphere-leifthrasir-pc/releases/download/v0.3.0/OdinSphereLeifthrasirPC-v0.3.0-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9d63b624d517b42d8ad7f807142e5a43f0363e4191f0b1a82127c3f0e148a2e4\"",
+    "fetched_at": "2026-12-11T07:39:33.190Z",
+    "description": "Odin Sphere Leifthrasir native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "native-port",
+      "odin-sphere",
+      "odin-sphere-leifthrasir",
+      "pc-port",
+      "playstation-4",
+      "ps4"
+    ],
+    "pushed_at": "2026-11-19T12:25:17.000Z",
+    "archived": false
+  }
 }

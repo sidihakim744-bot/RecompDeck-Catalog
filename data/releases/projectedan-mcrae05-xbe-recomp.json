@@ -1,18 +1,33 @@
 {
   "repository": "projectedan/McRae05-XBE-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"cd752a4eb2ed65dfa066881efaf325f2e33d9a941a6c47a1ff946cdc553aa0af\"",
+  "fetched_at": "2026-12-11T13:13:00.479Z",
   "tag_name": "v0.1.0-beta",
-  "name": "v0.1.0-beta",
+  "name": "v0.1.0 beta",
   "published_at": "2026-10-28T08:53:52.000Z",
   "assets": [
     {
       "name": "CMR2005.zip",
-      "size": null,
-      "digest": null,
+      "size": 69126076,
+      "digest": "sha256:b6fc63ca2b1fe6d0da6a7eaa9ef83142e335e1d8b1c703a2f2edeb836d55448f",
       "browser_download_url": "https://github.com/projectedan/McRae05-XBE-Recomp/releases/download/v0.1.0-beta/CMR2005.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c0888a62e4a13dbea7bca69aa170316ce71e5e54dd767567e24cd97da041c85e\"",
+    "fetched_at": "2026-12-11T07:38:02.573Z",
+    "description": "Colin McRae Rally 2005 Native Port for Windows",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "colin-mcrae-rally",
+      "decompilation",
+      "recompilation",
+      "xbox"
+    ],
+    "pushed_at": "2026-10-28T08:46:26.000Z",
+    "archived": false
+  }
 }

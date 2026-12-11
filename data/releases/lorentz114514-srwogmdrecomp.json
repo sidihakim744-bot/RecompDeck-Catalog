@@ -1,18 +1,28 @@
 {
   "repository": "Lorentz114514/SRWOGMDRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c4eb9855b5003e622beb90358128711222f61124b7fc53876ea52e4580edecc9\"",
+  "fetched_at": "2026-12-11T13:11:15.569Z",
   "tag_name": "v1.2.4",
   "name": "v1.2.4",
   "published_at": "2026-12-09T07:46:08.000Z",
   "assets": [
     {
       "name": "SRWOGMDRecomp-v1.2.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 60313562,
+      "digest": "sha256:a840e5d901886ee20f0f8b6dc38b321c66ca8b57dbd01e1c395cc0462cc127e1",
       "browser_download_url": "https://github.com/Lorentz114514/SRWOGMDRecomp/releases/download/v1.2.4/SRWOGMDRecomp-v1.2.4-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0c41234ce560cd46e52377bc15eb66f0bf34e5186998c93b3cd7b9781f5397be\"",
+    "fetched_at": "2026-12-11T07:33:42.049Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T07:46:08.000Z",
+    "archived": false
+  }
 }

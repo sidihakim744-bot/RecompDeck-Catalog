@@ -1,18 +1,42 @@
 {
   "repository": "wootbeer/btgarecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b74f652abe281985de16a9d1dd167a1baed527993ddf1892d35e12a42fec7716\"",
+  "fetched_at": "2026-12-11T13:15:22.780Z",
   "tag_name": "v0.1.13",
   "name": "v0.1.13",
   "published_at": "2026-11-22T19:47:52.000Z",
   "assets": [
     {
       "name": "BattleTanxGARecompiled-0.1.13-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 16783239,
+      "digest": "sha256:fa64ebd1407543754fc55f7a69c335953cb02cfaeef9f93b897e3cb1be3c877e",
       "browser_download_url": "https://github.com/wootbeer/btgarecomp/releases/download/v0.1.13/BattleTanxGARecompiled-0.1.13-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BattleTanxGARecompiled-0.1.13-linux-x86_64.tar.gz",
+      "size": 6442788,
+      "digest": "sha256:627f23d36d4d2572ac8a91d6b676e4ee395b4506403d4dde0b83d9b1dcb5f3b3",
+      "browser_download_url": "https://github.com/wootbeer/btgarecomp/releases/download/v0.1.13/BattleTanxGARecompiled-0.1.13-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "BattleTanxGARecompiled-0.1.13-android.apk",
+      "size": 18138319,
+      "digest": "sha256:2ad8f097c1f0d96330dcda27cd72cb94b7caa63a4c06fcf7ef86b79d947d132a",
+      "browser_download_url": "https://github.com/wootbeer/btgarecomp/releases/download/v0.1.13/BattleTanxGARecompiled-0.1.13-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"19c494422a240f0c06b86acad3857c0d7c7c2204264bc882c71449f9154a7245\"",
+    "fetched_at": "2026-12-11T13:15:22.780Z",
+    "description": "BattleTanx: Global Assault (1999 N64) Recomp and Port",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T01:02:23.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "roz1077/true-crime-new-york-city-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1801139aac8c9d2471e2ccf68304e4b211597eff90a05ca4b565d4f6b66cbed4\"",
+  "fetched_at": "2026-12-11T13:13:26.730Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "NYC REEDux 1.0.0",
   "published_at": "2026-12-06T19:57:52.000Z",
   "assets": [
     {
       "name": "TrueCrimeNYC.zip",
-      "size": null,
-      "digest": null,
+      "size": 190093418,
+      "digest": "sha256:8411c67592d187b1970c134875a7144a1bee5dbbf41e7ccc598e61b74aabd91d",
       "browser_download_url": "https://github.com/roz1077/true-crime-new-york-city-recomp/releases/download/v1.0.0/TrueCrimeNYC.zip",
       "platform": "windows"
     },
     {
       "name": "TrueCrimeNYC-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 97065904,
+      "digest": "sha256:3537eec6d14906de197b65fa1093959edf9b9b2be404a4cb8bb8d09839c384f4",
       "browser_download_url": "https://github.com/roz1077/true-crime-new-york-city-recomp/releases/download/v1.0.0/TrueCrimeNYC-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2673fa0a80d62c3cd6bafdfe76cb4e554f7a2a9052ab732be41408a7a2dbb4bd\"",
+    "fetched_at": "2026-12-11T07:39:08.381Z",
+    "description": "Beta Windows/Linux recompilation port of True Crime: New York City (Xbox US & PAL)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T19:53:12.000Z",
+    "archived": false
+  }
 }

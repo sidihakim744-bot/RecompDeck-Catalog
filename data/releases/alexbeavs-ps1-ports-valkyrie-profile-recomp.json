@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/valkyrie-profile-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f05a9085d5dbba17ebdd25049d301c3632ecef2ff0cc3ac49b8f7957211daeef\"",
+  "fetched_at": "2026-12-11T13:07:38.276Z",
   "tag_name": "v0.1.5",
   "name": "v0.1.5",
   "published_at": "2026-11-15T17:46:14.000Z",
   "assets": [
     {
       "name": "valkyrie-profile-recomp-0.1.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47746300,
+      "digest": "sha256:baa84ba1f39d574d13826d2c49a18658dd5ee894e2cbfb91bf810f08e9dee689",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/valkyrie-profile-recomp/releases/download/v0.1.5/valkyrie-profile-recomp-0.1.5-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "valkyrie-profile-recomp-0.1.5-linux-x64.zip",
+      "size": 45633254,
+      "digest": "sha256:2094dabac486c7e8d482d7492c28e329826a8750a228e0b898fcb36f48d3ce69",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/valkyrie-profile-recomp/releases/download/v0.1.5/valkyrie-profile-recomp-0.1.5-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "valkyrie-profile-recomp-0.1.5-macos-arm64.zip",
+      "size": 43997797,
+      "digest": "sha256:9cf89c10f838765bb379c1e12b692776af0e2c6692a90ed2812ba8ea66f1d446",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/valkyrie-profile-recomp/releases/download/v0.1.5/valkyrie-profile-recomp-0.1.5-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1312c07f58c535b5b6d5f10005918f375b819380cd912fedef0d7b999a023d59\"",
+    "fetched_at": "2026-12-11T07:24:43.743Z",
+    "description": "Valkyrie Profile static recompilation setup project",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:24:19.000Z",
+    "archived": false
+  }
 }

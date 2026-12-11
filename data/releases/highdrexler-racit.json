@@ -1,18 +1,28 @@
 {
   "repository": "HighDrexler/RACiT",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"cf6fe68c10b5fa53ab73715939cfc2780ef876f178ad6632249da7b0a6594ac9\"",
+  "fetched_at": "2026-12-11T13:10:03.620Z",
   "tag_name": "v1.3",
-  "name": "v1.3",
+  "name": "RACiT v1.3",
   "published_at": "2026-12-07T05:42:36.000Z",
   "assets": [
     {
       "name": "RACiT_Windows_Launcher_1.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 378452851,
+      "digest": "sha256:b96f3743a3d417fb1846e087b9c50e01401d72442f57041e2b7f27781748e3f4",
       "browser_download_url": "https://github.com/HighDrexler/RACiT/releases/download/v1.3/RACiT_Windows_Launcher_1.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d811207ab4dbf6109d76a78227e3f83a707cbb4c3c8c4aa17c3aba6604171dc0\"",
+    "fetched_at": "2026-12-11T07:30:45.800Z",
+    "description": "RACiT.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T05:48:42.000Z",
+    "archived": false
+  }
 }

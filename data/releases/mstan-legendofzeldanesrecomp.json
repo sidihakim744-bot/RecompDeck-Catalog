@@ -1,18 +1,28 @@
 {
   "repository": "mstan/LegendOfZeldaNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5276db862ffbe6ed379631e6dd9a2f5c8bf66b7d30d0b5bc636bca20952a7295\"",
+  "fetched_at": "2026-12-11T13:11:52.884Z",
   "tag_name": "v1.12.5",
-  "name": "v1.12.5",
+  "name": "The Legend of Zelda 1.12.5",
   "published_at": "2026-12-02T21:24:58.000Z",
   "assets": [
     {
       "name": "LegendOfZeldaNESRecomp-USA-NTSC-cycle-mods-preview-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9269722,
+      "digest": "sha256:5bb7fa3fd58e4fb01ceff13690c7e4dd01fa8015bd5ee3e80dc002c36766ef36",
       "browser_download_url": "https://github.com/mstan/LegendOfZeldaNESRecomp/releases/download/v1.12.5/LegendOfZeldaNESRecomp-USA-NTSC-cycle-mods-preview-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"15608fc53b1e1718f5441936876e463b3b86fadeed9c15cd78155a0f02460b8f\"",
+    "fetched_at": "2026-12-11T07:35:14.569Z",
+    "description": "The Legend of Zelda recompiled for the NES using nesrecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T19:25:51.000Z",
+    "archived": false
+  }
 }

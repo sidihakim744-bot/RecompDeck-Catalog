@@ -1,18 +1,37 @@
 {
   "repository": "samuelMadureira23/allstars-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"38d4a69e8f02f9d0b3de68465d69edce8034afc0e95e9f328168beece2d922ed\"",
+  "fetched_at": "2026-12-11T13:13:33.053Z",
   "tag_name": "v0.7.6",
-  "name": "v0.7.6",
+  "name": "v0.7.6 — Mod Menu fixes, faces above 720p, French, Linux (experimental)",
   "published_at": "2026-12-10T12:16:42.000Z",
   "assets": [
     {
       "name": "AllStarsPort_kit_v0.7.6.zip",
-      "size": null,
-      "digest": null,
+      "size": 15959808,
+      "digest": "sha256:683ec9fd66b0977c0e4d83aa6deb5ebe85ecdd9f3b86e3aaea368d52b8269db0",
       "browser_download_url": "https://github.com/samuelMadureira23/allstars-port/releases/download/v0.7.6/AllStarsPort_kit_v0.7.6.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"eb8e82fff19da6a5432a3971fd84213280c15aa6e1518440bba13d49aa174298\"",
+    "fetched_at": "2026-12-11T07:39:22.962Z",
+    "description": "Native PC Windows x64 port of PlayStation All-Stars Battle Royale (PS3, BCUS98472), using static recompilation and Direct3D 12.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "d3d12",
+      "pc-port",
+      "playstation-all-stars",
+      "ps3",
+      "ps3recomp",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T12:16:41.000Z",
+    "archived": false
+  }
 }

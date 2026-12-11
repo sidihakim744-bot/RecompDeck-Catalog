@@ -1,18 +1,28 @@
 {
   "repository": "SeveerJ/Ghoulies_PC_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.1_Beta",
-  "name": "v0.1_Beta",
-  "published_at": "2026-11-06T17:59:42.000Z",
+  "etag": "W/\"8e4bdf1e6caa33f8f77dcabad0098fd9f49f54c08b9b98c8744c47b297d34c5c\"",
+  "fetched_at": "2026-12-11T13:13:43.848Z",
+  "tag_name": "v0.2.0_beta",
+  "name": null,
+  "published_at": "2026-11-26T19:15:02.000Z",
   "assets": [
     {
-      "name": "GhouliesPC_Setup_v0.1_beta.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/SeveerJ/Ghoulies_PC_Recomp/releases/download/v0.1_Beta/GhouliesPC_Setup_v0.1_beta.exe",
+      "name": "GhouliesPC_Setup_v0.2_beta.exe",
+      "size": 1983433,
+      "digest": "sha256:e9eb035bb1fc19eee476ef397329475e66a8d6a97d9c730de6689d1d297930b1",
+      "browser_download_url": "https://github.com/SeveerJ/Ghoulies_PC_Recomp/releases/download/v0.2.0_beta/GhouliesPC_Setup_v0.2_beta.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"eee4ccef7740d9a1603ff75c663355e9778c56d1267d8b3deb8f2144db47a79a\"",
+    "fetched_at": "2026-12-11T07:39:49.543Z",
+    "description": "A native PC port of the Original Xbox game by Rare, Grabbed by the Ghoulies.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-26T19:57:23.000Z",
+    "archived": false
+  }
 }

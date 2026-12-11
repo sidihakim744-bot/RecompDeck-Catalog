@@ -1,32 +1,49 @@
 {
   "repository": "CompaLarios18/MH4UltimateDC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0479961a5ace17924c279f6d3b6b30930c38af9d5f33859fd11ae21ce0256a74\"",
+  "fetched_at": "2026-12-11T13:08:31.945Z",
   "tag_name": "v0.1.7",
-  "name": "v0.1.7",
+  "name": "MH4U PC port 0.1.7",
   "published_at": "2026-11-03T08:05:32.000Z",
   "assets": [
     {
       "name": "mh4u-port-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 106294383,
+      "digest": "sha256:d3cf81eebf8ad101ba17f94bda0bcbc817dff097c284fd06955b9b2688d7c3df",
       "browser_download_url": "https://github.com/CompaLarios18/MH4UltimateDC/releases/download/v0.1.7/mh4u-port-windows.zip",
       "platform": "windows"
     },
     {
       "name": "mh4u-port-linux.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 233947030,
+      "digest": "sha256:7e7da5b5126cb744c6a3c8aca7253845ce47900fd604342c9ad9d7d8483439a3",
       "browser_download_url": "https://github.com/CompaLarios18/MH4UltimateDC/releases/download/v0.1.7/mh4u-port-linux.tar.gz",
       "platform": "linux"
     },
     {
       "name": "mh4u-port-macos.zip",
-      "size": null,
-      "digest": null,
+      "size": 72849559,
+      "digest": "sha256:21e5ef46c934c69020d00dc3677433cdd6abb0d7bd0b5d5acc68540bf12ec6df",
       "browser_download_url": "https://github.com/CompaLarios18/MH4UltimateDC/releases/download/v0.1.7/mh4u-port-macos.zip",
       "platform": "macos"
+    },
+    {
+      "name": "mh4u-port-android.apk",
+      "size": 29304383,
+      "digest": "sha256:92cc8444fca3541e6c39d569977eeb6e5db97cd99b20828a72c885dea2de2edf",
+      "browser_download_url": "https://github.com/CompaLarios18/MH4UltimateDC/releases/download/v0.1.7/mh4u-port-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"11506cc3a6325a84f0d7e1b53b62e51603d1349029008454442d68ec91cd185c\"",
+    "fetched_at": "2026-12-11T07:26:56.738Z",
+    "description": "Monster hunter 4 u decomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-06T14:05:00.000Z",
+    "archived": false
+  }
 }

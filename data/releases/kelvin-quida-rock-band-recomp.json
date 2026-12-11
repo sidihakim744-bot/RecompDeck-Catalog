@@ -1,18 +1,28 @@
 {
   "repository": "kelvin-quida/rock-band-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.6.0",
-  "name": "v0.6.0",
-  "published_at": "2026-12-09T12:39:35.000Z",
+  "etag": "W/\"faca5c341610dfcfcfff69790f262786825a95089651ebaea2c63c71a6ff7b68\"",
+  "fetched_at": "2026-12-11T13:10:52.594Z",
+  "tag_name": "v0.7.0",
+  "name": "Rock Band Recomp v0.7.0",
+  "published_at": "2026-12-11T05:19:08.000Z",
   "assets": [
     {
-      "name": "RockBandRecomp-0.6.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/kelvin-quida/rock-band-recomp/releases/download/v0.6.0/RockBandRecomp-0.6.0-Windows-x64.zip",
+      "name": "RockBandRecomp-0.7.0-Windows-x64.zip",
+      "size": 52931109,
+      "digest": "sha256:95f43ae00adddb66bdb0704cfbe7586f3bf7b23bc7bcbff217b7272032d5c100",
+      "browser_download_url": "https://github.com/kelvin-quida/rock-band-recomp/releases/download/v0.7.0/RockBandRecomp-0.7.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a76943de6dc070cba8a9b88eb8896569fa7731b8c60665fd0e0b70f909fc411e\"",
+    "fetched_at": "2026-12-11T07:32:47.662Z",
+    "description": null,
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-12-11T05:10:05.000Z",
+    "archived": false
+  }
 }

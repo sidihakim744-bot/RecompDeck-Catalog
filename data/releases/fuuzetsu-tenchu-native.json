@@ -1,32 +1,42 @@
 {
   "repository": "Fuuzetsu/tenchu-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.42.0",
-  "name": "v0.42.0",
-  "published_at": "2026-12-10T15:26:58.000Z",
+  "etag": "W/\"f59b57e079b3f4cb8ba78d472e7e5d0a3760363e5b23a1195f9a627dcfd12781\"",
+  "fetched_at": "2026-12-11T13:09:37.274Z",
+  "tag_name": "v0.45.1",
+  "name": "Tenchu Native v0.45.1",
+  "published_at": "2026-12-11T05:01:14.000Z",
   "assets": [
     {
       "name": "tenchu-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.42.0/tenchu-windows-x86_64.zip",
+      "size": 45380682,
+      "digest": "sha256:264fc0bf157d9ad5bd4003a25bca07c02fec38d1628e9197e9b4cba62aa127ba",
+      "browser_download_url": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.45.1/tenchu-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "tenchu-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.42.0/tenchu-linux-x86_64.tar.gz",
+      "size": 37686520,
+      "digest": "sha256:42cad4dee19f9afdd15103add7402e4f5b6656747766d6bc1e355e6ad6f64a40",
+      "browser_download_url": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.45.1/tenchu-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "tenchu-android-arm64.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.42.0/tenchu-android-arm64.apk",
+      "size": 15243062,
+      "digest": "sha256:ad4395af5a27a7c481bdf40b1cfa7f0dbcb4d431bc90a822c5aab88e2e044636",
+      "browser_download_url": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.45.1/tenchu-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c15514a34337477bc8dd4ddcbd551758b0c19e6600977d1b044c8d3b8881cfc8\"",
+    "fetched_at": "2026-12-11T07:29:34.790Z",
+    "description": "Portable native Rust engine for Tenchu: Shinobi Gaisen and Tenchu 2, with faithful game logic and optional modern graphics.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T04:59:04.000Z",
+    "archived": false
+  }
 }

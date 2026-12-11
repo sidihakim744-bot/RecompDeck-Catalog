@@ -1,18 +1,28 @@
 {
   "repository": "FrankHUN88453/CoD3Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:09:33.766Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "Call of Duty 3 - PC Port - 0.5.0",
   "published_at": "2026-10-21T10:09:04.000Z",
   "assets": [
     {
       "name": "CoD3SP_s.exe",
-      "size": null,
-      "digest": null,
+      "size": 257373696,
+      "digest": "sha256:33bf5f1c884856ea69934d249bacd537acedc664f37d0faca621d74ff6f59a12",
       "browser_download_url": "https://github.com/FrankHUN88453/CoD3Recomp/releases/download/v0.5.0/CoD3SP_s.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"89966efb009bd673368ee4f4ab6f5be3edcddcba226c7fd461de0c47a5af6a12\"",
+    "fetched_at": "2026-12-11T07:29:25.233Z",
+    "description": "Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-21T10:48:32.000Z",
+    "archived": false
+  }
 }

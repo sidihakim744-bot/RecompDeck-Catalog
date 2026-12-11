@@ -1,25 +1,35 @@
 {
   "repository": "danielgomesvieira2000/hybrid-heaven-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1aaf55b23fde5b8346e87807b88b1fce9d5fbc38e3fc079833bfab77b995f476\"",
+  "fetched_at": "2026-12-11T13:08:45.704Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "0.2.0 — First battles",
   "published_at": "2026-09-19T19:30:25.000Z",
   "assets": [
     {
       "name": "hybrid-heaven-recomp-0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 19230934,
+      "digest": "sha256:7433e004e77946a00054c31c6712d40fe0baab08476c9282966c49280ecf69bd",
       "browser_download_url": "https://github.com/danielgomesvieira2000/hybrid-heaven-recomp/releases/download/v0.2.0/hybrid-heaven-recomp-0.2.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "hybrid-heaven-recomp-0.2.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 8632189,
+      "digest": "sha256:c4f21f44f9eb2f41c147495136b45e10021efc18d3863355361c09afee540d8c",
       "browser_download_url": "https://github.com/danielgomesvieira2000/hybrid-heaven-recomp/releases/download/v0.2.0/hybrid-heaven-recomp-0.2.0-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7d0dd6295a17e8d9ea996c83490d241748d03c613ce1c43414dbbfb148361efb\"",
+    "fetched_at": "2026-12-11T07:27:29.892Z",
+    "description": "Hybrid Heaven: Recompiled - a native PC port of Hybrid Heaven (N64) via static recompilation. Bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-19T19:29:24.000Z",
+    "archived": false
+  }
 }

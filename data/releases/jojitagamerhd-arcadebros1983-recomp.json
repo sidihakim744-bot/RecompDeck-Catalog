@@ -1,25 +1,35 @@
 {
   "repository": "JojitaGamerHD/ArcadeBros1983-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2eb2f2778d05f6e5a5353ac6c45bbbc66a8aba93c7b1f053add7c25b8d5fc9ad\"",
+  "fetched_at": "2026-12-11T13:10:37.054Z",
   "tag_name": "v1.0.9",
-  "name": "v1.0.9",
+  "name": "Arcade Bros 1983 Recomp v1.0.9 para Windows y Android",
   "published_at": "2026-11-30T20:18:57.000Z",
   "assets": [
     {
       "name": "ArcadeBros1983-Recomp-v1.0.9-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 88556139,
+      "digest": "sha256:3fcb28a66a921cc1660a1dbe30eb50e91bd57077c0fa446176d2a0eac6e283ea",
       "browser_download_url": "https://github.com/JojitaGamerHD/ArcadeBros1983-Recomp/releases/download/v1.0.9/ArcadeBros1983-Recomp-v1.0.9-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "ArcadeBros1983-Recomp-1.0.9-android.1-arm64-v8a.apk",
-      "size": null,
-      "digest": null,
+      "size": 21854875,
+      "digest": "sha256:5fa16f9349b7f704050b46c0c045faca45649d1632e1da75bc911bbb887107f1",
       "browser_download_url": "https://github.com/JojitaGamerHD/ArcadeBros1983-Recomp/releases/download/v1.0.9/ArcadeBros1983-Recomp-1.0.9-android.1-arm64-v8a.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bbe536a746daa933a7875ed17218fd1cc9b20a82186a57d3a0800c3edeebbb95\"",
+    "fetched_at": "2026-12-11T07:32:06.932Z",
+    "description": "Recompilación nativa de Mario Bros. (1983) para Windows mediante NESRecomp.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T03:57:50.000Z",
+    "archived": false
+  }
 }

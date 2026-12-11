@@ -1,18 +1,66 @@
 {
   "repository": "SlickAmogus/sh1pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7a3e4c526f4e99832a0265658069c60b7314739ffca0777677916d8481ef84bb\"",
+  "fetched_at": "2026-12-11T13:13:52.441Z",
   "tag_name": "crossplatform-beta",
-  "name": "crossplatform-beta",
+  "name": "Cross-platform Beta Release (PC/Mac/Linux/Android/iOS/Xbox)",
   "published_at": "2026-09-04T08:39:34.000Z",
   "assets": [
     {
       "name": "SHPC_beta-2026.10.12.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 83061493,
+      "digest": "sha256:b22a1c93e5a9537bfa9c676071a2d7f1c8df6069fc44f7419fb73379d8cec81d",
       "browser_download_url": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHPC_beta-2026.10.12.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SHPC-linux-x64_2026.09.27.1.tar.gz",
+      "size": 18268647,
+      "digest": "sha256:e2b8521c49341691e36800ebfdae0cf7f126498dc3b14efb7c0c8ab05387a974",
+      "browser_download_url": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHPC-linux-x64_2026.09.27.1.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "SHPC-macos-arm64_2026.09.27.1.zip",
+      "size": 15942205,
+      "digest": "sha256:f0741ae6c49997964d3c6c14c6e07b196e4de6b5951b5787358e84cda6305298",
+      "browser_download_url": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHPC-macos-arm64_2026.09.27.1.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "SHAndroid_100926_OLD.apk",
+      "size": 13884195,
+      "digest": "sha256:11cc462b001b0a1236a89020d3cb7380d28fc6b6c9b0de347f77264ec34bc0ef",
+      "browser_download_url": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHAndroid_100926_OLD.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"babbc666747db134e3501ff6a8aa02d280849cd59f6606b4c458bd224b84a2bf\"",
+    "fetched_at": "2026-12-11T07:40:10.523Z",
+    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
+    "homepage": "https://sh1pc.com",
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "c",
+      "decompilation",
+      "game-port",
+      "ios",
+      "konami",
+      "n64",
+      "pc-port",
+      "playstation",
+      "ps3",
+      "psp",
+      "psx",
+      "silent-hill",
+      "silent-hill-1",
+      "survival-horror",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-10T21:56:52.000Z",
+    "archived": false
+  }
 }

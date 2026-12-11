@@ -1,18 +1,35 @@
 {
   "repository": "meathax/gauntletdarkleg",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.5",
-  "name": "v1.5",
-  "published_at": "2026-12-08T13:20:10.000Z",
+  "etag": "W/\"5a6a763848321d2a8c795737b9c869c8e07bb72c7fc9210148cc2ffe3bb09c3c\"",
+  "fetched_at": "2026-12-11T13:11:35.979Z",
+  "tag_name": "v1.6.1",
+  "name": "v1.6.1",
+  "published_at": "2026-12-11T10:01:03.000Z",
   "assets": [
     {
-      "name": "GauntletDarkLegacy-v1.5-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/meathax/gauntletdarkleg/releases/download/v1.5/GauntletDarkLegacy-v1.5-Windows-x64.zip",
+      "name": "GauntletDarkLegacy-v1.6.1-Windows-x64.zip",
+      "size": 914593035,
+      "digest": "sha256:c2e76be1dd4502d82586021cb91c6fc98def9f930392d613d85829d1a91329bf",
+      "browser_download_url": "https://github.com/meathax/gauntletdarkleg/releases/download/v1.6.1/GauntletDarkLegacy-v1.6.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GauntletDarkLegacy-v1.6.1-Linux-x64.AppImage",
+      "size": 255822328,
+      "digest": "sha256:2ac3172fd473a4af7b8696ab7805d6ad3074974e9a8f99f8d2a34a110ea902c6",
+      "browser_download_url": "https://github.com/meathax/gauntletdarkleg/releases/download/v1.6.1/GauntletDarkLegacy-v1.6.1-Linux-x64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b94eb2106339eb404a64f7776853ccda037e1b5f62c6b73ce2a7bfe2af88d5f6\"",
+    "fetched_at": "2026-12-11T07:34:31.555Z",
+    "description": "Native Windows port of Gauntlet Dark Legacy for the retail DL 2.52 ROM set | Discord: https://discord.gg/aeMXqasU5",
+    "homepage": "https://www.patreon.com/c/Meathax",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T06:39:42.000Z",
+    "archived": false
+  }
 }

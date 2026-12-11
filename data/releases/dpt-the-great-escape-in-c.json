@@ -1,18 +1,46 @@
 {
   "repository": "dpt/The-Great-Escape-in-C",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a9b3c22c7bf17a8104842e3f74e7d6ea80ea06e76d515cfb77afa6a162a6a5bd\"",
+  "fetched_at": "2026-12-11T13:09:05.574Z",
   "tag_name": "risc-os-0.95",
-  "name": "risc-os-0.95",
+  "name": "The Great Escape for RISC OS v0.95",
   "published_at": "2022-04-20T00:12:09.000Z",
   "assets": [
     {
       "name": "TheGreatEscape-a9d2315.zip",
-      "size": null,
+      "size": 247978,
       "digest": null,
       "browser_download_url": "https://github.com/dpt/The-Great-Escape-in-C/releases/download/risc-os-0.95/TheGreatEscape-a9d2315.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5f1056638078c521906d2326ec07cc6dbc0f4857ea1e701e5953cc7e37e380c1\"",
+    "fetched_at": "2026-12-11T07:28:14.617Z",
+    "description": "Classic ZX Spectrum game \"The Great Escape\" rewritten in portable C",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "1986",
+      "8-bit",
+      "c",
+      "game",
+      "game-port",
+      "isometric",
+      "macos",
+      "ocean-software",
+      "portable-c",
+      "reimplementation",
+      "remake",
+      "retrogaming",
+      "reverse-engineering",
+      "riscos",
+      "windows",
+      "z80",
+      "zx-spectrum"
+    ],
+    "pushed_at": "2026-12-02T13:44:08.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "TheRunaway5/Phase-Distorter",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6e3c0f84498fecf66c88e7dd6c4eb7e854bd5cde7940d6111c51c23370e350e8\"",
+  "fetched_at": "2026-12-11T13:14:37.896Z",
   "tag_name": "0.5",
-  "name": "0.5",
+  "name": "Phase Distorter v0.5",
   "published_at": "2026-10-19T19:47:58.000Z",
   "assets": [
     {
       "name": "Phase-Distorter-0.5-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 14353099,
+      "digest": "sha256:195d8b2fa4a05753d5330fef4d9030939074763ff3bedc41c5dcc2d9181b28ad",
       "browser_download_url": "https://github.com/TheRunaway5/Phase-Distorter/releases/download/0.5/Phase-Distorter-0.5-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Phase-Distorter-0.5-linux-x86_64.zip",
+      "size": 9922899,
+      "digest": "sha256:9acf147c1aa18c3a8a03c4141a2c6094256f505c692f2947ebbd346fb4a40622",
+      "browser_download_url": "https://github.com/TheRunaway5/Phase-Distorter/releases/download/0.5/Phase-Distorter-0.5-linux-x86_64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Phase-Distorter-0.5-macos-universal.zip",
+      "size": 13357284,
+      "digest": "sha256:026ca448734627c314cfa9621af4b3451d586f3dc181a6357543ccd3cbbcf499",
+      "browser_download_url": "https://github.com/TheRunaway5/Phase-Distorter/releases/download/0.5/Phase-Distorter-0.5-macos-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8703a6e68122d015783c085bd0d4498ef5cffc38c27311e2e806244e754e04fd\"",
+    "fetched_at": "2026-12-11T07:42:03.894Z",
+    "description": "A Mother 2/EarthBound PC Port",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-19T20:24:15.000Z",
+    "archived": false
+  }
 }

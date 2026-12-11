@@ -1,18 +1,28 @@
 {
   "repository": "aitorcachero/final-fantasy-8-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d41a87fe9884ee59d7d1579c07558e7bead1cc3d4f40ed35f6fdf04df7c440d7\"",
+  "fetched_at": "2026-12-11T13:07:24.791Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Final Fantasy VIII Recompiled v1.0.0 (Master Edition - Windows x64)",
   "published_at": "2026-11-11T23:30:40.000Z",
   "assets": [
     {
       "name": "Final_Fantasy_VIII_Recompiled_v1.0_Windows_x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47664780,
+      "digest": "sha256:35eb9593c4909ce1f0c54dbd53ca7cb0b0e54b0c99f57200fe0ac2b691535240",
       "browser_download_url": "https://github.com/aitorcachero/final-fantasy-8-recomp/releases/download/v1.0.0/Final_Fantasy_VIII_Recompiled_v1.0_Windows_x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"12ff464c9c8ba0bd2d741eda5d465e4fe34364fcd3b831177b358c47cd4be057\"",
+    "fetched_at": "2026-12-11T07:24:10.559Z",
+    "description": "Final Fantasy VIII Recompiled - PC Port nativo (Windows x64) mediante ingenieria inversa y recompilacion estatica LLVM/Clang de MIPS R3000A con soporte 4K, 60fps, widescreen y mejoras visuales modernas.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-12T12:51:58.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "uKER/BlurRebuilt",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"37b60f69b24aa4272bfb7c1625291db9f45465c4e1204faafbbc2ea45dd1e9f9\"",
+  "fetched_at": "2026-12-11T13:14:57.547Z",
   "tag_name": "v1.9",
-  "name": "v1.9",
+  "name": "Blur Rebuilt v1.9",
   "published_at": "2026-11-21T21:18:40.000Z",
   "assets": [
     {
       "name": "BlurRebuilt-v1.9.zip",
-      "size": null,
-      "digest": null,
+      "size": 36677329,
+      "digest": "sha256:6bf7edf7d2cb69c7798f0bed8135c4e55b7d61abf98ab4e2f4ed0831fe1860ab",
       "browser_download_url": "https://github.com/uKER/BlurRebuilt/releases/download/v1.9/BlurRebuilt-v1.9.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5917cd5ba386d1ead7e314436d5a118f6f6d4e3e108bb0b21bbe6c72c3c6ed4a\"",
+    "fetched_at": "2026-12-11T07:42:48.876Z",
+    "description": "The 2010 game Blur, rebuilt for current PCs",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-21T21:18:39.000Z",
+    "archived": false
+  }
 }

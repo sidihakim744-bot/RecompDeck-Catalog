@@ -1,25 +1,35 @@
 {
   "repository": "LilBigJP/SixFret",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"17a02902dbb4bfa3cfdc0afd251a769bb1965acbacec8f355b3c3eee33a066e2\"",
+  "fetched_at": "2026-12-11T13:11:09.957Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "Six Fret 0.1.2",
   "published_at": "2026-11-23T00:31:52.000Z",
   "assets": [
     {
       "name": "sixfret-0.1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 77393193,
+      "digest": "sha256:d0052cfc7e6ebde9b006d1607dce120b3e02ec602860b81660181117bb06a51d",
       "browser_download_url": "https://github.com/LilBigJP/SixFret/releases/download/v0.1.2/sixfret-0.1.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "sixfret-0.1.2-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 91453944,
+      "digest": "sha256:81bf466d05333d49da545da65d23aa877de859362a693bf55a646a2fb31d454f",
       "browser_download_url": "https://github.com/LilBigJP/SixFret/releases/download/v0.1.2/sixfret-0.1.2-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f4f2314672ea413c543fb4b9ac8bdf7934e8f63b9b00a4bd2cb666395070d5fc\"",
+    "fetched_at": "2026-12-11T07:33:28.391Z",
+    "description": "Six Fret: an unofficial native PC port of Guitar Hero Live (PS4). No game files included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-23T00:31:52.000Z",
+    "archived": false
+  }
 }

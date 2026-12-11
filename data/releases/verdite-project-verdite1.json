@@ -1,32 +1,49 @@
 {
   "repository": "verdite-project/verdite1",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.4.0",
-  "name": "v0.4.0",
-  "published_at": "2026-12-10T07:23:51.000Z",
+  "etag": "W/\"e64a7b0688cd9fd2b3604ae309b85d3c9c882c7610d0ba0e8d732a8ea6b278a9\"",
+  "fetched_at": "2026-12-11T13:15:02.753Z",
+  "tag_name": "v0.4.1",
+  "name": "Verdite1 v0.4.1",
+  "published_at": "2026-12-11T02:43:54.000Z",
   "assets": [
     {
-      "name": "Verdite1-0.4.0-win-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/verdite-project/verdite1/releases/download/v0.4.0/Verdite1-0.4.0-win-x64.zip",
+      "name": "Verdite1-0.4.1-win-x64.zip",
+      "size": 21306273,
+      "digest": "sha256:a50f0b0f7415f7f54206b4db3f35948d8e328be9e3f372df9d2ca228adbee3b5",
+      "browser_download_url": "https://github.com/verdite-project/verdite1/releases/download/v0.4.1/Verdite1-0.4.1-win-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "Verdite1-0.4.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/verdite-project/verdite1/releases/download/v0.4.0/Verdite1-0.4.0-x86_64.AppImage",
+      "name": "Verdite1-0.4.1-x86_64.AppImage",
+      "size": 21682680,
+      "digest": "sha256:1097e522023f651ba98d6ce76072492fdd2c9c426b0a2e09fe297d757347245b",
+      "browser_download_url": "https://github.com/verdite-project/verdite1/releases/download/v0.4.1/Verdite1-0.4.1-x86_64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "Verdite1-0.4.0-android-arm64.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/verdite-project/verdite1/releases/download/v0.4.0/Verdite1-0.4.0-android-arm64.apk",
+      "name": "Verdite1-0.4.1-macos-arm64.zip",
+      "size": 6766623,
+      "digest": "sha256:66206dd81a3a540ffc2e76ff2c4e36a253bc1fe0f888f970631603572a0fbd8a",
+      "browser_download_url": "https://github.com/verdite-project/verdite1/releases/download/v0.4.1/Verdite1-0.4.1-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "Verdite1-0.4.1-android-arm64.apk",
+      "size": 33279847,
+      "digest": "sha256:68b3ae0f3dcc746802809537828ed33f7b36d7c1b6f8285d2971359b3b09bc47",
+      "browser_download_url": "https://github.com/verdite-project/verdite1/releases/download/v0.4.1/Verdite1-0.4.1-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"83b3e8c48d562ceab0d1f5d6cbbace8fcee7e47d3de7f9c8f4d05a2e55d002f6\"",
+    "fetched_at": "2026-12-11T07:43:01.318Z",
+    "description": "AI driven attempt at porting King's Field (SLPS-00017) to PC with a variety of improvements",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T01:45:06.000Z",
+    "archived": false
+  }
 }

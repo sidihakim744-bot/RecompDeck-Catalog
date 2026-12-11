@@ -1,18 +1,35 @@
 {
   "repository": "JNechaevsky/CRY",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fbb0066de477f5f2c01b0e44c983a20390eb8b0970033780c425b9ca3d645de9\"",
+  "fetched_at": "2026-12-11T13:10:35.326Z",
   "tag_name": "2.2",
-  "name": "2.2",
+  "name": "CRY 2.2 (2025-05-25)",
   "published_at": "2025-05-25T06:28:10.000Z",
   "assets": [
     {
       "name": "cry-2.2-win-32.zip",
-      "size": null,
+      "size": 4754865,
       "digest": null,
       "browser_download_url": "https://github.com/JNechaevsky/CRY/releases/download/2.2/cry-2.2-win-32.zip",
       "platform": "windows"
+    },
+    {
+      "name": "cry-2.2-linux-64-appimage.zip",
+      "size": 10727505,
+      "digest": null,
+      "browser_download_url": "https://github.com/JNechaevsky/CRY/releases/download/2.2/cry-2.2-linux-64-appimage.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0b50104021f88cf022b343f85a42570d166d205e9f6b2dbc9ec8a93cee5ca11c\"",
+    "fetched_at": "2026-12-11T07:32:02.823Z",
+    "description": "CRY is a non-conservative recreation of Jaguar Doom for PC.",
+    "homepage": "https://jnechaevsky.github.io/cry/",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T07:24:21.000Z",
+    "archived": false
+  }
 }

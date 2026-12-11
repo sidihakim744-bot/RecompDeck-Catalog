@@ -1,18 +1,28 @@
 {
   "repository": "MaurycyLiebner/eZeus",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4d63e14c6e198dec820b7cd4a28ec46c7e609c6b9cf5f679da90378531cbd523\"",
+  "fetched_at": "2026-12-11T13:11:32.578Z",
   "tag_name": "0.8.2-beta.5",
   "name": "0.8.2-beta.5",
   "published_at": "2026-11-27T10:41:15.000Z",
   "assets": [
     {
       "name": "eZeus-0.8.2-beta.5.exe",
-      "size": null,
-      "digest": null,
+      "size": 15515136,
+      "digest": "sha256:d9e0a6e799d3bda0133a21384bb8ddad16d83699dad378b7bfe3762a6308882a",
       "browser_download_url": "https://github.com/MaurycyLiebner/eZeus/releases/download/0.8.2-beta.5/eZeus-0.8.2-beta.5.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"064dcaea74ecb99432ca1d6a3777b8ace4bcc95ed0ce41a679c93e8b9b82965e\"",
+    "fetched_at": "2026-12-11T07:34:22.344Z",
+    "description": "Open-source implementation of Zeus: Master of Olympus.",
+    "homepage": "https://www.youtube.com/@eZeus-e",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-07T11:12:02.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,42 @@
 {
   "repository": "mchughalex/skate3recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"159523693e45c6bf6e48ff90b995434747a827803fd0c3683cf824d99a1f6f54\"",
+  "fetched_at": "2026-12-11T13:11:35.684Z",
   "tag_name": "v2.1.1",
   "name": "v2.1.1",
   "published_at": "2026-12-08T22:03:06.000Z",
   "assets": [
     {
       "name": "Skate3Recomp-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 30494298,
+      "digest": "sha256:fb7623908c452bb2176ba5bbef71e47928cc8116e16439a8f88704a0d2c2eaaf",
       "browser_download_url": "https://github.com/mchughalex/skate3recomp/releases/download/v2.1.1/Skate3Recomp-Windows.zip",
       "platform": "windows"
     },
     {
       "name": "Skate3Recomp-Linux.zip",
-      "size": null,
-      "digest": null,
+      "size": 32888978,
+      "digest": "sha256:9bfb85d9154688d7f59304e64fe13a19b082b5e2724e61971bb0ecbb4ed6d2c1",
       "browser_download_url": "https://github.com/mchughalex/skate3recomp/releases/download/v2.1.1/Skate3Recomp-Linux.zip",
       "platform": "linux"
+    },
+    {
+      "name": "Skate3Recomp-macOS.zip",
+      "size": 35142127,
+      "digest": "sha256:33fb76d1e1fc1566942ad9c8f6b58cbe2e655cc2f053d0096a264c142a7f5e82",
+      "browser_download_url": "https://github.com/mchughalex/skate3recomp/releases/download/v2.1.1/Skate3Recomp-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"441db08552f573f6873643edb41bccbf101016025a80207002dd44be1a989d52\"",
+    "fetched_at": "2026-12-11T07:34:30.562Z",
+    "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-12-08T22:02:12.000Z",
+    "archived": false
+  }
 }

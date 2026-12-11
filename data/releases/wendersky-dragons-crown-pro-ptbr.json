@@ -1,18 +1,39 @@
 {
   "repository": "WenderSky/dragons-crown-pro-ptbr",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8920cebaff19f73b4192d42a0ed1c2d6f40ad4a9fa475455986c7887d6fc3f7e\"",
+  "fetched_at": "2026-12-11T13:15:15.088Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "Tradução PT-BR v1.1",
   "published_at": "2026-10-30T06:39:55.000Z",
   "assets": [
     {
       "name": "DragonsCrownPro-PTBR-v1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 142467,
+      "digest": "sha256:539188abad68c8f3956410b10b365d494a90bb7093c7966e6a1d53049d8e8bc4",
       "browser_download_url": "https://github.com/WenderSky/dragons-crown-pro-ptbr/releases/download/v1.1/DragonsCrownPro-PTBR-v1.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3f04b75de04f022154877afb00d9e95d374e3c9f6a6f20100fc75087aed55684\"",
+    "fetched_at": "2026-12-11T07:43:31.175Z",
+    "description": "Traducao PT-BR (amadora, pode conter erros) de Dragon's Crown Pro na versao recompilada para PC/Steam Deck (saulob/dragons-crown-pro-pc). Historia, missoes, habilidades, itens, menus e tutoriais - 12.272 textos. Uso nao-comercial.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "dragons-crown",
+      "dragons-crown-pro",
+      "portuguese",
+      "pt-br",
+      "recomp",
+      "romhacking",
+      "steam-deck",
+      "traducao",
+      "translation",
+      "vanillaware"
+    ],
+    "pushed_at": "2026-10-30T06:39:53.000Z",
+    "archived": false
+  }
 }

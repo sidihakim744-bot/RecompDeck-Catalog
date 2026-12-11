@@ -1,39 +1,49 @@
 {
   "repository": "rainthefrog/mindmaze-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2a022be7fd722ceae89ab1d1f35f0969e0a55a3dd985c65bcd1d0cea9cd97b53\"",
+  "fetched_at": "2026-12-11T13:13:11.166Z",
   "tag_name": "v1.0.5",
-  "name": "v1.0.5",
+  "name": "MindMaze v1.0.5",
   "published_at": "2026-11-27T06:42:22.000Z",
   "assets": [
     {
       "name": "MindMaze-1.0.5-windows-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 4312212,
+      "digest": "sha256:8d213ce95c94169c3bed27928c4ae2d558d8331b694f69cf095a31a69f3f727b",
       "browser_download_url": "https://github.com/rainthefrog/mindmaze-port/releases/download/v1.0.5/MindMaze-1.0.5-windows-x86.zip",
       "platform": "windows"
     },
     {
       "name": "MindMaze-1.0.5-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 35473912,
+      "digest": "sha256:540da92cc39198df00df850ca6483090ddb4021bad851c92399a898ae1b8b984",
       "browser_download_url": "https://github.com/rainthefrog/mindmaze-port/releases/download/v1.0.5/MindMaze-1.0.5-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "MindMaze-1.0.5-macos-universal.zip",
-      "size": null,
-      "digest": null,
+      "size": 38898525,
+      "digest": "sha256:a413d5841c40c4b07a972f1afe3c90a77748b04952aa2935c0165f78faa182ba",
       "browser_download_url": "https://github.com/rainthefrog/mindmaze-port/releases/download/v1.0.5/MindMaze-1.0.5-macos-universal.zip",
       "platform": "macos"
     },
     {
       "name": "MindMaze.apk",
-      "size": null,
-      "digest": null,
+      "size": 37342327,
+      "digest": "sha256:3a3ad798531e983282c008a19e4ff2d5bbd5e6b8fe07c6bd5a1f6b2772c61f2b",
       "browser_download_url": "https://github.com/rainthefrog/mindmaze-port/releases/download/v1.0.5/MindMaze.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d151a4790bb5e1de2cea3dba00ae80e830f9fc8712e618ad51b4a6d934cdd69c\"",
+    "fetched_at": "2026-12-11T07:38:31.143Z",
+    "description": "Open-source port of MindMaze, the castle trivia game from Microsoft Encarta. Bring your own Encarta disc (2006, or 95 to 98); runs on Windows and Android.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-04T07:40:05.000Z",
+    "archived": false
+  }
 }

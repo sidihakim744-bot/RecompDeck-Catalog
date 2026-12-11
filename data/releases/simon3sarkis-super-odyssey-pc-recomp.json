@@ -1,25 +1,44 @@
 {
   "repository": "Simon3Sarkis/super-odyssey-pc-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5634ff292f95181686fbf65353329c1d0b2d475ea5dc391e0315dc1a16354ac3\"",
+  "fetched_at": "2026-12-11T13:13:49.832Z",
   "tag_name": "v1.3.4",
-  "name": "v1.3.4",
+  "name": "1.3.4",
   "published_at": "2026-12-08T21:14:35.000Z",
   "assets": [
     {
       "name": "Super.Odyssey.PC.Recomp-1.3.4-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 231952219,
+      "digest": "sha256:9aa5b54aa7cbc9ed853ec1476da0e70fc5b3f1db6c2793d3cc49dff1388761cc",
       "browser_download_url": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/download/v1.3.4/Super.Odyssey.PC.Recomp-1.3.4-windows.zip",
       "platform": "windows"
     },
     {
       "name": "Super.Odyssey.PC.Recomp-1.3.4-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 86366712,
+      "digest": "sha256:877eefed11d85134fae4f730f6e62a38da6181bda1559554c7a08a92a435b937",
       "browser_download_url": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/download/v1.3.4/Super.Odyssey.PC.Recomp-1.3.4-linux-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "Super.Odyssey.PC.Recomp-1.3.4-macOS.dmg",
+      "size": 89332290,
+      "digest": "sha256:7cbb68dcdef0a052a872616e52b22d9e64f21229814ee79c4a418d7582b9c0b6",
+      "browser_download_url": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/download/v1.3.4/Super.Odyssey.PC.Recomp-1.3.4-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4eaa772973ed384b0fdbe3c0a17b0f3155746b4fd58b0015788bc6dd1f8f0181\"",
+    "fetched_at": "2026-12-11T07:40:03.509Z",
+    "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "recomp"
+    ],
+    "pushed_at": "2026-12-08T21:17:21.000Z",
+    "archived": false
+  }
 }

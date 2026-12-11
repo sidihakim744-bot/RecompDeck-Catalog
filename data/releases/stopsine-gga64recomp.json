@@ -1,18 +1,28 @@
 {
   "repository": "StopSine/GGA64Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:14:08.246Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Initial Dev Release",
   "published_at": "2026-09-19T09:50:32.000Z",
   "assets": [
     {
       "name": "GGA64Recompiled-Windows-RelWithDebInfo.zip",
-      "size": null,
-      "digest": null,
+      "size": 19956602,
+      "digest": "sha256:ce2301089d964545db5d58ff04d68dccd8c79e078f53a353b3e56bbf86220883",
       "browser_download_url": "https://github.com/StopSine/GGA64Recomp/releases/download/v0.1.0/GGA64Recompiled-Windows-RelWithDebInfo.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9d2814458e6072dcd12b4682bb699fe0f3b12e3076cbc7f3443277b2e5ac188a\"",
+    "fetched_at": "2026-12-11T07:40:50.117Z",
+    "description": "An unofficial PC port of Goemon's Great Adventures achieved via static recompilation.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-12T15:01:51.000Z",
+    "archived": false
+  }
 }

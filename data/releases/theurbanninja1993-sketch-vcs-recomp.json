@@ -1,18 +1,35 @@
 {
   "repository": "theurbanninja1993-sketch/vcs-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c9aef1a37fa38dfe530558da1432503effaaf3dc74bd4034eb2ae3f2b9fad771\"",
+  "fetched_at": "2026-12-11T13:14:38.891Z",
   "tag_name": "v0.1.15",
-  "name": "v0.1.15",
+  "name": "Vice City Stories Recomp v0.1.15 - Gameplay Enhancements Update",
   "published_at": "2026-12-05T15:09:13.000Z",
   "assets": [
     {
       "name": "VCS-Recomp-v0.1.15-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11342274,
+      "digest": "sha256:b0c7be8b5a916df00f279e54a414efc1bb6063d8d07d5c4a850b5f5628fa0015",
       "browser_download_url": "https://github.com/theurbanninja1993-sketch/vcs-recomp/releases/download/v0.1.15/VCS-Recomp-v0.1.15-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "VCS-Recomp-v0.1.15-Linux-x64.tar.gz",
+      "size": 10657110,
+      "digest": "sha256:01d05fc1f7cec96b551f5fd45ef2eb3f68de28659d2c2a09a1e9aedbc26c3655",
+      "browser_download_url": "https://github.com/theurbanninja1993-sketch/vcs-recomp/releases/download/v0.1.15/VCS-Recomp-v0.1.15-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"babce3f34d55ed4dc2ef2ce82c97d1f3b2e82dd0dc0a4612e9589f7005902e30\"",
+    "fetched_at": "2026-12-11T07:42:06.651Z",
+    "description": "Grand Theft Auto: Vice City Stories recompiled for PC. Source only - builds from your own disc; no game code or data is distributed.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T15:14:49.000Z",
+    "archived": false
+  }
 }

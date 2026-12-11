@@ -1,18 +1,35 @@
 {
   "repository": "tisquantum/dojo",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2e7f859f1e11e2f7ad55730f593768e9ce4947b6fdc7fe891ac302dbaa1c9033\"",
+  "fetched_at": "2026-12-11T13:14:44.247Z",
   "tag_name": "v0.1.15",
-  "name": "v0.1.15",
+  "name": "Dojo 0.1.15",
   "published_at": "2026-11-30T18:09:13.000Z",
   "assets": [
     {
       "name": "Dojo-0.1.15-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 130094719,
+      "digest": "sha256:c1e5586d0b5e53cdfb9f199dbb432d256c060411e76daa018b32723283e483f9",
       "browser_download_url": "https://github.com/tisquantum/dojo/releases/download/v0.1.15/Dojo-0.1.15-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Dojo-0.1.15-linux.tar.gz",
+      "size": 1086575,
+      "digest": "sha256:08564c33a47d2989ebbea853e9da4450541a9f3b7f79a1837add7acad1311dce",
+      "browser_download_url": "https://github.com/tisquantum/dojo/releases/download/v0.1.15/Dojo-0.1.15-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"22d2ca3d69dfbdef0027777481d38acd1b24b6f5b32cb68355e350a67740eacc\"",
+    "fetched_at": "2026-12-11T07:42:20.328Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-30T17:55:31.000Z",
+    "archived": false
+  }
 }

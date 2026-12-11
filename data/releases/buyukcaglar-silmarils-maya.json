@@ -1,25 +1,41 @@
 {
   "repository": "Buyukcaglar/silmarils-maya",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9622972013ffa9ac46e9084b0c5c9cbccf120feba69dcab0d6de7bf34f88176d\"",
+  "fetched_at": "2026-12-11T13:08:15.809Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Le Fétiche Maya 64bit v1.0.0 (Windows x64, macOS universal)",
   "published_at": "2026-11-26T08:19:06.000Z",
   "assets": [
     {
       "name": "maya64-1.0.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 713273,
+      "digest": "sha256:9d045a37772b2537e10ecec92f3a921891c6523a59bfc2769ee8163b469ac8e5",
       "browser_download_url": "https://github.com/Buyukcaglar/silmarils-maya/releases/download/v1.0.0/maya64-1.0.0-win64.zip",
       "platform": "windows"
     },
     {
       "name": "maya64-1.0.0-macos.zip",
-      "size": null,
-      "digest": null,
+      "size": 3072545,
+      "digest": "sha256:4e4f4ad72929e70de9d4499efb8a30b90c7cd202943dd6a759cf20cf433828a4",
       "browser_download_url": "https://github.com/Buyukcaglar/silmarils-maya/releases/download/v1.0.0/maya64-1.0.0-macos.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"57151dc7b3cc5a89d22725f313a14d1ec0db667672ffeaaa09267067801c3642\"",
+    "fetched_at": "2026-12-11T07:26:17.596Z",
+    "description": "Le Fétiche Maya 64bit: a native port of Silmarils' 1989 Amiga adventure by static recompilation (Windows x64; macOS in progress). Game files not included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "amiga",
+      "game-port",
+      "retro-gaming",
+      "silmarils",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-29T17:57:35.000Z",
+    "archived": false
+  }
 }

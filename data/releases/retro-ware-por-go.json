@@ -1,18 +1,35 @@
 {
   "repository": "retro-ware/por-go",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4e0ed87ab78950111b7a9f22f197fb53a19e4e327e07b5c85943361903abec06\"",
+  "fetched_at": "2026-12-11T13:13:19.707Z",
   "tag_name": "v0.1.15",
   "name": "v0.1.15",
   "published_at": "2026-11-02T11:47:38.000Z",
   "assets": [
     {
       "name": "por-go-v0.1.15-windows-amd64.zip",
-      "size": null,
-      "digest": null,
+      "size": 54890329,
+      "digest": "sha256:9bad4623f8d35d29b5ab6aec489557a3bb58140cf190485fb91b93d79778afe2",
       "browser_download_url": "https://github.com/retro-ware/por-go/releases/download/v0.1.15/por-go-v0.1.15-windows-amd64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "por-go-v0.1.15-linux-amd64.tar.gz",
+      "size": 53904033,
+      "digest": "sha256:515e9e82fb51496427236024909c3eb66885a6915f86d8b097677be540f1aee0",
+      "browser_download_url": "https://github.com/retro-ware/por-go/releases/download/v0.1.15/por-go-v0.1.15-linux-amd64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3b324d6f61c54e7a2c931fc0a4cad33e26f31513fcd48178f3809491c1e7264f\"",
+    "fetched_at": "2026-12-11T07:38:51.646Z",
+    "description": "Pool of Radiance, Go port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-02T11:46:19.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "0herculabs/hl360-Forza2",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3287a00f36c7b8a86a1d5b338018e6d93d6ecc276a701ee003ad0aa716849978\"",
+  "fetched_at": "2026-12-11T13:07:11.319Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "Forza Motorsport 2 Native — v0.3.1",
   "published_at": "2026-10-20T08:32:00.000Z",
   "assets": [
     {
       "name": "Forza2-Native-0.3.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 21028374,
+      "digest": "sha256:9bf7689a6f3c4c8af3fcdd14ca57410503f0b395ecf7a0c0dca1ac5c8358609a",
       "browser_download_url": "https://github.com/0herculabs/hl360-Forza2/releases/download/v0.3.1/Forza2-Native-0.3.1-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a9e38887653ac5214c27722473ad3b67d49313bb5f939fdb0058f69946cad0b8\"",
+    "fetched_at": "2026-12-11T07:23:39.400Z",
+    "description": "Forza Motorsport 2 native on PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-20T08:31:27.000Z",
+    "archived": false
+  }
 }

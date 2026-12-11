@@ -1,18 +1,28 @@
 {
   "repository": "goodshepherd23/Baroque-SaturnRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7afbe71c36f2d64072dba854a6502efc22c57df2edb157cd74783199ff12a12e\"",
+  "fetched_at": "2026-12-11T13:09:48.206Z",
   "tag_name": "v0.1.11",
-  "name": "v0.1.11",
+  "name": "v0.1.11: fresh installs start again on current MSYS2",
   "published_at": "2026-11-28T06:01:30.000Z",
   "assets": [
     {
       "name": "Baroque-SaturnRecomp-v0.1.11-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 128568,
+      "digest": "sha256:722a769b650fc5fc49fa87e9880cacefd1f6fc9a2238c4562c053d314807ad76",
       "browser_download_url": "https://github.com/goodshepherd23/Baroque-SaturnRecomp/releases/download/v0.1.11/Baroque-SaturnRecomp-v0.1.11-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a08dfcc9aeaeaeb0f82b81702606d9b59dd156a58d1c1f09ac58dc8f67951380\"",
+    "fetched_at": "2026-12-11T07:30:04.565Z",
+    "description": "Play Baroque (Sega Saturn, 1998) natively on Windows via the SaturnRecomp runtime. Build-from-source kit: bring your own disc and BIOS.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-28T06:01:29.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "mstan/YoshisCookieRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"77848a47f8a7b8734a5acbab044cd83a3cb5e8436494d1d3c2cba826f56eca5e\"",
+  "fetched_at": "2026-12-11T13:11:58.805Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "v1.2.0 - rewind and presentation",
   "published_at": "2026-12-02T16:46:24.000Z",
   "assets": [
     {
       "name": "YoshisCookieRecomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8631927,
+      "digest": "sha256:49b92cad718c63ffe10d8af0cd12aa0e5e7cda52c130b8d2b59c6f97ffc14f4a",
       "browser_download_url": "https://github.com/mstan/YoshisCookieRecomp/releases/download/v1.2.0/YoshisCookieRecomp-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2f04f19fc4afb2415b3f3a6f187c9ec9a9454ac2f5ac52cfc778b559012b62db\"",
+    "fetched_at": "2026-12-11T07:35:29.353Z",
+    "description": "Yoshi's Cookie recompiled for the NES using nesrecomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-02T16:46:23.000Z",
+    "archived": false
+  }
 }

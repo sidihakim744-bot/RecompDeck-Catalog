@@ -1,25 +1,35 @@
 {
   "repository": "owmyback/super-baseball-2020-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1664f0e14dfb15279746e2dda72086fd12812b72635f9993d31c2af0ae3b9037\"",
+  "fetched_at": "2026-12-11T13:12:43.170Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "2020 Super Baseball v0.1.0",
   "published_at": "2026-12-07T04:34:28.000Z",
   "assets": [
     {
       "name": "super-baseball-2020-recomp-v0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 78553426,
+      "digest": "sha256:5e87aed853c1f083048ec980f01043ed64e18d80a6c6efb62a5b56a45df278fe",
       "browser_download_url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/super-baseball-2020-recomp-v0.1.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "super-baseball-2020-recomp-v0.1.0-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 100362744,
+      "digest": "sha256:fe5c07c8b237c8d49122c10b584e2ece69472b7ad1231db78eb8899efeda462a",
       "browser_download_url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/super-baseball-2020-recomp-v0.1.0-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d910f2cd3cf7425e27b4a3ed90ab708d2705d6aae4e60dc5e8f00419df923f7a\"",
+    "fetched_at": "2026-12-11T07:37:18.554Z",
+    "description": "Static recompilation of 2020 Super Baseball (Neo Geo CD) for Linux and Windows. No game data.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T04:38:59.000Z",
+    "archived": false
+  }
 }

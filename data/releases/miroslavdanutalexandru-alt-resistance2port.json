@@ -1,18 +1,39 @@
 {
   "repository": "miroslavdanutalexandru-alt/Resistance2Port",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.3.2-beta",
-  "name": "v0.3.2-beta",
-  "published_at": "2026-11-28T00:20:55.000Z",
+  "fetched_at": "2026-12-11T13:11:41.922Z",
+  "tag_name": "v0.4.1-beta",
+  "name": "0.4.1-beta",
+  "published_at": "2026-12-10T19:52:40.000Z",
   "assets": [
     {
-      "name": "Resistance2Port-0.3.2-beta-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/miroslavdanutalexandru-alt/Resistance2Port/releases/download/v0.3.2-beta/Resistance2Port-0.3.2-beta-Windows-x64.zip",
+      "name": "Resistance2Port-0.4.1-beta-Windows-x64.zip",
+      "size": 76150782,
+      "digest": "sha256:710bc66e49a6eda667b4fb0dffa2573180c17f9b8c8cf1a5af0ab15555215f7f",
+      "browser_download_url": "https://github.com/miroslavdanutalexandru-alt/Resistance2Port/releases/download/v0.4.1-beta/Resistance2Port-0.4.1-beta-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"05625b7db36e6df3663f9fcea77e62aff838476e8bfd29b9e824296a15406b8b\"",
+    "fetched_at": "2026-12-11T07:34:46.850Z",
+    "description": "Native PC port of Resistance 2 (PS3) by static recompilation: no emulator. RPCS3-based Vulkan renderer with DLSS/FSR and Frame Generation, 60 fps and more, keyboard and mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "dlss",
+      "fsr",
+      "insomniac-games",
+      "pc-port",
+      "ps3",
+      "recompilation",
+      "resistance",
+      "rpcs3",
+      "static-recompilation",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-11T06:59:16.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,28 @@
 {
   "repository": "xor2003/airborn-ranger",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a62386c143afecebcb8e0683c977bc3dc3d307d67390579cf318c36c4d2c0017\"",
+  "fetched_at": "2026-12-11T13:15:37.965Z",
   "tag_name": "v0.3",
-  "name": "v0.3",
+  "name": "Airborne Ranger v0.3",
   "published_at": "2026-10-03T19:57:25.000Z",
   "assets": [
     {
       "name": "ar-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1472148,
+      "digest": "sha256:060d2349e97f2f4f7ac2fe36cc66ec5f0320215a5d06626b133f7b1db8cc2d06",
       "browser_download_url": "https://github.com/xor2003/airborn-ranger/releases/download/v0.3/ar-windows-x64.zip",
       "platform": "windows"
-    },
-    {
-      "name": "app-debug.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/xor2003/airborn-ranger/releases/download/v0.3/app-debug.apk",
-      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"efbade46d39d64bd6f36a4e39d20af8a3f0307fc3cc355994eec32028bee568f\"",
+    "fetched_at": "2026-12-11T13:15:37.965Z",
+    "description": "Airborne Ranger — C port / decompilation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-05T16:43:57.000Z",
+    "archived": false
+  }
 }

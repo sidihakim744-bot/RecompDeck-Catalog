@@ -1,18 +1,28 @@
 {
   "repository": "grasmanek94/ToyStory2Fix",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4901b81b671c97ce16f8e5ceffe154dd656d54a0555c2ff3fb9e6a46eb9d25ec\"",
+  "fetched_at": "2026-12-11T13:09:50.131Z",
   "tag_name": "version_3_0_0",
-  "name": "version_3_0_0",
+  "name": "V3.0",
   "published_at": "2026-10-04T23:27:35.000Z",
   "assets": [
     {
       "name": "ToyStory2Fix-grasmanek94.zip",
-      "size": null,
-      "digest": null,
+      "size": 570715,
+      "digest": "sha256:c1b94e2e9764f2cffadbe3316f8dec17b5ca7066019a16f46bfa30ad2a00e796",
       "browser_download_url": "https://github.com/grasmanek94/ToyStory2Fix/releases/download/version_3_0_0/ToyStory2Fix-grasmanek94.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"48f3e42d533a129d5d2df5f29e6bedc155cc334ad432a1b4fcc9a876b90b0186\"",
+    "fetched_at": "2026-12-11T07:30:10.751Z",
+    "description": "AndetSTK's ToyStory2Fix fork with WinterSnowfall (d7vk) advice about max render distance value.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-05T17:27:10.000Z",
+    "archived": false
+  }
 }

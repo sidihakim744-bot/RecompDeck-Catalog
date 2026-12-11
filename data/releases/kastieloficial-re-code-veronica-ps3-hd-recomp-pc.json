@@ -1,18 +1,28 @@
 {
   "repository": "kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v2.4.18",
-  "name": "v2.4.18",
-  "published_at": "2026-12-08T23:58:44.000Z",
+  "etag": "W/\"32ab03fdff7b64fab7c14472b4d763a4252ad7d4780c4489d38338265ba75e46\"",
+  "fetched_at": "2026-12-11T13:10:51.393Z",
+  "tag_name": "v2.4.22",
+  "name": "CodeVeronica-PC-v2.4.22",
+  "published_at": "2026-12-11T05:31:11.000Z",
   "assets": [
     {
-      "name": "CodeVeronica-PC-v2.4.18.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/releases/download/v2.4.18/CodeVeronica-PC-v2.4.18.zip",
+      "name": "CodeVeronica-PC-v2.4.22.zip",
+      "size": 295047450,
+      "digest": "sha256:b72fd1d565e0b68de42f0e1152d6dc99c6ca8fc7e4272f76c751b67f04be3af4",
+      "browser_download_url": "https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/releases/download/v2.4.22/CodeVeronica-PC-v2.4.22.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c72cd01d1271dc4d20167df699e66796c210f5dbebce2b245a142c6b5bb80a48\"",
+    "fetched_at": "2026-12-11T07:32:44.539Z",
+    "description": "Resident Evil Code: Veronica X HD - PS3 static recompilation port (hobby, no game data)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T05:30:51.000Z",
+    "archived": false
+  }
 }

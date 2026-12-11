@@ -1,18 +1,28 @@
 {
   "repository": "StevenH34/rascal-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a5f86de64321325d4995b35601476fa495da506a88a254c07d81027c6e86b7ff\"",
+  "fetched_at": "2026-12-11T13:14:07.717Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-10-29T00:31:04.000Z",
   "assets": [
     {
       "name": "RascalRecomp-v0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10971831,
+      "digest": "sha256:f97705592f015b1a8b5d84df679c783bb69a4f69d87c210ec15a30dd3cd9ad7f",
       "browser_download_url": "https://github.com/StevenH34/rascal-recomp/releases/download/v0.1.0/RascalRecomp-v0.1.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3721b8921fc76022efc64a5210921bef7e06edf87bfbcd08e796013322188b9f\"",
+    "fetched_at": "2026-12-11T07:40:48.759Z",
+    "description": "Static recompilation of Rascal (PS1, USA) using psxrecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-29T00:33:28.000Z",
+    "archived": false
+  }
 }

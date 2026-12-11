@@ -1,25 +1,35 @@
 {
   "repository": "spacefarergames/AloneInTheDarkReHaunted",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5d4abf8dbb515302eb2e644b4c20a0b015e70f4efcac8196a9e70e7ee566c9b3\"",
+  "fetched_at": "2026-12-11T13:14:00.611Z",
   "tag_name": "2.5.0.0110",
   "name": "2.5.0.0110",
   "published_at": "2026-11-01T14:57:32.000Z",
   "assets": [
     {
       "name": "AITD_REHAUNTED_2.5.0.01010_Win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 799945406,
+      "digest": "sha256:aa1b164e44bdb9c08e4fd95fb0f9c4186b6fb898563736015a92754ea928a279",
       "browser_download_url": "https://github.com/spacefarergames/AloneInTheDarkReHaunted/releases/download/2.5.0.0110/AITD_REHAUNTED_2.5.0.01010_Win64.zip",
       "platform": "windows"
-    },
-    {
-      "name": "TatouUnity-3.0.0-arm64.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/spacefarergames/AloneInTheDarkReHaunted/releases/download/2.5.0.0110/TatouUnity-3.0.0-arm64.apk",
-      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5057a5b715d5b1a9a9f2bc65574a689e068a5883697e4287d4c248f7fdfbf7c9\"",
+    "fetched_at": "2026-12-11T07:40:31.591Z",
+    "description": "A heavily enhanced port and dynamic recomp of Alone In The Dark 1, with Textured Models, HD-4K background replacements, QOL improvements, controller support and so much more.",
+    "homepage": "https://spacefarergames.com/aitdremaster/",
+    "license": "GPL-2.0",
+    "topics": [
+      "alone-in-the-dark",
+      "aloneinthedark",
+      "decompilation",
+      "game",
+      "recompilation",
+      "remastered-edition"
+    ],
+    "pushed_at": "2026-11-25T17:17:22.000Z",
+    "archived": false
+  }
 }

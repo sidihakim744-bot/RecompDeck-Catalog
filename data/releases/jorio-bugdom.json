@@ -1,18 +1,42 @@
 {
   "repository": "jorio/Bugdom",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ffe5af0f44c4baa794662b0e49c8c45bb30bbbf27844164f850f486910c15373\"",
+  "fetched_at": "2026-12-11T13:10:38.312Z",
   "tag_name": "1.3.4",
-  "name": "1.3.4",
+  "name": "Bugdom 1.3.4",
   "published_at": "2024-01-03T19:11:58.000Z",
   "assets": [
     {
       "name": "Bugdom-1.3.4-windows-x64.zip",
-      "size": null,
+      "size": 54571847,
       "digest": null,
       "browser_download_url": "https://github.com/jorio/Bugdom/releases/download/1.3.4/Bugdom-1.3.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Bugdom-1.3.4-linux-aarch64.AppImage",
+      "size": 52851904,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/Bugdom/releases/download/1.3.4/Bugdom-1.3.4-linux-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Bugdom-1.3.4-mac.dmg",
+      "size": 56385078,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/Bugdom/releases/download/1.3.4/Bugdom-1.3.4-mac.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7ba8c57531e08a8a2651ef24cbcb46148c3039cda3ed0060aeb4cce185fde05f\"",
+    "fetched_at": "2026-12-11T07:32:10.249Z",
+    "description": "🐛 Pangea Software's Bugdom for modern systems",
+    "homepage": "https://pangeasoft.net/bug",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2025-03-08T12:20:00.000Z",
+    "archived": false
+  }
 }

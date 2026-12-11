@@ -1,18 +1,28 @@
 {
   "repository": "mstan/SuperMarioAdvance4Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:56.241Z",
   "tag_name": "v0.0.10",
-  "name": "v0.0.10",
+  "name": "Super Mario Advance 4: Super Mario Bros. 3 v0.0.10 - Windows x64",
   "published_at": "2026-12-05T18:39:51.000Z",
   "assets": [
     {
       "name": "SuperMarioAdvance4Recomp-usa-windows-x64-v0.0.10.zip",
-      "size": null,
-      "digest": null,
+      "size": 60695064,
+      "digest": "sha256:b4469bc4cbf386ae143f541c4c4d289851c45f95c6290c587ee807ff218520f3",
       "browser_download_url": "https://github.com/mstan/SuperMarioAdvance4Recomp/releases/download/v0.0.10/SuperMarioAdvance4Recomp-usa-windows-x64-v0.0.10.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"49620490fd531c18ba9a30633dc1fc23ee60bfffcb55edae5562635fc2aeb60f\"",
+    "fetched_at": "2026-12-11T07:35:22.767Z",
+    "description": "Static recompilation of Super Mario Advance 4: Super Mario Bros. 3 · Part of the R.A.I.D. community",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T03:19:36.000Z",
+    "archived": false
+  }
 }

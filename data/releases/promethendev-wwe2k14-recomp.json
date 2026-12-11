@@ -1,18 +1,35 @@
 {
   "repository": "PromethenDev/wwe2k14-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8a193473ca4122bcde2e88b8372a8f741316fa1b95427ccf993180dc1920c6d1\"",
+  "fetched_at": "2026-12-11T13:13:01.417Z",
   "tag_name": "v1.7.3",
-  "name": "v1.7.3",
+  "name": "WWE 2K14 Recomp v1.7.3",
   "published_at": "2026-11-28T21:00:44.000Z",
   "assets": [
     {
       "name": "WWE2K14-Recomp-v1.7.3-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 366157705,
+      "digest": "sha256:cfa34c139c1a09ede14231eb7fba13926256aaad97187a345cf7215cbeed0993",
       "browser_download_url": "https://github.com/PromethenDev/wwe2k14-recomp/releases/download/v1.7.3/WWE2K14-Recomp-v1.7.3-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Linux-WWE2K14-Recomp-v1.7.3-x64.zip",
+      "size": 194204903,
+      "digest": "sha256:5221c764e45ab05310705ba7cd1eb43a2ede1725bbbd9eaf08a804b9fc9f42b0",
+      "browser_download_url": "https://github.com/PromethenDev/wwe2k14-recomp/releases/download/v1.7.3/Linux-WWE2K14-Recomp-v1.7.3-x64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"68e76861294f3b9717ba1fb8908ee71f11ef0bb6c1ea3b318f2334fb7c8fdf12\"",
+    "fetched_at": "2026-12-11T07:38:05.182Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-28T21:00:08.000Z",
+    "archived": false
+  }
 }

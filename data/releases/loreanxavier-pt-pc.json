@@ -1,18 +1,42 @@
 {
   "repository": "LoreanXavier/pt-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d60bd75498cb04dbf7b48b10f841b03dfcd01490c2b0e635ce503f48972d0dcf\"",
+  "fetched_at": "2026-12-11T13:11:14.986Z",
   "tag_name": "v1.1.2",
-  "name": "v1.1.2",
+  "name": "1.1.2",
   "published_at": "2026-11-25T09:52:52.000Z",
   "assets": [
     {
       "name": "P.T.PC.Port-portable-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 657797651,
+      "digest": "sha256:f32882e92d2f734f74d0b413b2475202246b4db06e26f1af1d17c21d32a475f3",
       "browser_download_url": "https://github.com/LoreanXavier/pt-pc/releases/download/v1.1.2/P.T.PC.Port-portable-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "P.T.PC.Port-portable-linux.zip",
+      "size": 625444712,
+      "digest": "sha256:2d6b6a06a4d4948cb5be507f59d3c75b7238e62a5d50c45d02cf9b7963744a83",
+      "browser_download_url": "https://github.com/LoreanXavier/pt-pc/releases/download/v1.1.2/P.T.PC.Port-portable-linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "P.T.PC.Port-macOS-arm64.zip",
+      "size": 473774210,
+      "digest": "sha256:860975d2ab7cfe853c16095bb88bd22c05181855ee926c5fda1322517fba971a",
+      "browser_download_url": "https://github.com/LoreanXavier/pt-pc/releases/download/v1.1.2/P.T.PC.Port-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"017f17e09f0eb19948678623eb9788b9f161066c73775628882d9cf88ca66e5f\"",
+    "fetched_at": "2026-12-11T07:33:40.678Z",
+    "description": "Native PC port of P.T. (runs from your own PS4 game files)",
+    "homepage": "https://www.patreon.com/loreanxavier",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-25T09:52:52.000Z",
+    "archived": false
+  }
 }

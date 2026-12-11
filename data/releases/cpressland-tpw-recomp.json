@@ -1,18 +1,42 @@
 {
   "repository": "cpressland/tpw-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7e22bc084893c8b8bef6940d3737316538499143ed3b5f6fba3dbb48c227134a\"",
+  "fetched_at": "2026-12-11T13:08:35.026Z",
   "tag_name": "v1.5.6",
-  "name": "v1.5.6",
+  "name": "Theme Park World 1.5.6",
   "published_at": "2026-11-18T19:14:55.000Z",
   "assets": [
     {
       "name": "Theme-Park-World-1.5.6.zip",
-      "size": null,
-      "digest": null,
+      "size": 40084836,
+      "digest": "sha256:ac4577e814df0020eaf962d9c5b2bd6d0bdf1b96195111de49972cd05a08fc51",
       "browser_download_url": "https://github.com/cpressland/tpw-recomp/releases/download/v1.5.6/Theme-Park-World-1.5.6.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Theme-Park-World-1.5.6-x86_64.AppImage",
+      "size": 161954296,
+      "digest": "sha256:45e4eaeee3be852beb1f96b41da9e786381a9bbe588f51d332e3b1d132efedc1",
+      "browser_download_url": "https://github.com/cpressland/tpw-recomp/releases/download/v1.5.6/Theme-Park-World-1.5.6-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Theme-Park-World-1.5.6.dmg",
+      "size": 54258404,
+      "digest": "sha256:13d3a8418085979a13c84c6ed11696879f51cf15900a9708356cd0148e746363",
+      "browser_download_url": "https://github.com/cpressland/tpw-recomp/releases/download/v1.5.6/Theme-Park-World-1.5.6.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"48297260b4705ca7ceb0f0f3c3592f688c13209919305915eb369568b516ae61\"",
+    "fetched_at": "2026-12-11T07:27:04.983Z",
+    "description": "Recomp of Theme Park World from Bullfrog",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-21T19:13:18.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,61 @@
 {
   "repository": "MoonCellar-Team/Glassline",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d64a1af73206fd338962696cd210cd169078da9ea6fe493bc725aa8e0898a697\"",
+  "fetched_at": "2026-12-11T13:11:44.437Z",
   "tag_name": "v1.4.2",
-  "name": "v1.4.2",
+  "name": "Glassline 1.4.2",
   "published_at": "2026-10-30T05:40:02.000Z",
   "assets": [
     {
       "name": "glassline-windows-x64-1.4.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 24157064,
+      "digest": "sha256:2a75e37b0186c60a9c9a0eb046e51d07e7b4fee62430398455ef520d2e9445c7",
       "browser_download_url": "https://github.com/MoonCellar-Team/Glassline/releases/download/v1.4.2/glassline-windows-x64-1.4.2.zip",
       "platform": "windows"
     },
     {
       "name": "glassline-linux-x64-1.4.2.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 15154098,
+      "digest": "sha256:e37c12637d007e9c90d60bfd5db2134b4684a756feb1fdee5eaddfbb85649b56",
       "browser_download_url": "https://github.com/MoonCellar-Team/Glassline/releases/download/v1.4.2/glassline-linux-x64-1.4.2.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "glassline-android-1.4.2.apk",
+      "size": 50791177,
+      "digest": "sha256:3ed14a05fe45b49ea861f7ba5f0a684f67e7c22fa656f699956e48f84929400c",
+      "browser_download_url": "https://github.com/MoonCellar-Team/Glassline/releases/download/v1.4.2/glassline-android-1.4.2.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5de4942bdbef933ecce60e81ed23ae63b7f1fd6d904025668d2abf35d218c9ba\"",
+    "fetched_at": "2026-12-11T07:34:52.625Z",
+    "description": "Unofficial port of Mirror's Edge (iPad, 2010) to Linux, Windows, Steam Deck and Android",
+    "homepage": "https://mooncellar.space",
+    "license": null,
+    "topics": [
+      "android",
+      "appimage",
+      "cpp",
+      "decompilation",
+      "ffmpeg",
+      "game-port",
+      "imgui",
+      "level-editor",
+      "linux",
+      "mirrors-edge",
+      "openal",
+      "opengl-es",
+      "parkour",
+      "pc-port",
+      "reverse-engineering",
+      "sdl2",
+      "steam-deck",
+      "windows"
+    ],
+    "pushed_at": "2026-12-08T20:42:47.000Z",
+    "archived": false
+  }
 }

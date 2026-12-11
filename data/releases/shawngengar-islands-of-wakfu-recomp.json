@@ -1,10 +1,28 @@
 {
   "repository": "ShawnGengar/islands-of-wakfu-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7f6666af64f12bad1f2b53a5900654cf1bbb32616fb3a0a4a14f3388e9f37765\"",
+  "fetched_at": "2026-12-11T13:13:45.216Z",
   "tag_name": "v1.0.2",
-  "name": "v1.0.2",
+  "name": "v1.0.2 — Recomp Achievements Support",
   "published_at": "2026-12-09T18:32:53.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "IslandsOfWakfu-Recomp-v1.0.2-Windows-x64.zip",
+      "size": 31003232,
+      "digest": "sha256:4e7bd343fbe7f231645e176f04b4b2fb222608ae6ae3d2083fba81a27606f7af",
+      "browser_download_url": "https://github.com/ShawnGengar/islands-of-wakfu-recomp/releases/download/v1.0.2/IslandsOfWakfu-Recomp-v1.0.2-Windows-x64.zip",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2001e28a066f279719e0471fbe1d4511c131d69b4b183ee6dd0d54c6a29b5c35\"",
+    "fetched_at": "2026-12-11T07:39:52.662Z",
+    "description": "Static PC (Windows x64 / Vulkan 1.3) recompilation of Islands of Wakfu (Xbox 360 XBLA)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T18:32:53.000Z",
+    "archived": false
+  }
 }

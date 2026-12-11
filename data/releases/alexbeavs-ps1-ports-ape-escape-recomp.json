@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/ape-escape-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"38a6a1793181abb113b9a0bf6acb1c53cff7214b2eca680ef84756af900375bd\"",
+  "fetched_at": "2026-12-11T13:07:30.536Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "ape-escape- Recompiled v0.3.8",
   "published_at": "2026-11-15T16:13:52.000Z",
   "assets": [
     {
       "name": "Ape-Escape-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47973609,
+      "digest": "sha256:9ecab493d892e1927e146a9ef5b618029b3945435e4735222d6b9d83533a6aaf",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/ape-escape-recomp/releases/download/v0.3.8/Ape-Escape-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Ape-Escape-Recomp-0.3.8-linux-x64.zip",
+      "size": 45778167,
+      "digest": "sha256:e13712950d844615b30523be92cbbfb94abfba10f04def76ed5876fb11bf487e",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/ape-escape-recomp/releases/download/v0.3.8/Ape-Escape-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Ape-Escape-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43058771,
+      "digest": "sha256:5fd745b22784c618862e397af65b9c7927083a8e39800adeb6300c23f66189c8",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/ape-escape-recomp/releases/download/v0.3.8/Ape-Escape-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5116fe524fe47c2b4801b639af56704d29b96d5f98e9e0530178ab5381a84cc0\"",
+    "fetched_at": "2026-12-11T07:24:24.899Z",
+    "description": "Source-only Windows setup host for Ape Escape; Wave 2 release draft.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:18:43.000Z",
+    "archived": false
+  }
 }

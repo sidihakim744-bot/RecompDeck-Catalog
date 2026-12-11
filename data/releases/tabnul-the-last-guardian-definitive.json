@@ -1,30 +1,30 @@
 {
   "repository": "tabnul/the-last-guardian-definitive",
-  "etag": "W/\"646b2887377cecf836289d2822c15191b4f91e7d0f44ec1e5c4fa9d11153b3a9\"",
-  "fetched_at": "2026-12-10T21:47:32.057Z",
-  "tag_name": "v0.19.2-release",
-  "name": "v0.19.2-release (2026-12-08 · 55bd1a6)",
-  "published_at": "2026-12-08T23:37:05.000Z",
+  "etag": "W/\"0cbc4db6c03c0b5b5d03de938ac9ae71638086fe27b780b76d985b29884705ca\"",
+  "fetched_at": "2026-12-11T13:14:15.773Z",
+  "tag_name": "v0.20.0-release",
+  "name": "v0.20.0-release (2026-12-11 · fcfbe49)",
+  "published_at": "2026-12-11T00:42:59.000Z",
   "assets": [
     {
       "name": "tlg-windows-x86_64.zip",
-      "size": 170910924,
-      "digest": "sha256:3a70a7546c3b689d5ac67da49fa311163cbd4d557e79e71488d03c21ad1d5feb",
-      "browser_download_url": "https://github.com/tabnul/the-last-guardian-definitive/releases/download/v0.19.2-release/tlg-windows-x86_64.zip",
+      "size": 170741032,
+      "digest": "sha256:d6d7432e9203079a8e264dbd1cc1d020898be4597e2d6673ed81af641675077c",
+      "browser_download_url": "https://github.com/tabnul/the-last-guardian-definitive/releases/download/v0.20.0-release/tlg-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "tlg-linux-x86_64.tar.gz",
-      "size": 62925327,
-      "digest": "sha256:1d5acc65bdb50c4a0dae775c21b30a88fd110f0bc02983ea4338b4b0be6dba08",
-      "browser_download_url": "https://github.com/tabnul/the-last-guardian-definitive/releases/download/v0.19.2-release/tlg-linux-x86_64.tar.gz",
+      "size": 62728813,
+      "digest": "sha256:5d12e188028c688d72553556c7b24d7a481adbbf8b0df5fa0bceb635bb5ad3ce",
+      "browser_download_url": "https://github.com/tabnul/the-last-guardian-definitive/releases/download/v0.20.0-release/tlg-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"b2991c4edb4822a10d5d844ed8ab46dc2551bf90207315dcdba857f08b3ca0a7\"",
-    "fetched_at": "2026-12-10T21:47:32.057Z",
+    "etag": "W/\"cc5dda1f0c962578dbce5473a9468579f02b3ba1091d4f8a80d7c0c00f4ca77e\"",
+    "fetched_at": "2026-12-11T07:41:08.853Z",
     "description": "The Last Guardian (PS4) PC port for Windows/Linux, with features the original never had: Photomode, Free camera, Trico tricks, ICO horns, level select, AI-upscaled texture packs. Quality of life improvements, Xbox controller integration. 60/unlocked FPS, any resolution, ultrawide, HDR, DLSS/FSR, DLAA, frame generation, mouse & keyboard.",
     "homepage": null,
     "license": null,
@@ -34,6 +34,7 @@
       "preservacion",
       "preservation"
     ],
-    "pushed_at": "2026-12-10T16:45:27.000Z"
+    "pushed_at": "2026-12-11T00:29:37.000Z",
+    "archived": false
   }
 }

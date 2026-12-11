@@ -1,18 +1,28 @@
 {
   "repository": "LucaPazienza/gravityrush_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"69c70633b01872f3bafb07d50add069307eb3c96712c31e7a3479b590c17febe\"",
+  "fetched_at": "2026-12-11T13:11:16.431Z",
   "tag_name": "v0.1.15",
-  "name": "v0.1.15",
+  "name": "Gravity Rush Remastered PC 0.1.15",
   "published_at": "2026-11-06T12:54:12.000Z",
   "assets": [
     {
       "name": "GravityRush-PC-0.1.15-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 112211688,
+      "digest": "sha256:253895308d512d43629eb2f8e94a48c7c300880252549ccf474315bb1d65c362",
       "browser_download_url": "https://github.com/LucaPazienza/gravityrush_pc/releases/download/v0.1.15/GravityRush-PC-0.1.15-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4e6a30a82559e2b19510c2310628d5cf9106c8e0deba082a726622299af4eaaa\"",
+    "fetched_at": "2026-12-11T07:33:44.508Z",
+    "description": "Gravity Rush PC Native Port A community-driven project aiming to bring Gravity Rush to PC as a native port, building upon the technical foundation and approach of the God of War PC port. The goal is to make the game run natively on PC while preserving its original gameplay, unique gravity mechanics, and artistic vision.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-06T12:54:12.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "QuietClubGames/ReBuriki",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"236d96dfa36a4ddb8d523b54d703a34c0682ebee6fd5768b2d95c4cc50347edc\"",
+  "fetched_at": "2026-12-11T13:13:04.162Z",
   "tag_name": "v0.1.8",
-  "name": "v0.1.8",
+  "name": "ReBuriki 0.1.8",
   "published_at": "2026-12-05T17:52:27.000Z",
   "assets": [
     {
       "name": "ReBuriki-Setup.zip",
-      "size": null,
-      "digest": null,
+      "size": 82796878,
+      "digest": "sha256:012aca42df6d23f9bf25578bf192cfa13675ffaa7c27f3915f858a4210fe039b",
       "browser_download_url": "https://github.com/QuietClubGames/ReBuriki/releases/download/v0.1.8/ReBuriki-Setup.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"05e2dde6f94b60d203b153d8fa8e4b37c71674215c7dcc0d4e2713adf969ea96\"",
+    "fetched_at": "2026-12-11T07:38:12.442Z",
+    "description": "Buriki One (SNK, 1999, Hyper Neo Geo 64) rebuilt for Windows: an unofficial native PC version. Bring your own ROMs.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-05T17:52:26.000Z",
+    "archived": false
+  }
 }

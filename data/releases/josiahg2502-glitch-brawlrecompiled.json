@@ -1,18 +1,35 @@
 {
   "repository": "josiahg2502-glitch/BrawlRecompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"626328d50c67ce3b99b466eedec16edd0729ac7be4e78ef0ece69bab9b4421b5\"",
+  "fetched_at": "2026-12-11T13:10:40.019Z",
   "tag_name": "v0.5.3",
-  "name": "v0.5.3",
+  "name": "Brawl Recompiled v0.5.3",
   "published_at": "2026-10-31T07:03:33.000Z",
   "assets": [
     {
       "name": "BrawlRecompiled-v0.5.3-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 201853903,
+      "digest": "sha256:055a7394e62c4e32b751084cbee41182066a0d748fe982b6a665e838b32a556e",
       "browser_download_url": "https://github.com/josiahg2502-glitch/BrawlRecompiled/releases/download/v0.5.3/BrawlRecompiled-v0.5.3-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BrawlRecompiled-v0.5.3-Linux.tar.gz",
+      "size": 114892142,
+      "digest": "sha256:1567a5c8e623e9da97f06989256a912f4d504423617c5b226daa35fd036defb3",
+      "browser_download_url": "https://github.com/josiahg2502-glitch/BrawlRecompiled/releases/download/v0.5.3/BrawlRecompiled-v0.5.3-Linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a192485388343f8323f0204af377321114f9c7a51070ac71a2154eefbc1d2cd1\"",
+    "fetched_at": "2026-12-11T07:32:14.931Z",
+    "description": "Native PC port of Super Smash Bros. Brawl (static recompilation): 4K, widescreen, gamepads, and Wii SD mods (Project+, Project+Ex, REX, Brawl Minus, Legacy XP). Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-31T07:03:33.000Z",
+    "archived": false
+  }
 }

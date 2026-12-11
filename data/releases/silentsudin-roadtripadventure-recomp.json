@@ -1,25 +1,35 @@
 {
   "repository": "silentsudin/RoadTripAdventure-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e74d6e4c5379e2054e05f91dbcbcfc9e3767b3baae1d903d875f71303b9344c0\"",
+  "fetched_at": "2026-12-11T13:13:48.451Z",
   "tag_name": "v0.2.3",
-  "name": "v0.2.3",
+  "name": "Road Trip Recomp 0.2.3",
   "published_at": "2026-10-11T22:52:15.000Z",
   "assets": [
     {
       "name": "RoadTripRecomp-0.2.3-Windows-x64-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 91927272,
+      "digest": "sha256:32c5771065cd293e52e77a5cc88204f73f2775c75e576d4ae2d370fbb084ffb1",
       "browser_download_url": "https://github.com/silentsudin/RoadTripAdventure-recomp/releases/download/v0.2.3/RoadTripRecomp-0.2.3-Windows-x64-portable.zip",
       "platform": "windows"
     },
     {
       "name": "RoadTripRecomp-0.2.3-Android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 52190821,
+      "digest": "sha256:339e313e2094e56eda04183f1763a8cf6e94e722c4241b0ee62ac546335d55a1",
       "browser_download_url": "https://github.com/silentsudin/RoadTripAdventure-recomp/releases/download/v0.2.3/RoadTripRecomp-0.2.3-Android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e4d55c26a4c6ae2eb4df65be5dbc260f4e73bf7d5348df735a3d8acfbf031781\"",
+    "fetched_at": "2026-12-11T07:39:59.739Z",
+    "description": "A static recompilation of Road Trip (Choro Q HG 2) for macOS and Android, built from your own disc",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-01T07:35:22.000Z",
+    "archived": false
+  }
 }

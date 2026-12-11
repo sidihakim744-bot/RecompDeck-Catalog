@@ -1,18 +1,42 @@
 {
   "repository": "jeff-strutb/stuntracefx",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"270175349d47a54d54a0f53e569e5c207a4e29229ccd6320838ee3c000486063\"",
+  "fetched_at": "2026-12-11T13:10:27.825Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "Stunt Race FX Builder 1.0",
   "published_at": "2026-12-01T04:38:06.000Z",
   "assets": [
     {
       "name": "StuntRaceFXBuilder-1.0-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 1719812,
+      "digest": "sha256:9e8c40a00950de2a9068a88973ddc565a8db562b30995ff465eb10e2836844df",
       "browser_download_url": "https://github.com/jeff-strutb/stuntracefx/releases/download/v1.0/StuntRaceFXBuilder-1.0-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "StuntRaceFXBuilder-1.0-Linux-x86_64.tar.gz",
+      "size": 1554769,
+      "digest": "sha256:d4c7a18940d91fd77938a02628229b3d266315e6989fc949d79ef40761b2fd6c",
+      "browser_download_url": "https://github.com/jeff-strutb/stuntracefx/releases/download/v1.0/StuntRaceFXBuilder-1.0-Linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "StuntRaceFXBuilder-1.0-macOS.zip",
+      "size": 18674911,
+      "digest": "sha256:d394cce895332cefbc249d9d537962f7e16821234ede03b1f1f63ea58f105498",
+      "browser_download_url": "https://github.com/jeff-strutb/stuntracefx/releases/download/v1.0/StuntRaceFXBuilder-1.0-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f3dd5b37d44d6b5b994539cacba74441944b3ab5b44d41a9ad8b1ffe3d43f525\"",
+    "fetched_at": "2026-12-11T07:31:46.152Z",
+    "description": "Stunt Race FX: byte-exact decompilation",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-12-01T05:19:21.000Z",
+    "archived": false
+  }
 }

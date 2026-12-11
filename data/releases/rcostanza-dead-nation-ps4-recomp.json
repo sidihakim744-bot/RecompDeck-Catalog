@@ -1,18 +1,35 @@
 {
   "repository": "rcostanza/dead-nation-ps4-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d99c7b8ece1663267be1242ca85da9c318434f10c22b4f977b061aa81e80bb96\"",
+  "fetched_at": "2026-12-11T13:13:14.668Z",
   "tag_name": "v0.5",
   "name": "v0.5",
   "published_at": "2026-11-17T14:57:52.000Z",
   "assets": [
     {
       "name": "deadnation-pc-v0.5-2026-11-17-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 24358905,
+      "digest": "sha256:ece342220f6a5d336bbf1032cde6cbecace3c865b611fd8c137a8a589bc604ee",
       "browser_download_url": "https://github.com/rcostanza/dead-nation-ps4-recomp/releases/download/v0.5/deadnation-pc-v0.5-2026-11-17-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "deadnation-pc-v0.5-2026-11-17-linux-x64.tar.gz",
+      "size": 6763148,
+      "digest": "sha256:4e99f4fb81159742a27afb120c5ebf58d240d1b9a93ee4f90d3dfa293790250e",
+      "browser_download_url": "https://github.com/rcostanza/dead-nation-ps4-recomp/releases/download/v0.5/deadnation-pc-v0.5-2026-11-17-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d574ae9c856617df06ebd59655c189b11d9e908be3eaa51141d6a02ff68d79dc\"",
+    "fetched_at": "2026-12-11T07:38:39.600Z",
+    "description": "Dead Nation (PS4) - Recompiled to PC",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-20T23:34:37.000Z",
+    "archived": false
+  }
 }

@@ -1,7 +1,7 @@
 {
   "repository": "Shagg88/SkyRoad",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T07:39:50.820Z",
   "tag_name": "v0.5.10",
   "name": "v0.5.10",
   "published_at": "2026-12-07T06:10:38.000Z",
@@ -14,5 +14,10 @@
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "upstream-import",
+  "error": {
+    "at": "2026-12-11T07:39:50.820Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

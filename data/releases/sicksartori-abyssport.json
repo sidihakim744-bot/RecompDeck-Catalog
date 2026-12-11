@@ -1,18 +1,40 @@
 {
   "repository": "SickSartori/abyssport",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4dfd9a9ae41c9bed4200acd61e42f16443f3fdb118c514fcc3d556b10690ecd6\"",
+  "fetched_at": "2026-12-11T13:13:47.537Z",
   "tag_name": "v0.1.3",
-  "name": "v0.1.3",
+  "name": "abyssport v0.1.3",
   "published_at": "2026-12-04T16:02:59.000Z",
   "assets": [
     {
       "name": "abyssport-0.1.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 184093692,
+      "digest": "sha256:e113d1b5b24c7736447d80d19eb86e79b68e633c4e008759db1172ded917c7d1",
       "browser_download_url": "https://github.com/SickSartori/abyssport/releases/download/v0.1.3/abyssport-0.1.3-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3e6932155afffa4f8ad2620448eaf762ee8343cc9a4804a2abfff79cb2ca75d6\"",
+    "fetched_at": "2026-12-11T07:39:57.563Z",
+    "description": "Uncharted: Golden Abyss PC port. Unofficial native Windows port of the PS Vita game, recompiled from your own copy: no game files included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "60fps",
+      "cpp",
+      "game-port",
+      "game-preservation",
+      "pc-port",
+      "ps-vita",
+      "recompilation",
+      "static-recompilation",
+      "uncharted",
+      "widescreen",
+      "windows"
+    ],
+    "pushed_at": "2026-12-04T15:21:44.000Z",
+    "archived": false
+  }
 }

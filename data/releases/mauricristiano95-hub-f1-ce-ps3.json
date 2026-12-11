@@ -1,18 +1,35 @@
 {
   "repository": "mauricristiano95-hub/F1_CE_PS3",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"70e28acb8891bb07aa5d1ffe67328745c2d969ce30dca8f5ccb8335d9de4dc7f\"",
+  "fetched_at": "2026-12-11T13:11:32.406Z",
   "tag_name": "0.6.1",
-  "name": "0.6.1",
+  "name": "F1 Championship Edition PC – 0.6.1: freeze fixes, shadows with motion blur off, menu fixes",
   "published_at": "2026-11-29T12:04:24.000Z",
   "assets": [
     {
       "name": "F1CE_launcher_0.6.1_windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 32314063,
+      "digest": "sha256:450b4ced93a6c6f550cade7d7fe8e4d53fd3aa87e4034d480ce39ee0c25f76ec",
       "browser_download_url": "https://github.com/mauricristiano95-hub/F1_CE_PS3/releases/download/0.6.1/F1CE_launcher_0.6.1_windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "F1CE_0.6.1_linux.zip",
+      "size": 67513431,
+      "digest": "sha256:53ae764ccafe00ebb0a9daee40aad018331e7156877f9918beef10e1c71ffb78",
+      "browser_download_url": "https://github.com/mauricristiano95-hub/F1_CE_PS3/releases/download/0.6.1/F1CE_0.6.1_linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"97ce33462e5c9d992f8e13a93741532c12476a919deb613ed254ce8d70d8ec14\"",
+    "fetched_at": "2026-12-11T07:34:21.890Z",
+    "description": "Recompilation for modern system of Formula One Championship Edition (PS3)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T23:05:35.000Z",
+    "archived": false
+  }
 }

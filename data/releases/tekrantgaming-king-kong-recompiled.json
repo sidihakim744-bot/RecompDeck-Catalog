@@ -1,18 +1,35 @@
 {
   "repository": "TekRantGaming/king-kong-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"41e1611d3fa29f2413883ea0917a36e876de8df53a4d913e4d8f5213c15e691f\"",
+  "fetched_at": "2026-12-11T13:14:23.802Z",
   "tag_name": "v2.1.4",
   "name": "v2.1.4",
   "published_at": "2026-12-01T02:47:48.000Z",
   "assets": [
     {
       "name": "KingKong-v2.1.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 421240504,
+      "digest": "sha256:ef6664bb0f371543aa7102ac50d90eca676890f4b48b2e6c6ed72ff77378cf5e",
       "browser_download_url": "https://github.com/TekRantGaming/king-kong-recompiled/releases/download/v2.1.4/KingKong-v2.1.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "KingKong-linux-x86_64.AppImage",
+      "size": 228219384,
+      "digest": "sha256:1144f668b56fbd12e4a5f995c50e50c3a6aed42efc96a124e2615f2a492fe299",
+      "browser_download_url": "https://github.com/TekRantGaming/king-kong-recompiled/releases/download/v2.1.4/KingKong-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"56d1ec01e264c495a03bab1af4d2a66c699b032ce1345c510ad9713f63e01f05\"",
+    "fetched_at": "2026-12-11T07:41:28.633Z",
+    "description": "Native PC port of Peter Jackson's King Kong (Xbox 360) via static recompilation",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-01T05:54:02.000Z",
+    "archived": false
+  }
 }

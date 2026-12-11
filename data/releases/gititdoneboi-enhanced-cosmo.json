@@ -1,25 +1,35 @@
 {
   "repository": "GITitdoneboi/enhanced-cosmo",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a906c71f471771e66b9ce70afc005f916a937d6005ab2d9f2de17d6516cfffe5\"",
+  "fetched_at": "2026-12-11T13:09:43.306Z",
   "tag_name": "v0.5.3",
   "name": "v0.5.3",
   "published_at": "2026-11-29T08:23:40.000Z",
   "assets": [
     {
       "name": "cosmo-v0.5.3-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 51604508,
+      "digest": "sha256:c5b2807344240a15aa0155d1472a29702cf5ad4b5bca989ea495646ab2195963",
       "browser_download_url": "https://github.com/GITitdoneboi/enhanced-cosmo/releases/download/v0.5.3/cosmo-v0.5.3-windows.zip",
       "platform": "windows"
     },
     {
       "name": "cosmo-v0.5.3-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 54809576,
+      "digest": "sha256:b6bc8ff8d1e91eb436956b2f7d2f332ee5d158d45cdc6267e9006888b53a656d",
       "browser_download_url": "https://github.com/GITitdoneboi/enhanced-cosmo/releases/download/v0.5.3/cosmo-v0.5.3-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9d970aa8cc4fab627c027797e93976066357d3d56e3b5da6a30847cb47bf429d\"",
+    "fetched_at": "2026-12-11T07:29:50.576Z",
+    "description": "Cosmo Enhanced brings Cosmo’s Cosmic Adventure to Windows natively with a remixed chiptune soundtrack that captures the original’s magic, controller support and rumble, volume controls, pad-friendly menus and save slots, plus Widescreen and CRT Shader mods.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-29T08:19:23.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "frankjniu/ogre-battle-64-recomp-windows",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ffe9b2dc5248ee8ed52af621dda0a96524f4e5a22631adad14b988eb314644c4\"",
+  "fetched_at": "2026-12-11T13:09:34.141Z",
   "tag_name": "v0.9.1",
-  "name": "v0.9.1",
+  "name": "v0.9.1 (Windows)",
   "published_at": "2026-11-02T02:14:46.000Z",
   "assets": [
     {
       "name": "ogre-battle-64-recomp-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 17363348,
+      "digest": "sha256:f3e9aa2937510772d35ed6490435d2819a5565fb8aedbe18875cf5808203f2f6",
       "browser_download_url": "https://github.com/frankjniu/ogre-battle-64-recomp-windows/releases/download/v0.9.1/ogre-battle-64-recomp-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ad538e5ec230a11cce0a2d81c7bb4f9e27a6cb2506f21f982ab2850a599334a0\"",
+    "fetched_at": "2026-12-11T07:29:25.969Z",
+    "description": "Recompilation project for the game \"Ogre Battle 64: Person of Lordly Caliber\"",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-02T03:28:30.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "xSNAIRZx/star-fox-assault-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"242b4c781b80e7e5d4b0ac05316d4ddd8a05a12844158c59e44286bd4e1010a1\"",
+  "fetched_at": "2026-12-11T13:15:38.954Z",
   "tag_name": "v0.2.0-rc.9",
-  "name": "v0.2.0-rc.9",
+  "name": "0.2.0-rc.9 (experimental)",
   "published_at": "2026-11-29T06:45:44.000Z",
   "assets": [
     {
       "name": "Star-Fox-Assault-Recomp-v0.2.0-rc.9-Windows-x64-20261129-013724.zip",
-      "size": null,
-      "digest": null,
+      "size": 7516882,
+      "digest": "sha256:b2dc32a7c4d9acf68221b2e9f895ab1bbf37dc3a42ca97643af23c556ef12134",
       "browser_download_url": "https://github.com/xSNAIRZx/star-fox-assault-recomp/releases/download/v0.2.0-rc.9/Star-Fox-Assault-Recomp-v0.2.0-rc.9-Windows-x64-20261129-013724.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"be31d6242a599c7f0c2a16f45387fab2d34401945906678f3043d422c983d3f5\"",
+    "fetched_at": "2026-12-11T13:15:38.954Z",
+    "description": "Experimental native Star Fox Assault launcher for Windows. Build locally from your own USA ISO/CISO.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T06:45:44.000Z",
+    "archived": false
+  }
 }

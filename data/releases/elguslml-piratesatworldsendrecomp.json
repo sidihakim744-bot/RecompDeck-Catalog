@@ -1,18 +1,41 @@
 {
   "repository": "ElGuslml/PiratesAtWorldsEndRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3099c8798e44972bd331830c199503f0ccce9a970c51e3203d404ec512e47331\"",
+  "fetched_at": "2026-12-11T13:09:17.819Z",
   "tag_name": "v0.4.0",
   "name": "v0.4.0",
   "published_at": "2026-11-10T09:33:59.000Z",
   "assets": [
     {
       "name": "PiratesAtWorldsEndRecomp-v0.4.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 51109611,
+      "digest": "sha256:5badab6a0d7f7341b812b2dc0c763d22bc73e32d32e0697ceb9ff18f934c0a94",
       "browser_download_url": "https://github.com/ElGuslml/PiratesAtWorldsEndRecomp/releases/download/v0.4.0/PiratesAtWorldsEndRecomp-v0.4.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d91f69e8d006c4390743d3bf809ada681c8b65c0bc499628065ca8263a90d0ae\"",
+    "fetched_at": "2026-12-11T07:28:43.874Z",
+    "description": "Pirates of the Caribbean: At World's End (Xbox 360) recompiled to run natively on PC. 60 FPS, widescreen, DLAA, achievements, and a launcher that installs the game from your own ISO.",
+    "homepage": "https://github.com/ElGuslml/ElGusRecomps",
+    "license": null,
+    "topics": [
+      "at-worlds-end",
+      "game-preservation",
+      "pc-port",
+      "pirates-of-the-caribbean",
+      "potcawe",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-10T19:03:52.000Z",
+    "archived": false
+  }
 }

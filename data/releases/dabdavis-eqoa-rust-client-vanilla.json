@@ -1,32 +1,42 @@
 {
   "repository": "DabDavis/eqoa-rust-client-vanilla",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:08:40.840Z",
   "tag_name": "dev",
-  "name": "dev",
+  "name": "Dev build",
   "published_at": "2026-10-22T04:26:39.000Z",
   "assets": [
     {
       "name": "eqoa-vanilla-windows-x86_64.exe",
-      "size": null,
-      "digest": null,
+      "size": 33661952,
+      "digest": "sha256:298c509f78d8842da31348fc6db1cbb1b3a0d3947badc86029308392111363fe",
       "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-windows-x86_64.exe",
       "platform": "windows"
     },
     {
       "name": "eqoa-vanilla-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 14443632,
+      "digest": "sha256:e0ab02c9b1948a9570ab4b551e680ce43a0a9e00312fca8039781dd8e25c8076",
       "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "eqoa-vanilla-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 74769476,
+      "digest": "sha256:a06cf99993363c97fa120ffe42f9d94c60a5c2f39e01ac78a892726ee5148bf2",
       "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fd935746bcd5f13130cfe20d5164dbdb20ddd3746e64959ed24cee0d27c7aea4\"",
+    "fetched_at": "2026-12-11T07:27:18.002Z",
+    "description": "EverQuest Online Adventures: Frontiers client in Rust, ported from the matching decomp, without mods. No game data included.",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T04:43:08.000Z",
+    "archived": false
+  }
 }

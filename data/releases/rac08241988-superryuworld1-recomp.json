@@ -1,18 +1,28 @@
 {
   "repository": "rac08241988/SuperRyuWorld1-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.1.2",
-  "name": "v1.1.2",
-  "published_at": "2026-11-01T09:06:40.000Z",
+  "etag": "W/\"142641713410f425940dd2a9373901e3591c547329094fe30b97bcf1411abc73\"",
+  "fetched_at": "2026-12-11T13:13:06.179Z",
+  "tag_name": "v1.1.3",
+  "name": "Super Ryu World 1 SNES Recomp v1.1.3",
+  "published_at": "2026-11-01T09:03:22.000Z",
   "assets": [
     {
-      "name": "SuperRyuWorld1-SNESRecomp-windows-x64-v1.1.1.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/rac08241988/SuperRyuWorld1-Recomp/releases/download/v1.1.2/SuperRyuWorld1-SNESRecomp-windows-x64-v1.1.1.zip",
+      "name": "SuperRyuWorld1-SNESRecomp-windows-x64-v1.1.3.zip",
+      "size": 17339847,
+      "digest": "sha256:4b0945f6bdb285a55f61626a56bf56c574ab2c20a486f28c680bd19dbe5fe024",
+      "browser_download_url": "https://github.com/rac08241988/SuperRyuWorld1-Recomp/releases/download/v1.1.3/SuperRyuWorld1-SNESRecomp-windows-x64-v1.1.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cdec6c3aa748dc64dd1885a1b4791a5c965c5ffd3f53b42f9e4b0ef99f4838bc\"",
+    "fetched_at": "2026-12-11T07:38:17.578Z",
+    "description": "Tools-only native PC port (static recompilation) of the Super Ryu World 1 SMW ROM hack. No ROM or game data included - bring your own.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-01T09:06:31.000Z",
+    "archived": false
+  }
 }

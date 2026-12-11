@@ -1,18 +1,35 @@
 {
   "repository": "ONLYUSEmeFEET/beast-wars-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7963710eee07faf4165daa8432f54f3adf8d0814a07800946e2791aa943de52c\"",
+  "fetched_at": "2026-12-11T13:12:29.518Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "Beast Wars: Transformers Revival v0.2.0",
   "published_at": "2026-12-10T15:17:20.000Z",
   "assets": [
     {
+      "name": "beast-wars-recomp-0.2.0-windows-x86.zip",
+      "size": 2558198,
+      "digest": "sha256:7607089d5adab3780e82290563c5a7b08f670c5c845f3912f46012205970b5b5",
+      "browser_download_url": "https://github.com/ONLYUSEmeFEET/beast-wars-recomp/releases/download/v0.2.0/beast-wars-recomp-0.2.0-windows-x86.zip",
+      "platform": "windows"
+    },
+    {
       "name": "beast-wars-recomp-v0.2.0-windows-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 2495732,
+      "digest": "sha256:4a44f5d7a2821bcd4a6ad1b6ba1903c954d31e04f25e15b666a78f5e11c047d2",
       "browser_download_url": "https://github.com/ONLYUSEmeFEET/beast-wars-recomp/releases/download/v0.2.0/beast-wars-recomp-v0.2.0-windows-x86.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cbc46efb19cdb4cd6a4048b368e13207cafe76f9ee7f56fa3387306c33de800a\"",
+    "fetched_at": "2026-12-11T07:36:46.670Z",
+    "description": "Windows 11 native revival & multiplayer recomp for Beast Wars: Transformers (1998 PC)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T15:49:01.000Z",
+    "archived": false
+  }
 }

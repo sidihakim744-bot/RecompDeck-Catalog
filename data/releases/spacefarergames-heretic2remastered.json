@@ -1,18 +1,37 @@
 {
   "repository": "spacefarergames/Heretic2Remastered",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c912ab7c69bbff296ffbdbd2645a262ed8174ba0b0087a364c43a2b49cecc73c\"",
+  "fetched_at": "2026-12-11T13:14:00.947Z",
   "tag_name": "R8_0",
   "name": "R8_0",
   "published_at": "2026-04-14T19:21:52.000Z",
   "assets": [
     {
       "name": "HereticIIRemastered_R8_0.7z",
-      "size": null,
-      "digest": null,
+      "size": 1621190314,
+      "digest": "sha256:729f5c43dfc2ee2d822b2427d4bbd5cb2128838cce597c3964fb2699bc994f6f",
       "browser_download_url": "https://github.com/spacefarergames/Heretic2Remastered/releases/download/R8_0/HereticIIRemastered_R8_0.7z",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bd5e61f675bf0897b653b77f52c3c83aaae053d53f7dd35689d992f5f5b81cee\"",
+    "fetched_at": "2026-12-11T07:40:32.563Z",
+    "description": "Heretic II (1998, Raven Software) HD 64-bit Remastered edition, with OpenGL 3.3 Renderer, Modern game controller support, HD Textures. post processing and QOL fixes",
+    "homepage": "https://spacefarergames.com/bakery/",
+    "license": "GPL-3.0",
+    "topics": [
+      "heretic",
+      "heretic2",
+      "hexen",
+      "port",
+      "recompilation",
+      "remaster",
+      "remastered",
+      "reverse-engineering"
+    ],
+    "pushed_at": "2026-05-19T12:35:21.000Z",
+    "archived": false
+  }
 }

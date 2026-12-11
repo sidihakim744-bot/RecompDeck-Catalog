@@ -1,18 +1,35 @@
 {
   "repository": "Real-Gecko/zero-tolerance",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1b20f6728ec9b84814fa0cae082ef58ca763c404dd39f3cc317d94686ccaa7ad\"",
+  "fetched_at": "2026-12-11T13:13:16.561Z",
   "tag_name": "1.0.1",
   "name": "1.0.1",
   "published_at": "2026-11-23T10:30:29.000Z",
   "assets": [
     {
       "name": "zt-1.0.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8511943,
+      "digest": "sha256:9e1019ab412ab698bd566cf56fc27e7e80ee9158cc185e4fd30330cf124260e1",
       "browser_download_url": "https://github.com/Real-Gecko/zero-tolerance/releases/download/1.0.1/zt-1.0.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "zt-1.0.1-Linux-x64.tar.gz",
+      "size": 6186222,
+      "digest": "sha256:5fe4dd127d3936efe4e5752aa52f00470b57fe707518e422eef1285540e01d30",
+      "browser_download_url": "https://github.com/Real-Gecko/zero-tolerance/releases/download/1.0.1/zt-1.0.1-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2a3296c36ebc73924950d30d0fa2d606c09624d44d5a543f4405f5c5447d5894\"",
+    "fetched_at": "2026-12-11T07:38:44.050Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-23T10:28:27.000Z",
+    "archived": false
+  }
 }

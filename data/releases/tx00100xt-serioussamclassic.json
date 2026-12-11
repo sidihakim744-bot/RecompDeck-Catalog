@@ -1,18 +1,53 @@
 {
   "repository": "tx00100xt/SeriousSamClassic",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a5c8d167f8d0c03eb745ee17cc3f1c7fb2006324ca63d7130cbb73406cc9fc04\"",
+  "fetched_at": "2026-12-11T13:14:55.147Z",
   "tag_name": "1.10.7",
-  "name": "1.10.7",
+  "name": "Version 1.10.7",
   "published_at": "2025-02-02T21:37:48.000Z",
   "assets": [
     {
       "name": "SeriousSamClassic-1.10.7-directx8.win9x-win32-bin.7z",
-      "size": null,
+      "size": 7837159,
       "digest": null,
       "browser_download_url": "https://github.com/tx00100xt/SeriousSamClassic/releases/download/1.10.7/SeriousSamClassic-1.10.7-directx8.win9x-win32-bin.7z",
       "platform": "windows"
+    },
+    {
+      "name": "SeriousSamTFE-1.10.7-glibc-2.23-x86_64.AppImage",
+      "size": 95007936,
+      "digest": null,
+      "browser_download_url": "https://github.com/tx00100xt/SeriousSamClassic/releases/download/1.10.7/SeriousSamTFE-1.10.7-glibc-2.23-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b65bb89007d9aa4efe7b11dc945d27591e48e78f3f63845e0326328e6b6978a0\"",
+    "fetched_at": "2026-12-11T07:42:42.429Z",
+    "description": "Open source game engine version developed by Croteam for Serious Sam Classic (Windows, Linux, FreeBSD, OpenBSD, NetBSD, macOS, Raspberry Pi OS). Based on https://github.com/Croteam-official/Serious-Engine and linux port https://github.com/icculus/Serious-Engine",
+    "homepage": "https://42amsterdam.net/samforum/content.php",
+    "license": "GPL-2.0",
+    "topics": [
+      "3d-engine",
+      "first-person-shooter",
+      "fps-engine",
+      "fps-game",
+      "freebsd",
+      "game-engine",
+      "games",
+      "linux",
+      "netbsd",
+      "openbsd",
+      "raspberry",
+      "raspberry-pi",
+      "raspberry-pi-3",
+      "raspberry-pi-4",
+      "raspberrypi",
+      "serious-engine",
+      "serious-sam"
+    ],
+    "pushed_at": "2026-01-13T23:03:12.000Z",
+    "archived": false
+  }
 }

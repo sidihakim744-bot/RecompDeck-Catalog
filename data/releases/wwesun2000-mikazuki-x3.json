@@ -1,25 +1,35 @@
 {
   "repository": "wwesun2000/mikazuki-x3",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:15:28.988Z",
   "tag_name": "playback-0.1.5",
-  "name": "playback-0.1.5",
+  "name": "Playback and audio recovery · Windows / Android 0.1.5-test",
   "published_at": "2026-12-02T11:47:36.000Z",
   "assets": [
     {
       "name": "MikazukiX3-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 18175147,
+      "digest": "sha256:339d7b1c9317d9de52623b6812e36c84388d42b5c0a5e8a8e29aff60465e3b5e",
       "browser_download_url": "https://github.com/wwesun2000/mikazuki-x3/releases/download/playback-0.1.5/MikazukiX3-Windows.zip",
       "platform": "windows"
     },
     {
       "name": "MikazukiX3-Android-0.1.5-test-universal.apk",
-      "size": null,
-      "digest": null,
+      "size": 49706806,
+      "digest": "sha256:4191a74a581ece6055900006603c211c34c8fb37130bc39ba0ab689c73e0ea7a",
       "browser_download_url": "https://github.com/wwesun2000/mikazuki-x3/releases/download/playback-0.1.5/MikazukiX3-Android-0.1.5-test-universal.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1258f95010fbd9fda09e6209dbab2220520c6457991aed8abb00600335ed3c45\"",
+    "fetched_at": "2026-12-11T13:15:28.988Z",
+    "description": "Unofficial native Windows and Android port of Kamaitachi no Yoru ×3. Bring your own Japanese PS2 disc image. | 『かまいたちの夜×3』非公式 Windows・Android 移植。日本版PS2の原盤イメージが必要です。 | 《镰鼬之夜×3》非官方 Windows、Android 原生移植，需自备日版 PS2 原盘镜像。",
+    "homepage": "https://wwesun2000.itch.io/mikazuki-x3",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-02T12:20:41.000Z",
+    "archived": false
+  }
 }

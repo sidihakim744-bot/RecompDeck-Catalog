@@ -1,18 +1,42 @@
 {
   "repository": "sweatyeggs69/SuperSaga",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"78baab877a83d92a37bc90235e35beb900488b80193e8bd639a3d23607af47b6\"",
+  "fetched_at": "2026-12-11T13:14:14.657Z",
   "tag_name": "v1.8.0",
   "name": "v1.8.0",
   "published_at": "2026-12-07T21:37:57.000Z",
   "assets": [
     {
       "name": "SuperSaga-1.8.0-Windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 4982272,
+      "digest": "sha256:6af6c6afa832abb599362d53cdfe4550af5ae44be21656c03ce4bbe45097d777",
       "browser_download_url": "https://github.com/sweatyeggs69/SuperSaga/releases/download/v1.8.0/SuperSaga-1.8.0-Windows-x64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "SuperSaga-1.8.0-Linux-x64.AppImage",
+      "size": 4131320,
+      "digest": "sha256:dd34f86f954caa16af948512a41712d247193e59ca7bdf8f517ca18db1f9fb0f",
+      "browser_download_url": "https://github.com/sweatyeggs69/SuperSaga/releases/download/v1.8.0/SuperSaga-1.8.0-Linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "SuperSaga-1.8.0-macOS.dmg",
+      "size": 5894350,
+      "digest": "sha256:cf1ade7a91c2f437609329fdd9d8fdce20ef3a58accbf6226a799dff0c30c4e5",
+      "browser_download_url": "https://github.com/sweatyeggs69/SuperSaga/releases/download/v1.8.0/SuperSaga-1.8.0-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"acde753e7a9cd9a97f24d5d674aeb30b0f51d556ae8d00ff14a41a65a90e2b05\"",
+    "fetched_at": "2026-12-11T07:41:05.836Z",
+    "description": "Play Mario & Luigi Superstar Saga natively on Windows, macOS and Linux",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T21:29:00.000Z",
+    "archived": false
+  }
 }

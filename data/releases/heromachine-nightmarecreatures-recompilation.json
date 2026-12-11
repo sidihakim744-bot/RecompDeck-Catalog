@@ -1,18 +1,28 @@
 {
   "repository": "Heromachine/NightmareCreatures-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5965013431702c81afce6780926698e0b72571ef59f134697fc5cb9c388a1c0f\"",
+  "fetched_at": "2026-12-11T13:10:02.467Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Nightmare Creatures Recompilation v0.1.0 (preview)",
   "published_at": "2026-10-20T23:43:41.000Z",
   "assets": [
     {
       "name": "NightmareCreaturesRecompilation-v0.1.0-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 64870051,
+      "digest": "sha256:1ae8a813688b0fc8c6228240c0f9dc18f2fba7c9cc6dc490cff8be4c2c94c2f7",
       "browser_download_url": "https://github.com/Heromachine/NightmareCreatures-Recompilation/releases/download/v0.1.0/NightmareCreaturesRecompilation-v0.1.0-linux-x64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0b2c418a3bc724724319a59382892d2cc1c85696bae86bf3952d24399bddd2a0\"",
+    "fetched_at": "2026-12-11T07:30:42.819Z",
+    "description": "Static recompilation of Nightmare Creatures (PS1, 1997) to a native Linux build. Ships the tool, not the game: you supply your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-20T23:43:41.000Z",
+    "archived": false
+  }
 }

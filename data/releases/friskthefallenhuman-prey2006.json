@@ -1,25 +1,45 @@
 {
   "repository": "FriskTheFallenHuman/Prey2006",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f5ec062bab5a25f8baffe681aa7dc1b4371d6be598d556a4783b4ff9b8a51e2e\"",
+  "fetched_at": "2026-12-11T13:09:35.730Z",
   "tag_name": "v1.5.4",
-  "name": "v1.5.4",
+  "name": "v1.5.4 The Multiplayer Update",
   "published_at": "2026-04-14T19:31:41.000Z",
   "assets": [
     {
       "name": "prey2006-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 87899864,
+      "digest": "sha256:efe528aa441e737f59125db2c3059a2f45a0367398fcb029a52eb9455384b725",
       "browser_download_url": "https://github.com/FriskTheFallenHuman/Prey2006/releases/download/v1.5.4/prey2006-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "prey2006-linux-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 121035648,
+      "digest": "sha256:d3cbe3ee1ad61316e0f06d3aa3b48cf295ff6d70e004be5cb6f581c28c4b3a71",
       "browser_download_url": "https://github.com/FriskTheFallenHuman/Prey2006/releases/download/v1.5.4/prey2006-linux-x86_64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2505d6a5f125af52e04e6e68df4011d5c88fdabea941a79d4073c7379f461918\"",
+    "fetched_at": "2026-12-11T07:29:30.210Z",
+    "description": "Prey 2006 SDK integrated with Doom 3 GPL release",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "dhewm3",
+      "doom3",
+      "engine",
+      "gplv3",
+      "mod",
+      "open-source",
+      "prey-2006",
+      "sdk",
+      "sourceport"
+    ],
+    "pushed_at": "2026-09-04T03:28:21.000Z",
+    "archived": false
+  }
 }

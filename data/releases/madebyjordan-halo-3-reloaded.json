@@ -1,25 +1,39 @@
 {
   "repository": "madebyjordan/halo-3-reloaded",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fa41759514cb328eed1949502fd230a315bbd3ca3860d5fa96204049419648be\"",
+  "fetched_at": "2026-12-11T13:11:23.074Z",
   "tag_name": "v0.20.4",
   "name": "v0.20.4",
   "published_at": "2026-12-10T16:49:19.000Z",
   "assets": [
     {
       "name": "Halo3-Windows-Portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 11218923,
+      "digest": "sha256:a1d6a2c4f48900aca2fd1f5968477b77b243943fae411bdecaa2b4d8cc785616",
       "browser_download_url": "https://github.com/madebyjordan/halo-3-reloaded/releases/download/v0.20.4/Halo3-Windows-Portable.zip",
       "platform": "windows"
     },
     {
       "name": "Halo3-v0.20.4-Linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 10834407,
+      "digest": "sha256:b5c0c53fbf72264ce2dad61e1ec120247d55091e8ba2903a0ee1013785fca843",
       "browser_download_url": "https://github.com/madebyjordan/halo-3-reloaded/releases/download/v0.20.4/Halo3-v0.20.4-Linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bf8f0066a44bfb147a1eba086457fbe1db934cbf5d87635e710700e3aedbc233\"",
+    "fetched_at": "2026-12-11T07:34:00.211Z",
+    "description": "Halo 3 Reloaded also referred to as OpenH3 is the original Halo 3 (2007), rebuilt for PC",
+    "homepage": "https://halo3online.net/",
+    "license": null,
+    "topics": [
+      "decomp",
+      "halo",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-10T20:59:40.000Z",
+    "archived": false
+  }
 }

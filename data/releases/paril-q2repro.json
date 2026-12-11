@@ -1,18 +1,28 @@
 {
   "repository": "Paril/q2repro",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2295396c4e78719b3139dfc71587f31aa0c56f258fcc25151c0dc42704884c84\"",
+  "fetched_at": "2026-12-11T13:12:45.531Z",
   "tag_name": "nightly",
-  "name": "nightly",
+  "name": "Nightly",
   "published_at": "2024-11-18T15:43:42.000Z",
   "assets": [
     {
       "name": "q2pro-rerelease-client_win64_x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15152752,
+      "digest": "sha256:651763b89b936cd22f00541ca51d78f9786a1e8852a467dbe88831bfee1121e2",
       "browser_download_url": "https://github.com/Paril/q2repro/releases/download/nightly/q2pro-rerelease-client_win64_x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1784fbb3c8aca029d61580249b719d10cc8f9f47cd499368af8cdc590c659aa3\"",
+    "fetched_at": "2026-12-11T07:37:24.634Z",
+    "description": "Enhanced Quake 2 client and server focused on multiplayer",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-18T21:40:29.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,47 @@
 {
   "repository": "in0finite/SanAndreasUnity",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2977b0f181afd44401b3f2e694d1f0b07c05449775cc234de65db913366813c5\"",
+  "fetched_at": "2026-12-11T13:10:14.324Z",
   "tag_name": "v4.0",
   "name": "v4.0",
   "published_at": "2022-05-24T03:08:40.000Z",
   "assets": [
     {
       "name": "SanAndreasUnity-4.0-windows.zip",
-      "size": null,
+      "size": 77191347,
       "digest": null,
       "browser_download_url": "https://github.com/in0finite/SanAndreasUnity/releases/download/v4.0/SanAndreasUnity-4.0-windows.zip",
       "platform": "windows"
     },
     {
       "name": "SanAndreasUnity-4.0-linux.zip",
-      "size": null,
+      "size": 92855210,
       "digest": null,
       "browser_download_url": "https://github.com/in0finite/SanAndreasUnity/releases/download/v4.0/SanAndreasUnity-4.0-linux.zip",
       "platform": "linux"
+    },
+    {
+      "name": "SanAndreasUnity-4.0-android.apk",
+      "size": 72070997,
+      "digest": null,
+      "browser_download_url": "https://github.com/in0finite/SanAndreasUnity/releases/download/v4.0/SanAndreasUnity-4.0-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"efa9e60ff3e199970e83235fb445542198bc50399064298eded91795b5d88dd8\"",
+    "fetched_at": "2026-12-11T07:31:12.464Z",
+    "description": "Open source reimplementation of GTA San Andreas game engine in Unity",
+    "homepage": "https://discord.gg/p6jjud5",
+    "license": "MIT",
+    "topics": [
+      "game-engine",
+      "gta",
+      "reimplementation",
+      "unity3d"
+    ],
+    "pushed_at": "2023-06-16T14:51:41.000Z",
+    "archived": false
+  }
 }

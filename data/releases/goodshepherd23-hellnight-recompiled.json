@@ -1,18 +1,48 @@
 {
   "repository": "goodshepherd23/Hellnight-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"100db2fabacb6c26d450191596005b4d6c20ae5d08358ae6b6b6b135c344ca25\"",
+  "fetched_at": "2026-12-11T13:09:48.686Z",
   "tag_name": "v0.1.11",
-  "name": "v0.1.11",
+  "name": "Hell Night: Dark Messiah Recompiled 0.1.11",
   "published_at": "2026-11-16T04:00:26.000Z",
   "assets": [
     {
       "name": "hellnight-0.1.11-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26510083,
+      "digest": "sha256:ba256ecf1bd653df169e2c5346cdf31b54ed9f52f39eddb8d185f358407b5213",
       "browser_download_url": "https://github.com/goodshepherd23/Hellnight-Recompiled/releases/download/v0.1.11/hellnight-0.1.11-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "hellnight-0.1.11-linux-x64.zip",
+      "size": 24465310,
+      "digest": "sha256:e89d57597e3f89e78232860bed5f27866a881e1997fe46052d91a8cdab5de914",
+      "browser_download_url": "https://github.com/goodshepherd23/Hellnight-Recompiled/releases/download/v0.1.11/hellnight-0.1.11-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "hellnight-0.1.11-macos-arm64.zip",
+      "size": 23277130,
+      "digest": "sha256:c4a55ae8be91e82a99d19552104f1a4009aff0ac4abd8f86269c13fa7feb9783",
+      "browser_download_url": "https://github.com/goodshepherd23/Hellnight-Recompiled/releases/download/v0.1.11/hellnight-0.1.11-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"41da2005947dd3e2917d490fc949bc9a0a46a00c3052dd42db9310c4be5d3a9d\"",
+    "fetched_at": "2026-12-11T07:30:06.189Z",
+    "description": "Hell Night: Dark Messiah Recompiled - native PC build of Hellnight (PS1, SLES-01562) via PSXRecomp static recompilation. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "hellnight",
+      "playstation",
+      "ps1",
+      "psxrecomp",
+      "recompilation"
+    ],
+    "pushed_at": "2026-11-19T21:50:21.000Z",
+    "archived": false
+  }
 }

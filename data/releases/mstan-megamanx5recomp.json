@@ -1,18 +1,49 @@
 {
   "repository": "mstan/MegaManX5Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"97112f7ed1f38b80d435500ec89b28425fc7641ee6433d43bee3537845922c89\"",
+  "fetched_at": "2026-12-11T13:11:53.690Z",
   "tag_name": "v1.0.4",
   "name": "v1.0.4",
   "published_at": "2026-11-23T23:17:11.000Z",
   "assets": [
     {
+      "name": "MegaManX5Recomp-v1.0.4-playtest-windows-x64.zip",
+      "size": 12646040,
+      "digest": "sha256:8c55af6b3d85f237a9e1f3d8c2c3fb19a23a5718a1955c6f7a41640882cc7c2a",
+      "browser_download_url": "https://github.com/mstan/MegaManX5Recomp/releases/download/v1.0.4/MegaManX5Recomp-v1.0.4-playtest-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
       "name": "MegaManX5Recomp-v1.0.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12646044,
+      "digest": "sha256:d67d9a8547ab29a3b98c1b7ad140ca560bb0a45f1f0d66d3f605a752a2ea7bbf",
       "browser_download_url": "https://github.com/mstan/MegaManX5Recomp/releases/download/v1.0.4/MegaManX5Recomp-v1.0.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MegaManX5Recomp-v1.0.4-linux-x86_64.AppImage",
+      "size": 14977528,
+      "digest": "sha256:7b7f370786aa17414ec9721a7f6be826a73c48637985a447ae9f7552bd18aa2a",
+      "browser_download_url": "https://github.com/mstan/MegaManX5Recomp/releases/download/v1.0.4/MegaManX5Recomp-v1.0.4-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "MegaManX5Recomp-v1.0.4-playtest-linux-x86_64.AppImage",
+      "size": 14977528,
+      "digest": "sha256:d314e9e79f43a476c4fe749bddf573c0467d692008cc8bfae3c909bd4706caf0",
+      "browser_download_url": "https://github.com/mstan/MegaManX5Recomp/releases/download/v1.0.4/MegaManX5Recomp-v1.0.4-playtest-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5b2ae9c6a63559d84f15884205fdef53e39a6e16f5e0f912f369991ceee1fe26\"",
+    "fetched_at": "2026-12-11T07:35:16.911Z",
+    "description": "Mega Man X5 (USA, SLUS-01334) statically recompiled to a native Windows executable with the PSXRecomp framework.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T05:33:01.000Z",
+    "archived": false
+  }
 }

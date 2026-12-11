@@ -1,25 +1,44 @@
 {
   "repository": "JNechaevsky/international-doom",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fc64c3af4a1c1b65a1aef5f6a3efca565e2d6e2a0f32a8affdcfa5580bcc7f11\"",
+  "fetched_at": "2026-12-11T13:10:35.492Z",
   "tag_name": "9.1",
-  "name": "9.1",
+  "name": "International Doom / Heretic / Hexen 9.1 (2026-10-23)",
   "published_at": "2026-10-23T07:32:54.000Z",
   "assets": [
     {
       "name": "inter-doom-9.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13363769,
+      "digest": "sha256:09738be29d2b0441af13c54f6d87fe6e3242781dbaa5af337d982c70cd78e072",
       "browser_download_url": "https://github.com/JNechaevsky/international-doom/releases/download/9.1/inter-doom-9.1-win64.zip",
       "platform": "windows"
     },
     {
       "name": "inter-doom-9.1-linux64.zip",
-      "size": null,
-      "digest": null,
+      "size": 27150591,
+      "digest": "sha256:8d1531128b164a2b45000f9ed931ec4f42a1f6989f65b6b1fe0bb95fc302705d",
       "browser_download_url": "https://github.com/JNechaevsky/international-doom/releases/download/9.1/inter-doom-9.1-linux64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4b8de5b1687e3588426627738ca110860ac79db2187a65d0f61e11da5a46a3c0\"",
+    "fetched_at": "2026-12-11T07:32:03.219Z",
+    "description": "Small, functional and simple source ports, created with help, efforts and bits of code from people around the world.",
+    "homepage": "https://jnechaevsky.github.io/inter-doom/",
+    "license": "GPL-2.0",
+    "topics": [
+      "demo-compatible",
+      "doom",
+      "heretic",
+      "hexen",
+      "limit-removing",
+      "source-port",
+      "true-color",
+      "vanilla"
+    ],
+    "pushed_at": "2026-12-09T23:28:59.000Z",
+    "archived": false
+  }
 }

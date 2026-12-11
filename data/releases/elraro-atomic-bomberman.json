@@ -1,18 +1,35 @@
 {
   "repository": "elraro/atomic-bomberman",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7fa1f8708ea80570698173b57d6273af46a9713eee108d9e5809506327de4071\"",
+  "fetched_at": "2026-12-11T13:09:20.573Z",
   "tag_name": "v1.0",
   "name": "v1.0",
   "published_at": "2026-10-05T15:38:23.000Z",
   "assets": [
     {
       "name": "atomic-bomberman-modern-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2050725,
+      "digest": "sha256:90915fe673deeb10cc3a0490fda765a1c7cf657dba951377a628c1b1239f2115",
       "browser_download_url": "https://github.com/elraro/atomic-bomberman/releases/download/v1.0/atomic-bomberman-modern-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "atomic-bomberman-modern-linux-x86_64.tar.gz",
+      "size": 2686045,
+      "digest": "sha256:f40a71b35be6742cfba0bd05f7232820b4de4c1e77748b1e594c966f7a17801c",
+      "browser_download_url": "https://github.com/elraro/atomic-bomberman/releases/download/v1.0/atomic-bomberman-modern-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c33a5bcf6f8c324a62a6f0fe5e850060cd8e135de3c059549a2bfbdc8453dcc4\"",
+    "fetched_at": "2026-12-11T07:28:51.271Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T22:42:30.000Z",
+    "archived": false
+  }
 }

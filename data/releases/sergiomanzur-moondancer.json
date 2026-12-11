@@ -1,25 +1,35 @@
 {
   "repository": "sergiomanzur/MoonDancer",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:13:42.229Z",
   "tag_name": "v0.9.2b",
-  "name": "v0.9.2b",
+  "name": "Moon Dancer 0.9.2b - VDP sprites & Round 1/2 progression fixes",
   "published_at": "2026-12-01T19:30:07.000Z",
   "assets": [
     {
       "name": "Moon-Dancer-0.9.2b-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 11082551,
+      "digest": "sha256:a60dd49058ce54464d2ae2fda77b2b097dbca87007fe2ee49d225b934ee58b00",
       "browser_download_url": "https://github.com/sergiomanzur/MoonDancer/releases/download/v0.9.2b/Moon-Dancer-0.9.2b-windows.zip",
       "platform": "windows"
     },
     {
       "name": "Moon-Dancer-0.9.2b-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 20072024,
+      "digest": "sha256:4a7f125d6c667f4c37ceb69d9ffb2d2898a31c6110d9f63eed3e488e878a5b89",
       "browser_download_url": "https://github.com/sergiomanzur/MoonDancer/releases/download/v0.9.2b/Moon-Dancer-0.9.2b-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"21bec230fd1871f865ebcc4e55463e4e515f8596960434fff5c97706b7525cb1\"",
+    "fetched_at": "2026-12-11T07:39:46.001Z",
+    "description": "Moon Dancer - a from-scratch native runtime for Michael Jackson's Moonwalker (Sega System 18, 1990): FD1094 static recompilation, true widescreen, 3-player gamepad support, and a launcher with a generated synthwave soundtrack. Bring your own ROM.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-01T19:29:39.000Z",
+    "archived": false
+  }
 }

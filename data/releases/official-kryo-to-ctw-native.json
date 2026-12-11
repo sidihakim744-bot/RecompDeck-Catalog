@@ -1,18 +1,35 @@
 {
   "repository": "official-kryo-to/ctw-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"87c86e9dea973e310ca0716835d60ec771bcbe1b848301928904ca847cd8b274\"",
+  "fetched_at": "2026-12-11T13:12:22.393Z",
   "tag_name": "v0.6.0",
-  "name": "v0.6.0",
+  "name": "CTW-Native v0.6.0",
   "published_at": "2026-11-28T20:13:32.000Z",
   "assets": [
     {
       "name": "CTW-Native-Porter.exe",
-      "size": null,
-      "digest": null,
+      "size": 19941376,
+      "digest": "sha256:fed1c907410982094edafec54c94da099d7c34f4abc1eb46a7e44e0f2cd7b0c2",
       "browser_download_url": "https://github.com/official-kryo-to/ctw-native/releases/download/v0.6.0/CTW-Native-Porter.exe",
       "platform": "windows"
+    },
+    {
+      "name": "CTW-Native-Linux-x86_64.tar.gz",
+      "size": 4798116,
+      "digest": "sha256:f4291dc9c7313fd20788cab76c38b7818c5fd5f79f43444471eff623223bf03b",
+      "browser_download_url": "https://github.com/official-kryo-to/ctw-native/releases/download/v0.6.0/CTW-Native-Linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a5b8ec018c5efe6b9b38713328e17c92c4d973daab96c01a32767e89d2708318\"",
+    "fetched_at": "2026-12-11T07:36:28.854Z",
+    "description": "Bringing GTA: Chinatown Wars to native PC with your own game files.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-29T19:17:04.000Z",
+    "archived": false
+  }
 }

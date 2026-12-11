@@ -1,25 +1,40 @@
 {
   "repository": "noodlecollie/nightfire-open",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"57de3a007b9eeb193f318850115088c6557c3c57b01100fa818c42e40a4e9c7f\"",
+  "fetched_at": "2026-12-11T13:12:15.161Z",
   "tag_name": "v7",
-  "name": "v7",
+  "name": "Release v7",
   "published_at": "2025-10-21T13:51:18.000Z",
   "assets": [
     {
       "name": "nightfire-open_v7_game_windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 403565607,
+      "digest": "sha256:f84c78b30fc3d69fa213a2fa636071f8a87d38a817f767db01438500da901906",
       "browser_download_url": "https://github.com/noodlecollie/nightfire-open/releases/download/v7/nightfire-open_v7_game_windows.zip",
       "platform": "windows"
     },
     {
       "name": "nightfire-open_v7_game_linux.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 402533127,
+      "digest": "sha256:e7d3f889fc71d85089c5789e3424885a26370e0a5ef6262db766d4d265a2d273",
       "browser_download_url": "https://github.com/noodlecollie/nightfire-open/releases/download/v7/nightfire-open_v7_game_linux.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"436f21c3a432f9c538af5864791fd516d324a96e5ceaceabae2f9faf81b5a25c\"",
+    "fetched_at": "2026-12-11T07:36:10.447Z",
+    "description": "Open source Goldsrc-based mod replicating 007 Nightfire.",
+    "homepage": "https://en.wikipedia.org/wiki/James_Bond_007:_Nightfire",
+    "license": null,
+    "topics": [
+      "007",
+      "game",
+      "game-development",
+      "nightfire"
+    ],
+    "pushed_at": "2026-11-29T14:14:45.000Z",
+    "archived": false
+  }
 }

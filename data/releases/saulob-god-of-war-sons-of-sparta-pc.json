@@ -1,25 +1,50 @@
 {
   "repository": "saulob/god-of-war-sons-of-sparta-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3c61b9f039e72f462e3d2e94cb56bbf4231bc97c837fa16ac7c7b662761e9047\"",
+  "fetched_at": "2026-12-11T13:13:36.196Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "God of War: Sons of Sparta PC v0.2.0 - Exclusive Online Co-op, Leaderboards and Trophies",
   "published_at": "2026-12-10T13:34:47.000Z",
   "assets": [
     {
       "name": "SonsOfSpartaPC-v0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 20952920,
+      "digest": "sha256:2b9f02b50827f15aa53833876aded2b2bfdb72f416c31a71cf5ac348fff49be7",
       "browser_download_url": "https://github.com/saulob/god-of-war-sons-of-sparta-pc/releases/download/v0.2.0/SonsOfSpartaPC-v0.2.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "SonsOfSpartaPC-v0.2.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 20613440,
+      "digest": "sha256:41011f7d0494c41833c82653589ca20277d96cdc7b31a0d72159ec21410d115e",
       "browser_download_url": "https://github.com/saulob/god-of-war-sons-of-sparta-pc/releases/download/v0.2.0/SonsOfSpartaPC-v0.2.0-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5e41ed2aec22771781db3b4c9d042dcb23b23b95e7a789f160d9ab43b0245d73\"",
+    "fetched_at": "2026-12-11T07:39:31.248Z",
+    "description": "God of War: Sons of Sparta native PC port with exclusive online co-op, worldwide leaderboards, trophies, True Ultrawide, 4K and 240 FPS for Windows, Linux and Steam Deck",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "coop",
+      "cooperative-game",
+      "god-of-war",
+      "god-of-war-sons-of-sparta",
+      "linux",
+      "multiplayer",
+      "native-port",
+      "pc-por",
+      "ps4",
+      "shadps4",
+      "shadps4-recomp",
+      "sons-of-sparta",
+      "steam-deck",
+      "steamdeck"
+    ],
+    "pushed_at": "2026-12-10T13:34:38.000Z",
+    "archived": false
+  }
 }

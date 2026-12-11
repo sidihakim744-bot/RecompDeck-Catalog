@@ -1,25 +1,56 @@
 {
   "repository": "fthomys/ReSettlered4",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.0.6",
-  "name": "v1.0.6",
-  "published_at": "2026-12-09T16:17:20.000Z",
+  "etag": "W/\"400ef01be73fd26f9edb984646352e866e35848acc238ffe408bc86b8c2a438d\"",
+  "fetched_at": "2026-12-11T13:09:36.715Z",
+  "tag_name": "v1.0.7",
+  "name": "ReSettlered IV v1.0.7",
+  "published_at": "2026-12-11T11:45:24.000Z",
   "assets": [
     {
-      "name": "ReSettlered4-v1.0.6-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.0.6/ReSettlered4-v1.0.6-windows-x86_64.zip",
+      "name": "ReSettlered4-v1.0.7-windows-x86_64.zip",
+      "size": 30775584,
+      "digest": "sha256:2f959501d2737b99884e5b868439552d4ecfa006f054d8ffbfbb91f50f1e8988",
+      "browser_download_url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.0.7/ReSettlered4-v1.0.7-windows-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "ReSettlered4-v1.0.6-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.0.6/ReSettlered4-v1.0.6-linux-x86_64.AppImage",
+      "name": "ReSettlered4-v1.0.7-linux-x86_64.AppImage",
+      "size": 21809656,
+      "digest": "sha256:fce2e214adcc752481e52f7406372265dd2e3ae1490deee9b87a3474d298fd21",
+      "browser_download_url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.0.7/ReSettlered4-v1.0.7-linux-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "ReSettlered4-v1.0.7-macos-arm64.dmg",
+      "size": 101934285,
+      "digest": "sha256:c617525eabc657adf86863e028127167b4f688ade096ba2ef4bbfcba0aabd4a1",
+      "browser_download_url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.0.7/ReSettlered4-v1.0.7-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"02a3a7343aaa86e751e2ce9e5eb9805d323d4f71793d503b43e2ed283b0e3a0c\"",
+    "fetched_at": "2026-12-11T07:29:33.343Z",
+    "description": "Static recompiler for The Settlers IV Gold (Die Siedler IV Gold): the game's x86 code translated to C, with a native SDL3 runtime",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "directx",
+      "game-preservation",
+      "linux",
+      "recompiler",
+      "reverse-engineering",
+      "sdl3",
+      "settlers",
+      "settlers-4",
+      "static-recompilation",
+      "the-settlers",
+      "win32",
+      "windows",
+      "x86"
+    ],
+    "pushed_at": "2026-12-09T18:30:45.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,57 @@
 {
   "repository": "Leproide/MediEvilRecomp-ESP",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"06e223bbac205efa9d0661f9dc349aad8c6fd237e5ab08efcee1ec2b0f6c939f\"",
+  "fetched_at": "2026-12-11T13:11:07.916Z",
   "tag_name": "v1.1.17",
-  "name": "v1.1.17",
+  "name": "MediEvilRecomp ESP v1.1.17",
   "published_at": "2026-11-05T22:09:59.000Z",
   "assets": [
     {
       "name": "MediEvilRecomp-ESP-v1.1.17-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43010568,
+      "digest": "sha256:cc87529b5adfd5c9ae2f8e6f65c16524f6fcfc7634fc2f3b2a1635aeafd42109",
       "browser_download_url": "https://github.com/Leproide/MediEvilRecomp-ESP/releases/download/v1.1.17/MediEvilRecomp-ESP-v1.1.17-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MediEvilRecomp-ESP-v1.1.17-linux-x64.tar.gz",
+      "size": 43724052,
+      "digest": "sha256:5a959a7ac8e87c6d84b6972f39464579fd951bfcd567fb5ca259d0fb97e1deec",
+      "browser_download_url": "https://github.com/Leproide/MediEvilRecomp-ESP/releases/download/v1.1.17/MediEvilRecomp-ESP-v1.1.17-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "MediEvilRecomp-ESP-v1.1.17-macos-arm64.zip",
+      "size": 42117203,
+      "digest": "sha256:381f429571553f0b9437166f3bc238f88f92e8127481e5a4fc4a927f6de6dfd5",
+      "browser_download_url": "https://github.com/Leproide/MediEvilRecomp-ESP/releases/download/v1.1.17/MediEvilRecomp-ESP-v1.1.17-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6334231efb90a256d86ba9a9ab6dc28ef12d688d3db06145be70366e5b55c298\"",
+    "fetched_at": "2026-12-11T07:33:24.127Z",
+    "description": "Recompilación estática de MediEvil (PS1) versión PAL española SCES-01495 para PC: nativo en Windows/Linux/macOS, panorámico y renderizado mejorado. Basado en MediEvilRecomp (BlackLabelHQ) y en el port PAL italiano. Requiere tu propio disco original.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "esp",
+      "espanol",
+      "medievil",
+      "pal",
+      "playstation",
+      "ps1",
+      "psone",
+      "psx",
+      "recomp",
+      "recompilatio",
+      "recompon",
+      "retro-gamin",
+      "spanis",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-06T09:29:26.000Z",
+    "archived": false
+  }
 }

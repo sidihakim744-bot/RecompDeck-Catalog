@@ -1,39 +1,49 @@
 {
   "repository": "IceBaronTwinAcc/gex-pc-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e3275be135fcdd2cf5fd3075a6a3f6149c9d9455edf095c01adcf9792453ada9\"",
+  "fetched_at": "2026-12-11T13:10:09.664Z",
   "tag_name": "alpha-0.2",
-  "name": "alpha-0.2",
+  "name": "Alpha 0.2",
   "published_at": "2026-11-05T19:16:49.000Z",
   "assets": [
     {
       "name": "gex_recomp_windows_x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6659461,
+      "digest": "sha256:1571129cd4d146935908e68639086e0b7ab44ef035307ce197f4655b54a4b548",
       "browser_download_url": "https://github.com/IceBaronTwinAcc/gex-pc-recompiled/releases/download/alpha-0.2/gex_recomp_windows_x64.zip",
       "platform": "windows"
     },
     {
       "name": "gex_recomp_linux.zip",
-      "size": null,
-      "digest": null,
+      "size": 2813410,
+      "digest": "sha256:b22e7ce30f7f8ce979c358c96afa9f7dbc39fa553b3bc62fa3fc53548327f303",
       "browser_download_url": "https://github.com/IceBaronTwinAcc/gex-pc-recompiled/releases/download/alpha-0.2/gex_recomp_linux.zip",
       "platform": "linux"
     },
     {
       "name": "gex_recomp_macos.zip",
-      "size": null,
-      "digest": null,
+      "size": 22209811,
+      "digest": "sha256:cd0ddcf7b36ec087e4a1193583f7ba0180f30e5131015a9503abf35d36211f10",
       "browser_download_url": "https://github.com/IceBaronTwinAcc/gex-pc-recompiled/releases/download/alpha-0.2/gex_recomp_macos.zip",
       "platform": "macos"
     },
     {
       "name": "gex_recomp_android_arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 5748979,
+      "digest": "sha256:e8ba69b3720227acc47384e586db8ffa0c3b253894b4990d74d3ba582238c581",
       "browser_download_url": "https://github.com/IceBaronTwinAcc/gex-pc-recompiled/releases/download/alpha-0.2/gex_recomp_android_arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d4102dc34dac8508843e38d9a9e826449f0a50fa0d74bca53bec1afc8f158db4\"",
+    "fetched_at": "2026-12-11T07:31:00.057Z",
+    "description": "A static recompilation of the Windows version of Gex (1995) for Windows, macOS, Linux, Android and Dreamcast.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-20T11:42:33.000Z",
+    "archived": true
+  }
 }

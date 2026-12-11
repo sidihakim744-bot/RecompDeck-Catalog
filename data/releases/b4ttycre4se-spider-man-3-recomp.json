@@ -1,18 +1,28 @@
 {
   "repository": "b4ttycre4se/Spider-Man-3-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"555d71adc30800a71f0f6f85cd9c5bfdfb7a5ca982afa03a9f64f26f92363782\"",
+  "fetched_at": "2026-12-11T13:07:58.670Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "Spider-Man 3 Xbox 360 Recomp — 1.1.1 Further Tweaks",
   "published_at": "2026-11-18T00:22:04.000Z",
   "assets": [
     {
       "name": "Spider-Man.3.Xbox.360.Recomp.1.1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 93364357,
+      "digest": "sha256:e64584ea07ee70511fbde51b208572f29e64cb3dbb4b3606717faaf2ed95777b",
       "browser_download_url": "https://github.com/b4ttycre4se/Spider-Man-3-Recomp/releases/download/v1.1.1/Spider-Man.3.Xbox.360.Recomp.1.1.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0dd78e16a2fa388c481d984f489258bf83c76128706ba7fd5b3882a8404b69a4\"",
+    "fetched_at": "2026-12-11T07:25:32.561Z",
+    "description": "Unofficial Windows x64 recompilation of Spider-Man 3 (USA) (Xbox 360), built with ReXGlue and a custom Vulkan renderer. 1440p internal resolution, 60 FPS cap, FXAA, MSAA, corrected road markings, interiors map filter, character switching, and TOML options for 30 FPS and island exploration. Missions and cutscenes have worked well in testing.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-18T00:24:41.000Z",
+    "archived": false
+  }
 }

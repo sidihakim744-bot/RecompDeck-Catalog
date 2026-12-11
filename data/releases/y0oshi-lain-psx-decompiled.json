@@ -1,18 +1,48 @@
 {
   "repository": "Y0oshi/lain-psx-decompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bf371e11cf04222cf7d0f0cfede7da4664a8e30a3c2a3f8f8395ba73a001b2dd\"",
+  "fetched_at": "2026-12-11T13:15:40.467Z",
   "tag_name": "v0.2.0",
   "name": "v0.2.0",
   "published_at": "2026-10-01T07:09:10.000Z",
   "assets": [
     {
       "name": "Lain-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 3619151,
+      "digest": "sha256:14c7255c4fa584553de927d006a596a0c44f6be212ad0017e0590bd43c81eaeb",
       "browser_download_url": "https://github.com/Y0oshi/lain-psx-decompiled/releases/download/v0.2.0/Lain-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Lain-linux-x86_64.tar.gz",
+      "size": 3717111,
+      "digest": "sha256:cb2a3363ece458a35161d2a3754027d5be2844ed95e0e6a48d4f9d0ffe70acdf",
+      "browser_download_url": "https://github.com/Y0oshi/lain-psx-decompiled/releases/download/v0.2.0/Lain-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Lain-macos.zip",
+      "size": 1814017,
+      "digest": "sha256:2d4b4b2232d2958b2c72060bb26c512bd0af968062607153f0fb267ea1206e7d",
+      "browser_download_url": "https://github.com/Y0oshi/lain-psx-decompiled/releases/download/v0.2.0/Lain-macos.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"370df5879edee9acd36adb02164ca8a0484607a2e9410d61c7ef981b0e5db66e\"",
+    "fetched_at": "2026-12-11T13:15:40.467Z",
+    "description": "Decompilation of Serial Experiments Lain (PlayStation) and a native Windows, macOS and Linux client",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "decompiled",
+      "lain",
+      "native",
+      "psx",
+      "serial-experiments-lain"
+    ],
+    "pushed_at": "2026-10-03T10:04:30.000Z",
+    "archived": false
+  }
 }

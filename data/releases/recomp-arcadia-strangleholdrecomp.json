@@ -1,25 +1,35 @@
 {
   "repository": "recomp-arcadia/StrangleholdRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2facc036b6fd968d01f96441579c3cf7fd7133126a39d9a096e86c7a58224105\"",
+  "fetched_at": "2026-12-11T13:13:17.254Z",
   "tag_name": "v0.4.1",
   "name": "v0.4.1",
   "published_at": "2026-12-09T07:51:59.000Z",
   "assets": [
     {
       "name": "StrangleholdRecomp-v0.4.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 322924,
+      "digest": "sha256:f4c4417fabb5ecf457eaa7ab2a101de77d1176ee825c65e45f925a8faf1c19ac",
       "browser_download_url": "https://github.com/recomp-arcadia/StrangleholdRecomp/releases/download/v0.4.1/StrangleholdRecomp-v0.4.1-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "StrangleholdRecomp-v0.4.1-Linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 753442,
+      "digest": "sha256:28dccdbe94298eee93b6ddba63e56ce8d134cffa578a3912b6ff3654e99c953f",
       "browser_download_url": "https://github.com/recomp-arcadia/StrangleholdRecomp/releases/download/v0.4.1/StrangleholdRecomp-v0.4.1-Linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"917daaa09b95c85e87b3d4f24ca36cf2092d15c93167e5b23fc82d3861dab6e4\"",
+    "fetched_at": "2026-12-11T07:38:45.396Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T07:50:53.000Z",
+    "archived": false
+  }
 }

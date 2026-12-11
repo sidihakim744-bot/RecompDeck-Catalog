@@ -1,18 +1,28 @@
 {
   "repository": "Hoverbike51/Star-Ocean-Integrity-and-Faithlessness-PS4RT",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1f0066df92ac2bde6025e6157f87fb1b7ff8494568f8c989db89e7c5b0037e20\"",
+  "fetched_at": "2026-12-11T13:10:07.583Z",
   "tag_name": "v1.1.4",
-  "name": "v1.1.4",
+  "name": "v 1.1.4",
   "published_at": "2026-12-09T20:23:07.000Z",
   "assets": [
     {
       "name": "ps4rt-star-ocean-5-windows-x64-v1.1.4-latest.zip",
-      "size": null,
-      "digest": null,
+      "size": 194769836,
+      "digest": "sha256:d5c4fbe6c7a50589921375728a77511a08194d29925de954278bc4343f1b1ad7",
       "browser_download_url": "https://github.com/Hoverbike51/Star-Ocean-Integrity-and-Faithlessness-PS4RT/releases/download/v1.1.4/ps4rt-star-ocean-5-windows-x64-v1.1.4-latest.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"72fd5606b10005d1d428d2c1e4ea99b655929c6eff71324248542b29695f9d9d\"",
+    "fetched_at": "2026-12-11T07:30:55.577Z",
+    "description": "Star Ocean 5 Compatibility Runtime for PC (Windows 10-11) through PS4RT",
+    "homepage": "https://ps4rt.dev/",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T21:32:31.000Z",
+    "archived": false
+  }
 }

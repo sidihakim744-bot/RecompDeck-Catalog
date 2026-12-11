@@ -1,25 +1,46 @@
 {
   "repository": "omarelarab/ra2-engine",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b5d67b32e2d16df61dedff25198c13e62daf334c9b6509aef42748798098be5d\"",
+  "fetched_at": "2026-12-11T13:12:25.197Z",
   "tag_name": "v0.9.0",
-  "name": "v0.9.0",
+  "name": "RA2 Engine 0.9.0 — first public beta",
   "published_at": "2026-10-14T18:51:50.000Z",
   "assets": [
     {
       "name": "ra2engine-0.9.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9782011,
+      "digest": "sha256:f1d8d81805599a34dfe0965cb48ed5c5821e19510f21e1bd88443531db4c4388",
       "browser_download_url": "https://github.com/omarelarab/ra2-engine/releases/download/v0.9.0/ra2engine-0.9.0-win64.zip",
       "platform": "windows"
     },
     {
       "name": "RA2-Engine-0.9.0.apk",
-      "size": null,
-      "digest": null,
+      "size": 7679969,
+      "digest": "sha256:83137987aa263fcb5b91610ca2782a505e84025e6c887424209791f628539007",
       "browser_download_url": "https://github.com/omarelarab/ra2-engine/releases/download/v0.9.0/RA2-Engine-0.9.0.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d24418d40fee95eb2bf9310a4951f6935293576448ea3d1e7406934e3ef98d52\"",
+    "fetched_at": "2026-12-11T07:36:36.055Z",
+    "description": "Unofficial open-source Red Alert 2 / Yuri's Revenge engine for Windows and Android — play with your own game files, LAN and online multiplayer",
+    "homepage": null,
+    "license": "0BSD",
+    "topics": [
+      "android",
+      "command-and-conquer",
+      "cpp",
+      "game-engine",
+      "multiplayer",
+      "red-alert-2",
+      "reimplementation",
+      "rts",
+      "sdl2",
+      "yuris-revenge"
+    ],
+    "pushed_at": "2026-10-14T18:51:40.000Z",
+    "archived": false
+  }
 }

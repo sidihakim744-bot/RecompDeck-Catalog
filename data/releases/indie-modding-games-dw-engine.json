@@ -1,32 +1,53 @@
 {
   "repository": "Indie-Modding-Games/dw-engine",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"826cde18d37f4ec69f2b28fafaa5e06f82fedb20d0ceb78312dc2a3d6083a7d5\"",
+  "fetched_at": "2026-12-11T13:10:14.743Z",
   "tag_name": "v0.1.0-beta.1168",
   "name": "v0.1.0-beta.1168",
   "published_at": "2026-12-10T05:36:43.000Z",
   "assets": [
     {
       "name": "dwe-launcher_0.1.24_x64-setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 6066880,
+      "digest": "sha256:94044591820a81c644202b31c40a6102c39b485e38d8591d638d9c651158f526",
       "browser_download_url": "https://github.com/Indie-Modding-Games/dw-engine/releases/download/v0.1.0-beta.1168/dwe-launcher_0.1.24_x64-setup.exe",
       "platform": "windows"
     },
     {
       "name": "dwe-launcher_0.1.24_amd64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 83986936,
+      "digest": "sha256:8d99592f37fe8f21c4b486ae25b81e5425b3720fb5fc0dd457dc9ede387034b7",
       "browser_download_url": "https://github.com/Indie-Modding-Games/dw-engine/releases/download/v0.1.0-beta.1168/dwe-launcher_0.1.24_amd64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "dwe-launcher_0.1.18_android-arm64.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Indie-Modding-Games/dw-engine/releases/download/v0.1.0-beta.1168/dwe-launcher_0.1.18_android-arm64.apk",
-      "platform": "android"
+      "name": "dwe-launcher_0.1.24_universal.dmg",
+      "size": 9675463,
+      "digest": "sha256:0395063e4116497889a4ff1843433284bc9ccdaf04167f6e7b5e29ccd136e5cf",
+      "browser_download_url": "https://github.com/Indie-Modding-Games/dw-engine/releases/download/v0.1.0-beta.1168/dwe-launcher_0.1.24_universal.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"59e5625cad4f4fe18d9b113ca299c10eaf2802841d2a120b4345a60cd8b7e781\"",
+    "fetched_at": "2026-12-11T07:31:13.482Z",
+    "description": "dw engine",
+    "homepage": "https://discord.gg/MyJ2tMvZym",
+    "license": "MIT",
+    "topics": [
+      "cpp",
+      "game-engine",
+      "lua",
+      "modding",
+      "multiplayer",
+      "ps1",
+      "reimplementation",
+      "sdl3",
+      "source-port",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-10T17:24:45.000Z",
+    "archived": false
+  }
 }

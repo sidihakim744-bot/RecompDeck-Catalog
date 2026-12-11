@@ -1,18 +1,35 @@
 {
   "repository": "n64hub/turok-2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f7691377d837a67a26e72b90dffa9c27b5595102f7dad18f27517083a3c0e20e\"",
+  "fetched_at": "2026-12-11T13:12:03.036Z",
   "tag_name": "v0.2.35",
-  "name": "v0.2.35",
+  "name": "Turok 2: Recompiled v0.2.35",
   "published_at": "2026-12-01T16:58:42.000Z",
   "assets": [
     {
       "name": "Turok2Recompiled-v0.2.35-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 22564140,
+      "digest": "sha256:5f0c4326e278165a894ac227409aec9c53b06eec8f43920921e2e1d58555a024",
       "browser_download_url": "https://github.com/n64hub/turok-2-recomp/releases/download/v0.2.35/Turok2Recompiled-v0.2.35-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Turok2Recompiled-v0.2.35-linux-x64.tar.gz",
+      "size": 14024839,
+      "digest": "sha256:db7aad75d38744feb0f01c2d8c4650139f743f7e801aac63431d76a4b1126bfa",
+      "browser_download_url": "https://github.com/n64hub/turok-2-recomp/releases/download/v0.2.35/Turok2Recompiled-v0.2.35-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"435db87ef11692d0f6b921e051f24fa9bf7fa513a3cb84b76d12e55576b86634\"",
+    "fetched_at": "2026-12-11T07:35:39.993Z",
+    "description": "AI-written static recompilation of Turok 2: Seeds of Evil (N64, USA) for PC and the web. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T08:16:05.000Z",
+    "archived": false
+  }
 }

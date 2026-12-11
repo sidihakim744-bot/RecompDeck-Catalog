@@ -1,18 +1,42 @@
 {
   "repository": "rages4calm/babel-recomp-companion",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b029a02eb260c4f5e136be51a60f686f2e2e64b63de267c3e5a0ce6b4ff1b28b\"",
+  "fetched_at": "2026-12-11T13:13:09.213Z",
   "tag_name": "v0.4.6",
-  "name": "v0.4.6",
+  "name": "Illusion of Gaia Companion 0.4.6",
   "published_at": "2026-12-08T03:38:27.000Z",
   "assets": [
     {
       "name": "babel-recomp-0.4.6-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11176053,
+      "digest": "sha256:35660e2d92630b54ad44d0c271474493d4162ab17b4105798592c64bf242b5a1",
       "browser_download_url": "https://github.com/rages4calm/babel-recomp-companion/releases/download/v0.4.6/babel-recomp-0.4.6-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "babel-recomp-0.4.6-linux-x86_64.tar.gz",
+      "size": 5686451,
+      "digest": "sha256:f27f5beaf5bdd16f38a4bd9fa141cc38599e9cf4aa0aa329951ede8bdcc42319",
+      "browser_download_url": "https://github.com/rages4calm/babel-recomp-companion/releases/download/v0.4.6/babel-recomp-0.4.6-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "babel-recomp-0.4.6-macos-arm64.zip",
+      "size": 4735232,
+      "digest": "sha256:ef39f456b27d65d6f4519c5a8dbcc17270b61f8a746fda198207a74569f86168",
+      "browser_download_url": "https://github.com/rages4calm/babel-recomp-companion/releases/download/v0.4.6/babel-recomp-0.4.6-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"343a0078be9c6c0c269fd8e52d7eb28d4676b5318a002b54e4d753b5e8120f8d\"",
+    "fetched_at": "2026-12-11T07:38:26.067Z",
+    "description": "Illusion of Gaia as a native PC port: widescreen, area and world maps, retranslation, achievements and optional MSU-1 music. Based on Babel Recomp by mr0ta / mrOt4. Bring your own ROM.",
+    "homepage": "https://youtu.be/wTd_WI3gQ_g",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T03:38:26.000Z",
+    "archived": false
+  }
 }

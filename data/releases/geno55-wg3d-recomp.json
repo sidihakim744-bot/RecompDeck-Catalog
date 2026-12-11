@@ -1,18 +1,28 @@
 {
   "repository": "geno55/wg3d-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ee46c5ee694a4b931841f5ee8ac7d74abcd940153c9bc2d5a4c4477979ebd30e\"",
+  "fetched_at": "2026-12-11T13:09:41.503Z",
   "tag_name": "v0.8.1",
   "name": "v0.8.1",
   "published_at": "2026-10-25T19:47:07.000Z",
   "assets": [
     {
       "name": "wg3d-recomp-v0.8.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15890075,
+      "digest": "sha256:e790c4d7f129414731c64dc0ad3cc360815720652326d552cc83a1d81e59af9f",
       "browser_download_url": "https://github.com/geno55/wg3d-recomp/releases/download/v0.8.1/wg3d-recomp-v0.8.1-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c9ae7f6d8b739f83205ecf71c0bd6fce731fbffd6866d3043a8b0bb744e6b02c\"",
+    "fetched_at": "2026-12-11T07:29:45.254Z",
+    "description": "Native PC port of Wayne Gretzky's 3D Hockey (N64) via N64Recomp static recompilation",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-25T19:46:51.000Z",
+    "archived": false
+  }
 }

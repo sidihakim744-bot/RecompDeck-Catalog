@@ -1,18 +1,28 @@
 {
   "repository": "maddog847/NCAA-Football-06-XBERecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:22.566Z",
   "tag_name": "v0.2.0-beta",
-  "name": "v0.2.0-beta",
+  "name": "NCAA Football 06 - Public Beta 2",
   "published_at": "2026-10-24T14:16:29.000Z",
   "assets": [
     {
       "name": "NCAA06-Public-Beta-2.zip",
-      "size": null,
-      "digest": null,
+      "size": 9299827,
+      "digest": "sha256:991cdd0fdb5798cfbaa0438f20fa789d4faec4355e3b53eda06d89bb420e00c9",
       "browser_download_url": "https://github.com/maddog847/NCAA-Football-06-XBERecomp/releases/download/v0.2.0-beta/NCAA06-Public-Beta-2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bbef23a31fa3f844b29fbb1088afe5c86b627cc4f954d38cfe75998743f201a8\"",
+    "fetched_at": "2026-12-11T07:33:59.466Z",
+    "description": "Unofficial native Windows recompilation of NCAA Football 06 for Xbox, built with XboxXBERecomp. Public beta; original game files required.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-24T14:16:28.000Z",
+    "archived": false
+  }
 }

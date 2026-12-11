@@ -1,18 +1,35 @@
 {
   "repository": "shaneomac1337/SVR2011-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"53552c1835b05441937f7144a9f750ce077c25cb74ed701d41e9b555d348f5ff\"",
+  "fetched_at": "2026-12-11T13:13:44.737Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "v0.5.0: Native renderer beta",
   "published_at": "2026-10-02T18:42:45.000Z",
   "assets": [
     {
       "name": "SVR2011-2026.10.02-6a12d52.zip",
-      "size": null,
-      "digest": null,
+      "size": 28464551,
+      "digest": "sha256:46e0ec7025defcd98a91f5d7537a4ed632c78de352ed3414af264f111cbd757a",
       "browser_download_url": "https://github.com/shaneomac1337/SVR2011-Recomp/releases/download/v0.5.0/SVR2011-2026.10.02-6a12d52.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4b01f83e6a4dda818a0644ce0f3673809e47062e4fa7306c2164473f1f8dedad\"",
+    "fetched_at": "2026-12-11T07:39:51.307Z",
+    "description": "Unofficial Windows version of WWE SmackDown vs. Raw 2011 (Xbox 360), recompiled with ReXGlue. Bring your own disc image.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [
+      "recompilation",
+      "rexglue",
+      "smackdown-vs-raw-2011",
+      "static-recompilation",
+      "wwe",
+      "xbox360"
+    ],
+    "pushed_at": "2026-10-02T18:41:57.000Z",
+    "archived": false
+  }
 }

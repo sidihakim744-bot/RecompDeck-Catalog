@@ -1,10 +1,50 @@
 {
   "repository": "nayo186/AloneInTheDarkClassicReborn",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a658cc424454c39fa43b8fe48194bceb65fe9d66331d2f6513b592f40ec8f923\"",
+  "fetched_at": "2026-12-11T13:12:05.892Z",
   "tag_name": "v1.8.10",
   "name": "v1.8.10",
   "published_at": "2026-12-07T14:50:32.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "ClassicReborn-1.8.10-windows-x64.zip",
+      "size": 10399418,
+      "digest": "sha256:8f5afc57b21b3d80120cb3c908490944a471f2ca2296ba6c54f1131cfbf6d98b",
+      "browser_download_url": "https://github.com/nayo186/AloneInTheDarkClassicReborn/releases/download/v1.8.10/ClassicReborn-1.8.10-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "ClassicReborn-1.8.10-linux-x64.tar.gz",
+      "size": 12986263,
+      "digest": "sha256:995f3008325db15b3af7e80b67cc041c8ff221a668869d16d625a689957d1639",
+      "browser_download_url": "https://github.com/nayo186/AloneInTheDarkClassicReborn/releases/download/v1.8.10/ClassicReborn-1.8.10-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "ClassicReborn-1.8.10-android.apk",
+      "size": 13584794,
+      "digest": "sha256:129c8197861ccfca71073916f8e6fcd0f6cb4b08df5e005c068916e46d703377",
+      "browser_download_url": "https://github.com/nayo186/AloneInTheDarkClassicReborn/releases/download/v1.8.10/ClassicReborn-1.8.10-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"94ea5797a077608a52f87f8d5e8c612934ab9f1d69ea9ddc7f704d8d7bfe6bd9\"",
+    "fetched_at": "2026-12-11T07:35:47.236Z",
+    "description": "A source port of the Alone in the Dark trilogy and Jack in the Dark for modern PCs (Windows and Linux): fixes, HD options and its own launcher. Built on FITD by yaz0r, with parts of Re-Haunted",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "alone-in-the-dark",
+      "fitd",
+      "game-engine",
+      "linux",
+      "retro-gaming",
+      "source-port",
+      "windows"
+    ],
+    "pushed_at": "2026-12-07T14:58:31.000Z",
+    "archived": false
+  }
 }

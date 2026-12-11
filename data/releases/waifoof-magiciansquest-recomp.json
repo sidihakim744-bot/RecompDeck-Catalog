@@ -1,18 +1,45 @@
 {
   "repository": "waifoof/MagiciansQuest-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5f4dc7a4ff3250f817c288e9a715256a4bfd49d2855daabde1016985bb2ac3a8\"",
+  "fetched_at": "2026-12-11T13:15:12.401Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "Magician's Quest Recomp 1.0",
   "published_at": "2026-11-22T03:49:45.000Z",
   "assets": [
     {
       "name": "MagiciansQuest-Recomp-1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 96164973,
+      "digest": "sha256:202dd6256441d4e60655b2cce665b73118b70e83e55f5c383da58df3236c36f0",
       "browser_download_url": "https://github.com/waifoof/MagiciansQuest-Recomp/releases/download/v1.0/MagiciansQuest-Recomp-1.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MagiciansQuest-Recomp-1.0-x86_64.AppImage",
+      "size": 175692280,
+      "digest": "sha256:7404994520660af9067db0753aeb1960667829eea5abf2b55b7c1de45c371a01",
+      "browser_download_url": "https://github.com/waifoof/MagiciansQuest-Recomp/releases/download/v1.0/MagiciansQuest-Recomp-1.0-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ca4c3d31587f2248d9fa88a343bd45a95b40eff80cfb17f118a67df4bd2a1395\"",
+    "fetched_at": "2026-12-11T07:43:25.260Z",
+    "description": "Native PC port of Magician's Quest: Mysterious Times (Nintendo DS) by static recompilation. Widescreen, high resolution, 60 fps, and co-op between PCs from the first day of a new game.",
+    "homepage": "https://github.com/waifoof/MagiciansQuest-Recomp/releases/tag/latest",
+    "license": "GPL-3.0",
+    "topics": [
+      "co-op",
+      "magicians-quest",
+      "melonds",
+      "nds",
+      "nintendo-ds",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "widescreen"
+    ],
+    "pushed_at": "2026-11-22T03:49:45.000Z",
+    "archived": false
+  }
 }

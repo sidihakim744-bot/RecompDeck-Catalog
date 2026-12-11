@@ -1,10 +1,35 @@
 {
   "repository": "imjustadudegamer/Klingon-Honor-GUARD-Android-Linux",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"08483bc50e281eb51aeb001dc7a30eff9a080fba630e118517b5ec813286034b\"",
+  "fetched_at": "2026-12-11T13:10:13.040Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "Klingon Honor Guard for Android v1.1.0 (Stable)",
   "published_at": "2026-12-09T11:52:34.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "KlingonHonorGuard-1.1.0-x86_64.AppImage",
+      "size": 63343096,
+      "digest": "sha256:26d1f3aa8eb87f464aa1d22fd94727d755067417258657a4c2d027c07226ba4e",
+      "browser_download_url": "https://github.com/imjustadudegamer/Klingon-Honor-GUARD-Android-Linux/releases/download/v1.1.0/KlingonHonorGuard-1.1.0-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "KlingonHonorGuard-Android-v1.1.0.apk",
+      "size": 7535093,
+      "digest": "sha256:adc74ba11a4de3aff74d05caab5bffaf22f8a00d8e9ec8af7dddf3af066c0376",
+      "browser_download_url": "https://github.com/imjustadudegamer/Klingon-Honor-GUARD-Android-Linux/releases/download/v1.1.0/KlingonHonorGuard-Android-v1.1.0.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bd602cda6451013c6594b3875d3de683668d1411244329713889f661494526ab\"",
+    "fetched_at": "2026-12-11T07:31:08.712Z",
+    "description": "A port of the 1998 Star Trek Klingon Honor Guard FPS to android and Linux.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T11:51:45.000Z",
+    "archived": false
+  }
 }

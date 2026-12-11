@@ -1,32 +1,42 @@
 {
   "repository": "BoyClinton/Cha-Cha",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"28d6822259ba45c9b36f228ad47d4e560f50c6756e4d3e88603487f168f83aee\"",
+  "fetched_at": "2026-12-11T13:08:10.723Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "Cha-Cha 0.2.1",
   "published_at": "2026-11-12T00:31:13.000Z",
   "assets": [
     {
       "name": "Cha-Cha-0.2.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 24874649,
+      "digest": "sha256:716eca03a0aeea1e24a066a0315519dabdee2f5df2a3b518d08efce3ab94e43a",
       "browser_download_url": "https://github.com/BoyClinton/Cha-Cha/releases/download/v0.2.1/Cha-Cha-0.2.1-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Cha-Cha-0.2.1-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 71830008,
+      "digest": "sha256:532c9babdcaa1dd8cd93dcb91d1934984b9237bf0f87f9f6867c280546a63801",
       "browser_download_url": "https://github.com/BoyClinton/Cha-Cha/releases/download/v0.2.1/Cha-Cha-0.2.1-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "Cha-Cha-0.2.1-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 189825696,
+      "digest": "sha256:a4351ee78f6a6a1de737ee05064c8ec18e833cee61d4e7e0b77cc631b4c4e45e",
       "browser_download_url": "https://github.com/BoyClinton/Cha-Cha/releases/download/v0.2.1/Cha-Cha-0.2.1-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7abbe312943dcb1ded10a0e2b32d5b9b2c219c1d043ba79a0dc3484f4e1f678a\"",
+    "fetched_at": "2026-12-11T07:26:04.458Z",
+    "description": "Cha-Cha: A MH3U Recomp. Monster Hunter 3 Ultimate running natively on Windows and Linux. Bring your own dump.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-12T00:31:12.000Z",
+    "archived": false
+  }
 }

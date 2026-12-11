@@ -1,18 +1,28 @@
 {
   "repository": "sweeax-exe/ffny-online",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"940c5b0d0bd5a01ee4a454b8799c66e33a862124e09e2b79cd9df755ba5c1a3c\"",
+  "fetched_at": "2026-12-11T13:14:14.845Z",
   "tag_name": "v0.13.0-remaster.114",
-  "name": "v0.13.0-remaster.114",
+  "name": "FFNY Online - build 114",
   "published_at": "2026-12-04T23:19:38.000Z",
   "assets": [
     {
       "name": "DefJamSetup-0.13.0-remaster.114-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 64671864,
+      "digest": "sha256:24e3fa6383e26f9f9e8b7eff4dd3807dd88f1d746101808170b75555c3fd456e",
       "browser_download_url": "https://github.com/sweeax-exe/ffny-online/releases/download/v0.13.0-remaster.114/DefJamSetup-0.13.0-remaster.114-windows-x64.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f258d9e92e1c8aa90ec3e108d1bf4678a609e907c92729a99f67b1411ab55061\"",
+    "fetched_at": "2026-12-11T07:41:06.372Z",
+    "description": "FFNY Online: Def Jam: Fight for NY on PC with online multiplayer (unofficial fan project, bring your own Xbox disc). Built on Vlad Yanhursky's DefJamFFNY-recomp.",
+    "homepage": "https://discord.gg/zCZKVDnKaP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T23:19:38.000Z",
+    "archived": false
+  }
 }

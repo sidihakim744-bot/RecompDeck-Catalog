@@ -1,25 +1,35 @@
 {
   "repository": "RadiatorTwo/rust_pod_gold",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"763f71a9333ec798fb7a2277b9efc12c89045815e6ca08f6b33c07321cb543da\"",
+  "fetched_at": "2026-12-11T13:13:08.148Z",
   "tag_name": "v0.10.1",
   "name": "v0.10.1",
   "published_at": "2026-12-09T18:42:52.000Z",
   "assets": [
     {
       "name": "rust_pod_gold-v0.10.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8187922,
+      "digest": "sha256:32c207141660b725bb4838e83909d48ef13965facc188db0efae232466519161",
       "browser_download_url": "https://github.com/RadiatorTwo/rust_pod_gold/releases/download/v0.10.1/rust_pod_gold-v0.10.1-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "rust_pod_gold-v0.10.1-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 10057775,
+      "digest": "sha256:4f1d61ea509bb98691b21942d10b4cc65a7631bb0bd629439200484923c4a702",
       "browser_download_url": "https://github.com/RadiatorTwo/rust_pod_gold/releases/download/v0.10.1/rust_pod_gold-v0.10.1-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e65b3434423b87ecbe958ec8327eedee23de114cef71692708c90cc63f82efb9\"",
+    "fetched_at": "2026-12-11T07:38:23.220Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T18:30:26.000Z",
+    "archived": false
+  }
 }

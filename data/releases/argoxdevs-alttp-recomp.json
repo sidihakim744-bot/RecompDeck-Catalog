@@ -1,25 +1,53 @@
 {
   "repository": "ArgoxDevs/alttp-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b09a1772021536ac8d4ff2a74fdb0952ea99ec521bf312a45947332cf5d629d2\"",
+  "fetched_at": "2026-12-11T13:07:50.096Z",
   "tag_name": "v0.17",
   "name": "v0.17",
   "published_at": "2026-11-27T19:38:34.000Z",
   "assets": [
     {
       "name": "alttp-recomp-0.17-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2809880,
+      "digest": "sha256:ed8e251a568be159f579a5a64a134253b159777daa6312d9867d36a67538c9ab",
       "browser_download_url": "https://github.com/ArgoxDevs/alttp-recomp/releases/download/v0.17/alttp-recomp-0.17-win64.zip",
       "platform": "windows"
     },
     {
+      "name": "alttp-recomp-0.17-linux-x86_64.tar.gz",
+      "size": 2162714,
+      "digest": "sha256:feb932b0e311e6da9bd6c0d7af2b5c4ed47e15da7a8d2da523ba7c4a8b72d837",
+      "browser_download_url": "https://github.com/ArgoxDevs/alttp-recomp/releases/download/v0.17/alttp-recomp-0.17-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "ALttP-Recomp-0.17.apk",
-      "size": null,
-      "digest": null,
+      "size": 1771535,
+      "digest": "sha256:c7885be24c8cd7949277ac0fa6edd7ea494fa8c283a8dfede47513ddfd2a244a",
       "browser_download_url": "https://github.com/ArgoxDevs/alttp-recomp/releases/download/v0.17/ALttP-Recomp-0.17.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c4a97aa2de71a28a85c15f4d8675743904f729be86fcdb5c68ed5e8846d29f19\"",
+    "fetched_at": "2026-12-11T07:25:11.356Z",
+    "description": "The Legend of Zelda: A Link to the Past (USA) recompiled to native code with snes-recomp: profile, improvements and packages. Bring your own ROM. Spanish translation included.",
+    "homepage": "https://argoxdevs.github.io/alttp-recomp/",
+    "license": null,
+    "topics": [
+      "alttp",
+      "android",
+      "linux",
+      "recompilation",
+      "snes",
+      "snes-recomp",
+      "spanish-translation",
+      "static-recompilation",
+      "windows",
+      "zelda"
+    ],
+    "pushed_at": "2026-11-27T19:38:55.000Z",
+    "archived": false
+  }
 }

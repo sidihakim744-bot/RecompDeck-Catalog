@@ -1,25 +1,35 @@
 {
   "repository": "NeonLightning/AC1Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:12:08.822Z",
   "tag_name": "0.2.0",
   "name": "0.2.0",
   "published_at": "2026-11-01T04:56:06.000Z",
   "assets": [
     {
       "name": "armored-core-recomp-0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43389512,
+      "digest": "sha256:79b60d935ed0029dd90df51a9925951af8ab90a274ff075842086ee90ef8cd7f",
       "browser_download_url": "https://github.com/NeonLightning/AC1Recomp/releases/download/0.2.0/armored-core-recomp-0.2.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "armored-core-recomp-0.2.0-linux-x64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 26356216,
+      "digest": "sha256:09a59512c9c53aa01508c0554cfff637f6f342952f0ad9f105f1029392c447e2",
       "browser_download_url": "https://github.com/NeonLightning/AC1Recomp/releases/download/0.2.0/armored-core-recomp-0.2.0-linux-x64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5fef1024a90eeedc853597dd3dc32aa3ac45828e8a7f6c5719c2552b6961807b\"",
+    "fetched_at": "2026-12-11T07:35:54.310Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-01T19:03:07.000Z",
+    "archived": false
+  }
 }

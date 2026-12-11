@@ -1,18 +1,28 @@
 {
   "repository": "IamMrUnemployed/sonic-the-hedgehog-didj-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2453bd48daf853ac2d1dd8e55e7123019ffb895376a35f24432a07c3127c208b\"",
+  "fetched_at": "2026-12-11T13:10:08.757Z",
   "tag_name": "windows",
-  "name": "windows",
+  "name": "Sonic the Hedgehog (Didj) | RecompStore Windows build",
   "published_at": "2026-11-07T20:01:13.000Z",
   "assets": [
     {
       "name": "Sonic-The-Hedgehog-Didj-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1421674,
+      "digest": "sha256:78ec05e6b2e9a5cf550124051a4d4ef9daaf869a45c7849c27c6ac19101c8fa4",
       "browser_download_url": "https://github.com/IamMrUnemployed/sonic-the-hedgehog-didj-recomp/releases/download/windows/Sonic-The-Hedgehog-Didj-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"038e21b26a1cb0ad3d4d04d3ef52f45a5c2ba06b6eff8cf546f9277014c8cbb7\"",
+    "fetched_at": "2026-12-11T07:30:58.431Z",
+    "description": "Unofficial Sonic the Hedgehog Didj recompilation for Windows x64. RecompStore edition; requires your own game data.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-07T20:01:12.000Z",
+    "archived": false
+  }
 }

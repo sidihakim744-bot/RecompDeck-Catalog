@@ -1,25 +1,49 @@
 {
   "repository": "supertuxkart/stk-code",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1e6bc0ab141e36f4e1473bf6ca88fad25673b8fc964142573b5c4395386d3680\"",
+  "fetched_at": "2026-12-11T13:14:13.417Z",
   "tag_name": "1.5",
   "name": "1.5",
   "published_at": "2025-10-20T16:48:01.000Z",
   "assets": [
     {
       "name": "SuperTuxKart-1.5-installer-x86_64.exe",
-      "size": null,
-      "digest": null,
+      "size": 723247478,
+      "digest": "sha256:a1260ebb73dd9da13ec3e37f526f29e494b3b66c00c05fd70767b30a4497d95e",
       "browser_download_url": "https://github.com/supertuxkart/stk-code/releases/download/1.5/SuperTuxKart-1.5-installer-x86_64.exe",
       "platform": "windows"
     },
     {
+      "name": "SuperTuxKart-1.5-linux-arm64.tar.gz",
+      "size": 734267951,
+      "digest": "sha256:961b4b691b44547cdcada7ba39dad1561a6e7e766c90b22ca2df1fa18aa2e477",
+      "browser_download_url": "https://github.com/supertuxkart/stk-code/releases/download/1.5/SuperTuxKart-1.5-linux-arm64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "SuperTuxKart-1.5-mac-signed.zip",
+      "size": 750212461,
+      "digest": "sha256:c266acdb8a63a3fe30f52652d9b749f5beba4abeb9e54382fbb934b00c53b303",
+      "browser_download_url": "https://github.com/supertuxkart/stk-code/releases/download/1.5/SuperTuxKart-1.5-mac-signed.zip",
+      "platform": "macos"
+    },
+    {
       "name": "SuperTuxKart-1.5.apk",
-      "size": null,
-      "digest": null,
+      "size": 183727403,
+      "digest": "sha256:e1f2f49152abfb8f3ed0ced47981e84096758bff9758563aa3b917111a2a3cbd",
       "browser_download_url": "https://github.com/supertuxkart/stk-code/releases/download/1.5/SuperTuxKart-1.5.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aec8a236059ffb2e1eac8100694eaf938c6187c24b557c40a15f743b1c928fb2\"",
+    "fetched_at": "2026-12-11T07:41:02.486Z",
+    "description": "The code base of SuperTuxKart",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T16:30:07.000Z",
+    "archived": false
+  }
 }

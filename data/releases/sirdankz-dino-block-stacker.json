@@ -1,25 +1,35 @@
 {
   "repository": "sirdankz/Dino-Block-Stacker",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fde3d2bdd4fe1b2e4185b174366adb5038c6e92aa70acaccbb8e23f591b17fba\"",
+  "fetched_at": "2026-12-11T13:13:50.714Z",
   "tag_name": "v1.3.0",
-  "name": "v1.3.0",
+  "name": "Dino Block Stacker v1.3.0",
   "published_at": "2026-10-28T22:39:05.000Z",
   "assets": [
     {
       "name": "DinoBlockStacker-v1.2.9-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 32136340,
+      "digest": "sha256:05117564739ad19403f47d976379a924df4603fd40dfc9f7484e2611c7e8734c",
       "browser_download_url": "https://github.com/sirdankz/Dino-Block-Stacker/releases/download/v1.3.0/DinoBlockStacker-v1.2.9-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "DinoBlockStacker-v1.2.9.apk",
-      "size": null,
-      "digest": null,
+      "size": 40349658,
+      "digest": "sha256:a0e82322a3c870ea39200518702d26a7f69ee89aafd70358cdd07d36e3b3c026",
       "browser_download_url": "https://github.com/sirdankz/Dino-Block-Stacker/releases/download/v1.3.0/DinoBlockStacker-v1.2.9.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"305383a4f2479e2091c65c681be5a160aefd5272034115532f9aa76fbbf82943\"",
+    "fetched_at": "2026-12-11T07:40:05.933Z",
+    "description": "Original Xbox, Xbox 360, Android & Windows PC native port with LAN and online multiplayer",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-28T22:38:46.000Z",
+    "archived": false
+  }
 }

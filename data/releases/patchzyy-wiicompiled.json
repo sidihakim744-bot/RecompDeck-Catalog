@@ -1,18 +1,35 @@
 {
   "repository": "patchzyy/Wiicompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7b6d71baaaa319d87d4d9f94e003b5d3efccb9b0e540f1e65852fc9b69b98fb6\"",
+  "fetched_at": "2026-12-11T13:12:46.458Z",
   "tag_name": "v0.9.7",
   "name": "v0.9.7",
   "published_at": "2026-12-08T19:02:18.000Z",
   "assets": [
     {
       "name": "WiiCompiled-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 291812781,
+      "digest": "sha256:7a783f809e606e9b5f6e5b90f9e657dd2d7bb240cf893eda4da0e8f3117cb001",
       "browser_download_url": "https://github.com/patchzyy/Wiicompiled/releases/download/v0.9.7/WiiCompiled-Setup.exe",
       "platform": "windows"
+    },
+    {
+      "name": "WiiCompiled-Setup-aarch64.AppImage",
+      "size": 258742792,
+      "digest": "sha256:c323a80d31a16b0f8b324b2632894a2af4784ad3c53eb2fd63ec356aa59042a1",
+      "browser_download_url": "https://github.com/patchzyy/Wiicompiled/releases/download/v0.9.7/WiiCompiled-Setup-aarch64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"02f642de64b34fb26b29f79a1d9d02a435ce959a4275809750c3ac0887d46fda\"",
+    "fetched_at": "2026-12-11T07:37:26.788Z",
+    "description": "Wiicompiled",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T14:17:08.000Z",
+    "archived": false
+  }
 }

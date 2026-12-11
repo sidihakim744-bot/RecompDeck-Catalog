@@ -1,18 +1,42 @@
 {
   "repository": "chaotix359/Super-Hang-On-Ultimate",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b7620d00ef5bbb25788a1f8d54f541967ecc57a3377b0405ed0d9d50386f6145\"",
+  "fetched_at": "2026-12-11T13:08:24.116Z",
   "tag_name": "v0.9.34",
   "name": "v0.9.34",
   "published_at": "2026-11-14T01:51:35.000Z",
   "assets": [
     {
       "name": "SuperHangOnUltimate-Windows-Installer-0.9.34.exe",
-      "size": null,
-      "digest": null,
+      "size": 92380190,
+      "digest": "sha256:d41bf8d5d68074f88a83265db2df39d4f88ae6e7bad40407b7d2d7f3fe3db88c",
       "browser_download_url": "https://github.com/chaotix359/Super-Hang-On-Ultimate/releases/download/v0.9.34/SuperHangOnUltimate-Windows-Installer-0.9.34.exe",
       "platform": "windows"
+    },
+    {
+      "name": "SuperHangOnUltimate-Linux-Installer-0.9.34.zip",
+      "size": 2006942,
+      "digest": "sha256:f88d5a77b94ab55d6b6e28a0d6f5a93393b843101a6a57c0c46aa0088f8a36ac",
+      "browser_download_url": "https://github.com/chaotix359/Super-Hang-On-Ultimate/releases/download/v0.9.34/SuperHangOnUltimate-Linux-Installer-0.9.34.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "SuperHangOnUltimate-Mac-Installer-0.9.34.zip",
+      "size": 2656500,
+      "digest": "sha256:9efce1dc8dbffd366b77eb6abcdc2f9310acfd464caed55588b186ee1999c233",
+      "browser_download_url": "https://github.com/chaotix359/Super-Hang-On-Ultimate/releases/download/v0.9.34/SuperHangOnUltimate-Mac-Installer-0.9.34.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"abc4a45b18290edecc8490e101b1d6b39ee1565d47ce39e39ffd9f8bd2f06390\"",
+    "fetched_at": "2026-12-11T07:26:38.779Z",
+    "description": "Native recomp of the Arcade version of Super Hang-On with the Mega Drive 'Original' Mode modded in",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-14T01:51:34.000Z",
+    "archived": false
+  }
 }

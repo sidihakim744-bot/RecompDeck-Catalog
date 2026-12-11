@@ -1,18 +1,28 @@
 {
   "repository": "ZabianGaming/OpenJamboree",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3f1ff87c3f558a07bfb97efbdf98f7fa707d79d7d1bb2c4ace7ac1439e3ecbb2\"",
+  "fetched_at": "2026-12-11T13:15:55.931Z",
   "tag_name": "v1.0.7",
-  "name": "v1.0.7",
+  "name": "OpenJamboree 1.0.7",
   "published_at": "2026-12-08T02:27:58.000Z",
   "assets": [
     {
       "name": "OpenJamboree-v1.0.7-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 38169896,
+      "digest": "sha256:eb428b6f85bf1f430bf78066bf96e71c1e2604c4b7b7f8401d0534c489f3e509",
       "browser_download_url": "https://github.com/ZabianGaming/OpenJamboree/releases/download/v1.0.7/OpenJamboree-v1.0.7-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ce0e2558c36efedc843a045928db2fe990c1a14f90dff8de0ca2e31e0bbdb106\"",
+    "fetched_at": "2026-12-11T13:15:55.931Z",
+    "description": "A static reconciliation of Super Mario Party Jamboree from the Switch. A dumped version of your game is needed for this to work, as the project does not include any assets or trademarked content from Nintendo.",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T04:41:20.000Z",
+    "archived": false
+  }
 }

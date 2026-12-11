@@ -1,25 +1,42 @@
 {
   "repository": "ps4star/AlbaRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a3272a8d41a1b8e22f473f88d42dc2f593b166dccf493ed9bf9db8613899179d\"",
+  "fetched_at": "2026-12-11T13:13:01.754Z",
   "tag_name": "v17",
-  "name": "v17",
+  "name": "AlbaRecomp v17",
   "published_at": "2026-12-09T13:10:18.000Z",
   "assets": [
     {
       "name": "AlbaRecompLauncher_windows.exe",
-      "size": null,
-      "digest": null,
+      "size": 80740352,
+      "digest": "sha256:89d4f070ff8efd45a2b45c9109f64a864b976cc41512ced760bb3d061a50a099",
       "browser_download_url": "https://github.com/ps4star/AlbaRecomp/releases/download/v17/AlbaRecompLauncher_windows.exe",
       "platform": "windows"
     },
     {
       "name": "AlbaRecomp-v17-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 74233560,
+      "digest": "sha256:76c0b25707ed0f62dd7ce9d61de5285603e6230a3ad7f73979d6fc61cabbc537",
       "browser_download_url": "https://github.com/ps4star/AlbaRecomp/releases/download/v17/AlbaRecomp-v17-linux-x64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "AlbaRecompLauncher_macos.zip",
+      "size": 294886900,
+      "digest": "sha256:7c847a303db4a4fe3619fcf693a634cb20e86339e9c81f9e083be38d880db0fa",
+      "browser_download_url": "https://github.com/ps4star/AlbaRecomp/releases/download/v17/AlbaRecompLauncher_macos.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a088a4c2f3137b2be3a7e58456cbcb557deef992a323b8e57dfc59be3a88e72c\"",
+    "fetched_at": "2026-12-11T07:38:06.147Z",
+    "description": "AlbaRecomp: builds FINAL FANTASY XIII-2 from your Steam copy. Compiles for native Windows, macOS, or Linux (ARM64 Supported).",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T13:57:28.000Z",
+    "archived": false
+  }
 }

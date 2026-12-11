@@ -1,18 +1,35 @@
 {
   "repository": "cybervisi0n/pokeplatinum",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.2.6",
-  "name": "v0.2.6",
-  "published_at": "2026-12-06T15:53:55.000Z",
+  "etag": "W/\"232ca6f4f6012ed16d62ab28cb211477c66297cf4dcd5cfab504c74d586d1279\"",
+  "fetched_at": "2026-12-11T13:08:40.335Z",
+  "tag_name": "v0.2.7",
+  "name": "v0.2.7",
+  "published_at": "2026-12-11T01:17:28.000Z",
   "assets": [
     {
       "name": "release_win64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.6/release_win64.zip",
+      "size": 44210734,
+      "digest": "sha256:484f1061cf74e033c2701a61abd6404976de3fabca92f1104021a5b83174bfcc",
+      "browser_download_url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.7/release_win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "release_linux.zip",
+      "size": 73629634,
+      "digest": "sha256:1d654bc86b6c5452c8b14a3a0fbfaaffa228001320e4b7d7438fcf98145ed49d",
+      "browser_download_url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.7/release_linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"edaf257e35c60d954e0109cdb52b0428e43903e2ea4f81fe8495e4e42750d24f\"",
+    "fetched_at": "2026-12-11T07:27:16.497Z",
+    "description": "64-bit PC Port of Pokemon Platinum based on the pret decomp and the libntr suite",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T04:58:40.000Z",
+    "archived": false
+  }
 }

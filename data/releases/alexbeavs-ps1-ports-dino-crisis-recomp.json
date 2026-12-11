@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/dino-crisis-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ffd622812c29d91746811cbc09b6b628db50f4a29a41dad0b2cca6d9f19f8301\"",
+  "fetched_at": "2026-12-11T13:07:32.950Z",
   "tag_name": "v0.1.4",
   "name": "v0.1.4",
   "published_at": "2026-11-15T17:42:21.000Z",
   "assets": [
     {
       "name": "dino-crisis-0.1.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47851256,
+      "digest": "sha256:ed157c63ae4c484f46d91c68ce643892fad2b09925fac6ee06c6030e6133f42a",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/dino-crisis-recomp/releases/download/v0.1.4/dino-crisis-0.1.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "dino-crisis-0.1.4-linux-x64.zip",
+      "size": 45780321,
+      "digest": "sha256:f5e8c96968b5a7dd22fb48515e654e1aac6ea2bde37d47f1772fd5168cd8b29f",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/dino-crisis-recomp/releases/download/v0.1.4/dino-crisis-0.1.4-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "dino-crisis-0.1.4-macos-arm64.zip",
+      "size": 44131977,
+      "digest": "sha256:ef884c4a289c3f1ffe897c50a6779cfc8065d008b39ff12f4ebfdbf907d0d9a2",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/dino-crisis-recomp/releases/download/v0.1.4/dino-crisis-0.1.4-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"37ca33fd63bfe1f7160a769fef4db026fb4adf8d0bab9769945f9cbf35875736\"",
+    "fetched_at": "2026-12-11T07:24:30.745Z",
+    "description": "dino-crisis: source for the standalone setup release candidate",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:20:06.000Z",
+    "archived": false
+  }
 }

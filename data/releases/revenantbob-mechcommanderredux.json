@@ -1,18 +1,35 @@
 {
   "repository": "RevenantBob/MechCommanderRedux",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d22d8c30d8b8880b87c8fe64ce667f469eafefcfa043d9514f51855665096fb9\"",
+  "fetched_at": "2026-12-11T13:13:21.162Z",
   "tag_name": "v0.2.1.61",
-  "name": "v0.2.1.61",
+  "name": "MechCommander Redux v0.2.1.61",
   "published_at": "2026-11-04T07:44:10.000Z",
   "assets": [
     {
       "name": "MechCommanderRedux-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6221634,
+      "digest": "sha256:9a497e475bb4dc2a668288465922684580f771f69999e28228802b3387c0e0e3",
       "browser_download_url": "https://github.com/RevenantBob/MechCommanderRedux/releases/download/v0.2.1.61/MechCommanderRedux-win-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MechCommanderRedux-mac-arm64.zip",
+      "size": 5460393,
+      "digest": "sha256:1fcd61c9bfb6e7b6aa346a3faff5f0dd1f5d00475ed215e257d32c4553e1129c",
+      "browser_download_url": "https://github.com/RevenantBob/MechCommanderRedux/releases/download/v0.2.1.61/MechCommanderRedux-mac-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f5a278b2f25f439d0bd0becc452edde1e346ba8d699b3dd660db82aa2243556c\"",
+    "fetched_at": "2026-12-11T07:38:54.520Z",
+    "description": "MechCommander Gold Recreated For Modern Systems",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-08T22:32:08.000Z",
+    "archived": false
+  }
 }

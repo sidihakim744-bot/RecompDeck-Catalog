@@ -1,18 +1,35 @@
 {
   "repository": "thebradshaw/1080-Snowboarding-decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9e819ddd0f1d50610a77b3eb81d01e2b68dbc2bcce6058e898b1b4f3e0eed034\"",
+  "fetched_at": "2026-12-11T13:14:32.525Z",
   "tag_name": "1.2.4",
-  "name": "1.2.4",
+  "name": "1080 Snowboarding: Recompiled 1.2.4 |  Multiplayer and Fog options",
   "published_at": "2026-12-03T16:15:33.000Z",
   "assets": [
     {
       "name": "1080SnowboardingRecompiled-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 22676546,
+      "digest": "sha256:d63f9c522300240d1f725543ce62d96e56e0de3847991805478292bb8c1246f7",
       "browser_download_url": "https://github.com/thebradshaw/1080-Snowboarding-decomp/releases/download/1.2.4/1080SnowboardingRecompiled-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "1080SnowboardingRecompiled-linux-x64.tar.gz",
+      "size": 11662506,
+      "digest": "sha256:917202d98945250d88226b1df5831e54c4b399045d995b1d529da647d6d2b15e",
+      "browser_download_url": "https://github.com/thebradshaw/1080-Snowboarding-decomp/releases/download/1.2.4/1080SnowboardingRecompiled-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cdd8c0b116fc092ffabf1ea7646bd3e47daa45f6d465a98f823e812d30421e8e\"",
+    "fetched_at": "2026-12-11T07:41:50.010Z",
+    "description": "Creating the highest fidelity remaster of 1080 Snowboarding",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T18:20:33.000Z",
+    "archived": false
+  }
 }

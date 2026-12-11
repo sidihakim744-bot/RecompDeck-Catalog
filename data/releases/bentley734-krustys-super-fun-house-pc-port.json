@@ -1,18 +1,35 @@
 {
   "repository": "Bentley734/Krustys-Super-Fun-House-PC-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"642ec7a8a3293c38b3bb34f18bd8a3d6a9174eeccb29efdc116a69d7ee85b09a\"",
+  "fetched_at": "2026-12-11T13:08:02.690Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Krusty's Super Fun House Recomp v0.1.1",
   "published_at": "2026-11-12T09:05:51.000Z",
   "assets": [
     {
       "name": "KrustysSuperFunHouseRecomp-v0.1.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2722717,
+      "digest": "sha256:c5ae9096f6aaebd8d5a571891c3bb4e2e1c5cd1b8d8ae65a8c0c819549a631ba",
       "browser_download_url": "https://github.com/Bentley734/Krustys-Super-Fun-House-PC-Port/releases/download/v0.1.1/KrustysSuperFunHouseRecomp-v0.1.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "KrustysSuperFunHouseRecomp-v0.1.1-macOS-arm64.zip",
+      "size": 3362883,
+      "digest": "sha256:8336d571aba63892fc1967089c171399e3ff770908ecf0b202bb45fbc45a0533",
+      "browser_download_url": "https://github.com/Bentley734/Krustys-Super-Fun-House-PC-Port/releases/download/v0.1.1/KrustysSuperFunHouseRecomp-v0.1.1-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b79db2a36f3f45313d2cd489fcca6968b93f184fea76f10633dcfececd34ad7e\"",
+    "fetched_at": "2026-12-11T07:25:43.095Z",
+    "description": "PC port/Recomp of Krusty's Super Fun House",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-12T09:05:50.000Z",
+    "archived": false
+  }
 }

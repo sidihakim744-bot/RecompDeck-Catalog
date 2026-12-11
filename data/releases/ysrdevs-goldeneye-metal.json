@@ -1,10 +1,28 @@
 {
   "repository": "ysrdevs/goldeneye-metal",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7b2320beafc01e5ae9fc8525270f24041dc2ec6f27a88e817206552af65efccc\"",
+  "fetched_at": "2026-12-11T13:15:51.217Z",
   "tag_name": "v0.5.1",
-  "name": "v0.5.1",
+  "name": "GoldenEye Metal v0.5.1",
   "published_at": "2026-10-09T20:28:29.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "GoldenEye-Metal-0.5.1-macos-arm64.zip",
+      "size": 14651709,
+      "digest": "sha256:6b075ba907f3ff53e69b030cf45765f81a229c76daf21bb06bceeffb5beab0a5",
+      "browser_download_url": "https://github.com/ysrdevs/goldeneye-metal/releases/download/v0.5.1/GoldenEye-Metal-0.5.1-macos-arm64.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d7cb46fdb321d04309ed6a3c533fe819bde4109c074d3e7fdc42a8a9b1df431b\"",
+    "fetched_at": "2026-12-11T13:15:51.217Z",
+    "description": "GoldenEye Metal is an experimental, source-only static recompilation project focused on a native Apple Silicon and Metal rendering path. This repository contains the runtime, toolchain, Metal backend, and game integration in one tree.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-09T20:28:29.000Z",
+    "archived": false
+  }
 }

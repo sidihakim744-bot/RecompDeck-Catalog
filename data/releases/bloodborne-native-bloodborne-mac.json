@@ -1,18 +1,28 @@
 {
   "repository": "bloodborne-native/bloodborne-mac",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0d2a776f6be8f0fb8107f56a866530f41991272dc4d2538441a21c9afc7980c1\"",
+  "fetched_at": "2026-12-11T13:08:08.511Z",
   "tag_name": "v0.10.3",
-  "name": "v0.10.3",
+  "name": "bloodborne-mac v0.10.3",
   "published_at": "2026-12-04T16:55:03.000Z",
   "assets": [
     {
       "name": "bloodborne_mac-v0.10.3-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 68618344,
+      "digest": "sha256:4e9b34ef29e9f2cec24191e312dc8a34ed76429a46ec9dcbe3f63e0959ba1c4d",
       "browser_download_url": "https://github.com/bloodborne-native/bloodborne-mac/releases/download/v0.10.3/bloodborne_mac-v0.10.3-arm64.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"088a30ff78a49c396385da37a840c0ea3ad2989b5f902cad99e852af70293608\"",
+    "fetched_at": "2026-12-11T07:25:58.448Z",
+    "description": "Bloodborne running natively on Apple Silicon: the macOS app. Built on bbport and shadPS4.",
+    "homepage": "https://discord.gg/QS6vHz45xA",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-07T13:08:26.000Z",
+    "archived": false
+  }
 }

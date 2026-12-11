@@ -1,18 +1,35 @@
 {
   "repository": "sergiomanzur/regaiden-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"92b40ff022148c976d70c92813fe9061341c2a22a7341aa6c255c9436401ced5\"",
+  "fetched_at": "2026-12-11T13:13:43.020Z",
   "tag_name": "v0.4.2",
-  "name": "v0.4.2",
+  "name": "Resident Evil Gaiden Recompiled v0.4.2",
   "published_at": "2026-11-07T14:39:42.000Z",
   "assets": [
     {
       "name": "Resident_Evil_Gaiden_Recomp_v0.4.2_Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 34467548,
+      "digest": "sha256:3fcc5e9ae90a5cf4d77da6dab5256f452e29ab6000618474e052400af912d9d7",
       "browser_download_url": "https://github.com/sergiomanzur/regaiden-recomp/releases/download/v0.4.2/Resident_Evil_Gaiden_Recomp_v0.4.2_Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Resident_Evil_Gaiden_Recomp_v0.4.2_Android.apk",
+      "size": 73791260,
+      "digest": "sha256:a2f7f07eb7ddba2ab9432f6841cc00539595ef5432313500342a1ba7e9dfcbc1",
+      "browser_download_url": "https://github.com/sergiomanzur/regaiden-recomp/releases/download/v0.4.2/Resident_Evil_Gaiden_Recomp_v0.4.2_Android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a2fd6c4862a98a08b22d44f27237b4f2fd6f161af36b893a731a4dfd433578aa\"",
+    "fetched_at": "2026-12-11T07:39:47.604Z",
+    "description": "Native static C/C++ recompilation of Resident Evil Gaiden (GBC) for PC with True Widescreen, 2D Dynamic Lighting, Retro Horror Shaders, and HD Texture Pack support",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-07T14:39:06.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "paran01d/sturmovik",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c53323810725960ebe1fea5527500784a9505cdbbd69b85bd499e5bfc64e4312\"",
+  "fetched_at": "2026-12-11T13:12:45.316Z",
   "tag_name": "v0.6.1",
-  "name": "v0.6.1",
+  "name": "Sturmovik v0.6.1",
   "published_at": "2026-12-06T06:40:22.000Z",
   "assets": [
     {
       "name": "sturmovik-v0.6.1-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2187914,
+      "digest": "sha256:dd3242c482c8548af35eec3d5a77eae3dc156198e14258c413d1faad67a03a5c",
       "browser_download_url": "https://github.com/paran01d/sturmovik/releases/download/v0.6.1/sturmovik-v0.6.1-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "sturmovik-v0.6.1-linux-x86_64.tar.gz",
+      "size": 2365949,
+      "digest": "sha256:e5d20f8b7c00693e51c89d3d3bfe6db4b0fa1c7cc222ddf43e9dcf991960d789",
+      "browser_download_url": "https://github.com/paran01d/sturmovik/releases/download/v0.6.1/sturmovik-v0.6.1-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ec019d102c31562b5faf4e7be80399b02ac434475d28ccaf59bdda76c1e1030a\"",
+    "fetched_at": "2026-12-11T07:37:24.107Z",
+    "description": "A faithful C17 + SDL3 reimplementation of the DOS flight sim Su-25 Stormovik for Linux (bring your own game data)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T06:38:58.000Z",
+    "archived": false
+  }
 }

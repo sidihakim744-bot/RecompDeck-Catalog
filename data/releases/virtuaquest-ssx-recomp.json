@@ -1,18 +1,28 @@
 {
   "repository": "VirtuaQuest/SSX-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1610689feb97aa331ecd8d6566a024639ccb4d530e2fb310479d81131079c609\"",
+  "fetched_at": "2026-12-11T13:15:07.083Z",
   "tag_name": "1.0.2",
-  "name": "1.0.2",
+  "name": "SSX Recompiled 1.0.2",
   "published_at": "2026-11-11T20:14:28.000Z",
   "assets": [
     {
       "name": "SSX-Recomp-v1.0.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6527518,
+      "digest": "sha256:bbe9e6eb272d9b5d829a9fd1650351cd2c0cb4ec76d10f773c20bdf373ff64f8",
       "browser_download_url": "https://github.com/VirtuaQuest/SSX-Recomp/releases/download/1.0.2/SSX-Recomp-v1.0.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"478103731c75d7d4b435d5f1815b09ff934e92c0cc0444682624a476d376994e\"",
+    "fetched_at": "2026-12-11T07:43:11.836Z",
+    "description": "recomp of SSX for the Xbox 360",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-11T20:14:28.000Z",
+    "archived": false
+  }
 }

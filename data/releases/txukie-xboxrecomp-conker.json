@@ -1,18 +1,35 @@
 {
   "repository": "Txukie/xboxrecomp-conker",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1794d24e351800eee60637334e15311557337ecf3fec79351d3a294d4cbaa471\"",
+  "fetched_at": "2026-12-11T13:14:55.312Z",
   "tag_name": "v0.7.0",
-  "name": "v0.7.0",
+  "name": "0.7.0 (Alpha)",
   "published_at": "2026-11-18T23:02:09.000Z",
   "assets": [
     {
       "name": "Conker-Recomp-0.7.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 21335088,
+      "digest": "sha256:6c6da827a34e57aa2c0bb20d246567e772d58cca9febdafdd2dc58d33d2b1ae8",
       "browser_download_url": "https://github.com/Txukie/xboxrecomp-conker/releases/download/v0.7.0/Conker-Recomp-0.7.0-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Conker-Recomp-0.7.0-x86_64.AppImage",
+      "size": 53045752,
+      "digest": "sha256:5bae43b349adb2e70f535370cc713c98f818ef5ee60e784821ec98f436d05a37",
+      "browser_download_url": "https://github.com/Txukie/xboxrecomp-conker/releases/download/v0.7.0/Conker-Recomp-0.7.0-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"696712e25e1cc73bdeee7a08c85ff3fc1e3770fe4cbc1f735cfc7c06c4ed4942\"",
+    "fetched_at": "2026-12-11T07:42:42.855Z",
+    "description": "Bring-up experimental de Conker: Live & Reloaded mediante recompilación estática de Xbox original",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-18T23:02:00.000Z",
+    "archived": false
+  }
 }

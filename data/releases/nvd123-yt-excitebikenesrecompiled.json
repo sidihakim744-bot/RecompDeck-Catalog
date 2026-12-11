@@ -1,18 +1,42 @@
 {
   "repository": "nvd123-YT/ExcitebikeNESRecompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8a0fb96973201412fd0b1aca4bc8abfd851ef7bf06b010283393ffb331890130\"",
+  "fetched_at": "2026-12-11T13:12:18.414Z",
   "tag_name": "build-32-1-88bf91b9ac83ef61afa011adb8e95ab2377e6a9a",
-  "name": "build-32-1-88bf91b9ac83ef61afa011adb8e95ab2377e6a9a",
+  "name": "Platform launchers #32 (88bf91b)",
   "published_at": "2026-11-14T17:24:27.000Z",
   "assets": [
     {
       "name": "ExcitebikeRecomp-Windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 105735718,
+      "digest": "sha256:74ff31fa2e8a7ed7b5bae9ab53987be654be1865e49470e1ed1751976f888af3",
       "browser_download_url": "https://github.com/nvd123-YT/ExcitebikeNESRecompiled/releases/download/build-32-1-88bf91b9ac83ef61afa011adb8e95ab2377e6a9a/ExcitebikeRecomp-Windows-x64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "ExcitebikeRecomp-Linux-x64.AppImage",
+      "size": 142858744,
+      "digest": "sha256:cc5508812059ed5f6702a61bbf913f24e1ba691adb3648f8405726ffe9adc24c",
+      "browser_download_url": "https://github.com/nvd123-YT/ExcitebikeNESRecompiled/releases/download/build-32-1-88bf91b9ac83ef61afa011adb8e95ab2377e6a9a/ExcitebikeRecomp-Linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "ExcitebikeRecomp-macOS-ARM64.dmg",
+      "size": 106952235,
+      "digest": "sha256:6d4aa78a07ecf3feb7d7ef42e54eb77bc05b8203e23189c3abbec2f626fb1a7c",
+      "browser_download_url": "https://github.com/nvd123-YT/ExcitebikeNESRecompiled/releases/download/build-32-1-88bf91b9ac83ef61afa011adb8e95ab2377e6a9a/ExcitebikeRecomp-macOS-ARM64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f9e0b4cdaf0b37cfbf35edf0bc43ee740e8346d32316f2588038ca750e7104cf\"",
+    "fetched_at": "2026-12-11T07:36:18.829Z",
+    "description": "I love excited bikes... EXCITEBIKE recompilation for windows mac and linux",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-14T17:24:26.000Z",
+    "archived": false
+  }
 }

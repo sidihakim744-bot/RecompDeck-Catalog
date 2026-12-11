@@ -1,18 +1,42 @@
 {
   "repository": "jorio/BillyFrontier",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"293eeb6fa64306f55699e3b4c718c03b822c495a5ae361bd69f13eaf3ae67739\"",
+  "fetched_at": "2026-12-11T13:10:38.127Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "Billy Frontier 1.1.1",
   "published_at": "2023-09-06T19:47:40.000Z",
   "assets": [
     {
       "name": "BillyFrontier-1.1.1-windows-x64.zip",
-      "size": null,
+      "size": 86553299,
       "digest": null,
       "browser_download_url": "https://github.com/jorio/BillyFrontier/releases/download/v1.1.1/BillyFrontier-1.1.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BillyFrontier-1.1.1-linux-aarch64.AppImage",
+      "size": 86721728,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/BillyFrontier/releases/download/v1.1.1/BillyFrontier-1.1.1-linux-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "BillyFrontier-1.1.1-mac.dmg",
+      "size": 88257342,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/BillyFrontier/releases/download/v1.1.1/BillyFrontier-1.1.1-mac.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9dc4192807e7f019a2f4138a7ace0c18f5e467c726235704e937ebdd07f3eba2\"",
+    "fetched_at": "2026-12-11T07:32:09.823Z",
+    "description": "Pangea Software’s Billy Frontier for modern systems",
+    "homepage": "https://pangeasoft.net/billy",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-06-06T09:51:03.000Z",
+    "archived": false
+  }
 }

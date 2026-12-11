@@ -1,25 +1,35 @@
 {
   "repository": "UC-Resurrected/UCMR",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.86.016",
-  "name": "v0.86.016",
-  "published_at": "2026-12-10T16:07:38.000Z",
+  "etag": "W/\"cceb7924a391fb7a7720aec8deddcef81d3201ee42e1d6f911d478c0307374aa\"",
+  "fetched_at": "2026-12-11T13:14:56.999Z",
+  "tag_name": "v0.86.021",
+  "name": "UCMR 0.86.021",
+  "published_at": "2026-12-11T13:07:41.000Z",
   "assets": [
     {
       "name": "UCMR_windows_x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.016/UCMR_windows_x64.zip",
+      "size": 105552282,
+      "digest": "sha256:676d27ce6f45ebdbbce73ced1ad74c7d5573d53cff2ce7ae21ca4590437b0b79",
+      "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.021/UCMR_windows_x64.zip",
       "platform": "windows"
     },
     {
       "name": "UCMR_linux_x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.016/UCMR_linux_x64.tar.gz",
+      "size": 74726701,
+      "digest": "sha256:633fb8d9047a94b17dcd1de85b499caa3faf718a9d1bda12662335c340aff961",
+      "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.021/UCMR_linux_x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ace83e10eac936a0ca9dfc45cbb1f684bbc508779f1071dc3e1fc6efb5cd7297\"",
+    "fetched_at": "2026-12-11T07:42:47.325Z",
+    "description": "UCMR - Multiplayer restoration for the Uncharted Collection",
+    "homepage": "https://discord.com/invite/T545xWcpSw",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T07:38:07.000Z",
+    "archived": false
+  }
 }

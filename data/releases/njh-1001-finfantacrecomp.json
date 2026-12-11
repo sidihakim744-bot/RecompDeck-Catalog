@@ -1,18 +1,42 @@
 {
   "repository": "NJH-1001/FinFanTacRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"19bdee605a1d84bf01f731c8a51f58a9dc84ff8ef8ce7bbe83130ccfce5dc2f6\"",
+  "fetched_at": "2026-12-11T13:12:13.237Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "FinFanTacRecomp v0.1.0",
   "published_at": "2026-09-03T12:51:51.000Z",
   "assets": [
     {
       "name": "FinFanTacRecomp-setup-0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 77271972,
+      "digest": "sha256:24abba72fb9eeb74ab7b96c3b16ef66af528c8751cd8766a4693585a3bf4c4ce",
       "browser_download_url": "https://github.com/NJH-1001/FinFanTacRecomp/releases/download/v0.1.0/FinFanTacRecomp-setup-0.1.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "FinFanTacRecomp-setup-0.1.0-linux-x64.zip",
+      "size": 49568783,
+      "digest": "sha256:35261675e16a56e73e17faf23814d87746727971443677db4bf9734bf7586071",
+      "browser_download_url": "https://github.com/NJH-1001/FinFanTacRecomp/releases/download/v0.1.0/FinFanTacRecomp-setup-0.1.0-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "FinFanTacRecomp-setup-0.1.0-macos-arm64.zip",
+      "size": 26791849,
+      "digest": "sha256:34cf6771fd10efa4e39baa227fa6ec66c75082a6a34b4fe26fe5450b1229a246",
+      "browser_download_url": "https://github.com/NJH-1001/FinFanTacRecomp/releases/download/v0.1.0/FinFanTacRecomp-setup-0.1.0-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"19e40c6cf846415a1b36839f51c5287df670d3b777aa9e05750f0e080e31667f\"",
+    "fetched_at": "2026-12-11T07:36:05.867Z",
+    "description": "Final Fantasy Tactics USA (SCUS-94221) PSXRecomp setup project for Windows x86-64, with OpenBIOS, modern controllers and optional 16:9.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-03T18:28:10.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "emurphy04/LBPPC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fe0e8325026f8b67114dab8d1bb3006250758ef9c45b51bcffb89d1ec90753a7\"",
+  "fetched_at": "2026-12-11T13:09:22.565Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "LBPPC 0.2.0",
   "published_at": "2026-12-02T23:05:27.000Z",
   "assets": [
     {
       "name": "LBPPC-0.2.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 117437343,
+      "digest": "sha256:98a3ca40a039b0437878feb85ce6e464882ccc60929727d1db675173e3e5a0ae",
       "browser_download_url": "https://github.com/emurphy04/LBPPC/releases/download/v0.2.0/LBPPC-0.2.0-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"40a73f1a0e25da18310e8189f8e8b2b69c2903bf52ee3e3c27eb9059642284e0\"",
+    "fetched_at": "2026-12-11T07:28:56.889Z",
+    "description": "Little Big Planet 3 running natively on PC",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T17:20:26.000Z",
+    "archived": false
+  }
 }

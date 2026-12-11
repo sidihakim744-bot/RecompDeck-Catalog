@@ -1,18 +1,28 @@
 {
   "repository": "yngvifreyr1810/PowerfulMoon",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a043154e1fd788670442fd49805ddf6e41f4dbc295ad8210aa65fa8dc760b9e3\"",
+  "fetched_at": "2026-12-11T13:15:48.897Z",
   "tag_name": "v0.5.1.1",
-  "name": "v0.5.1.1",
+  "name": "PowerfulMoon 0.5.1.1",
   "published_at": "2026-11-20T13:33:10.000Z",
   "assets": [
     {
       "name": "PowerfulMoon-0.5.1.1-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 231253084,
+      "digest": "sha256:e457870e28f1a5cbe95e41853686fb68371122ac749e899fe67ae5cd39faad34",
       "browser_download_url": "https://github.com/yngvifreyr1810/PowerfulMoon/releases/download/v0.5.1.1/PowerfulMoon-0.5.1.1-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9a928ef8bd0d66bf1df0a9b6b40f08f963d24ff8efaec308c518c47af988db24\"",
+    "fetched_at": "2026-12-11T13:15:48.897Z",
+    "description": "Customized MIT fork of Power Moon Recomp 0.2.0: integrated Windows installer, VRR 120 fps fix, Switch 2 Pro Controller motion and rumble. No game files.",
+    "homepage": "https://gitlab.com/zzzarathustra-dev/power-moon-recomp",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-20T13:33:09.000Z",
+    "archived": false
+  }
 }

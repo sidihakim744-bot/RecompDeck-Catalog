@@ -1,18 +1,35 @@
 {
   "repository": "RichardJames571/fuseport",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c745e1d3b52109db2c6ecb9beaafea0bc05fef958a9eb282c9321174593582cb\"",
+  "fetched_at": "2026-12-11T13:13:22.510Z",
   "tag_name": "v0.4.0",
   "name": "v0.4.0",
   "published_at": "2026-12-06T18:38:43.000Z",
   "assets": [
     {
       "name": "fuseport-v0.4.0-x64-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 15618373,
+      "digest": "sha256:ffae05478de3d6411ab4502a15a451897406ebe60a769b615eea12fdd7f69ac5",
       "browser_download_url": "https://github.com/RichardJames571/fuseport/releases/download/v0.4.0/fuseport-v0.4.0-x64-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "fuseport-v0.4.0-x64-linux.tar.gz",
+      "size": 30272834,
+      "digest": "sha256:4e8f617c766a546e6fbad3e465099084ac45b26993a2cf0f49cadc1bf3dc5cd6",
+      "browser_download_url": "https://github.com/RichardJames571/fuseport/releases/download/v0.4.0/fuseport-v0.4.0-x64-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d1fa0bc4c13e8e9ced5940e29e85d7a6988ad22b0f0baa57d85cb7cdb8423bdf\"",
+    "fetched_at": "2026-12-11T07:38:57.396Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T18:38:42.000Z",
+    "archived": false
+  }
 }

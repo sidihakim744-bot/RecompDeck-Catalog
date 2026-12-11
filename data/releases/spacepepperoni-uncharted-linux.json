@@ -1,18 +1,28 @@
 {
   "repository": "spacepepperoni/uncharted_Linux",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"77150be2087af15274a9e7aae555a35b1227f0efc158727ed6e853d846680500\"",
+  "fetched_at": "2026-12-11T13:14:01.132Z",
   "tag_name": "v0.3.11-linux.192",
   "name": "v0.3.11-linux.192",
   "published_at": "2026-12-05T15:44:36.000Z",
   "assets": [
     {
       "name": "uncharted-linux.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 135677095,
+      "digest": "sha256:250e51083ee8a69bf38e2ede2c915f8d791a9430a8465934ea5b4e34e8ab3ed0",
       "browser_download_url": "https://github.com/spacepepperoni/uncharted_Linux/releases/download/v0.3.11-linux.192/uncharted-linux.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"45983c9b373042fa8d9926766588bc3d40cfc62597af7bfe962bb6042ea6a62a\"",
+    "fetched_at": "2026-12-11T07:40:33.114Z",
+    "description": "Uncharted 1-3 for Linux/Steam Deck. Runs the PS4 versions natively",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T15:44:36.000Z",
+    "archived": false
+  }
 }

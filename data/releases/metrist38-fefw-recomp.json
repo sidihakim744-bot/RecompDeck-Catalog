@@ -1,18 +1,35 @@
 {
   "repository": "metrist38/fefw-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e57fe8a6a55ba7d82985cce247c92e628b4e64f72c58d71f78c9d85de632b7dc\"",
+  "fetched_at": "2026-12-11T13:11:38.001Z",
   "tag_name": "v0.6.1",
-  "name": "v0.6.1",
+  "name": "0.6.1",
   "published_at": "2026-12-03T13:37:37.000Z",
   "assets": [
     {
       "name": "fefw-recomp-0.6.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 166416283,
+      "digest": "sha256:e3f25e892bd3dd820e2c696d32274cb6890c4020c02f1c10064dd652bce2d6bd",
       "browser_download_url": "https://github.com/metrist38/fefw-recomp/releases/download/v0.6.1/fefw-recomp-0.6.1-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "fefw-recomp-0.6.1-linux-x64.tar.gz",
+      "size": 300341042,
+      "digest": "sha256:4861eb6b5410da8d2dca7abeb2d5031b6afdfd671ca3c14f26a59abb7b72f6f7",
+      "browser_download_url": "https://github.com/metrist38/fefw-recomp/releases/download/v0.6.1/fefw-recomp-0.6.1-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"239daa67f347bd559c75b72fd95a59baa4bed74fbf8e5635c8313b551677a036\"",
+    "fetched_at": "2026-12-11T07:34:37.760Z",
+    "description": "Native Windows PC port of Fire Emblem: Fortune's Weave by static recompilation. Bring your own dump; no game files included.",
+    "homepage": "https://metrist38.github.io/fefw-recomp/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-04T09:39:35.000Z",
+    "archived": false
+  }
 }

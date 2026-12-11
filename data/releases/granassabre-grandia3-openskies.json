@@ -1,10 +1,28 @@
 {
   "repository": "GranasSabre/Grandia3-OpenSkies",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"515b485184a84731390fa83057f4338bd70d3dc1495bee893c5d36cf36f0cf3e\"",
+  "fetched_at": "2026-12-11T13:09:49.971Z",
   "tag_name": "v1.0.12",
-  "name": "v1.0.12",
+  "name": "v1.0.12: analog stick running, more subtitles, Linux / Steam Deck zip fix",
   "published_at": "2026-12-09T23:06:39.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "Grandia3-PC-v1.0.12.zip",
+      "size": 23801944,
+      "digest": "sha256:d1ead701741b98aa239caa006837cc9a3ca4b8658924300725de9f3ec63549a9",
+      "browser_download_url": "https://github.com/GranasSabre/Grandia3-OpenSkies/releases/download/v1.0.12/Grandia3-PC-v1.0.12.zip",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"34bce8a9cbe7fe9b2a98ce57a8b64b46b9d6946c3eae4e7baeeca37be420b243\"",
+    "fetched_at": "2026-12-11T07:30:10.316Z",
+    "description": "Grandia III: Open Skies - a native PC & Android port of Grandia III (PS2): widescreen, 60 fps, savestates, subtitles, optional undub. Bring your own ISO.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T00:17:10.000Z",
+    "archived": false
+  }
 }

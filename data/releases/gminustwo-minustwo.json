@@ -1,18 +1,35 @@
 {
   "repository": "gminustwo/minustwo",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"82e9abbd84d077683d407ab6af8d144b0aa22bd11bd58fd18b3a0ff3f589ca3b\"",
+  "fetched_at": "2026-12-11T13:09:45.074Z",
   "tag_name": "v1.5",
-  "name": "v1.5",
+  "name": "Minus Two 1.5",
   "published_at": "2026-11-20T06:57:12.000Z",
   "assets": [
     {
       "name": "minustwo-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 73219901,
+      "digest": "sha256:29e2748c2850a11f3cc14ae0cd46b4e09f8d36964005d14f2028b505face6ba4",
       "browser_download_url": "https://github.com/gminustwo/minustwo/releases/download/v1.5/minustwo-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "minustwo-x86_64.AppImage",
+      "size": 87878136,
+      "digest": "sha256:669a5fa01f519d72532cbe69276466e37bc6677db47aecbba22962c7f39d28d5",
+      "browser_download_url": "https://github.com/gminustwo/minustwo/releases/download/v1.5/minustwo-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7dcfeb35de51b21614a244eeaad27913cf5a583d0fc59d17e4f9faa4e4fd76b7\"",
+    "fetched_at": "2026-12-11T07:29:54.960Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T00:44:31.000Z",
+    "archived": false
+  }
 }

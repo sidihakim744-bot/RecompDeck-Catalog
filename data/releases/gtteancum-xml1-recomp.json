@@ -1,18 +1,28 @@
 {
   "repository": "GTTeancum/XML1-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3470ea948bb0f2726709c9ea086032182f98ec1642f101556a5d9f0a09386698\"",
+  "fetched_at": "2026-12-11T13:09:53.190Z",
   "tag_name": "1.0.2",
-  "name": "1.0.2",
+  "name": "XML1-recomp 1.0.2",
   "published_at": "2026-11-15T01:01:58.000Z",
   "assets": [
     {
       "name": "XML1-recomp-1.0.2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 44847191,
+      "digest": "sha256:8eb291662f9f28b57e0c5480c2ed6400313df5a200c47709f77b6ac1508adc31",
       "browser_download_url": "https://github.com/GTTeancum/XML1-recomp/releases/download/1.0.2/XML1-recomp-1.0.2-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8ca32a7318e6990ab3a40799d4c8a2a3ed49920e209ba3089b2ad2dbd7034a7b\"",
+    "fetched_at": "2026-12-11T07:30:19.052Z",
+    "description": "X-Men Legends original Xbox to Windows recompilation feasibility project targeting Direct3D 8",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-26T00:26:59.000Z",
+    "archived": false
+  }
 }

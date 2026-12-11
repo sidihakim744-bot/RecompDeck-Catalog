@@ -1,18 +1,51 @@
 {
   "repository": "CaiusCodes/Breakdown-Xbox-PC-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4b53e88f7f7a6a429d3e488204fda4ee08396e70be589c8dfa9e6b192f1b55bd\"",
+  "fetched_at": "2026-12-11T13:08:17.815Z",
   "tag_name": "v0.8.1",
-  "name": "v0.8.1",
+  "name": "Breakdown PC v0.8.1",
   "published_at": "2026-12-07T13:49:23.000Z",
   "assets": [
     {
       "name": "Breakdown-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 61612963,
+      "digest": "sha256:98656ba9ae60fcce15309885443e9c17ca3a31304f0439f3943964aa058ebe84",
       "browser_download_url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/download/v0.8.1/Breakdown-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Breakdown-Linux-x64.tar.gz",
+      "size": 144132856,
+      "digest": "sha256:73aa7059cd78d0beb0a7c6c349e57fa43fde090b49dee8496743496f8652f41a",
+      "browser_download_url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/download/v0.8.1/Breakdown-Linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"70a6f24a556beb00cf462d5bec2a188f7a486859f85ffd701e8238d7b2a18c62\"",
+    "fetched_at": "2026-12-11T07:26:23.029Z",
+    "description": "A Windows and Linux PC port of the Original Xbox game Breakdown (Namco, 2004), built by static recompilation. No game code or assets included; you supply your own copy",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "breakdown",
+      "directx12",
+      "first-person-shooter",
+      "fps",
+      "game-port",
+      "linux",
+      "namco",
+      "original-xbox",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-10T22:34:01.000Z",
+    "archived": false
+  }
 }

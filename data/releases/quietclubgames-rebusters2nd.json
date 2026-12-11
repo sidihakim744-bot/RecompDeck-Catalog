@@ -1,18 +1,28 @@
 {
   "repository": "QuietClubGames/ReBusters2nd",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3556b851b02eedd8b86c85f1d5bb20da0184d898599619a55a2e12c06c464e85\"",
+  "fetched_at": "2026-12-11T13:13:04.355Z",
   "tag_name": "v0.1.11",
-  "name": "v0.1.11",
+  "name": "ReBusters 2nd 0.1.11 (test release)",
   "published_at": "2026-12-05T21:25:09.000Z",
   "assets": [
     {
       "name": "ReBusters2nd-Setup.zip",
-      "size": null,
-      "digest": null,
+      "size": 82227278,
+      "digest": "sha256:d160a869bc34431af22b27a29e6a72c0249546afd463c13feda047b830ec72f5",
       "browser_download_url": "https://github.com/QuietClubGames/ReBusters2nd/releases/download/v0.1.11/ReBusters2nd-Setup.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"37727c30d6921be6437982ab7fc78c3784db15379e2f8a7551704a96b3aed65e\"",
+    "fetched_at": "2026-12-11T07:38:12.908Z",
+    "description": "Beast Busters: Second Nightmare (SNK / ADK, 1998, Hyper Neo Geo 64) rebuilt for Windows: an unofficial native PC version. Mouse as gun, up to three players. Bring your own ROMs.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-05T21:21:05.000Z",
+    "archived": false
+  }
 }

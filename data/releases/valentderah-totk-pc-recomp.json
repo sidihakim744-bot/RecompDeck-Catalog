@@ -1,18 +1,41 @@
 {
   "repository": "valentderah/totk-pc-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"902b47057ce0932a6a10ebdb6be5f6a5fc37ea0f487ac0dd97a2c8853197cb52\"",
+  "fetched_at": "2026-12-11T13:15:00.601Z",
   "tag_name": "v0.5.2",
-  "name": "v0.5.2",
+  "name": "0.5.2",
   "published_at": "2026-12-05T10:38:32.000Z",
   "assets": [
     {
       "name": "TotK-Setup-0.5.2-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 169416491,
+      "digest": "sha256:efd557e3fde696798c546dd455da1042520da359659b69f683edadc4e1af5e95",
       "browser_download_url": "https://github.com/valentderah/totk-pc-recomp/releases/download/v0.5.2/TotK-Setup-0.5.2-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TotK-Setup-0.5.2-x86_64-pgo.AppImage",
+      "size": 251132408,
+      "digest": "sha256:bf4eb21876a7e6c4f19f63066e0b9ae8f2491046f25434cb835599c639310461",
+      "browser_download_url": "https://github.com/valentderah/totk-pc-recomp/releases/download/v0.5.2/TotK-Setup-0.5.2-x86_64-pgo.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"485264114d999be96e24ce028b163123d704d9823101c08cc6aa5cf10af2e5e7\"",
+    "fetched_at": "2026-12-11T07:42:56.624Z",
+    "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "game",
+      "linux",
+      "port",
+      "recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T17:14:31.000Z",
+    "archived": false
+  }
 }

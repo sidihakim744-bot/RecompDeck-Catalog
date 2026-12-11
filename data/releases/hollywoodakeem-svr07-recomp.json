@@ -1,18 +1,28 @@
 {
   "repository": "HollywoodAkeem/SVR07-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9ebe722a5a7634fa172386c0131f66f99c2ec7db2b0b2d6ad7e8152a7639b214\"",
+  "fetched_at": "2026-12-11T13:10:06.318Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "v 1.0",
   "published_at": "2026-04-24T05:37:53.000Z",
   "assets": [
     {
       "name": "svr07.zip",
-      "size": null,
-      "digest": null,
+      "size": 15760204,
+      "digest": "sha256:a798e9becc1002f285a9dbd70c5eeecc1fd1e49a206e0b2bc685f4fc86479fc9",
       "browser_download_url": "https://github.com/HollywoodAkeem/SVR07-Recomp/releases/download/v1.0/svr07.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c44d6639e8c19b0f5156919ebaecafdf6921e5e3f577267582ec823373dc30f7\"",
+    "fetched_at": "2026-12-11T07:30:52.292Z",
+    "description": "Using rexglue. Programs runs",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-05-27T00:42:07.000Z",
+    "archived": false
+  }
 }

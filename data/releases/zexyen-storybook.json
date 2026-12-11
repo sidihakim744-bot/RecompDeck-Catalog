@@ -1,18 +1,28 @@
 {
   "repository": "Zexyen/storybook",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.1.5",
-  "name": "v0.1.5",
-  "published_at": "2026-12-08T12:21:18.000Z",
+  "etag": "W/\"cfe529171a9cffaad84a3fe0efee6c14e1bdcc94247e6c136e25524be669b3a7\"",
+  "fetched_at": "2026-12-11T13:16:07.248Z",
+  "tag_name": "v0.1.6",
+  "name": "storybook v0.1.6",
+  "published_at": "2026-12-10T18:25:20.000Z",
   "assets": [
     {
-      "name": "Storybook-v0.1.5-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Zexyen/storybook/releases/download/v0.1.5/Storybook-v0.1.5-windows-x86_64.zip",
-      "platform": "windows"
+      "name": "Storybook-v0.1.6-linux-x86_64.tar.gz",
+      "size": 155811364,
+      "digest": "sha256:c4a185a6b9afeaf7c27f5517268282eac2eb94026b85ae3190783b4e8c7a7684",
+      "browser_download_url": "https://github.com/Zexyen/storybook/releases/download/v0.1.6/Storybook-v0.1.6-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3fe890d8de5461b4e089e873737fd0284a16e4cf530de9e6c472329ca5249b3f\"",
+    "fetched_at": "2026-12-11T13:16:07.248Z",
+    "description": "Recompilation of Bayonetta Origins: Cereza and the Lost Demon. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T18:53:51.000Z",
+    "archived": false
+  }
 }

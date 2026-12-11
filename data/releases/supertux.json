@@ -1,25 +1,57 @@
 {
   "repository": "SuperTux/supertux",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0224d02291c23924225bf1612f06444c9abb2672629facc64cd0829b0d54909b\"",
+  "fetched_at": "2026-12-11T13:14:13.163Z",
   "tag_name": "v0.7.0.1",
   "name": "v0.7.0.1",
   "published_at": "2026-11-22T05:23:49.000Z",
   "assets": [
     {
       "name": "SuperTux-v0.7.0.1-win32.msi",
-      "size": null,
-      "digest": null,
+      "size": 312181767,
+      "digest": "sha256:759b66cb2669b550ae40722a64c47fddb63c11f03bb79329614abce9a50e058c",
       "browser_download_url": "https://github.com/SuperTux/supertux/releases/download/v0.7.0.1/SuperTux-v0.7.0.1-win32.msi",
       "platform": "windows"
     },
     {
+      "name": "SuperTux-v0.7.0.1.glibc2.43-x86_64.AppImage",
+      "size": 304126456,
+      "digest": "sha256:910bb0995e8e4b674ee383d73ead0128ec315eb5af76399d1b0e8d508b5151e5",
+      "browser_download_url": "https://github.com/SuperTux/supertux/releases/download/v0.7.0.1/SuperTux-v0.7.0.1.glibc2.43-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "SuperTux-v0.7.0.1-Darwin-arm64.dmg",
+      "size": 294560199,
+      "digest": "sha256:a264fe0856343a3164b6c22c9ebcf2bc90d147da85d6c373e0101f433eb295fb",
+      "browser_download_url": "https://github.com/SuperTux/supertux/releases/download/v0.7.0.1/SuperTux-v0.7.0.1-Darwin-arm64.dmg",
+      "platform": "macos"
+    },
+    {
       "name": "SuperTux-0.7.0.1-arm64-v8a.apk",
-      "size": null,
-      "digest": null,
+      "size": 295749589,
+      "digest": "sha256:7a1d87b8796bfa046f6040c5d47075748d906cf54772be2ae9186b87412cb6f0",
       "browser_download_url": "https://github.com/SuperTux/supertux/releases/download/v0.7.0.1/SuperTux-0.7.0.1-arm64-v8a.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"abb345d2236ebd3b2d8501d214c835f6311a5f0b13e2b74eb8f0767e080fc4cc\"",
+    "fetched_at": "2026-12-11T07:41:01.873Z",
+    "description": "SuperTux source code",
+    "homepage": "https://supertux.org",
+    "license": "GPL-3.0",
+    "topics": [
+      "c-plus-plus",
+      "game",
+      "games",
+      "opengl",
+      "sdl",
+      "sdl3",
+      "supertux"
+    ],
+    "pushed_at": "2026-12-11T00:31:07.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "vxz-dev/Dragon-Quest-Mori-Mori-Recompilation-",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"611cc715b4d462cfeda1928ef6a07351f7d2d94244784d6948396be0a6bbe7c5\"",
+  "fetched_at": "2026-12-11T13:15:11.873Z",
   "tag_name": "release",
-  "name": "release",
+  "name": "Version 1.0",
   "published_at": "2026-11-02T12:27:59.000Z",
   "assets": [
     {
       "name": "SlimeMoriMoriRecomp_Release-1.0.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 25293655,
+      "digest": "sha256:12d0df4e1eafcc6311b35997c053e97d5d8c41c73c3f2fb5584dd950007ade50",
       "browser_download_url": "https://github.com/vxz-dev/Dragon-Quest-Mori-Mori-Recompilation-/releases/download/release/SlimeMoriMoriRecomp_Release-1.0.0-win64.zip",
       "platform": "windows"
     },
     {
       "name": "SlimeMoriMoriRecomp_Release-1.0.0-Linux.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 27890336,
+      "digest": "sha256:2b327ff16468f26905a0063048530129ce5f5f549a29281d7ad413cc97cfc7aa",
       "browser_download_url": "https://github.com/vxz-dev/Dragon-Quest-Mori-Mori-Recompilation-/releases/download/release/SlimeMoriMoriRecomp_Release-1.0.0-Linux.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1e3a4f6cfbd3141f8438a912e228c83746aaf78b38d9e833ade4e0b24f3a1702\"",
+    "fetched_at": "2026-12-11T07:43:23.717Z",
+    "description": "Dragon Quest Mori Mori Recompilation for PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-02T12:27:58.000Z",
+    "archived": false
+  }
 }

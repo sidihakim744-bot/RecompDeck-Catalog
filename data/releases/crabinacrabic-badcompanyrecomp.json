@@ -1,10 +1,25 @@
 {
   "repository": "crabinacrabic/BadCompanyRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T07:27:05.470Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b82c375c5d8e63f227b771c78ac146dd869798aea831c7e8b941159db6c7a7b4\"",
+    "fetched_at": "2026-12-11T07:27:05.470Z",
+    "description": "Battlefield: Bad Company (Xbox 360, 2008, 454107F9) static recompilation using ReXGlue SDK v0.10. Frostbite 1.0 engine. No game assets included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-15T16:07:45.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:27:05.470Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

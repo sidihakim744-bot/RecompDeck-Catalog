@@ -1,18 +1,37 @@
 {
   "repository": "TekRantGaming/avp-evolution-pc-edition",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8f4fc9c20040f1473447da91e8d2b533f5bab135182e944bdf160f946fa92342\"",
+  "fetched_at": "2026-12-11T13:14:22.626Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "AVP Evolution: PC Edition 0.1.0",
   "published_at": "2026-11-10T03:21:32.000Z",
   "assets": [
     {
       "name": "AVPEvolutionPC-0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 65340438,
+      "digest": "sha256:ec80771c74771f47339bab8463a4e22f8b967dd6a888760625dda268107d4fa7",
       "browser_download_url": "https://github.com/TekRantGaming/avp-evolution-pc-edition/releases/download/v0.1.0/AVPEvolutionPC-0.1.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2e60cf92f874aa622aea5f668d479ba0223aea63c219344ac718be74a55bfb19\"",
+    "fetched_at": "2026-12-11T07:41:25.866Z",
+    "description": "AVP Evolution (Android, 2013) on PC: a Unity rebuild with DLSS, FSR and XeSS, modern graphics, controller rumble and a launcher. Source only, bring your own copy. No game files.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "alien",
+      "avp-evolution",
+      "dlss",
+      "fsr",
+      "pc-port",
+      "predator",
+      "unity",
+      "xess"
+    ],
+    "pushed_at": "2026-12-03T21:12:16.000Z",
+    "archived": false
+  }
 }

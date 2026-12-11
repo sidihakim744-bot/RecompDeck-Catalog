@@ -1,18 +1,28 @@
 {
   "repository": "BasedYuki/the-3rd-birthday-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6b4a77e6f4745122d6b8bcf7145361e2f6a0a45d6fb65befa0bbb274c35b1e92\"",
+  "fetched_at": "2026-12-11T13:07:59.886Z",
   "tag_name": "v0.9.26",
   "name": "v0.9.26",
   "published_at": "2026-12-09T16:29:12.000Z",
   "assets": [
     {
       "name": "The3rdBirthday-0.9.26.zip",
-      "size": null,
-      "digest": null,
+      "size": 50673851,
+      "digest": "sha256:aedfb89089a7ad0340aa04ac2b441db77151b82da3e8c9892fb8afd15d721ec9",
       "browser_download_url": "https://github.com/BasedYuki/the-3rd-birthday-recomp/releases/download/v0.9.26/The3rdBirthday-0.9.26.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2ef80e0dc978aeb28cd47f87c59f4f8d5ce9ccc4dc2504c5fdebe21c7aa4e1fb\"",
+    "fetched_at": "2026-12-11T07:25:35.772Z",
+    "description": "Native PC port of The 3rd Birthday (PSP) via static recompilation. Bring your own ISO; no game data included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T16:26:46.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,42 @@
 {
   "repository": "shmupsbr/rude-breaker",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"784716520d7522df597926c1a077a12f24ee321b3028fd1078db7e112d6974f1\"",
+  "fetched_at": "2026-12-11T13:13:47.339Z",
   "tag_name": "v0.8.0",
   "name": "v0.8.0",
   "published_at": "2026-10-21T11:41:38.000Z",
   "assets": [
     {
       "name": "rudebreaker-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 843558,
+      "digest": "sha256:5a2250f2177b61c4b56b5b32ab0f5e982c277dd481bc8746b929bbce5ea4e72b",
       "browser_download_url": "https://github.com/shmupsbr/rude-breaker/releases/download/v0.8.0/rudebreaker-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "rudebreaker-linux-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 989462,
+      "digest": "sha256:748b26662001a9c06c1d1abbd9d4916cf97b3da423bb53f7da07d29e0e2eec2a",
       "browser_download_url": "https://github.com/shmupsbr/rude-breaker/releases/download/v0.8.0/rudebreaker-linux-x86_64.zip",
       "platform": "linux"
     },
     {
       "name": "rudebreaker-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 222354,
+      "digest": "sha256:caf2cc9ed20e2615a2d7e6b546bae3870d279dbf553dca75eebbd128efd27eef",
       "browser_download_url": "https://github.com/shmupsbr/rude-breaker/releases/download/v0.8.0/rudebreaker-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c422ff258c6428c16bf1f201157359eed3d5e68da8c2a5b25d35400d74f30b32\"",
+    "fetched_at": "2026-12-11T07:39:57.076Z",
+    "description": "Rude Breaker PC-98 decompilation/port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-08T22:00:46.000Z",
+    "archived": false
+  }
 }

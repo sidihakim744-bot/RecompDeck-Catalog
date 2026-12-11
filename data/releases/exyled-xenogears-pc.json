@@ -1,10 +1,25 @@
 {
   "repository": "exyled/Xenogears-PC",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T07:29:07.344Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"36bff66e6ef640a08341a245961b41153a0e93cfbcd7e9d10016c58bf439f266\"",
+    "fetched_at": "2026-12-11T07:29:07.344Z",
+    "description": "A completely remade version of Xenogears that is native to the PC.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-19T15:40:25.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:29:07.344Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

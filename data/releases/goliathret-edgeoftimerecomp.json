@@ -1,18 +1,53 @@
 {
   "repository": "goliathret/EdgeOfTimeRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3570734befd3a387f047a52da17f8d24f55998e9978ca3daff6550c4a3006d89\"",
+  "fetched_at": "2026-12-11T13:09:47.725Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "v1.1.0",
   "published_at": "2026-10-30T19:18:20.000Z",
   "assets": [
     {
       "name": "EdgeOfTimeRecomp-v1.0.0-20261030_1906-win-amd64.zip",
-      "size": null,
-      "digest": null,
+      "size": 192213315,
+      "digest": "sha256:bed8dd834db8a44e46647e5cc988947ecac16ff3ab48daed619f8279045585fa",
       "browser_download_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/download/v1.1/EdgeOfTimeRecomp-v1.0.0-20261030_1906-win-amd64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "EdgeOfTimeRecomp-v1.0.0-20261030_1818-x86_64.AppImage",
+      "size": 146901496,
+      "digest": "sha256:1853bf1373cae1e14fcff2ae82159cfe96bf5a8a3c644f49a24e0f193ffa8e34",
+      "browser_download_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/download/v1.1/EdgeOfTimeRecomp-v1.0.0-20261030_1818-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "EdgeOfTimeRecomp-v1.0.0-20261030_1828-mac-arm64.zip",
+      "size": 144464030,
+      "digest": "sha256:7dfd9937bff0d9048a378fb6ec7a5d99f53239f4945a74a19ccb2869813277f9",
+      "browser_download_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/download/v1.1/EdgeOfTimeRecomp-v1.0.0-20261030_1828-mac-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"61d341e1d4418bdc3db7e43124cb8f3d3a1a502578c5d29af58133f14e6fa1f3\"",
+    "fetched_at": "2026-12-11T07:30:02.752Z",
+    "description": "An unofficial PC port of the Xbox 360 version of Spider-Man: Edge of Time created through the process of static recompilation.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [
+      "edge-of-time",
+      "gamedevelopment",
+      "graphics-programming",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rexglue-recomp",
+      "shattered-dimensions",
+      "spider-man",
+      "xenosrecomp"
+    ],
+    "pushed_at": "2026-10-30T17:57:22.000Z",
+    "archived": false
+  }
 }

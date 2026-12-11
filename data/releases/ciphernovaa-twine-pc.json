@@ -1,18 +1,44 @@
 {
   "repository": "CipherNovaa/twine-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5331100b8b6ef80939df3586142da13666114ac61b2e6401a293f54ec5e75d9b\"",
+  "fetched_at": "2026-12-11T13:08:27.889Z",
   "tag_name": "v0.1.4",
   "name": "v0.1.4",
   "published_at": "2026-12-05T07:54:24.000Z",
   "assets": [
     {
       "name": "twine-pc-v0.1.4-windows-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 12664795,
+      "digest": "sha256:5ef8af47375a1d9615e58578f1f43f2e309bf46e3c931a820fe7ca7039a225e0",
       "browser_download_url": "https://github.com/CipherNovaa/twine-pc/releases/download/v0.1.4/twine-pc-v0.1.4-windows-x86.zip",
       "platform": "windows"
+    },
+    {
+      "name": "twine-pc-v0.1.4-linux-x86.tar.gz",
+      "size": 19584077,
+      "digest": "sha256:cd8cb8606371b3710e13aeffbffc9c18657d068ab9460da1a3474e05905b008e",
+      "browser_download_url": "https://github.com/CipherNovaa/twine-pc/releases/download/v0.1.4/twine-pc-v0.1.4-linux-x86.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6d5522a2ad2e4e18154787703b54457c440ea9531b0cf379d5b2b8b2c2918301\"",
+    "fetched_at": "2026-12-11T07:26:47.312Z",
+    "description": "A Fan Remake of the Original PlayStation Classic \"007: The World is Not Enough\"",
+    "homepage": null,
+    "license": "MPL-2.0",
+    "topics": [
+      "c",
+      "decompilation",
+      "game-port",
+      "ghidra",
+      "playstation",
+      "ps1",
+      "reverse-engineering",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-05T07:53:59.000Z",
+    "archived": false
+  }
 }

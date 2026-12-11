@@ -1,25 +1,42 @@
 {
   "repository": "lucdubois/KnightOfLodisRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b9a121567860340503752d7db28cf8a0136fb5145f3e8c40f0f7b3177f9ec9fe\"",
+  "fetched_at": "2026-12-11T13:11:16.923Z",
   "tag_name": "v1.3.1",
-  "name": "v1.3.1",
+  "name": "Knight of Lodis Recomp 1.3.1",
   "published_at": "2026-12-08T04:17:50.000Z",
   "assets": [
     {
       "name": "KnightOfLodisRecomp-1.3.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 118237325,
+      "digest": "sha256:de577ac2bbf82bd2c37868c65ffcd7cbc4b1e7929f7a6caa322fcb81b2a00583",
       "browser_download_url": "https://github.com/lucdubois/KnightOfLodisRecomp/releases/download/v1.3.1/KnightOfLodisRecomp-1.3.1-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "KnightOfLodisRecomp-1.3.1-x86_64.AppImage",
+      "size": 118516216,
+      "digest": "sha256:1120850d73449dcffcf6ca3939670b01ae6f5927e0c030865bd5a2a1008a7d6b",
+      "browser_download_url": "https://github.com/lucdubois/KnightOfLodisRecomp/releases/download/v1.3.1/KnightOfLodisRecomp-1.3.1-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
       "name": "KnightOfLodisRecomp.apk",
-      "size": null,
-      "digest": null,
+      "size": 108998906,
+      "digest": "sha256:762082dafa3532173f75aa23bf6b75e6aec67cf153a72c5cd10de8f91cf830ba",
       "browser_download_url": "https://github.com/lucdubois/KnightOfLodisRecomp/releases/download/v1.3.1/KnightOfLodisRecomp.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a037f567b8f35c740323fbb3e24ddf7a6af129ff0c7f99996901a7b036071dd9\"",
+    "fetched_at": "2026-12-11T07:33:45.904Z",
+    "description": "A recomp project for Tactics Ogre: The Knight of Lodis, enhanced with modern features.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T04:14:46.000Z",
+    "archived": false
+  }
 }

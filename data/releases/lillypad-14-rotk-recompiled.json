@@ -1,18 +1,28 @@
 {
   "repository": "Lillypad-14/rotk-recompiled",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:10.156Z",
   "tag_name": "v0.3.3",
-  "name": "v0.3.3",
+  "name": "ROTK Recompiled v0.3.3",
   "published_at": "2026-11-09T03:16:36.000Z",
   "assets": [
     {
       "name": "ROTK-Recompiled-v0.3.3-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 64333884,
+      "digest": "sha256:d73c378ee72124ca46495d12583b5a1a560915ae749a9de6c5d6ac5ed3bf8799",
       "browser_download_url": "https://github.com/Lillypad-14/rotk-recompiled/releases/download/v0.3.3/ROTK-Recompiled-v0.3.3-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2a3ebe99068b9d0c1ae2719d13ffc4eabbb562c1064a6cd878ccd15ec0f67fd5\"",
+    "fetched_at": "2026-12-11T07:33:28.894Z",
+    "description": "Native PC recompilation of LOTR: Return of the King (GBA) with the ROTK Expanded mod built in: GBA limits removed, HD audio and icons, 60 fps, widescreen, split-screen co-op, Two Towers hero import",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-09T03:16:35.000Z",
+    "archived": false
+  }
 }

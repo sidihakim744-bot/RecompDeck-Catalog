@@ -1,18 +1,35 @@
 {
   "repository": "Zelkin1/fe-awakening-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4a5e8130f511070c9d1c0c37deeddbb5be6a2b6a2fcd5765e57959b42f839bcd\"",
+  "fetched_at": "2026-12-11T13:16:01.195Z",
   "tag_name": "v1.0.17",
   "name": "v1.0.17",
   "published_at": "2026-11-12T19:12:08.000Z",
   "assets": [
     {
       "name": "fe-awakening-launcher-v1.0.17-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9520461,
+      "digest": "sha256:3df141236556533a0a7ac53200c9d07a95f41b2ec43b85932e4f6bd2f6c5080d",
       "browser_download_url": "https://github.com/Zelkin1/fe-awakening-recomp/releases/download/v1.0.17/fe-awakening-launcher-v1.0.17-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "fe-awakening-launcher-v1.0.17-x86_64.AppImage",
+      "size": 10467832,
+      "digest": "sha256:dd59fd9dbbeccb4ffacb63966dbac6dbc34eb254cc5923b24fc8548d2d5ef24c",
+      "browser_download_url": "https://github.com/Zelkin1/fe-awakening-recomp/releases/download/v1.0.17/fe-awakening-launcher-v1.0.17-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c7dbb6d62beb458d6d67a6bc94e6fd65870d17135fe4cac6241e87ab35dcfb55\"",
+    "fetched_at": "2026-12-11T13:16:01.195Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-13T21:10:18.000Z",
+    "archived": false
+  }
 }

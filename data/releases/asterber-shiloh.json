@@ -1,18 +1,53 @@
 {
   "repository": "Asterber/shiloh",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"45da6c1d83db5d79d6d6eb59a0dffb2bf7337957494800ada097110042d74574\"",
+  "fetched_at": "2026-12-11T13:07:54.864Z",
   "tag_name": "v0.3.6",
-  "name": "v0.3.6",
+  "name": "Shiloh v0.3.6",
   "published_at": "2026-11-29T13:14:58.000Z",
   "assets": [
     {
       "name": "shiloh-v0.3.6-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3823027,
+      "digest": "sha256:aca288b6d66cae23eaabffc8482770767e1ce3df2968eb466ac3a751e0217ead",
       "browser_download_url": "https://github.com/Asterber/shiloh/releases/download/v0.3.6/shiloh-v0.3.6-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "shiloh-v0.3.6-linux-x86_64.tar.gz",
+      "size": 4628954,
+      "digest": "sha256:7a69f05d47c98bd6d1ad354feda887d95ba62fe90607d9b45226e83a0b1860a4",
+      "browser_download_url": "https://github.com/Asterber/shiloh/releases/download/v0.3.6/shiloh-v0.3.6-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "shiloh-v0.3.6-macos-universal.zip",
+      "size": 7360963,
+      "digest": "sha256:ebd53d082500625f461f5b850beaa0a6464a9dd6f92a762693711946fe92aabc",
+      "browser_download_url": "https://github.com/Asterber/shiloh/releases/download/v0.3.6/shiloh-v0.3.6-macos-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0649e87a30ac1136c38c1c32db82fd9296ef43cdf63c3cd660e5323d44756c1a\"",
+    "fetched_at": "2026-12-11T07:25:22.950Z",
+    "description": "Open-source engine that runs The X-Files Game (1998) on modern PCs and in the browser. Rust + SDL2 + WebAssembly.",
+    "homepage": null,
+    "license": "Apache-2.0",
+    "topics": [
+      "adventure-game",
+      "fmv",
+      "game-engine",
+      "game-preservation",
+      "point-and-click",
+      "reimplementation",
+      "rust",
+      "sdl2",
+      "webassembly",
+      "x-files"
+    ],
+    "pushed_at": "2026-11-29T13:08:00.000Z",
+    "archived": false
+  }
 }

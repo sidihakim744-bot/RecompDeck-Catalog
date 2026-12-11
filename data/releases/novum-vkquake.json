@@ -1,25 +1,41 @@
 {
   "repository": "Novum/vkQuake",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f1d6974cbf827361904ec4c3d89f5602f4db5b1a5d3d9fab0884723fb28342a8\"",
+  "fetched_at": "2026-12-11T13:12:16.682Z",
   "tag_name": "1.37.0",
-  "name": "1.37.0",
+  "name": "vkQuake 1.37.0 binaries",
   "published_at": "2026-10-12T03:36:06.000Z",
   "assets": [
     {
       "name": "vkQuake-1.37.0_windows_x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5762231,
+      "digest": "sha256:c2f9a6c591c119681ada626aed029719871790bd8208bbae08b58185b62a7d83",
       "browser_download_url": "https://github.com/Novum/vkQuake/releases/download/1.37.0/vkQuake-1.37.0_windows_x64.zip",
       "platform": "windows"
     },
     {
       "name": "vkQuake-1.37.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 9538040,
+      "digest": "sha256:abf8546316997d16b86fea242d90afc8203fecb9e5016d6262f7bec1f36a5a9e",
       "browser_download_url": "https://github.com/Novum/vkQuake/releases/download/1.37.0/vkQuake-1.37.0-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"51ce88aa9c85afafa87530a401b05bb7bd7f59515f901ff2e093cb53917a7856\"",
+    "fetched_at": "2026-12-11T07:36:14.484Z",
+    "description": "Vulkan Quake port based on QuakeSpasm",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "3d-graphics",
+      "gpu",
+      "hardware-acceleration",
+      "quake",
+      "vulkan"
+    ],
+    "pushed_at": "2026-11-29T19:42:05.000Z",
+    "archived": false
+  }
 }

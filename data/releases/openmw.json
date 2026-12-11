@@ -1,18 +1,50 @@
 {
   "repository": "OpenMW/openmw",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"adb04b7c3a39d23ae874b8f8a650e4c35029ae409f3552911d0be307034b2052\"",
+  "fetched_at": "2026-12-11T13:12:33.581Z",
   "tag_name": "openmw-0.51.0",
-  "name": "openmw-0.51.0",
+  "name": "OpenMW 0.51.0 Released!",
   "published_at": "2026-06-19T19:58:46.000Z",
   "assets": [
     {
       "name": "OpenMW-0.51.0-Windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 73331347,
+      "digest": "sha256:56f6ccda630860a3197fb10c802e047740ea92230474dc442a39674e227f9ce7",
       "browser_download_url": "https://github.com/OpenMW/openmw/releases/download/openmw-0.51.0/OpenMW-0.51.0-Windows-x64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "openmw-0.51.0-Linux-64Bit.tar.gz",
+      "size": 94444356,
+      "digest": "sha256:a39459e6adad06163eb0ffd4d80229e13aec8748211c3dfd5bf95c204ae68f0b",
+      "browser_download_url": "https://github.com/OpenMW/openmw/releases/download/openmw-0.51.0/openmw-0.51.0-Linux-64Bit.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenMW-0.51.0-macOS-arm64.dmg",
+      "size": 137461865,
+      "digest": "sha256:76bc0436413ed500dcd846a2cc3889711af948645bdd4eafd36ad16bc0c5615c",
+      "browser_download_url": "https://github.com/OpenMW/openmw/releases/download/openmw-0.51.0/OpenMW-0.51.0-macOS-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ffb3cd2fb0837a22812a9313810c9fd7041d24e2e3a6da0f285e0c7a00fab97f\"",
+    "fetched_at": "2026-12-11T07:36:56.720Z",
+    "description": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
+    "homepage": "https://gitlab.com/OpenMW/openmw",
+    "license": "GPL-3.0",
+    "topics": [
+      "c-plus-plus",
+      "foss",
+      "morrowind",
+      "open-source",
+      "openmw",
+      "rpg-engine",
+      "tes"
+    ],
+    "pushed_at": "2026-12-10T14:37:29.000Z",
+    "archived": false
+  }
 }

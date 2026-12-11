@@ -1,10 +1,49 @@
 {
   "repository": "tmcleroy/soulcalibur2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e2ffb8a0649a6d1234c814c54c5c2ac0c3d54ea014bf3546415aceca536ec9da\"",
+  "fetched_at": "2026-12-11T13:14:45.788Z",
   "tag_name": "v1.1.0",
   "name": "v1.1.0",
   "published_at": "2026-12-04T22:07:42.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "Soulcalibur2Recomp-windows-x64.zip",
+      "size": 27844774,
+      "digest": "sha256:856b1cf6388cc51b6d011b8e5edc3cf94012fa7e5b6a6cfca765d9cb3a594afc",
+      "browser_download_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.1.0/Soulcalibur2Recomp-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "Soulcalibur2Recomp-linux-x86_64.tar.gz",
+      "size": 34947686,
+      "digest": "sha256:0794471f185a5ea9f184cc84a92e5f601154a8f5aacb2c4b21eec02324c2e76b",
+      "browser_download_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.1.0/Soulcalibur2Recomp-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Soulcalibur2Recomp-macOS.zip",
+      "size": 24577814,
+      "digest": "sha256:6236592d10a62ab1e0b7eba0b21d925d4dc76044848f8b64763a6ce0657c7fcd",
+      "browser_download_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.1.0/Soulcalibur2Recomp-macOS.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "Soulcalibur2Recomp-android.apk",
+      "size": 15119952,
+      "digest": "sha256:0936e6d07786742320e5e32b2e0177017f261c83f2f0ae9a3163efbf1b7de105",
+      "browser_download_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.1.0/Soulcalibur2Recomp-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3332c32936ea06976e3e5f19e46f5a8ac79412814b05055795d87e76325c2cfc\"",
+    "fetched_at": "2026-12-11T07:42:23.298Z",
+    "description": "Soulcalibur II (Xbox) as a native port for macOS, Linux/Steam Deck and Windows, with Link and Heihachi from your own discs",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T07:40:28.000Z",
+    "archived": false
+  }
 }

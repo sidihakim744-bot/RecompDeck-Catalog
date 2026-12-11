@@ -1,18 +1,37 @@
 {
   "repository": "SSBUArena/ssbu-arena",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6a781c7dab9f6841a30ad5d78ff0a15e10479fbaee1ca8218276c92ca0f74141\"",
+  "fetched_at": "2026-12-11T13:14:04.647Z",
   "tag_name": "v0.2.86",
-  "name": "v0.2.86",
+  "name": "SSBU Arena 0.2.86",
   "published_at": "2026-12-09T11:58:37.000Z",
   "assets": [
     {
       "name": "SSBU-Arena.exe",
-      "size": null,
-      "digest": null,
+      "size": 2272768,
+      "digest": "sha256:fc564719bce6e27caecb3d9d829fddd7b1457c52a06122d265d1935b63e4c709",
       "browser_download_url": "https://github.com/SSBUArena/ssbu-arena/releases/download/v0.2.86/SSBU-Arena.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9327baed71754a93538f2f78c66504a77332da0b285d82b8457e12d30bb13bd3\"",
+    "fetched_at": "2026-12-11T07:40:42.069Z",
+    "description": "Super Smash Bros. Ultimate on PC for competitive online play: rollback netcode through a relay server, a competitive 1v1 mode and a launcher that sets it all up. Bring your own copy of the game.",
+    "homepage": "https://www.ssbuarena.com",
+    "license": "GPL-3.0",
+    "topics": [
+      "competitive",
+      "launcher",
+      "netcode",
+      "rollback-netcode",
+      "smash-ultimate",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-09T11:58:33.000Z",
+    "archived": false
+  }
 }

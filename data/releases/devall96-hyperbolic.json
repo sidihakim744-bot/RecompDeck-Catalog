@@ -1,18 +1,49 @@
 {
   "repository": "devall96/Hyperbolic",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"52070fd1c37b433ddf57b52e012fbea1111975254ddc0042ed34503d1b1266d6\"",
+  "fetched_at": "2026-12-11T13:08:54.917Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Hyperbolic 0.1.1",
   "published_at": "2026-12-01T21:59:20.000Z",
   "assets": [
     {
       "name": "Hyperbolic-0.1.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 87612090,
+      "digest": "sha256:f3f873d6542628ebd25677692d4b853c352e0ae99e17d37d87f13fd3e44d0a61",
       "browser_download_url": "https://github.com/devall96/Hyperbolic/releases/download/v0.1.1/Hyperbolic-0.1.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Hyperbolic-0.1.1-linux-x86_64.AppImage",
+      "size": 68540920,
+      "digest": "sha256:e5ac11ee38437459b3c96ef42784e611be81227fd6a134ebb62f5b5d30867da4",
+      "browser_download_url": "https://github.com/devall96/Hyperbolic/releases/download/v0.1.1/Hyperbolic-0.1.1-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "hyperbolic-0.1.1-macos-arm64.zip",
+      "size": 76074354,
+      "digest": "sha256:784cd7ce5a36741edea8edde58f71fab987e79599499d27cd4bb02422f06c70a",
+      "browser_download_url": "https://github.com/devall96/Hyperbolic/releases/download/v0.1.1/hyperbolic-0.1.1-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dbe8129279a4cbe6fd652884389d5ecf0e59a8b0b9959599f51d46d761beb7fc\"",
+    "fetched_at": "2026-12-11T07:27:51.245Z",
+    "description": "Dragon Ball Z: The Legacy of Goku, The Legacy of Goku II and Buu's Fury on PC from one launcher, as static recompilations with enhanced audio, HQx upscaling, widescreen, save states, rewind and controller support. Bring your own ROMs and BIOS.",
+    "homepage": "https://devall96.github.io/Hyperbolic/",
+    "license": null,
+    "topics": [
+      "gba",
+      "gbarecomp",
+      "pc-port",
+      "recompilation",
+      "recomplauncher",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-08T06:08:56.000Z",
+    "archived": false
+  }
 }

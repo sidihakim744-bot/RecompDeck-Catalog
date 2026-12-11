@@ -1,10 +1,49 @@
 {
   "repository": "matt-pulsipher/GT3-revisited",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"803d5443cc646af5e5684435d4da56df87381e3f9547a6dbbdadd15f8e482320\"",
+  "fetched_at": "2026-12-11T13:11:30.017Z",
   "tag_name": "v0.9.5",
-  "name": "v0.9.5",
+  "name": "GT3 Revisited v0.9.5",
   "published_at": "2026-12-08T05:03:01.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "gt3r-windows-x64.zip",
+      "size": 10825597,
+      "digest": "sha256:1f366e48c29ff528a1973c6d66d0ca04729942917bc5069a2e6bdaaaa449e8a5",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.5/gt3r-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "gt3r-linux-x86_64.tar.gz",
+      "size": 14499437,
+      "digest": "sha256:8ffdbbb6abbd1d5849faf656bf17ddb91824f8cb67bfa77e0a6960c7f66bc6d1",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.5/gt3r-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "gt3r-macos-arm64.zip",
+      "size": 11208534,
+      "digest": "sha256:95b00eeffea7dabffc0cb1cfc71eb3de686be63498b852040883949fbb9a9697",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.5/gt3r-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "gt3r-android.apk",
+      "size": 32280677,
+      "digest": "sha256:151022007075a086d2e8b45a04acedb11959f90d9de4535f4d13d6341298e757",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.5/gt3r-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"881552aed755f27d783e9129c52a0818b86ccd40c127d96531a7d52c560be2c6\"",
+    "fetched_at": "2026-12-11T07:34:15.988Z",
+    "description": "Gran Turismo 3 A-Spec engine reimplementation for modern platforms (bring your own disc)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T07:10:33.000Z",
+    "archived": false
+  }
 }

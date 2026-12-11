@@ -1,18 +1,35 @@
 {
   "repository": "perfect-dark-pc-port/perfect_dark",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"233af3bbe7e9827b0da05f6675816bf21aaa955c708b0df29d3c7fd80e71f483\"",
+  "fetched_at": "2026-12-11T13:12:49.423Z",
   "tag_name": "ci-dev-build",
-  "name": "ci-dev-build",
+  "name": "Latest automatic build (port branch)",
   "published_at": "2024-05-14T09:41:23.000Z",
   "assets": [
     {
       "name": "pd-i686-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 25147137,
+      "digest": "sha256:685eb52755e4f71269a1af7ccc76f5f5921c211a4624572e3e0b91bd0afe4ab7",
       "browser_download_url": "https://github.com/perfect-dark-pc-port/perfect_dark/releases/download/ci-dev-build/pd-i686-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "io.github.fgsfdsfgs.perfect_dark.flatpak",
+      "size": 1519088,
+      "digest": "sha256:e5b6cf50e10197a502f433c822ec0a2c7fb60005b062e528767e383b4f073eee",
+      "browser_download_url": "https://github.com/perfect-dark-pc-port/perfect_dark/releases/download/ci-dev-build/io.github.fgsfdsfgs.perfect_dark.flatpak",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b46ade8aa2b0bf02d02772ff4856931b300bf75a8b9ca5dae6b476172a71a3e3\"",
+    "fetched_at": "2026-12-11T07:37:34.984Z",
+    "description": "work in progress port of n64decomp/perfect_dark to modern platforms",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-27T20:20:09.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "DrEvil-TitaniumHelix/star-command-remake",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"30203c50e5aed3ad7e1952764f3981c353eb0e0e3ddf03c2a9e09b22bc1f42dc\"",
+  "fetched_at": "2026-12-11T13:09:08.171Z",
   "tag_name": "v0.1.8-beta",
-  "name": "v0.1.8-beta",
+  "name": "Star Command remake v0.1.8-beta",
   "published_at": "2026-11-25T14:01:56.000Z",
   "assets": [
     {
       "name": "star-command-remake-0.1.8-beta-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 532689,
+      "digest": "sha256:5a1d8b5c0b5e88df482be1f663d860bb9c5fd46bcd34815565f89f987d980eee",
       "browser_download_url": "https://github.com/DrEvil-TitaniumHelix/star-command-remake/releases/download/v0.1.8-beta/star-command-remake-0.1.8-beta-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ffc41145660a4be65e46705052425801fc6bf30136cd66c1adfabb00e0665b61\"",
+    "fetched_at": "2026-12-11T07:28:20.249Z",
+    "description": "Star Command (SSI, 1988) rebuilt in the browser from a full decode. Bring your own copy. Beta.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-25T14:01:52.000Z",
+    "archived": false
+  }
 }

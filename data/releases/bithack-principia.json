@@ -1,32 +1,53 @@
 {
   "repository": "Bithack/principia",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"93f37a55582ab712499cec96a30aeb4bb511a6193879f862152e6cb5a1e6513a\"",
+  "fetched_at": "2026-12-11T13:08:06.597Z",
   "tag_name": "2026.10.22",
   "name": "2026.10.22",
   "published_at": "2026-10-22T15:11:16.000Z",
   "assets": [
     {
       "name": "principia_2026.10.22_win64.7z",
-      "size": null,
-      "digest": null,
+      "size": 16764136,
+      "digest": "sha256:4e54d04e5447a9a95e319096d568490c9731ba26d44bab6b5ea12285e63336d6",
       "browser_download_url": "https://github.com/Bithack/principia/releases/download/2026.10.22/principia_2026.10.22_win64.7z",
       "platform": "windows"
     },
     {
       "name": "principia_2026.10.22_x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 19565048,
+      "digest": "sha256:e9e79efaeeb75ab943d15e5b64a6437352a463f47b8436e7d00c49ded92fb813",
       "browser_download_url": "https://github.com/Bithack/principia/releases/download/2026.10.22/principia_2026.10.22_x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "principia_2026.10.22.apk",
-      "size": null,
-      "digest": null,
+      "size": 30141842,
+      "digest": "sha256:5056a1f4ed2f5354468b69117fcf5af64f49f33e48e99a80c517e733704f9ca3",
       "browser_download_url": "https://github.com/Bithack/principia/releases/download/2026.10.22/principia_2026.10.22.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e8e54406d5f0ca9c165ff18021ba97d1ed97ce39c274f35c2d1219b3b844f769\"",
+    "fetched_at": "2026-12-11T07:25:53.366Z",
+    "description": "Open source physics-based sandbox game with electronic circuitry, mechanics, robots, puzzles, Lua scripting and more.",
+    "homepage": "https://principia-web.se",
+    "license": null,
+    "topics": [
+      "android",
+      "cpp",
+      "game",
+      "linux",
+      "lua",
+      "physics-simulation",
+      "sandbox-game",
+      "sdl3",
+      "simulation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-07T22:20:10.000Z",
+    "archived": false
+  }
 }

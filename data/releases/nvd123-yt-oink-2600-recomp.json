@@ -1,32 +1,42 @@
 {
   "repository": "nvd123-YT/Oink-2600-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"66845b8e5144343927842bb42c3548992c0271a8f548e88991eae2d222e3603b\"",
+  "fetched_at": "2026-12-11T13:12:19.154Z",
   "tag_name": "v1.16",
-  "name": "v1.16",
+  "name": "Oink! Atari 2600 Recomp v1.16",
   "published_at": "2026-12-10T02:57:34.000Z",
   "assets": [
     {
       "name": "Oink-2600-Recomp-v1.16-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 2966016,
+      "digest": "sha256:23a4536284fa6f84fd2d86dc4698db3a307d7d1befa583c473fbe9853b3799ba",
       "browser_download_url": "https://github.com/nvd123-YT/Oink-2600-Recomp/releases/download/v1.16/Oink-2600-Recomp-v1.16-windows-x64.exe",
       "platform": "windows"
     },
     {
       "name": "Oink-2600-Recomp-v1.16-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 2726392,
+      "digest": "sha256:79b5e338f8c7b4ee5cc39a7095ac1de785e664efbc95b2607c914f0ccb6eee31",
       "browser_download_url": "https://github.com/nvd123-YT/Oink-2600-Recomp/releases/download/v1.16/Oink-2600-Recomp-v1.16-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "Oink-2600-Recomp-v1.16-macos-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 1798824,
+      "digest": "sha256:d14c8cc604ff67c6c2cac971a0be7cfee9ac3933b0cb5a3e36ac5a2ca070e82a",
       "browser_download_url": "https://github.com/nvd123-YT/Oink-2600-Recomp/releases/download/v1.16/Oink-2600-Recomp-v1.16-macos-arm64.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5a68740c43c469ff8e7198dbeee15fbdecebd663c29c9740951f605db76d9251\"",
+    "fetched_at": "2026-12-11T07:36:20.761Z",
+    "description": "First ever 2600 Recomp. Finally, I am the first for something!",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T02:57:33.000Z",
+    "archived": false
+  }
 }

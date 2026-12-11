@@ -1,18 +1,28 @@
 {
   "repository": "zer0ducksgiven/PGR4-ReGPU",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b4080cab2150656ba0f386fe08798b917fe2e8451c67446c440b089689318eb0\"",
+  "fetched_at": "2026-12-11T13:16:03.147Z",
   "tag_name": "v0.5.4",
-  "name": "v0.5.4",
+  "name": "0.5.4",
   "published_at": "2026-12-06T22:57:07.000Z",
   "assets": [
     {
       "name": "PGR4-0.5.4-patch.zip",
-      "size": null,
-      "digest": null,
+      "size": 62336626,
+      "digest": "sha256:5bc65879cbc813eacf1213ee1b4cdb0d1fab5f8158c4f0d216eacab1698415eb",
       "browser_download_url": "https://github.com/zer0ducksgiven/PGR4-ReGPU/releases/download/v0.5.4/PGR4-0.5.4-patch.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e66d1ef66f780abd5aa368b7c3993222f5469ee5b7c91ac7a132a6b81bde9262\"",
+    "fetched_at": "2026-12-11T13:16:03.147Z",
+    "description": "Project Gotham Racing 4 PC port on ReGPU (XenonRecomp)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-06T22:57:06.000Z",
+    "archived": false
+  }
 }

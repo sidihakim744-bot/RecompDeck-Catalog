@@ -1,32 +1,42 @@
 {
   "repository": "NoneGiven/MphRead",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d3909ffb1211cd873626ed424f4ed15f3a3de1175106b7b89e273a5f543167c1\"",
+  "fetched_at": "2026-12-11T13:12:14.958Z",
   "tag_name": "0.35.0.0",
   "name": "0.35.0.0",
   "published_at": "2026-06-07T23:55:09.000Z",
   "assets": [
     {
       "name": "MphRead-0.35.0.0-win-dbg.zip",
-      "size": null,
-      "digest": null,
+      "size": 36708794,
+      "digest": "sha256:c6adcfdd494aa6aba8ea4cab8c218f392113c3833011d22899ad7ae79ea9b138",
       "browser_download_url": "https://github.com/NoneGiven/MphRead/releases/download/0.35.0.0/MphRead-0.35.0.0-win-dbg.zip",
       "platform": "windows"
     },
     {
       "name": "MphRead-0.35.0.0-linux-dbg.zip",
-      "size": null,
-      "digest": null,
+      "size": 35153095,
+      "digest": "sha256:b90d32237d967af3356bcfc3f4648456e9c0ff5d73d82521d28a3e20963924d1",
       "browser_download_url": "https://github.com/NoneGiven/MphRead/releases/download/0.35.0.0/MphRead-0.35.0.0-linux-dbg.zip",
       "platform": "linux"
     },
     {
       "name": "MphRead-0.35.0.0-macos-dbg.zip",
-      "size": null,
-      "digest": null,
+      "size": 34783159,
+      "digest": "sha256:58360286a06bf4b7d164a2d9d714a7f9032b30cf3348ac7584a643f9efd4d353",
       "browser_download_url": "https://github.com/NoneGiven/MphRead/releases/download/0.35.0.0/MphRead-0.35.0.0-macos-dbg.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4dacb1a28c37e0982f673789f50d488afd55763f33710707c87a1c5315c403ce\"",
+    "fetched_at": "2026-12-11T07:36:09.912Z",
+    "description": "MPH game port. Originally a model reader and viewer.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-14T20:53:32.000Z",
+    "archived": false
+  }
 }

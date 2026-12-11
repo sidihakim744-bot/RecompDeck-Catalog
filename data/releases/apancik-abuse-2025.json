@@ -1,18 +1,35 @@
 {
   "repository": "apancik/Abuse_2025",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e63d6245182a87ffc9fdf93a48dd3a42b8e409096ace9689a40455f9ba7de511\"",
+  "fetched_at": "2026-12-11T13:07:48.589Z",
   "tag_name": "2025.1.0",
   "name": "2025.1.0",
   "published_at": "2025-01-17T16:24:00.000Z",
   "assets": [
     {
       "name": "abuse-2025.1.0-win32-x64.zip",
-      "size": null,
+      "size": 10668571,
       "digest": null,
       "browser_download_url": "https://github.com/apancik/Abuse_2025/releases/download/2025.1.0/abuse-2025.1.0-win32-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "abuse-2025.1.0-macos-universal.zip",
+      "size": 18987249,
+      "digest": null,
+      "browser_download_url": "https://github.com/apancik/Abuse_2025/releases/download/2025.1.0/abuse-2025.1.0-macos-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f5860c4d9e465da83744bfdb16593a21e6a61409f2ae8d3c65723bde8bec4f45\"",
+    "fetched_at": "2026-12-11T07:25:07.549Z",
+    "description": "Abuse 2025 is a modern port of the original game from 1995/1996, updated to run on modern systems and with new features like high-resolution graphics, controller support, and more.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-03-25T23:48:54.000Z",
+    "archived": false
+  }
 }

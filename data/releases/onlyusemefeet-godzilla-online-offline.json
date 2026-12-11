@@ -1,18 +1,28 @@
 {
   "repository": "ONLYUSEmeFEET/godzilla-online-offline",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2845fc4ef088f25721103d3175178b1de1ed4c4f9effd4791edc9b40886643ff\"",
+  "fetched_at": "2026-12-11T13:12:29.863Z",
   "tag_name": "v0.4.5",
-  "name": "v0.4.5",
+  "name": "Godzilla Online v0.71 Offline Edition (v0.4.5)",
   "published_at": "2026-12-06T23:39:35.000Z",
   "assets": [
     {
       "name": "godzilla-online-offline-v0.4.5-windows-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 665591,
+      "digest": "sha256:b4a0adad0840a4d9d076aa4297081a34d1a29888085868902a25e1a7e2e99fbd",
       "browser_download_url": "https://github.com/ONLYUSEmeFEET/godzilla-online-offline/releases/download/v0.4.5/godzilla-online-offline-v0.4.5-windows-x86.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"837b9a814ad873004b46457ccbeb86f626ec6705f5ec7aaea881f794f015ce3a\"",
+    "fetched_at": "2026-12-11T07:36:47.659Z",
+    "description": "Godzilla Online (1998) v0.71 - Offline-Only Preservation, Engine Fixes, Bot AI & Game Modes",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T02:11:20.000Z",
+    "archived": false
+  }
 }

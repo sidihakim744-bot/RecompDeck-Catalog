@@ -1,18 +1,42 @@
 {
   "repository": "PlasticCog/Vette2026",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2890e80159ebfb789f5b9827c915c5282cc2b7b089e2f7aeed0e4a4f40e24245\"",
+  "fetched_at": "2026-12-11T13:12:54.979Z",
   "tag_name": "v0.10.0",
-  "name": "v0.10.0",
+  "name": "VETTE! 2026 0.10.0",
   "published_at": "2026-10-12T23:32:13.000Z",
   "assets": [
     {
       "name": "vette2026-0.10.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3981389,
+      "digest": "sha256:c41ddf663581959b9e63252ab4938cf71f8d49f11bc9f8acdd820e8b34190b75",
       "browser_download_url": "https://github.com/PlasticCog/Vette2026/releases/download/v0.10.0/vette2026-0.10.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "vette2026-0.10.0-linux-x64.tar.gz",
+      "size": 8497506,
+      "digest": "sha256:b11a3161adf671b9e0654b8fa975d97b3740bdc3495bf2ac292773b83132deb9",
+      "browser_download_url": "https://github.com/PlasticCog/Vette2026/releases/download/v0.10.0/vette2026-0.10.0-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "vette2026-0.10.0-macos-universal.zip",
+      "size": 8514337,
+      "digest": "sha256:3864e98e919cef31708b57de57e82c53fa62f465118d84dfc059ff9a189ab15b",
+      "browser_download_url": "https://github.com/PlasticCog/Vette2026/releases/download/v0.10.0/vette2026-0.10.0-macos-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e187f6c5bf2ba6dd3981a501b90da85d58cb03a322834aac35f3d2bb778c6bd9\"",
+    "fetched_at": "2026-12-11T07:37:48.697Z",
+    "description": "Vette! Source Port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-12T23:24:31.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "k4zmu2a/SpaceCadetPinball",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a97fa8ba69660130a9c5bdceda276fa90c1c839796072f20c5465c582437472d\"",
+  "fetched_at": "2026-12-11T13:10:48.180Z",
   "tag_name": "Release_2.1.0",
-  "name": "Release_2.1.0",
+  "name": "V2.1.0",
   "published_at": "2023-10-16T06:31:47.000Z",
   "assets": [
     {
       "name": "SpaceCadetPinballx64Win.zip",
-      "size": null,
+      "size": 1495776,
       "digest": null,
       "browser_download_url": "https://github.com/k4zmu2a/SpaceCadetPinball/releases/download/Release_2.1.0/SpaceCadetPinballx64Win.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SpaceCadetPinballMac.zip",
+      "size": 5392736,
+      "digest": null,
+      "browser_download_url": "https://github.com/k4zmu2a/SpaceCadetPinball/releases/download/Release_2.1.0/SpaceCadetPinballMac.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bb94e7f0fcf8835b502b27375d7bc846272c0db55506865fc2c962b2d2b08455\"",
+    "fetched_at": "2026-12-11T07:32:36.747Z",
+    "description": "Decompilation of 3D Pinball for Windows – Space Cadet",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2024-08-21T06:56:55.000Z",
+    "archived": false
+  }
 }

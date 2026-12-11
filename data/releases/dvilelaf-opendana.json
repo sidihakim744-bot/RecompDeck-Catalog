@@ -1,32 +1,42 @@
 {
   "repository": "dvilelaf/opendana",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"99cbb23df0a448974ad30e659b0ab9bc5fa3dc8c06da89dc279606d2cf7f1f74\"",
+  "fetched_at": "2026-12-11T13:09:12.649Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "OpenDana 1.0",
   "published_at": "2026-10-12T12:46:32.000Z",
   "assets": [
     {
       "name": "opendana-1.0.0-Windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8349898,
+      "digest": "sha256:d8e44a8ab437661c87596935a84037a34714cb3ff138ded5095ab8671bb67c05",
       "browser_download_url": "https://github.com/dvilelaf/opendana/releases/download/v1.0.0/opendana-1.0.0-Windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "opendana-1.0.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 18639240,
+      "digest": "sha256:dd37df8f5f9b3c66c6286b51754a15c6e97d1d7ea1a23afc915465980d9bc657",
       "browser_download_url": "https://github.com/dvilelaf/opendana/releases/download/v1.0.0/opendana-1.0.0-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "opendana-1.0.0-macOS-universal.dmg",
-      "size": null,
-      "digest": null,
+      "size": 9741016,
+      "digest": "sha256:b1cf43c126c43452c7d0a9fdbe508ccc0b4bf95fac56b0b3d903d16e52d3137f",
       "browser_download_url": "https://github.com/dvilelaf/opendana/releases/download/v1.0.0/opendana-1.0.0-macOS-universal.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3bfb9161884ada82ecb9179b7b221fb38b1070fdc28ecba0c27b824b69c10f25\"",
+    "fetched_at": "2026-12-11T07:28:31.291Z",
+    "description": "Native, moddable C11 reimplementation of Solomon's Key 2, the NES puzzle game also released as Fire 'n Ice. Needs your own copy of the European ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-27T15:31:18.000Z",
+    "archived": false
+  }
 }

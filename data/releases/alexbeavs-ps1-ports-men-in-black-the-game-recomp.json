@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/men-in-black-the-game-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9cddca6d11f680b32a47ab645290b500891bc5da88ba089d38a9a9784fb3588d\"",
+  "fetched_at": "2026-12-11T13:07:35.859Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "men-in-black-the-game- Recompiled v0.3.8",
   "published_at": "2026-11-15T16:44:06.000Z",
   "assets": [
     {
       "name": "Men-in-Black-The-Game-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47973448,
+      "digest": "sha256:2ceef0aacc9a6e8b6ee1ada638b2e38af0641532f65edca74f1cc6082d91a24c",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/men-in-black-the-game-recomp/releases/download/v0.3.8/Men-in-Black-The-Game-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Men-in-Black-The-Game-Recomp-0.3.8-linux-x64.zip",
+      "size": 45778766,
+      "digest": "sha256:c23981258432c861e5a2476ceda8ec238ae950a5cc8113de667e948aee3644e6",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/men-in-black-the-game-recomp/releases/download/v0.3.8/Men-in-Black-The-Game-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Men-in-Black-The-Game-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43059246,
+      "digest": "sha256:c08e2daff072f187d9c957bf78eb1583f804429d11be50b648997d071496d50f",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/men-in-black-the-game-recomp/releases/download/v0.3.8/Men-in-Black-The-Game-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"38fb82fea2f9dd1a8a4f933a4f119dfd18d824e8e37a4c98c31e90acc0468eea\"",
+    "fetched_at": "2026-12-11T07:24:38.095Z",
+    "description": "Source-only Windows setup host for Men in Black: The Game; Wave 2 release draft.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:21:56.000Z",
+    "archived": false
+  }
 }

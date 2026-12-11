@@ -1,18 +1,45 @@
 {
   "repository": "Mabec-games/Conker-Recomped-and-Reloaded",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"720bd4a8939704aff89e7ed2f2b55383b6d390831152512c074b9fae1c98c10f\"",
+  "fetched_at": "2026-12-11T13:11:19.575Z",
   "tag_name": "v1.4.3",
   "name": "v1.4.3",
   "published_at": "2026-11-16T09:16:55.000Z",
   "assets": [
     {
       "name": "ConkerRecompedReloaded-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 139078964,
+      "digest": "sha256:61c109603fc73cdcbbdb5b1a52420083d69966ae382641e2d25a742d1053db6a",
       "browser_download_url": "https://github.com/Mabec-games/Conker-Recomped-and-Reloaded/releases/download/v1.4.3/ConkerRecompedReloaded-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ConkerRecompedReloaded-x86_64.AppImage",
+      "size": 133270008,
+      "digest": "sha256:04862ddbfc2ae1a66db5b00f5ef3503053afbaff9acb89ef7a752df02e7fe3bf",
+      "browser_download_url": "https://github.com/Mabec-games/Conker-Recomped-and-Reloaded/releases/download/v1.4.3/ConkerRecompedReloaded-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f5a00202f6df4e51ac3de6b01fee3733e8308b27e4b52824b74d6dd911efd8e9\"",
+    "fetched_at": "2026-12-11T07:33:52.793Z",
+    "description": "Conker: Live & Reloaded (Xbox) on Windows & Linux: a native recompilation with a launcher that builds it from your own disc, widescreen up to 240 FPS, enhancements, and online play with room codes.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "appimage",
+      "conker",
+      "linux",
+      "native-port",
+      "netplay",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-11-16T11:01:00.000Z",
+    "archived": false
+  }
 }

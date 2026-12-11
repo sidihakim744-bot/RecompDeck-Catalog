@@ -1,18 +1,35 @@
 {
   "repository": "Runig006/And-Beyond",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"72c4ad8a247c482c4f0b102d7a4b45386c98dd0debf47e69916cb01a9c51a004\"",
+  "fetched_at": "2026-12-11T13:13:27.477Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "…& Beyond 1.1",
   "published_at": "2026-10-17T18:01:39.000Z",
   "assets": [
     {
       "name": "BuzzSetup.exe",
-      "size": null,
-      "digest": null,
+      "size": 5643264,
+      "digest": "sha256:d1de35f516b1e5565f69c92dd79347c159c916ad9846b05d0368a2af032255fe",
       "browser_download_url": "https://github.com/Runig006/And-Beyond/releases/download/v1.1/BuzzSetup.exe",
       "platform": "windows"
+    },
+    {
+      "name": "ffmpeg-9.0.2.tar.xz",
+      "size": 12040788,
+      "digest": "sha256:8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e",
+      "browser_download_url": "https://github.com/Runig006/And-Beyond/releases/download/v1.1/ffmpeg-9.0.2.tar.xz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c7bcdef8fbf85602a784aa55d5fe38463c04b0c9862ed569fa28e09ae18cf71f\"",
+    "fetched_at": "2026-12-11T07:39:10.029Z",
+    "description": "Unofficial fan patch for the PC game Buzz Lightyear of Star Command (2000): Direct3D 11 engine, 60 fps, any resolution and widescreen, gamepad support and a modern installer for Windows 10/11. No game files included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-17T18:26:28.000Z",
+    "archived": false
+  }
 }

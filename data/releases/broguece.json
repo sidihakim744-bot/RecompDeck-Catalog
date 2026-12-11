@@ -1,18 +1,47 @@
 {
   "repository": "BrogueCE/BrogueCE",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7f9b0776a42cd71dd721a4b0ddd044a1c330d6857d1024a7b536d83a6003f499\"",
+  "fetched_at": "2026-12-11T13:08:12.125Z",
   "tag_name": "v1.16",
-  "name": "v1.16",
+  "name": "1.16",
   "published_at": "2026-12-07T13:53:26.000Z",
   "assets": [
     {
       "name": "BrogueCE-v1.16-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1833189,
+      "digest": "sha256:035bcc5f0ec591a6c1c187c404829e8dc52babc35502606a974009d81a80538b",
       "browser_download_url": "https://github.com/BrogueCE/BrogueCE/releases/download/v1.16/BrogueCE-v1.16-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BrogueCE-v1.16-linux-x86_64.zip",
+      "size": 943671,
+      "digest": "sha256:7ca9a1846499ab82fa6272c6d3121e4dc2c85c41500ae40fc897bb6fa3a355ce",
+      "browser_download_url": "https://github.com/BrogueCE/BrogueCE/releases/download/v1.16/BrogueCE-v1.16-linux-x86_64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "BrogueCE-v1.16-macos-arm64.zip",
+      "size": 7004961,
+      "digest": "sha256:b549ace880a4b61b2b56160de869513f7fafa842e6276cc0c81315e04315fcd4",
+      "browser_download_url": "https://github.com/BrogueCE/BrogueCE/releases/download/v1.16/BrogueCE-v1.16-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"58127ea47ef7be9f4b72948a2d234ad731f1062882f156d8f0fc1a5e6dd8c297\"",
+    "fetched_at": "2026-12-11T07:26:08.166Z",
+    "description": "Brogue: Community Edition - a community-led fork of the much-loved minimalist roguelike game",
+    "homepage": "https://sites.google.com/site/broguegame/",
+    "license": "AGPL-3.0",
+    "topics": [
+      "brogue",
+      "dungeon",
+      "game",
+      "roguelike"
+    ],
+    "pushed_at": "2026-12-07T13:53:25.000Z",
+    "archived": false
+  }
 }

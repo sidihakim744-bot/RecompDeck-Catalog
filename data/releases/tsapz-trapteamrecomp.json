@@ -1,18 +1,37 @@
 {
   "repository": "tsapZ/TrapTeamRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.9.0-beta.9",
-  "name": "v0.9.0-beta.9",
-  "published_at": "2026-12-10T09:02:57.000Z",
+  "fetched_at": "2026-12-11T13:14:53.880Z",
+  "tag_name": "v0.10.0-beta.1",
+  "name": "Trap Team Recompiled 0.10.0-beta.1",
+  "published_at": "2026-12-11T09:33:58.000Z",
   "assets": [
     {
-      "name": "TrapTeamRecompSetup-0.9.0-beta.9.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.9.0-beta.9/TrapTeamRecompSetup-0.9.0-beta.9.exe",
+      "name": "TrapTeamRecompSetup-0.10.0-beta.1.exe",
+      "size": 17147305,
+      "digest": "sha256:2ebb6db6054a709f51f56dc288c0c09ed9a886b889f5ca495d49c92794a2f76d",
+      "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.10.0-beta.1/TrapTeamRecompSetup-0.10.0-beta.1.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"91ededee01650727494490d28632e3267a0e3c0aa5e42bb532c55dacea27cdf3\"",
+    "fetched_at": "2026-12-11T07:42:39.588Z",
+    "description": "Unofficial native Windows port of Skylanders: Trap Team (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "pc-port",
+      "portal-of-power",
+      "recompilation",
+      "rexglue",
+      "skylanders",
+      "static-recompilation",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-10T09:02:56.000Z",
+    "archived": false
+  }
 }

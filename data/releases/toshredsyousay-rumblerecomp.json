@@ -1,18 +1,37 @@
 {
   "repository": "ToShredsYouSay/RumbleRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:14:48.619Z",
   "tag_name": "v0.8.1-beta",
-  "name": "v0.8.1-beta",
+  "name": "Beta 0.8.1",
   "published_at": "2026-10-20T06:31:58.000Z",
   "assets": [
     {
       "name": "RumbleRecomp-Beta0.8.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 102377899,
+      "digest": "sha256:7ab8e7c10148e55e549d6855728f0f68feeb388d92eeb0f28f7d5d8848c52e73",
       "browser_download_url": "https://github.com/ToShredsYouSay/RumbleRecomp/releases/download/v0.8.1-beta/RumbleRecomp-Beta0.8.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"96b2f70c1039d503574b0467ba58232ff90d684f1fb8480f99eb57bb2a440a2a\"",
+    "fetched_at": "2026-12-11T07:42:31.035Z",
+    "description": "A native Windows version of a 2009 WiiWare game, built on your own PC from your own copy.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "dolphin-emulator",
+      "game-port",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "wii",
+      "wiiware",
+      "windows"
+    ],
+    "pushed_at": "2026-10-20T06:31:58.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Cioscos/nfs-carbon-ce-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"da814a01490ad8c9ec0244e3a22210aede9e07de4ae8d2e9abc5dcf0efe5b85c\"",
+  "fetched_at": "2026-12-11T13:08:27.709Z",
   "tag_name": "v0.761",
-  "name": "v0.761",
+  "name": "v0.761 – European edition",
   "published_at": "2026-11-24T08:21:38.000Z",
   "assets": [
     {
       "name": "NFS-Carbon-CE-Recompiled-v0.761-Europe-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 23257845,
+      "digest": "sha256:e7d0920ceaa9879b8adca72242823e058d93e171fdc48789da58ffc7ae8b5c00",
       "browser_download_url": "https://github.com/Cioscos/nfs-carbon-ce-recomp/releases/download/v0.761/NFS-Carbon-CE-Recompiled-v0.761-Europe-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aae9acc85ad6a0e1b394fb4d00568995a1d71b4e5e5ece947f51ef8fdbace1b5\"",
+    "fetched_at": "2026-12-11T07:26:46.840Z",
+    "description": "Need for Speed: Carbon Collector's Edition (Xbox 360) statically recompiled for PC with the ReXGlue SDK. Bring your own disc image.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-24T08:53:31.000Z",
+    "archived": false
+  }
 }

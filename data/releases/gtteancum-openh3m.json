@@ -1,18 +1,28 @@
 {
   "repository": "GTTeancum/OpenH3M",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a5be0b8c7667906b9aa703ed7bed0d8bb96b11bee965141c15312a136e7b29b9\"",
+  "fetched_at": "2026-12-11T13:09:52.083Z",
   "tag_name": "beta-0.8",
-  "name": "beta-0.8",
+  "name": "Spartan beta 0.8",
   "published_at": "2026-08-17T01:43:47.000Z",
   "assets": [
     {
       "name": "OpenH3M-beta-0.8-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 25386674,
+      "digest": "sha256:785214d6d428a7651e9243c47de408b09dbce3c6213ed44c114d828a9dea0e21",
       "browser_download_url": "https://github.com/GTTeancum/OpenH3M/releases/download/beta-0.8/OpenH3M-beta-0.8-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a638567a2863bea3c402de555bf0aeda05fa54a56a79d91ae5d5bf9ce10f4ced\"",
+    "fetched_at": "2026-12-11T07:30:15.508Z",
+    "description": "Spartan (formerly OpenH3M) - native Windows x64 static recompilation of Halo 3 Mythic multiplayer, powered by ReXGlue. Bring your own legally obtained disc files.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T23:05:30.000Z",
+    "archived": false
+  }
 }

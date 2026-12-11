@@ -1,25 +1,59 @@
 {
   "repository": "theokyr/Project8Native",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.0.0-beta2",
-  "name": "v1.0.0-beta2",
-  "published_at": "2026-12-10T11:23:05.000Z",
+  "etag": "W/\"37dbc5e823a3fc940e4ec1cba8cc33120c22382a5b5cea77750d1082f5dd5c17\"",
+  "fetched_at": "2026-12-11T13:14:37.424Z",
+  "tag_name": "v1.0.0-beta3",
+  "name": "Project8Native 1.0.0-beta3",
+  "published_at": "2026-12-10T19:17:44.000Z",
   "assets": [
     {
-      "name": "Project8Native-1.0.0-beta2-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/theokyr/Project8Native/releases/download/v1.0.0-beta2/Project8Native-1.0.0-beta2-windows-x86_64.zip",
+      "name": "Project8Native-1.0.0-beta3-windows-x86_64.zip",
+      "size": 26842306,
+      "digest": "sha256:802b17b9e870978d1a38befbe1147e14df3ef9f86108682317d06bc9ab9896a2",
+      "browser_download_url": "https://github.com/theokyr/Project8Native/releases/download/v1.0.0-beta3/Project8Native-1.0.0-beta3-windows-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "Project8Native-1.0.0-beta-linux-x86_64.tar.zst",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/theokyr/Project8Native/releases/download/v1.0.0-beta2/Project8Native-1.0.0-beta-linux-x86_64.tar.zst",
+      "name": "Project8Native-1.0.0-beta3-linux-x86_64.tar.zst",
+      "size": 27376184,
+      "digest": "sha256:91130450117aed19af5a088502e8227aea67b7726538ac4ef0dc0ecef9dad9da",
+      "browser_download_url": "https://github.com/theokyr/Project8Native/releases/download/v1.0.0-beta3/Project8Native-1.0.0-beta3-linux-x86_64.tar.zst",
       "platform": "linux"
+    },
+    {
+      "name": "Project8Native-1.0.0-beta3-macos-arm64.zip",
+      "size": 28421911,
+      "digest": "sha256:a5b17f66dddd770c2771f361cde52d3c58426005ae1fa894e8585fb8628088c3",
+      "browser_download_url": "https://github.com/theokyr/Project8Native/releases/download/v1.0.0-beta3/Project8Native-1.0.0-beta3-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d782afe6f4b9e252a9957b15ccad5f7e32cb7fe9c43780060943edff8621c154\"",
+    "fetched_at": "2026-12-11T07:42:02.350Z",
+    "description": "Native PC port of Tony Hawk's Project 8 (Xbox 360) by static recompilation.",
+    "homepage": "https://github.com/theokyr/Project8Native/releases/latest",
+    "license": null,
+    "topics": [
+      "cpp",
+      "game-preservation",
+      "linux-gaming",
+      "native-port",
+      "pc-port",
+      "powerpc",
+      "recomp",
+      "reverse-engineering",
+      "rexglue",
+      "skateboarding",
+      "static-recompilation",
+      "steam-deck",
+      "tony-hawk",
+      "tony-hawks-project-8",
+      "vulkan",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-10T19:10:04.000Z",
+    "archived": false
+  }
 }

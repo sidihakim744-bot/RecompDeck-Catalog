@@ -1,25 +1,41 @@
 {
   "repository": "hunkstalker/hybrid-heaven-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ed4f8998b3e1d7728104a464a7ccf24ebf97bd796766ec7f1cc799d5b0e213fb\"",
+  "fetched_at": "2026-12-11T13:10:08.226Z",
   "tag_name": "v0.7.3",
-  "name": "v0.7.3",
+  "name": "v0.7.3 - Interpolación: tick determinista (altos fps estables) y tagging de C768 en gameplay",
   "published_at": "2026-10-05T20:31:26.000Z",
   "assets": [
     {
       "name": "HybridHeavenRecomp-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 19812787,
+      "digest": "sha256:1104960d0dbacb4df44c0da70e627d404dceb875ea5cd25c23fc334fbb6f940e",
       "browser_download_url": "https://github.com/hunkstalker/hybrid-heaven-recomp/releases/download/v0.7.3/HybridHeavenRecomp-Windows.zip",
       "platform": "windows"
     },
     {
       "name": "HybridHeavenRecomp-Linux.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 11824650,
+      "digest": "sha256:31ae710e142f1c47cde4be2fcdc58b7f5c0e2e84b432ef12339bb4d290cf79a4",
       "browser_download_url": "https://github.com/hunkstalker/hybrid-heaven-recomp/releases/download/v0.7.3/HybridHeavenRecomp-Linux.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"07324707ff4cc025b3f15a36f28ef6ed1782705d39c4dcf8e718ff62ad9fa69a\"",
+    "fetched_at": "2026-12-11T07:30:56.867Z",
+    "description": "Unofficial AI native PC port of Hybrid Heaven (N64) via static recompilation, featuring a purist UI preserving the original design. Multi-language: EN, ES, CA, FR, DE, JP <- In progress",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "hybrid-heaven",
+      "native",
+      "pc-port",
+      "recomp",
+      "recompilation"
+    ],
+    "pushed_at": "2026-10-09T22:45:53.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Ken5998/fh2-recompiled-arm64",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"26b6f72667646dae50b1ad99b7f6e40bf1008b4178d871f77d55aa4fe35cbb83\"",
+  "fetched_at": "2026-12-11T13:10:52.884Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Forza Horizon 2 launcher 0.1.0 for ARM64 Linux",
   "published_at": "2026-11-10T17:16:11.000Z",
   "assets": [
     {
       "name": "FH2Recompiled-Launcher-linux-arm64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 4218990,
+      "digest": "sha256:d968bcfdb29b477d2f7abff290f41c8956de0f0304ecc9d090f28b20d0235e19",
       "browser_download_url": "https://github.com/Ken5998/fh2-recompiled-arm64/releases/download/v0.1.0/FH2Recompiled-Launcher-linux-arm64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ec3078536356b2566dbfe5f8c8ec6cfb3267711c597ce3a8a29305562cc74baf\"",
+    "fetched_at": "2026-12-11T07:32:48.536Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-10T22:44:46.000Z",
+    "archived": false
+  }
 }

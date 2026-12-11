@@ -1,18 +1,35 @@
 {
   "repository": "santiagovalencia109/Wario-Land-Shake-It-Native-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"949fbca199b445bcf0cb699239df1d93b059e3102b99612440cbc61a680c2bee\"",
+  "fetched_at": "2026-12-11T13:13:33.207Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "WarioRecomp 0.3.1",
   "published_at": "2026-11-03T04:54:02.000Z",
   "assets": [
     {
       "name": "WarioLauncher.exe",
-      "size": null,
-      "digest": null,
+      "size": 48245926,
+      "digest": "sha256:d67bc483faa855656c026e7d532ca8977bbb39a61fb03cc52fce8960175b69bf",
       "browser_download_url": "https://github.com/santiagovalencia109/Wario-Land-Shake-It-Native-PC/releases/download/v0.3.1/WarioLauncher.exe",
       "platform": "windows"
+    },
+    {
+      "name": "WarioRecomp-0.3.1-linux.tar.gz",
+      "size": 81869385,
+      "digest": "sha256:69a8cd5835dd0182fcad1ded3133ae63e64440f12c3383c57a9a9b4704885644",
+      "browser_download_url": "https://github.com/santiagovalencia109/Wario-Land-Shake-It-Native-PC/releases/download/v0.3.1/WarioRecomp-0.3.1-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d95ba5c7ed737f2414b7dc32dd7ad46ab9f63d24a8fee17650c64c45a0602aa0\"",
+    "fetched_at": "2026-12-11T07:39:23.379Z",
+    "description": "Unofficial native PC port of Wario Land: Shake It! (Wii), statically recompiled with WiiCompiled. Testing build.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-03T04:34:58.000Z",
+    "archived": false
+  }
 }

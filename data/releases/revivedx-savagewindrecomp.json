@@ -1,25 +1,35 @@
 {
   "repository": "Revivedx/SavageWindRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:13:21.489Z",
   "tag_name": "nightly",
-  "name": "nightly",
-  "published_at": "2026-12-10T18:13:32.000Z",
+  "name": "Nightly 0.7.1-beta.1-nightly.202612111254",
+  "published_at": "2026-12-11T13:04:15.000Z",
   "assets": [
     {
-      "name": "SavageWind-0.7.1-beta.1-nightly.202612091742-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Revivedx/SavageWindRecomp/releases/download/nightly/SavageWind-0.7.1-beta.1-nightly.202612091742-windows.zip",
+      "name": "SavageWind-0.7.1-beta.1-nightly.202612111254-windows.zip",
+      "size": 129702315,
+      "digest": "sha256:1646fc15550cd00ad4405974305dd9d3d703a34f94e73980dd0093a8925469e0",
+      "browser_download_url": "https://github.com/Revivedx/SavageWindRecomp/releases/download/nightly/SavageWind-0.7.1-beta.1-nightly.202612111254-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "Savage_Wind-0.7.1-beta.1-nightly.202612091742-x86_64.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Revivedx/SavageWindRecomp/releases/download/nightly/Savage_Wind-0.7.1-beta.1-nightly.202612091742-x86_64.AppImage",
+      "name": "Savage_Wind-0.7.1-beta.1-nightly.202612111254-x86_64.AppImage",
+      "size": 112572920,
+      "digest": "sha256:decc56bae39315ddb16e8c53d0fb1f1fce72e81727547b8ea155cd321ce972ed",
+      "browser_download_url": "https://github.com/Revivedx/SavageWindRecomp/releases/download/nightly/Savage_Wind-0.7.1-beta.1-nightly.202612111254-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ef2141d9e6ee40fdbeae51b6f52ee938ff8bdea3ecd382e315b8966ffa9bf045\"",
+    "fetched_at": "2026-12-11T07:38:55.369Z",
+    "description": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T02:46:50.000Z",
+    "archived": false
+  }
 }

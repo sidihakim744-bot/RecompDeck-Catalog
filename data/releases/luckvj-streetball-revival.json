@@ -1,18 +1,35 @@
 {
   "repository": "luckvj/streetball-revival",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:17.081Z",
   "tag_name": "v0.1.10-beta",
-  "name": "v0.1.10-beta",
+  "name": "Streetball Revival v0.1.10-beta (beta)",
   "published_at": "2026-12-06T21:21:38.000Z",
   "assets": [
     {
       "name": "streetball-revival-v0.1.10-beta-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 41843238,
+      "digest": "sha256:845be4837f4b31150e90d0414426fccd7d0d8013ee267182a56cadd6e9b997b8",
       "browser_download_url": "https://github.com/luckvj/streetball-revival/releases/download/v0.1.10-beta/streetball-revival-v0.1.10-beta-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "streetball-revival-v0.1.10-beta-linux.zip",
+      "size": 58617559,
+      "digest": "sha256:a8ef03de3e0c435a28ea114ff3fd7649c12af1dc4eb2dd176fe27aa3af9ca5cc",
+      "browser_download_url": "https://github.com/luckvj/streetball-revival/releases/download/v0.1.10-beta/streetball-revival-v0.1.10-beta-linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ab26d20662425407413dda63ec288f97f1a234641d04fc3c6b6a4794861f0579\"",
+    "fetched_at": "2026-12-11T07:33:46.340Z",
+    "description": "Complete NBA Street Vol. 2 Rust Remake",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-06T20:51:27.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,28 @@
 {
   "repository": "mstan/WarioWareTwistedRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:58.074Z",
   "tag_name": "v0.0.3",
-  "name": "v0.0.3",
+  "name": "WarioWare: Twisted! v0.0.3 - Windows x64",
   "published_at": "2026-12-05T18:39:53.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "WarioWareTwistedRecomp-usa-windows-x64-v0.0.3.zip",
+      "size": 46753874,
+      "digest": "sha256:1358162f597c4d8de16210ab4c9c750399c4812b7fec5e057a749c90fd782c9b",
+      "browser_download_url": "https://github.com/mstan/WarioWareTwistedRecomp/releases/download/v0.0.3/WarioWareTwistedRecomp-usa-windows-x64-v0.0.3.zip",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"53bac8570227fd340ca8a24bc1cffac37a97072b24f4b7187918326b78e878e3\"",
+    "fetched_at": "2026-12-11T07:35:27.753Z",
+    "description": "Static recompilation of WarioWare: Twisted! with Windows and Android gyro support · Part of the R.A.I.D. community",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T07:11:57.000Z",
+    "archived": false
+  }
 }

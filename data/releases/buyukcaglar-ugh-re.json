@@ -1,18 +1,28 @@
 {
   "repository": "Buyukcaglar/ugh-re",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c1d6d87345e49d211242b085c6b7770c0f83704a2e456668a0acd9552101920a\"",
+  "fetched_at": "2026-12-11T13:08:16.440Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "UGH! 64bit 1.0",
   "published_at": "2026-11-13T06:32:32.000Z",
   "assets": [
     {
       "name": "UGH.64-1.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 519473,
+      "digest": "sha256:337d665357d6664a29757764e7452801c8fad1fa5b540d59351cb986570ef95f",
       "browser_download_url": "https://github.com/Buyukcaglar/ugh-re/releases/download/v1.0/UGH.64-1.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"63ffa58867c5c73e759db5a280506bbd666e9898501f5b59457df24cf80d6b26\"",
+    "fetched_at": "2026-12-11T07:26:19.506Z",
+    "description": "UGH! (Play Byte, 1992) for 64-bit Windows: the emulator, hooks and host. Needs your own copy of the game.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T17:57:20.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/blood-omen-legacy-of-kain-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0d958cb77fa871a5a59e3ca9f567f90aa0768541abb3010e02010993856dbe6c\"",
+  "fetched_at": "2026-12-11T13:07:31.361Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "Blood Omen: Legacy of Kain Recompiled v0.3.8",
   "published_at": "2026-11-15T16:45:30.000Z",
   "assets": [
     {
       "name": "Blood-Omen-Legacy-of-Kain-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47974024,
+      "digest": "sha256:27423733047c13c636efa5886cadb245609d3bc17bd8f89292768bc266f84bf8",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/blood-omen-legacy-of-kain-recomp/releases/download/v0.3.8/Blood-Omen-Legacy-of-Kain-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Blood-Omen-Legacy-of-Kain-Recomp-0.3.8-linux-x64.zip",
+      "size": 45778232,
+      "digest": "sha256:19984a67c57b8d2c99cbef83d99b8d74566ed40997b14d9252e4f8204d00491a",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/blood-omen-legacy-of-kain-recomp/releases/download/v0.3.8/Blood-Omen-Legacy-of-Kain-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Blood-Omen-Legacy-of-Kain-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43059370,
+      "digest": "sha256:7d90bc546c1ec28a758fe9b0f1970348774283ca1cc83fab55d8900c63e591f2",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/blood-omen-legacy-of-kain-recomp/releases/download/v0.3.8/Blood-Omen-Legacy-of-Kain-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f1bf515018d4181b2b18d5bbb990647cbbf84adcf19d6e903a01438bb00deaac\"",
+    "fetched_at": "2026-12-11T07:24:26.785Z",
+    "description": "Source-only Windows setup host for Blood Omen: Legacy of Kain; Wave 2 release draft.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:19:00.000Z",
+    "archived": false
+  }
 }

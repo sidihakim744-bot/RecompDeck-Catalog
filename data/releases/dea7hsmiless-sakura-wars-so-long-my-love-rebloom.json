@@ -1,10 +1,53 @@
 {
   "repository": "dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d5349eb430e3d8c61c77b3d0012bb612f1297936fa5afd6b7f0ca46ada7c6b30\"",
+  "fetched_at": "2026-12-11T13:08:51.806Z",
   "tag_name": "v0.4",
-  "name": "v0.4",
+  "name": "Rebloom 0.4 — Sharper Subtitles, Smoother Gameplay",
   "published_at": "2026-12-07T06:59:29.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "Rebloom-0.4-Windows-x86_64.zip",
+      "size": 38290769,
+      "digest": "sha256:f614b408ea144c2946688c469a4300fcb20e14ac90934adac9630aa5067e44d9",
+      "browser_download_url": "https://github.com/dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom/releases/download/v0.4/Rebloom-0.4-Windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "Rebloom-0.4-Linux-x86_64.tar.gz",
+      "size": 34598664,
+      "digest": "sha256:d8d10e710ecfd7ba32905cc6aee020accf5618452388888d9a3c3f043667c283",
+      "browser_download_url": "https://github.com/dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom/releases/download/v0.4/Rebloom-0.4-Linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Rebloom-0.4-android-arm64.apk",
+      "size": 50388249,
+      "digest": "sha256:c36b9b9abc1a7974010d0b8d172e1c26c94200be6684cd8cf15cb29eec0b13d7",
+      "browser_download_url": "https://github.com/dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom/releases/download/v0.4/Rebloom-0.4-android-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3e1936fae29ec7992a58d94f1a92ac439923fa158baa73aaff291454a027df68\"",
+    "fetched_at": "2026-12-11T07:27:44.569Z",
+    "description": "A native Windows, Linux, Android and iOS port of Sakura Wars: So Long, My Love - Rebloom, built from the PS2 game through static recompilation.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "android",
+      "game-preservation",
+      "ios",
+      "linux",
+      "ps2",
+      "sakura-wars",
+      "sakura-wars-v",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-07T07:32:52.000Z",
+    "archived": false
+  }
 }

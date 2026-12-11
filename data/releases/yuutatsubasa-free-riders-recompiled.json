@@ -1,10 +1,58 @@
 {
   "repository": "YuutaTsubasa/Free-Riders-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"07f6e1cc766d3dc3e7667d67d6ff10461abf0410ae9982539f302b57ca5dcfa2\"",
+  "fetched_at": "2026-12-11T13:15:54.278Z",
   "tag_name": "v0.10.79",
-  "name": "v0.10.79",
+  "name": "v0.10.79 — Steadier race camera",
   "published_at": "2026-12-09T05:32:22.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "FreeRidersRecompiled-0.10.79-windows-x64.zip",
+      "size": 69062626,
+      "digest": "sha256:7fafa88c382af0b4cee8069a6b14c6e8f56be9dcae56c6ec580ffd3e326409cd",
+      "browser_download_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.79/FreeRidersRecompiled-0.10.79-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "FreeRidersRecompiled-0.10.79-linux-x64.tar.gz",
+      "size": 61716656,
+      "digest": "sha256:e681801e144672522e48733d29f6f16e2896c671feda41d79217522b0e4865fb",
+      "browser_download_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.79/FreeRidersRecompiled-0.10.79-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "FreeRidersRecompiled-0.10.79-macos-arm64.zip",
+      "size": 47502915,
+      "digest": "sha256:566daa7d0431f03da8df673f383512460ef746396cbf1146aa019069ddc22596",
+      "browser_download_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.79/FreeRidersRecompiled-0.10.79-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "FreeRidersRecompiled-0.10.79-android10-arm64.apk",
+      "size": 104457636,
+      "digest": "sha256:0d920085381bbebf5e849ec68f5888c0a9f0a45e974166f2211e8212d8fccf37",
+      "browser_download_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.79/FreeRidersRecompiled-0.10.79-android10-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d2cc7a75a2948fc8857afa89035e9cebc7e702fa78f38d111edf2c6863b7979e\"",
+    "fetched_at": "2026-12-11T13:15:54.278Z",
+    "description": "Unofficial static recompilation of Sonic Free Riders for Windows, Linux and Android, with controller/keyboard support, custom VRM avatars, and Kinect v1, Kinect v2 (experimental) and webcam motion controls on Windows.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "kinect",
+      "motion-tracking",
+      "recompilation",
+      "sonic",
+      "sonic-free-riders",
+      "vrm",
+      "vulkan",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-10T08:32:59.000Z",
+    "archived": false
+  }
 }

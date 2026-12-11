@@ -1,18 +1,35 @@
 {
   "repository": "SmokeDoggy044/CoD2-BRO-Native-Loader",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.0.6",
-  "name": "v1.0.6",
-  "published_at": null,
+  "etag": "W/\"2bb8e4a6cc27906cfad5b648ab9ad82cc762d7321896b99c6bb4051409d46672\"",
+  "fetched_at": "2026-12-11T13:13:53.884Z",
+  "tag_name": "v1.0.11",
+  "name": "1.0.11",
+  "published_at": "2026-11-24T06:05:43.000Z",
   "assets": [
     {
-      "name": "cod_bro-1.0.6-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/SmokeDoggy044/CoD2-BRO-Native-Loader/releases/download/v1.0.6/cod_bro-1.0.6-windows.zip",
+      "name": "cod_bro-1.0.11-windows.zip",
+      "size": 35280616,
+      "digest": "sha256:2b135a6ed29eacdfec3656b0faed6fa7f1642cb572d8ebc2db1b1b69b86d20a0",
+      "browser_download_url": "https://github.com/SmokeDoggy044/CoD2-BRO-Native-Loader/releases/download/v1.0.11/cod_bro-1.0.11-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "cod_bro-1.0.11-linux.tar.gz",
+      "size": 23507455,
+      "digest": "sha256:c109772027e4a401bd68021deeb66341171872baca35fb7b097af0c75f38ff41",
+      "browser_download_url": "https://github.com/SmokeDoggy044/CoD2-BRO-Native-Loader/releases/download/v1.0.11/cod_bro-1.0.11-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"eab8b094752de4ae5f441f78ba8661eae495f4e182925890aa1494a86e3654a7\"",
+    "fetched_at": "2026-12-11T07:40:14.288Z",
+    "description": "Call of Duty 2: Big Red One - Custom Engine: our own engine implementation of the Xbox game, built from source for Linux and Windows (bring your own game).",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-24T06:18:35.000Z",
+    "archived": false
+  }
 }

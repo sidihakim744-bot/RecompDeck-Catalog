@@ -1,18 +1,28 @@
 {
   "repository": "Jstackzz/MK-3D-rollback",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"764058f6d07ceca2a8bdd704c2b4f1767d46ad6f60ab537ff9a05aa99756992d\"",
+  "fetched_at": "2026-12-11T13:10:43.318Z",
   "tag_name": "v2.0.18",
-  "name": "v2.0.18",
+  "name": "Project 3DO 2.0.18",
   "published_at": "2026-12-10T05:39:10.000Z",
   "assets": [
     {
       "name": "3DO-2.0.18-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 114373552,
+      "digest": "sha256:7993cd750cbe81adc0fb218be2989376de382aa37d952b87b86e7078c0d09c57",
       "browser_download_url": "https://github.com/Jstackzz/MK-3D-rollback/releases/download/v2.0.18/3DO-2.0.18-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f721c3413cba2b60a3c3d10268af8d424e81d164cdf5fb7ab225adf0b320e5bc\"",
+    "fetched_at": "2026-12-11T07:32:23.540Z",
+    "description": "3d mk games with roll back",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T05:39:09.000Z",
+    "archived": false
+  }
 }

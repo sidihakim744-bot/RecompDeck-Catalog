@@ -1,18 +1,42 @@
 {
   "repository": "Mabec-games/Stunt-Race-FX-DECOMP",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"df361124db26bd743a26de7a5d134f010dda2bc5e5775dcfcb29d0f999c4987e\"",
+  "fetched_at": "2026-12-11T13:11:20.300Z",
   "tag_name": "v1.0-rebooted",
-  "name": "v1.0-rebooted",
+  "name": "Stunt Race FX - DECOMP 1.0 Rebooted (Linux and Windows)",
   "published_at": "2026-11-16T17:58:37.000Z",
   "assets": [
     {
       "name": "StuntRaceFX-DECOMP-1.0-Rebooted-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7725703,
+      "digest": "sha256:a7aec3e8de4416277c279b725a612f2d8eea69a1e28e90dfda216b38178ba54b",
       "browser_download_url": "https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/releases/download/v1.0-rebooted/StuntRaceFX-DECOMP-1.0-Rebooted-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "StuntRaceFX-DECOMP-1.0-Rebooted-x86_64.AppImage",
+      "size": 7772664,
+      "digest": "sha256:12631a4769aa262fafe1d3ee39056da1fa2c3662eba7c7eac66cfe6980300754",
+      "browser_download_url": "https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/releases/download/v1.0-rebooted/StuntRaceFX-DECOMP-1.0-Rebooted-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f766353834afce16377f782aed1dbea85550b8b400bcaf198d15d3a849a4503a\"",
+    "fetched_at": "2026-12-11T07:33:54.656Z",
+    "description": "Stunt Race FX (SNES) native PC port, work in progress: smooth 60 fps, low input lag, high-resolution 3D, experimental widescreen/no-bezel view, SDL3 launcher. Fork of jeff-strutb/stuntracefx. Beta 0.2 released.",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [
+      "decompilation",
+      "linux",
+      "snes",
+      "stunt-race-fx",
+      "superfx",
+      "windows"
+    ],
+    "pushed_at": "2026-11-16T17:58:37.000Z",
+    "archived": false
+  }
 }

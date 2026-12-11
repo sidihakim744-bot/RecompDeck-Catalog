@@ -1,18 +1,53 @@
 {
   "repository": "Jorge262007/FFTARecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d38ce340406e2025ed43aa27b0df770470ff9cdec83111b445ae56bef90fe400\"",
+  "fetched_at": "2026-12-11T13:10:37.951Z",
   "tag_name": "3.1",
-  "name": "3.1",
+  "name": "FFTARecomp v3.1",
   "published_at": "2026-11-01T18:36:55.000Z",
   "assets": [
     {
       "name": "FFTARecomp-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10763739,
+      "digest": "sha256:ef8db66127e030506bafbdff5d86e3aeaece3b0da8f702591c2eb45756e72434",
       "browser_download_url": "https://github.com/Jorge262007/FFTARecomp/releases/download/3.1/FFTARecomp-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "FFTARecomp-linux-x86_64.tar.gz",
+      "size": 14850278,
+      "digest": "sha256:385c914402c9ea6a4c64457dc1b487ec1a7baa0b993fb415d7d3d5cab9348201",
+      "browser_download_url": "https://github.com/Jorge262007/FFTARecomp/releases/download/3.1/FFTARecomp-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "FFTARecomp-android-arm64.apk",
+      "size": 16652425,
+      "digest": "sha256:f8e40d0f6173143d6a263750f5380bceedc6d3dc47b2f63fd84d0dfe51007842",
+      "browser_download_url": "https://github.com/Jorge262007/FFTARecomp/releases/download/3.1/FFTARecomp-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bb95a509a6f62122dea9a5d40e13e2f548e8796dadb916f470aba1f6f0e0a77d\"",
+    "fetched_at": "2026-12-11T07:32:09.309Z",
+    "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a one-click installer.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "emulator",
+      "fftarecomp",
+      "final-fantasy",
+      "game",
+      "gaming",
+      "linux",
+      "recompilation",
+      "rust",
+      "steamdeck",
+      "windows"
+    ],
+    "pushed_at": "2026-11-01T18:41:15.000Z",
+    "archived": false
+  }
 }

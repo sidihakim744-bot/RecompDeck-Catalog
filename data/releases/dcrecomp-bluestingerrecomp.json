@@ -1,18 +1,35 @@
 {
   "repository": "DCRecomp/BlueStingerRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:08:49.979Z",
   "tag_name": "v0.9.7-13",
   "name": "v0.9.7-13",
   "published_at": "2026-11-28T19:52:51.000Z",
   "assets": [
     {
       "name": "BlueStinger-Builder-v0.9.7-13-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16471859,
+      "digest": "sha256:046f3228be885db8db2e8db3bedf16bbecfc4ecaa615be98df9a6d94c74eb583",
       "browser_download_url": "https://github.com/DCRecomp/BlueStingerRecomp/releases/download/v0.9.7-13/BlueStinger-Builder-v0.9.7-13-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"642b50ecc31295ab45a8fbbaa38478ebd30db048f9a738a9785df990a3214dbf\"",
+    "fetched_at": "2026-12-11T07:27:41.456Z",
+    "description": "Open-source static recompilation of Blue Stinger (Dreamcast, SH-4) into native Windows x64 C++20, focused on game preservation, hardware replacement, and modding.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "dreamcast",
+      "game-preservation",
+      "recompilation",
+      "sh4",
+      "static-recompilation",
+      "survival-horror"
+    ],
+    "pushed_at": "2026-11-28T19:52:51.000Z",
+    "archived": false
+  }
 }

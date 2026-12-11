@@ -1,25 +1,45 @@
 {
   "repository": "Interrupt/systemshock",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"55a469c1c0abbd743b14a130880db6a1eff914467003f781c67b10e78a129e7d\"",
+  "fetched_at": "2026-12-11T13:10:15.839Z",
   "tag_name": "v0.7.7",
   "name": "v0.7.7",
   "published_at": "2019-04-08T16:40:50.000Z",
   "assets": [
     {
       "name": "systemshock-windows.zip",
-      "size": null,
+      "size": 30658618,
       "digest": null,
       "browser_download_url": "https://github.com/Interrupt/systemshock/releases/download/v0.7.7/systemshock-windows.zip",
       "platform": "windows"
     },
     {
       "name": "shockolate-linux.tgz",
-      "size": null,
+      "size": 30418187,
       "digest": null,
       "browser_download_url": "https://github.com/Interrupt/systemshock/releases/download/v0.7.7/shockolate-linux.tgz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bd5a3ac7b1433d798bd55f79ad884cc7131d1072ad9193c25531e435be35e21d\"",
+    "fetched_at": "2026-12-11T07:31:16.367Z",
+    "description": "Shockolate - A minimalist and cross platform System Shock source port.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "c",
+      "cross-platform",
+      "fps",
+      "games",
+      "immersive-sim",
+      "opengl",
+      "retro",
+      "sdl",
+      "systemshock"
+    ],
+    "pushed_at": "2026-10-18T08:55:30.000Z",
+    "archived": false
+  }
 }

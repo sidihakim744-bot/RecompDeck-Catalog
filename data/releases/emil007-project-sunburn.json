@@ -1,32 +1,51 @@
 {
   "repository": "Emil007/Project-Sunburn",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"cde718e378846929209a85a83b41c2933eb41dc703a2ffc601983db438ec66b0\"",
+  "fetched_at": "2026-12-11T13:09:22.188Z",
   "tag_name": "v1.9.0",
-  "name": "v1.9.0",
+  "name": "Project Sunburn 1.9.0",
   "published_at": "2026-11-16T15:13:22.000Z",
   "assets": [
     {
       "name": "ProjectSunburn-1.9.0-Windows-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 145734892,
+      "digest": "sha256:22eb585cfdd14d38523075786161adefabd0f0a716634aa434c65377d3fa023b",
       "browser_download_url": "https://github.com/Emil007/Project-Sunburn/releases/download/v1.9.0/ProjectSunburn-1.9.0-Windows-arm64.zip",
       "platform": "windows"
     },
     {
       "name": "ProjectSunburn-1.9.0-Linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 137906235,
+      "digest": "sha256:59b6e1d19ede5e82800d034676c880965ad47ec86854fd770f3ab2005009692a",
       "browser_download_url": "https://github.com/Emil007/Project-Sunburn/releases/download/v1.9.0/ProjectSunburn-1.9.0-Linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "ProjectSunburn-1.9.0-mac-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 128102339,
+      "digest": "sha256:564219b34ae4ef015b74cfcc146e1294896cae0de49a2d3818905b59b11d724b",
       "browser_download_url": "https://github.com/Emil007/Project-Sunburn/releases/download/v1.9.0/ProjectSunburn-1.9.0-mac-arm64.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"440e7dda0e72cad6e3b346cb699711bc7cd21002a8561265f2ac54083f46d0f7\"",
+    "fetched_at": "2026-12-11T07:28:55.897Z",
+    "description": "Project Sunburn – Holiday Island (1996) for modern systems: Windows, macOS, Linux, Steam Deck and the browser. Bring your own CD. Moddable",
+    "homepage": "https://emil007.github.io/Project-Sunburn/",
+    "license": null,
+    "topics": [
+      "electron",
+      "emulator",
+      "game-port",
+      "holiday-island",
+      "modding",
+      "retro-gaming",
+      "webgl",
+      "win16"
+    ],
+    "pushed_at": "2026-11-16T15:13:22.000Z",
+    "archived": false
+  }
 }

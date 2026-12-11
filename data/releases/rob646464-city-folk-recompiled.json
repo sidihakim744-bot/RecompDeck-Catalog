@@ -1,18 +1,35 @@
 {
   "repository": "rob646464/city-folk-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5c21e0ca96464135a1c322815e3b8076e4033e0649b49941d153d771d0cbf47d\"",
+  "fetched_at": "2026-12-11T13:13:23.821Z",
   "tag_name": "v1.0.5",
-  "name": "v1.0.5",
+  "name": "Animal Crossing: City Folk Recompiled 1.0.5",
   "published_at": "2026-12-02T03:07:35.000Z",
   "assets": [
     {
       "name": "CityFolkRecompiled-1.0.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 92378466,
+      "digest": "sha256:561c651cd089ea9ae87fb6d9e2f611205d65802862bd3d1be5578648ed726681",
       "browser_download_url": "https://github.com/rob646464/city-folk-recompiled/releases/download/v1.0.5/CityFolkRecompiled-1.0.5-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CityFolkRecompiled-1.0.5-linux-x86_64.tar.gz",
+      "size": 157226280,
+      "digest": "sha256:575892b25b19189fba18385a5991515ab390804b3ec438663c91a11cdb31a363",
+      "browser_download_url": "https://github.com/rob646464/city-folk-recompiled/releases/download/v1.0.5/CityFolkRecompiled-1.0.5-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ab936059f494b50f07400075558d4b4bfeb7ac07e8bbc87667e4f0b79956713a\"",
+    "fetched_at": "2026-12-11T07:39:00.966Z",
+    "description": "Animal Crossing: City Folk PC port (static recompilation, needs your own disc)",
+    "homepage": "https://discord.gg/fjvfqwpNtQ",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T15:30:23.000Z",
+    "archived": false
+  }
 }

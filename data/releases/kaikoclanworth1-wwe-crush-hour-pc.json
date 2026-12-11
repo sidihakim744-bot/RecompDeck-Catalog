@@ -1,18 +1,28 @@
 {
   "repository": "KaikoClanworth1/wwe-crush-hour-pc",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:10:48.811Z",
   "tag_name": "v0.0.1-alpha",
-  "name": "v0.0.1-alpha",
+  "name": "WWE Crush Hour PC - alpha 0.0.1",
   "published_at": "2026-10-13T10:47:57.000Z",
   "assets": [
     {
       "name": "WWE-Crush-Hour-PC-alpha-0.0.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 38481487,
+      "digest": "sha256:a0e567580350191b4e3a4e8f2df9a1b5c487370b19a20b6f2cf6ec61f809f3dc",
       "browser_download_url": "https://github.com/KaikoClanworth1/wwe-crush-hour-pc/releases/download/v0.0.1-alpha/WWE-Crush-Hour-PC-alpha-0.0.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f19cb979613d6cc78d7f74b4b1f3e534ff15661e7e53fe8aef50a2b9f37b7dba\"",
+    "fetched_at": "2026-12-11T07:32:38.612Z",
+    "description": "Unofficial native PC port of WWE Crush Hour (PS2) by static recompilation. Bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-07T20:58:41.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "Ald3b4r4n/ThunderMan",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a84abec957887e109fee2a394087cb0f4bd4e51a968d28ef1c776b39a7b977ce\"",
+  "fetched_at": "2026-12-11T13:07:28.376Z",
   "tag_name": "v1.5.11",
-  "name": "v1.5.11",
+  "name": "ThunderMan 1.5.11",
   "published_at": "2026-12-10T10:32:09.000Z",
   "assets": [
     {
       "name": "ThunderMan-1.5.11-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2339884,
+      "digest": "sha256:1077474c3855eff7fefa88edb027658aa7918156a57d3ed3721b2283d105ccd7",
       "browser_download_url": "https://github.com/Ald3b4r4n/ThunderMan/releases/download/v1.5.11/ThunderMan-1.5.11-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "ThunderMan-1.5.11-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 5684202,
+      "digest": "sha256:45da7d9f940474418e2066879cf64cf2678733237b67378d2e64d2dbe2f7cb62",
       "browser_download_url": "https://github.com/Ald3b4r4n/ThunderMan/releases/download/v1.5.11/ThunderMan-1.5.11-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e44136ce14b0bcc088af36fd930773deb10dcbf5293e41db65d6ee4d9e0d5294\"",
+    "fetched_at": "2026-12-11T07:24:19.795Z",
+    "description": "Native Windows port runtime for the Sega Saturn release of Rayman. Bring your own disc; contains no game data.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T10:30:15.000Z",
+    "archived": false
+  }
 }

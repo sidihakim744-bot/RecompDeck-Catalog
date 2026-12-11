@@ -1,18 +1,33 @@
 {
   "repository": "LetsPlaymaker/TIF2-Enhanced",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:08.662Z",
   "tag_name": "TIF2psx0-1-0",
-  "name": "TIF2psx0-1-0",
+  "name": "TIF2psx 0.1.0",
   "published_at": "2026-11-13T11:09:49.000Z",
   "assets": [
     {
       "name": "TIF2psx-v0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26985147,
+      "digest": "sha256:b7b16888febb3bcac6b1bbac27f17f10f3fd9581268662701a2a0b027cf7ac98",
       "browser_download_url": "https://github.com/LetsPlaymaker/TIF2-Enhanced/releases/download/TIF2psx0-1-0/TIF2psx-v0.1.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"34553c3797e6a6a8490aec22c26777226bafa5e09d3e80f2ed2e4fdcfed4fffa\"",
+    "fetched_at": "2026-12-11T07:33:26.010Z",
+    "description": "PC version of This Is Football 2 (PS1) by static recompilation – bring your own disc",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "ps1",
+      "psx",
+      "recompilation",
+      "thisisfootball"
+    ],
+    "pushed_at": "2026-11-13T11:09:49.000Z",
+    "archived": false
+  }
 }

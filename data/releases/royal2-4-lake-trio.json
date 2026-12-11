@@ -1,18 +1,42 @@
 {
   "repository": "Royal2-4/Lake-Trio",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"27d68d2ea5d41addf8c63190b3cdbfcc6b29a09ffc38107c2509aa7e6ff3fa63\"",
+  "fetched_at": "2026-12-11T13:13:26.555Z",
   "tag_name": "V2.5.1-B",
-  "name": "V2.5.1-B",
+  "name": "V2.5.1-B: FIxed Level Cap Mod Defaults",
   "published_at": "2026-11-19T15:05:51.000Z",
   "assets": [
     {
       "name": "Lake-Trio-Windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43769815,
+      "digest": "sha256:b2f03f1e214e84a1296f4c36d2f599c3c217c4d559f47accb4797520b022a645",
       "browser_download_url": "https://github.com/Royal2-4/Lake-Trio/releases/download/V2.5.1-B/Lake-Trio-Windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Lake-Trio.AppImage",
+      "size": 75184632,
+      "digest": "sha256:083b0eee870f2bc562da9ebeb530c816845c1e2fb49e3e3f64d7269d828825a1",
+      "browser_download_url": "https://github.com/Royal2-4/Lake-Trio/releases/download/V2.5.1-B/Lake-Trio.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4d57a4e5a8d5dc4afc35c1744a6753e684bf7b0b5f4be9ea3c10bee8f5567bb7\"",
+    "fetched_at": "2026-12-11T07:39:07.912Z",
+    "description": "Platinum Decompiled for Linux & Windows. One Screen S, Controller-Friendly Dashboard, and Mouse Input fixes in SteamOS. Fork of xgcModding's 'platinum'.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "decompilation",
+      "first-project",
+      "game",
+      "linux",
+      "steam-deck",
+      "windows"
+    ],
+    "pushed_at": "2026-11-19T15:08:14.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,49 @@
 {
   "repository": "TanookiStudios/SuperMarioAllStarsRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fd0e82030b5961b12e3caa872c6a12567fcdd47c28771defcd6b972836584337\"",
+  "fetched_at": "2026-12-11T13:14:17.592Z",
   "tag_name": "v0.2.0",
   "name": "v0.2.0",
   "published_at": "2026-10-21T12:36:39.000Z",
   "assets": [
     {
       "name": "SuperMarioAllStars-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 11677284,
+      "digest": "sha256:d3ceb68c48bbbd586643fdf3c65d71303eeb91e99fca0c7e05e707d34497adb7",
       "browser_download_url": "https://github.com/TanookiStudios/SuperMarioAllStarsRecomp/releases/download/v0.2.0/SuperMarioAllStars-Windows.zip",
       "platform": "windows"
     },
     {
+      "name": "SuperMarioAllStars-Linux.tar.gz",
+      "size": 6515485,
+      "digest": "sha256:28d9981bb40d26aa80715758128e596134300cab66c10a19ceece0a352c2bdc0",
+      "browser_download_url": "https://github.com/TanookiStudios/SuperMarioAllStarsRecomp/releases/download/v0.2.0/SuperMarioAllStars-Linux.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "SuperMarioAllStars-Mac.zip",
+      "size": 9132057,
+      "digest": "sha256:ef6c150ab4f112a2f763e0fdfe0bf2eafa325e37420aa41e122603070b5357ed",
+      "browser_download_url": "https://github.com/TanookiStudios/SuperMarioAllStarsRecomp/releases/download/v0.2.0/SuperMarioAllStars-Mac.zip",
+      "platform": "macos"
+    },
+    {
       "name": "SuperMarioAllStars-Android.apk",
-      "size": null,
-      "digest": null,
+      "size": 9326710,
+      "digest": "sha256:a552d39e3df40792b87f85a934570af990ad1d57f5f71cb9978322ff1a2d23cf",
       "browser_download_url": "https://github.com/TanookiStudios/SuperMarioAllStarsRecomp/releases/download/v0.2.0/SuperMarioAllStars-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"78cf45c42d7e452028274ee8c839cf9d6a61f5c98755953d9401918ff4dd4c8c\"",
+    "fetched_at": "2026-12-11T07:41:13.634Z",
+    "description": "Super Mario All-Stars (SNES), native for Mac, Windows and Linux. Bring your own ROM.",
+    "homepage": "https://supermarioallstars.tanookistudios.com",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-21T13:51:16.000Z",
+    "archived": false
+  }
 }

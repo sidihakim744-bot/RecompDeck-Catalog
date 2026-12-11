@@ -1,18 +1,49 @@
 {
   "repository": "kandowontu2/UrbanRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4277662d22cd1f015d35f254bb4b7a7710a48405e749c5a78e7819578e128871\"",
+  "fetched_at": "2026-12-11T13:10:50.434Z",
   "tag_name": "enhanced-v1.0.4",
-  "name": "enhanced-v1.0.4",
+  "name": "UrbanRecomp Enhanced 1.0.4",
   "published_at": "2026-10-13T01:36:55.000Z",
   "assets": [
     {
       "name": "UrbanRecomp-enhanced-v1.0.4-windows-x64-single.exe",
-      "size": null,
-      "digest": null,
+      "size": 136681674,
+      "digest": "sha256:755bc2ec3d38caad8b2386b79d2aaf752ee92a50c51e73c5fb3683e5357bf55d",
       "browser_download_url": "https://github.com/kandowontu2/UrbanRecomp/releases/download/enhanced-v1.0.4/UrbanRecomp-enhanced-v1.0.4-windows-x64-single.exe",
       "platform": "windows"
+    },
+    {
+      "name": "UrbanRecomp-enhanced-v1.0.4-linux-x64.tar.gz",
+      "size": 132213217,
+      "digest": "sha256:fa7ed0991fd079aaf0df4f6ae6851a704972616d62829a65680e8c5c9612ee92",
+      "browser_download_url": "https://github.com/kandowontu2/UrbanRecomp/releases/download/enhanced-v1.0.4/UrbanRecomp-enhanced-v1.0.4-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "UrbanRecomp-enhanced-v1.0.4-macos-universal.zip",
+      "size": 139061552,
+      "digest": "sha256:36ccfbb74cda82996bcdac16bcbb4c9bcbc7d158f4bedab99c99a11585ccac2d",
+      "browser_download_url": "https://github.com/kandowontu2/UrbanRecomp/releases/download/enhanced-v1.0.4/UrbanRecomp-enhanced-v1.0.4-macos-universal.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "UrbanRecomp-enhanced-v1.0.4-android-universal.apk",
+      "size": 176472980,
+      "digest": "sha256:773d17b3f78db8a65bb5c1ca93982a2b1217fcdefca395e36ea070735b616f8f",
+      "browser_download_url": "https://github.com/kandowontu2/UrbanRecomp/releases/download/enhanced-v1.0.4/UrbanRecomp-enhanced-v1.0.4-android-universal.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"beaf83d0763b87df33658eaac5eac65ae490703205b073303bad2c4acede5ab5\"",
+    "fetched_at": "2026-12-11T07:32:42.577Z",
+    "description": "Enhanced Urban Recomp fork: faster zone development and power refresh, 64-bit population, much larger maps, and full-widescreen mouse construction.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-13T01:36:55.000Z",
+    "archived": false
+  }
 }

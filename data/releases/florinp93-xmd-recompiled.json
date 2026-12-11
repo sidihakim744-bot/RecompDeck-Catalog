@@ -1,18 +1,28 @@
 {
   "repository": "florinp93/xmd-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ebe60e079041f634540a1e9b9a5bfba8d20aa574eb4f881538f625e81fcc4e9e\"",
+  "fetched_at": "2026-12-11T13:09:32.207Z",
   "tag_name": "v0.1.0-alpha.4",
   "name": "v0.1.0-alpha.4",
   "published_at": "2026-12-07T16:41:21.000Z",
   "assets": [
     {
       "name": "xmd_installer.exe",
-      "size": null,
-      "digest": null,
+      "size": 18282475,
+      "digest": "sha256:c2624ad0ed788a93b70e13b72cc86711971c6c91c47a6d4faaf464ba7067ea8c",
       "browser_download_url": "https://github.com/florinp93/xmd-recompiled/releases/download/v0.1.0-alpha.4/xmd_installer.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dd8e2e61969f158b487317faa6b05343f377b7997a358464ac44ee7d1bafa17b\"",
+    "fetched_at": "2026-12-11T07:29:20.925Z",
+    "description": "XMD Recompiled (X-Men Destiny Native PC Port)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T16:41:21.000Z",
+    "archived": false
+  }
 }

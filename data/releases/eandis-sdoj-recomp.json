@@ -1,18 +1,35 @@
 {
   "repository": "eandis/SDOJ-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8757e32f4d52b60ff5526c9043636d1b7b7cf559be846fb8ddbe34c6e8a34572\"",
+  "fetched_at": "2026-12-11T13:09:14.718Z",
   "tag_name": "v1.51.4",
-  "name": "v1.51.4",
+  "name": "1.51.4",
   "published_at": "2026-10-31T16:52:46.000Z",
   "assets": [
     {
       "name": "sdoj.recomp.1.51.4.win-amd64.vulkan.zip",
-      "size": null,
-      "digest": null,
+      "size": 16705254,
+      "digest": "sha256:7db184b82fd26489660af3b7668c2610438abbb7104d434b72b25aaa0cf3fe05",
       "browser_download_url": "https://github.com/eandis/SDOJ-Recomp/releases/download/v1.51.4/sdoj.recomp.1.51.4.win-amd64.vulkan.zip",
       "platform": "windows"
+    },
+    {
+      "name": "sdoj.recomp.1.51.4.linux-amd64.tar.gz",
+      "size": 18323159,
+      "digest": "sha256:23783276a75c5591429ce0afcabc63dd48e73099f7c812dc95ad625c3bafdc9b",
+      "browser_download_url": "https://github.com/eandis/SDOJ-Recomp/releases/download/v1.51.4/sdoj.recomp.1.51.4.linux-amd64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"beb0ba7d05d5417021c43799b069385f8f8682a83fe402f8bd5c7128305c41a2\"",
+    "fetched_at": "2026-12-11T07:28:35.730Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-31T16:52:46.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "vfjoo888/SuperTreasure",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d17edd7e0b0a652b3b4a79ad53e6eb196c7dce7a4675fb0f70546f2e4c0385bf\"",
+  "fetched_at": "2026-12-11T13:15:03.876Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "SuperTreasure v0.1.0 — Captain Toad: Treasure Tracker PC Port",
   "published_at": "2026-12-09T01:35:47.000Z",
   "assets": [
     {
       "name": "SuperTreasure-v0.1.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 149095381,
+      "digest": "sha256:7608aaa2cb8136b10c155e480e135611a93957c0f9f17d8b6fec64b7594953d3",
       "browser_download_url": "https://github.com/vfjoo888/SuperTreasure/releases/download/v0.1.0/SuperTreasure-v0.1.0-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "SuperTreasure-v0.1.0-Linux-x64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 202422776,
+      "digest": "sha256:10b4fe3f7e5d109ab23b6b3bc1bfd66164df8ce56870a0f405d89ff4710d1669",
       "browser_download_url": "https://github.com/vfjoo888/SuperTreasure/releases/download/v0.1.0/SuperTreasure-v0.1.0-Linux-x64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"050e36626931915ecd16aefda6e2e9c7c67254c0c0bda980f2d71c479cb90c8c\"",
+    "fetched_at": "2026-12-11T07:43:03.580Z",
+    "description": "A static recompilation of Toad Treasure Tracker for the original Nintendo Switch",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T20:29:01.000Z",
+    "archived": false
+  }
 }

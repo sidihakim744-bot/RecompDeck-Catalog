@@ -1,18 +1,42 @@
 {
   "repository": "Juansolo457/fear360-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bb1695d12d3e89868e9179c02d9d9d7671dfca13c476420ac1b17af26805f372\"",
+  "fetched_at": "2026-12-11T13:10:43.609Z",
   "tag_name": "v1.7.0",
-  "name": "v1.7.0",
+  "name": "F.E.A.R. 360 Recompiled 1.7 (Windows, Linux and Steam Deck)",
   "published_at": "2026-11-06T17:57:52.000Z",
   "assets": [
     {
       "name": "FEAR360-Recompiled-1.7.0-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 25355115,
+      "digest": "sha256:87ec7a1c326645ceb4c37fe3e213b79edf765e74204609f12a1435b775b51198",
       "browser_download_url": "https://github.com/Juansolo457/fear360-recomp/releases/download/v1.7.0/FEAR360-Recompiled-1.7.0-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "FEAR360-Recompiled-1.7.0-Linux.zip",
+      "size": 164636929,
+      "digest": "sha256:01a3f4c35af22f2b4d70750f78c97f14b495b27b00de3f9a67d67d136a799183",
+      "browser_download_url": "https://github.com/Juansolo457/fear360-recomp/releases/download/v1.7.0/FEAR360-Recompiled-1.7.0-Linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"473180e0fa8b7cc7a00c16ab6403f62b2d181d10749fae3a7f760492b87fea86\"",
+    "fetched_at": "2026-12-11T07:32:24.465Z",
+    "description": "F.E.A.R. and F.E.A.R. Files (Xbox 360) statically recompiled to run natively on PC: 4K, 120 fps, Linux at 60fps+ Xbox 360 native resolution, controller-first. No game data included; bring your own discs.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "fear",
+      "rexglue",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan",
+      "xbox360"
+    ],
+    "pushed_at": "2026-11-21T14:21:58.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Panzerschrek/Chasm-Reverse",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6b2fdae0274b4f2bed563ffc3fa50f1637eb75f683290338a0b8f444f68b88bf\"",
+  "fetched_at": "2026-12-11T13:12:44.798Z",
   "tag_name": "0.3",
   "name": "0.3",
   "published_at": "2017-12-03T05:05:53.000Z",
   "assets": [
     {
       "name": "PanzerChasm.zip",
-      "size": null,
+      "size": 1129503,
       "digest": null,
       "browser_download_url": "https://github.com/Panzerschrek/Chasm-Reverse/releases/download/0.3/PanzerChasm.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"10da6d084c4ba9701930837e98070daa2dd0894381643410bdd0aaed8d98d0b3\"",
+    "fetched_at": "2026-12-11T07:37:22.711Z",
+    "description": "Tools for reverse-engineering of game \"Chasm: The Rift\"",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2025-12-09T18:56:31.000Z",
+    "archived": false
+  }
 }

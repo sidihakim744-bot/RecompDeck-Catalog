@@ -1,18 +1,43 @@
 {
   "repository": "spy-jam/MVP06-Plus",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"14adcbceeed457cf895c496364ec6e9b0954c8e46534bdd545166898157efb9c\"",
+  "fetched_at": "2026-12-11T13:14:04.369Z",
   "tag_name": "beta-2",
-  "name": "beta-2",
+  "name": "MVP06-Plus Beta 2",
   "published_at": "2026-11-13T21:33:42.000Z",
   "assets": [
     {
       "name": "MVP06-Plus-Beta-2.zip",
-      "size": null,
-      "digest": null,
+      "size": 117571265,
+      "digest": "sha256:e6fd3c03559d20c886297aac97b19011d1ac5fc60f418845ace7ae8eaa66951b",
       "browser_download_url": "https://github.com/spy-jam/MVP06-Plus/releases/download/beta-2/MVP06-Plus-Beta-2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aa8f09861b8f8a5098a3365b0a6b11782a6e4eaaa436283fde1e9fbb0ef01cea\"",
+    "fetched_at": "2026-12-11T07:40:41.632Z",
+    "description": "MVP 06: NCAA Baseball on Windows and SteamOS, with Xbox, PlayStation and GameCube controller support, matching button art and a launcher.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "baseball",
+      "gamecube",
+      "gamecube-adapter",
+      "linux",
+      "mvp",
+      "mvp06",
+      "mvp2005",
+      "mvpbaseball",
+      "playstation",
+      "playstation-2",
+      "recompilation",
+      "steamos",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-11-13T21:33:41.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,50 @@
 {
   "repository": "PateeerQ/FreedomUniteRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"eb45346b2c2cae75b120318a7782c806d0fcc1373d654db0bfccab93d07a44a7\"",
+  "fetched_at": "2026-12-11T13:12:46.622Z",
   "tag_name": "v0.5.2",
   "name": "v0.5.2",
   "published_at": "2026-12-04T04:16:49.000Z",
   "assets": [
     {
       "name": "FreedomUniteRecomp-v0.5.2-windows-x64-universal.zip",
-      "size": null,
-      "digest": null,
+      "size": 182118497,
+      "digest": "sha256:5d56bb6cfc0f2ac013e49cd558d84091fd8ab1096d7f57f303eb909c3c52ec17",
       "browser_download_url": "https://github.com/PateeerQ/FreedomUniteRecomp/releases/download/v0.5.2/FreedomUniteRecomp-v0.5.2-windows-x64-universal.zip",
       "platform": "windows"
     },
     {
+      "name": "FreedomUniteRecomp-v0.5.2-linux-x64-universal.tar.gz",
+      "size": 170789799,
+      "digest": "sha256:80d09d0e9c40e820d20d27103bc0534233c71f741d1218acf817cf669886bb9a",
+      "browser_download_url": "https://github.com/PateeerQ/FreedomUniteRecomp/releases/download/v0.5.2/FreedomUniteRecomp-v0.5.2-linux-x64-universal.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "FreedomUniteRecomp-v0.5.2-android-arm64-universal.apk",
-      "size": null,
-      "digest": null,
+      "size": 130978209,
+      "digest": "sha256:3f2a67bb37e7a8eb0be8328330edf583cf06f1d370dd8b1d7460fef0fed4ae25",
       "browser_download_url": "https://github.com/PateeerQ/FreedomUniteRecomp/releases/download/v0.5.2/FreedomUniteRecomp-v0.5.2-android-arm64-universal.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8e1e600b5d99345d86a92098d11a16a66088f81094df60674d1a40f42cb6c13f\"",
+    "fetched_at": "2026-12-11T07:37:27.299Z",
+    "description": "AI Driven Project to Port Monster Hunter Freedom Unite Natively on Windows and Android, Multiplayer Supports across Platform and Regions.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "android-port",
+      "mhfu",
+      "monster-hunter",
+      "monster-hunter-freedom-unite",
+      "pc-port",
+      "psprecomp",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-04T04:16:48.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "recompsmith/Dragon-Quest-IX-Modern",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e867650d4d38673efce4969377275926742f6d1f6fc257f00402e2a42728bb2b\"",
+  "fetched_at": "2026-12-11T13:13:17.970Z",
   "tag_name": "v4.9",
-  "name": "v4.9",
+  "name": "v4.9: shop comparison table, new vocation, skill points and attributes pages, safer controllers",
   "published_at": "2026-12-05T14:51:45.000Z",
   "assets": [
     {
       "name": "Dragon-Quest-IX-Modern-v4.9-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11513418,
+      "digest": "sha256:bf143be4da8996de6ff4adb58d1c368955313353958cd9471274c54c683e7953",
       "browser_download_url": "https://github.com/recompsmith/Dragon-Quest-IX-Modern/releases/download/v4.9/Dragon-Quest-IX-Modern-v4.9-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Dragon-Quest-IX-Modern-v4.9-Linux-x64.zip",
+      "size": 10736021,
+      "digest": "sha256:c1a2f20379dc73ef69078164a190fc0d16bb76938a9fe38a16bc454ffff8cf2b",
+      "browser_download_url": "https://github.com/recompsmith/Dragon-Quest-IX-Modern/releases/download/v4.9/Dragon-Quest-IX-Modern-v4.9-Linux-x64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c5b12edaced795aa6e41cb6d84d0a1ce824d9483c8c2ccba95d6d657649e1c33\"",
+    "fetched_at": "2026-12-11T07:38:47.271Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T04:19:39.000Z",
+    "archived": false
+  }
 }

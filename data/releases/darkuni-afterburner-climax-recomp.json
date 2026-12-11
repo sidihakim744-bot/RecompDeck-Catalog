@@ -1,18 +1,28 @@
 {
   "repository": "darkuni/afterburner-climax-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"75ea9dc43039c3e1cfb973d2fe3c4efc897321008505508e6c13523c0b149142\"",
+  "fetched_at": "2026-12-11T13:08:47.707Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "After Burner Climax v1.1.0",
   "published_at": "2026-10-31T19:25:11.000Z",
   "assets": [
     {
       "name": "AfterBurnerClimax-v1.1.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16725177,
+      "digest": "sha256:bdfe2e331ea939abe20a42111a906d6a56637b694375cf07c8247d40fe06e5b4",
       "browser_download_url": "https://github.com/darkuni/afterburner-climax-recomp/releases/download/v1.1.0/AfterBurnerClimax-v1.1.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"19a367b722daeea6539ca7aa43c0696d6b6a00a1d22319bab30ff2445000c42b\"",
+    "fetched_at": "2026-12-11T07:27:35.486Z",
+    "description": "A recompilation of an Xbox 360 game",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-31T19:25:11.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,38 @@
 {
   "repository": "xPXavierx/bleach-soul-resurreccion-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.3",
-  "name": "v1.3",
-  "published_at": "2026-12-06T19:57:44.000Z",
+  "etag": "W/\"e175320853db68f7e194efa7ef3d0589719d93f5b84031ac1ee709e9d00a93b3\"",
+  "fetched_at": "2026-12-11T13:15:38.418Z",
+  "tag_name": "v1.4.1",
+  "name": "v1.4.1 — Windows launcher update fix",
+  "published_at": "2026-12-09T18:49:38.000Z",
   "assets": [
     {
       "name": "Bleach.Soul.Resurreccion.-.Setup.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp/releases/download/v1.3/Bleach.Soul.Resurreccion.-.Setup.exe",
+      "size": 122403250,
+      "digest": "sha256:d215fddd642e153b5be5956fc869d6833645cfb8640da11481dc82f3d33c2048",
+      "browser_download_url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp/releases/download/v1.4.1/Bleach.Soul.Resurreccion.-.Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"48daf5a169f7d31a47e15237725a25eeb565eb608de0810cf9da469d04947548\"",
+    "fetched_at": "2026-12-11T13:15:38.418Z",
+    "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
+    "homepage": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp#README",
+    "license": null,
+    "topics": [
+      "dx12",
+      "game",
+      "ps3recomp",
+      "recomp",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "x86",
+      "x86-64"
+    ],
+    "pushed_at": "2026-12-09T18:47:17.000Z",
+    "archived": false
+  }
 }

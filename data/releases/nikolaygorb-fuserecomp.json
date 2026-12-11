@@ -1,18 +1,36 @@
 {
   "repository": "nikolaygorb/FuseRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"648cbf68cb3c3b6474dbd62323f5c97ce0ce5863d3c66c3765012320c86a78f8\"",
+  "fetched_at": "2026-12-11T13:12:12.041Z",
   "tag_name": "1.8",
   "name": "1.8",
   "published_at": "2026-12-08T18:05:05.000Z",
   "assets": [
     {
       "name": "Fuse-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 182501551,
+      "digest": "sha256:705bdfdd92649c8e334a49168a1bde29479b9e0d74738518738b72c884b517ca",
       "browser_download_url": "https://github.com/nikolaygorb/FuseRecomp/releases/download/1.8/Fuse-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b706d90eb711061d8429a5e40fc1a82b9898a9a4d063844740a6a8fc115f7566\"",
+    "fetched_at": "2026-12-11T07:36:02.403Z",
+    "description": "Fuse game (2013) [Xbox360] game static recompilation project based on RexGlue-SDK",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "fuse",
+      "rexglue",
+      "rexglue-recomp",
+      "static-recomp",
+      "static-recompilation",
+      "xbox360",
+      "xbox360-recomp"
+    ],
+    "pushed_at": "2026-12-08T18:05:05.000Z",
+    "archived": false
+  }
 }

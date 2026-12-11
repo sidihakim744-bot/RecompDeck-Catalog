@@ -1,18 +1,28 @@
 {
   "repository": "panedivitasei/CrashCourse2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"770dbbede43410f986b0325681856bc611f8a499f0b89b104c47bbe8563b20c4\"",
+  "fetched_at": "2026-12-11T13:12:44.653Z",
   "tag_name": "v0.1.2",
   "name": "v0.1.2",
   "published_at": "2026-11-23T21:30:59.000Z",
   "assets": [
     {
       "name": "CC2installer.exe",
-      "size": null,
-      "digest": null,
+      "size": 82259357,
+      "digest": "sha256:cea5f5fc0ec873e4b50f79061e27cd22ed840fadbab3c51fd06b628fac8d4dae",
       "browser_download_url": "https://github.com/panedivitasei/CrashCourse2Recomp/releases/download/v0.1.2/CC2installer.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"97484c117267b8b5797309c772b483abfedee7215e4b6fd8052bbc29dfb84fbc\"",
+    "fetched_at": "2026-12-11T07:37:22.247Z",
+    "description": "Static recompilation of Doritos Crash Course 2 for PC.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-27T21:21:40.000Z",
+    "archived": false
+  }
 }

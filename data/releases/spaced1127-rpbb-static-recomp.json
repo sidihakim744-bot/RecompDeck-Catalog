@@ -1,18 +1,35 @@
 {
   "repository": "Spaced1127/RPBB-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"180b45ac3698e9d64f61e3a1949199fec566eed9659d6b56f6935b7a9d54a7b9\"",
+  "fetched_at": "2026-12-11T13:14:00.007Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "Rocket Power: Beach Bandits v0.2.2",
   "published_at": "2026-11-17T08:09:15.000Z",
   "assets": [
     {
       "name": "RocketPower-Recomp-v0.2.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 19920322,
+      "digest": "sha256:eaee73818feebfe07d81bc54929728053a310c9e6bc5000d62e8f27fa645d6ff",
       "browser_download_url": "https://github.com/Spaced1127/RPBB-Static-Recomp/releases/download/v0.2.2/RocketPower-Recomp-v0.2.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"15e7ec86f2035587382103d0e75ef9026bf3a65c441f96a06c2184a76b37138c\"",
+    "fetched_at": "2026-12-11T07:40:29.746Z",
+    "description": "RPBB Static Recomp: native Windows 60 FPS Rocket Power: Beach Bandits (GameCube) port. RecompLauncher-ready. No game data included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "dolphin",
+      "gamecube",
+      "moderngekko",
+      "recomp",
+      "recomplauncher",
+      "rocket-power"
+    ],
+    "pushed_at": "2026-11-17T08:11:26.000Z",
+    "archived": false
+  }
 }

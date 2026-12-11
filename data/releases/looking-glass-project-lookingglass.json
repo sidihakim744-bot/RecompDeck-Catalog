@@ -1,18 +1,49 @@
 {
   "repository": "looking-glass-project/LookingGlass",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3d099bedcafbf8cbf30eed53948ae4f6ead5c243144e2c76de453669b9a224f0\"",
+  "fetched_at": "2026-12-11T13:11:13.984Z",
   "tag_name": "v0.33.0-preview.1",
-  "name": "v0.33.0-preview.1",
+  "name": "Looking Glass v0.33.0-preview.1 - Co-op preview",
   "published_at": "2026-11-08T11:56:13.000Z",
   "assets": [
     {
       "name": "LookingGlass-Windows-x64-v0.33.0-preview.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 13998074,
+      "digest": "sha256:66e20d744b22f45e822e966fe02bdcbeb5c8b26db83a2e77059551343f88d56c",
       "browser_download_url": "https://github.com/looking-glass-project/LookingGlass/releases/download/v0.33.0-preview.1/LookingGlass-Windows-x64-v0.33.0-preview.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c824310548cc0c6a449e74cc8c1cd188e638cfba38427767d770f463a1c71e40\"",
+    "fetched_at": "2026-12-11T07:33:38.025Z",
+    "description": "Unofficial American McGee's Alice re-remaster. Play the full 39-visit campaign on Windows in a new Rust engine, with controller support, guided setup and modern display options. Experimental preview; requires separate 2011 game data.",
+    "homepage": "https://looking-glass-project.github.io/LookingGlass/",
+    "license": null,
+    "topics": [
+      "action-adventure",
+      "alice",
+      "alice-in-wonderland",
+      "alice-remastered",
+      "american-mcgee",
+      "american-mcgees-alice",
+      "controller-support",
+      "dark-fantasy",
+      "full-campaign",
+      "game-preservation",
+      "game-recreation",
+      "looking-glass",
+      "macroquad",
+      "open-source",
+      "re-remaster",
+      "remaster",
+      "rust",
+      "singleplayer",
+      "third-person",
+      "windows"
+    ],
+    "pushed_at": "2026-12-06T23:33:47.000Z",
+    "archived": false
+  }
 }

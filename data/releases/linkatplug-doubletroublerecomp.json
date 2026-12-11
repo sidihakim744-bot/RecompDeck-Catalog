@@ -1,25 +1,40 @@
 {
   "repository": "Linkatplug/DoubleTroubleRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a53908efb02e4d26d57b0457cbf0447e166571de8bf681844b14fb7c35a8e8c6\"",
+  "fetched_at": "2026-12-11T13:11:11.099Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "DoubleTroubleRecomp v0.3.1",
   "published_at": "2026-12-08T02:19:19.000Z",
   "assets": [
     {
       "name": "DoubleTroubleRecomp-v0.3.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 101722099,
+      "digest": "sha256:8be68d1063ba9598200986bf5643145efe1ce6ca70af64cc569e1ca2bb720418",
       "browser_download_url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.3.1/DoubleTroubleRecomp-v0.3.1.zip",
       "platform": "windows"
     },
     {
       "name": "DoubleTroubleRecomp-v0.3.1-Linux-x64.tar.xz",
-      "size": null,
-      "digest": null,
+      "size": 68978948,
+      "digest": "sha256:3c9984907adfd6be990ac82858c60c960334507d0dd4f6214e54ac0053cf4228",
       "browser_download_url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.3.1/DoubleTroubleRecomp-v0.3.1-Linux-x64.tar.xz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ddc1b020f4191e7669f2f3688ceaa55729367129218516cc5f5326504129d1be\"",
+    "fetched_at": "2026-12-11T07:33:30.622Z",
+    "description": "Static recompilation of Bud Tucker in Double Trouble (DOS, 1996) to native C: HD, 4K, mods. Runs on Windows, Linux, Steam Deck and 64-bit ARM (Raspberry Pi, ClockworkPi), with no tools to install. Works with the French, US, German, Polish and Spanish versions. Original game required",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "budtucker",
+      "dosbox",
+      "python",
+      "rust"
+    ],
+    "pushed_at": "2026-12-11T03:35:30.000Z",
+    "archived": false
+  }
 }

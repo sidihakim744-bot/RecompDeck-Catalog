@@ -1,18 +1,28 @@
 {
   "repository": "Heromachine/Breakdown-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.3.1",
-  "name": "v0.3.1",
-  "published_at": "2026-12-06T15:19:27.000Z",
+  "etag": "W/\"6bbd743706fb2895e7fa70a74c7bd71ce4a165ed49c3acf8673bc1cec666192b\"",
+  "fetched_at": "2026-12-11T13:10:02.027Z",
+  "tag_name": "v0.3.2",
+  "name": "v0.3.2 — 60 fps, no black bars, choose where the game goes",
+  "published_at": "2026-12-11T12:42:14.000Z",
   "assets": [
     {
-      "name": "Breakdown-Recompilation-v0.3.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Heromachine/Breakdown-Recompilation/releases/download/v0.3.1/Breakdown-Recompilation-v0.3.1-windows-x64.zip",
+      "name": "Breakdown-Recompilation-v0.3.2-windows-x64.zip",
+      "size": 143844619,
+      "digest": "sha256:011ebf9e753c0e2534caba24b9c9ed325b67be2b872cc9ee4d87aa05c50927cb",
+      "browser_download_url": "https://github.com/Heromachine/Breakdown-Recompilation/releases/download/v0.3.2/Breakdown-Recompilation-v0.3.2-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"57f33c1ea3d2a7e70b19e005f799cab8807a3ec92952c25caeb4e25581301573\"",
+    "fetched_at": "2026-12-11T07:30:41.854Z",
+    "description": "Static recompilation of Breakdown (Xbox, Namco 2004) to a native Windows build. Ships the tool, not the game -- bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T15:19:26.000Z",
+    "archived": false
+  }
 }

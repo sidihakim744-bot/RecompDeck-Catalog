@@ -1,10 +1,25 @@
 {
   "repository": "snicolast/StarWarsTrilogyNative",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T07:40:17.111Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c8719c82c4a822c5d568df4f82b5bde33330ac1ae9243ad878b1a8b4fb3832c3\"",
+    "fetched_at": "2026-12-11T07:40:17.111Z",
+    "description": "An unofficial, fan-made recompilation of the 1998 arcade game Star Wars Trilogy.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T06:25:45.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:40:17.111Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

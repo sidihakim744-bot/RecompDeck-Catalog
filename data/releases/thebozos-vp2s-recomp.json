@@ -1,10 +1,40 @@
 {
   "repository": "TheBozos/VP2S_Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T07:41:49.200Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c33de080771fbdc7be386789cbb67b928a152692c159b6295a2619325e80c18f\"",
+    "fetched_at": "2026-12-11T07:41:49.200Z",
+    "description": "Native PC port of Valkyrie Profile 2: Silmeria (USA, SLUS-21452) by static recompilation with PS2Recomp: native renderer and audio, no GS/VU1/SPU2 emulation. No game data or keys included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cpp",
+      "mips",
+      "native-port",
+      "opengl",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "ps2recomp",
+      "recompilation",
+      "reverse-engineering",
+      "silmeria",
+      "static-recompilation",
+      "valkyrie-profile",
+      "valkyrie-profile-2"
+    ],
+    "pushed_at": "2026-12-10T23:34:32.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:41:49.200Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

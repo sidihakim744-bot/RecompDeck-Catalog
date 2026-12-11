@@ -1,25 +1,35 @@
 {
   "repository": "Wyrelade/DW2-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"97a02ee42d5ae8f86968d378eb30b4d1442ecab162561a79d839661d1fe3392e\"",
+  "fetched_at": "2026-12-11T13:15:30.353Z",
   "tag_name": "v1.0.0-beta",
-  "name": "v1.0.0-beta",
+  "name": "DW2-PC v1.0.0-beta",
   "published_at": "2026-10-15T20:47:23.000Z",
   "assets": [
     {
       "name": "DW2-PC-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3630811,
+      "digest": "sha256:e3a15c61941d3bbcb2b710291d2fe9728ba9021992c5c1e2e6deabf71cd3ad9b",
       "browser_download_url": "https://github.com/Wyrelade/DW2-PC/releases/download/v1.0.0-beta/DW2-PC-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "DW2-PC-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1434968,
+      "digest": "sha256:da68ccaa22bfa52e571dbb954bf5c6b6ccea7d4f1b9194582cf3fa4621f7a6c7",
       "browser_download_url": "https://github.com/Wyrelade/DW2-PC/releases/download/v1.0.0-beta/DW2-PC-linux-x64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"df851bbd131b0f069b4d726deaa2cd317ab8fd0b1431a320e96424e9abaf981c\"",
+    "fetched_at": "2026-12-11T13:15:30.353Z",
+    "description": "PC port of Digimon World 2 (PS1) built from the matching decomp. Needs your own disc image.",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-10-15T20:47:15.000Z",
+    "archived": false
+  }
 }

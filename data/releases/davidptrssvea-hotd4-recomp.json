@@ -1,18 +1,28 @@
 {
   "repository": "davidptrssvea/HOTD4-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6ba41c29208f4d20e2a1b62f3fa571939dea42d02cade39244717b16bb70ec9a\"",
+  "fetched_at": "2026-12-11T13:08:49.290Z",
   "tag_name": "v1.3.29",
-  "name": "v1.3.29",
+  "name": "HOTD4 Local Builder v1.3.29",
   "published_at": "2026-12-09T20:03:57.000Z",
   "assets": [
     {
       "name": "HOTD4-Local-Builder-v1.3.29.zip",
-      "size": null,
-      "digest": null,
+      "size": 5131971,
+      "digest": "sha256:4844102ada190e9e190e96eb93741ef95514290aec279ffd0f16e1805793fe69",
       "browser_download_url": "https://github.com/davidptrssvea/HOTD4-recomp/releases/download/v1.3.29/HOTD4-Local-Builder-v1.3.29.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"582e8e3175b7fe5b1914aaa8df785c058b1338ec2ea4c59c21d9f1a1e4507a36\"",
+    "fetched_at": "2026-12-11T07:27:39.669Z",
+    "description": "A recomp of The House of The Dead 4 Arcade version with thropies, Chapter selection, Sinden and mouse support, 4k and more.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T20:03:59.000Z",
+    "archived": false
+  }
 }

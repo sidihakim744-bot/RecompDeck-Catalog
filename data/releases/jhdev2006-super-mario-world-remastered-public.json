@@ -1,18 +1,35 @@
 {
   "repository": "JHDev2006/Super-Mario-World-Remastered-Public",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"64ce998631d738e534a8119b12b9459fea197198ee5e8d59de2f70ab0cc136da\"",
+  "fetched_at": "2026-12-11T13:10:31.882Z",
   "tag_name": "v1.0.1",
   "name": "v1.0.1",
   "published_at": "2025-03-07T17:15:32.000Z",
   "assets": [
     {
       "name": "Windows.zip",
-      "size": null,
+      "size": 80155956,
       "digest": null,
       "browser_download_url": "https://github.com/JHDev2006/Super-Mario-World-Remastered-Public/releases/download/v1.0.1/Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Linux.zip",
+      "size": 74742320,
+      "digest": null,
+      "browser_download_url": "https://github.com/JHDev2006/Super-Mario-World-Remastered-Public/releases/download/v1.0.1/Linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8b62f9b1dac90036b02566b4345ee5b9b640cb32ea2750e5a412b35aaf18235e\"",
+    "fetched_at": "2026-12-11T07:31:54.467Z",
+    "description": "A Remake / Remaster of the original Super Mario World, in Godot. Adds new features / improvements!",
+    "homepage": null,
+    "license": "ISC",
+    "topics": [],
+    "pushed_at": "2025-05-14T11:27:20.000Z",
+    "archived": true
+  }
 }

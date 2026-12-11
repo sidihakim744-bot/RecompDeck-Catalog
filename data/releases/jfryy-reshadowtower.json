@@ -1,18 +1,35 @@
 {
   "repository": "JFryy/reshadowtower",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"14743eb57883eec22a37aaf3a34871e764d723621a7552b2871da5469260b3bf\"",
+  "fetched_at": "2026-12-11T13:10:31.361Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "ReShadowTower v0.4.0",
   "published_at": "2026-11-29T19:41:15.000Z",
   "assets": [
     {
       "name": "ReShadowTower-0.4.0-windows-x64-setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 152169213,
+      "digest": "sha256:d4409f1e699bdaba05918373f5be006204f46ea0a9b4b0b32886519aa1157f56",
       "browser_download_url": "https://github.com/JFryy/reshadowtower/releases/download/v0.4.0/ReShadowTower-0.4.0-windows-x64-setup.exe",
       "platform": "windows"
+    },
+    {
+      "name": "ReShadowTower-0.4.0-x86_64.AppImage",
+      "size": 273742328,
+      "digest": "sha256:3d18e925e7d087ee7c44b379c62636b1440b5f00b55812f0a1adea37ab7e1730",
+      "browser_download_url": "https://github.com/JFryy/reshadowtower/releases/download/v0.4.0/ReShadowTower-0.4.0-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e4a155cab9e6a8fef7241ef961dd63fb29779109bdea9929f0e35b7b5efcff99\"",
+    "fetched_at": "2026-12-11T07:31:53.093Z",
+    "description": "Shadow Tower native port (recompiled) with modern PC controls, graphical improvements.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-29T19:41:15.000Z",
+    "archived": false
+  }
 }

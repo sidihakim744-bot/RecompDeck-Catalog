@@ -1,18 +1,28 @@
 {
   "repository": "NicoWayne95/lcs-ps2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bfa3eb0c008af052090159a2fb4885493b62a72e0a7d11632bb0887cbf107bf5\"",
+  "fetched_at": "2026-12-11T13:12:11.504Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "LCS Recomp v0.3.0 - Performance & Quality of Life Update",
   "published_at": "2026-11-24T20:21:31.000Z",
   "assets": [
     {
       "name": "LCS-Recomp-Beta-0.3.0-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 73322465,
+      "digest": "sha256:f26cd5f2f9040253aab5f730f9f12736af40fb69070ea96205050a86e7ae085c",
       "browser_download_url": "https://github.com/NicoWayne95/lcs-ps2-recomp/releases/download/v0.3.0/LCS-Recomp-Beta-0.3.0-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9a4e05acd1e28ed72ecebf94e27cc788e0d3c5f608de763cdba66d4955e1089a\"",
+    "fetched_at": "2026-12-11T07:36:00.964Z",
+    "description": "Experimental PS2-to-Windows recompilation project focused on compatibility, graphics rendering and performance.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T12:20:09.000Z",
+    "archived": false
+  }
 }

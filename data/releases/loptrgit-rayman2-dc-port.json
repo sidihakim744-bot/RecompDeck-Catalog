@@ -1,18 +1,37 @@
 {
   "repository": "LoptrGit/rayman2-dc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.25",
-  "name": "v0.25",
-  "published_at": "2026-12-09T07:22:16.000Z",
+  "etag": "W/\"21d6a588549c91fd5ad5c4cbc16c241bafcd72ee6f45f086f45838beab918461\"",
+  "fetched_at": "2026-12-11T13:11:14.526Z",
+  "tag_name": "v0.26",
+  "name": "v0.26 - 120 fps, a new F1 menu, and no console",
+  "published_at": "2026-12-11T04:55:13.000Z",
   "assets": [
     {
-      "name": "Rayman2-DC-Port-v0.25.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/LoptrGit/rayman2-dc-port/releases/download/v0.25/Rayman2-DC-Port-v0.25.zip",
+      "name": "Rayman2-DC-Port-v0.26.zip",
+      "size": 8900537,
+      "digest": "sha256:965ca68ea5591a4ccdbfbd13dc65ad47204609cbb186fcc244a98d274a668e1b",
+      "browser_download_url": "https://github.com/LoptrGit/rayman2-dc-port/releases/download/v0.26/Rayman2-DC-Port-v0.26.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"64ce39749038ee7afc6e64edef18ca0e310a1f3f2bae3999a4c4c0a280b8a5f8\"",
+    "fetched_at": "2026-12-11T07:33:39.328Z",
+    "description": "Rayman 2: The Great Escape (Dreamcast) — native Windows port via static recompilation. No game data included; you must own the disc.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "decompilation",
+      "dreamcast",
+      "rayman2",
+      "recompilation",
+      "reverse-engineering",
+      "sdl3",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T04:55:05.000Z",
+    "archived": false
+  }
 }

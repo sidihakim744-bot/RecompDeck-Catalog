@@ -1,18 +1,28 @@
 {
   "repository": "elprogramadorloco-arch/jim2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"248df469f40e0ebe2e622af9fec6eaa465bd2bd87f137d8f6d6c97ce9678d019\"",
+  "fetched_at": "2026-12-11T13:09:20.402Z",
   "tag_name": "v0.2",
-  "name": "v0.2",
+  "name": "Earthworm Jim 2 Recompiled v0.2",
   "published_at": "2026-10-03T08:09:39.000Z",
   "assets": [
     {
       "name": "EarthwormJim2Recomp-update.zip",
-      "size": null,
-      "digest": null,
+      "size": 38648,
+      "digest": "sha256:4170f7e9dafa5e3a47dbf6231b9e91574678c600a1343bf8127e5d862230ca4c",
       "browser_download_url": "https://github.com/elprogramadorloco-arch/jim2-recomp/releases/download/v0.2/EarthwormJim2Recomp-update.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"71fb7b8cabc1f1cbbe3e75845d091d18fc93038541ffac6b417532fac3b704b6\"",
+    "fetched_at": "2026-12-11T07:28:50.822Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-03T08:09:37.000Z",
+    "archived": false
+  }
 }

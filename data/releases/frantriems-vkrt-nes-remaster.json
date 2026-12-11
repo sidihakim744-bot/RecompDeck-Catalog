@@ -1,25 +1,35 @@
 {
   "repository": "FranTriems/VKRT-NES-Remaster",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:09:34.298Z",
   "tag_name": "v0.1.0-rc.1",
-  "name": "v0.1.0-rc.1",
+  "name": "VKRT NES Remaster v0.1.0-rc.1 — Windows & Linux Preview",
   "published_at": "2026-11-01T10:54:38.000Z",
   "assets": [
     {
       "name": "VKRT-NES-v0.1.0-windows-x64-R12_1-AUDITED-CANDIDATE.zip",
-      "size": null,
-      "digest": null,
+      "size": 428457,
+      "digest": "sha256:309265e74e4b722274fd8617e52d6ead0f9ae96682cfec3fee0660ceea214d61",
       "browser_download_url": "https://github.com/FranTriems/VKRT-NES-Remaster/releases/download/v0.1.0-rc.1/VKRT-NES-v0.1.0-windows-x64-R12_1-AUDITED-CANDIDATE.zip",
       "platform": "windows"
     },
     {
       "name": "VKRT-NES-v0.1.0-linux-x86_64-EXPERIMENTAL.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 227682,
+      "digest": "sha256:cdc15c19f575e6f8b309dae893b32f1b57b8b07959c682fdebbbc93d690004a3",
       "browser_download_url": "https://github.com/FranTriems/VKRT-NES-Remaster/releases/download/v0.1.0-rc.1/VKRT-NES-v0.1.0-linux-x86_64-EXPERIMENTAL.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2835595b51205def677a53eedba148bee1e7f252d2bec70a9b920c9d05f2008c\"",
+    "fetched_at": "2026-12-11T07:29:26.491Z",
+    "description": "VKRT NES Remaster - Emulator independent C++20 source and observation-driven visual remastering",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-04T04:55:47.000Z",
+    "archived": false
+  }
 }

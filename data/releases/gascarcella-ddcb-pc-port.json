@@ -1,25 +1,35 @@
 {
   "repository": "gascarcella/ddcb-pc_port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"da87e1f4bbeb228f7b2818a58654213d7f746a074ec25af0362eb50a6fcf7d00\"",
+  "fetched_at": "2026-12-11T13:09:40.359Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "Digimon Digital Card Battle PC port v0.2.0",
   "published_at": "2026-10-28T23:31:26.000Z",
   "assets": [
     {
       "name": "dcb-0.2.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5887011,
+      "digest": "sha256:97d74f74570ab498326b67807e2c14dbc26e6e60db969dc2469c89deb7cbede3",
       "browser_download_url": "https://github.com/gascarcella/ddcb-pc_port/releases/download/v0.2.0/dcb-0.2.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "dcb-0.2.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 7019000,
+      "digest": "sha256:c625cb5ead49d96af9e16c1e7e1c275e8232603d4fc8d70f9f219c5d8691db49",
       "browser_download_url": "https://github.com/gascarcella/ddcb-pc_port/releases/download/v0.2.0/dcb-0.2.0-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0847f73b36ba40a18f13bf2e906bbce3e456c817a793efeba099b2d406b1c0d6\"",
+    "fetched_at": "2026-12-11T07:29:42.567Z",
+    "description": "Fork of Digimon Digital Card Battle Decomp by ReGame-Labs to build a PC Port",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-28T23:38:05.000Z",
+    "archived": false
+  }
 }

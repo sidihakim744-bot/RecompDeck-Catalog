@@ -1,18 +1,28 @@
 {
   "repository": "dotGrx/TNA-IMPACT-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4673073852709e99edccd1a53d27408b6f9b273d7699c049e213b56b1a3257cf\"",
+  "fetched_at": "2026-12-11T13:09:03.351Z",
   "tag_name": "recomp",
-  "name": "recomp",
+  "name": "TNA iMPACT! Recompiled v0.1.0",
   "published_at": "2026-10-18T20:39:25.000Z",
   "assets": [
     {
       "name": "TNA-Impact-Recomp-v0.1.0-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 72204439,
+      "digest": "sha256:db10277ea3705980a2c5cd57de13e916073cd6fd56532ee2b9c32fa0a36ea071",
       "browser_download_url": "https://github.com/dotGrx/TNA-IMPACT-Recomp/releases/download/recomp/TNA-Impact-Recomp-v0.1.0-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"268a6fd791b4c60adae9673efa0d182b1f9698a3a1c6a0f6e2d4b37cc9b580bc\"",
+    "fetched_at": "2026-12-11T07:28:11.390Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-18T20:39:24.000Z",
+    "archived": false
+  }
 }

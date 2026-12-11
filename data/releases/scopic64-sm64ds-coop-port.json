@@ -1,18 +1,28 @@
 {
   "repository": "SCOPIC64/sm64ds-coop-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"106dbb1ded0925bb0751c0f4295ea2c8937d5a84b14d30e2cc21e9c5259d3f9b\"",
+  "fetched_at": "2026-12-11T13:13:38.532Z",
   "tag_name": "v0.2-code",
-  "name": "v0.2-code",
+  "name": "v0.2: join by lobby code",
   "published_at": "2026-09-20T22:32:15.000Z",
   "assets": [
     {
       "name": "SM64DS-COOP-v0.2-code.zip",
-      "size": null,
-      "digest": null,
+      "size": 1966574,
+      "digest": "sha256:4ee8873e690598c48f2416d4da798c2debd01f4d04093f9253e4edd855e0b617",
       "browser_download_url": "https://github.com/SCOPIC64/sm64ds-coop-port/releases/download/v0.2-code/SM64DS-COOP-v0.2-code.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5792166a07be79c4731af0801dea507f7ae4957d6068aa85a7dca02fcd2fd752\"",
+    "fetched_at": "2026-12-11T07:39:37.531Z",
+    "description": "SM64DS co-op PC port (mods, Lua, cameras, lobby)",
+    "homepage": "https://scopic64.github.io/sm64ds-coop-port",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-02T15:03:29.000Z",
+    "archived": false
+  }
 }

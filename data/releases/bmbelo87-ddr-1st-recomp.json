@@ -1,18 +1,28 @@
 {
   "repository": "bmbelo87/ddr-1st-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d7d8e160e14344ee6dfb240f29618685e7f03e3d24c623ace3a07c06bb7ecd18\"",
+  "fetched_at": "2026-12-11T13:08:09.230Z",
   "tag_name": "ddr-1st-recomp-0.4.0",
-  "name": "ddr-1st-recomp-0.4.0",
+  "name": "0.4.0 — Autoplay",
   "published_at": "2026-09-15T18:57:14.000Z",
   "assets": [
     {
       "name": "ddr1st-0.4.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47814855,
+      "digest": "sha256:607d257752dcdccd1dc23c9fe3fb7aa20593aabf22f1a93e9a9d2bf73a332f15",
       "browser_download_url": "https://github.com/bmbelo87/ddr-1st-recomp/releases/download/ddr-1st-recomp-0.4.0/ddr1st-0.4.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"311da6df0a5aecfe85d1c4be59d3d0273e4568c3e93c0e33352863233ba31654\"",
+    "fetched_at": "2026-12-11T07:26:00.380Z",
+    "description": "Static recompilation of Dance Dance Revolution 1st Mix (SLPM-86222), built on PSXRecomp. Configuration and tooling only — you supply your own legal disc dump.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-15T19:01:14.000Z",
+    "archived": false
+  }
 }

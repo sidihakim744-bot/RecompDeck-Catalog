@@ -1,18 +1,28 @@
 {
   "repository": "elmasas/lcs-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"66ee5e6652cc7828e97367ccd70974776cf69eaa3cb422b2a6a18b09e446678f\"",
+  "fetched_at": "2026-12-11T13:09:20.245Z",
   "tag_name": "v0.1.6",
   "name": "v0.1.6",
   "published_at": "2026-10-07T22:43:34.000Z",
   "assets": [
     {
       "name": "LCSNative-v0.1.6.zip",
-      "size": null,
-      "digest": null,
+      "size": 18777854,
+      "digest": "sha256:41b25e0a02849ceb9b3d65f0834b0fa62cc690e7f30023bb9a729d55c8451012",
       "browser_download_url": "https://github.com/elmasas/lcs-recomp/releases/download/v0.1.6/LCSNative-v0.1.6.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"01393e77c9f2c62c25f49167745df54072353ee40828bd7358e1461b606a5966\"",
+    "fetched_at": "2026-12-11T07:28:50.401Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-06T18:32:49.000Z",
+    "archived": false
+  }
 }

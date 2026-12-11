@@ -1,32 +1,55 @@
 {
   "repository": "opensoldat/opensoldat",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7897f3b2025dc342756dd0fbaef07d824143855b723610d3c185fbd05560c249\"",
+  "fetched_at": "2026-12-11T13:12:37.617Z",
   "tag_name": "continuous",
-  "name": "continuous",
+  "name": "OpenSoldat 1.8 alpha dev build",
   "published_at": "2024-04-21T15:49:38.000Z",
   "assets": [
     {
       "name": "OpenSoldat-win32-x64-1.8.0.zip",
-      "size": null,
+      "size": 215646650,
       "digest": null,
       "browser_download_url": "https://github.com/opensoldat/opensoldat/releases/download/continuous/OpenSoldat-win32-x64-1.8.0.zip",
       "platform": "windows"
     },
     {
       "name": "OpenSoldat-linux-x64-1.8.0.zip",
-      "size": null,
+      "size": 212436540,
       "digest": null,
       "browser_download_url": "https://github.com/opensoldat/opensoldat/releases/download/continuous/OpenSoldat-linux-x64-1.8.0.zip",
       "platform": "linux"
-    },
-    {
-      "name": "OpenSoldat-macos-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/opensoldat/opensoldat/releases/download/continuous/OpenSoldat-macos-x64.zip",
-      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"078f2709a574b651131dbdaff3bef54aaf49c33f9d4241300287f37c8be0bdb0\"",
+    "fetched_at": "2026-12-11T07:37:05.601Z",
+    "description": "OpenSoldat is a unique 2D (side-view) multiplayer action game",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "2002",
+      "2d",
+      "2d-game",
+      "2d-platformer-game",
+      "action-game",
+      "desktop",
+      "game",
+      "linux",
+      "macos",
+      "multiplayer",
+      "multiplayer-action-game",
+      "opengl",
+      "opensoldat",
+      "opensource",
+      "pascal",
+      "sdl2",
+      "shooter",
+      "soldat",
+      "windows"
+    ],
+    "pushed_at": "2026-10-18T14:53:58.000Z",
+    "archived": false
+  }
 }

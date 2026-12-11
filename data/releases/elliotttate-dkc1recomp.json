@@ -1,18 +1,35 @@
 {
   "repository": "elliotttate/DKC1Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"53d76e33dd520c22ca79a611105f1dc668d2093603071434b870ed575264557a\"",
+  "fetched_at": "2026-12-11T13:09:19.631Z",
   "tag_name": "v0.0.17",
-  "name": "v0.0.17",
+  "name": "DKC1Recomp v0.0.17 - Windows player host with frame generation",
   "published_at": "2026-09-19T16:19:27.000Z",
   "assets": [
     {
       "name": "DKC1Recomp-v0.0.17-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12927869,
+      "digest": "sha256:adf90d506a255d6909906c512eacb7ab83a68b425a44373c289fe95cb489f5df",
       "browser_download_url": "https://github.com/elliotttate/DKC1Recomp/releases/download/v0.0.17/DKC1Recomp-v0.0.17-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DKC1Recomp-v0.0.15-macOS-arm64-HD-Preview.zip",
+      "size": 881657520,
+      "digest": "sha256:01c00aa8b410bacce08c08574ed6a41f649bb9e121dcef5e0447171a8953be0f",
+      "browser_download_url": "https://github.com/elliotttate/DKC1Recomp/releases/download/v0.0.17/DKC1Recomp-v0.0.15-macOS-arm64-HD-Preview.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a6f786c9bc5630e9430fc155ca2725f889f9d7ba4bf4b49563f36122155d9138\"",
+    "fetched_at": "2026-12-11T07:28:48.464Z",
+    "description": "Static recompilation of Donkey Kong Country (SNES USA v1.0) with native widescreen presentation and deterministic debugging tools",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-09-19T16:18:44.000Z",
+    "archived": false
+  }
 }

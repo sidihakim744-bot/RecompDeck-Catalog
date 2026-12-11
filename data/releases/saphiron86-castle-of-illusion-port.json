@@ -1,25 +1,42 @@
 {
   "repository": "saphiron86/castle-of-illusion-port",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:13:34.201Z",
   "tag_name": "v0.8.0-beta",
   "name": "v0.8.0-beta",
   "published_at": "2026-12-03T19:43:25.000Z",
   "assets": [
     {
       "name": "coi-port-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 3826602,
+      "digest": "sha256:8f0f7f0ab82d822c15e4f9ff99d393996f5d86bcf6350088c43f893195256881",
       "browser_download_url": "https://github.com/saphiron86/castle-of-illusion-port/releases/download/v0.8.0-beta/coi-port-windows.zip",
       "platform": "windows"
     },
     {
+      "name": "coi-port-linux.tar.gz",
+      "size": 5170233,
+      "digest": "sha256:a9593da41ef23b222a37dd60990dda6935a9a23ec2b0c529f18e8ed4ca17d329",
+      "browser_download_url": "https://github.com/saphiron86/castle-of-illusion-port/releases/download/v0.8.0-beta/coi-port-linux.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "coi-port-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 14474593,
+      "digest": "sha256:4bccae8e711b5c6eb3c139e2fdb32cffa2b2ef0f728c163f19cf538443ae61d8",
       "browser_download_url": "https://github.com/saphiron86/castle-of-illusion-port/releases/download/v0.8.0-beta/coi-port-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5e237c52364323edfe3412a75f9074206b6683d84b86a424faed38c8f0fb5194\"",
+    "fetched_at": "2026-12-11T07:39:26.020Z",
+    "description": "A PC port of Castle of Illusion, originally released for the Sega Genesis (Mega Drive)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T19:43:25.000Z",
+    "archived": false
+  }
 }

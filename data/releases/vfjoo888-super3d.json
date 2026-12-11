@@ -1,25 +1,35 @@
 {
   "repository": "vfjoo888/Super3D",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"aea8e9ba7a65a0345bc0a2e89262b34dbb0bd3b04822a60d440747d7dc7289d7\"",
+  "fetched_at": "2026-12-11T13:15:03.682Z",
   "tag_name": "v0.7.0",
-  "name": "v0.7.0",
+  "name": "Super3D v0.7.0 — Performance & VRAM Eviction, Crisp 2D UI, Mitchell-Netravali Scaling & Stick Touch Pointer",
   "published_at": "2026-12-10T00:47:45.000Z",
   "assets": [
     {
       "name": "Super3D-v0.7.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 147573768,
+      "digest": "sha256:7d718160738cc4619ee139460b81e4d127b4a2c8759393276fd40138a0a466e6",
       "browser_download_url": "https://github.com/vfjoo888/Super3D/releases/download/v0.7.0/Super3D-v0.7.0-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Super3D-v0.7.0-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 308154683,
+      "digest": "sha256:16c7af6fdddfa77247abab7309972f4f71089425c2a07154ae14ce155a43359b",
       "browser_download_url": "https://github.com/vfjoo888/Super3D/releases/download/v0.7.0/Super3D-v0.7.0-Linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5b9dd3de6fe84c5c7482fa3401351423594a36883018f98df6be16a89cbda328\"",
+    "fetched_at": "2026-12-11T07:43:03.124Z",
+    "description": "A static recompilation of Super Mario 3D World for the Nintendo Switch.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T20:17:28.000Z",
+    "archived": false
+  }
 }

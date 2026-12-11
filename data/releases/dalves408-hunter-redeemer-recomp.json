@@ -1,18 +1,34 @@
 {
   "repository": "dalves408/hunter-redeemer-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.0.0",
-  "name": "v1.0.0",
-  "published_at": "2026-12-10T04:31:45.000Z",
+  "etag": "W/\"ba8111b1d7b44c5c831bab2e5962f14c1bde74383670d9cdb2536fd6770cf097\"",
+  "fetched_at": "2026-12-11T13:08:42.633Z",
+  "tag_name": "v1.0.1",
+  "name": "Hunter: The Reckoning - Redeemer Recomp 1.0.1",
+  "published_at": "2026-12-10T17:56:23.000Z",
   "assets": [
     {
-      "name": "HunterRedeemer-v1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-v1.0.0-Windows-x64.zip",
+      "name": "HunterRedeemer-v1.0.1-Windows-x64.zip",
+      "size": 10858349,
+      "digest": "sha256:b765c681d632c4c2eaaedb7ac3c428ad69bdda533428e50f149b0c3760d808e7",
+      "browser_download_url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.1/HunterRedeemer-v1.0.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8b0409ec8b4e2fe1e116a00235d9b198fc23b4c57cf78163e667d084a1bebc10\"",
+    "fetched_at": "2026-12-11T07:27:22.431Z",
+    "description": "Unofficial native Windows port of the Xbox game Hunter: The Reckoning - Redeemer, statically recompiled to x64. D3D11, true widescreen, up to 5x render scale, SDL3 gamepads, optional 4x hi-res texture pack. Bring your own game disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "direct3d11",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-10T21:36:35.000Z",
+    "archived": false
+  }
 }

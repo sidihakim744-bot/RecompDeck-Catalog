@@ -1,18 +1,35 @@
 {
   "repository": "ExpansionPak/ModernGekko",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7f0c552709d9fe729b6d3894d4db60c76799aab0f63c442ba5789237e3fbff78\"",
+  "fetched_at": "2026-12-11T13:09:26.127Z",
   "tag_name": "kirby",
-  "name": "kirby",
+  "name": "KirbyWii recomp",
   "published_at": "2026-07-22T13:03:43.000Z",
   "assets": [
     {
       "name": "KirbyWiiRecomp-Windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 44179891,
+      "digest": "sha256:4e6db092d9f94d5f135f30f551f324e8e3986583d26b59212cc326174f56d050",
       "browser_download_url": "https://github.com/ExpansionPak/ModernGekko/releases/download/kirby/KirbyWiiRecomp-Windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "KirbyWiiRecomp-Linux-x86_64.zip",
+      "size": 47000393,
+      "digest": "sha256:b475ef8e2bcac01078eba3ed54942e66f7e41b2782821766168832c07be03983",
+      "browser_download_url": "https://github.com/ExpansionPak/ModernGekko/releases/download/kirby/KirbyWiiRecomp-Linux-x86_64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"68cf4398a15b2fa7be21f90912430b1b4f1aa1e318cf5fbfc367efb050fbf8b1\"",
+    "fetched_at": "2026-12-11T07:29:06.409Z",
+    "description": "Runtime for recompilations of GameCube games",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-09-17T02:30:47.000Z",
+    "archived": false
+  }
 }

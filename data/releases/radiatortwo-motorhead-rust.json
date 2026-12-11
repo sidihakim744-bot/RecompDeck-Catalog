@@ -1,25 +1,35 @@
 {
   "repository": "RadiatorTwo/motorhead_rust",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ac0242a674375365d208585d66d2a12f7b729c0ade021ca08babe5cecbec8455\"",
+  "fetched_at": "2026-12-11T13:13:08.003Z",
   "tag_name": "v0.10.0",
   "name": "v0.10.0",
   "published_at": "2026-12-09T22:36:47.000Z",
   "assets": [
     {
       "name": "motorhead-v0.10.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8209062,
+      "digest": "sha256:d96852242f6a758dcf5adbde29d91820b951e60fdd9fc01fbf5a55616f6ce120",
       "browser_download_url": "https://github.com/RadiatorTwo/motorhead_rust/releases/download/v0.10.0/motorhead-v0.10.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "motorhead-v0.10.0-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 10895264,
+      "digest": "sha256:9b00ab663f75ad067f84ce513f9af153ee1cd5316481559e460e3200a8b90315",
       "browser_download_url": "https://github.com/RadiatorTwo/motorhead_rust/releases/download/v0.10.0/motorhead-v0.10.0-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"318cfed454f5a7769a8470217e9ba1439531a2e7df860f77643baf1713db32d5\"",
+    "fetched_at": "2026-12-11T07:38:22.764Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T22:16:40.000Z",
+    "archived": false
+  }
 }

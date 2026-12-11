@@ -1,18 +1,28 @@
 {
   "repository": "ADHD-TISM/South-Park-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.2.0",
-  "name": "v0.2.0",
-  "published_at": "2026-12-06T04:28:06.000Z",
+  "etag": "W/\"7c1e60044dd146dc66f7be74eb78841c335ed7be89120e7c2f43b0dc06c6b508\"",
+  "fetched_at": "2026-12-11T13:07:20.554Z",
+  "tag_name": "v0.2.2",
+  "name": "South Park: Recompiled v0.2.2",
+  "published_at": "2026-12-11T08:07:13.000Z",
   "assets": [
     {
-      "name": "SouthParkRecompiled-v0.2.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/ADHD-TISM/South-Park-Recomp/releases/download/v0.2.0/SouthParkRecompiled-v0.2.0-Windows-x64.zip",
+      "name": "SouthParkRecompiled-v0.2.2-Windows-x64.zip",
+      "size": 14568119,
+      "digest": "sha256:d13790a2d10bbbcac72b06ea916f1b7f030c29dac57e9604467013ec9e806b05",
+      "browser_download_url": "https://github.com/ADHD-TISM/South-Park-Recomp/releases/download/v0.2.2/SouthParkRecompiled-v0.2.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1f6273c97d7428d6c03bd67c80b904af4566e10bf724a5e696be8e4524907bf0\"",
+    "fetched_at": "2026-12-11T07:24:00.940Z",
+    "description": "Early work in progress: PC static recompilation of South Park (Nintendo 64, USA). No game data included; bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T06:45:43.000Z",
+    "archived": false
+  }
 }

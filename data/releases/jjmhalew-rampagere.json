@@ -1,18 +1,35 @@
 {
   "repository": "jjmhalew/RampageRE",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d3d329bf8853309c1f8fca6534565397405371cd6329e09e4847868b2d5c2319\"",
+  "fetched_at": "2026-12-11T13:10:32.849Z",
   "tag_name": "v1.2.8",
-  "name": "v1.2.8",
+  "name": "RampageRE v1.2.8",
   "published_at": "2026-11-11T12:13:55.000Z",
   "assets": [
     {
       "name": "RampageRE-windows-v1.2.8.zip",
-      "size": null,
-      "digest": null,
+      "size": 2331201,
+      "digest": "sha256:64cb4fa12a8d071d81544eb48a9b52e2e982fc4d3ed0d351f8b5891a755e6ab1",
       "browser_download_url": "https://github.com/jjmhalew/RampageRE/releases/download/v1.2.8/RampageRE-windows-v1.2.8.zip",
       "platform": "windows"
+    },
+    {
+      "name": "RampageRE-linux-x86_64-v1.2.8.tar.gz",
+      "size": 907699,
+      "digest": "sha256:20893f5f51d673a7aef48b4fadf2e03c4ac164044af2fbd7837b1f2d99a5d277",
+      "browser_download_url": "https://github.com/jjmhalew/RampageRE/releases/download/v1.2.8/RampageRE-linux-x86_64-v1.2.8.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8f510c67305ea3d4f0931c22cbfd72c7731ae86cd2b2c71c685ec88d1cf7f77a\"",
+    "fetched_at": "2026-12-11T07:31:56.665Z",
+    "description": "A native PC / Android / Linux / Switch / Steam Deck port of Rampage: Total Destruction (PS2)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-14T18:26:53.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,25 @@
 {
   "repository": "Yuukii-i/ApeEscape3_Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:15:53.058Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f1427e63b870eb9e71744e1b1a562411817b1b2530ca12818605ac7c8eeffc8d\"",
+    "fetched_at": "2026-12-11T13:15:53.058Z",
+    "description": "Static recompilation of Ape Escape 3 for the PS2 using PS2Recomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T20:37:34.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T13:15:53.058Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

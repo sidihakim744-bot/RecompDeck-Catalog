@@ -1,18 +1,28 @@
 {
   "repository": "SlippyGetBackHere/looney_tunes_b-ball_recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0a2793813b19338f50518f4aae5933b2398fa03fb50502faae82c60004755457\"",
+  "fetched_at": "2026-12-11T13:13:52.627Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "Looney Tunes B-Ball 0.2.0",
   "published_at": "2026-10-27T03:53:18.000Z",
   "assets": [
     {
       "name": "looneytunesbball-0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 54928894,
+      "digest": "sha256:9d6f26896ed17109e9a39cfb819f72403d68bcef7838290665563232050f67fa",
       "browser_download_url": "https://github.com/SlippyGetBackHere/looney_tunes_b-ball_recomp/releases/download/v0.2.0/looneytunesbball-0.2.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8e8bd55685199fb3328c33d09c12b4cad0ec58597f121f38c9fbe9a3124535a8\"",
+    "fetched_at": "2026-12-11T07:40:11.000Z",
+    "description": "A native PC recompilation of the Looney Tunes B-Ball for the SNES",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-27T03:51:42.000Z",
+    "archived": false
+  }
 }

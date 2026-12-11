@@ -1,25 +1,42 @@
 {
   "repository": "spita90/konami-viper-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9f650a8bd8f8fc4ebff844634fccdc2c3e40cce6151ee59c0da00fee65b44b03\"",
+  "fetched_at": "2026-12-11T13:14:03.017Z",
   "tag_name": "v0.24.7",
   "name": "v0.24.7",
   "published_at": "2026-12-09T22:52:10.000Z",
   "assets": [
     {
       "name": "konami-viper-0.24.7-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 89124786,
+      "digest": "sha256:6cb1136ad10bb1c6b481593a2c9241d77a7672e760c796c4886dac828178f080",
       "browser_download_url": "https://github.com/spita90/konami-viper-recomp/releases/download/v0.24.7/konami-viper-0.24.7-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "konami-viper-0.24.7-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 91356218,
+      "digest": "sha256:cde064482d15a5961f03a388a12d03d7b06e6d617bf6cb59f780b3cb2539d6d8",
       "browser_download_url": "https://github.com/spita90/konami-viper-recomp/releases/download/v0.24.7/konami-viper-0.24.7-linux-x86_64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "konami-viper-0.24.7-macos-arm64.zip",
+      "size": 76972876,
+      "digest": "sha256:b06bfe9308e0b17142de57e3f44b934818871b6c3b6d096311b361c2d1c954bf",
+      "browser_download_url": "https://github.com/spita90/konami-viper-recomp/releases/download/v0.24.7/konami-viper-0.24.7-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"326fe9109c5b69c02c0cec14416cbd0c8048edf47a2fa377f4b0e18e07e9fc2d\"",
+    "fetched_at": "2026-12-11T07:40:38.349Z",
+    "description": "Static recompilation of Konami Viper arcade games (Thrill Drive 2, GTI Club 2, Xtrial Racing, Code One Dispatch) to native code - no game data included",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T22:44:09.000Z",
+    "archived": false
+  }
 }

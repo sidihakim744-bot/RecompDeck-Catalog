@@ -1,18 +1,28 @@
 {
   "repository": "poststructural/rocky-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e679a88804786e2c7caaa6215011b87a3c9d6445449eb56e2e9b54bf5a69f7a0\"",
+  "fetched_at": "2026-12-11T13:12:58.382Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Rocky Recompiled 1.0.0",
   "published_at": "2026-10-31T00:04:04.000Z",
   "assets": [
     {
       "name": "RockyRecompiled-1.0.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 10248282,
+      "digest": "sha256:da785d48b66bbb61bd59d549d4cd1f7db5ef5a78081aba7e18e3b4964f104e0a",
       "browser_download_url": "https://github.com/poststructural/rocky-recompiled/releases/download/v1.0.0/RockyRecompiled-1.0.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7dcd0316f2023a185a0d1eabba4d3451b2c445f5b36f02cbebaea6f55fa1dd70\"",
+    "fetched_at": "2026-12-11T07:37:56.773Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-31T00:03:48.000Z",
+    "archived": false
+  }
 }

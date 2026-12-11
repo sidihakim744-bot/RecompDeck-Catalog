@@ -1,32 +1,42 @@
 {
   "repository": "openlierox/openlierox",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"50c569a75d98851db05a61ed57cf92ae3e7b4ed9759ea8aa9cf084cee6bcfa03\"",
+  "fetched_at": "2026-12-11T13:12:32.940Z",
   "tag_name": "20260717.2",
-  "name": "20260717.2",
+  "name": "OpenLieroX 20260717.2+git.0a20c6d",
   "published_at": "2026-07-17T13:08:27.000Z",
   "assets": [
     {
       "name": "openlierox-20260717.2-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 142193592,
+      "digest": "sha256:dd754573231ca2cfaba42e2b119b57063686acc1d06e6535e7816980f457831d",
       "browser_download_url": "https://github.com/openlierox/openlierox/releases/download/20260717.2/openlierox-20260717.2-windows.zip",
       "platform": "windows"
     },
     {
       "name": "openlierox-20260717.2-linux-bundle.zip",
-      "size": null,
-      "digest": null,
+      "size": 137800785,
+      "digest": "sha256:69a3846960b4b9248f5db871f69a2a9ea09d6efcbefa9406dae69c6917f73c34",
       "browser_download_url": "https://github.com/openlierox/openlierox/releases/download/20260717.2/openlierox-20260717.2-linux-bundle.zip",
       "platform": "linux"
     },
     {
       "name": "openlierox-20260717.2-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 135311331,
+      "digest": "sha256:4b5c344543a9bc2692367149d83ca354d03444f5497e9b9f1204d3ade9ef0b5d",
       "browser_download_url": "https://github.com/openlierox/openlierox/releases/download/20260717.2/openlierox-20260717.2-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4f3812e44c645c52b4af6bf1263e494f0a88c9cbf457cb8aaed4123a2678d6f5\"",
+    "fetched_at": "2026-12-11T07:36:55.206Z",
+    "description": "OpenLieroX - Liero clone / Worms realtime / 2D shooter",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-28T07:40:19.000Z",
+    "archived": false
+  }
 }

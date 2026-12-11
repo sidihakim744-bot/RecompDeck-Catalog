@@ -1,18 +1,28 @@
 {
   "repository": "vagenam/nexus-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5c25f0c4a8cb1beeb8173abab9cd34b4a292b40c7984e63b041278b292b7de0d\"",
+  "fetched_at": "2026-12-11T13:15:00.267Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "Project Raccoon v0.3.1",
   "published_at": "2026-11-16T00:57:35.000Z",
   "assets": [
     {
       "name": "Project-Raccoon-v0.3.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 187630429,
+      "digest": "sha256:eece7ee7fde073b04e7925360dd3654e21d44ac703416e4aeff6b2954d29bb18",
       "browser_download_url": "https://github.com/vagenam/nexus-recomp/releases/download/v0.3.1/Project-Raccoon-v0.3.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1dbe5acf5070092bbef0db27adb69d5c2e2fc9bd953fd866129014107ce5e393\"",
+    "fetched_at": "2026-12-11T07:42:55.817Z",
+    "description": "Ratchet and Clank: Into the Nexus PC recomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T01:13:47.000Z",
+    "archived": false
+  }
 }

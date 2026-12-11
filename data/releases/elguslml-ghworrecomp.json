@@ -1,18 +1,43 @@
 {
   "repository": "ElGuslml/GHWoRRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d85e9e1d0597cd27cc46966fc72d705291ec12562fef865da695b861df0e026b\"",
+  "fetched_at": "2026-12-11T13:09:17.654Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "GHWoRRecomp v1.2.0",
   "published_at": "2026-11-28T01:14:46.000Z",
   "assets": [
     {
       "name": "GHWoRRecomp-v1.2.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 60352256,
+      "digest": "sha256:b4d2c949ef77d9a71c636ad0dbfc0927d441782ab1ba41518a94d60242bc9678",
       "browser_download_url": "https://github.com/ElGuslml/GHWoRRecomp/releases/download/v1.2.0/GHWoRRecomp-v1.2.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"087d6e6d7cb0620e9b41e4629aad664380b86ef4ccfa15c6f3b242563f809240\"",
+    "fetched_at": "2026-12-11T07:28:43.339Z",
+    "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
+    "homepage": "https://github.com/ElGuslml/ElGusRecomps",
+    "license": null,
+    "topics": [
+      "game-preservation",
+      "ghwor",
+      "guitar-hero",
+      "guitar-hero-warriors-of-rock",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rythm-game",
+      "static-recompilation",
+      "vulkan",
+      "warriors-of-rock",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-05T00:08:51.000Z",
+    "archived": false
+  }
 }

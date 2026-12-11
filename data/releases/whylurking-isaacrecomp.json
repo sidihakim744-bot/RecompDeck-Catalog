@@ -1,10 +1,55 @@
 {
   "repository": "whylurking/IsaacRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1604ba3a50cc7feb4250da9b7e6dfb1a38de3b6b594488e1156c24ffc2f9522a\"",
+  "fetched_at": "2026-12-11T13:15:16.972Z",
   "tag_name": "v1.8.0",
-  "name": "v1.8.0",
+  "name": "v1.8.0 - Welcome Bumba! Seed system and More",
   "published_at": "2026-12-04T22:41:21.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "IsaacRecomp_Win64.zip",
+      "size": 8011316,
+      "digest": "sha256:8094dc63ba41eb99afeeabd62bbc674b3f9c7fdfb74975b1532b2917c8339bfb",
+      "browser_download_url": "https://github.com/whylurking/IsaacRecomp/releases/download/v1.8.0/IsaacRecomp_Win64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "IsaacRecomp_Linux64.tar.gz",
+      "size": 6008455,
+      "digest": "sha256:a981acb31f122850aaaa6283f8bd00620fb26d6b4df31874cbd49852a99d7b36",
+      "browser_download_url": "https://github.com/whylurking/IsaacRecomp/releases/download/v1.8.0/IsaacRecomp_Linux64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "IsaacRecomp_Android.apk",
+      "size": 16278763,
+      "digest": "sha256:5e3198f0fb1b156fda9c0b67fb5d5008e7717c6129c56b405223b46daf183af5",
+      "browser_download_url": "https://github.com/whylurking/IsaacRecomp/releases/download/v1.8.0/IsaacRecomp_Android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bf5eadbb5dcfe396bd639b59f909d3bc50bb099b9ca7c8969f6fce2d4a305985\"",
+    "fetched_at": "2026-12-11T07:43:35.390Z",
+    "description": "Native C++ recompilation of The Binding of Isaac (Flash) — 60 fps, 1080p, Windows/Linux/Switch. Requires the original game from Steam",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "actionscript",
+      "binding-of-isaac",
+      "cpp",
+      "flash",
+      "homebrew",
+      "linux",
+      "nintendo-switch",
+      "opengl",
+      "recompilation",
+      "sdl2",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-04T22:41:20.000Z",
+    "archived": false
+  }
 }

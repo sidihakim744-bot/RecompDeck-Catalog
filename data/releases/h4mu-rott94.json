@@ -1,18 +1,38 @@
 {
   "repository": "h4mu/rott94",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:09:57.146Z",
   "tag_name": "v0.91-beta",
-  "name": "v0.91-beta",
+  "name": "Next/previous weapon cycling keys",
   "published_at": "2026-02-18T21:55:00.000Z",
   "assets": [
     {
       "name": "Rott94.Windows.Release.CDROM.files.zip",
-      "size": null,
-      "digest": null,
+      "size": 4105283,
+      "digest": "sha256:0adfb92cd3e50883436999f62017a04ef729ef4c0ec16370083c791c95cf2433",
       "browser_download_url": "https://github.com/h4mu/rott94/releases/download/v0.91-beta/Rott94.Windows.Release.CDROM.files.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c055789e1ddb0f794b44ad3d4c9d51f946b3d7ba26147cd52083e94d0b5a4632\"",
+    "fetched_at": "2026-12-11T07:30:28.536Z",
+    "description": "Rise of the Triad source port to SDL2, Android and WinRT",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "android",
+      "apk",
+      "c",
+      "game",
+      "rise",
+      "triad",
+      "windows-10",
+      "windows-8",
+      "windows-phone"
+    ],
+    "pushed_at": "2026-09-20T09:14:59.000Z",
+    "archived": false
+  }
 }

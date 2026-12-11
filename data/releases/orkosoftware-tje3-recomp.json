@@ -1,25 +1,35 @@
 {
   "repository": "orkosoftware/tje3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2f6a9cd4cc0f0b6eaaa15044e2b1ced534cd2d61cbcd94151059539ff7433c9d\"",
+  "fetched_at": "2026-12-11T13:12:40.505Z",
   "tag_name": "v1.1.3",
   "name": "v1.1.3",
   "published_at": "2026-12-03T01:45:27.000Z",
   "assets": [
     {
       "name": "TJE3-Recomp-Windows-x64-v1.1.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 104069001,
+      "digest": "sha256:572517b08a67d883ea614928d40144d9277082cdc21773ff0499450e1358db88",
       "browser_download_url": "https://github.com/orkosoftware/tje3-recomp/releases/download/v1.1.3/TJE3-Recomp-Windows-x64-v1.1.3.zip",
       "platform": "windows"
     },
     {
       "name": "TJE3-Recomp-Android-arm64-v1.1.3.apk",
-      "size": null,
-      "digest": null,
+      "size": 5683506,
+      "digest": "sha256:f90f6e36bd35e6e850e427d8102004aea41a386450122e691f730472244f7896",
       "browser_download_url": "https://github.com/orkosoftware/tje3-recomp/releases/download/v1.1.3/TJE3-Recomp-Android-arm64-v1.1.3.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dae2a93425f323ae8a9b60086ad5d6652e7e2c6a4e773489a6aba1f692d3ffb7\"",
+    "fetched_at": "2026-12-11T07:37:12.709Z",
+    "description": "Unofficial native PC recompilation of an original Xbox game. Contains no game code or data; you need your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T01:44:01.000Z",
+    "archived": false
+  }
 }

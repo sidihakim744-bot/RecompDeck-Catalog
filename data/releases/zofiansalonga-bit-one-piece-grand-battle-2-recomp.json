@@ -1,10 +1,25 @@
 {
   "repository": "zofiansalonga-bit/one-piece-grand-battle-2-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:16:10.636Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d1ad39fcd9e24da597a5d18aee548daca314655362c1666baabea45b0a20010e\"",
+    "fetched_at": "2026-12-11T13:16:10.636Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-04T12:01:57.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T13:16:10.636Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

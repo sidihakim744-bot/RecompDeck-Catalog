@@ -1,18 +1,28 @@
 {
   "repository": "mpolizel/BTTSNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"da517f71f3a0fef12290b6f8223e8a866d77411a1707fd41c166a06019882e2f\"",
+  "fetched_at": "2026-12-11T13:11:46.339Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "Battletoads in Battlemaniacs Recomp 0.2.2",
   "published_at": "2026-12-04T15:59:22.000Z",
   "assets": [
     {
       "name": "battletoads-0.2.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 52565509,
+      "digest": "sha256:d2d9e3f081889cf3370ad9d2453003706e24f7ef52802ee86a9d5df23938e491",
       "browser_download_url": "https://github.com/mpolizel/BTTSNESRecomp/releases/download/v0.2.2/battletoads-0.2.2-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a61616e30247cea326005b4e279da5da9bbe662130d1af3494717e4eba928607\"",
+    "fetched_at": "2026-12-11T07:34:56.880Z",
+    "description": "Battletoads in Battlemaniacs SNES",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-04T15:59:16.000Z",
+    "archived": false
+  }
 }

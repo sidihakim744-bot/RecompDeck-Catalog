@@ -1,18 +1,43 @@
 {
   "repository": "Guuzzeji/otogi-xunchain",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1e5b3e5c56f7fa7f242cd10f75d57277e80b392770e4eb475c0b6a4eed5381e4\"",
+  "fetched_at": "2026-12-11T13:09:55.779Z",
   "tag_name": "v0.13.1",
-  "name": "v0.13.1",
+  "name": "Otogi XUnchain v0.13.1",
   "published_at": "2026-12-07T00:13:45.000Z",
   "assets": [
     {
       "name": "otogi-xunchain.exe",
-      "size": null,
-      "digest": null,
+      "size": 10808320,
+      "digest": "sha256:00bc770da18b89b9efb1571d600d7bc50f73019cd573eb8337837431cb1ee74a",
       "browser_download_url": "https://github.com/Guuzzeji/otogi-xunchain/releases/download/v0.13.1/otogi-xunchain.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"36d48118321457d15d336d7ca37417d021df080cef21cceaa5a2eda004f42fd5\"",
+    "fetched_at": "2026-12-11T07:30:25.582Z",
+    "description": "Otogi: Myth of Demons natively recompiled for Windows PC. Static recompilation of the original Xbox game (no emulator) with widescreen, high frame rates and up to 4x resolution. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "angle",
+      "fromsoftware",
+      "game-preservation",
+      "opengl-es",
+      "original-xbox",
+      "otogi",
+      "otogi-myth-of-demons",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "static-recompilation",
+      "xbox",
+      "xboxrecomp",
+      "zig"
+    ],
+    "pushed_at": "2026-12-07T00:13:42.000Z",
+    "archived": false
+  }
 }

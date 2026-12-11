@@ -1,18 +1,35 @@
 {
   "repository": "PokaMilkTea/VirtuaRacingDeluxeEnhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"eebb6d00f286fc3a9ffd9f9e36dbd8222b1f4d2c908b692d8b962b9a8fee41dc\"",
+  "fetched_at": "2026-12-11T13:12:56.592Z",
   "tag_name": "v1.2.2",
-  "name": "v1.2.2",
+  "name": "Virtua Racing Deluxe Enhanced 1.2.2",
   "published_at": "2026-11-03T08:26:24.000Z",
   "assets": [
     {
       "name": "VirtuaRacingDeluxeEnhanced-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1245864,
+      "digest": "sha256:4f659942bfaebb29c5fc1694f131812742da704fb05c5f442f81bb1ef7c270a7",
       "browser_download_url": "https://github.com/PokaMilkTea/VirtuaRacingDeluxeEnhanced/releases/download/v1.2.2/VirtuaRacingDeluxeEnhanced-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "VirtuaRacingDeluxeEnhanced-macOS-arm64.zip",
+      "size": 1011452,
+      "digest": "sha256:f3c5753e9aba6f8c0584a8af29f58871d39a246f1436ca8db4c47e9480c1709d",
+      "browser_download_url": "https://github.com/PokaMilkTea/VirtuaRacingDeluxeEnhanced/releases/download/v1.2.2/VirtuaRacingDeluxeEnhanced-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9293b247eeffa2b3b93bd092b68abaf51d4c574020fa6bc472cccecd5c675e11\"",
+    "fetched_at": "2026-12-11T07:37:52.903Z",
+    "description": "Virtua Racing Deluxe (32X) with enhanced graphics, for Windows, macOS and Linux",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-03T08:26:24.000Z",
+    "archived": false
+  }
 }

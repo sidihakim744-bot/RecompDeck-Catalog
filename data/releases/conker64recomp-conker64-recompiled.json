@@ -1,18 +1,39 @@
 {
   "repository": "Conker64Recomp/conker64-recompiled",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:08:32.110Z",
   "tag_name": "v0.1.0-beta",
-  "name": "v0.1.0-beta",
+  "name": "Conker64: Recompiled - Public Beta v0.1.0",
   "published_at": "2026-08-27T21:23:42.000Z",
   "assets": [
     {
       "name": "Conker64-Recompiled-v0.1.0-beta.zip",
-      "size": null,
-      "digest": null,
+      "size": 940893,
+      "digest": "sha256:358522a82c9bece9c2645e29d8591ece550bc23bdc37c99473f357a76c64e724",
       "browser_download_url": "https://github.com/Conker64Recomp/conker64-recompiled/releases/download/v0.1.0-beta/Conker64-Recompiled-v0.1.0-beta.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"05c23d7cb766dfee288bd25c53da40f670766f7bfff7e986d37ca324f6645837\"",
+    "fetched_at": "2026-12-11T07:26:57.246Z",
+    "description": "Native PC port of Conker's Bad Fur Day (N64) via Static MIPS Recompilation. SDL2 engine with 3D UV texturing, N64 audio, EEPROM save system, and ROM drag-and-drop launcher. No copyrighted assets included.",
+    "homepage": "https://github.com/Conker64Recomp/conker64-recompiled",
+    "license": null,
+    "topics": [
+      "conker",
+      "gamedev",
+      "mips",
+      "n64",
+      "native-port",
+      "nintendo64",
+      "rareware",
+      "recompilation",
+      "retro",
+      "sdl2"
+    ],
+    "pushed_at": "2026-11-16T18:06:57.000Z",
+    "archived": false
+  }
 }

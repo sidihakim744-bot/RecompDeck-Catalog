@@ -1,25 +1,44 @@
 {
   "repository": "andusro5-sketch/flimbos-quest-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1dc665b6133ad875c3bc38a7b70b6393609b7a16cc69b16c0059c16fe07dd734\"",
+  "fetched_at": "2026-12-11T13:07:45.216Z",
   "tag_name": "v0.4.6",
-  "name": "v0.4.6",
+  "name": "v0.4.6 – accuracy fixes",
   "published_at": "2026-12-10T07:44:12.000Z",
   "assets": [
     {
       "name": "FlimbosQuest-v0.4.6-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1178210,
+      "digest": "sha256:0e51d906c125389f4b1d56312920177ac2818eaf07f07f1f2e0d6257099560bf",
       "browser_download_url": "https://github.com/andusro5-sketch/flimbos-quest-recomp/releases/download/v0.4.6/FlimbosQuest-v0.4.6-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "FlimbosQuest-v0.4.6-Linux-x64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 1960440,
+      "digest": "sha256:010d972da454afacabf571f54bf33749b08ee02106b70fe524177bb2cd685a9d",
       "browser_download_url": "https://github.com/andusro5-sketch/flimbos-quest-recomp/releases/download/v0.4.6/FlimbosQuest-v0.4.6-Linux-x64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7af0fc86473d2a362a1aa2db30c841d4b07d48a0230a34a12b3547e1a7450d76\"",
+    "fetched_at": "2026-12-11T07:25:00.001Z",
+    "description": "Native PC port of Flimbo's Quest (C64, 1990): cycle-exact C64 core running your own original cassette, SDL2/reSID, widescreen, controller support. No game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "c64",
+      "commodore-64",
+      "game-port",
+      "recomplauncher",
+      "resid",
+      "retro-gaming",
+      "sdl2",
+      "widescreen"
+    ],
+    "pushed_at": "2026-12-10T07:44:12.000Z",
+    "archived": false
+  }
 }

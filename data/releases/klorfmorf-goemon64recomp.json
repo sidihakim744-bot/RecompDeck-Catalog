@@ -1,18 +1,48 @@
 {
   "repository": "klorfmorf/Goemon64Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b3ba8b6b01954ce55457fccb5aa4051f1f2db9929999a07dce19d638e6f73275\"",
+  "fetched_at": "2026-12-11T13:10:59.787Z",
   "tag_name": "v0.2.0-dev",
   "name": "v0.2.0-dev",
   "published_at": "2026-01-31T15:40:34.000Z",
   "assets": [
     {
       "name": "Goemon64Recompiled-Windows-RelWithDebInfo.zip",
-      "size": null,
-      "digest": null,
+      "size": 25007915,
+      "digest": "sha256:f74041842f059e65be3cc2ba3d51a82c543a3b16406189afe45951cb40ac5896",
       "browser_download_url": "https://github.com/klorfmorf/Goemon64Recomp/releases/download/v0.2.0-dev/Goemon64Recompiled-Windows-RelWithDebInfo.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Goemon64Recompiled-AppImage-X64-Release.zip",
+      "size": 30627698,
+      "digest": "sha256:8d9d056ecea6b3d5805d12cc273238e6e8c9b0b9a62d919125dfaaa0737fdd9d",
+      "browser_download_url": "https://github.com/klorfmorf/Goemon64Recomp/releases/download/v0.2.0-dev/Goemon64Recompiled-AppImage-X64-Release.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Goemon64Recompiled-macOS-Release.zip",
+      "size": 23882360,
+      "digest": "sha256:1c2e89a02580da024bdd2f18e2457aaaaf9864120745c04f67778794508717be",
+      "browser_download_url": "https://github.com/klorfmorf/Goemon64Recomp/releases/download/v0.2.0-dev/Goemon64Recompiled-macOS-Release.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8c22cd06c5e096e958561dada8a0058a7a11756d963c4cfa9a5ead171eeeea67\"",
+    "fetched_at": "2026-12-11T07:33:05.029Z",
+    "description": "An unofficial PC port of Mystical Ninja Starring Goemon achieved via static recompilation.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "goemon",
+      "mystical-ninja",
+      "n64",
+      "pc-port",
+      "recompilation"
+    ],
+    "pushed_at": "2026-11-22T11:52:54.000Z",
+    "archived": false
+  }
 }

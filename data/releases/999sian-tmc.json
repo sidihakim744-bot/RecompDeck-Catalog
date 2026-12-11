@@ -1,18 +1,49 @@
 {
   "repository": "999sian/tmc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9d8ee40b954e14a930641f99ecf7e3be1e152e9bb4c44056bb14b2ba6131ad01\"",
+  "fetched_at": "2026-12-11T13:07:18.026Z",
   "tag_name": "v0.9.6",
-  "name": "v0.9.6",
+  "name": "Project Picori v0.9.6",
   "published_at": "2026-10-20T00:39:05.000Z",
   "assets": [
     {
       "name": "tmc-multi-windows-x86_64-v0.9.6.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 26500874,
+      "digest": "sha256:5e30fc0068b827a5fe526f744438ec729c297d9315b1c4254d8db79ba7197498",
       "browser_download_url": "https://github.com/999sian/tmc/releases/download/v0.9.6/tmc-multi-windows-x86_64-v0.9.6.tar.gz",
       "platform": "windows"
+    },
+    {
+      "name": "tmc-multi-linux-x86_64-v0.9.6.tar.gz",
+      "size": 24018817,
+      "digest": "sha256:c0d097f68112039e22fea83d22be811770617e09bc4525a3e347a210844234c3",
+      "browser_download_url": "https://github.com/999sian/tmc/releases/download/v0.9.6/tmc-multi-linux-x86_64-v0.9.6.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "tmc-multi-android-v0.9.6.apk",
+      "size": 107530603,
+      "digest": "sha256:aa709a3ecee34321a57ff83b20abcdf3b22a381e9b2b1e87ed9a9f1ea1acd2ea",
+      "browser_download_url": "https://github.com/999sian/tmc/releases/download/v0.9.6/tmc-multi-android-v0.9.6.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a100bc48252557857c83caf9c6c1523e01aabb69f616f99db6b8ad900119be71\"",
+    "fetched_at": "2026-12-11T07:23:54.666Z",
+    "description": "Project Picori — a native PC port of The Legend of Zelda: The Minish Cap (Linux/Windows/macOS), built on the zeldaret/tmc decompilation.",
+    "homepage": "https://github.com/999sian/tmc/releases",
+    "license": null,
+    "topics": [
+      "decompilation",
+      "gba",
+      "minish-cap",
+      "pc-port",
+      "sdl3",
+      "zelda"
+    ],
+    "pushed_at": "2026-10-20T00:26:50.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Vithor14/Steambirds-Alliance-Revive",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "0.14.0",
-  "name": "0.14.0",
-  "published_at": "2026-12-08T08:02:44.000Z",
+  "etag": "W/\"4670545d8fce5e1058a572b38e5fc7eb91fc96ad6391f99d60f310867f80bcbf\"",
+  "fetched_at": "2026-12-11T13:15:08.036Z",
+  "tag_name": "0.15.0",
+  "name": "Steambirds Alliance Revive 0.15.0",
+  "published_at": "2026-12-11T08:45:07.000Z",
   "assets": [
     {
-      "name": "SteambirdsLauncher-0.14.0-win-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Vithor14/Steambirds-Alliance-Revive/releases/download/0.14.0/SteambirdsLauncher-0.14.0-win-x64.zip",
+      "name": "SteambirdsLauncher-0.15.0-win-x64.zip",
+      "size": 134924535,
+      "digest": "sha256:98ef5bad054e588870d630ed1cd6ee46e57a9f7f2607856e99e7d98b4a43e11a",
+      "browser_download_url": "https://github.com/Vithor14/Steambirds-Alliance-Revive/releases/download/0.15.0/SteambirdsLauncher-0.15.0-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9edd0a28036bc6288846171b8e5a046586c3988b7d636779bd58f584f0328c7a\"",
+    "fetched_at": "2026-12-11T07:43:14.199Z",
+    "description": "Community revival of Steambirds Alliance: a rebuilt game server, launcher, dungeon map editor and enemy AI editor for the Steam flight-combat game whose official servers shut down in 2021. Host or join over LAN, VPN or the internet. Unofficial; game files not included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T22:08:22.000Z",
+    "archived": false
+  }
 }

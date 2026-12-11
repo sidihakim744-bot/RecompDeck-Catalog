@@ -1,18 +1,36 @@
 {
   "repository": "visibou/htrecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"caed540daa6586ba72afc3bd6bac0e5e115987669cf602d91dc28eb95a538849\"",
+  "fetched_at": "2026-12-11T13:15:07.471Z",
   "tag_name": "2.2.0",
-  "name": "2.2.0",
+  "name": "HydroThunderHurricane-Recompiled-v2.2.0",
   "published_at": "2026-10-30T15:39:25.000Z",
   "assets": [
     {
       "name": "HydroThunderHurricane-Recompiled-v2.2.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 17875120,
+      "digest": "sha256:72568e8989edcc13041c05259d4d71ce8aa1cc0ed5519124987d217c030cb73d",
       "browser_download_url": "https://github.com/visibou/htrecomp/releases/download/2.2.0/HydroThunderHurricane-Recompiled-v2.2.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"13e138d9c74cd4acfa6b3949737ec94bc2b423f933d3edff47390aa688a69ab3\"",
+    "fetched_at": "2026-12-11T07:43:12.798Z",
+    "description": "A native PC build of the Xbox 360 game Hydro Thunder Hurricane.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "recompilation",
+      "rexglue",
+      "rexglue-recomp",
+      "xbox-360",
+      "xbox360",
+      "xenia",
+      "xenos"
+    ],
+    "pushed_at": "2026-11-17T14:30:21.000Z",
+    "archived": false
+  }
 }

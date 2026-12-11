@@ -1,18 +1,35 @@
 {
   "repository": "danielalves96/gow-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ef6561f6069fbc6189a7b0b5fe28a7cc55730c478842ef776575a963caa9dbc6\"",
+  "fetched_at": "2026-12-11T13:08:44.729Z",
   "tag_name": "launcher-v0.4.0",
-  "name": "launcher-v0.4.0",
+  "name": "v0.4.0",
   "published_at": "2026-11-13T02:32:21.000Z",
   "assets": [
     {
       "name": "God-Of-War-PC-Launcher_0.4.0_x64-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 19725266,
+      "digest": "sha256:e3583f31d56d175b5aaaf34e4b89465274d77ebdac5259182ddc3a7027a29aa1",
       "browser_download_url": "https://github.com/danielalves96/gow-pc-port/releases/download/launcher-v0.4.0/God-Of-War-PC-Launcher_0.4.0_x64-portable.zip",
       "platform": "windows"
+    },
+    {
+      "name": "God.Of.War.-.PC.Launcher_0.4.0_amd64.AppImage",
+      "size": 97008120,
+      "digest": "sha256:12f884cd295cc723d702214b89fa4a301c216926e1e3e058eeb7d60bf27be957",
+      "browser_download_url": "https://github.com/danielalves96/gow-pc-port/releases/download/launcher-v0.4.0/God.Of.War.-.PC.Launcher_0.4.0_amd64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7e63ca012bcb64719e682e3ecd864fa0cec76767912db1015fad06e7519041c2\"",
+    "fetched_at": "2026-12-11T07:27:27.833Z",
+    "description": "Unofficial native PC port of God of War (2005, PS2) for Windows, with experimental Linux support. Statically recompiled to C++, not an emulator. OpenGL renderer, launcher, cheat menu, widescreen, 60 FPS. Bring your own game dump: no game files included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-13T02:13:50.000Z",
+    "archived": false
+  }
 }

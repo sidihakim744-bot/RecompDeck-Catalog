@@ -1,32 +1,42 @@
 {
   "repository": "Karlos-fr/fun-tracks-recomp-releases",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:10:50.622Z",
   "tag_name": "v0.10.0-alpha",
-  "name": "v0.10.0-alpha",
+  "name": "Fun Tracks recomp 0.10.0-alpha (Windows 64-bit, Android, Linux x86_64 and ARM64)",
   "published_at": "2026-11-08T13:51:34.000Z",
   "assets": [
     {
       "name": "FunTracks-0.10.0-alpha-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12056976,
+      "digest": "sha256:324bb03113f9d734e40d57d98bba15297692869c211408f38687c418c7e163b7",
       "browser_download_url": "https://github.com/Karlos-fr/fun-tracks-recomp-releases/releases/download/v0.10.0-alpha/FunTracks-0.10.0-alpha-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "FunTracks-0.10.0-alpha-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 8068844,
+      "digest": "sha256:3aa2d1a42c82c4928575c565296f21e34eed0d02d33441e99c370c1897a474ad",
       "browser_download_url": "https://github.com/Karlos-fr/fun-tracks-recomp-releases/releases/download/v0.10.0-alpha/FunTracks-0.10.0-alpha-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "FunTracks-0.10.0-alpha-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 14739900,
+      "digest": "sha256:fe9ba09bc317a86b3f07f4f18e90430e63b992607663f3abb91a049a7676268b",
       "browser_download_url": "https://github.com/Karlos-fr/fun-tracks-recomp-releases/releases/download/v0.10.0-alpha/FunTracks-0.10.0-alpha-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9d678bff95e290df9881007e73510c08df4fb572539ef91c1f8a3c85d2ad415a\"",
+    "fetched_at": "2026-12-11T07:32:43.071Z",
+    "description": "Multi-platform releases (Windows, Android) of the Fun Tracks (1997) decompilation / recompilation. Original game files required.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T18:55:45.000Z",
+    "archived": false
+  }
 }

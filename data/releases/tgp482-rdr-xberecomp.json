@@ -1,18 +1,31 @@
 {
   "repository": "TGP482/RDR-XBERecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"96f3c6598dcc5662a61980424ca09ae90ec7e97ddb7eabdd0aa32c1eb595e501\"",
+  "fetched_at": "2026-12-11T13:14:27.558Z",
   "tag_name": "V2",
-  "name": "V2",
+  "name": "RDR XBERecomp V2",
   "published_at": "2026-11-11T16:15:09.000Z",
   "assets": [
     {
       "name": "RDR-XBERecomp.zip",
-      "size": null,
-      "digest": null,
+      "size": 70950209,
+      "digest": "sha256:6483eb8e4f23bcc1dd4847ef6ea75d1d1fe2c7545d3d3581e05b7271969ade99",
       "browser_download_url": "https://github.com/TGP482/RDR-XBERecomp/releases/download/V2/RDR-XBERecomp.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d0b51e979fc259a68f3fadabbfd9009527fa5aee8b09288317afff3c9d9930ef\"",
+    "fetched_at": "2026-12-11T07:41:37.809Z",
+    "description": "An unofficial original Xbox version PC port of Red Dead Revolver via static recompilation.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "original-xbox",
+      "recompilation"
+    ],
+    "pushed_at": "2026-11-11T16:15:08.000Z",
+    "archived": false
+  }
 }

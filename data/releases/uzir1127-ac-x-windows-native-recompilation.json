@@ -1,18 +1,28 @@
 {
   "repository": "uzir1127/AC-X-Windows-Native-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bc604aba0acfa34f958cead0e239a80416867346e2ca8f47a5539f285c4eac65\"",
+  "fetched_at": "2026-12-11T13:14:59.919Z",
   "tag_name": "v0.1.0-rc2",
-  "name": "v0.1.0-rc2",
+  "name": "v0.1.0-rc2 - Rain and controller vibration",
   "published_at": "2026-10-28T20:40:05.000Z",
   "assets": [
     {
       "name": "Ace.Combat.X.-.Recompilation.zip",
-      "size": null,
-      "digest": null,
+      "size": 159101275,
+      "digest": "sha256:10f1cf4d2f84026d99da5200e13b24777b02678cb9b7432bc92a4b5efe2e2d34",
       "browser_download_url": "https://github.com/uzir1127/AC-X-Windows-Native-Recompilation/releases/download/v0.1.0-rc2/Ace.Combat.X.-.Recompilation.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e3adadab3c44a79bb4915013492b18d2ccb499ecedba5b9980c055b432e9dbe5\"",
+    "fetched_at": "2026-12-11T07:42:54.795Z",
+    "description": "Based on sal063's AC X Recomp, this is a version of my own based on his work, with 60fps that doesnt speed the game engine up, HD textures, upscaled texts and cutscenes. Modern input support with keybinds changing in the f4 menu with a lot of settings and f5 toggles a performance overlay.  Drop iso into folder and no need for extra setups(LLVM/pyt)",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-28T20:40:05.000Z",
+    "archived": false
+  }
 }

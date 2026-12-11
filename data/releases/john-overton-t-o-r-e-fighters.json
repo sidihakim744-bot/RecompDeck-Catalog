@@ -1,32 +1,51 @@
 {
   "repository": "john-overton/T.O.R.E-Fighters",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:10:36.016Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "v0.2.2: Notch, Chaff and Energy",
   "published_at": "2026-11-03T16:56:38.000Z",
   "assets": [
     {
       "name": "T.O.R.E-Fighters-0.2.2-windows-x86_64-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 22913568,
+      "digest": "sha256:c44185c66257cd8b66dc70dfc83227a2420fc468d2ff067926a99633899000ff",
       "browser_download_url": "https://github.com/john-overton/T.O.R.E-Fighters/releases/download/v0.2.2/T.O.R.E-Fighters-0.2.2-windows-x86_64-portable.zip",
       "platform": "windows"
     },
     {
       "name": "T.O.R.E-Fighters-0.2.2-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 98089004,
+      "digest": "sha256:7612ccfc7a47d2b9ddaead541702702d9671d3b791a8026243a9583555f149d0",
       "browser_download_url": "https://github.com/john-overton/T.O.R.E-Fighters/releases/download/v0.2.2/T.O.R.E-Fighters-0.2.2-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "T.O.R.E-Fighters-0.2.2-macos-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 25014929,
+      "digest": "sha256:21ccdd2a159f4af4d9d44ae7869a27a9d293873c87aabbdfb502ce0267f4e587",
       "browser_download_url": "https://github.com/john-overton/T.O.R.E-Fighters/releases/download/v0.2.2/T.O.R.E-Fighters-0.2.2-macos-arm64.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c7b842ec49cd234e5e68b6a477d82b23fe7e532e09ebf4ab64fac42fe693fe1a\"",
+    "fetched_at": "2026-12-11T07:32:04.744Z",
+    "description": "A tastefully opinionated reverse engineered rebuild of sim class Jane's Fighters Anthology.",
+    "homepage": "https://john-overton.github.io/T.O.R.E-Fighters/",
+    "license": "GPL-3.0",
+    "topics": [
+      "combat",
+      "fighters",
+      "fighters-anthology",
+      "flight-simulator",
+      "janes",
+      "simluation",
+      "simulation",
+      "tore"
+    ],
+    "pushed_at": "2026-11-16T23:02:29.000Z",
+    "archived": false
+  }
 }

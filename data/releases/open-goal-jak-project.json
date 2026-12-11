@@ -1,25 +1,42 @@
 {
   "repository": "open-goal/jak-project",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"21fdc2a4ff647f49fbf6cdffd094e1966aa87cc098bc7e48dadb079b055f5078\"",
+  "fetched_at": "2026-12-11T13:12:30.171Z",
   "tag_name": "v0.3.9",
   "name": "v0.3.9",
   "published_at": "2026-10-15T23:15:46.000Z",
   "assets": [
     {
       "name": "opengoal-windows-v0.3.9.zip",
-      "size": null,
-      "digest": null,
+      "size": 42598650,
+      "digest": "sha256:d2000d4d934313541ac38cb1a801838dac1447b623b4fae58638fd319864a162",
       "browser_download_url": "https://github.com/open-goal/jak-project/releases/download/v0.3.9/opengoal-windows-v0.3.9.zip",
       "platform": "windows"
     },
     {
       "name": "opengoal-linux-v0.3.9.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 43512280,
+      "digest": "sha256:acacd03896e09902503fee2ac98e8cb72228cfd221d8ff96b3e88a98ada04ee1",
       "browser_download_url": "https://github.com/open-goal/jak-project/releases/download/v0.3.9/opengoal-linux-v0.3.9.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7599c6223d7f836c18505e6d4dc91a7c44ecd77137cef62e81dddbee04e2ae94\"",
+    "fetched_at": "2026-12-11T07:36:48.609Z",
+    "description": "Reviving the language that brought us the Jak & Daxter Series",
+    "homepage": "https://opengoal.dev",
+    "license": "ISC",
+    "topics": [
+      "jak",
+      "jak-and-daxter",
+      "lisp",
+      "ps2",
+      "reverse-engineering",
+      "scheme"
+    ],
+    "pushed_at": "2026-12-10T21:26:02.000Z",
+    "archived": false
+  }
 }

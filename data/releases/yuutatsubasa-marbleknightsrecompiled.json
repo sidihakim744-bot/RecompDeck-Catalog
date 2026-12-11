@@ -1,18 +1,37 @@
 {
   "repository": "YuutaTsubasa/MarbleKnightsRecompiled",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:15:54.736Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "0.1.0",
   "published_at": "2026-11-05T20:30:51.000Z",
   "assets": [
     {
       "name": "MarbleKnightsRecompiled-0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 81943884,
+      "digest": "sha256:7efd211fd0e31d75f6afb462e0977dd1862c270266c58bfce52e3793500f8d6c",
       "browser_download_url": "https://github.com/YuutaTsubasa/MarbleKnightsRecompiled/releases/download/v0.1.0/MarbleKnightsRecompiled-0.1.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"272e5fb033f9f4b58ab393b069ee2e6e27d8abb0de392eac9efdabe6dfc34a51\"",
+    "fetched_at": "2026-12-11T13:15:54.736Z",
+    "description": "Unofficial static recompilation of the Apple Arcade game Marble Knights (iOS, Unity IL2CPP, ARM64) into a native Windows build. Bring your own copy of the game; no game data included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "apple-arcade",
+      "arm64",
+      "il2cpp",
+      "ios",
+      "marble-knights",
+      "recompilation",
+      "static-recompilation",
+      "unity"
+    ],
+    "pushed_at": "2026-11-05T20:31:18.000Z",
+    "archived": false
+  }
 }

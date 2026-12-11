@@ -1,18 +1,42 @@
 {
   "repository": "DiegoDeDios/AlienReRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f1d1135d46dfadfa0ceda899981b349370c7121fc5d6f0855c0ca42e1b757370\"",
+  "fetched_at": "2026-12-11T13:08:57.355Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "ARR v0.2.2",
   "published_at": "2026-11-25T19:36:59.000Z",
   "assets": [
     {
       "name": "AlienResurrection-0.2.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7951441,
+      "digest": "sha256:1b6496931e6339c7c03bee1d566842802af6085e379d4d83a9db838e6c51418b",
       "browser_download_url": "https://github.com/DiegoDeDios/AlienReRecomp/releases/download/v0.2.2/AlienResurrection-0.2.2-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "AlienResurrection-0.2.2-linux-x86_64.tar.gz",
+      "size": 7753195,
+      "digest": "sha256:c85e437d738335a2b1b9a24b8a86d232959c30ea92cb2f3cb8efffd037229731",
+      "browser_download_url": "https://github.com/DiegoDeDios/AlienReRecomp/releases/download/v0.2.2/AlienResurrection-0.2.2-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "AlienResurrection-0.2.2-macos.zip",
+      "size": 9303532,
+      "digest": "sha256:68a3fae0a426a72fa8e0479add63079ff2e80d4a96ad9e8134db13ba9ed7408d",
+      "browser_download_url": "https://github.com/DiegoDeDios/AlienReRecomp/releases/download/v0.2.2/AlienResurrection-0.2.2-macos.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"88cb3b6ca29584f86f50492022d0dad9d757477e50344e17a8073a3586f3f82d\"",
+    "fetched_at": "2026-12-11T07:27:56.750Z",
+    "description": "Static recompilation of Alien Resurrection for PlayStation: a native port with modern rendering and gameplay improvements. Requires your own copy of the game.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-24T15:45:59.000Z",
+    "archived": false
+  }
 }

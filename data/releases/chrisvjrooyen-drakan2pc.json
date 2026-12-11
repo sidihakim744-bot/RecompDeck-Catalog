@@ -1,18 +1,28 @@
 {
   "repository": "chrisvjrooyen/Drakan2PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.1.81",
-  "name": "v0.1.81",
-  "published_at": "2026-12-09T23:27:57.000Z",
+  "etag": "W/\"9d0cb20e4141e9241d89fe102d26b244cfd51b5762dc45466437796e9b097fad\"",
+  "fetched_at": "2026-12-11T13:08:27.116Z",
+  "tag_name": "v0.1.82",
+  "name": "Drakan PC v0.1.82",
+  "published_at": "2026-12-10T22:29:00.000Z",
   "assets": [
     {
       "name": "DrakanPC-Builder.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.81/DrakanPC-Builder.zip",
+      "size": 155476665,
+      "digest": "sha256:9047adcc39918a3512d5de2d4a2b63baaefc21028fa6301cda0b7996e44e4a44",
+      "browser_download_url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.82/DrakanPC-Builder.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fb24dceb044ba332e3a2dc84e126c980659bdb141179985ae9538e0647b36edd\"",
+    "fetched_at": "2026-12-11T07:26:45.482Z",
+    "description": "Drakan: The Ancients' Gates (PS2) static recompilation to native Windows and the browser. Bring your own disc; no game data included.",
+    "homepage": "https://chrisvjrooyen.github.io/Drakan2PC/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T22:28:59.000Z",
+    "archived": false
+  }
 }

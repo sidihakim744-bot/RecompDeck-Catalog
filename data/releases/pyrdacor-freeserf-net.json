@@ -1,18 +1,53 @@
 {
   "repository": "Pyrdacor/freeserf.net",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c7ff0ce393f0fe27f69c0382784e98b77f47f3649dfdd93c5a8716e164df15e6\"",
+  "fetched_at": "2026-12-11T13:13:03.183Z",
   "tag_name": "v2.2.11",
   "name": "v2.2.11",
   "published_at": "2026-10-20T16:02:43.000Z",
   "assets": [
     {
       "name": "Freeserf.net-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 85998988,
+      "digest": "sha256:a3692a535f933a4ee76915be608a837d64a05dc6f732eb99174fb7341d3ed75b",
       "browser_download_url": "https://github.com/Pyrdacor/freeserf.net/releases/download/v2.2.11/Freeserf.net-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Freeserf.net-Linux.tar.gz",
+      "size": 84922955,
+      "digest": "sha256:93c5ac4ec91863501a76750b1edfa425eb2399c2e91b92990ddb626a272d85b4",
+      "browser_download_url": "https://github.com/Pyrdacor/freeserf.net/releases/download/v2.2.11/Freeserf.net-Linux.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Freeserf.dmg",
+      "size": 151565488,
+      "digest": "sha256:0bf2bce1199920007bd4d6c345c6d43a506023e736043f354e6058daadd469e3",
+      "browser_download_url": "https://github.com/Pyrdacor/freeserf.net/releases/download/v2.2.11/Freeserf.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a56aeacdd63722bd913a5f9d8366886121e26133f3d239d79e41f7c7fabbf7ae\"",
+    "fetched_at": "2026-12-11T07:38:09.832Z",
+    "description": "Settlers 1 clone written in C#",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "classic",
+      "clone",
+      "freeserf",
+      "game",
+      "port",
+      "remake",
+      "serf",
+      "serfcity",
+      "settlers",
+      "siedler"
+    ],
+    "pushed_at": "2026-10-24T20:24:54.000Z",
+    "archived": false
+  }
 }

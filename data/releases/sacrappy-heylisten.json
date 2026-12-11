@@ -1,18 +1,35 @@
 {
   "repository": "Sacrappy/HeyListen",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"464f4544f326d88dec1fec18892458b3cb4da4d0e4c0c35c985fd38d12f3d734\"",
+  "fetched_at": "2026-12-11T13:13:29.734Z",
   "tag_name": "v0.4.4",
-  "name": "v0.4.4",
+  "name": "HeyListen v0.4.4",
   "published_at": "2026-11-29T20:39:34.000Z",
   "assets": [
     {
       "name": "HeyListen-v0.4.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 488155226,
+      "digest": "sha256:997e2b5e5ff4988e30e0d3294c0e68a45dfea791ef58c129b783eb45bd200291",
       "browser_download_url": "https://github.com/Sacrappy/HeyListen/releases/download/v0.4.4/HeyListen-v0.4.4-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "HeyListen-v0.4.4-Linux-x64.AppImage",
+      "size": 239352312,
+      "digest": "sha256:43ed99026a57133e9afbe6eaa33c893520fc523de271a73b5f8f7561e26c0cd9",
+      "browser_download_url": "https://github.com/Sacrappy/HeyListen/releases/download/v0.4.4/HeyListen-v0.4.4-Linux-x64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"83517a9d04b224983357e5202bc86f5fca90097de31655660902d9f394343128\"",
+    "fetched_at": "2026-12-11T07:39:15.176Z",
+    "description": "A Native Recompilation for The Legend of Zelda Ocarina of Time Remake on Switch 2 based on Hookshot.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T01:49:17.000Z",
+    "archived": false
+  }
 }

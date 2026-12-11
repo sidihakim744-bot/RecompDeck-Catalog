@@ -1,18 +1,28 @@
 {
   "repository": "maddog847/MVP-06-NCAA-Baseball-XBERecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:21.755Z",
   "tag_name": "v0.1.0-beta",
-  "name": "v0.1.0-beta",
+  "name": "MVP 06 NCAA Baseball - Public Beta 1",
   "published_at": "2026-10-25T18:37:16.000Z",
   "assets": [
     {
       "name": "MVP06_Public-Beta-1.zip",
-      "size": null,
-      "digest": null,
+      "size": 11249990,
+      "digest": "sha256:13476c0e1385074739d3654432fae1dae8a32895f06b3c4aaa604ae78c14cd31",
       "browser_download_url": "https://github.com/maddog847/MVP-06-NCAA-Baseball-XBERecomp/releases/download/v0.1.0-beta/MVP06_Public-Beta-1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3e68260bce9c4897d761ea28d618e1a886a388f034b9b06187ef1215af6171d3\"",
+    "fetched_at": "2026-12-11T07:33:58.069Z",
+    "description": "Unofficial native Windows recompilation of MVP 06 NCAA Baseball for Xbox, built with XboxXBERecomp. Public beta; original game files required.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-25T18:37:16.000Z",
+    "archived": false
+  }
 }

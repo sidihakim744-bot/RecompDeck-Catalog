@@ -1,18 +1,35 @@
 {
   "repository": "Ryu7w7/OCTR-NitroFueled-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d3ddf80a630d9b16e5395e285dfd6d65dcc58e35d8c14f3e784d3775f054db5b\"",
+  "fetched_at": "2026-12-11T13:13:28.648Z",
   "tag_name": "v0.9.7",
-  "name": "v0.9.7",
+  "name": "ONLINE CTR v0.9.7",
   "published_at": "2026-12-03T03:21:20.000Z",
   "assets": [
     {
       "name": "CTR-NitroFueled-PC-portable-v0.9.7-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 48686381,
+      "digest": "sha256:c489221d3aad660de46e66155565fb6b0ab76a10c49337611c2555079c53026d",
       "browser_download_url": "https://github.com/Ryu7w7/OCTR-NitroFueled-PC/releases/download/v0.9.7/CTR-NitroFueled-PC-portable-v0.9.7-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SacredFire-v0.9.7-x86_64.AppImage",
+      "size": 231971360,
+      "digest": "sha256:96a4c3da988e6e8f15f688cdbc2dcd28dab32cd9a3b4c1a71b8336e852515ec1",
+      "browser_download_url": "https://github.com/Ryu7w7/OCTR-NitroFueled-PC/releases/download/v0.9.7/SacredFire-v0.9.7-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"56ffefaf5144cad3f479a031d2c4b696c4e489935844d5ad6fb22d5845d6e687\"",
+    "fetched_at": "2026-12-11T07:39:13.008Z",
+    "description": "Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows fork of SacredFire, built on bbport and shadPS4. No game files included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T08:42:04.000Z",
+    "archived": false
+  }
 }

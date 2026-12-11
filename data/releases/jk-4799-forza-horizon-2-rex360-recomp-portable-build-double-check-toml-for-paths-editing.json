@@ -1,18 +1,28 @@
 {
   "repository": "JK-4799/Forza-Horizon-2-REX360-Recomp-Portable-Build-double-check-.toml-for-paths-editing-",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d59afc98f769d06a2148827f234bbae56ad41d785c9a4dc1f08a8ece3c7ba816\"",
+  "fetched_at": "2026-12-11T13:10:33.590Z",
   "tag_name": "recomp",
-  "name": "recomp",
+  "name": "Forza Horizon 2 REX360 Recomp 1.0 Portable Release",
   "published_at": "2026-11-17T00:02:14.000Z",
   "assets": [
     {
       "name": "Forza.Horizon.2.REX360.Recomp.Portable.Build.double.check.toml.for.paths.editing.zip",
-      "size": null,
-      "digest": null,
+      "size": 40095090,
+      "digest": "sha256:a74b17f614c74ef4d3f0da5047e010e267332d097a18c7602f27fb47a4411730",
       "browser_download_url": "https://github.com/JK-4799/Forza-Horizon-2-REX360-Recomp-Portable-Build-double-check-.toml-for-paths-editing-/releases/download/recomp/Forza.Horizon.2.REX360.Recomp.Portable.Build.double.check.toml.for.paths.editing.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"42431ca51e6be6c4b5a431b94035bfcfdf375dffaf6fcfcd711ba0b66259eb5d\"",
+    "fetched_at": "2026-12-11T07:31:58.646Z",
+    "description": "Windows fork of https://github.com/Gabrick75/fh2-recompiled, build to run on Windows operating systems.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-17T01:42:04.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Silentwarior112/GT3-PC-ENHANCED",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"984b1b20f01d089fd97faa3d3dd5f5e3b44cf9af2902c2ce2d300847bf31e0a0\"",
+  "fetched_at": "2026-12-11T13:13:48.610Z",
   "tag_name": "1.0.3",
   "name": "1.0.3",
   "published_at": "2026-11-24T04:46:23.000Z",
   "assets": [
     {
       "name": "GT3-PC-ENHANCED_1.0.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 40158705,
+      "digest": "sha256:c7765fd5e8b143bef7c970281a5c5a28a65d9453ce14c6e0012e119fa5372a83",
       "browser_download_url": "https://github.com/Silentwarior112/GT3-PC-ENHANCED/releases/download/1.0.3/GT3-PC-ENHANCED_1.0.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cda7d32f10aca92bd48f14fb8de02420dc31da33fd687bb838832de978fbc108\"",
+    "fetched_at": "2026-12-11T07:40:00.238Z",
+    "description": "Gran Turismo 3 Decompiled, ported to Windows, and enhanced.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-24T04:46:23.000Z",
+    "archived": false
+  }
 }

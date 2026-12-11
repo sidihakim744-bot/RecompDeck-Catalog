@@ -1,18 +1,48 @@
 {
   "repository": "HayatoG/gr2_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c4fa45357a4c7a6794a2b7941a1625b1d8e05e7703d4e27000cfcd28555b1f57\"",
+  "fetched_at": "2026-12-11T13:09:59.703Z",
   "tag_name": "v2026.10.24-a2e69a1",
-  "name": "v2026.10.24-a2e69a1",
+  "name": "v2026.10.24-a2e69a1 (2026-10-24 · a2e69a1)",
   "published_at": "2026-10-24T03:01:09.000Z",
   "assets": [
     {
       "name": "gr2-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 113543088,
+      "digest": "sha256:4fe3d0e2da7e1fa0a9dfaa231b2b35b62ce08e9ebf31c5cea75584c41dd253c6",
       "browser_download_url": "https://github.com/HayatoG/gr2_pc/releases/download/v2026.10.24-a2e69a1/gr2-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "gr2-linux-x86_64.tar.gz",
+      "size": 80163274,
+      "digest": "sha256:543cf5ca9c21b9b3f9463c3d8f712e6eecd4a768fecbed5eecdcca57cfb03366",
+      "browser_download_url": "https://github.com/HayatoG/gr2_pc/releases/download/v2026.10.24-a2e69a1/gr2-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2612a4ae8a4f03332a046cf27dc531977ca50ec4aba34cd64bd397f639b5fb1d\"",
+    "fetched_at": "2026-12-11T07:30:35.204Z",
+    "description": "Native PC port (Linux/Windows) of Gravity Rush 2 (PS4, CUSA03694) — runs your own game dump; no game or firmware files included. Bilingual launcher (English/Portuguese). | Port nativo para PC de Gravity Rush 2 — usa o seu próprio dump.",
+    "homepage": "https://www.youtube.com/@hayatog-dev",
+    "license": null,
+    "topics": [
+      "game-preservation",
+      "gravity-rush-2",
+      "homebrew",
+      "japan-studio",
+      "linux",
+      "native-port",
+      "pc-port",
+      "playstation-4",
+      "ps4",
+      "shadps4",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-10-24T03:01:09.000Z",
+    "archived": false
+  }
 }

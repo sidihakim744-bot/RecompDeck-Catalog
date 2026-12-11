@@ -1,18 +1,42 @@
 {
   "repository": "theweathervane/a3mx",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:14:39.062Z",
   "tag_name": "nightly",
-  "name": "nightly",
+  "name": "A3MX nightly 0.335.0-nightly.20261210+f1775c42",
   "published_at": "2026-12-10T15:32:07.000Z",
   "assets": [
     {
-      "name": "a3mx-0.295.8-nightly.20261205.3a385ce9-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/theweathervane/a3mx/releases/download/nightly/a3mx-0.295.8-nightly.20261205.3a385ce9-windows-x64.zip",
+      "name": "a3mx-0.335.0-nightly.20261210.f1775c42-windows-x64.zip",
+      "size": 21381911,
+      "digest": "sha256:fe6cf6178cc62c0b550e29e9a2bbec142f331e57220e25b28c5380c92a6681b7",
+      "browser_download_url": "https://github.com/theweathervane/a3mx/releases/download/nightly/a3mx-0.335.0-nightly.20261210.f1775c42-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "a3mx-0.335.0-nightly.20261210.f1775c42-linux-x64.zip",
+      "size": 20465867,
+      "digest": "sha256:2190005d671bdd207aad671df91dd89ffa8114052bbe2e1191c7146397ae03b7",
+      "browser_download_url": "https://github.com/theweathervane/a3mx/releases/download/nightly/a3mx-0.335.0-nightly.20261210.f1775c42-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "a3mx-0.335.0-nightly.20261210.f1775c42-macos-arm64.zip",
+      "size": 20399120,
+      "digest": "sha256:acb4424258c5c90bd3133559bfb9d2f5d6c79a3eb70863e76039a26a21894c5b",
+      "browser_download_url": "https://github.com/theweathervane/a3mx/releases/download/nightly/a3mx-0.335.0-nightly.20261210.f1775c42-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8f509b2209938a1d3feadcea3aec2f6f34673691f5499b62fa51c695bce8def6\"",
+    "fetched_at": "2026-12-11T07:42:07.136Z",
+    "description": "Third of the first greek alphabet, maximised",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T06:59:27.000Z",
+    "archived": false
+  }
 }

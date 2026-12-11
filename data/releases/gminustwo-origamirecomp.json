@@ -1,25 +1,42 @@
 {
   "repository": "gminustwo/origamirecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.1.4",
-  "name": "v0.1.4",
-  "published_at": "2026-12-10T05:13:58.000Z",
+  "etag": "W/\"22f44e84ec3ecbaf5506aa15fe30634a79bca22ee3fc1652b469bca9ccb0d5d5\"",
+  "fetched_at": "2026-12-11T13:09:45.389Z",
+  "tag_name": "v0.1.5",
+  "name": "OrigamiRecomp v0.1.5: sharper 3D, no shader freezes, faster setup",
+  "published_at": "2026-12-11T02:31:23.000Z",
   "assets": [
     {
-      "name": "OrigamiRecomp-v0.1.4-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/gminustwo/origamirecomp/releases/download/v0.1.4/OrigamiRecomp-v0.1.4-windows.zip",
+      "name": "OrigamiRecomp-v0.1.5-windows.zip",
+      "size": 120070044,
+      "digest": "sha256:9fd6f6f68e98e265803ef00b41bde9e059e1b675efb3551541cdc2d483f9f11f",
+      "browser_download_url": "https://github.com/gminustwo/origamirecomp/releases/download/v0.1.5/OrigamiRecomp-v0.1.5-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "OrigamiRecomp-v0.1.4-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/gminustwo/origamirecomp/releases/download/v0.1.4/OrigamiRecomp-v0.1.4-linux-x86_64.AppImage",
+      "name": "OrigamiRecomp-v0.1.5-linux-x86_64.AppImage",
+      "size": 85522936,
+      "digest": "sha256:6cd2de7513e1400b6e6dc5fd8665690888f8e3159496b4d6f70b4fe463cc64f1",
+      "browser_download_url": "https://github.com/gminustwo/origamirecomp/releases/download/v0.1.5/OrigamiRecomp-v0.1.5-linux-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "OrigamiRecomp-v0.1.5-macOS.dmg",
+      "size": 93068995,
+      "digest": "sha256:e3e38d2f99cbe658a3386aef5347517c45d40592554e51210894ce9f0a0210e9",
+      "browser_download_url": "https://github.com/gminustwo/origamirecomp/releases/download/v0.1.5/OrigamiRecomp-v0.1.5-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e284b32ab835bfee74d202b8b3a5d532013d209b4214fb9ef0d2416cb5d9a0e8\"",
+    "fetched_at": "2026-12-11T07:29:55.889Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T02:37:08.000Z",
+    "archived": false
+  }
 }

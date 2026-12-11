@@ -1,18 +1,28 @@
 {
   "repository": "Hotwire114/shaolin-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8c7db4cb55b9e2dc8c8cb5681a8e16f9adc64d4e2e82556766360a0159279985\"",
+  "fetched_at": "2026-12-11T13:10:07.412Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "Shaolin Recomp 1.1.1",
   "published_at": "2026-12-03T13:55:54.000Z",
   "assets": [
     {
       "name": "ShaolinRecomp_1.1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 3763229,
+      "digest": "sha256:fa4b82b74b1319241965064c3a4c6be6067e4a0f81afd2003da2b81f55b4554d",
       "browser_download_url": "https://github.com/Hotwire114/shaolin-recomp/releases/download/v1.1.1/ShaolinRecomp_1.1.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8b9cd24fd563c06374c6d804194a4ae93a1d872d2f6ec5bf5e73a8606e717a39\"",
+    "fetched_at": "2026-12-11T07:30:55.091Z",
+    "description": "Unofficial native PC port of Shaolin (PS1, Europe) by static recompilation. Bring your own disc image.",
+    "homepage": null,
+    "license": "LGPL-2.1",
+    "topics": [],
+    "pushed_at": "2026-12-03T13:55:54.000Z",
+    "archived": false
+  }
 }

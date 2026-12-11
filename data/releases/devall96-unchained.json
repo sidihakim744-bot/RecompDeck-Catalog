@@ -1,18 +1,53 @@
 {
   "repository": "devall96/Unchained",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"17cd25780c97bc217b131722d949910c7da8dbfc287c606601806e852f1c9ee2\"",
+  "fetched_at": "2026-12-11T13:08:55.300Z",
   "tag_name": "v0.1.4",
-  "name": "v0.1.4",
+  "name": "Unchained 0.1.4",
   "published_at": "2026-12-08T10:21:05.000Z",
   "assets": [
     {
+      "name": "unchained-0.1.4-macos-arm64.zip",
+      "size": 58486718,
+      "digest": "sha256:8071c0ceb5ce1d9dc1a98b6a31ccf2adc1fb2bf9d1e621be53a01707cbbeab4d",
+      "browser_download_url": "https://github.com/devall96/Unchained/releases/download/v0.1.4/unchained-0.1.4-macos-arm64.zip",
+      "platform": "windows"
+    },
+    {
       "name": "Unchained-0.1.4-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 74408397,
+      "digest": "sha256:b398b455729979a905a3ceb38e013a4cd91e14212ae92f81e5d79e6c667fae70",
       "browser_download_url": "https://github.com/devall96/Unchained/releases/download/v0.1.4/Unchained-0.1.4-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Unchained-0.1.4-Linux-x86_64.AppImage",
+      "size": 150026744,
+      "digest": "sha256:c2d8189b623172cff9e1d3d976c39bde29d0bfabe97a7b2e8572cc8a83a3df00",
+      "browser_download_url": "https://github.com/devall96/Unchained/releases/download/v0.1.4/Unchained-0.1.4-Linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6861946de55188336edeab5cac345e77227fc7a54ec1c000f8c30d5d7c0f4691\"",
+    "fetched_at": "2026-12-11T07:27:52.108Z",
+    "description": "Whiplash (original Xbox, 2003) as a native Windows and Linux PC port: a static recompilation with full resolution, real widescreen, Vulkan, FSR 1 and controller prompts. Bring your own copy of the game. Made with AI (Claude).",
+    "homepage": "https://devall96.github.io/Unchained/",
+    "license": null,
+    "topics": [
+      "linux",
+      "original-xbox",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan",
+      "whiplash",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-09T07:27:06.000Z",
+    "archived": false
+  }
 }

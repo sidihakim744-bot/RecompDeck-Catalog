@@ -1,10 +1,49 @@
 {
   "repository": "Nycolazs/ProjectDodo",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"64c1299652dcc01afbf6129664ce2cdbb5416a1b4a52c4357aa230cd3ec907fe\"",
+  "fetched_at": "2026-12-11T13:12:20.981Z",
   "tag_name": "v0.12.1",
-  "name": "v0.12.1",
+  "name": "Project Dodo 0.12.1: your islands come first",
   "published_at": "2026-12-01T20:37:17.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "ACNHRecomp-v0.12.1-windows-x64.zip",
+      "size": 188401139,
+      "digest": "sha256:6c77f88a7d17a37e9b1743415d75c00f4984eedd9ad299caaa803e6cfacbba2b",
+      "browser_download_url": "https://github.com/Nycolazs/ProjectDodo/releases/download/v0.12.1/ACNHRecomp-v0.12.1-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "ACNHRecomp-v0.12.1-linux-x64.tar.gz",
+      "size": 107150747,
+      "digest": "sha256:f2c6da305d6e0acf953358802998069c918c228a3aa01a76880bb609f6547854",
+      "browser_download_url": "https://github.com/Nycolazs/ProjectDodo/releases/download/v0.12.1/ACNHRecomp-v0.12.1-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "ACNHRecomp-v0.12.1-macOS-arm64.zip",
+      "size": 111086641,
+      "digest": "sha256:e237ffe1b8b6f4028daa849ace2c1d6193d964ae9d403e1f150a93fdcfd90fff",
+      "browser_download_url": "https://github.com/Nycolazs/ProjectDodo/releases/download/v0.12.1/ACNHRecomp-v0.12.1-macOS-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "ACNHRecomp-v0.12.1-android.apk",
+      "size": 97454926,
+      "digest": "sha256:f3fa305f6f56c9a7815f77ae596ec6051ff0372de35352ece0a9935832bc6f3e",
+      "browser_download_url": "https://github.com/Nycolazs/ProjectDodo/releases/download/v0.12.1/ACNHRecomp-v0.12.1-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a98909b978fadb406500075b5c84e81123c88cd98866de3057050113dd665241\"",
+    "fetched_at": "2026-12-11T07:36:25.663Z",
+    "description": "Project Dodo (formerly ACNHRecomp): a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation. You need your own copy of the game.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-01T20:37:15.000Z",
+    "archived": false
+  }
 }

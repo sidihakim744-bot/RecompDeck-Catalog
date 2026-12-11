@@ -1,25 +1,51 @@
 {
   "repository": "Qilin1066/BarbieWildHorseRescue--QilinRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d583a4bb45c594176686b2319f8ac6aa5401e57d1df4c8f399472c26f92645ba\"",
+  "fetched_at": "2026-12-11T13:13:03.433Z",
   "tag_name": "v0.19.0",
-  "name": "v0.19.0",
+  "name": "Barbie Horse Adventures: Wild Horse Rescue QilinRecomp 0.19.0",
   "published_at": "2026-12-10T14:20:57.000Z",
   "assets": [
     {
       "name": "BarbieWildHorseRescue--QilinRecomp-0.19.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 84092046,
+      "digest": "sha256:ee545692126836b62e307ebfbebb71d5eb694ebef148f4c492231812891b4c9d",
       "browser_download_url": "https://github.com/Qilin1066/BarbieWildHorseRescue--QilinRecomp/releases/download/v0.19.0/BarbieWildHorseRescue--QilinRecomp-0.19.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "BarbieWildHorseRescue--QilinRecomp-0.19.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 103929225,
+      "digest": "sha256:6d1d77516f5ffca034e8d67fded88c4be379c010f6fd1bab36f55908b884d3fb",
       "browser_download_url": "https://github.com/Qilin1066/BarbieWildHorseRescue--QilinRecomp/releases/download/v0.19.0/BarbieWildHorseRescue--QilinRecomp-0.19.0-linux-x86_64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "BarbieWildHorseRescue--QilinRecomp-0.19.0-macos.dmg",
+      "size": 21390210,
+      "digest": "sha256:26daf23e3c7b1c00d6b3e9cd58e822c7b40f6ec9c40debe6d6dbbf2e0209007b",
+      "browser_download_url": "https://github.com/Qilin1066/BarbieWildHorseRescue--QilinRecomp/releases/download/v0.19.0/BarbieWildHorseRescue--QilinRecomp-0.19.0-macos.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8037fcb956952420b8929d3cc5e147bcd850b1a4285564ab967c6622f4990009\"",
+    "fetched_at": "2026-12-11T07:38:10.294Z",
+    "description": "Native PC, Mac, Linux and iPad/iPhone port of Barbie Horse Adventures: Wild Horse Rescue (Xbox) by static recompilation: ultrawide, high frame rates, SMAA, FSR 1, texture packs.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "cpp23",
+      "game-preservation",
+      "ios",
+      "ipad",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-10T14:13:29.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,60 @@
 {
   "repository": "eliasm4r/WondersBeyondRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0f59484af975c1f415c73259ddb8050a96d3c17b444f38a896ace8e3a11b28a3\"",
+  "fetched_at": "2026-12-11T13:09:18.301Z",
   "tag_name": "v0.7.0-alpha",
   "name": "v0.7.0-alpha",
   "published_at": "2026-12-05T11:55:20.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "WondersBeyondRecomp-Setup-Windows.zip",
+      "size": 14698328,
+      "digest": "sha256:c3a3946c9f5d0015b178c72950f2eb7a01cdcbc1efa32467a77829a4bcd198f2",
+      "browser_download_url": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/download/v0.7.0-alpha/WondersBeyondRecomp-Setup-Windows.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "WondersBeyondRecomp-Setup-Linux-x86_64.zip",
+      "size": 16515189,
+      "digest": "sha256:68c5553234fdeeca83b1d91e573fbc1255a3d06680eef7f6bfa34c21f8d4e872",
+      "browser_download_url": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/download/v0.7.0-alpha/WondersBeyondRecomp-Setup-Linux-x86_64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "WondersBeyondRecomp-Setup-macOS.zip",
+      "size": 1296053,
+      "digest": "sha256:dbab4c331db190792c5c9f04f272cfec6f19cbf766625d7f1138e8d3091ecdca",
+      "browser_download_url": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/download/v0.7.0-alpha/WondersBeyondRecomp-Setup-macOS.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "WondersBeyondRecomp.apk",
+      "size": 22311824,
+      "digest": "sha256:ff03afcaf30aea2fa304cb82029cc52b598929f60315aa940ecfc831fea4cb8b",
+      "browser_download_url": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/download/v0.7.0-alpha/WondersBeyondRecomp.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"72a896a4db580e667a2f2bf1aee26d3a4f5d7db37660d020cf70cdb7843491e7\"",
+    "fetched_at": "2026-12-11T07:28:45.270Z",
+    "description": "WondersBeyondRecomp: PokéPark 2: Wonders Beyond running natively on PC (static recompilation of the Wii game, up to 240 fps, 21:9, HD textures)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "pc-port",
+      "pc-port-wii",
+      "pokemon",
+      "pokepark",
+      "pokepark-2",
+      "pokepark2",
+      "recomp",
+      "recompilation",
+      "static-recompilation",
+      "wii"
+    ],
+    "pushed_at": "2026-12-07T12:25:50.000Z",
+    "archived": false
+  }
 }

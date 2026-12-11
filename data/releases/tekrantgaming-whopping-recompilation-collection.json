@@ -1,18 +1,44 @@
 {
   "repository": "TekRantGaming/whopping-recompilation-collection",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5c63d34656a4975574cf84f2335bfd02364a93422ef190725ccca9529d1584af\"",
+  "fetched_at": "2026-12-11T13:14:25.301Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "The Whopping Recompilation Collection v2.0.0",
   "published_at": "2026-12-06T15:00:16.000Z",
   "assets": [
     {
       "name": "WhoppingCollection-v2.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 52798387,
+      "digest": "sha256:90f12dd2013725c660ee8b7093935676c21c64d4d89c4f314b23e65b277b84bb",
       "browser_download_url": "https://github.com/TekRantGaming/whopping-recompilation-collection/releases/download/v2.0.0/WhoppingCollection-v2.0.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "WhoppingCollection-v2.0.0-linux-x86_64.AppImage",
+      "size": 38251000,
+      "digest": "sha256:7fd1cc6a4b67941ff096214e99863256d05cf386f0194fa24e95215634e92521",
+      "browser_download_url": "https://github.com/TekRantGaming/whopping-recompilation-collection/releases/download/v2.0.0/WhoppingCollection-v2.0.0-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"75fa153c0e50e1a23dad2c16d37c592ec70a385aa36bee42e9a0152e9ec89caf\"",
+    "fetched_at": "2026-12-11T07:41:32.697Z",
+    "description": "Native PC ports of Sneak King, Big Bumpin' and PocketBike Racer (Xbox 360) via static recompilation, in one launcher",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "big-bumpin",
+      "burger-king",
+      "pc-port",
+      "pocketbike-racer",
+      "rexglue",
+      "sneak-king",
+      "static-recompilation",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-06T15:00:15.000Z",
+    "archived": false
+  }
 }

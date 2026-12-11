@@ -1,18 +1,28 @@
 {
   "repository": "riotashley81-jpg/vagrantstory_recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fb021fbac1cb71bced202cc98f1ee53bc647cb8cf83a3f074f2bcf998527d490\"",
+  "fetched_at": "2026-12-11T13:13:23.122Z",
   "tag_name": "v0.1.11",
-  "name": "v0.1.11",
+  "name": "Vagrant Story Recompiled 0.1.11",
   "published_at": "2026-10-25T10:58:30.000Z",
   "assets": [
     {
       "name": "VagrantStoryRecompiled-0.1.11-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 45121891,
+      "digest": "sha256:b7f58f06dd002e465a6bad3e3f0ace518280c8948740cfd4568374aec0ec8285",
       "browser_download_url": "https://github.com/riotashley81-jpg/vagrantstory_recomp/releases/download/v0.1.11/VagrantStoryRecompiled-0.1.11-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"670b96d68250ff67972f6fcf02eb876976d9880385a9f3aa43767a1b41ea2ad3\"",
+    "fetched_at": "2026-12-11T07:38:59.244Z",
+    "description": "A recompilation of PS1 game Vagrant Story using PSXRecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-03T22:43:47.000Z",
+    "archived": false
+  }
 }

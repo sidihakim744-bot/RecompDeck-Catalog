@@ -1,18 +1,53 @@
 {
   "repository": "ChupathingyCE/chupathingyce",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"98436f2f38826e10bfddbc9a5580aafd788a0d19c988dfbf19b856b2b4ad9afe\"",
+  "fetched_at": "2026-12-11T13:08:27.522Z",
   "tag_name": "v0.9.2c",
-  "name": "v0.9.2c",
+  "name": "Chupathingy v0.9.2c",
   "published_at": "2026-12-03T22:12:39.000Z",
   "assets": [
     {
       "name": "chupathingyce-windows-release.zip",
-      "size": null,
-      "digest": null,
+      "size": 36627926,
+      "digest": "sha256:c2c9a4a2f3c6fa3fd19886079d1843b2c14444c8cea7f1f84b086f00c3e6e91d",
       "browser_download_url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c/chupathingyce-windows-release.zip",
       "platform": "windows"
+    },
+    {
+      "name": "chupathingyce-linux-release.zip",
+      "size": 83013645,
+      "digest": "sha256:bcc6e47c04c794c2087a5db9d39e74938c67787cf9c4c0c9174a76f6a2e9e2dd",
+      "browser_download_url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c/chupathingyce-linux-release.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "chupathingyce-macos-release.zip",
+      "size": 47096893,
+      "digest": "sha256:94c4ce47c551255960c1c8604f93625e24895d4ee649e0a27bba37582a49745d",
+      "browser_download_url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c/chupathingyce-macos-release.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cbd2c064bada2b15583abb40a2357d30275242e70d6081e27ce5d28e86937971\"",
+    "fetched_at": "2026-12-11T07:26:46.365Z",
+    "description": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
+    "homepage": "https://chupathingy.org",
+    "license": "GPL-3.0",
+    "topics": [
+      "chupathingy",
+      "cross-platform",
+      "decompilation",
+      "dedicated-server",
+      "game-port",
+      "halo",
+      "halo-ce",
+      "halo-combat-evolved",
+      "multiplayer",
+      "steam-deck"
+    ],
+    "pushed_at": "2026-12-09T18:12:01.000Z",
+    "archived": false
+  }
 }

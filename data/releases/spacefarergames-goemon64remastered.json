@@ -1,18 +1,33 @@
 {
   "repository": "spacefarergames/Goemon64Remastered",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a4433578dc7f7d9015e913c14192786e10038966567a73e388b721514b8ba119\"",
+  "fetched_at": "2026-12-11T13:14:00.767Z",
   "tag_name": "0.6.0",
-  "name": "0.6.0",
+  "name": "0.6.0 Testing",
   "published_at": "2026-05-20T15:32:51.000Z",
   "assets": [
     {
       "name": "MNSG_Remastered_0.6_Testing_Win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1117301166,
+      "digest": "sha256:cf2e9e3e9e377bc80c09d2eff96a98d56b9d0efc524685af5cd767c3162bf2b2",
       "browser_download_url": "https://github.com/spacefarergames/Goemon64Remastered/releases/download/0.6.0/MNSG_Remastered_0.6_Testing_Win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"96e7273545c6a13ab692473315e00461c8f80f6f5b91f06ec92bdb3d297990bf\"",
+    "fetched_at": "2026-12-11T07:40:32.078Z",
+    "description": "A modern remake / remaster of Mystical Ninja Starring Goemon. Using a unique ROM memory extraction approach, it aims to recreate the gameplay 1:1 with modern graphics, controls, camera and other enhancements so that new players and fans alike can enjoy a new version of the game but still enjoy what made the original great. Requires ROM.",
+    "homepage": "https://spacefarergames.com/bakery/",
+    "license": "MIT",
+    "topics": [
+      "goemon",
+      "n64",
+      "remake",
+      "remake-game"
+    ],
+    "pushed_at": "2026-10-19T02:40:24.000Z",
+    "archived": false
+  }
 }

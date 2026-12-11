@@ -1,18 +1,35 @@
 {
   "repository": "kensaiken/TvC-Stars",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9840e20055351b1449dbec275a9fa44b0220277b6cd26bd86033e24aadfd3fe0\"",
+  "fetched_at": "2026-12-11T13:10:53.727Z",
   "tag_name": "v0.4.3",
-  "name": "v0.4.3",
+  "name": "TvC Stars 0.4.3 — Movimiento más fluido",
   "published_at": "2026-12-07T08:16:01.000Z",
   "assets": [
     {
       "name": "TvC_Stars_Instalador_v0.4.3.exe",
-      "size": null,
-      "digest": null,
+      "size": 272935756,
+      "digest": "sha256:4a9bd64625bf528661fe5374102655041f83b916f499cddc4d33a8449160eb78",
       "browser_download_url": "https://github.com/kensaiken/TvC-Stars/releases/download/v0.4.3/TvC_Stars_Instalador_v0.4.3.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fba4f4486cb21b85f43a596f0d9d52eaedd67374f789ff18680545df3a234b93\"",
+    "fetched_at": "2026-12-11T07:32:49.826Z",
+    "description": "TvC Stars: port nativo para PC de Tatsunoko vs. Capcom (Wii) por recompilación estática. Sin archivos del juego.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "fighting-game",
+      "opengl",
+      "pc-port",
+      "static-recompilation",
+      "tatsunoko-vs-capcom",
+      "wii"
+    ],
+    "pushed_at": "2026-12-07T08:16:01.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,33 @@
 {
   "repository": "XiONDiGiTaL/EmblemWeave",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7850a3b8e6f0fdf530fa5827eecf63b4437cb78a79d004a02ce787c35b8208d6\"",
+  "fetched_at": "2026-12-11T13:15:37.483Z",
   "tag_name": "v0.1.46",
-  "name": "v0.1.46",
+  "name": "EmblemWeave 0.1.46",
   "published_at": "2026-12-03T04:42:07.000Z",
   "assets": [
     {
       "name": "EmblemWeave-v0.1.46-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 100426016,
+      "digest": "sha256:986105cd99818c88f142ee7f74fd5fdce1d691dfa60009a5f85ecdfb3ede4568",
       "browser_download_url": "https://github.com/XiONDiGiTaL/EmblemWeave/releases/download/v0.1.46/EmblemWeave-v0.1.46-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"639b2e66874f5bc58fae9050e71e534905d3eff7eff10b98a5bce6bebb24bb9f\"",
+    "fetched_at": "2026-12-11T13:15:37.483Z",
+    "description": "A feature-rich recompilation launcher for Fire Emblem: Fortune's Weave, with integrated mod management and in-game enhancements.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "emblemweave",
+      "fefw",
+      "fireemblem",
+      "recomp"
+    ],
+    "pushed_at": "2026-12-10T20:57:56.000Z",
+    "archived": false
+  }
 }

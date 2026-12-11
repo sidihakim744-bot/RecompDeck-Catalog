@@ -1,18 +1,28 @@
 {
   "repository": "RyGT-Team/RyGT",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"cd3e1ba1034eb82322a5dd904687059413a26bdb758a55a71cc57b02cce9701e\"",
+  "fetched_at": "2026-12-11T13:13:28.341Z",
   "tag_name": "rygt-2026-12-03",
-  "name": "rygt-2026-12-03",
+  "name": "RyGT 2026-12-03 (hotfix: AMD GPU losses, NVIDIA tyres, GPU reset hangs)",
   "published_at": "2026-12-03T22:11:08.000Z",
   "assets": [
     {
       "name": "RyGT-2026-12-03.zip",
-      "size": null,
-      "digest": null,
+      "size": 148616376,
+      "digest": "sha256:1cc612b820f50622f8d8cc9b65b6a38726fdfb82f977885f7fcc6acc67025ea8",
       "browser_download_url": "https://github.com/RyGT-Team/RyGT/releases/download/rygt-2026-12-03/RyGT-2026-12-03.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0ffb81862e5c3d175a1bfb6582f1ca0b46b9ee7a3791ad52fc27a9651f570d7c\"",
+    "fetched_at": "2026-12-11T07:39:12.113Z",
+    "description": "Gran Turismo Sport & Gran Turismo 7 on PC",
+    "homepage": "https://github.com/RyGT-Team/RyGT",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T03:53:58.000Z",
+    "archived": false
+  }
 }

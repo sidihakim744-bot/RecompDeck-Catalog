@@ -1,18 +1,28 @@
 {
   "repository": "mpolizel/TSBNSNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"67f57ae8824062d0ea9e5f372b0ba6c72da1f26916e8208a92ca4efe0ea68aff\"",
+  "fetched_at": "2026-12-11T13:11:48.810Z",
   "tag_name": "v0.1.8",
-  "name": "v0.1.8",
+  "name": "The Simpsons: Bart's Nightmare Recomp 0.1.8",
   "published_at": "2026-12-04T16:00:45.000Z",
   "assets": [
     {
       "name": "bartsnightmare-0.1.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 50836595,
+      "digest": "sha256:339519a4721bf3e305102836b3874a5ac43a86022da946a8d74f059cb888f13e",
       "browser_download_url": "https://github.com/mpolizel/TSBNSNESRecomp/releases/download/v0.1.8/bartsnightmare-0.1.8-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"23e3accdf3fec64d1f7ee44efc0653b3e86dde98d7f6fd8932c95a0e738bb05d\"",
+    "fetched_at": "2026-12-11T07:35:03.384Z",
+    "description": "The Simpsons - Bart's Nightmare",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-04T16:00:41.000Z",
+    "archived": false
+  }
 }

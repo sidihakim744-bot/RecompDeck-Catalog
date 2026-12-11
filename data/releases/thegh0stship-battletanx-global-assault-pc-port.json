@@ -1,18 +1,37 @@
 {
   "repository": "TheGh0stShip/BattleTanx-Global-Assault-PC-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"dfd6af44c7b9d6d7632a3859e2025b7712ec27cae093e1ca11c494437c70e459\"",
+  "fetched_at": "2026-12-11T13:14:35.836Z",
   "tag_name": "v0.2.5",
-  "name": "v0.2.5",
+  "name": "BattleTanx: Global Assault PC Port v0.2.5",
   "published_at": "2026-10-13T19:08:22.000Z",
   "assets": [
     {
       "name": "BattleTanxGA-0.2.5-windows-x64-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 13559683,
+      "digest": "sha256:1e4cebcdf9e38e5f24917148c25a2181b4e7df3f8c236f54734d706a3a91c8fc",
       "browser_download_url": "https://github.com/TheGh0stShip/BattleTanx-Global-Assault-PC-Port/releases/download/v0.2.5/BattleTanxGA-0.2.5-windows-x64-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4aa5b853d1003d7e598339f7fdaeb96175cb0f2a0c4c029cb1939bec1dccd3da\"",
+    "fetched_at": "2026-12-11T07:41:58.956Z",
+    "description": "Native Windows and Linux port of BattleTanx: Global Assault using N64Recomp, N64ModernRuntime, RT64, and SDL2",
+    "homepage": "https://www.youtube.com/watch?v=PrhwXBr1qJI",
+    "license": "GPL-3.0",
+    "topics": [
+      "battletanx",
+      "game-recompilation",
+      "n64",
+      "n64recomp",
+      "pc-port",
+      "reverse-engineering",
+      "rt64",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-10-15T18:53:20.000Z",
+    "archived": false
+  }
 }

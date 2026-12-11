@@ -1,32 +1,42 @@
 {
   "repository": "DuIslingr/CR2-U",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"69398c56f8b4c337a17c7607f92e80be203ee7da459f3eecfd7a3eb6947ec303\"",
+  "fetched_at": "2026-12-11T13:09:11.743Z",
   "tag_name": "v0.7.4",
-  "name": "v0.7.4",
+  "name": "CR2-U v0.7.4",
   "published_at": "2026-11-17T20:27:10.000Z",
   "assets": [
     {
       "name": "CR2-U-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 14958493,
+      "digest": "sha256:a7718a75c61528d63b2a7e41e2ac412c8402cbd8d908ed2a46d5a891700669b4",
       "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.7.4/CR2-U-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "CR2-U-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 4803064,
+      "digest": "sha256:9d264fb27b5efa2a3aa7f0a776e7e18f2903c2e92d04de2ed9a876b41315ea19",
       "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.7.4/CR2-U-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "CR2-U-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 17436961,
+      "digest": "sha256:c0ab16633054310a0be6c48564307d6bf7bd8f1b6fb1e2d7b4a5589d1cf8beb2",
       "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.7.4/CR2-U-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"23c929679abec79ad6255f89970d69ddda4fa3349d3704075369b8e466bc055f\"",
+    "fetched_at": "2026-12-11T07:28:29.066Z",
+    "description": "CR2-U - a from-scratch reimplementation of Chaos Rings II (iPad 2.1.0, Android 2.1.2, PS Vita). Bring your own copy; no game data included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-27T02:42:27.000Z",
+    "archived": false
+  }
 }

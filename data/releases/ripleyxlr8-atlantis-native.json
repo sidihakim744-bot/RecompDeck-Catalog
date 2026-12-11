@@ -1,25 +1,63 @@
 {
   "repository": "ripleyXLR8/atlantis-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"22c3d5d5a8d2d4d8ec3dde4c0a5024d414f8096d82991da2d4e91b370fc60d03\"",
+  "fetched_at": "2026-12-11T13:13:23.263Z",
   "tag_name": "v1.0.3",
-  "name": "v1.0.3",
+  "name": "Atlantis Native 1.0.3",
   "published_at": "2026-12-09T00:14:17.000Z",
   "assets": [
     {
       "name": "atlantis-native-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8760839,
+      "digest": "sha256:9533bebc634025e73e73009ca9f4da3da40f68b4720f920167f0efb8d3cffa32",
       "browser_download_url": "https://github.com/ripleyXLR8/atlantis-native/releases/download/v1.0.3/atlantis-native-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "atlantis-native-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9745660,
+      "digest": "sha256:c927382aebc218083e147e916ff603ef540d324369fb1dc2100c70985f2f21f6",
       "browser_download_url": "https://github.com/ripleyXLR8/atlantis-native/releases/download/v1.0.3/atlantis-native-linux-x64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "atlantis-native-macos-arm64.dmg",
+      "size": 9735065,
+      "digest": "sha256:dddd66fbf4f1df2ba7ca69b88d4df8f1cd61288aa374d243ee16a4fed5071358",
+      "browser_download_url": "https://github.com/ripleyXLR8/atlantis-native/releases/download/v1.0.3/atlantis-native-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"99817757123846f26ed7a76949dc20ee746a139b7df86e82e57e56727f8509e1\"",
+    "fetched_at": "2026-12-11T07:38:59.628Z",
+    "description": "Native Rust port of Cryo's Atlantis adventures: The Lost Tales (1997), Atlantis II (1999), Atlantis III (2001) and Atlantis Evolution (2004). Windows, macOS, Linux, PortMaster handhelds and the browser (WebAssembly); bring your own copy (GOG.com, CD, DVD or disc images).",
+    "homepage": "https://ripleyxlr8.github.io/atlantis-native/",
+    "license": "GPL-3.0",
+    "topics": [
+      "adventure-game",
+      "atlantis",
+      "atlantis-2",
+      "atlantis-3",
+      "atlantis-evolution",
+      "atlantis-the-lost-tales",
+      "atlantis-the-new-world",
+      "beyond-atlantis",
+      "cryo",
+      "cryo-interactive",
+      "game-engine-recreation",
+      "game-preservation",
+      "microids",
+      "point-and-click",
+      "portmaster",
+      "retro-gaming",
+      "reverse-engineering",
+      "rust",
+      "webassembly",
+      "webgl"
+    ],
+    "pushed_at": "2026-12-09T15:42:55.000Z",
+    "archived": false
+  }
 }

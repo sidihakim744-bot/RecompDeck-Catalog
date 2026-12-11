@@ -1,25 +1,42 @@
 {
   "repository": "danielgomesvieira2000/burnout3-pc",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:08:45.233Z",
   "tag_name": "v0.9.0-alpha",
-  "name": "v0.9.0-alpha",
+  "name": "Burnout 3 PC port 0.9.0 alpha",
   "published_at": "2026-11-15T10:11:12.000Z",
   "assets": [
     {
       "name": "Burnout3-PC-0.9.0-alpha-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47923863,
+      "digest": "sha256:0fc2a4c2830b46b58e2e0ab12e62ee2473661e3312a70b60569c57d507338dc4",
       "browser_download_url": "https://github.com/danielgomesvieira2000/burnout3-pc/releases/download/v0.9.0-alpha/Burnout3-PC-0.9.0-alpha-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "Burnout3-PC-0.9.0-alpha-linux-x64.tar.gz",
+      "size": 97002122,
+      "digest": "sha256:15eb92dc05c20d8b72332760baeb2b7fca548b2906b82c3b5b8bf53e16fb1fa0",
+      "browser_download_url": "https://github.com/danielgomesvieira2000/burnout3-pc/releases/download/v0.9.0-alpha/Burnout3-PC-0.9.0-alpha-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "Burnout3-0.9.0-alpha-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 59982382,
+      "digest": "sha256:ec2186f08e8ae91149f1dee60d140244d6f2561d00ac4e28c36d533652420b52",
       "browser_download_url": "https://github.com/danielgomesvieira2000/burnout3-pc/releases/download/v0.9.0-alpha/Burnout3-0.9.0-alpha-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ece863ecaec390a0b712ef7a0875c9de75a7b949a39b815c69dcf2bf7a6f2dd8\"",
+    "fetched_at": "2026-12-11T07:27:29.149Z",
+    "description": "Burnout 3: Takedown as a native Windows port, through a PS2 decompilation toolchain. Unofficial; bring your own disc. No game content included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T11:15:06.000Z",
+    "archived": false
+  }
 }

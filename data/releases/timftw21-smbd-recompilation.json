@@ -1,18 +1,35 @@
 {
   "repository": "timftw21/smbd-recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.8.5",
-  "name": "v0.8.5",
-  "published_at": "2026-11-25T18:58:19.000Z",
+  "etag": "W/\"49e05359ca78460360ea9d8abd127cf33185e64ad1338de5730e6cfd1ff80e08\"",
+  "fetched_at": "2026-12-11T13:14:43.934Z",
+  "tag_name": "v1.0.0",
+  "name": "1.0.0",
+  "published_at": "2026-11-28T01:44:58.000Z",
   "assets": [
     {
-      "name": "smbd-0.8.5-windows-x64-setup.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/timftw21/smbd-recompilation/releases/download/v0.8.5/smbd-0.8.5-windows-x64-setup.exe",
+      "name": "smbd-1.0.0-windows-x64-setup.exe",
+      "size": 49792512,
+      "digest": "sha256:261641dfa394147cebfda9724b7ef16523496cb90c739aba7049e807bdffe803",
+      "browser_download_url": "https://github.com/timftw21/smbd-recompilation/releases/download/v1.0.0/smbd-1.0.0-windows-x64-setup.exe",
       "platform": "windows"
+    },
+    {
+      "name": "smbd-1.0.0-linux-x86_64.AppImage",
+      "size": 78903800,
+      "digest": "sha256:9e04d2099eb9962e23a154c7fdb711444cf088a9e6ff1790ab058e3a4a54f19b",
+      "browser_download_url": "https://github.com/timftw21/smbd-recompilation/releases/download/v1.0.0/smbd-1.0.0-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0a82e817f97e433e9ce484c1745c92e0f96579295589d22e1bdc36b6f86cdce6\"",
+    "fetched_at": "2026-12-11T07:42:19.307Z",
+    "description": "A static recompilation of Super Monkey Ball Deluxe for the original Xbox.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-03T17:06:03.000Z",
+    "archived": false
+  }
 }

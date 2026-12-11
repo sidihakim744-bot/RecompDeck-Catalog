@@ -1,18 +1,28 @@
 {
   "repository": "josiahg2502-glitch/MonopolyRecompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"83b0cdedd1ecec39b77d543c7c2ccc0a550d46b4b940262f51a39c763b775ce2\"",
+  "fetched_at": "2026-12-11T13:10:40.503Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Monopoly Recompiled v1.0.0",
   "published_at": "2026-10-29T11:44:52.000Z",
   "assets": [
     {
       "name": "MonopolyRecompiled.zip",
-      "size": null,
-      "digest": null,
+      "size": 14707316,
+      "digest": "sha256:9011162853861604ceb4553f913853ee3b8a53f165220b0c00f0d4590350dc85",
       "browser_download_url": "https://github.com/josiahg2502-glitch/MonopolyRecompiled/releases/download/v1.0.0/MonopolyRecompiled.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d2c0b042f0d8dcf3909343110591769e805c80aa25310049d2e5d5828838cad7\"",
+    "fetched_at": "2026-12-11T07:32:16.322Z",
+    "description": "Statically recompiled PC port of Monopoly (Xbox 360): online play for up to 4 with lobbies, chat and join codes, and a launcher that installs from your own disc. Bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-29T11:44:35.000Z",
+    "archived": false
+  }
 }

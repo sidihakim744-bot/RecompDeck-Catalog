@@ -1,18 +1,42 @@
 {
   "repository": "Puddz/AstralChain-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5f652a4a202b8950032a992ed8d6e690f910513b05c76ad016bf856e5bf4b9f2\"",
+  "fetched_at": "2026-12-11T13:13:02.783Z",
   "tag_name": "2026-12-08.3",
-  "name": "2026-12-08.3",
+  "name": "Astral Chain PC 2026-12-08.3 (source; build it with your own dump)",
   "published_at": "2026-12-08T11:46:40.000Z",
   "assets": [
     {
+      "name": "AstralChain-PC-2026-12-08.3.zip",
+      "size": 4943869,
+      "digest": "sha256:f97656a417efb532075302a7ca36147c19e4b467555044effc3b1bccc2c50a76",
+      "browser_download_url": "https://github.com/Puddz/AstralChain-PC/releases/download/2026-12-08.3/AstralChain-PC-2026-12-08.3.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "AstralChain-PC-dlss-fsr-2026-12-08.3.zip",
+      "size": 4992866,
+      "digest": "sha256:22a63abe9b384042f0375f6f876ac9b95eae3996c2e6418954405f33e37882d9",
+      "browser_download_url": "https://github.com/Puddz/AstralChain-PC/releases/download/2026-12-08.3/AstralChain-PC-dlss-fsr-2026-12-08.3.zip",
+      "platform": "windows"
+    },
+    {
       "name": "AstralChain-PC-texture-dump-2026-12-08.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 4961271,
+      "digest": "sha256:2e5f85e52981cd14460f825b2f62890d979c2b422c75688b02e6dc16025e4db7",
       "browser_download_url": "https://github.com/Puddz/AstralChain-PC/releases/download/2026-12-08.3/AstralChain-PC-texture-dump-2026-12-08.3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4dd414bc53a81ec08d18e06e9ccf9e74efcea57502a6833d10e9e07ba252fad6\"",
+    "fetched_at": "2026-12-11T07:38:08.905Z",
+    "description": "Unofficial native Windows port of Astral Chain by static recompilation. Bring your own dump and keys.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T11:46:39.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,59 @@
 {
   "repository": "nathanialf/ico-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.12.2",
-  "name": "v0.12.2",
-  "published_at": "2026-12-08T15:24:22.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "etag": "W/\"8f277ef0b60a4ea72dba5070057d21ceddc12342f37a22648d359044655e7358\"",
+  "fetched_at": "2026-12-11T13:12:04.965Z",
+  "tag_name": "v0.12.3",
+  "name": "v0.12.3",
+  "published_at": "2026-12-10T23:27:13.000Z",
+  "assets": [
+    {
+      "name": "ico-pc-v0.12.3-win-portable.zip",
+      "size": 44764911,
+      "digest": "sha256:916b91ea74854f120c50e9fc56096ff215036d80171484a0450ba842e61c15c0",
+      "browser_download_url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.3/ico-pc-v0.12.3-win-portable.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "ico-pc-v0.12.3-linux-portable.tar.gz",
+      "size": 38184134,
+      "digest": "sha256:d905689a37293431f1d966e374868f3ccd57a602331e914ce2d61483972ff460",
+      "browser_download_url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.3/ico-pc-v0.12.3-linux-portable.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "ico-pc-v0.12.3-macos-arm64.zip",
+      "size": 11983149,
+      "digest": "sha256:d8f0648a20cd7d77b83973c6013f887926839263eb73e8fcba9560bbc1048515",
+      "browser_download_url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.3/ico-pc-v0.12.3-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "ico-pc-v0.12.3-android.apk",
+      "size": 20059963,
+      "digest": "sha256:7235eeff5eca03c6245e9367a86266a09a0ff431001cd566824786a95ace8b7b",
+      "browser_download_url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.3/ico-pc-v0.12.3-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"696a1ec48ee060cd42669917e40b4b38a28f603dbcb6b6fef3081989c6929dec\"",
+    "fetched_at": "2026-12-11T07:35:44.945Z",
+    "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "android",
+      "decompilation",
+      "ios",
+      "linux",
+      "macos",
+      "port",
+      "ps2",
+      "steam-deck",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T23:00:57.000Z",
+    "archived": false
+  }
 }

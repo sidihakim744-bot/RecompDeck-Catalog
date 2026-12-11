@@ -1,32 +1,49 @@
 {
   "repository": "kerokline/BreathOfFire3PCPort",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:10:54.160Z",
   "tag_name": "v0.3.1-beta.3",
-  "name": "v0.3.1-beta.3",
+  "name": "Breath of Fire III - bof3x v0.3.1-beta.3",
   "published_at": "2026-12-10T14:48:23.000Z",
   "assets": [
     {
       "name": "bof3x-v0.3.1-beta.3-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43835512,
+      "digest": "sha256:d16c4f6f67219bcace6c370d486721aa295735e9c20bb824d85e48466f0738ab",
       "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.3.1-beta.3/bof3x-v0.3.1-beta.3-win-x64.zip",
       "platform": "windows"
     },
     {
       "name": "bof3x-v0.3.1-beta.3-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 15046188,
+      "digest": "sha256:223edf8adb7c31fa9ac840f147f3522f4847147c4170f6de2ed794f833e2856f",
       "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.3.1-beta.3/bof3x-v0.3.1-beta.3-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "bof3x-v0.3.1-beta.3-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 34900678,
+      "digest": "sha256:1b76f7f8cb9f5a8f63378402350dd37a9060a087a11de9b40e25e4590aaf508f",
       "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.3.1-beta.3/bof3x-v0.3.1-beta.3-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"87a68d4adfe27995048ca0f38c11452d1afff9be95fb55a9de99ec55baad2256\"",
+    "fetched_at": "2026-12-11T07:32:50.898Z",
+    "description": "A renovation of the 2001 Chinese PC port of Breath of Fire III.",
+    "homepage": "https://www.youtube.com/playlist?list=PLRBLYnUHFNoM",
+    "license": null,
+    "topics": [
+      "arm64",
+      "breath-of-fire",
+      "decompilation",
+      "game-preservation",
+      "reverse-engineering",
+      "x86"
+    ],
+    "pushed_at": "2026-12-10T17:54:08.000Z",
+    "archived": false
+  }
 }

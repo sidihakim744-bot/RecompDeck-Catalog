@@ -1,18 +1,42 @@
 {
   "repository": "facundosterzerforino/legoland-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f517943f22f8a8fa8938f661d7f18af118d65546ea72a7bfb42093e700c131ff\"",
+  "fetched_at": "2026-12-11T13:09:27.823Z",
   "tag_name": "2026-10-23-3c099240",
-  "name": "2026-10-23-3c099240",
+  "name": "LEGOLAND port 2026-10-23 (3c099240)",
   "published_at": "2026-10-23T16:57:08.000Z",
   "assets": [
     {
       "name": "LEGOLAND-port-windows-2026-10-23-3c099240.zip",
-      "size": null,
-      "digest": null,
+      "size": 2294511,
+      "digest": "sha256:e44506e5dbac69774c4e0b65d818f563788c6ea8a8f918d0c63b9609b2cd2c50",
       "browser_download_url": "https://github.com/facundosterzerforino/legoland-port/releases/download/2026-10-23-3c099240/LEGOLAND-port-windows-2026-10-23-3c099240.zip",
       "platform": "windows"
+    },
+    {
+      "name": "LEGOLAND-port-linux-x86_64-2026-10-23-3c099240.tar.gz",
+      "size": 31840103,
+      "digest": "sha256:265200859a91e1be55f3e1de3c204a63242e96008207cca308b544d049150bd7",
+      "browser_download_url": "https://github.com/facundosterzerforino/legoland-port/releases/download/2026-10-23-3c099240/LEGOLAND-port-linux-x86_64-2026-10-23-3c099240.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "LEGOLAND-port-android-2026-10-23-3c099240.apk",
+      "size": 34325246,
+      "digest": "sha256:9cacd5092dba7319f48be1241b1532a9bd0bf85d6954d5233ed6558bea7c3139",
+      "browser_download_url": "https://github.com/facundosterzerforino/legoland-port/releases/download/2026-10-23-3c099240/LEGOLAND-port-android-2026-10-23-3c099240.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dfb0d78318c64a87da4080a1ccf1f3e97440b5083344753a7147aada198f6652\"",
+    "fetched_at": "2026-12-11T07:29:10.201Z",
+    "description": "Native Windows 11 port of LEGOLAND (1999), built from the legoland matching decompilation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-04T21:39:01.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,48 @@
 {
   "repository": "ZQuestClassic/ZQuestClassic",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"090a2748a1f91e27bcde5e1d9007e0b2034f5561678cf530c29e5653e5e2d4f2\"",
+  "fetched_at": "2026-12-11T13:16:12.907Z",
   "tag_name": "2.55.19",
   "name": "2.55.19",
   "published_at": "2026-12-01T06:06:47.000Z",
   "assets": [
     {
       "name": "2.55.19-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28280557,
+      "digest": "sha256:3c2bff6bcce90b80ff3e0bfea26d4287d3775745ad00a6b85595f694ffddb329",
       "browser_download_url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "2.55.19-linux-x64.tar.gz",
+      "size": 27829945,
+      "digest": "sha256:9711cdb47cd7aa5f2f419511a105fe68407b72412acd3d759967cbbca4750a18",
+      "browser_download_url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "2.55.19-mac-universal.dmg",
+      "size": 30332901,
+      "digest": "sha256:9321ba75dd7c624bdd990d7d0fe9dfa3c9a3af28c8e4dd8b4715361707f75f39",
+      "browser_download_url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-mac-universal.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"75fac41cf3409871f3809c52c2a9248def4b98a6422559ccfa1ee0c3668cb0d2\"",
+    "fetched_at": "2026-12-11T13:16:12.907Z",
+    "description": "ZQuest Classic is a game engine for creating games similar to the original NES Zelda",
+    "homepage": "https://zquestclassic.com",
+    "license": "GPL-3.0",
+    "topics": [
+      "c-plus-plus",
+      "game-development",
+      "game-engine",
+      "open-source",
+      "zelda-like"
+    ],
+    "pushed_at": "2026-12-11T07:28:41.000Z",
+    "archived": false
+  }
 }

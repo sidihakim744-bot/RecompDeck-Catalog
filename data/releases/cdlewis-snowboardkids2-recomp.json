@@ -1,18 +1,46 @@
 {
   "repository": "cdlewis/snowboardkids2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b8e38d9eeab5ec3372ffe11c762de59b27cb9a29f963abd36e45d7f7157edaac\"",
+  "fetched_at": "2026-12-11T13:08:22.484Z",
   "tag_name": "v2.0.2",
-  "name": "v2.0.2",
+  "name": "Snowboard Kids 2: Recompiled v2.0.2",
   "published_at": "2026-10-17T21:17:34.000Z",
   "assets": [
     {
       "name": "SnowboardKids2Recompiled-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 20071009,
+      "digest": "sha256:51b0c78e758d334eeab2f6aab0eec94daf75d30f7a430375d8bea5f5c26e2414",
       "browser_download_url": "https://github.com/cdlewis/snowboardkids2-recomp/releases/download/v2.0.2/SnowboardKids2Recompiled-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SnowboardKids2Recompiled-Flatpak-X64.flatpak",
+      "size": 7834304,
+      "digest": "sha256:9ce5af35ce2d53c61898e64ce835c97d0131703b0975eb12934dfebd5c40a4a7",
+      "browser_download_url": "https://github.com/cdlewis/snowboardkids2-recomp/releases/download/v2.0.2/SnowboardKids2Recompiled-Flatpak-X64.flatpak",
+      "platform": "linux"
+    },
+    {
+      "name": "SnowboardKids2Recompiled-macOS.zip",
+      "size": 21578699,
+      "digest": "sha256:2ec1569977b767b6b5be618a25f984b3256a997c242c0137aad1775559f149f4",
+      "browser_download_url": "https://github.com/cdlewis/snowboardkids2-recomp/releases/download/v2.0.2/SnowboardKids2Recompiled-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"29f0fc8374782d2613e990c1a458755bcd8cc84bc25756ccebaf6437cd33d4b6\"",
+    "fetched_at": "2026-12-11T07:26:34.832Z",
+    "description": "Snowboard Kids 2 for PC (Windows/Linux/MacOS)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "n64",
+      "nintendo",
+      "recompilation"
+    ],
+    "pushed_at": "2026-10-25T02:54:43.000Z",
+    "archived": false
+  }
 }

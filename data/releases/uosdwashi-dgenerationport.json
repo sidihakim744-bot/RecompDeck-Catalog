@@ -1,25 +1,35 @@
 {
   "repository": "uosdwashi/DGenerationPort",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8cd8081ba1bea3cf8311395f34adecff244c42c41c72a820f61a558a0dcb8a16\"",
+  "fetched_at": "2026-12-11T13:14:59.237Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "D/Generation Source Port 1.0.0",
   "published_at": "2026-11-07T16:47:19.000Z",
   "assets": [
     {
       "name": "dgen-1.0.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3331370,
+      "digest": "sha256:fcb09fd7ebb9ddd7863bb5c3a2af1055da2593f50c151295cb1ce706a934d387",
       "browser_download_url": "https://github.com/uosdwashi/DGenerationPort/releases/download/v1.0.0/dgen-1.0.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "dgen-1.0.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 3383429,
+      "digest": "sha256:2e83bc80f079e863a1c4cea93a6eb3c5d91e0ae34815e09832429acdc180d1f8",
       "browser_download_url": "https://github.com/uosdwashi/DGenerationPort/releases/download/v1.0.0/dgen-1.0.0-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cdfe2e805027bcb3b4c30db40d205245cf39612db6aaf82a34783170c996f931\"",
+    "fetched_at": "2026-12-11T07:42:52.762Z",
+    "description": "A modern source port for 1991 MS-DOS Game D/Generation.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-07T16:47:14.000Z",
+    "archived": false
+  }
 }

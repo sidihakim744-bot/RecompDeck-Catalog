@@ -1,18 +1,35 @@
 {
   "repository": "oneup03/BanjoRecomp3D",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e21595b7218cb335aa8fe5de6367e4cb65e6842658bf510958f167b85372febe\"",
+  "fetched_at": "2026-12-11T13:12:28.809Z",
   "tag_name": "rolling",
-  "name": "rolling",
+  "name": "Rolling Release",
   "published_at": "2026-11-25T22:05:32.000Z",
   "assets": [
     {
-      "name": "BanjoRecompiled3D-windows-b11010f.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/oneup03/BanjoRecomp3D/releases/download/rolling/BanjoRecompiled3D-windows-b11010f.zip",
+      "name": "BanjoRecompiled3D-windows-6a67fc3.zip",
+      "size": 18088930,
+      "digest": "sha256:6ae69d696aef76d5b1cbced37d89c3af3611a9c5047fcf9101470e49a00d833d",
+      "browser_download_url": "https://github.com/oneup03/BanjoRecomp3D/releases/download/rolling/BanjoRecompiled3D-windows-6a67fc3.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BanjoRecompiled3D-linux-x64-6a67fc3.tar.gz",
+      "size": 8383783,
+      "digest": "sha256:dc338a1623eb6a68484b2f4b0340a11d72acdc6d28e7fde0cee98d3cb3482bfe",
+      "browser_download_url": "https://github.com/oneup03/BanjoRecomp3D/releases/download/rolling/BanjoRecompiled3D-linux-x64-6a67fc3.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f30a0f2058fa4775d6b0039e5d022d99881ff7532f734136349e23d11fa6b014\"",
+    "fetched_at": "2026-12-11T07:36:44.604Z",
+    "description": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-25T22:05:31.000Z",
+    "archived": false
+  }
 }

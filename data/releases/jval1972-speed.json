@@ -1,18 +1,39 @@
 {
   "repository": "jval1972/Speed",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6afc515e6527cef4e8505148b4b8c8ea3cc0f57c04d047c224408d38f1675875\"",
+  "fetched_at": "2026-12-11T13:10:47.665Z",
   "tag_name": "1.0.4.745",
-  "name": "1.0.4.745",
+  "name": "Version 1.0.4.745",
   "published_at": "2022-04-24T16:46:37.000Z",
   "assets": [
     {
       "name": "GLSpeed_1.0.4.745_bin.zip",
-      "size": null,
+      "size": 4379208,
       "digest": null,
       "browser_download_url": "https://github.com/jval1972/Speed/releases/download/1.0.4.745/GLSpeed_1.0.4.745_bin.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e19f37aabf28b521ff4f403d1e2d01ef716a625ab5a6984ac521382d8c69e124\"",
+    "fetched_at": "2026-12-11T07:32:35.132Z",
+    "description": "Remake of the game Speed Haste",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "delphi",
+      "delphi-game",
+      "game",
+      "glspeed",
+      "opengl",
+      "racing-game",
+      "retrogame",
+      "retrogaming",
+      "source-port",
+      "speed-haste"
+    ],
+    "pushed_at": "2026-11-10T19:57:12.000Z",
+    "archived": false
+  }
 }

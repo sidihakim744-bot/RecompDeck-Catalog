@@ -1,18 +1,28 @@
 {
   "repository": "bigevilmods/Eragon-PS2-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8d252a19edf59481c32979bb49ead6522c2e94355df559095fd1b26221a22351\"",
+  "fetched_at": "2026-12-11T13:08:04.382Z",
   "tag_name": "1.1",
-  "name": "1.1",
+  "name": "new release",
   "published_at": "2026-11-28T20:55:44.000Z",
   "assets": [
     {
       "name": "Eragon-Recomp-v1.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4842984,
+      "digest": "sha256:27ba0794cb60c239bad2241f9f2300ff7ce8bd2b4e71ea34edfa7cb1a1cb79d1",
       "browser_download_url": "https://github.com/bigevilmods/Eragon-PS2-Recomp/releases/download/1.1/Eragon-Recomp-v1.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fcfb74e03a4ac5062b5db69479f4d86d3e4c0ae52ac646578d298aca808a0aa0\"",
+    "fetched_at": "2026-12-11T07:25:47.873Z",
+    "description": "Static Recompilation of Eragon PS2 Game",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-05T18:47:42.000Z",
+    "archived": false
+  }
 }

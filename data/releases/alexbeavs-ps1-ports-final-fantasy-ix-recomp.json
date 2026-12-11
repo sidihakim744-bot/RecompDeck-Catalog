@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/final-fantasy-ix-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4dd7d46f1dbd8a81ab354a1da7435a326e6c5cdc139ae1ffc4284d9db4fdf392\"",
+  "fetched_at": "2026-12-11T13:07:34.085Z",
   "tag_name": "v0.1.4",
   "name": "v0.1.4",
   "published_at": "2026-11-15T18:50:55.000Z",
   "assets": [
     {
       "name": "final-fantasy-ix-0.1.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47852121,
+      "digest": "sha256:cb3f6e5411ef8b9e8926380ee0835865faa090c1b647997c6cd2b3b0dcf02b0d",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/final-fantasy-ix-recomp/releases/download/v0.1.4/final-fantasy-ix-0.1.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "final-fantasy-ix-0.1.4-linux-x64.zip",
+      "size": 45781656,
+      "digest": "sha256:2f8b2033e5cb8fcbd5aaf23792b07cf3156dc45ba967b1d1253a9e3e83fb2908",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/final-fantasy-ix-recomp/releases/download/v0.1.4/final-fantasy-ix-0.1.4-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "final-fantasy-ix-0.1.4-macos-arm64.zip",
+      "size": 44133417,
+      "digest": "sha256:91f49bdaab17ba77aa347fc4eb9efc6917e5520c42becd84ee49253c9d0697b7",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/final-fantasy-ix-recomp/releases/download/v0.1.4/final-fantasy-ix-0.1.4-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bfe67e3e88a9f6acbf392e01ed364baa3d39a2f443461a55b9d10e4614220c01\"",
+    "fetched_at": "2026-12-11T07:24:33.502Z",
+    "description": "final-fantasy-ix: source for the standalone setup release candidate",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:20:44.000Z",
+    "archived": false
+  }
 }

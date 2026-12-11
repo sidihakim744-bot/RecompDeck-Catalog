@@ -1,18 +1,28 @@
 {
   "repository": "Razoc/Akibot",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5cbf2ec2bc21efb65604192094aa6beb68af28e7fb1b688d45d12fafa78ecc62\"",
+  "fetched_at": "2026-12-11T13:13:14.191Z",
   "tag_name": "v0.3.6",
-  "name": "v0.3.6",
+  "name": "AkiBot 0.3.6",
   "published_at": "2026-11-22T23:47:02.000Z",
   "assets": [
     {
       "name": "AkiBot-v0.3.6-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 577677,
+      "digest": "sha256:37644f93ac0e52044039f7a501660bdf6a150121a649800492cebfa3bd1717d1",
       "browser_download_url": "https://github.com/Razoc/Akibot/releases/download/v0.3.6/AkiBot-v0.3.6-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2f04b9db25e35faada6323b31fea17a76d669e9e19c879304043fe9677349db7\"",
+    "fetched_at": "2026-12-11T07:38:38.172Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-22T23:46:38.000Z",
+    "archived": false
+  }
 }

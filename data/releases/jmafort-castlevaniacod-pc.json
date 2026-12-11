@@ -1,18 +1,35 @@
 {
   "repository": "jmafort/CastlevaniaCOD-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"58d8659fa9fb965fd8377cc3c8a748f6e65ee085cc92a38be2736fdb931e2733\"",
+  "fetched_at": "2026-12-11T13:10:34.738Z",
   "tag_name": "v1.15.0",
-  "name": "v1.15.0",
+  "name": "1.15.0",
   "published_at": "2026-11-30T07:12:31.000Z",
   "assets": [
     {
       "name": "CastlevaniaCOD-PC-1.15.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 78827324,
+      "digest": "sha256:c268efbca2abc8da7697f17e06e97ddb015624e18a0059b401eb0bda1a9be72b",
       "browser_download_url": "https://github.com/jmafort/CastlevaniaCOD-PC/releases/download/v1.15.0/CastlevaniaCOD-PC-1.15.0.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CastlevaniaCOD-PC-1.15.0-linux.tar.xz",
+      "size": 104669344,
+      "digest": "sha256:aaa0eeeb9113dd6d5c80d989042d2b27564c85eafd29ca572a455995e4653392",
+      "browser_download_url": "https://github.com/jmafort/CastlevaniaCOD-PC/releases/download/v1.15.0/CastlevaniaCOD-PC-1.15.0-linux.tar.xz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0de63db3739fd638e836a040bf3141d07da8f131ca841ecb909ee13062ce560a\"",
+    "fetched_at": "2026-12-11T07:32:01.241Z",
+    "description": "Castlevania: Curse of Darkness XBE recomp project",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-30T07:12:30.000Z",
+    "archived": false
+  }
 }

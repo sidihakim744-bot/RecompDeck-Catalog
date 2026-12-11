@@ -1,18 +1,28 @@
 {
   "repository": "williamlavant7-dev/LM2-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ac03f8a6ebcd7bfa81063470e9291c0e7047794f67555a3c5ecc6a37e3af2670\"",
+  "fetched_at": "2026-12-11T13:15:17.169Z",
   "tag_name": "v0.1.5",
-  "name": "v0.1.5",
+  "name": "LM2 Recomp Beta 1.5",
   "published_at": "2026-12-06T21:58:12.000Z",
   "assets": [
     {
       "name": "LM2.Recomp-v0.1.5-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 88880353,
+      "digest": "sha256:586bbeebff10eab76d0bee2fe545745eff70f9d5b4d231ffc28bcbb4150d4f19",
       "browser_download_url": "https://github.com/williamlavant7-dev/LM2-Recomp/releases/download/v0.1.5/LM2.Recomp-v0.1.5-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"61d40ce6d10b48db7ef0db53e8e6dbc26496d4f793692dcba7ff375a30ddf50f\"",
+    "fetched_at": "2026-12-11T07:43:35.794Z",
+    "description": "A native PC port of Luigi's Mansion 2 HD, built from your own game files.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T21:52:44.000Z",
+    "archived": false
+  }
 }

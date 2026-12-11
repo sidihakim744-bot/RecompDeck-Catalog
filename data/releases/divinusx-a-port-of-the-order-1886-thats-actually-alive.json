@@ -1,25 +1,35 @@
 {
   "repository": "DivinusX/a-port-of-the-order-1886-thats-actually-alive",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"85e2aaa3b7899924c4dcecc06b0aea2d20335de186ec1ff42035e73c18911506\"",
+  "fetched_at": "2026-12-11T13:08:58.802Z",
   "tag_name": "v0.2.75",
-  "name": "v0.2.75",
+  "name": "v0.2.75 — Vulkan Stability, Shader Correctness & Settings Persistence Update",
   "published_at": "2026-12-09T21:43:40.000Z",
   "assets": [
     {
       "name": "order1886-win-x86_64-v0.2.75.zip",
-      "size": null,
-      "digest": null,
+      "size": 194919632,
+      "digest": "sha256:92de75194d6aba0edffee744272eec701a770306c0ad60940ef97e1552c9b789",
       "browser_download_url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-win-x86_64-v0.2.75.zip",
       "platform": "windows"
     },
     {
       "name": "order1886-linux-x86_64-v0.2.75.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 201757849,
+      "digest": "sha256:01576e531d3543dbb3269d04fdf226e8947dbaf490471a7c173fe43d607875fe",
       "browser_download_url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-linux-x86_64-v0.2.75.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d9f3a8e8388209e2ebc591b6b4edb337726e7d42e4879851f2b89dc0a560cdbe\"",
+    "fetched_at": "2026-12-11T07:28:00.368Z",
+    "description": "The Order: 1886 PC port — Windows & Linux, Vulkan, actually alive",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T22:50:18.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "team-eternity/eternity",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c80740645e307cb611532357092ae397120b01c558dc2f13244d64566ce52eb4\"",
+  "fetched_at": "2026-12-11T13:14:18.940Z",
   "tag_name": "4.06.00",
-  "name": "4.06.00",
+  "name": "Eternity Engine v4.06.00 \"Nidhogg\"",
   "published_at": "2026-06-13T20:22:07.000Z",
   "assets": [
     {
       "name": "ee-4.06.00-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8755973,
+      "digest": "sha256:6d6bad21f0998c910ab661417da9af4b7dd06f522ff6943d962aa51fdb481969",
       "browser_download_url": "https://github.com/team-eternity/eternity/releases/download/4.06.00/ee-4.06.00-win64.zip",
       "platform": "windows"
     },
     {
       "name": "ee-4.06.00-applesilicon.dmg",
-      "size": null,
-      "digest": null,
+      "size": 7257137,
+      "digest": "sha256:2b079d7633837a1d52b8ae41de869c44712c43c234efb424b95c482fc29f6089",
       "browser_download_url": "https://github.com/team-eternity/eternity/releases/download/4.06.00/ee-4.06.00-applesilicon.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"977c0e72759d5a4af2e50b54b10c6ce402c7669e7699c5758f525cdaaee7e8b0\"",
+    "fetched_at": "2026-12-11T07:41:16.845Z",
+    "description": "The Eternity Engine",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T06:49:26.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,43 @@
 {
   "repository": "Akimitsu76/Lantern-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"db69e0d853fc07af4b2ccb5c5ae4c6819602f5c215258567e6d9bf4fc0f5d742\"",
+  "fetched_at": "2026-12-11T13:07:25.937Z",
   "tag_name": "v0.1.4-rc.10",
-  "name": "v0.1.4-rc.10",
+  "name": "v0.1.4-rc.10 — Suporte ao RecompLauncher (níveis 1–3)",
   "published_at": "2026-11-23T23:09:14.000Z",
   "assets": [
     {
       "name": "AsterNative-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 25935672,
+      "digest": "sha256:f12bd92c5fd779d755d6b03703fad2842511bcf17200863fb7088c638e482204",
       "browser_download_url": "https://github.com/Akimitsu76/Lantern-Recomp/releases/download/v0.1.4-rc.10/AsterNative-windows-x64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "AsterNative-linux-x86_64.AppImage",
+      "size": 59294912,
+      "digest": "sha256:8f1820a774590be75db6aa3e48c6dc2feeb9db09fb53e0cf202490ad6fd501b7",
+      "browser_download_url": "https://github.com/Akimitsu76/Lantern-Recomp/releases/download/v0.1.4-rc.10/AsterNative-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e224a4727251d87f2bea812d5c8d6c156e82c25189e456db104afad7e50800dc\"",
+    "fetched_at": "2026-12-11T07:24:13.931Z",
+    "description": "Experimental Green Lantern: Rise of the Manhunters PC port framework with local ReXGlue generation and a portable launcher",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "appimage",
+      "green-lantern",
+      "linux",
+      "recompilation",
+      "rexglue",
+      "windows",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-04T01:01:06.000Z",
+    "archived": false
+  }
 }

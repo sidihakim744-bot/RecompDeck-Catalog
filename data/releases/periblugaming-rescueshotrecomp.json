@@ -1,32 +1,42 @@
 {
   "repository": "PeriBluGaming/RescueShotRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ac7eb0d05000e65d3354b4832922fd49aaf91a4fdf0336235337352414c5800b\"",
+  "fetched_at": "2026-12-11T13:12:49.788Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "RescueShotRecomp v0.1.0 – Initial Release 🎮",
   "published_at": "2026-10-28T00:27:08.000Z",
   "assets": [
     {
       "name": "rescueshot-0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 67037282,
+      "digest": "sha256:c32787919e2d85dcfa1c2baf0d5594b0b6101b61cbd25a624db01715008eabce",
       "browser_download_url": "https://github.com/PeriBluGaming/RescueShotRecomp/releases/download/v0.1.0/rescueshot-0.1.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "rescueshot-0.1.0-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 84131881,
+      "digest": "sha256:ba9abf9eae182d8de43c32197e9b768d526b635912704669c2f4875b4bc3bb32",
       "browser_download_url": "https://github.com/PeriBluGaming/RescueShotRecomp/releases/download/v0.1.0/rescueshot-0.1.0-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "rescueshot-0.1.0-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 52762397,
+      "digest": "sha256:4e803bd9260547e9d19425b55e115769356f060072559587ec9f5043ef9f69e8",
       "browser_download_url": "https://github.com/PeriBluGaming/RescueShotRecomp/releases/download/v0.1.0/rescueshot-0.1.0-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6c3add1020976d8e486387ede560a59ade02a7f20b083f51de711aa7bee0bb4d\"",
+    "fetched_at": "2026-12-11T07:37:35.970Z",
+    "description": "RescueShot Recompiled brings the PlayStation light-gun shooter Rescue Shot to modern PCs through static recompilation powered by PSXRecomp.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-28T00:27:01.000Z",
+    "archived": false
+  }
 }

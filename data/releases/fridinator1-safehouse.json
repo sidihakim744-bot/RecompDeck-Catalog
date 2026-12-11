@@ -1,25 +1,49 @@
 {
   "repository": "FridiNaTor1/SafeHouse",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"da0efcf077c8e85ba676dee288a848cf61b0b67c283671d2fbdf0db5c5c55edf\"",
+  "fetched_at": "2026-12-11T13:09:35.374Z",
   "tag_name": "v0.4.189",
-  "name": "v0.4.189",
+  "name": "SafeHouse 0.4.189",
   "published_at": "2026-12-03T00:23:07.000Z",
   "assets": [
     {
       "name": "SafeHouse-Launcher-Windows-x86_64-Portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 51446329,
+      "digest": "sha256:cc3046e3f6a583dbdee5659134cdecea1f00d9435651c75cf251ee548c19e99a",
       "browser_download_url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-Windows-x86_64-Portable.zip",
       "platform": "windows"
     },
     {
+      "name": "SafeHouse-Launcher-Linux-x86_64.AppImage",
+      "size": 50326008,
+      "digest": "sha256:1cd9ba64cafe2118428dc14e217cce2bb08f512553abe2b20dd8768d914f26d9",
+      "browser_download_url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-Linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "SafeHouse-Launcher-macOS-arm64.zip",
+      "size": 36206187,
+      "digest": "sha256:4047a8f0081d31d64175904f359f12094efbe5714f5b4e2c613ac3b4453cf9a4",
+      "browser_download_url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-macOS-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "SafeHouse-Android-arm64-v8a.apk",
-      "size": null,
-      "digest": null,
+      "size": 37593777,
+      "digest": "sha256:1d7359740fcaf0d887968ed760c97cbffeeb242325c74aa5e0414690c2050bf6",
       "browser_download_url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Android-arm64-v8a.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8f83404eb907116dbfec5edeffa32706a2c7732fb4e0b901325f554290007f5b\"",
+    "fetched_at": "2026-12-11T07:29:29.275Z",
+    "description": "SafeHouse is a launcher and PC port project for all the Sly Cooper games.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T21:39:38.000Z",
+    "archived": false
+  }
 }

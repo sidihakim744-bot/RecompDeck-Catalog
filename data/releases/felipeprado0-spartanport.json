@@ -1,18 +1,46 @@
 {
   "repository": "FelipePrado0/SpartanPort",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c0ffa3a02c7411f36f0a0873c35a4cef874e2b4fab51d1ab20a14eb914e69214\"",
+  "fetched_at": "2026-12-11T13:09:29.862Z",
   "tag_name": "windows-v3.2.1",
-  "name": "windows-v3.2.1",
+  "name": "SpartanPort 3.2.1",
   "published_at": "2026-11-16T02:41:14.000Z",
   "assets": [
     {
       "name": "spartanport-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 150071275,
+      "digest": "sha256:9ecab74c862eb4218e4fe084646d388305cfd7e8ef4c9f0584d548c800a62942",
       "browser_download_url": "https://github.com/FelipePrado0/SpartanPort/releases/download/windows-v3.2.1/spartanport-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "spartanport-x86_64.AppImage",
+      "size": 158054904,
+      "digest": "sha256:2a6c53815c2c548eee4a9e63050a50f02e0304c425f37c1f5ec3e843bd94dd54",
+      "browser_download_url": "https://github.com/FelipePrado0/SpartanPort/releases/download/windows-v3.2.1/spartanport-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"847c878bd21a3b0ff7542b6a4675918655b1ecab66087df0e10229fb107311ca\"",
+    "fetched_at": "2026-12-11T07:29:14.713Z",
+    "description": "SpartanPort: unofficial PC port of God of War III Remastered (PS4) for Windows and Linux (AppImage). Original x86-64 code runs directly on the CPU with a custom runtime; graphics use shadPS4's Vulkan video core. Launcher, in-game menu, controller icons and up to 240 FPS. Requires your own game dump. No game files included.",
+    "homepage": "https://spartanport.com/en",
+    "license": "GPL-2.0",
+    "topics": [
+      "appimage",
+      "game-preservation",
+      "god-of-war",
+      "linux",
+      "pc-port",
+      "ps4",
+      "shadps4",
+      "spartanport",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-01T02:49:06.000Z",
+    "archived": false
+  }
 }

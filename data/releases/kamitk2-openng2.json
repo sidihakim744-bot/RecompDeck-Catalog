@@ -1,18 +1,28 @@
 {
   "repository": "KamiTK2/openNG2",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a617e6c4450630893965fbec607d41e2f09b11a7b14a7b899eab5f1045ba585e\"",
+  "fetched_at": "2026-12-11T13:10:49.874Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "v1.1.0 - Native Rendering is Here!",
   "published_at": "2026-11-05T19:54:05.000Z",
   "assets": [
     {
       "name": "openNG2-1.1.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 107927864,
+      "digest": "sha256:0040fede076f374b022e5c8f9e9910046e3588d538f8403d30ac128aa508431f",
       "browser_download_url": "https://github.com/KamiTK2/openNG2/releases/download/v1.1.0/openNG2-1.1.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6efc1ee7b58f6d9098213a46d12f99fb5bf1fb404da3b3661752aafcc8d9b9ea\"",
+    "fetched_at": "2026-12-11T07:32:41.126Z",
+    "description": "Native PC port of Ninja Gaiden II (Xbox 360) via ReXGlue static recompilation. No game data: bring your own copy.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-05T19:54:05.000Z",
+    "archived": false
+  }
 }

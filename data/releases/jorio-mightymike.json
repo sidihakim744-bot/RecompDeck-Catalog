@@ -1,18 +1,42 @@
 {
   "repository": "jorio/MightyMike",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e1da13789aef27971b3155150c1c903f961ea660434e1c6f71dd09f82e566a97\"",
+  "fetched_at": "2026-12-11T13:10:38.803Z",
   "tag_name": "v3.0.2",
-  "name": "v3.0.2",
+  "name": "Mighty Mike 3.0.2",
   "published_at": "2023-01-28T20:21:16.000Z",
   "assets": [
     {
       "name": "MightyMike-3.0.2-windows-x64-hotfix.zip",
-      "size": null,
+      "size": 29296050,
       "digest": null,
       "browser_download_url": "https://github.com/jorio/MightyMike/releases/download/v3.0.2/MightyMike-3.0.2-windows-x64-hotfix.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MightyMike-3.0.2-linux-aarch64.AppImage",
+      "size": 10949824,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/MightyMike/releases/download/v3.0.2/MightyMike-3.0.2-linux-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "MightyMike-3.0.2-mac.dmg",
+      "size": 32073770,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/MightyMike/releases/download/v3.0.2/MightyMike-3.0.2-mac.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"be2fa75d35b1e69194729ceb2b092db514c8d7f59edeaacaea912d328d23cecf\"",
+    "fetched_at": "2026-12-11T07:32:11.654Z",
+    "description": "Pangea Software's Mighty Mike (Power Pete) for modern systems",
+    "homepage": "https://pangeasoft.net/mightymike",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-06-06T09:45:37.000Z",
+    "archived": false
+  }
 }

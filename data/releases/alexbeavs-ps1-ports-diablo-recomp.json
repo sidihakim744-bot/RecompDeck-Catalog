@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/diablo-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1d7f43add432367a4e9501e78032425e2393b657993b19085fc5f213c0a6e816\"",
+  "fetched_at": "2026-12-11T13:07:32.608Z",
   "tag_name": "v0.1.6",
-  "name": "v0.1.6",
+  "name": "Diablo Recompiled v0.1.6",
   "published_at": "2026-11-15T17:34:44.000Z",
   "assets": [
     {
       "name": "diablo-recomp-0.1.6-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47828284,
+      "digest": "sha256:ea3aa940848e0f5c450d54ab11fea5961ac82f2afbc3c5e5de873e91b7fe063d",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/diablo-recomp/releases/download/v0.1.6/diablo-recomp-0.1.6-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "diablo-recomp-0.1.6-linux-x64.zip",
+      "size": 45630812,
+      "digest": "sha256:10f69ac9d1907220fb6f80c1fc0cdf4dd7076f7da80db02bf6f39c4f7adaaaf4",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/diablo-recomp/releases/download/v0.1.6/diablo-recomp-0.1.6-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "diablo-recomp-0.1.6-macos-arm64.zip",
+      "size": 42912142,
+      "digest": "sha256:6f7973554749793a503ddacf696b2ce91acfd8d368f984b7860b42f677f13246",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/diablo-recomp/releases/download/v0.1.6/diablo-recomp-0.1.6-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0e627a03638dee08e5e1fbb18fe819bf425bf6d9aec720a125e16aed613db3c6\"",
+    "fetched_at": "2026-12-11T07:24:29.650Z",
+    "description": "Diablo static recompilation setup project",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:19:49.000Z",
+    "archived": false
+  }
 }

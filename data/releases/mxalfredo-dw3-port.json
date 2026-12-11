@@ -1,25 +1,42 @@
 {
   "repository": "MxAlfredo/dw3_port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e210a1fffcb6713cde4a70da3d8f3411bd77a216f9c108d733405bfce1f35ff8\"",
+  "fetched_at": "2026-12-11T13:12:00.069Z",
   "tag_name": "v2.2.1",
-  "name": "v2.2.1",
+  "name": "DW3 Port 2.2.1",
   "published_at": "2026-12-01T23:42:41.000Z",
   "assets": [
     {
       "name": "DW3Port-2.2.1-windows-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 133208907,
+      "digest": "sha256:6cc5d6e130eb0bf4e5df4377ee91afc059961f18fe5f490ab8e8c6bfa62da6cc",
       "browser_download_url": "https://github.com/MxAlfredo/dw3_port/releases/download/v2.2.1/DW3Port-2.2.1-windows-portable.zip",
       "platform": "windows"
     },
     {
+      "name": "DW3Port-2.2.1-x86_64.AppImage",
+      "size": 58943992,
+      "digest": "sha256:94ba37e7c6e512cfbf38a78b5177f2e5205c6aeb5036a18afa169739af484017",
+      "browser_download_url": "https://github.com/MxAlfredo/dw3_port/releases/download/v2.2.1/DW3Port-2.2.1-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
       "name": "DW3Port-2.2.1-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 12417912,
+      "digest": "sha256:dfe07e21e99520d96a927c62844905e483e2a6ff03d276907f116aaa63bd7cd3",
       "browser_download_url": "https://github.com/MxAlfredo/dw3_port/releases/download/v2.2.1/DW3Port-2.2.1-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a619d4d4f4bfa89cf06a34d6922a60aa927e01b60c04b71e60f3d5311859536e\"",
+    "fetched_at": "2026-12-11T07:35:32.696Z",
+    "description": "PC/Android port of Digimon World 3 built from the dw3_decomp decompilation. Bring your own disc. Moddable.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-01T23:42:13.000Z",
+    "archived": false
+  }
 }

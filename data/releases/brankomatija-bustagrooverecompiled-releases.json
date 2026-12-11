@@ -1,18 +1,28 @@
 {
   "repository": "brankomatija/BustAGrooveRecompiled-Releases",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8a53eba99e2e321394bd3bd817480447b7be9fad6daae873087dbbcb2fb2b7e6\"",
+  "fetched_at": "2026-12-11T13:08:10.891Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Bust A Groove Recompiled v0.1.0",
   "published_at": "2026-10-13T02:50:14.000Z",
   "assets": [
     {
       "name": "BustAGroove-v0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 40270934,
+      "digest": "sha256:fdc19f0f2cf3b7ee289bc9eefc4b3e75e7c24c66a25ab4b1606ab8fa82e39681",
       "browser_download_url": "https://github.com/brankomatija/BustAGrooveRecompiled-Releases/releases/download/v0.1.0/BustAGroove-v0.1.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5ab9ed99ffc4539dce6320c754aa1cef001e2244d944cb9b348a162a65eba641\"",
+    "fetched_at": "2026-12-11T07:26:04.886Z",
+    "description": "A fan-made project to bring the classic PS1 rhythm game Bust a Groove to modern platforms through static recompilation, preserving its original gameplay and iconic style.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-13T18:22:47.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,36 @@
 {
   "repository": "Castlesea/infamous-second-son-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ad3fa64d128e9b83bda4ffcc21c56c7b6f01637a3199bfd61e2ec32d8a64d40b\"",
+  "fetched_at": "2026-12-11T13:08:21.065Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "v0.3.1 — RecompLauncher support",
   "published_at": "2026-12-06T17:34:20.000Z",
   "assets": [
     {
       "name": "inFAMOUS-Second-Son-PC-Port-v0.3.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 21911767,
+      "digest": "sha256:70063beeec196f2e934b73f5b203e4745abf7bbdf7686ee66bd3c8f851d424d0",
       "browser_download_url": "https://github.com/Castlesea/infamous-second-son-pc-port/releases/download/v0.3.1/inFAMOUS-Second-Son-PC-Port-v0.3.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b246c195d033734660606165e1203ef80e37a55ec30b96076280aa733daa6a84\"",
+    "fetched_at": "2026-12-11T07:26:31.137Z",
+    "description": "Native Windows port of inFAMOUS Second Son (PS4): custom runtime + Vulkan renderer derived from shadPS4. Bring your own game.",
+    "homepage": "https://github.com/Castlesea/infamous-second-son-pc-port/releases",
+    "license": null,
+    "topics": [
+      "game-port",
+      "infamous-second-son",
+      "pc-port",
+      "ps4",
+      "shadps4",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-06T17:36:43.000Z",
+    "archived": false
+  }
 }

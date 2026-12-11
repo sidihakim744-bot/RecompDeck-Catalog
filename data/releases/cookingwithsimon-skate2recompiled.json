@@ -1,18 +1,37 @@
 {
   "repository": "cookingwithsimon/Skate2Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"77bca4621613c7db669c43e7ea0143217832dc2f2bf6b2cc78e2663dc2c60cf0\"",
+  "fetched_at": "2026-12-11T13:08:32.947Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "Skate 2 PC v0.2.0",
   "published_at": "2026-10-11T09:54:08.000Z",
   "assets": [
     {
       "name": "Skate2-PC-v0.2.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 21667205,
+      "digest": "sha256:69d964145676ef16ac1c1d5d7a974d723446a960f0416711c1a0fa140229f186",
       "browser_download_url": "https://github.com/cookingwithsimon/Skate2Recompiled/releases/download/v0.2.0/Skate2-PC-v0.2.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"78087b53db643e98e07a06792d79156d654d6cb92b2917ed5d9be4de870428b2\"",
+    "fetched_at": "2026-12-11T07:26:59.155Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "recompilation",
+      "recompiled",
+      "skate",
+      "skate2",
+      "skateboard",
+      "skateboarding",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-10-11T09:54:07.000Z",
+    "archived": false
+  }
 }

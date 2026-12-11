@@ -1,18 +1,35 @@
 {
   "repository": "m1ndcrap/Sega-Superstars-Tennis-ReMatch",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"df714aaa29dd6a1ea89431ecec02f2f06a09d6646028c265829db5f8f17e8d5e\"",
+  "fetched_at": "2026-12-11T13:11:19.233Z",
   "tag_name": "v0.6.1",
   "name": "v0.6.1",
   "published_at": "2026-10-24T16:39:28.000Z",
   "assets": [
     {
       "name": "sst_rematch_windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 186553945,
+      "digest": "sha256:9f05822739e3b30454d157cf924e700289eca7826738947b56b4bab8bc5f77fd",
       "browser_download_url": "https://github.com/m1ndcrap/Sega-Superstars-Tennis-ReMatch/releases/download/v0.6.1/sst_rematch_windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "sst_rematch_linux.tar.gz",
+      "size": 86363369,
+      "digest": "sha256:3741e15e727fd2c37368e10217d13312cb80e85a1f97259f8c06b1bb8ed9cfe0",
+      "browser_download_url": "https://github.com/m1ndcrap/Sega-Superstars-Tennis-ReMatch/releases/download/v0.6.1/sst_rematch_linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3bba9f5af6afd1ec2f5bee706134b438cb110d6cf2505b64cfc25be4b276a7bc\"",
+    "fetched_at": "2026-12-11T07:33:51.867Z",
+    "description": "A native Windows/Linux port of the Xbox 360 version of Sega Superstars Tennis, recompiled with the ReXGlue SDK (v0.10.0). The game's code runs as native x64. Its graphics run on a native Direct3D 12 renderer that translates the game's Xbox 360 shaders, not an emulated GPU.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T00:02:45.000Z",
+    "archived": false
+  }
 }

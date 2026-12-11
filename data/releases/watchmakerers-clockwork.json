@@ -1,18 +1,35 @@
 {
   "repository": "watchmakerers/clockwork",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7f25941771fce835481741f7e1b249b67c71b14ddb60d7de6c16db3c17f3a5b5\"",
+  "fetched_at": "2026-12-11T13:15:13.801Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Clockwork 1.0",
   "published_at": "2026-11-27T20:44:12.000Z",
   "assets": [
     {
       "name": "clockwork-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3424311,
+      "digest": "sha256:f227739851a2cccbf52a72f8659cb77846413f3875fb0a5cd08663267e6f3c61",
       "browser_download_url": "https://github.com/watchmakerers/clockwork/releases/download/v1.0.0/clockwork-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "clockwork-linux-x86_64.tar.gz",
+      "size": 3678553,
+      "digest": "sha256:d4b2a9ae7e2ee8d3d75f3d7be2699e9c1a8a07c478b7cfa53ccf38974c751f86",
+      "browser_download_url": "https://github.com/watchmakerers/clockwork/releases/download/v1.0.0/clockwork-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1c80c5769093efc149d994886d822db3fe142a5c0c55f5bcbc92580a7d2fa238\"",
+    "fetched_at": "2026-12-11T07:43:28.724Z",
+    "description": "Native PC versions of the Yo-kai Watch 3DS games by static recompilation",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-27T20:23:28.000Z",
+    "archived": false
+  }
 }

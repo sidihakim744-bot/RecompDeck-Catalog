@@ -1,18 +1,43 @@
 {
   "repository": "ElGuslml/GHMetalRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"556faa6f09464084b82eddb6d66917e09c2f3460d4feb3a4f8631ea84c951b4c\"",
+  "fetched_at": "2026-12-11T13:09:17.149Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "GHMetalRecomp v1.0.0",
   "published_at": "2026-11-28T05:50:49.000Z",
   "assets": [
     {
       "name": "GHMetalRecomp-v1.0.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26344671,
+      "digest": "sha256:118be06bc11d1980b3cc87b3cbc506d807f107f0309ff76128799e355c9812a3",
       "browser_download_url": "https://github.com/ElGuslml/GHMetalRecomp/releases/download/v1.0.0/GHMetalRecomp-v1.0.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"944aa8777d697821b0e0e40e97292f1242c2fe6481ee16d8db6840173aad8819\"",
+    "fetched_at": "2026-12-11T07:28:41.854Z",
+    "description": "Guitar Hero: Metallica (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, singing with any PC microphone, up to 240 FPS, ultrawide, achievements, and a launcher that installs the game from your own ISO.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "game-preservation",
+      "ghmetallica",
+      "guitar-hero",
+      "guitar-hero-metallica",
+      "metallica",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rhythm-game",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-28T06:29:22.000Z",
+    "archived": false
+  }
 }

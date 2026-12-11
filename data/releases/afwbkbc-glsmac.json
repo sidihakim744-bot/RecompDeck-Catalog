@@ -1,25 +1,56 @@
 {
   "repository": "afwbkbc/glsmac",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ffc50f00e668a7f7cecdc7ba54e679421ac4f88f8622c7f01413cc35fc913845\"",
+  "fetched_at": "2026-12-11T13:07:22.219Z",
   "tag_name": "v0.3-db4dbc9",
   "name": "v0.3-db4dbc9",
   "published_at": "2026-05-31T22:59:45.000Z",
   "assets": [
     {
       "name": "glsmac-win64-v0.3-db4dbc9.zip",
-      "size": null,
-      "digest": null,
+      "size": 3663103,
+      "digest": "sha256:3db0d9635ab689c2a008da156631e1f33d883f20f56e11e1c8c69fc44575af45",
       "browser_download_url": "https://github.com/afwbkbc/glsmac/releases/download/v0.3-db4dbc9/glsmac-win64-v0.3-db4dbc9.zip",
       "platform": "windows"
     },
     {
       "name": "glsmac-ubuntu64-v0.3-db4dbc9.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 3853678,
+      "digest": "sha256:420ac9c064d9c6c50b06b75965758cd92285f49b54c9ba2127e66769109c8721",
       "browser_download_url": "https://github.com/afwbkbc/glsmac/releases/download/v0.3-db4dbc9/glsmac-ubuntu64-v0.3-db4dbc9.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4fd0bbe28dc120e12a70268e9605bba52a01105baa5ac007d002b3878fd4dff3\"",
+    "fetched_at": "2026-12-11T07:24:05.080Z",
+    "description": "Unofficial open-source OpenGL/SDL2 reimplementation of Sid Meier's Alpha Centauri ( + Alien Crossfire )",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [
+      "4x",
+      "4x-strategy-game",
+      "c-plus-plus",
+      "civ",
+      "civilization",
+      "cross-platform",
+      "freebsd",
+      "game",
+      "game-development",
+      "gamedev",
+      "linux",
+      "multiplayer",
+      "opengl",
+      "sid-meier-alpha-centauri",
+      "sid-meier-civilization",
+      "smac",
+      "strategy",
+      "strategy-game",
+      "turn-based-strategy",
+      "windows"
+    ],
+    "pushed_at": "2026-11-26T20:10:23.000Z",
+    "archived": false
+  }
 }

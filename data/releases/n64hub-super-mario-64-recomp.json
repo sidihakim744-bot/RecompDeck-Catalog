@@ -1,18 +1,35 @@
 {
   "repository": "n64hub/super-mario-64-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"49c5c3f8daa52aa9f799bc3a8e1681c3c2a970964c9d3190d896c43182bde878\"",
+  "fetched_at": "2026-12-11T13:12:02.693Z",
   "tag_name": "v0.1.16",
-  "name": "v0.1.16",
+  "name": "Super Mario 64: Recompiled v0.1.16",
   "published_at": "2026-11-20T08:38:31.000Z",
   "assets": [
     {
       "name": "SuperMario64Recompiled-v0.1.16-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 22935362,
+      "digest": "sha256:64ebda8068aa236568ac887c631a475e0dea0dc833973618279395c5ede33860",
       "browser_download_url": "https://github.com/n64hub/super-mario-64-recomp/releases/download/v0.1.16/SuperMario64Recompiled-v0.1.16-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SuperMario64Recompiled-v0.1.16-linux-x64.tar.gz",
+      "size": 14424280,
+      "digest": "sha256:47a7b8bbaa030f6ea356b8b74c51fb7e850d6946e0be2aabc724b6144affb847",
+      "browser_download_url": "https://github.com/n64hub/super-mario-64-recomp/releases/download/v0.1.16/SuperMario64Recompiled-v0.1.16-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b2de09a5f5d748c67ce8adad7cc0192fa17c9068f3401c38a4643f68571697db\"",
+    "fetched_at": "2026-12-11T07:35:39.064Z",
+    "description": "AI-written static recompilation of Super Mario 64 (N64, USA) for PC and the web. Bring your own ROM.",
+    "homepage": "https://n64hub.com/super-mario-64/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T12:21:42.000Z",
+    "archived": false
+  }
 }

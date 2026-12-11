@@ -1,10 +1,25 @@
 {
   "repository": "or1000b/Rayman-Revolutionized",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T07:37:10.081Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"55fc75eeeeb1c4a4a7a520602bbaf7473df2e57a931b8e9a6af512a5fc3e1b67\"",
+    "fetched_at": "2026-12-11T07:37:10.081Z",
+    "description": "Rayman Revolution PC port built on PS2Recomp (code only, no game files)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-19T17:31:13.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:37:10.081Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

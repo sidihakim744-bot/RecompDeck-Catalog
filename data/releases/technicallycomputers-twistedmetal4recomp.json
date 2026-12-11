@@ -1,32 +1,42 @@
 {
   "repository": "TechnicallyComputers/TwistedMetal4Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"58dfb891a650df74cb5bf2fe6fa92f8323e52ebc68f9a39dd845246476df3de4\"",
+  "fetched_at": "2026-12-11T13:14:21.703Z",
   "tag_name": "v0.3.37",
-  "name": "v0.3.37",
+  "name": "TwistedMetal4 Recompiled v0.3.37",
   "published_at": "2026-10-11T20:59:48.000Z",
   "assets": [
     {
       "name": "twistedmetal4-0.3.37-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 27398717,
+      "digest": "sha256:96a1a0dffb8a6d4572b4d072a83ddea307cb2357a0201bade671bcc7c5777aa6",
       "browser_download_url": "https://github.com/TechnicallyComputers/TwistedMetal4Recomp/releases/download/v0.3.37/twistedmetal4-0.3.37-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "twistedmetal4-0.3.37-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 49410124,
+      "digest": "sha256:fc9f2ac6595800232139d9a404d8820c612eff74d68f31ed2664b50d612a7cc1",
       "browser_download_url": "https://github.com/TechnicallyComputers/TwistedMetal4Recomp/releases/download/v0.3.37/twistedmetal4-0.3.37-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "twistedmetal4-0.3.37-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26060105,
+      "digest": "sha256:826ad9f7aa7d3758f4ddc5339660e4446fe002f18011ceb06d49470511de7585",
       "browser_download_url": "https://github.com/TechnicallyComputers/TwistedMetal4Recomp/releases/download/v0.3.37/twistedmetal4-0.3.37-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d9eb2f641b2d5bf8a5880fc7286997dac0b903400c8acf06f10090a775e79405\"",
+    "fetched_at": "2026-12-11T07:41:23.576Z",
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-11T20:59:41.000Z",
+    "archived": false
+  }
 }

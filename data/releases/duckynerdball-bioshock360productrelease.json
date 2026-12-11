@@ -1,18 +1,28 @@
 {
   "repository": "DuckyNerdball/BioShock360ProductRelease",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1c881915e4a6fd91db2c0be18efabc98864cc4541f37ce4c2abba117c13181d0\"",
+  "fetched_at": "2026-12-11T13:09:10.068Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "BioShock Recomp v0.1.2",
   "published_at": "2026-11-25T03:55:59.000Z",
   "assets": [
     {
       "name": "bioshock-recomp-v0.1.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 184719,
+      "digest": "sha256:aac8b31808300473236fd5a205bcaf8c9360d1f6c82ee0dcc463c390e28efc75",
       "browser_download_url": "https://github.com/DuckyNerdball/BioShock360ProductRelease/releases/download/v0.1.2/bioshock-recomp-v0.1.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7f3c78f3e09a9565f4c43f55dd3889ffcde71cc00f2cc3391584c914602da381\"",
+    "fetched_at": "2026-12-11T07:28:25.092Z",
+    "description": "BioShock (Xbox 360) recompiled to native PC. Build it yourself from your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-25T03:55:58.000Z",
+    "archived": false
+  }
 }

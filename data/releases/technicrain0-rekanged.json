@@ -1,18 +1,28 @@
 {
   "repository": "technicrain0/ReKANGED",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6072d5ae03a478806954229c4eef60a2891dcb1f8b218021a5fab291dc022b29\"",
+  "fetched_at": "2026-12-11T13:14:21.922Z",
   "tag_name": "0.2.0",
-  "name": "0.2.0",
+  "name": "ReKANGED 0.2.0",
   "published_at": "2026-11-24T09:34:30.000Z",
   "assets": [
     {
       "name": "TCSOLA-PC-RELEASE-0.2.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 71069317,
+      "digest": "sha256:60a7c1d14b24cc2b1585f6583a078429bde1b5ec602ee48f481a13a9d0eeddfe",
       "browser_download_url": "https://github.com/technicrain0/ReKANGED/releases/download/0.2.0/TCSOLA-PC-RELEASE-0.2.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8b760dd18630c99d937651c7a4e108c7bbe24000f2ca664e80a4ad3bb0555ecc\"",
+    "fetched_at": "2026-12-11T07:41:24.035Z",
+    "description": "An unofficial Xbox PC Port of True Crime: Streets of LA via Static Recompilation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-30T05:10:02.000Z",
+    "archived": false
+  }
 }

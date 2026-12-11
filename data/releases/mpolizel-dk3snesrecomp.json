@@ -1,18 +1,28 @@
 {
   "repository": "mpolizel/DK3SNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d287aeb8690a63403e5b2a5b9d2b081189226c31327860282afd8db1a759812e\"",
+  "fetched_at": "2026-12-11T13:11:47.390Z",
   "tag_name": "v0.2.2",
-  "name": "v0.2.2",
+  "name": "Donkey Kong Country 3 Recomp 0.2.2",
   "published_at": "2026-12-04T15:59:58.000Z",
   "assets": [
     {
       "name": "donkeykongcountry3-0.2.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 50817120,
+      "digest": "sha256:d40811c979e59e19e353cee9f17ea13fadfa375402dbc29f8ee69e5f3e825edf",
       "browser_download_url": "https://github.com/mpolizel/DK3SNESRecomp/releases/download/v0.2.2/donkeykongcountry3-0.2.2-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c3a2613089e7925a72ee3e53c88d81a2f801253fa1c624271cce17953c055c62\"",
+    "fetched_at": "2026-12-11T07:34:59.636Z",
+    "description": "Donkey Kong 3 SNES Recompilation",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-04T15:59:53.000Z",
+    "archived": false
+  }
 }

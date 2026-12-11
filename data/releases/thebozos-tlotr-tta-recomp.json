@@ -1,18 +1,54 @@
 {
   "repository": "TheBozos/TLOTR_TTA_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ba1bbdad0dce22a8e2f9018c7767162de2c4089558b98831442d82694785e98d\"",
+  "fetched_at": "2026-12-11T13:14:31.865Z",
   "tag_name": "v0.1.10",
-  "name": "v0.1.10",
+  "name": "TLOTR_TTA_Recomp 0.1.10",
   "published_at": "2026-12-05T13:18:42.000Z",
   "assets": [
     {
       "name": "TLOTR_TTA_Recomp-0.1.10-bozo.zip",
-      "size": null,
-      "digest": null,
+      "size": 171475353,
+      "digest": "sha256:7633d4e2e386ee8747859c09c96267f16c4e5ffc282a25a5d24db1fb84433093",
       "browser_download_url": "https://github.com/TheBozos/TLOTR_TTA_Recomp/releases/download/v0.1.10/TLOTR_TTA_Recomp-0.1.10-bozo.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TLOTR_TTA_Recomp-0.1.10-linux.tar.gz",
+      "size": 45722251,
+      "digest": "sha256:8ceeb08276e55bb35d1f1b90ed7493619eda0fe15980793c1835ec911b751f4e",
+      "browser_download_url": "https://github.com/TheBozos/TLOTR_TTA_Recomp/releases/download/v0.1.10/TLOTR_TTA_Recomp-0.1.10-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aa8d3c25ca74719407b110870867f3be9f7ef77bff8509f5fb5268856e5fdbf6\"",
+    "fetched_at": "2026-12-11T07:41:48.184Z",
+    "description": "Native Windows port of The Lord of the Rings: The Third Age (PS2, NTSC-U, SLUS-21027), statically recompiled on BozoEngine: no PS2 emulation, built from your own disc (no game data)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "bozo-engine",
+      "cpp",
+      "electronic-arts",
+      "game-preservation",
+      "lord-of-the-rings",
+      "lotr-the-third-age",
+      "native-port",
+      "opengl",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "recompilation",
+      "reverse-engineering",
+      "sdl3",
+      "static-recompilation",
+      "the-bozos",
+      "the-third-age",
+      "windows"
+    ],
+    "pushed_at": "2026-12-06T18:10:52.000Z",
+    "archived": false
+  }
 }

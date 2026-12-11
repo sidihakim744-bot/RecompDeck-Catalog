@@ -1,18 +1,38 @@
 {
   "repository": "Awis13/liberty-pro-max",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:07:56.943Z",
   "tag_name": "v0.6.0-beta",
-  "name": "v0.6.0-beta",
+  "name": "Liberty Pro Max v0.6.0-beta",
   "published_at": "2026-11-28T19:36:15.000Z",
   "assets": [
     {
       "name": "Liberty.Pro.Max.Builder.zip",
-      "size": null,
-      "digest": null,
+      "size": 20664466,
+      "digest": "sha256:f13fec714dd4c8f9a60174543e5c894f94b12dbdc9516b60ac1816b44169de2c",
       "browser_download_url": "https://github.com/Awis13/liberty-pro-max/releases/download/v0.6.0-beta/Liberty.Pro.Max.Builder.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"57eb1b7ab35baed28158815948b0a85158ddc993d7c1b42b688e37abafbd531a\"",
+    "fetched_at": "2026-12-11T07:25:27.988Z",
+    "description": "GTA IV (PC 1.0.8.0) statically recompiled to run natively on Apple silicon Macs and iPads (Apple TV experimental): Metal renderer, the episodes, ~100 fixes, saves through iCloud. Build it from your own copy with the Builder app; no game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "apple-silicon",
+      "grand-theft-auto",
+      "gta-iv",
+      "ipad",
+      "ipados",
+      "macos",
+      "metal",
+      "static-recompilation",
+      "x86recomp"
+    ],
+    "pushed_at": "2026-11-29T12:58:11.000Z",
+    "archived": false
+  }
 }

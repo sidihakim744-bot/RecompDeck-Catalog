@@ -1,32 +1,42 @@
 {
   "repository": "JAEnhanced/JAEnhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"429bf4325199b89a9bc2dd0db602da8db94f7ddc68ce05a908779ffab365df12\"",
+  "fetched_at": "2026-12-11T13:10:22.905Z",
   "tag_name": "v1.3",
-  "name": "v1.3",
+  "name": "v1.3 - OpenJK updates, macOS build, new icon",
   "published_at": "2024-12-09T04:23:53.000Z",
   "assets": [
     {
       "name": "JAEnhanced_v1.3-Windows-x86_64.zip",
-      "size": null,
+      "size": 15086486,
       "digest": null,
       "browser_download_url": "https://github.com/JAEnhanced/JAEnhanced/releases/download/v1.3/JAEnhanced_v1.3-Windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "JAEnhanced_v1.3-Linux-x86_64.zip",
-      "size": null,
+      "size": 14169528,
       "digest": null,
       "browser_download_url": "https://github.com/JAEnhanced/JAEnhanced/releases/download/v1.3/JAEnhanced_v1.3-Linux-x86_64.zip",
       "platform": "linux"
     },
     {
       "name": "JAEnhanced_v1.3-macOS-M-arm64.zip",
-      "size": null,
+      "size": 15784115,
       "digest": null,
       "browser_download_url": "https://github.com/JAEnhanced/JAEnhanced/releases/download/v1.3/JAEnhanced_v1.3-macOS-M-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fcce5939845443d7810d625d56245a561222696a1448b6833175bade843874f6\"",
+    "fetched_at": "2026-12-11T07:31:33.259Z",
+    "description": "Jedi Academy: Enhanced - Based on OpenJK",
+    "homepage": "https://jkhub.org/jaenhanced",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-09T19:23:13.000Z",
+    "archived": false
+  }
 }

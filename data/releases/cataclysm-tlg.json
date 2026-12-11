@@ -1,32 +1,49 @@
 {
   "repository": "Cataclysm-TLG/Cataclysm-TLG",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bc383c620e974815ab3fcfd7368211fc0bf8ad80ba6399f13ac6917a003d6335\"",
+  "fetched_at": "2026-12-11T13:08:21.607Z",
   "tag_name": "cataclysm-tlg-1.0-2026-12-09-0002",
-  "name": "cataclysm-tlg-1.0-2026-12-09-0002",
+  "name": "Cataclysm-TLG 1.0 2026-12-09-0002",
   "published_at": "2026-12-09T00:03:02.000Z",
   "assets": [
     {
       "name": "ctlg-windows-tiles-2026-12-09-0002.zip",
-      "size": null,
-      "digest": null,
+      "size": 233548784,
+      "digest": "sha256:d5f39ccc7ce6a1a347b8dc60570e14578946323b7755bbacae455e987bb5b5db",
       "browser_download_url": "https://github.com/Cataclysm-TLG/Cataclysm-TLG/releases/download/cataclysm-tlg-1.0-2026-12-09-0002/ctlg-windows-tiles-2026-12-09-0002.zip",
       "platform": "windows"
     },
     {
       "name": "ctlg-linux-tiles-2026-12-09-0002.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 261858355,
+      "digest": "sha256:19e30cee35b20d456a6e18e1287a7a436f8d236e9a85f97879d5110e0380cbf4",
       "browser_download_url": "https://github.com/Cataclysm-TLG/Cataclysm-TLG/releases/download/cataclysm-tlg-1.0-2026-12-09-0002/ctlg-linux-tiles-2026-12-09-0002.tar.gz",
       "platform": "linux"
     },
     {
+      "name": "ctlg-osx-tiles-2026-12-09-0002.dmg",
+      "size": 219671040,
+      "digest": "sha256:a11b54cb0d4b3bcbc9920218744b98144c8c259458c7a83b8d3d29bf7d0e7181",
+      "browser_download_url": "https://github.com/Cataclysm-TLG/Cataclysm-TLG/releases/download/cataclysm-tlg-1.0-2026-12-09-0002/ctlg-osx-tiles-2026-12-09-0002.dmg",
+      "platform": "macos"
+    },
+    {
       "name": "ctlg-android-x64-2026-12-09-0002.apk",
-      "size": null,
-      "digest": null,
+      "size": 101451064,
+      "digest": "sha256:04a82ba04aff1be6058a026c64e5c003c9387f982e2e2d01331824424b255c54",
       "browser_download_url": "https://github.com/Cataclysm-TLG/Cataclysm-TLG/releases/download/cataclysm-tlg-1.0-2026-12-09-0002/ctlg-android-x64-2026-12-09-0002.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b924ac53fd12ea2536f5d2fe60804cb0fa1a4a236edd359bb45ff810e5736fd1\"",
+    "fetched_at": "2026-12-11T07:26:32.480Z",
+    "description": "Cataclysm: The Last Generation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T00:03:01.000Z",
+    "archived": false
+  }
 }

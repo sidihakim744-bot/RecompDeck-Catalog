@@ -1,10 +1,60 @@
 {
   "repository": "lucasliet/BattleShip-remix",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fd8dc4eddea5834fd9d02cddf264bf3191967bc2616c33269bce90ff31f0610f\"",
+  "fetched_at": "2026-12-11T13:11:16.732Z",
   "tag_name": "v2.0.1-port.16",
   "name": "v2.0.1-port.16",
   "published_at": "2026-12-07T18:29:11.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "BattleShip-Remix-windows-x64.zip",
+      "size": 7014029,
+      "digest": "sha256:47e73b42e7cd8201b5d70de7b4a55fda4dcabd38585c4b9c14c08b374c6715ef",
+      "browser_download_url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.16/BattleShip-Remix-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "BattleShip-Remix-x86_64.AppImage",
+      "size": 17267192,
+      "digest": "sha256:191b70123ee3cb4aecf85aa86229fa1fd85a57db23192f550348be374d781a5a",
+      "browser_download_url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.16/BattleShip-Remix-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "BattleShip-Remix.dmg",
+      "size": 14960019,
+      "digest": "sha256:4e5a0aeea8be9c012da26db7c170eb7db9ede8ca40666f540ff749e58dc0176f",
+      "browser_download_url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.16/BattleShip-Remix.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "BattleShip-Remix-android.apk",
+      "size": 152001597,
+      "digest": "sha256:2b07af96e7d30c07e657bb2ed045457c67fa742eae98eb31245c82bc372d8a34",
+      "browser_download_url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.16/BattleShip-Remix-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d6425b79f476746024b1fef0a0ca9a17ff4eca94515872122d83f6c40ac1c75e\"",
+    "fetched_at": "2026-12-11T07:33:45.404Z",
+    "description": "A smashin' remixed port for PC, Mac, Linux, Nintendo Switch and PS5!",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "battleship",
+      "linux",
+      "mac",
+      "n64",
+      "n64recomp",
+      "pc",
+      "ps5-homebrew",
+      "recomp",
+      "remix",
+      "switch-homebrew"
+    ],
+    "pushed_at": "2026-12-07T14:25:22.000Z",
+    "archived": false
+  }
 }

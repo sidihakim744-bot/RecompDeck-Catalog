@@ -1,25 +1,39 @@
 {
   "repository": "Torisutan/rayman2-pc-sdl",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"637d442f8cc5f2c2cc84d152754d78fcb85f770234a5369855e911d084ba31c0\"",
+  "fetched_at": "2026-12-11T13:14:48.457Z",
   "tag_name": "v0.6.2",
-  "name": "v0.6.2",
+  "name": "v0.6.2: less input lag, switch icons, 64-bit Linux fix",
   "published_at": "2026-12-10T14:46:52.000Z",
   "assets": [
     {
       "name": "rayman2-pc-sdl-v0.6.2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1624484,
+      "digest": "sha256:fff71b64e79f59b1d2601c4c04ff785a428bf187a00b8f6f1fc6c48e0609c451",
       "browser_download_url": "https://github.com/Torisutan/rayman2-pc-sdl/releases/download/v0.6.2/rayman2-pc-sdl-v0.6.2-win64.zip",
       "platform": "windows"
     },
     {
       "name": "rayman2-pc-sdl-0.6.2-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 2984440,
+      "digest": "sha256:4da8c642ce23f86f0ac931f95af2ab9a8a25ba33fa296e43825471b51e61b093",
       "browser_download_url": "https://github.com/Torisutan/rayman2-pc-sdl/releases/download/v0.6.2/rayman2-pc-sdl-0.6.2-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9090e48e8673807fb4664e98735cc5b3aff267a64a9e38c3b1e74431567bcbe7\"",
+    "fetched_at": "2026-12-11T07:42:30.615Z",
+    "description": "Portable engine fork of rayman2-pc-decomp for Windows, Linux and other systems (planned) (Rayman 2 PC decompilation)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "linux",
+      "rayman-2",
+      "windows"
+    ],
+    "pushed_at": "2026-12-11T07:35:54.000Z",
+    "archived": false
+  }
 }

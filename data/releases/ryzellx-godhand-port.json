@@ -1,10 +1,25 @@
 {
   "repository": "Ryzellx/godhand-port",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T07:39:13.511Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"be08532bf3b1faa7b23c30d8200f643082eaa9d3363ca9493b2847374ab4a2f5\"",
+    "fetched_at": "2026-12-11T07:39:13.511Z",
+    "description": "God Hand (PS2) native PC port — decomp + reimplementation",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-25T00:00:42.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:39:13.511Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

@@ -1,18 +1,51 @@
 {
   "repository": "TheBozos/Shinobido_WOTN_Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b10ffe6538503681350d6593dfb82afe9680df6db95d3894816b74b33cab8abc\"",
+  "fetched_at": "2026-12-11T13:14:31.324Z",
   "tag_name": "v0.1.7",
-  "name": "v0.1.7",
+  "name": "Shinobido_WOTN_Recomp 0.1.7",
   "published_at": "2026-12-07T13:49:07.000Z",
   "assets": [
     {
       "name": "Shinobido_WOTN_Recomp-0.1.7-bozo.zip",
-      "size": null,
-      "digest": null,
+      "size": 149724434,
+      "digest": "sha256:ac66153e2fb05962d0386909957348cb2b00ea2d696573573b6e78c5f7be951e",
       "browser_download_url": "https://github.com/TheBozos/Shinobido_WOTN_Recomp/releases/download/v0.1.7/Shinobido_WOTN_Recomp-0.1.7-bozo.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Shinobido_WOTN_Recomp-0.1.7-linux.tar.gz",
+      "size": 23366106,
+      "digest": "sha256:cebde64eca6a9ba8e331b88a2f20e939dfac6f25ef8378f984e75fbfc5868d3b",
+      "browser_download_url": "https://github.com/TheBozos/Shinobido_WOTN_Recomp/releases/download/v0.1.7/Shinobido_WOTN_Recomp-0.1.7-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"58c2a5e872b714146ca1e97e3899dde23a67abf830d0ea682d054dcc3895661e\"",
+    "fetched_at": "2026-12-11T07:41:46.725Z",
+    "description": "Native PC port of Shinobido: Way of the Ninja (PS2, SCES-53931): static recompilation on BozoEngine",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "bozoengine",
+      "cpp",
+      "decompilation",
+      "emulation",
+      "game-preservation",
+      "mips",
+      "native-port",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "r5900",
+      "recompilation",
+      "reverse-engineering",
+      "shinobido",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-07T13:39:53.000Z",
+    "archived": false
+  }
 }

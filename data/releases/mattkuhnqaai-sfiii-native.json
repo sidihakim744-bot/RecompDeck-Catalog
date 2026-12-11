@@ -1,25 +1,49 @@
 {
   "repository": "mattkuhnQAAI/sfiii-native",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.9.3",
-  "name": "v0.9.3",
-  "published_at": "2026-12-09T15:02:43.000Z",
+  "etag": "W/\"c25eac88fdafdd94e517a20d7310d70c92ed9f1a1e0bcd72d1bd676f7ed4a546\"",
+  "fetched_at": "2026-12-11T13:11:31.040Z",
+  "tag_name": "v0.9.4",
+  "name": "v0.9.4 - Sharper launcher and bundled cover art",
+  "published_at": "2026-12-10T21:58:01.000Z",
   "assets": [
     {
-      "name": "SFIII-Native-0.9.3-win64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mattkuhnQAAI/sfiii-native/releases/download/v0.9.3/SFIII-Native-0.9.3-win64.zip",
+      "name": "SFIII-Native-0.9.4-win64.zip",
+      "size": 441218760,
+      "digest": "sha256:adaaa3c08b24d9b07166d4a6b671c9be9e0308a1e23b4fb8d6ed114b8eee7539",
+      "browser_download_url": "https://github.com/mattkuhnQAAI/sfiii-native/releases/download/v0.9.4/SFIII-Native-0.9.4-win64.zip",
       "platform": "windows"
     },
     {
-      "name": "SFIII-Native-0.9.3-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/mattkuhnQAAI/sfiii-native/releases/download/v0.9.3/SFIII-Native-0.9.3-linux-x86_64.tar.gz",
+      "name": "SFIII-Native-0.9.4-linux-x86_64.tar.gz",
+      "size": 406565897,
+      "digest": "sha256:e19948a7e29735c87ea71e5e9e282a189b04c309bfd175fde97a538a30e47e1f",
+      "browser_download_url": "https://github.com/mattkuhnQAAI/sfiii-native/releases/download/v0.9.4/SFIII-Native-0.9.4-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0e4b151feb65f67af54cc21271eeb4a98b7f6732763669bd31ad2f6534ccc45b\"",
+    "fetched_at": "2026-12-11T07:34:18.218Z",
+    "description": "Shining Force III Recomp: experimental native PC port for Sega Saturn Scenarios 1–3 and selected translations. Windows, Linux and Apple Silicon, with widescreen, controller and save support. Bring your own disc.",
+    "homepage": "https://github.com/mattkuhnQAAI/sfiii-native/releases/latest",
+    "license": "MIT",
+    "topics": [
+      "native-port",
+      "recomp",
+      "scenario-1",
+      "scenario-2",
+      "scenario-3",
+      "sega-saturn",
+      "shining-force",
+      "shining-force-3",
+      "shining-force-3-recomp",
+      "shining-force-iii",
+      "shining-force-iii-recomp",
+      "static-recompilation",
+      "tactical-rpg"
+    ],
+    "pushed_at": "2026-12-10T22:08:10.000Z",
+    "archived": false
+  }
 }

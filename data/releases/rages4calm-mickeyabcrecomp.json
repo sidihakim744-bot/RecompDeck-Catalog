@@ -1,18 +1,28 @@
 {
   "repository": "rages4calm/MickeyABCRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ee35fd3f33e38dbceb7b6151a32d6b6f59f59d5c69505afafe72f3bf871e5878\"",
+  "fetched_at": "2026-12-11T13:13:10.081Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "v0.1.2 — Easy archive import",
   "published_at": "2026-12-05T14:30:49.000Z",
   "assets": [
     {
       "name": "MickeyABCRecomp-v0.1.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 54071075,
+      "digest": "sha256:49ad79bcfd6a36571802b4ac6c2ea2bea321b86748f8d5e3963bf631aaa9ce64",
       "browser_download_url": "https://github.com/rages4calm/MickeyABCRecomp/releases/download/v0.1.2/MickeyABCRecomp-v0.1.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5b57cb4acd5a6445cc461031c4677212ad03d48b385a5b4cc3fe96e8b2926b5a\"",
+    "fetched_at": "2026-12-11T07:38:28.370Z",
+    "description": "Native pcrecomp development preview of Mickey's ABC's: A Day at the Fair, with Companion and local original-file import",
+    "homepage": "https://youtu.be/W_qVurVT5i4",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-05T14:45:59.000Z",
+    "archived": false
+  }
 }

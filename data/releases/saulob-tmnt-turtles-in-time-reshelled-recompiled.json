@@ -1,18 +1,44 @@
 {
   "repository": "saulob/tmnt-turtles-in-time-reshelled-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"82fd7a2d9b7a16913eb37fdc0252d940ff6ebdc9e1524e83cf7631d144f8f102\"",
+  "fetched_at": "2026-12-11T13:13:37.360Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "TMNT: Turtles in Time Re-Shelled v0.2.0",
   "published_at": "2026-11-11T14:26:08.000Z",
   "assets": [
     {
       "name": "TurtlesInTimeReshelled-v0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 27082184,
+      "digest": "sha256:222e06d00346462ac1ef6d2e30533382a544418bf6d495f982f5831cf02e4d61",
       "browser_download_url": "https://github.com/saulob/tmnt-turtles-in-time-reshelled-recompiled/releases/download/v0.2.0/TurtlesInTimeReshelled-v0.2.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TurtlesInTimeReshelledRecompiled-v0.2.0-x86_64.AppImage",
+      "size": 27814208,
+      "digest": "sha256:74d4e7793d46c46d1f5be2fdb253f1f5139e9b2bbe3bcdfcd8b031bfe6de2771",
+      "browser_download_url": "https://github.com/saulob/tmnt-turtles-in-time-reshelled-recompiled/releases/download/v0.2.0/TurtlesInTimeReshelledRecompiled-v0.2.0-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a5fefeaa79ff800e1467e5049818f2d50f74af0386f27b0e79273956cde88325\"",
+    "fetched_at": "2026-12-11T07:39:34.559Z",
+    "description": "TMNT: Turtles in Time Re-Shelled native PC port via static recompilation, with 4K rendering, 4-player online co-op, Português Brasil, TRG launcher, and experimental Linux/Steam Deck support",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "game",
+      "recomp",
+      "recompilation",
+      "rexglue-recomp",
+      "tmnt",
+      "turtles",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-11-11T14:24:41.000Z",
+    "archived": false
+  }
 }

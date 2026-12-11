@@ -1,18 +1,28 @@
 {
   "repository": "zorde23/Uncharted_Collection_PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b2001ea8a8bcac80db4268ed234d25703e548b322d7c0da90831d78b9edfdffa\"",
+  "fetched_at": "2026-12-11T13:16:11.875Z",
   "tag_name": "v0.3.9",
   "name": "v0.3.9",
   "published_at": "2026-11-05T00:21:05.000Z",
   "assets": [
     {
       "name": "ucndc_pc-v0.3.9-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 74967396,
+      "digest": "sha256:8f733ec0f2e4bfd0dadfe7e080eefb811ff456a5e90048187428f56dfc3764ae",
       "browser_download_url": "https://github.com/zorde23/Uncharted_Collection_PC/releases/download/v0.3.9/ucndc_pc-v0.3.9-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8732224922dc005fd6f48d221acf0af5ca89707d92e26dc8806246d8250c83c1\"",
+    "fetched_at": "2026-12-11T13:16:11.875Z",
+    "description": "Unofficial native Windows port of Uncharted: The Nathan Drake Collection (PS4). UC3 at 60 FPS, UC2 playable, UC1 experimental. No game files included.",
+    "homepage": "https://github.com/FelipePrado0/gow3_pc/releases/latest",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-05T00:21:05.000Z",
+    "archived": false
+  }
 }

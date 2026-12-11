@@ -1,18 +1,28 @@
 {
   "repository": "m1ndcrap/Cars-Race-O-Rama-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9489564fa88065e9bbac8a625d617b68627f6319d3a607dc3f722f273a7ef82e\"",
+  "fetched_at": "2026-12-11T13:11:19.074Z",
   "tag_name": "v0.1",
   "name": "v0.1",
   "published_at": "2026-03-13T00:40:23.000Z",
   "assets": [
     {
       "name": "carsror.exe",
-      "size": null,
-      "digest": null,
+      "size": 36299264,
+      "digest": "sha256:92d53cc33740b7df4651ce1fb9cdf77b1f89a0e7aedd9bced1039079b6199858",
       "browser_download_url": "https://github.com/m1ndcrap/Cars-Race-O-Rama-Recompiled/releases/download/v0.1/carsror.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b94053f03b2f57364e10df418778c9cd9e83329fd910ff0149e333465f8adfbe\"",
+    "fetched_at": "2026-12-11T07:33:51.357Z",
+    "description": "Recompilation of the Xbox 360 version of Cars Race O Rama with ReXGlue",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-03-21T20:13:20.000Z",
+    "archived": false
+  }
 }

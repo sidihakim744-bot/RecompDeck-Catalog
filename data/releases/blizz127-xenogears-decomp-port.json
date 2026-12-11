@@ -1,18 +1,35 @@
 {
   "repository": "Blizz127/xenogears-decomp-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"386d9eb29f71ef3ea0d3621925d29793074d901a7c80ac49d193c4fc3af5ab31\"",
+  "fetched_at": "2026-12-11T13:08:08.161Z",
   "tag_name": "v0.7.96-preview",
-  "name": "v0.7.96-preview",
+  "name": "Xenogears v0.7.96 preview for Windows and Linux",
   "published_at": "2026-11-27T13:54:34.000Z",
   "assets": [
     {
       "name": "xenogears-v0.7.96-preview-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4894478,
+      "digest": "sha256:cff941e62da4b081e900067f469aa8cfaaf53fb41f8feeadff02a956f3a52d0d",
       "browser_download_url": "https://github.com/Blizz127/xenogears-decomp-port/releases/download/v0.7.96-preview/xenogears-v0.7.96-preview-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "xenogears-v0.7.96-preview-linux-x86_64.tar.gz",
+      "size": 8634944,
+      "digest": "sha256:f9957f20fd13244f8898fce5d3aced74074959c91000697a08cb436509a89809",
+      "browser_download_url": "https://github.com/Blizz127/xenogears-decomp-port/releases/download/v0.7.96-preview/xenogears-v0.7.96-preview-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"63ce365698fa565cc0947ddd4530bf4344c7407efc17706a447a241c6aa10bcd\"",
+    "fetched_at": "2026-12-11T07:25:57.476Z",
+    "description": "Xenogears Decomp and Port",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-27T13:49:04.000Z",
+    "archived": false
+  }
 }

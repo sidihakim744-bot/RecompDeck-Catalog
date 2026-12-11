@@ -1,25 +1,46 @@
 {
   "repository": "machinebreak/mk9-lauta",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6027f0a0c70e1a11647308686fcf0fcc3cfe9c3ab01609b7a772c70be43c71af\"",
+  "fetched_at": "2026-12-11T13:11:21.227Z",
   "tag_name": "v1.4.5",
-  "name": "v1.4.5",
+  "name": "MK9 by Lauta 1.4.5",
   "published_at": "2026-12-10T07:18:05.000Z",
   "assets": [
     {
       "name": "mk9-lauta-v1.4.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 77572593,
+      "digest": "sha256:f3b19f125989d78268be5f34604533cb8f607eaff1b1e9d26c56f8c546927b15",
       "browser_download_url": "https://github.com/machinebreak/mk9-lauta/releases/download/v1.4.5/mk9-lauta-v1.4.5-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "mk9-lauta-v1.4.5-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 56837589,
+      "digest": "sha256:b508c498617a4992a3f62b1c7fade49a19e10e47f23a97298cb7522a23efd1a7",
       "browser_download_url": "https://github.com/machinebreak/mk9-lauta/releases/download/v1.4.5/mk9-lauta-v1.4.5-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6f0b6db1574fe381647898767a00df66b1d178f081554d29615525371d62a47e\"",
+    "fetched_at": "2026-12-11T07:33:56.723Z",
+    "description": "MK9 by Lauta: Mortal Kombat Komplete Edition nativo en PC, con online y rollback. Gratis. No incluye archivos del juego.",
+    "homepage": "https://discord.gg/7hbqkDmKHA",
+    "license": "GPL-3.0",
+    "topics": [
+      "fighting-game",
+      "mk9",
+      "mortal-kombat",
+      "mortal-kombat-9",
+      "online-multiplayer",
+      "pc-port",
+      "rollback-netcode",
+      "static-recompilation",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-10T07:18:05.000Z",
+    "archived": false
+  }
 }

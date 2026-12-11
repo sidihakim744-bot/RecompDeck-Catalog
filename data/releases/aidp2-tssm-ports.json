@@ -1,32 +1,49 @@
 {
   "repository": "aidp2/tssm-ports",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"cc18692e33f2a0a1661719b6921070418517610d15e206e9d0c58252e3278190\"",
+  "fetched_at": "2026-12-11T13:07:23.193Z",
   "tag_name": "v0.9.9",
-  "name": "v0.9.9",
+  "name": "TSSM Dehydrated 0.9.9",
   "published_at": "2026-12-09T06:34:05.000Z",
   "assets": [
     {
       "name": "TSSM-Dehydrated-0.9.9-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6638781,
+      "digest": "sha256:94b679549537351d4720009c3858fb01db069ba5410118894d7bea1a859e1f57",
       "browser_download_url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "TSSM-Dehydrated-0.9.9-Linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 7936790,
+      "digest": "sha256:082070b19f93b16bd75abef8836b6567e45bcf40e7c2a547edd9bf5d440ca353",
       "browser_download_url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-Linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
+      "name": "TSSM-Dehydrated-0.9.9-macOS.zip",
+      "size": 13699669,
+      "digest": "sha256:e81e88808b5592da0b905976da5ea48b28c01d64e199e06eba90c3061b78679d",
+      "browser_download_url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-macOS.zip",
+      "platform": "macos"
+    },
+    {
       "name": "TSSM-Dehydrated-0.9.9-Android.apk",
-      "size": null,
-      "digest": null,
+      "size": 6058754,
+      "digest": "sha256:65fdd1d7323a7c4f85706c8f830045772afc1743792c2c1fb64e1e8946890c2a",
       "browser_download_url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"02c39b4599b065fa0568274dc07d34ca9a25a576b8bc3afa636316b3bb00fcf9\"",
+    "fetched_at": "2026-12-11T07:24:07.326Z",
+    "description": "The SpongeBob SquarePants Movie Videogame: Dehydrated. The best way to play The SpongeBob SquarePants Movie game: ports for Windows, Linux, macOS, Android, Switch and 3DS, built on its matching decompilation. Bring your own game files.",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T21:56:54.000Z",
+    "archived": false
+  }
 }

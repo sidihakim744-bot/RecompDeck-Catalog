@@ -1,18 +1,28 @@
 {
   "repository": "SamSteProjects/legend-of-legaia-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:13:32.425Z",
   "tag_name": "v0.1.7-diagnostic-playtest",
-  "name": "v0.1.7-diagnostic-playtest",
+  "name": "Legend of Legaia Recompiled v0.1.7 Diagnostic Playtest",
   "published_at": "2026-08-27T20:29:16.000Z",
   "assets": [
     {
       "name": "LegaiaRecomp-windows-x64-v0.1.7-diagnostic-playtest.zip",
-      "size": null,
-      "digest": null,
+      "size": 9880572,
+      "digest": "sha256:dc90a938fab56230d4a07d3f8958a1c9075d5450ab1e2ebe5a9d848d9d880bde",
       "browser_download_url": "https://github.com/SamSteProjects/legend-of-legaia-recomp/releases/download/v0.1.7-diagnostic-playtest/LegaiaRecomp-windows-x64-v0.1.7-diagnostic-playtest.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4959d2a12ba9232af469632c4b501cc6dd695c8272db47d7f9396e75de4f8f0a\"",
+    "fetched_at": "2026-12-11T07:39:21.757Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-27T20:29:15.000Z",
+    "archived": false
+  }
 }

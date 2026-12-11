@@ -1,18 +1,37 @@
 {
   "repository": "thekojac304/unreal2-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6b46cf5edebf884ad427bfce274bef99e88b5048e04620edcfabad53fc1057d7\"",
+  "fetched_at": "2026-12-11T13:14:36.017Z",
   "tag_name": "v0.1.0-alpha.1",
-  "name": "v0.1.0-alpha.1",
+  "name": "Unreal II Enhanced 0.1.0-alpha.1 (Windows x64, experimental)",
   "published_at": "2026-11-10T20:49:22.000Z",
   "assets": [
     {
       "name": "UnrealII-Enhanced-0.1.0-alpha.1-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 101947865,
+      "digest": "sha256:ed865b8a17de5d5b8c8969ef6c410d78d1b781fd1e20ae32cff51c2b4426f95f",
       "browser_download_url": "https://github.com/thekojac304/unreal2-recompiled/releases/download/v0.1.0-alpha.1/UnrealII-Enhanced-0.1.0-alpha.1-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5a8a97d187279ad27041450b0a23d5d53129c443ad2bea32a583e6bb1a00720c\"",
+    "fetched_at": "2026-12-11T07:41:59.418Z",
+    "description": "Unreal II: The Awakening running as a native x64 Windows program via static x86-to-C recompilation and a new platform runtime. Experimental. No game files; builds from your own copy.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "direct3d8",
+      "dxvk",
+      "game-preservation",
+      "reverse-engineering",
+      "static-recompilation",
+      "unreal-engine",
+      "windows",
+      "x86"
+    ],
+    "pushed_at": "2026-11-11T18:49:37.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "Azzulin/FEW-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"83d5938aeb153b1988b734364b1a81020d31fca967566c4ce309134cd0f8599d\"",
+  "fetched_at": "2026-12-11T13:07:58.304Z",
   "tag_name": "v0.6.1",
-  "name": "v0.6.1",
+  "name": "FEW Recomp v0.6.1",
   "published_at": "2026-12-09T12:43:26.000Z",
   "assets": [
     {
       "name": "FEW-Recomp-v0.6.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26994480,
+      "digest": "sha256:e0fe021332837249c2ec2b5025da56a2ed1d3c545633b1fe714f68b4600bd128",
       "browser_download_url": "https://github.com/Azzulin/FEW-Recomp/releases/download/v0.6.1/FEW-Recomp-v0.6.1-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "FEW-Recomp-v0.6.1-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 7274007,
+      "digest": "sha256:0f2f16d5d796848ab2fad20c8d938afff1ceec39fa70b5971f1637781c89c09c",
       "browser_download_url": "https://github.com/Azzulin/FEW-Recomp/releases/download/v0.6.1/FEW-Recomp-v0.6.1-Linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e99e57942300662127b64b7045e78bc5e3eeffdd96fc1a2cde5014ce443902a5\"",
+    "fetched_at": "2026-12-11T07:25:31.631Z",
+    "description": "Fire Emblem Warriors Recomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-09T12:43:26.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,33 @@
 {
   "repository": "mstan/DragonBallZBuusFuryRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b9570c9185e6cf3a72c425049a6d8a7374a726b0af3bf7b05b54ca32d8b4c981\"",
+  "fetched_at": "2026-12-11T13:11:51.736Z",
   "tag_name": "v0.0.12",
-  "name": "v0.0.12",
+  "name": "Dragon Ball Z: Buu's Fury v0.0.12 - Windows x64",
   "published_at": "2026-12-05T18:39:24.000Z",
   "assets": [
     {
       "name": "DragonBallZBuusFuryRecomp-usa-windows-x64-v0.0.12.zip",
-      "size": null,
-      "digest": null,
+      "size": 21448126,
+      "digest": "sha256:eb2babf94708bee7476daadb40a8672e31c2a8923ad50fd33de75b71e5c99220",
       "browser_download_url": "https://github.com/mstan/DragonBallZBuusFuryRecomp/releases/download/v0.0.12/DragonBallZBuusFuryRecomp-usa-windows-x64-v0.0.12.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b0675e04e5780bb1899055df62a00b3fa1cc4fc348f6aba69485ceb17d069627\"",
+    "fetched_at": "2026-12-11T07:35:11.253Z",
+    "description": "Static recompilation of Dragon Ball Z: Buu's Fury with Adaptive Widescreen · Part of the R.A.I.D. community",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "dragon-ball-z",
+      "gba",
+      "gbarecomp",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-07T07:11:14.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,49 @@
 {
   "repository": "SilverwireGames/ReChan",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"52585e636ca561b87a44faa1f9289758dd0807e0056d03c81c26ec6331dbe9e7\"",
+  "fetched_at": "2026-12-11T13:13:48.928Z",
   "tag_name": "v1.0.3",
-  "name": "v1.0.3",
+  "name": "ReChan v1.0.3",
   "published_at": "2026-12-02T20:16:15.000Z",
   "assets": [
     {
       "name": "rechan-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8127275,
+      "digest": "sha256:57f9b32e4d8436bf1c062471053b736a3104c8edf6c59e5cf228282cbbce1aea",
       "browser_download_url": "https://github.com/SilverwireGames/ReChan/releases/download/v1.0.3/rechan-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "rechan-linux64.tar.gz",
+      "size": 8184845,
+      "digest": "sha256:03cb3b372a998b36755367d291389c8d2ef940edfbfd2d46d0530450e1a3d246",
+      "browser_download_url": "https://github.com/SilverwireGames/ReChan/releases/download/v1.0.3/rechan-linux64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d484f494899901b4171a24878afd337bcd8af0785fd4968fcc4146afd64816d8\"",
+    "fetched_at": "2026-12-11T07:40:01.186Z",
+    "description": "Jackie Chan Stuntmaster reimplementation",
+    "homepage": "https://silverwiregames.com/rechan",
+    "license": "MIT",
+    "topics": [
+      "cpp",
+      "disassemble",
+      "game",
+      "gamedev",
+      "ida",
+      "jackie",
+      "playstation",
+      "psx",
+      "rechan",
+      "reimplementation",
+      "reverseengineering",
+      "stuntmaster",
+      "sym"
+    ],
+    "pushed_at": "2026-12-02T20:16:14.000Z",
+    "archived": false
+  }
 }

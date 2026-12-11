@@ -1,18 +1,33 @@
 {
   "repository": "TheForceEngine/TheForceEngine",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"10a90f1c8edc5a710a831cd95f2523a6669b337ec90667d63937de2bb84e4457\"",
+  "fetched_at": "2026-12-11T13:14:35.149Z",
   "tag_name": "v1.22.420",
-  "name": "v1.22.420",
+  "name": "Hot Fix 2 - Version 1.22.420",
   "published_at": "2025-09-10T02:20:39.000Z",
   "assets": [
     {
       "name": "TheForceEngine-v1.22.420.zip",
-      "size": null,
-      "digest": null,
+      "size": 10561878,
+      "digest": "sha256:30ee44b296f18273842c50c2db5d5e5dccb2bba278d4909881273737f90c4eac",
       "browser_download_url": "https://github.com/TheForceEngine/TheForceEngine/releases/download/v1.22.420/TheForceEngine-v1.22.420.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f1da86f2d6680a9f583dc227b56a4bf88d3942da0cae205edc1b025aea04a994\"",
+    "fetched_at": "2026-12-11T07:41:56.967Z",
+    "description": "Modern \"Jedi Engine\" replacement supporting Dark Forces, mods, and in the future Outlaws.",
+    "homepage": "https://TheForceEngine.github.io",
+    "license": "GPL-2.0",
+    "topics": [
+      "dark-forces",
+      "force-engine",
+      "jedi-engine",
+      "outlaws"
+    ],
+    "pushed_at": "2026-12-06T11:43:10.000Z",
+    "archived": false
+  }
 }

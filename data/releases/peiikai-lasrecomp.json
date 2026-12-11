@@ -1,10 +1,49 @@
 {
   "repository": "peiikai/LASRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e290bb04d5a406cf4fc273f593c98411ac205d5f12862895822cdbeca9da979c\"",
+  "fetched_at": "2026-12-11T13:12:49.049Z",
   "tag_name": "v0.6.2",
-  "name": "v0.6.2",
+  "name": "Beta 6.2",
   "published_at": "2026-12-02T06:07:41.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "LAS.Recomp-v0.6.2-windows.zip",
+      "size": 101056662,
+      "digest": "sha256:df82e761edd28573bef537e5e69e0dca23f8eea42b803d234df41cde61dd73c9",
+      "browser_download_url": "https://github.com/peiikai/LASRecomp/releases/download/v0.6.2/LAS.Recomp-v0.6.2-windows.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "LAS.Recomp-v0.6.2-linux-x86_64.AppImage",
+      "size": 113633784,
+      "digest": "sha256:8069ab985a9aa8b4175ff6201b37d158ce384dc59b69beb3e92c6410b5e326c3",
+      "browser_download_url": "https://github.com/peiikai/LASRecomp/releases/download/v0.6.2/LAS.Recomp-v0.6.2-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "LAS.Recomp-v0.6.2-macOS.dmg",
+      "size": 107311403,
+      "digest": "sha256:f7764a1647b1b29f35c9663bb632b442215001b9c2cf0d0451ef9af4c2e799ea",
+      "browser_download_url": "https://github.com/peiikai/LASRecomp/releases/download/v0.6.2/LAS.Recomp-v0.6.2-macOS.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "LAS.Recomp-v0.6.2-android.apk",
+      "size": 90788569,
+      "digest": "sha256:d4c1aca7e3912bb467265c8c854769fc6d3a221e1887a051a4bd3c9b28807b46",
+      "browser_download_url": "https://github.com/peiikai/LASRecomp/releases/download/v0.6.2/LAS.Recomp-v0.6.2-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9acc152d4b959322d48a0b0ffb94c4c5e481227b58f31eae64ce8dad0a9592a4\"",
+    "fetched_at": "2026-12-11T07:37:34.113Z",
+    "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T04:57:37.000Z",
+    "archived": false
+  }
 }

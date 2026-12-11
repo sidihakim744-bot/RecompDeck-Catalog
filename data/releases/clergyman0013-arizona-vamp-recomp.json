@@ -1,18 +1,38 @@
 {
   "repository": "Clergyman0013/arizona-vamp-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:08:29.107Z",
   "tag_name": "v0.5.5",
   "name": "v0.5.5",
   "published_at": "2026-10-25T03:07:52.000Z",
   "assets": [
     {
       "name": "ArizonaVampRecomp-v0.5.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 60859590,
+      "digest": "sha256:f82a41cece8ff813743c1e1d60d9e3be4656e7692c97ace5416b34793cfe94ce",
       "browser_download_url": "https://github.com/Clergyman0013/arizona-vamp-recomp/releases/download/v0.5.5/ArizonaVampRecomp-v0.5.5-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8bdaa1fd4506bffdbbf92a199c52d2eb89a39efcc185ccfd68ac45f85745b8a2\"",
+    "fetched_at": "2026-12-11T07:26:51.220Z",
+    "description": "Native PC port of Darkwatch (Xbox, 2005) by static recompilation: two-player co-op campaign, Direct3D 12 with MSAA, XAudio2, PC settings in the game's own menus, keyboard and mouse. Windows; bring your own game.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "darkwatch",
+      "direct3d12",
+      "game-preservation",
+      "original-xbox",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-10-25T03:07:52.000Z",
+    "archived": true
+  }
 }

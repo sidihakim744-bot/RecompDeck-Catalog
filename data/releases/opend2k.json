@@ -1,25 +1,52 @@
 {
   "repository": "OpenD2K/opend2k",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c9ea967e38f35f25289b260140a8cf6cd8cf51a122674fa1db0d1928b7e87347\"",
+  "fetched_at": "2026-12-11T13:12:30.774Z",
   "tag_name": "v0.0.5",
-  "name": "v0.0.5",
+  "name": "OpenD2K 0.0.5",
   "published_at": "2026-12-05T19:54:15.000Z",
   "assets": [
     {
       "name": "OpenD2K-0.0.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 84422699,
+      "digest": "sha256:cec270c59f00810f9b57abfdd63055e33ef097b948542498c8f3d6534ca96326",
       "browser_download_url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "OpenD2K-0.0.5-linux-x86_64.tar.gz",
+      "size": 79212538,
+      "digest": "sha256:6ad8e854a5ddf498e9d1d41ab8453b27f69cd676c5c1d8acb582029bbfce1e98",
+      "browser_download_url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "OpenD2K-0.0.5-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 105245332,
+      "digest": "sha256:f19cf7ed5f7434d2373da9ab2c122d6c3162c81d438610418d645eca38d12154",
       "browser_download_url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"042088660a9fb2137681294afdd2521b074193d6a4bab947bb4505bbc9cd4c94\"",
+    "fetched_at": "2026-12-11T07:36:50.156Z",
+    "description": "Native open-source rebuild of Dune 2000 (1998) for macOS, Windows, Linux, Android and iOS — not OpenRA; needs your own game data",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "cpp",
+      "dune",
+      "dune-2000",
+      "game-engine",
+      "remake",
+      "reverse-engineering",
+      "rts",
+      "sdl3",
+      "westwood"
+    ],
+    "pushed_at": "2026-12-09T14:19:46.000Z",
+    "archived": false
+  }
 }

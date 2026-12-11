@@ -1,18 +1,40 @@
 {
   "repository": "undecuple/project-pyrrhus",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.1.15",
-  "name": "v0.1.15",
-  "published_at": "2026-12-10T13:01:48.000Z",
+  "etag": "W/\"e7873b9fa61fda6dec0e9439f1a6e5c7e67cd711fb9e6847062f21cc0386bc1d\"",
+  "fetched_at": "2026-12-11T13:14:58.497Z",
+  "tag_name": "v0.1.16",
+  "name": "v0.1.16",
+  "published_at": "2026-12-11T00:41:55.000Z",
   "assets": [
     {
-      "name": "Project-Pyrrhus-0.1.15-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/undecuple/project-pyrrhus/releases/download/v0.1.15/Project-Pyrrhus-0.1.15-Windows-x64.zip",
+      "name": "Project-Pyrrhus-0.1.16-Windows-x64.zip",
+      "size": 164848774,
+      "digest": "sha256:f8bc46d5fc36af8b6aca255890c674c719757888e4ccbc39eb570f885197ccfa",
+      "browser_download_url": "https://github.com/undecuple/project-pyrrhus/releases/download/v0.1.16/Project-Pyrrhus-0.1.16-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cb530038ac7ad6630cc416e3a04c59e7a6d6c124e14c28bb346cf0bb0f4d32fd\"",
+    "fetched_at": "2026-12-11T07:42:51.004Z",
+    "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+    "homepage": "https://undecuple.github.io/project-pyrrhus/",
+    "license": "MIT",
+    "topics": [
+      "ai-assisted",
+      "direct3d12",
+      "game",
+      "game-port",
+      "killzone",
+      "killzone-2",
+      "ps3",
+      "ps3recomp",
+      "recompilation",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T23:38:53.000Z",
+    "archived": false
+  }
 }

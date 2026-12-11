@@ -1,18 +1,28 @@
 {
   "repository": "MaxDeadBear/restuff_inParadise",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c5986c7d0b6169ea71e4ff370df1891ade99649e18cfbd12e73fc36177612a0c\"",
+  "fetched_at": "2026-12-11T13:11:33.865Z",
   "tag_name": "release_v1.1",
-  "name": "release_v1.1",
+  "name": "restuff_inparadise",
   "published_at": "2026-06-27T01:10:56.000Z",
   "assets": [
     {
       "name": "restuff_inparadise-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 22388932,
+      "digest": "sha256:a866e10e9bac46a71e63d5bec2155b11a01788f2bada4916681ba643e274466b",
       "browser_download_url": "https://github.com/MaxDeadBear/restuff_inParadise/releases/download/release_v1.1/restuff_inparadise-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"de78ad66cbf39eb26cc5d29e35dbab634a382382ace70361079d5abe0e2d1748\"",
+    "fetched_at": "2026-12-11T07:34:25.507Z",
+    "description": "Recompilation Project For Naughty Bear Panic in Paradise",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-06-27T01:25:53.000Z",
+    "archived": false
+  }
 }

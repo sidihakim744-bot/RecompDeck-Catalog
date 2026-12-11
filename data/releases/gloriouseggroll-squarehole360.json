@@ -1,25 +1,35 @@
 {
   "repository": "GloriousEggroll/squarehole360",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a6702c97211c43d16036df38a2d548170bae3a00aade5cbbbb9079bb19217202\"",
+  "fetched_at": "2026-12-11T13:09:43.889Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Hotfix release",
   "published_at": "2026-11-10T02:52:50.000Z",
   "assets": [
     {
       "name": "gears3-v0.1.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 222302468,
+      "digest": "sha256:5855382749557e06995c9d42d02f0c977ea366d1611a487dd7416fe1d0190633",
       "browser_download_url": "https://github.com/GloriousEggroll/squarehole360/releases/download/v0.1.1/gears3-v0.1.1-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "gears3-v0.1.1-linux-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 80455125,
+      "digest": "sha256:ecb6d5c073126e936cdda0a52780655d51548ae3f3aecaa2e0da72b2afd72592",
       "browser_download_url": "https://github.com/GloriousEggroll/squarehole360/releases/download/v0.1.1/gears3-v0.1.1-linux-x86_64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fa504d61a5a3ee6ddff7812db4614c3e482fb75bc745992f17a9b72fec2e1b18\"",
+    "fetched_at": "2026-12-11T07:29:51.979Z",
+    "description": "A framework for porting xbox 360 games to x86_64.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-11-10T02:45:37.000Z",
+    "archived": false
+  }
 }

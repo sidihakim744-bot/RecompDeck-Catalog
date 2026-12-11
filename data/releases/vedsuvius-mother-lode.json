@@ -1,25 +1,35 @@
 {
   "repository": "Vedsuvius/mother-lode",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"70ac118f425c88ce1d04d65fe06d11fd37cfca6422ab246f65746b76686159ce\"",
+  "fetched_at": "2026-12-11T13:15:01.902Z",
   "tag_name": "0.2.2",
-  "name": "0.2.2",
+  "name": "Mother Lode 0.2.2",
   "published_at": "2026-12-09T20:32:52.000Z",
   "assets": [
     {
       "name": "motherlode-0.2.2-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 3711191,
+      "digest": "sha256:80c670cf18364ef728255ce53fdf0edd3c7c1cb7585950e28f041345e7739313",
       "browser_download_url": "https://github.com/Vedsuvius/mother-lode/releases/download/0.2.2/motherlode-0.2.2-windows.zip",
       "platform": "windows"
     },
     {
       "name": "motherlode-0.2.2-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 2963960,
+      "digest": "sha256:cc9968bccf45aefe301bba1479b31753d8b36f111dfc0c90d79a690d122333fa",
       "browser_download_url": "https://github.com/Vedsuvius/mother-lode/releases/download/0.2.2/motherlode-0.2.2-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4a69a8f0b6c1a15a83dc4e46a7701d70173bc53396a2e52558aa7cac285e9274\"",
+    "fetched_at": "2026-12-11T07:42:59.865Z",
+    "description": "Enhanced port of MML2",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-09T20:32:51.000Z",
+    "archived": false
+  }
 }

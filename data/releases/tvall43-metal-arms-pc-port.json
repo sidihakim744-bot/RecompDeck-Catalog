@@ -1,18 +1,28 @@
 {
   "repository": "tvall43/metal-arms-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"61ded0c6275efbc9a31ee6292aac61a83969355161a2e4812844114df40cf673\"",
+  "fetched_at": "2026-12-11T13:14:54.779Z",
   "tag_name": "R165",
   "name": "R165",
   "published_at": "2026-12-09T01:30:07.000Z",
   "assets": [
     {
       "name": "ma_win_release_r165_o2.zip",
-      "size": null,
-      "digest": null,
+      "size": 3360090,
+      "digest": "sha256:e0cefdcb3ed634bb53d575e9f364679273824a8ae8098f2e6479a6b08d23ab7b",
       "browser_download_url": "https://github.com/tvall43/metal-arms-pc-port/releases/download/R165/ma_win_release_r165_o2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"73e0672032934f2eedacfc2ae24d872a6a402b1d12b774326a4d88f1b372c06b\"",
+    "fetched_at": "2026-12-11T07:42:41.508Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T21:07:42.000Z",
+    "archived": false
+  }
 }

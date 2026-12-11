@@ -1,32 +1,42 @@
 {
   "repository": "papand7/007-NightFire-Remastered",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2b25d974c457e5d82a269b125af8fa0da3dba4638da3fdbd7e43dce684a4e402\"",
+  "fetched_at": "2026-12-11T13:12:45.009Z",
   "tag_name": "v1.6.6",
-  "name": "v1.6.6",
+  "name": "007: NightFire PC port 1.6.6",
   "published_at": "2026-11-25T17:25:13.000Z",
   "assets": [
     {
       "name": "007Remastered.exe",
-      "size": null,
-      "digest": null,
+      "size": 105770824,
+      "digest": "sha256:274133f6a1dabcca5ca2b2b063701d6ceded200a3fd58bc76cb5232eb6d80b4e",
       "browser_download_url": "https://github.com/papand7/007-NightFire-Remastered/releases/download/v1.6.6/007Remastered.exe",
       "platform": "windows"
     },
     {
       "name": "007Remastered-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 130520867,
+      "digest": "sha256:9c35af2292e84b65cc52102698758729fdd7617970717a5a0ded95107df49df3",
       "browser_download_url": "https://github.com/papand7/007-NightFire-Remastered/releases/download/v1.6.6/007Remastered-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "007Remastered-Android.apk",
-      "size": null,
-      "digest": null,
+      "size": 218160,
+      "digest": "sha256:4d3d9b4db6f047ba520be4a69ec4b40d6e31e5c22700c4fd6c7a79c17583cb55",
       "browser_download_url": "https://github.com/papand7/007-NightFire-Remastered/releases/download/v1.6.6/007Remastered-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c835992cf8af9c2c16c3d6520a86df0e195fbe96255ce91889046901e143a62d\"",
+    "fetched_at": "2026-12-11T07:37:23.173Z",
+    "description": "007 Remastered: 007: NightFire and 007: Agent Under Fire running natively on PC, with Vulkan, ray tracing, co-op and LAN play",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-25T17:20:23.000Z",
+    "archived": false
+  }
 }

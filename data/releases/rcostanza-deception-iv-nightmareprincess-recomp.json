@@ -1,18 +1,35 @@
 {
   "repository": "rcostanza/Deception-IV-NightmarePrincess-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5a3a44124c2df8c962144c20caac2695e979d357a8f798bff61e1c6edb3f942d\"",
+  "fetched_at": "2026-12-11T13:13:14.878Z",
   "tag_name": "v0.1",
   "name": "v0.1",
   "published_at": "2026-11-09T18:48:36.000Z",
   "assets": [
     {
       "name": "deception-pc-v0.1-2026-11-09.zip",
-      "size": null,
-      "digest": null,
+      "size": 21364167,
+      "digest": "sha256:3632e60380fa41033c3198e0d95d92ed6d46367b7a89f555213b000e5510069f",
       "browser_download_url": "https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp/releases/download/v0.1/deception-pc-v0.1-2026-11-09.zip",
       "platform": "windows"
+    },
+    {
+      "name": "deception-pc-v0.1-2026-11-09-linux.tar.gz",
+      "size": 6075489,
+      "digest": "sha256:1386260641d973bf053df88f8a4467a5b04d75f1d062880f1d595838f36914fd",
+      "browser_download_url": "https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp/releases/download/v0.1/deception-pc-v0.1-2026-11-09-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"58048f3cb2c096d8c36907862bb064c7dee630bacc095c0088cc25295a2fec52\"",
+    "fetched_at": "2026-12-11T07:38:40.100Z",
+    "description": "Deception IV: The Nightmare Princess (PS4) - Recompiled to PC",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-20T23:35:34.000Z",
+    "archived": false
+  }
 }

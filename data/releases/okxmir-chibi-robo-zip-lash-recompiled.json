@@ -1,25 +1,35 @@
 {
   "repository": "Okxmir/chibi-robo-zip-lash-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6a24f6b58ae99b501a6ad98224c02bae61a73a0c7fe12d331fbe7661f28ae048\"",
+  "fetched_at": "2026-12-11T13:12:24.261Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "chibi-robo-zip-lash v1.0.0",
   "published_at": "2026-11-15T20:16:38.000Z",
   "assets": [
     {
       "name": "Chibi-Robo-Zip-Lash-Windows-x64-v1.0.0.rar",
-      "size": null,
-      "digest": null,
+      "size": 12999273,
+      "digest": "sha256:b39f16a71af0480119a202c3a7ae17d38136fae7634dc80cc3e495465d6b3a77",
       "browser_download_url": "https://github.com/Okxmir/chibi-robo-zip-lash-recompiled/releases/download/v1.0.0/Chibi-Robo-Zip-Lash-Windows-x64-v1.0.0.rar",
       "platform": "windows"
     },
     {
       "name": "Chibi-Robo-Zip-Lash-Linux-x64-v1.0.0.rar",
-      "size": null,
-      "digest": null,
+      "size": 73011,
+      "digest": "sha256:1d75fc2599636b84fdf4fb4448379984ceaa8138c1eb1ac712e2a116c5588303",
       "browser_download_url": "https://github.com/Okxmir/chibi-robo-zip-lash-recompiled/releases/download/v1.0.0/Chibi-Robo-Zip-Lash-Linux-x64-v1.0.0.rar",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fe4ca7b3cdc9fdb36661881c183baa805a78bbc8820970aa7e43938423dc2725\"",
+    "fetched_at": "2026-12-11T07:36:33.160Z",
+    "description": "Native Windows x64 and Linux x86-64 port of Chibi-Robo! Zip Lash with European rom",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-15T20:16:38.000Z",
+    "archived": false
+  }
 }

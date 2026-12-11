@@ -1,18 +1,28 @@
 {
   "repository": "OverkillLabs3/DC-PS5",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f34358a3c79f2fae34297401ee9e945be9b8038a84fb59434aef63a54c9ab9b3\"",
+  "fetched_at": "2026-12-11T13:12:41.626Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "DeadCells-PS5 Native 0.1.0",
   "published_at": "2026-10-09T22:29:45.000Z",
   "assets": [
     {
       "name": "DeadCells-PS5-Native-0.1.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8116671,
+      "digest": "sha256:18fb407bf6fe8f57c43fc6f41ed836d6d2a7b63e5725faba8864bf736e04b04a",
       "browser_download_url": "https://github.com/OverkillLabs3/DC-PS5/releases/download/v0.1.0/DeadCells-PS5-Native-0.1.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4a2ee3a82e1f4499afc95592fea093748aa0bc392907be21821b79ab94b16a15\"",
+    "fetched_at": "2026-12-11T07:37:15.162Z",
+    "description": "Dead Cells for PS5, running on Windows through AnyPS5",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-09T22:29:44.000Z",
+    "archived": false
+  }
 }

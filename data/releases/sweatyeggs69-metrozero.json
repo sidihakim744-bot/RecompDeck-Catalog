@@ -1,18 +1,42 @@
 {
   "repository": "sweatyeggs69/MetroZero",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"54495774b6eac1019f0f01b6d41a099256316fd6996cf42451add45aa0e252f3\"",
+  "fetched_at": "2026-12-11T13:14:14.281Z",
   "tag_name": "v1.7.0",
   "name": "v1.7.0",
   "published_at": "2026-12-07T21:34:44.000Z",
   "assets": [
     {
       "name": "MetroZero-1.7.0-Windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 4907008,
+      "digest": "sha256:dcc75d901989f72290aee137a33bb1f3911e0fb3219e8b52f04c2ec271d85d1b",
       "browser_download_url": "https://github.com/sweatyeggs69/MetroZero/releases/download/v1.7.0/MetroZero-1.7.0-Windows-x64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "MetroZero-1.7.0-Linux-x64.AppImage",
+      "size": 4016632,
+      "digest": "sha256:2778b31af2ede561985f651fa486dcad037a7b1fffdda8df1997e2e537e52cf4",
+      "browser_download_url": "https://github.com/sweatyeggs69/MetroZero/releases/download/v1.7.0/MetroZero-1.7.0-Linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "MetroZero-1.7.0-macOS.dmg",
+      "size": 5443670,
+      "digest": "sha256:5791ca22f9f39385ae8898def8adf60c3aeaf690a7138cb55eaf617052bb5ef2",
+      "browser_download_url": "https://github.com/sweatyeggs69/MetroZero/releases/download/v1.7.0/MetroZero-1.7.0-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f82e230ae7e6075394f6306941ede281406fdca8d9fb7b5a56b2ca7490038619\"",
+    "fetched_at": "2026-12-11T07:41:04.896Z",
+    "description": "Play Metroid Zero Mission natively on Windows, macOS and Linux",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T21:29:02.000Z",
+    "archived": false
+  }
 }

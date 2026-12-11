@@ -1,18 +1,28 @@
 {
   "repository": "Okxmir/yo-kai-watch-2-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d92b0ff645f23f5dbe9516e4d4f03212838d5509853655e21e3cbb106c4ac9b3\"",
+  "fetched_at": "2026-12-11T13:12:25.045Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "Yo-kai Watch 2 Recompiled V1.0.1",
   "published_at": "2026-11-26T22:52:23.000Z",
   "assets": [
     {
       "name": "Yo-kai-Watch-2-Linux-x64-v1.0.1.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 1395720,
+      "digest": "sha256:c412dd3c62337edf77b6b55c10143ac9bd9321277b7679653358afadffb36d53",
       "browser_download_url": "https://github.com/Okxmir/yo-kai-watch-2-recompiled/releases/download/v1.0.1/Yo-kai-Watch-2-Linux-x64-v1.0.1.tar.gz",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"74653275d40424152019efa87c16fa34336441dca0e4a8584d74fd86d3a4f4d1\"",
+    "fetched_at": "2026-12-11T07:36:35.587Z",
+    "description": "Experimental native PC recompilation of Yo-kai Watch 2: Psychic Specters using your own European cartridge.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-26T22:52:22.000Z",
+    "archived": false
+  }
 }

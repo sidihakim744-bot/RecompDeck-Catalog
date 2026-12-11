@@ -1,18 +1,35 @@
 {
   "repository": "jorjbarbosa/naruto-rise-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"64a0dab03a7245458f07c1457aa74c6bbb84f7e69875b0833be22e4e26135b28\"",
+  "fetched_at": "2026-12-11T13:10:39.679Z",
   "tag_name": "v0.4.2-beta",
   "name": "v0.4.2-beta",
   "published_at": "2026-11-01T17:38:30.000Z",
   "assets": [
     {
       "name": "naruto-rise-recomp-win-amd64.zip",
-      "size": null,
-      "digest": null,
+      "size": 53428102,
+      "digest": "sha256:197f61e10f5a28a2b9c0fca6dfc73ab0dfdff4748c2971c423ccd4e1ee87dfaf",
       "browser_download_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases/download/v0.4.2-beta/naruto-rise-recomp-win-amd64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "NarutoRise-0.4.2-beta-Linux-x86_64.AppImage",
+      "size": 68258296,
+      "digest": "sha256:c0774a475731dbf3c70f98d2547bf370700b33d06a2cceeb01f3e0b54746cbf5",
+      "browser_download_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases/download/v0.4.2-beta/NarutoRise-0.4.2-beta-Linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"12e5bda063c22d36b60b99f8553979404e3f708297b43eac61be5ccc2f652d5d\"",
+    "fetched_at": "2026-12-11T07:32:13.995Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-02T21:12:16.000Z",
+    "archived": false
+  }
 }

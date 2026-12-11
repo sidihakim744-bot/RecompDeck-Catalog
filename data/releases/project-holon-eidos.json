@@ -1,10 +1,49 @@
 {
   "repository": "Project-Holon/eidos",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4f292ab8d062f3f80f8823910dd9f34cc29fb868ca1be89a097e108af13e978b\"",
+  "fetched_at": "2026-12-11T13:13:00.122Z",
   "tag_name": "v0.2.9",
-  "name": "v0.2.9",
+  "name": "eidos 0.2.9",
   "published_at": "2026-12-06T10:46:25.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "eidos-standalone-0.2.9-windows.zip",
+      "size": 16133843,
+      "digest": "sha256:b442c5d5b53fa89cd1892503b15a9b35ac60ed23ae98b40e99afffe8252ef88c",
+      "browser_download_url": "https://github.com/Project-Holon/eidos/releases/download/v0.2.9/eidos-standalone-0.2.9-windows.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "eidos-standalone-0.2.9-linux-x86_64.AppImage",
+      "size": 17127928,
+      "digest": "sha256:80046a254f6206e6004bd8fd92fd2108f6e1149c0ae71c2e2318583db726d39c",
+      "browser_download_url": "https://github.com/Project-Holon/eidos/releases/download/v0.2.9/eidos-standalone-0.2.9-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "eidos-standalone-0.2.9-macos.zip",
+      "size": 13631297,
+      "digest": "sha256:67eccc317f9f3ab4cc9bb6a2ecb4d822b63d9cca48184bc1bd5f9c9f0c5c2168",
+      "browser_download_url": "https://github.com/Project-Holon/eidos/releases/download/v0.2.9/eidos-standalone-0.2.9-macos.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "eidos-android.apk",
+      "size": 17233472,
+      "digest": "sha256:0d5c72a17b06d2438769d780227117214a10e733dea9e9e0c61101cdf5453338",
+      "browser_download_url": "https://github.com/Project-Holon/eidos/releases/download/v0.2.9/eidos-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"93c4f1c8247949c5594fb5c712d62ebf62ea2f091ead4699ca3908edebfb0022\"",
+    "fetched_at": "2026-12-11T07:38:01.598Z",
+    "description": "Native PC port of Pokemon Black and White, built on aletheia",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T22:05:54.000Z",
+    "archived": false
+  }
 }

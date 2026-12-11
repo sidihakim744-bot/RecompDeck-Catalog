@@ -1,25 +1,49 @@
 {
   "repository": "matt-pulsipher/GT4-revisited",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"63d7b4a672e8531d193183bcafe8630b18da71eecc3fcf81547d35b8ea3d1b5f\"",
+  "fetched_at": "2026-12-11T13:11:30.198Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "GT4 Revisited v0.2.0",
   "published_at": "2026-12-08T06:10:59.000Z",
   "assets": [
     {
       "name": "gt4r-windows-x64-vr.zip",
-      "size": null,
-      "digest": null,
+      "size": 14904766,
+      "digest": "sha256:11ec89dcbb20a5e97e1bebe043a2662f8f1f5d868c0b23909335ba2e11dcc56d",
       "browser_download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.0/gt4r-windows-x64-vr.zip",
       "platform": "windows"
     },
     {
+      "name": "gt4r-linux-x86_64.tar.gz",
+      "size": 24027881,
+      "digest": "sha256:3e704354d18150c3aeeb21a98552257f2b41f7daeab576cd2054818531304748",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.0/gt4r-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "gt4r-macos-arm64.zip",
+      "size": 17438060,
+      "digest": "sha256:2b48a28ea5b2b2da98b4e0b145d900b3925eebcb92e1f53599c4e3cf9ab02255",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.0/gt4r-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "gt4r-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 49130365,
+      "digest": "sha256:27c39bc5e06d8759ade0d149c03e401d1c8355fd75ae78ca39aaae8c28ad0866",
       "browser_download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.0/gt4r-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"21d20363dbbe2e8f5b6f90449eebc074cf7ba620e39d1baee7fe1a365d847d77\"",
+    "fetched_at": "2026-12-11T07:34:16.507Z",
+    "description": "Gran Turismo 4 engine reimplementation on GT3 Revisited's engine (bring your own disc)",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T07:24:10.000Z",
+    "archived": false
+  }
 }

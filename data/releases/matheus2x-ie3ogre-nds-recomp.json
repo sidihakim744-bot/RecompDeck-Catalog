@@ -1,18 +1,28 @@
 {
   "repository": "matheus2x/ie3ogre-nds-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f38d1186a62ef1f1d69e79cecf63c6e5d02a3094b0c4ba38ff94ece2f507cd5d\"",
+  "fetched_at": "2026-12-11T13:11:28.829Z",
   "tag_name": "v0.1.41",
   "name": "v0.1.41",
   "published_at": "2026-11-22T06:09:35.000Z",
   "assets": [
     {
       "name": "ie3ogre-recomp-0.1.41-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 10867636,
+      "digest": "sha256:97db58c8c3476441a7559a98312d7fb5dd009a0d7b0a96fe41599923f7e9d650",
       "browser_download_url": "https://github.com/matheus2x/ie3ogre-nds-recomp/releases/download/v0.1.41/ie3ogre-recomp-0.1.41-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b330ede0c6ce6bc522f75c043ce6cb505a7996e18d5021283eca43ab33a25a18\"",
+    "fetched_at": "2026-12-11T07:34:12.688Z",
+    "description": "Port nativo para Windows de Inazuma Eleven 3: Sekai heno Chousen!! The Ogre",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-22T06:08:44.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,34 @@
 {
   "repository": "zenit2893-cmyk/Call-of-Duty-3-PC-Editon",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d49d3e0c8a1b5afbe04082e674de16276b296d6e20a8ea344bdbb8577e3029e4\"",
+  "fetched_at": "2026-12-11T13:16:01.686Z",
   "tag_name": "2.1",
-  "name": "2.1",
+  "name": "Call of Duty 3 Remastered",
   "published_at": "2026-10-29T14:31:06.000Z",
   "assets": [
     {
       "name": "cod3-pc-full.zip",
-      "size": null,
-      "digest": null,
+      "size": 396324487,
+      "digest": "sha256:125f92542ffd9bdf1d8dc5c9dd8f6b423a8ec57c34466ab683fa4b583a6488a6",
       "browser_download_url": "https://github.com/zenit2893-cmyk/Call-of-Duty-3-PC-Editon/releases/download/2.1/cod3-pc-full.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"81e75e0f818a55ce21e4bae172f3ef847833630fc9b743a8f32c99e1790ebc53\"",
+    "fetched_at": "2026-12-11T13:16:01.686Z",
+    "description": "Unofficial native Windows PC port of Call of Duty 3 (Xbox 360) via static recompilation. Bring your own game. EN · RU · UK.",
+    "homepage": "https://noctisthefox.carrd.co",
+    "license": "BSD-3-Clause",
+    "topics": [
+      "pc-port",
+      "powershell",
+      "rexglue",
+      "static-recompilation",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-10-29T14:31:06.000Z",
+    "archived": false
+  }
 }

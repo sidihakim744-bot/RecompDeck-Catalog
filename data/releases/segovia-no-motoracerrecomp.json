@@ -1,18 +1,61 @@
 {
   "repository": "segovia-no/MotoRacerRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2f98ad3a94835af3dfabc17796092ef1b296bce7b0eff2bdf49515a5334ac135\"",
+  "fetched_at": "2026-12-11T13:13:41.118Z",
   "tag_name": "v0.2.0",
   "name": "v0.2.0",
   "published_at": "2026-11-17T15:44:10.000Z",
   "assets": [
     {
       "name": "MotoRacer-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 102215443,
+      "digest": "sha256:306f75fc5f1c80fc7b16681201e37000d2f4fba6921d84c6158899b0b76d680f",
       "browser_download_url": "https://github.com/segovia-no/MotoRacerRecomp/releases/download/v0.2.0/MotoRacer-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MotoRacer-linux-x86_64.tar.xz",
+      "size": 71688588,
+      "digest": "sha256:4524c4a3044aadacb02b697f0d5251613f21ee51e7c7f5e92c5f2dda43618a37",
+      "browser_download_url": "https://github.com/segovia-no/MotoRacerRecomp/releases/download/v0.2.0/MotoRacer-linux-x86_64.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "MotoRacer-macos-arm64.zip",
+      "size": 94011713,
+      "digest": "sha256:142d75406db96efeebedcfa7088f98f1baa113d79fa5650f4db7c12544c327ad",
+      "browser_download_url": "https://github.com/segovia-no/MotoRacerRecomp/releases/download/v0.2.0/MotoRacer-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"00d71bc129a88838a3b685387ce1434be6ba33df77f6e51ffbd56079f926d297\"",
+    "fetched_at": "2026-12-11T07:39:43.378Z",
+    "description": "Native port of Moto Racer (1997) for Mac, Windows, Linux, Steam Deck and PSP. Widescreen up to 4K, gamepads, high frame rates. Static recompilation built from your own GOG copy.",
+    "homepage": "https://segovia-no.github.io/MotoRacerRecomp/",
+    "license": "MIT",
+    "topics": [
+      "apple-silicon",
+      "game-preservation",
+      "gog",
+      "linux",
+      "macos",
+      "moto-racer",
+      "pc-port",
+      "psp",
+      "psp-homebrew",
+      "racing-game",
+      "recompilation",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "static-recompilation",
+      "steam-deck",
+      "steamdeck",
+      "windows"
+    ],
+    "pushed_at": "2026-11-17T15:44:10.000Z",
+    "archived": false
+  }
 }

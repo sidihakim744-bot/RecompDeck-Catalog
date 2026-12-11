@@ -1,18 +1,28 @@
 {
   "repository": "AM2R-Community-Developers/AM2RLauncher",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"39dcb62e13ad7f565c667470aed006f65fe454e02e8c5d35cc156c4637e199c6\"",
+  "fetched_at": "2026-12-11T13:07:41.966Z",
   "tag_name": "2.3.0",
   "name": "2.3.0",
   "published_at": "2022-11-01T06:57:28.000Z",
   "assets": [
     {
       "name": "AM2RLauncher_2.3.0_win.zip",
-      "size": null,
+      "size": 19084,
       "digest": null,
       "browser_download_url": "https://github.com/AM2R-Community-Developers/AM2RLauncher/releases/download/2.3.0/AM2RLauncher_2.3.0_win.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fdea935b509346100ec0a66f993ff1006c5b47386e317908f0c96dbfe8262499\"",
+    "fetched_at": "2026-12-11T07:24:52.396Z",
+    "description": "Host respository for the AM2RLauncher.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-14T09:03:31.000Z",
+    "archived": false
+  }
 }

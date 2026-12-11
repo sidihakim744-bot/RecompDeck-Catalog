@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/metal-gear-solid-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"aa92b9eeff9e6c1497735afbef5f1a6b12ecaf0b37a8c4b3039119d9eeaf4e9c\"",
+  "fetched_at": "2026-12-11T13:07:36.086Z",
   "tag_name": "v0.1.4",
   "name": "v0.1.4",
   "published_at": "2026-11-15T19:20:42.000Z",
   "assets": [
     {
       "name": "metal-gear-solid-0.1.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47854036,
+      "digest": "sha256:b7258c814722683507354a553d7a15e9d26387b4616f505df5c31dd3f527449d",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/metal-gear-solid-recomp/releases/download/v0.1.4/metal-gear-solid-0.1.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "metal-gear-solid-0.1.4-linux-x64.zip",
+      "size": 45783521,
+      "digest": "sha256:5c527508f554675915eaa8dfaff6ce749c7f61ea50b1099da66ef352cb1e8dee",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/metal-gear-solid-recomp/releases/download/v0.1.4/metal-gear-solid-0.1.4-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "metal-gear-solid-0.1.4-macos-arm64.zip",
+      "size": 44135298,
+      "digest": "sha256:2986a78c9eee5ad6cb931b872ba63cab22e18388270c5652fc7dd6abb0998350",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/metal-gear-solid-recomp/releases/download/v0.1.4/metal-gear-solid-0.1.4-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fd6465d4d9e9c1d488804871a479d7cebaec9f5ea69e3bcedd2718996fc331fc\"",
+    "fetched_at": "2026-12-11T07:24:38.571Z",
+    "description": "metal-gear-solid: source for the standalone setup release candidate",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:21:59.000Z",
+    "archived": false
+  }
 }

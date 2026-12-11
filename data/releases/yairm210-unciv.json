@@ -1,25 +1,53 @@
 {
   "repository": "yairm210/Unciv",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"17a759f590d17a974c0b8d558c473c8d5fbcfbaaefebbf59a1ade0f28fd510bd\"",
+  "fetched_at": "2026-12-11T13:15:41.463Z",
   "tag_name": "5.0.6",
-  "name": "5.0.6",
+  "name": null,
   "published_at": "2026-12-06T12:39:29.000Z",
   "assets": [
     {
       "name": "Unciv-Windows64.zip",
-      "size": null,
-      "digest": null,
+      "size": 105153692,
+      "digest": "sha256:ec0f79d6bb23668a19d5e37310d77927f30cc10a1efba3d4d15bea0c662362a1",
       "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.6/Unciv-Windows64.zip",
       "platform": "windows"
     },
     {
+      "name": "Unciv-Linux64.zip",
+      "size": 109040553,
+      "digest": "sha256:0d76a39495582df56dffa759aa84b36ff7d03c3f4ca1589d1cc6261c357fc0f6",
+      "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.6/Unciv-Linux64.zip",
+      "platform": "linux"
+    },
+    {
       "name": "Unciv-signed.apk",
-      "size": null,
-      "digest": null,
+      "size": 27662625,
+      "digest": "sha256:69d88b09cb8a13bb182697d2e11b452a7536c62076c70de462409d1ae5cf0659",
       "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.6/Unciv-signed.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2a9fe0f294390362625297300157c36314f7cc391461f3ee9b706b87258ae1cd\"",
+    "fetched_at": "2026-12-11T13:15:41.463Z",
+    "description": "Open-source Android/Desktop remake of Civ V",
+    "homepage": null,
+    "license": "MPL-2.0",
+    "topics": [
+      "4x",
+      "4x-strategy-game",
+      "android",
+      "civ",
+      "civilization",
+      "civilization-v",
+      "game",
+      "itch",
+      "libgdx",
+      "strategy-game"
+    ],
+    "pushed_at": "2026-12-08T14:10:41.000Z",
+    "archived": false
+  }
 }

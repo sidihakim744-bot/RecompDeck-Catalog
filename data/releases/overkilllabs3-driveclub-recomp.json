@@ -1,18 +1,35 @@
 {
   "repository": "OverkillLabs3/driveclub-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5427fa5cc327a6ed81fd23b81c687e051077b9992abdf3c0a6069376e6d94476\"",
+  "fetched_at": "2026-12-11T13:12:41.781Z",
   "tag_name": "v0.4.2",
-  "name": "v0.4.2",
+  "name": "DriveClub Recomp 0.4.2 hotfix",
   "published_at": "2026-11-09T09:37:56.000Z",
   "assets": [
     {
       "name": "driveclub-recomp-0.4.2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 167131512,
+      "digest": "sha256:57276e146e01b1f31b670668c53170b3e116bd5d58fca6a0cb3cc25aa298e658",
       "browser_download_url": "https://github.com/OverkillLabs3/driveclub-recomp/releases/download/v0.4.2/driveclub-recomp-0.4.2-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "driveclub-recomp-0.4.2-x86_64.AppImage",
+      "size": 14604792,
+      "digest": "sha256:46ec6810cf5da1300afb0c15ccc0387668691e49353a9d5fc4848f879d8fa704",
+      "browser_download_url": "https://github.com/OverkillLabs3/driveclub-recomp/releases/download/v0.4.2/driveclub-recomp-0.4.2-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0021a1b7a4dcad6284852db65ef4c418cc08dd74d7e8f0dc0df0223db7280a6f\"",
+    "fetched_at": "2026-12-11T07:37:15.592Z",
+    "description": "DriveClub (PS4, version 1.28) running natively on Windows",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-09T09:38:35.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "bryankruman/BeetleRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"cb5a5d2772d67bee307cad9baa19dec315da8808ff6be5d36ca1deb448c752ff\"",
+  "fetched_at": "2026-12-11T13:08:12.626Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "Beta v0.1.2",
   "published_at": "2026-07-04T20:31:31.000Z",
   "assets": [
     {
       "name": "BeetleRecomp-v0.1.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 17482266,
+      "digest": "sha256:e94141d270052e548f752786d7d8b78082edfc52874352d352eb3026feb80565",
       "browser_download_url": "https://github.com/bryankruman/BeetleRecomp/releases/download/v0.1.2/BeetleRecomp-v0.1.2-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "BeetleRecomp-v0.1.2-Linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7156894,
+      "digest": "sha256:c5f97db3708d65d2d06b148bd0d67bc749c1c415cf29154b4f8af8cc0c18330e",
       "browser_download_url": "https://github.com/bryankruman/BeetleRecomp/releases/download/v0.1.2/BeetleRecomp-v0.1.2-Linux-x64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5c1892cb17d0b779e52920bbf50e05235507d9cf0c341e04314f05845a2a79fb\"",
+    "fetched_at": "2026-12-11T07:26:09.642Z",
+    "description": "Native PC port of Beetle Adventure Racing (N64, USA) via static recompilation (N64Recomp + RT64). AGPL-3.0. Bring your own ROM.",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-31T19:12:35.000Z",
+    "archived": false
+  }
 }

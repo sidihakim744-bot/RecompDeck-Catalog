@@ -1,18 +1,42 @@
 {
   "repository": "tekulvw/mag-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.16.0",
-  "name": "v0.16.0",
-  "published_at": "2026-12-05T10:33:00.000Z",
+  "etag": "W/\"68297c4aa0051b80d7764ae4c711cc9507e79ca24676ff8cc0b380c4cceae6f2\"",
+  "fetched_at": "2026-12-11T13:14:25.458Z",
+  "tag_name": "v0.17.1",
+  "name": "v0.17.1",
+  "published_at": "2026-12-11T06:33:54.000Z",
   "assets": [
     {
-      "name": "mag-installer-v0.16.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/tekulvw/mag-recomp/releases/download/v0.16.0/mag-installer-v0.16.0-windows-x86_64.zip",
+      "name": "mag-installer-v0.17.1-windows-x86_64.zip",
+      "size": 154484188,
+      "digest": "sha256:bd119fd06371a2859b1bddd5d76acd9e5a35d3b98d747bc41c4be7e43bc83036",
+      "browser_download_url": "https://github.com/tekulvw/mag-recomp/releases/download/v0.17.1/mag-installer-v0.17.1-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "mag-installer-v0.17.1-linux-x86_64.tar.gz",
+      "size": 139517091,
+      "digest": "sha256:73eebdc2ebf7f53d9feb7e86de9c54e3d73cdf49d6b76febd2dcecfb0a29fa2a",
+      "browser_download_url": "https://github.com/tekulvw/mag-recomp/releases/download/v0.17.1/mag-installer-v0.17.1-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "mag-installer-v0.17.1-macos-arm64.zip",
+      "size": 124739076,
+      "digest": "sha256:a8212c0109e6c46f0840c1623b1ba2b88a3614209387ac24377bad0b05f687bc",
+      "browser_download_url": "https://github.com/tekulvw/mag-recomp/releases/download/v0.17.1/mag-installer-v0.17.1-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c82abca4a197b86751acb0cb22bee963bb0993bc35840ca9b39fe1182d899f4c\"",
+    "fetched_at": "2026-12-11T07:41:33.156Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T06:33:53.000Z",
+    "archived": false
+  }
 }

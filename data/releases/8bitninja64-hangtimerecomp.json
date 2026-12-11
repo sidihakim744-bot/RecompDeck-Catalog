@@ -1,18 +1,35 @@
 {
   "repository": "8bitninja64/HangtimeRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f4f8ff317b38db409db50caa93407f88ad989fa15adab154b3ef9a5773d2f549\"",
+  "fetched_at": "2026-12-11T13:07:16.455Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "v0.1.2 - In-game menu, four-player fix, RecompLauncher",
   "published_at": "2026-12-08T19:34:07.000Z",
   "assets": [
     {
       "name": "HangtimeRecomp-win64-0.1.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 93731891,
+      "digest": "sha256:4034846e177112ad989a72fcf30bf12911bed5210203172d2f378a2018957000",
       "browser_download_url": "https://github.com/8bitninja64/HangtimeRecomp/releases/download/v0.1.2/HangtimeRecomp-win64-0.1.2.zip",
       "platform": "windows"
+    },
+    {
+      "name": "HangtimeRecomp-linux-x86_64-0.1.2.tar.gz",
+      "size": 52152484,
+      "digest": "sha256:32ea10dab9238e25b1ad4825b1ed192f1c0fe1a2c5413402c313cc60871cb6b5",
+      "browser_download_url": "https://github.com/8bitninja64/HangtimeRecomp/releases/download/v0.1.2/HangtimeRecomp-linux-x86_64-0.1.2.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9fbe0ff785ca046731654d707a34676817d84fbbbf731d0e8be3b239a4248484\"",
+    "fetched_at": "2026-12-11T07:23:51.554Z",
+    "description": "Unofficial native PC port of NBA Hangtime (N64) by static recompilation. Bring your own ROM; no game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T19:34:06.000Z",
+    "archived": false
+  }
 }

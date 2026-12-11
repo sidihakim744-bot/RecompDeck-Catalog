@@ -1,18 +1,28 @@
 {
   "repository": "u2-bot/uDPRE",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d7faaaa8c70f5d1083368709565f417f7c37f54514e9e630d8597f4d9651ceb0\"",
+  "fetched_at": "2026-12-11T13:14:56.793Z",
   "tag_name": "v0.5.15",
-  "name": "v0.5.15",
+  "name": "uDPRE 0.5.15",
   "published_at": "2026-11-14T14:35:36.000Z",
   "assets": [
     {
       "name": "uDPRE-0.5.15-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 77701659,
+      "digest": "sha256:b4db353cf5a7976e849ebd61c59411a0b3ed4341216c8b98e0e0438cab66f60f",
       "browser_download_url": "https://github.com/u2-bot/uDPRE/releases/download/v0.5.15/uDPRE-0.5.15-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"158d4526912b2b4b648c79741454c5911ec77b166eafc60c0b4541181295978e\"",
+    "fetched_at": "2026-12-11T07:42:46.869Z",
+    "description": "Play your own Pokemon Brilliant Diamond dump on native windows: convert it once, then play.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-14T14:35:25.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "TideGear/ChuChu-Rocket-Re-Nyastered",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c31163af3b26c2a5443c4a09e7bdd049640a71cd074e9a7712fc1b7e129ebc0a\"",
+  "fetched_at": "2026-12-11T13:14:42.931Z",
   "tag_name": "v2026.12.02",
-  "name": "v2026.12.02",
+  "name": "ChuChu Rocket! Re-Nyastered 2026-12-02",
   "published_at": "2026-12-02T20:10:09.000Z",
   "assets": [
     {
       "name": "ChuChuRocketReNyastered-v2026.12.02-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3255045,
+      "digest": "sha256:25137a2cf212633b6225971dd626057ad1ea534d1d8ebb6edea67ca263ff5282",
       "browser_download_url": "https://github.com/TideGear/ChuChu-Rocket-Re-Nyastered/releases/download/v2026.12.02/ChuChuRocketReNyastered-v2026.12.02-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ChuChuRocketReNyastered-v2026.12.02-linux-x64.tar.gz",
+      "size": 3302520,
+      "digest": "sha256:25515a55c967ac885335bce104e5554516dca45019d22fa3dd5114c15643f7d6",
+      "browser_download_url": "https://github.com/TideGear/ChuChu-Rocket-Re-Nyastered/releases/download/v2026.12.02/ChuChuRocketReNyastered-v2026.12.02-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e4e4b06ca62cc0e1d28643fe3f6703fbac2ed1334d10bead71f53a324d3e3405\"",
+    "fetched_at": "2026-12-11T07:42:16.464Z",
+    "description": "ChuChu Rocket! Re-Nyastered: a source-only, best-of-all-versions reimplementation (bring your own game files). Not affiliated with SEGA.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T06:13:53.000Z",
+    "archived": false
+  }
 }

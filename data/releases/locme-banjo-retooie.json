@@ -1,18 +1,35 @@
 {
   "repository": "Locme/Banjo-ReTooie",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:13.033Z",
   "tag_name": "0.9",
-  "name": "0.9",
+  "name": "Banjo Re-Tooie 0.9",
   "published_at": "2026-11-17T15:26:32.000Z",
   "assets": [
     {
       "name": "BanjoReTooie-353319ed-Windows-x64-NewerCPU-2013-AVX2.zip",
-      "size": null,
-      "digest": null,
+      "size": 89919659,
+      "digest": "sha256:3fba002db8567c80032dbceac7eb3b8360e2022a38639cccb0995f076de9fbe7",
       "browser_download_url": "https://github.com/Locme/Banjo-ReTooie/releases/download/0.9/BanjoReTooie-353319ed-Windows-x64-NewerCPU-2013-AVX2.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BanjoReTooie-353319ed-Android-arm64-BARELY-TESTED.apk",
+      "size": 74711474,
+      "digest": "sha256:f4ed36602b825e62e5adf6ce52de4efde17e6e625370ae58c5b75f586de7197c",
+      "browser_download_url": "https://github.com/Locme/Banjo-ReTooie/releases/download/0.9/BanjoReTooie-353319ed-Android-arm64-BARELY-TESTED.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c9bacf90ee465688dff9066a3e13e22aea37b93e719d0686542d25296822c81d\"",
+    "fetched_at": "2026-12-11T07:33:35.945Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-19T07:36:48.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,90 @@
 {
   "repository": "dubrovskiy-yevhen-stakelogic/gt-2-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"15bddd2addabe5f4b32e35a3cba3a39163d54a45dfd490ae19bd67a31b6a510d\"",
+  "fetched_at": "2026-12-11T13:09:09.539Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "GT2 1.1.1",
   "published_at": "2026-12-03T21:22:52.000Z",
   "assets": [
     {
+      "name": "GT2-1.1.1-linux-arm64.zip",
+      "size": 7441055,
+      "digest": "sha256:e50479609918a4dd481ab8f9f9cc89d3fdcef631b0cf859552d09a1afd0094f8",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.1.1/GT2-1.1.1-linux-arm64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "GT2-1.1.1-linux-x86_64.zip",
+      "size": 8271863,
+      "digest": "sha256:19d16a3e55d3a7b03744ac0c782e87c08c589d2604018d5532a0061dc22e47f0",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.1.1/GT2-1.1.1-linux-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "GT2-1.1.1-macos-arm64.zip",
+      "size": 8091621,
+      "digest": "sha256:55ec9bd2971ab334579c089b71cc49034b49450efcbef16823791c5d494787d8",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.1.1/GT2-1.1.1-macos-arm64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "GT2-1.1.1-macos-x86_64.zip",
+      "size": 8708843,
+      "digest": "sha256:b5995d69a8b946a8e654a018fc4b58aadd05b10bb2a856c7e3849172eeabca5d",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.1.1/GT2-1.1.1-macos-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "GT2-1.1.1-windows-x64.zip",
+      "size": 116365941,
+      "digest": "sha256:27ccab7576cca122a2bd1cf266ebb612af9fe680ae9a030d97da1d7b5b45dbeb",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.1.1/GT2-1.1.1-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "GT2-VR-1.1.1.zip",
+      "size": 125680346,
+      "digest": "sha256:fc907db50d96150b0b074171ba58834e94a1583e9c371d45c1f3d0fc2f9c60fa",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.1.1/GT2-VR-1.1.1.zip",
+      "platform": "windows"
+    },
+    {
       "name": "GT2-Web-1.1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 3809401,
+      "digest": "sha256:7628c95f86f44fc9fe1fb5ce3f6bb99689e6d5fbde7433854b5e5793ece4ee5f",
       "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.1.1/GT2-Web-1.1.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GT2-1.1.1-linux-x86_64.flatpak",
+      "size": 5548872,
+      "digest": "sha256:8d768ae52d452905d5d90b4f7c8efaa9488609442029e89ad804015364909960",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.1.1/GT2-1.1.1-linux-x86_64.flatpak",
+      "platform": "linux"
+    },
+    {
+      "name": "GT2-1.1.1-macos-arm64.dmg",
+      "size": 8917157,
+      "digest": "sha256:9c8f6f4f8025d9c18f3faa734cbe6422e4aeb80a045391a910ac2fe323f8372a",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.1.1/GT2-1.1.1-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"04300601c3a53a388cb9d747cfad37930eb9f142013e2159bc4e2d86a8d5478e\"",
+    "fetched_at": "2026-12-11T07:28:23.469Z",
+    "description": "A native C++ port of Gran Turismo 2 for Web, Steam Deck, MacOS, Windows PC, PCVR and Quest 3 Standalone VR",
+    "homepage": "https://discord.gg/zxdZxJdKp",
+    "license": "MIT",
+    "topics": [
+      "gran-turismo-2",
+      "macos",
+      "pc",
+      "steam-deck",
+      "vr"
+    ],
+    "pushed_at": "2026-12-10T22:55:22.000Z",
+    "archived": false
+  }
 }

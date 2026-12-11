@@ -1,18 +1,33 @@
 {
   "repository": "OpenFodder/openfodder",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ced879c02fe83939e763a7567a7245a0949ae7ad52e32f9f8455b02657131cd9\"",
+  "fetched_at": "2026-12-11T13:12:31.979Z",
   "tag_name": "2.0.0",
   "name": "2.0.0",
   "published_at": "2025-12-16T21:23:17.000Z",
   "assets": [
     {
       "name": "OpenFodder-Installer.exe",
-      "size": null,
-      "digest": null,
+      "size": 16408128,
+      "digest": "sha256:3f17f57abc3cf745122aac9eae8dc08fbadd2464ce81468bd085d8e6c84071d4",
       "browser_download_url": "https://github.com/OpenFodder/openfodder/releases/download/2.0.0/OpenFodder-Installer.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a4130327bb26608dde8b3637b0ac48cb8ebb7d6acedd6bc0aba8e124f65fb6f0\"",
+    "fetched_at": "2026-12-11T07:36:52.892Z",
+    "description": "Open Fodder: An open source port of Cannon Fodder",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "amiga",
+      "cannon-fodder",
+      "dos",
+      "game"
+    ],
+    "pushed_at": "2026-12-07T06:34:22.000Z",
+    "archived": false
+  }
 }

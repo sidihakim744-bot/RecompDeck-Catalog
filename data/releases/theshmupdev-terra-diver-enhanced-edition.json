@@ -1,25 +1,42 @@
 {
   "repository": "TheShmupDev/terra-diver-enhanced-edition",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.4.43",
-  "name": "v0.4.43",
-  "published_at": "2026-12-10T01:37:16.000Z",
+  "etag": "W/\"f3e87a74d818226ff7abdf23b94426993c1b7d1c74f817b5ed57e8909b691dd9\"",
+  "fetched_at": "2026-12-11T13:14:38.057Z",
+  "tag_name": "v0.4.55",
+  "name": "Terra Diver Enhanced Edition 0.4.55",
+  "published_at": "2026-12-11T13:14:04.000Z",
   "assets": [
     {
       "name": "Terra-Diver-Enhanced-Edition-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/TheShmupDev/terra-diver-enhanced-edition/releases/download/v0.4.43/Terra-Diver-Enhanced-Edition-Windows-x64.zip",
+      "size": 37103185,
+      "digest": "sha256:f13f32189d0490572cec0ee284040c245d895f54bf8cfe6f00f32273de02a459",
+      "browser_download_url": "https://github.com/TheShmupDev/terra-diver-enhanced-edition/releases/download/v0.4.55/Terra-Diver-Enhanced-Edition-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Terra-Diver-Enhanced-Edition-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/TheShmupDev/terra-diver-enhanced-edition/releases/download/v0.4.43/Terra-Diver-Enhanced-Edition-Linux-x64.tar.gz",
+      "size": 30118986,
+      "digest": "sha256:8658a0d6a6502420c61e34cf5af49d9b717b6825c6db332a953fe080d1758f70",
+      "browser_download_url": "https://github.com/TheShmupDev/terra-diver-enhanced-edition/releases/download/v0.4.55/Terra-Diver-Enhanced-Edition-Linux-x64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "Terra-Diver-Enhanced-Edition-macOS-arm64.zip",
+      "size": 27414536,
+      "digest": "sha256:018ec5d70977b36990b870cc5690dda9463d11db490d1f27ccb2824afc847d25",
+      "browser_download_url": "https://github.com/TheShmupDev/terra-diver-enhanced-edition/releases/download/v0.4.55/Terra-Diver-Enhanced-Edition-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"15f4393ad280f457ed5843a15e8a6b012383a048f7b0c34b95030195b5da2595\"",
+    "fetched_at": "2026-12-11T07:42:04.335Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T04:02:29.000Z",
+    "archived": false
+  }
 }

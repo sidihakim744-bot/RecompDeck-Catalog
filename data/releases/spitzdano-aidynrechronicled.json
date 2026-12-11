@@ -1,25 +1,57 @@
 {
   "repository": "spitzdano/AidynReChronicled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f026750b9400ef54b6807dc04fd9070ba76fd397c7b282c20b5e92932f4072bb\"",
+  "fetched_at": "2026-12-11T13:14:03.230Z",
   "tag_name": "v1.1.5",
-  "name": "v1.1.5",
+  "name": "Aidyn ReChronicled 1.1.5",
   "published_at": "2026-12-10T06:51:59.000Z",
   "assets": [
     {
       "name": "AidynReChronicled-1.1.5-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1170350160,
+      "digest": "sha256:111edc77471d4f2fb8eb6fb9c2ec14e236ff21da8efd7e024fd4cf1707f265b0",
       "browser_download_url": "https://github.com/spitzdano/AidynReChronicled/releases/download/v1.1.5/AidynReChronicled-1.1.5-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "AidynReChronicled-1.1.5-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 1160740611,
+      "digest": "sha256:e89a4cd236c19b35152132f7c29be42e3e608face563d7a17137ea32a68d91be",
       "browser_download_url": "https://github.com/spitzdano/AidynReChronicled/releases/download/v1.1.5/AidynReChronicled-1.1.5-linux-x86_64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "AidynReChronicled-1.1.5-macos-arm64.dmg",
+      "size": 1159773664,
+      "digest": "sha256:b03c5fe64cb0946e45f462aeac64eae80d85d1eb998ed9ff2662dfac20e3bac6",
+      "browser_download_url": "https://github.com/spitzdano/AidynReChronicled/releases/download/v1.1.5/AidynReChronicled-1.1.5-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d775ede504b8c1ef950ce0e747d22c6924129938228d92580945ecbde489c1e9\"",
+    "fetched_at": "2026-12-11T07:40:38.797Z",
+    "description": "Aidyn Chronicles: The First Mage (N64) as a native Linux and Windows game: HD and widescreen, newly painted art, smooth frame rates, quicksaves and Aidyn Patch / Aidyn Plus support. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "aidyn-chronicles",
+      "fan-project",
+      "game-port",
+      "linux",
+      "n64",
+      "n64recomp",
+      "nintendo-64",
+      "recompilation",
+      "rpg",
+      "rt64",
+      "static-recompilation",
+      "steam",
+      "steam-deck",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T06:50:28.000Z",
+    "archived": false
+  }
 }

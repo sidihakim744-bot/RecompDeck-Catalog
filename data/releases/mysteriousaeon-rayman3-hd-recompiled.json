@@ -1,18 +1,38 @@
 {
   "repository": "MysteriousAeon/rayman3-hd-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9cc0ca107515a038fed5126ae6b3359a1d721eb76b0a3cc6ebc3110fb32e64bc\"",
+  "fetched_at": "2026-12-11T13:12:00.235Z",
   "tag_name": "v1.5.0",
-  "name": "v1.5.0",
+  "name": "Rayman 3 HD Recompiled — v1.5.0",
   "published_at": "2026-12-07T00:14:37.000Z",
   "assets": [
     {
       "name": "Rayman3HDRecompiled-1.5.0-windows-x64-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 45142458,
+      "digest": "sha256:665d8d54b95fdbb809e370a0a5cb4d576b09f550823685df92f5f86df9de3f4a",
       "browser_download_url": "https://github.com/MysteriousAeon/rayman3-hd-recompiled/releases/download/v1.5.0/Rayman3HDRecompiled-1.5.0-windows-x64-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8f9b92433281b1228eb7e541fc723507627cf79a3548b88340bf5d5463916713\"",
+    "fetched_at": "2026-12-11T07:35:33.169Z",
+    "description": "A native Windows port of Rayman 3 HD (Xbox 360) using static recompilation, with HD+ enhancements and Turkish localization.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "gamemodding",
+      "pc-port",
+      "rayman",
+      "rayman-3",
+      "rayman-3-hd",
+      "static-recompilation",
+      "turkish-translation",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-07T00:14:10.000Z",
+    "archived": false
+  }
 }

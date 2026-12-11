@@ -1,25 +1,35 @@
 {
   "repository": "abilliontokens/fuzionfrenzy-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f5534f50ef6202ffeef59028a3f7c201ace8c31151285e861eb08e43a83b93b9\"",
+  "fetched_at": "2026-12-11T13:07:19.320Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "v0.1.0 - playable on Linux, first Windows binary",
   "published_at": "2026-10-20T12:16:42.000Z",
   "assets": [
     {
       "name": "FuzionFrenzy-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5696493,
+      "digest": "sha256:0f8ba87811e52a91192c50285c5d6d8ef6879298f66b4956fa375b7a329c34a0",
       "browser_download_url": "https://github.com/abilliontokens/fuzionfrenzy-recomp/releases/download/v0.1.0/FuzionFrenzy-win64.zip",
       "platform": "windows"
     },
     {
       "name": "FuzionFrenzy-linux-x64.tar.zst",
-      "size": null,
-      "digest": null,
+      "size": 9745809,
+      "digest": "sha256:975237baedc046cccd20d3e0ecd7b8475d3fc9e7752bb22b26ff936ec4866953",
       "browser_download_url": "https://github.com/abilliontokens/fuzionfrenzy-recomp/releases/download/v0.1.0/FuzionFrenzy-linux-x64.tar.zst",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"eb8e8e180d1efac68a79fc8d57a39fdc9004d40950166350f5f45b185ddf10a8\"",
+    "fetched_at": "2026-12-11T07:23:57.855Z",
+    "description": "An unofficial native PC port of the original Xbox release of Fuzion Frenzy (USA), produced by statically recompiling the game's x86 XBE with the XboxXBERecomp SDK. Windows uses Direct3D 12 and XAudio2; Linux is a native Vulkan and SDL3 build, no Wine. No game code or assets: bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-20T12:48:27.000Z",
+    "archived": false
+  }
 }

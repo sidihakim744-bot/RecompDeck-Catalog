@@ -1,18 +1,44 @@
 {
   "repository": "mapleleafjack/ClashOfNinja-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6cb1391cfeb1607a40a87dcea78fde48e2c71991f3507b954ddcd613c4be019e\"",
+  "fetched_at": "2026-12-11T13:11:24.604Z",
   "tag_name": "v1.7.2",
   "name": "v1.7.2",
   "published_at": "2026-11-03T17:02:56.000Z",
   "assets": [
     {
       "name": "NarutoLauncher-Windows-x64-v1.7.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 3076127,
+      "digest": "sha256:95b16797a9b503e62f3e70480365aac5568a098de9bac50b342152d32b450212",
       "browser_download_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/download/v1.7.2/NarutoLauncher-Windows-x64-v1.7.2.zip",
       "platform": "windows"
+    },
+    {
+      "name": "NarutoLauncher-tools-linux-x64-v1.7.2.tar.xz",
+      "size": 56197864,
+      "digest": "sha256:f21307faac4a74611a4a79af6e13e8a88a3d20045d55ac3e8c43f09014e60634",
+      "browser_download_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/download/v1.7.2/NarutoLauncher-tools-linux-x64-v1.7.2.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "NarutoLauncher-macOS-arm64-v1.7.2.zip",
+      "size": 17569829,
+      "digest": "sha256:b1fecaa8b7c1aa02c5d7601ce8a69bca9b350e3a131356e258dbf02bfa2923b9",
+      "browser_download_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/download/v1.7.2/NarutoLauncher-macOS-arm64-v1.7.2.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"85fd8f1e0f4dd6e4187476bc8222b24646378c25ca62a4318e7ed1c0e6af16ac\"",
+    "fetched_at": "2026-12-11T07:34:04.571Z",
+    "description": "A recompilation of Naruto: Clash of Ninja (Gamecube)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "recompilation"
+    ],
+    "pushed_at": "2026-11-04T12:49:42.000Z",
+    "archived": false
+  }
 }

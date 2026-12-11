@@ -1,18 +1,28 @@
 {
   "repository": "VirtuaQuest/Valkyria-Chronicles-3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b5dfc74d3797f31079cc347b2effdfdf6bcf5f02c7cdaf4880c7e5a0417409fb\"",
+  "fetched_at": "2026-12-11T13:15:07.285Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Valkyria Chronicles III Recompiled v0.1.0",
   "published_at": "2026-11-14T04:38:25.000Z",
   "assets": [
     {
       "name": "VC3Recompiled-v0.1.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3369245,
+      "digest": "sha256:1145dbdd3948b1a1df003f414a1853df3cd1abda515f6592955beba0c3ecfb54",
       "browser_download_url": "https://github.com/VirtuaQuest/Valkyria-Chronicles-3-recomp/releases/download/v0.1.0/VC3Recompiled-v0.1.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6571c4e1b64b224c6af928de58417c4eda5629f5387cfd0b53e627d2442f01c5\"",
+    "fetched_at": "2026-12-11T07:43:12.325Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-14T08:51:37.000Z",
+    "archived": false
+  }
 }

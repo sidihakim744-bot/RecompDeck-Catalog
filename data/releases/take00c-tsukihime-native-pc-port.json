@@ -1,18 +1,42 @@
 {
   "repository": "Take00C/Tsukihime-Native-PC-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"aab5f71758c8e780092cb10cc35880c35e7e08b68a03a397ee7fa12b613ef552\"",
+  "fetched_at": "2026-12-11T13:14:16.524Z",
   "tag_name": "v0.1.12",
-  "name": "v0.1.12",
+  "name": "Tsukihime Native PC port v0.1.12",
   "published_at": "2026-11-28T23:17:24.000Z",
   "assets": [
     {
       "name": "Tsukihime-v0.1.12-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 111668559,
+      "digest": "sha256:2f818fc3d18650bbfdf075b3a57cd91699b0e76b9340d9a8f4c254bace211f6e",
       "browser_download_url": "https://github.com/Take00C/Tsukihime-Native-PC-Port/releases/download/v0.1.12/Tsukihime-v0.1.12-win-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Tsukihime-v0.1.12-linux-x64.tar.gz",
+      "size": 109114212,
+      "digest": "sha256:40d7a26b496eae47354a509b3fc82e7db7432894c856787bc7ed59e9570cfe3f",
+      "browser_download_url": "https://github.com/Take00C/Tsukihime-Native-PC-Port/releases/download/v0.1.12/Tsukihime-v0.1.12-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Tsukihime-v0.1.12-macos-arm64.zip",
+      "size": 57107147,
+      "digest": "sha256:0490238bbc113201bee5d74c456999738c90e7d2d1c139bfb172119414ae9557",
+      "browser_download_url": "https://github.com/Take00C/Tsukihime-Native-PC-Port/releases/download/v0.1.12/Tsukihime-v0.1.12-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"da9666b14ec16b3df2fd374c694181909d54cb47227890a5f0e1e18269e9229d\"",
+    "fetched_at": "2026-12-11T07:41:10.763Z",
+    "description": null,
+    "homepage": null,
+    "license": "MPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-29T04:51:12.000Z",
+    "archived": false
+  }
 }

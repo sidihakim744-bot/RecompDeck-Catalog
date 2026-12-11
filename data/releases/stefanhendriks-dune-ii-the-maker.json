@@ -1,18 +1,53 @@
 {
   "repository": "stefanhendriks/Dune-II---The-Maker",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "bleeding-edge-5fdcb62f",
-  "name": "bleeding-edge-5fdcb62f",
-  "published_at": "2026-12-10T14:48:09.000Z",
+  "etag": "W/\"be7bdba04395de7dbda1da4bcf9da31a88cc8f65d19f5185335364bd3edc150c\"",
+  "fetched_at": "2026-12-11T13:14:06.722Z",
+  "tag_name": "v0.8.5",
+  "name": "Version 0.8.5",
+  "published_at": "2026-09-13T13:57:33.000Z",
   "assets": [
     {
-      "name": "d2tm-windows-5fdcb62f.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/stefanhendriks/Dune-II---The-Maker/releases/download/bleeding-edge-5fdcb62f/d2tm-windows-5fdcb62f.zip",
+      "name": "d2tm-windows-v0.8.5.zip",
+      "size": 52806875,
+      "digest": "sha256:7acb81c1aa52ca802e01106da91d4fe8f9ef91948e37aa3d6dc5bae6d89bcbea",
+      "browser_download_url": "https://github.com/stefanhendriks/Dune-II---The-Maker/releases/download/v0.8.5/d2tm-windows-v0.8.5.zip",
       "platform": "windows"
+    },
+    {
+      "name": "d2tm-linux-v0.8.5.zip",
+      "size": 38866254,
+      "digest": "sha256:3a779c84e9fbb6e367621e2ea1c2a476282143b1a6587eb50fe75e6a6548474c",
+      "browser_download_url": "https://github.com/stefanhendriks/Dune-II---The-Maker/releases/download/v0.8.5/d2tm-linux-v0.8.5.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "d2tm-macos-arm-v0.8.5.zip",
+      "size": 4962021,
+      "digest": "sha256:bc5a3668c4e50efe232e0d73b07240ac60542eb5d6d496671173080043f23675",
+      "browser_download_url": "https://github.com/stefanhendriks/Dune-II---The-Maker/releases/download/v0.8.5/d2tm-macos-arm-v0.8.5.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "d2tm-macos-intel-v0.8.5.zip",
+      "size": 4987236,
+      "digest": "sha256:54f8b980b8f17bb6c5e543d30d223f62b10cf4421f008c3bdb19e33417317f1b",
+      "browser_download_url": "https://github.com/stefanhendriks/Dune-II---The-Maker/releases/download/v0.8.5/d2tm-macos-intel-v0.8.5.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f01faa1c3cff55e9baa377235c8750233c9040c3190a97ad32ca793ac13cf22c\"",
+    "fetched_at": "2026-12-11T07:40:46.816Z",
+    "description": "A remake of the classic Dune 2 - The Building of a Dynasty (by Westwood Studios) with several enhancements. Like: higher screenresolutions, zooming, multiselect, skirmish play, etc.",
+    "homepage": "https://www.dune2themaker.com",
+    "license": null,
+    "topics": [
+      "cpp",
+      "remake",
+      "rts-game"
+    ],
+    "pushed_at": "2026-12-11T06:52:57.000Z",
+    "archived": false
+  }
 }

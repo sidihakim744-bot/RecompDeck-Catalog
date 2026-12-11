@@ -1,18 +1,35 @@
 {
   "repository": "Yash-Singh1/wipeout-xl-rewrite",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3a1048f58fd5e7a9364e0cef34b26b697b9e78b2c09f28d6436c37eabb6d7292\"",
+  "fetched_at": "2026-12-11T13:15:44.270Z",
   "tag_name": "v0.0.9",
-  "name": "v0.0.9",
+  "name": "0.0.9",
   "published_at": "2026-11-07T21:36:27.000Z",
   "assets": [
     {
       "name": "WipeoutXL-0.0.9-Windows-arm64.exe",
-      "size": null,
-      "digest": null,
+      "size": 11403776,
+      "digest": "sha256:4967286f558974d50874125fcba9ff16ccbb79b1f123da856376c1ebf8f60d38",
       "browser_download_url": "https://github.com/Yash-Singh1/wipeout-xl-rewrite/releases/download/v0.0.9/WipeoutXL-0.0.9-Windows-arm64.exe",
       "platform": "windows"
+    },
+    {
+      "name": "WipeoutXL-0.0.9-macOS-Universal.zip",
+      "size": 9088989,
+      "digest": "sha256:cd9e9ee8209c84e8236927d83913edc246a13fc1684eea5c7a50aa03cc705389",
+      "browser_download_url": "https://github.com/Yash-Singh1/wipeout-xl-rewrite/releases/download/v0.0.9/WipeoutXL-0.0.9-macOS-Universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"80a4b707b3e06c1e69c768adf1a5cc60807fd5484c31633c56105fba5cfe8cdb\"",
+    "fetched_at": "2026-12-11T13:15:44.270Z",
+    "description": "Multiplatform modern rewrite of Wipeout XL / 2097 inspired by wipeout-rewrite that was built for Wipeout (1995)",
+    "homepage": "https://www.yashsingh.us/wipeoutxl/index.html",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-07T21:36:04.000Z",
+    "archived": false
+  }
 }

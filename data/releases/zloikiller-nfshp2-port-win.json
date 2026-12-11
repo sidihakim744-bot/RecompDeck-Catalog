@@ -1,18 +1,28 @@
 {
   "repository": "ZloiKILLER/nfshp2-port-win",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"dce503a1a26451a4209f478ecbec3dfbe6b82cd111dbcc43b305eec80e73c625\"",
+  "fetched_at": "2026-12-11T13:16:08.934Z",
   "tag_name": "0.17",
   "name": "0.17",
   "published_at": "2026-11-28T01:44:29.000Z",
   "assets": [
     {
       "name": "speed.exe",
-      "size": null,
-      "digest": null,
+      "size": 31622144,
+      "digest": "sha256:d543f2f6fcaa2cf38093e42547c9cfcbfd5f2005bc7a07dcb1a53e15986828a7",
       "browser_download_url": "https://github.com/ZloiKILLER/nfshp2-port-win/releases/download/0.17/speed.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"34d5de9d22e07fc409d4565efab44e901c24889409a51cc36d634e897effcc03\"",
+    "fetched_at": "2026-12-11T13:16:08.934Z",
+    "description": "Need for Speed: Hot Pursuit 2 Blackbox PS2 version recompiled to Windows",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-01T15:54:05.000Z",
+    "archived": false
+  }
 }

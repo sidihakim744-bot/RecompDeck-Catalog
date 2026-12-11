@@ -1,18 +1,42 @@
 {
   "repository": "jorio/CroMagRally",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"685c956aa0462c9843477946de09718334fddf7f06119d42e9c8a6fea99ad973\"",
+  "fetched_at": "2026-12-11T13:10:38.632Z",
   "tag_name": "3.0.1",
-  "name": "3.0.1",
+  "name": "Cro-Mag Rally 3.0.1",
   "published_at": "2024-02-07T21:14:31.000Z",
   "assets": [
     {
       "name": "CroMagRally-3.0.1-windows-x64.zip",
-      "size": null,
+      "size": 131554621,
       "digest": null,
       "browser_download_url": "https://github.com/jorio/CroMagRally/releases/download/3.0.1/CroMagRally-3.0.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CroMagRally-3.0.1-linux-aarch64.AppImage",
+      "size": 132408512,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/CroMagRally/releases/download/3.0.1/CroMagRally-3.0.1-linux-aarch64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "CroMagRally-3.0.1-mac.dmg",
+      "size": 134272841,
+      "digest": null,
+      "browser_download_url": "https://github.com/jorio/CroMagRally/releases/download/3.0.1/CroMagRally-3.0.1-mac.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"75efc6afee84b4429c824c4fc9edf2f01875bb9c0decf4e15bbd778a8dc16104\"",
+    "fetched_at": "2026-12-11T07:32:11.179Z",
+    "description": "The wildest racing game since man invented the wheel!",
+    "homepage": "https://pangeasoft.net/cromag",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2025-09-01T21:17:39.000Z",
+    "archived": false
+  }
 }

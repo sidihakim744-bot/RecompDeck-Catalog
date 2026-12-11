@@ -1,25 +1,35 @@
 {
   "repository": "PedroCavalcanti-coder/RE5-SteamVersion-RecompAndroid",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f54cdd50567440e32f74f30484f70677f52a67ed040aa2167278d1e235f07db3\"",
+  "fetched_at": "2026-12-11T13:12:48.705Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "RE5 Recompiled 0.2.1",
   "published_at": "2026-12-10T01:30:10.000Z",
   "assets": [
     {
       "name": "RE5Builder_0.2.1_windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 141261134,
+      "digest": "sha256:b18232854de01d4d284f2f5aa2811ea566282bca9f49f359be09e9fe54ac3bdf",
       "browser_download_url": "https://github.com/PedroCavalcanti-coder/RE5-SteamVersion-RecompAndroid/releases/download/v0.2.1/RE5Builder_0.2.1_windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "re5_port_0.2.1.apk",
-      "size": null,
-      "digest": null,
+      "size": 140853435,
+      "digest": "sha256:dd1cf7067ba79ea332ee7f252b39a9afdc6edd1816a99ac1b3163c02c41eb266",
       "browser_download_url": "https://github.com/PedroCavalcanti-coder/RE5-SteamVersion-RecompAndroid/releases/download/v0.2.1/re5_port_0.2.1.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"93a7c7b126ca7c75e9e6ba7e767ad5a3c873e65e0b6a6f4a78bb9b1a84ad04f6\"",
+    "fetched_at": "2026-12-11T07:37:33.011Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T02:21:05.000Z",
+    "archived": false
+  }
 }

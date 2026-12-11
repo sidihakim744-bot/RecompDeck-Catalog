@@ -1,18 +1,35 @@
 {
   "repository": "zer0ducksgiven/Forza-Motorsport-2-ReGPU",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"be138300f54a34644f5135f98b1efba18158197072e9d47baa58faf1d532637b\"",
+  "fetched_at": "2026-12-11T13:16:02.647Z",
   "tag_name": "v0.14.3",
-  "name": "v0.14.3",
+  "name": "0.14.3: the game speaks PC",
   "published_at": "2026-11-30T11:55:31.000Z",
   "assets": [
     {
       "name": "FM2-0.14.3-patch.zip",
-      "size": null,
-      "digest": null,
+      "size": 64755341,
+      "digest": "sha256:e3e899d12f624552546113e233a9554484e6140778c42975d9f21d8fdfb57f92",
       "browser_download_url": "https://github.com/zer0ducksgiven/Forza-Motorsport-2-ReGPU/releases/download/v0.14.3/FM2-0.14.3-patch.zip",
       "platform": "windows"
+    },
+    {
+      "name": "FM2-Linux-0.14.3.tar.gz",
+      "size": 152640925,
+      "digest": "sha256:e66af3e58a8fa5a8fb278ee8fbefc37358c56707952a44bc2e77302795fc1e0e",
+      "browser_download_url": "https://github.com/zer0ducksgiven/Forza-Motorsport-2-ReGPU/releases/download/v0.14.3/FM2-Linux-0.14.3.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"184f260ac97d6864a9b2463732a1f0848767570f0d708590b02cb35b44c23e37\"",
+    "fetched_at": "2026-12-11T13:16:02.647Z",
+    "description": "Native PC port of Forza Motorsport 2: static recompilation of the CPU code and a native D3D12 renderer",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T19:26:12.000Z",
+    "archived": false
+  }
 }

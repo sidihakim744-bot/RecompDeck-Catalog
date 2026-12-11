@@ -1,18 +1,32 @@
 {
   "repository": "maxr-dot-org/maxr",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d56df82b1d754c8ed5139bb6119bb80c4239943f1d8eb25fcc9036ada87f10e7\"",
+  "fetched_at": "2026-12-11T13:11:34.604Z",
   "tag_name": "release-0.2.17",
-  "name": "release-0.2.17",
+  "name": "Release-0.2.17",
   "published_at": "2024-11-07T16:25:53.000Z",
   "assets": [
     {
       "name": "maxr-0.2.17.exe",
-      "size": null,
+      "size": 18646314,
       "digest": null,
       "browser_download_url": "https://github.com/maxr-dot-org/maxr/releases/download/release-0.2.17/maxr-0.2.17.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5c1a91ca0f1af31ec01423b05b858b4ae6dfb3478fa89de1b3786009812408a2\"",
+    "fetched_at": "2026-12-11T07:34:27.486Z",
+    "description": "A turn based strategy game",
+    "homepage": "https://www.maxr.org/forum.php",
+    "license": null,
+    "topics": [
+      "game",
+      "remake",
+      "turn-based"
+    ],
+    "pushed_at": "2026-12-05T13:15:23.000Z",
+    "archived": false
+  }
 }

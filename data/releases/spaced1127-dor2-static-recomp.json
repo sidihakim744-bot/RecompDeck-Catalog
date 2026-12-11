@@ -1,18 +1,28 @@
 {
   "repository": "Spaced1127/DOR2-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"dc5e5e9d0e354d85d87c43ce9f42249f2375b69f51c29e81d016abb69b2a8186\"",
+  "fetched_at": "2026-12-11T13:13:59.860Z",
   "tag_name": "v0.1.9",
-  "name": "v0.1.9",
+  "name": "DOR2 Static Recomp v0.1.9 (canonical controller system)",
   "published_at": "2026-11-17T07:57:47.000Z",
   "assets": [
     {
       "name": "DOR2StaticRecomp-v0.1.9-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 33763656,
+      "digest": "sha256:77503e23370a27d6ef9fdc3b5ee166cc7c29395d670147c9f57ef10dfe3cc1f5",
       "browser_download_url": "https://github.com/Spaced1127/DOR2-Static-Recomp/releases/download/v0.1.9/DOR2StaticRecomp-v0.1.9-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d50bc6e5450b48a97f9bdba290ded9660a5c9c4801d2aa29ccc13ad5783d78a2\"",
+    "fetched_at": "2026-12-11T07:40:29.285Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-17T07:58:16.000Z",
+    "archived": false
+  }
 }

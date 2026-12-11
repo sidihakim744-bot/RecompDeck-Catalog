@@ -1,18 +1,49 @@
 {
   "repository": "Korvonordico/hollywood-monsters-enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"788685e0006f7c7f1f27e7d9db9cc3bbfe5751ee6ad6debfa2b67f0c9b06756f\"",
+  "fetched_at": "2026-12-11T13:11:00.712Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "Hollywood Monsters Enhanced 1.1",
   "published_at": "2026-11-06T18:23:29.000Z",
   "assets": [
     {
       "name": "HollywoodMonstersEnhanced.zip",
-      "size": null,
-      "digest": null,
+      "size": 795127,
+      "digest": "sha256:73f84beddf3253f09b5972548a1424f770a09509b96f2a0f4f5aa03a31f4c949",
       "browser_download_url": "https://github.com/Korvonordico/hollywood-monsters-enhanced/releases/download/v1.1/HollywoodMonstersEnhanced.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"297b0a3f2f1b8d0aa0110a4abdf3da1b830ac6a51e5ff77a8a04c0bfb35854f5\"",
+    "fetched_at": "2026-12-11T07:33:07.276Z",
+    "description": "Play Hollywood Monsters (Pendulo, 1997; Italian FX 2004 edition) on Windows 10/11, and on Linux and Steam Deck through Wine/Proton: setup from your own disc, a launcher with the original start screen, 14 graphics filters and working sound sliders. No game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "adventure-game",
+      "aventura-grafica",
+      "avventura-grafica",
+      "cnc-ddraw",
+      "espanol",
+      "fx-interactive",
+      "game-fix",
+      "game-launcher",
+      "giochi-per-pc",
+      "giochi-retro",
+      "hollywood-monsters",
+      "italiano",
+      "pendulo-studios",
+      "point-and-click",
+      "remaster",
+      "retro-gaming",
+      "shaders",
+      "videogiochi",
+      "videojuegos",
+      "windows-11"
+    ],
+    "pushed_at": "2026-11-06T19:00:22.000Z",
+    "archived": false
+  }
 }

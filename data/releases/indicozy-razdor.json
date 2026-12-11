@@ -1,10 +1,45 @@
 {
   "repository": "indicozy/razdor",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8ec613ed3172cb54c4e7ef8021a8dba4cf1e827ed32efe9a41b2bc1bfa7ab933\"",
+  "fetched_at": "2026-12-11T13:10:14.518Z",
   "tag_name": "v1.7.1",
-  "name": "v1.7.1",
+  "name": "Раздор 1.7.1",
   "published_at": "2026-12-08T20:48:31.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "Razdor.exe",
+      "size": 63936000,
+      "digest": "sha256:99784fc95b0cd6452637e1e97f997f4bda5390846366c8778f14718b0ae4ef8d",
+      "browser_download_url": "https://github.com/indicozy/razdor/releases/download/v1.7.1/Razdor.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "razdor",
+      "size": 66802104,
+      "digest": "sha256:1030e1c143b3cd81d748d3cb06bf614cf30d4a087b60ab5a258c291656f54079",
+      "browser_download_url": "https://github.com/indicozy/razdor/releases/download/v1.7.1/razdor",
+      "platform": "linux"
+    },
+    {
+      "name": "razdor-1.7.1.apk",
+      "size": 58727358,
+      "digest": "sha256:72de43d180b48f502951aa78f267e1b9cb1a1ecc34999fcc49e3f0445805d52c",
+      "browser_download_url": "https://github.com/indicozy/razdor/releases/download/v1.7.1/razdor-1.7.1.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"92d4a135f2f61b6516a1e22b093d2cebb7c3dca739a2a9b7a95f40ce37d2622f\"",
+    "fetched_at": "2026-12-11T07:31:13.001Z",
+    "description": "An open engine for 2004 RPG Discord Times (Времена раздора): play it with your own copy of the game.",
+    "homepage": "https://indicozy.github.io/razdor/",
+    "license": "GPL-3.0",
+    "topics": [
+      "game",
+      "reverse-enginnering"
+    ],
+    "pushed_at": "2026-12-08T19:51:31.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "LegendarySavageGamer/ClockTower3Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"28b10cdba53417c97ba4caff8df39063783e264340cef1d93e848087c5438d9a\"",
+  "fetched_at": "2026-12-11T13:11:06.484Z",
   "tag_name": "1.4.0",
-  "name": "1.4.0",
+  "name": "Clock Tower 3 Recompiled 1.4.0 (Early Access)",
   "published_at": "2026-11-07T15:49:08.000Z",
   "assets": [
     {
       "name": "ClockTower3Recompiled-1.4.0-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8702370,
+      "digest": "sha256:5d912a0f50b655ce7a2ce19768e974fd70cd5c8dbed3210b3cd07eca2a6839e4",
       "browser_download_url": "https://github.com/LegendarySavageGamer/ClockTower3Recompiled/releases/download/1.4.0/ClockTower3Recompiled-1.4.0-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8262b8dc2b3f622d8e1a3aeee944386f70ece286594e2d7f62acb86af132d53f\"",
+    "fetched_at": "2026-12-11T07:33:21.073Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-17T05:04:51.000Z",
+    "archived": false
+  }
 }

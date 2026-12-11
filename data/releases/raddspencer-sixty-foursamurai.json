@@ -1,18 +1,28 @@
 {
   "repository": "RaddSpencer/Sixty-FourSamurai",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"14366ba28371cd668e61c55e7235d9a966b6e3729550c846edb3ac05f433a893\"",
+  "fetched_at": "2026-12-11T13:13:07.497Z",
   "tag_name": "v0.1.0-beta-2",
-  "name": "v0.1.0-beta-2",
+  "name": "v0.1.0 beta 2",
   "published_at": "2026-12-10T03:24:19.000Z",
   "assets": [
     {
       "name": "SixtyFourSamurai-0.1.0-beta-2-Setup.zip",
-      "size": null,
-      "digest": null,
+      "size": 84891192,
+      "digest": "sha256:0bdb0832d3a6f806fdd59e4732c484c2b01cb3125203a29c33951c5732fab390",
       "browser_download_url": "https://github.com/RaddSpencer/Sixty-FourSamurai/releases/download/v0.1.0-beta-2/SixtyFourSamurai-0.1.0-beta-2-Setup.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"725e24b10336796bd80d99291e3ba94aa1bb134f30da36d1b41378af50433f35\"",
+    "fetched_at": "2026-12-11T07:38:21.334Z",
+    "description": "A recompilation of the Samurai Shodown 64 games for Hyper Neogeo 64",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T03:24:18.000Z",
+    "archived": false
+  }
 }

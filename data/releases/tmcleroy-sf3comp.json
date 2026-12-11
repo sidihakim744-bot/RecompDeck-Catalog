@@ -1,25 +1,49 @@
 {
   "repository": "tmcleroy/sf3comp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"77f2487c6be0fa83db227bc25cffe60a67fdb7645cd48e502c33559861ba48a0\"",
+  "fetched_at": "2026-12-11T13:14:45.589Z",
   "tag_name": "v0.3.0-beta.1",
   "name": "v0.3.0-beta.1",
   "published_at": "2026-12-04T08:45:50.000Z",
   "assets": [
     {
       "name": "SF3comp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 207533081,
+      "digest": "sha256:9c9fc3b6fb9b970597008b9c7edceffc28c8c3f5653a6e99cfa8620c86d09606",
       "browser_download_url": "https://github.com/tmcleroy/sf3comp/releases/download/v0.3.0-beta.1/SF3comp-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "SF3comp-linux-x86_64.tar.gz",
+      "size": 207628745,
+      "digest": "sha256:777ec98e66c1d8775474f134c1c3e02bf9acc2dcdfb29ff19c372ca0311f8134",
+      "browser_download_url": "https://github.com/tmcleroy/sf3comp/releases/download/v0.3.0-beta.1/SF3comp-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "SF3comp-macOS.zip",
+      "size": 438953085,
+      "digest": "sha256:ec6c3252cc890600fedf16adf5308bcf8f6cd9c7be1003bc70f17515d3fb893d",
+      "browser_download_url": "https://github.com/tmcleroy/sf3comp/releases/download/v0.3.0-beta.1/SF3comp-macOS.zip",
+      "platform": "macos"
+    },
+    {
       "name": "SF3comp-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 202337793,
+      "digest": "sha256:71bcabb6bca50d7ae566f7ae7a446bdce58922cc5bd251f64275e33664e25346",
       "browser_download_url": "https://github.com/tmcleroy/sf3comp/releases/download/v0.3.0-beta.1/SF3comp-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4f0d56858b6298aa27f56073135b48f4afe9d078f6756e01877057b732fed7e9\"",
+    "fetched_at": "2026-12-11T07:42:22.840Z",
+    "description": "Street Fighter III on the CPS-3, native: static recompilation",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T06:37:47.000Z",
+    "archived": false
+  }
 }

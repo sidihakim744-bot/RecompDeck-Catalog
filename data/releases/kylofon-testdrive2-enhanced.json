@@ -1,18 +1,28 @@
 {
   "repository": "kylofon/testdrive2-enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b7366679943f44e9ac7bb25b49e2bdfb71d121300932d08a45b0ae950c51a61d\"",
+  "fetched_at": "2026-12-11T13:11:03.461Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "Test Drive II Enhanced 0.4.0",
   "published_at": "2026-11-30T15:07:01.000Z",
   "assets": [
     {
       "name": "testdrive2-enhanced-0.4.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11028146,
+      "digest": "sha256:b46a67481ba949ad4ed22aef33ac76e692d9c1af8bff0a9ee512bbe0c630f7ac",
       "browser_download_url": "https://github.com/kylofon/testdrive2-enhanced/releases/download/v0.4.0/testdrive2-enhanced-0.4.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7a28db40d927f452e4990f6a8ee3fcf1c2c1ea00703ff043eb8465ca7e985a08\"",
+    "fetched_at": "2026-12-11T07:33:14.445Z",
+    "description": "Enhanced Test Drive II: The Duel (1989) on SDL3: the road view at 4x resolution, 60 fps and a 180-unit draw distance, from the original data",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-30T15:06:54.000Z",
+    "archived": false
+  }
 }

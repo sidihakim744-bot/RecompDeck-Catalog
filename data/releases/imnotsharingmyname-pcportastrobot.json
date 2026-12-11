@@ -1,25 +1,35 @@
 {
   "repository": "imnotsharingmyname/pcportastrobot",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"357fbd624e1522e1fa68716a8722cfe91b1b452bf051a687e6ccb9660ec10d3e\"",
+  "fetched_at": "2026-12-11T13:10:13.567Z",
   "tag_name": "v1.2.41",
-  "name": "v1.2.41",
+  "name": "AstroHybrid 1.2.41",
   "published_at": "2026-12-10T00:10:57.000Z",
   "assets": [
     {
       "name": "AstroBotPC-AstroHybrid-1.2.41-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 313578286,
+      "digest": "sha256:7436ab255fae53d564ec3be2eaf9796e40fbf4c50e7a9c5912464326f40ec914",
       "browser_download_url": "https://github.com/imnotsharingmyname/pcportastrobot/releases/download/v1.2.41/AstroBotPC-AstroHybrid-1.2.41-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "AstroBotPC-AstroHybrid-1.2.41-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 148046896,
+      "digest": "sha256:dbd3243ef4f0110e690d057b7329c1ba55c92251dffdff58cc6f275d5224623f",
       "browser_download_url": "https://github.com/imnotsharingmyname/pcportastrobot/releases/download/v1.2.41/AstroBotPC-AstroHybrid-1.2.41-Linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"90d123d7f12a1bedd66665a08f367d7f78f4ad88df57b2827b00a43eb8f6710c\"",
+    "fetched_at": "2026-12-11T07:31:10.139Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T00:10:57.000Z",
+    "archived": false
+  }
 }

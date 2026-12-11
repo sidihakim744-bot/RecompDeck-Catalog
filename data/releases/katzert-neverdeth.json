@@ -1,18 +1,28 @@
 {
   "repository": "Katzert/Neverdeth",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:10:51.716Z",
   "tag_name": "v0.1.1-alpha",
-  "name": "v0.1.1-alpha",
+  "name": "Neverdeth v0.1.1-alpha",
   "published_at": "2026-11-12T05:51:20.000Z",
   "assets": [
     {
       "name": "Neverdeth-v0.1.1-alpha-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15493414,
+      "digest": "sha256:f39c9a47dd0156407704b8447053cdb2ef1c77fa65e739a68d2f004f57fb2c41",
       "browser_download_url": "https://github.com/Katzert/Neverdeth/releases/download/v0.1.1-alpha/Neverdeth-v0.1.1-alpha-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2198443c28df7b7f29ba3d297301bc53228fd5f6897a52ab21f23dcfb11f141d\"",
+    "fetched_at": "2026-12-11T07:32:45.464Z",
+    "description": "NeverDead static recompilation for Windows x64 / DirectX 12",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-13T00:26:18.000Z",
+    "archived": false
+  }
 }

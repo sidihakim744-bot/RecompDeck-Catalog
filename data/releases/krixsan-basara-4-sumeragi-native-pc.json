@@ -1,18 +1,35 @@
 {
   "repository": "krixsan/Basara-4-Sumeragi-Native-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b9a9253302481b8473202ae2d5f3e70024071aca753f1d350126c586dd009821\"",
+  "fetched_at": "2026-12-11T13:11:01.186Z",
   "tag_name": "v2.1.2",
-  "name": "v2.1.2",
+  "name": "Sengoku Basara 4 Sumeragi PC — v2.1.2 (7-Language, Auto-Optimize & DLC Fix)",
   "published_at": "2026-11-18T06:09:00.000Z",
   "assets": [
     {
       "name": "Basara4_Sumeragi_PC_v2.1.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 90231971,
+      "digest": "sha256:70e792bbfc2c38aca667ec63de3e6a9f1a148d530d21d451a33268dfca9a07a1",
       "browser_download_url": "https://github.com/krixsan/Basara-4-Sumeragi-Native-PC/releases/download/v2.1.2/Basara4_Sumeragi_PC_v2.1.2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2a09e483e252044937ccd5947c6020b77737fde1afea2175e0be9fb0ac2f72e2\"",
+    "fetched_at": "2026-12-11T07:33:08.728Z",
+    "description": "Sengoku Basara 4 Sumeragi — Native x86_64 PC Execution & Vulkan 1.3 Presentation Engine",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "game-preservation",
+      "reverse-engineering",
+      "sdl3",
+      "sengoku-basara",
+      "vulkan",
+      "x86-64"
+    ],
+    "pushed_at": "2026-11-18T06:36:08.000Z",
+    "archived": false
+  }
 }

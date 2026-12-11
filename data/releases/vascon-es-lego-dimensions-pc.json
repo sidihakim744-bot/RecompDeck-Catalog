@@ -1,18 +1,33 @@
 {
   "repository": "vascon-es/lego-dimensions-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6e1cf96813b896270501065747ac8a53576cd4153badd19241550881437433a9\"",
+  "fetched_at": "2026-12-11T13:15:01.405Z",
   "tag_name": "v4.5.0",
-  "name": "v4.5.0",
+  "name": "LEGO Dimensions PC 4.5.0",
   "published_at": "2026-12-05T14:58:34.000Z",
   "assets": [
     {
       "name": "LEGO_Dimensions_PC_portatil.zip",
-      "size": null,
-      "digest": null,
+      "size": 211014488,
+      "digest": "sha256:793fca7fb216886cbeed251b6c5b499becdb7fc8296389ca7d808758aaac8403",
       "browser_download_url": "https://github.com/vascon-es/lego-dimensions-pc/releases/download/v4.5.0/LEGO_Dimensions_PC_portatil.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9aac816aa21e89500d40755857dda5647c1298a0636e9c14e9243991d26023c5\"",
+    "fetched_at": "2026-12-11T07:42:58.504Z",
+    "description": "Unofficial native port of LEGO Dimensions (PS4) to Windows - requires your own dump of the game (THIS PROJECT IS NOT RELATED WITH DIMENSIONS RECOMPILED, ALL QUESTIONS SHOULD BE SUBMITTED ON THIS SERVER BELOW)",
+    "homepage": "https://discord.gg/vNxeX9ba6",
+    "license": "GPL-2.0",
+    "topics": [
+      "lego-dimensions",
+      "pc-port",
+      "ps4",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-05T14:57:20.000Z",
+    "archived": false
+  }
 }

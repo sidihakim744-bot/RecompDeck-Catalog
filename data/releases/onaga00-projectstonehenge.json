@@ -1,7 +1,7 @@
 {
   "repository": "Onaga00/ProjectStonehenge",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T07:36:44.015Z",
   "tag_name": "Beta2",
   "name": "Beta2",
   "published_at": "2026-11-10T01:09:45.000Z",
@@ -14,5 +14,10 @@
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "upstream-import",
+  "error": {
+    "at": "2026-12-11T07:36:44.015Z",
+    "message": "GitHub API returned HTTP 451 for latest release and no usable fallback release",
+    "status": 451
+  }
 }

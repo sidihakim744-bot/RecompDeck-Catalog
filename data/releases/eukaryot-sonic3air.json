@@ -1,25 +1,49 @@
 {
   "repository": "Eukaryot/sonic3air",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"86eb4dd0724f4715357202a4bf97aeaf5a9f2247deae6fa8f7272ea4ae9a2f47\"",
+  "fetched_at": "2026-12-11T13:09:25.588Z",
   "tag_name": "v26.03.28.0-stable",
-  "name": "v26.03.28.0-stable",
+  "name": "Stable Update v26.03.28.0",
   "published_at": "2026-03-28T15:37:07.000Z",
   "assets": [
     {
       "name": "sonic3air_game.zip",
-      "size": null,
-      "digest": null,
+      "size": 16318469,
+      "digest": "sha256:f9b2151aafaa167b95f5f27c4bb5c7b53e694c54df3055369aad7f21f4538fbf",
       "browser_download_url": "https://github.com/Eukaryot/sonic3air/releases/download/v26.03.28.0-stable/sonic3air_game.zip",
       "platform": "windows"
     },
     {
+      "name": "sonic3air_game.tar.gz",
+      "size": 19877172,
+      "digest": "sha256:b8e268e09eb0bd8241f9e1b75be5b1ee42b8e7f1dbcea1181e54068fe5a8d7b0",
+      "browser_download_url": "https://github.com/Eukaryot/sonic3air/releases/download/v26.03.28.0-stable/sonic3air_game.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "sonic3air_mac_260328.dmg",
+      "size": 24326656,
+      "digest": "sha256:3631938e71df8c612bc9f5dc1a9b3ea12dce63d33f8160d122b6bea8d03fddaf",
+      "browser_download_url": "https://github.com/Eukaryot/sonic3air/releases/download/v26.03.28.0-stable/sonic3air_mac_260328.dmg",
+      "platform": "macos"
+    },
+    {
       "name": "sonic3air_game.apk",
-      "size": null,
-      "digest": null,
+      "size": 43770194,
+      "digest": "sha256:915fbf525efadfff06ed27923f8aead490ff29723b87445fbf172e1a4b476838",
       "browser_download_url": "https://github.com/Eukaryot/sonic3air/releases/download/v26.03.28.0-stable/sonic3air_game.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4a71e73ac27d4c42abe43ae6a15c88702ec44cd3447753a82a07fab51735c637\"",
+    "fetched_at": "2026-12-11T07:29:04.975Z",
+    "description": "Source and data to build Sonic 3 A.I.R. (Angel Island Revisited) and the Oxygen Engine",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-05T10:29:55.000Z",
+    "archived": false
+  }
 }

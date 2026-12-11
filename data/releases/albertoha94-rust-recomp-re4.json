@@ -1,18 +1,28 @@
 {
   "repository": "albertoha94/Rust.Recomp.RE4",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.2.0",
-  "name": "v0.2.0",
-  "published_at": "2026-12-09T04:14:51.000Z",
+  "etag": "W/\"f3a92f5ca0269e0601c6355102a0890f759992a9cf7d48450d5f3fcf86e7d2af\"",
+  "fetched_at": "2026-12-11T13:07:27.808Z",
+  "tag_name": "v0.2.1",
+  "name": "v0.2.1 (beta)",
+  "published_at": "2026-12-11T01:15:05.000Z",
   "assets": [
     {
-      "name": "Rust.Recomp.RE4-v0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/albertoha94/Rust.Recomp.RE4/releases/download/v0.2.0/Rust.Recomp.RE4-v0.2.0-windows-x64.zip",
+      "name": "Rust.Recomp.RE4-v0.2.1-windows-x64.zip",
+      "size": 98245472,
+      "digest": "sha256:94f85548ee2cd14a001dfe6ce3d51373f537072cf02ccaea6180e580c7203631",
+      "browser_download_url": "https://github.com/albertoha94/Rust.Recomp.RE4/releases/download/v0.2.1/Rust.Recomp.RE4-v0.2.1-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"153795b14836c0894aee43644d23e348f66d6af5c1b163713a741a8e9d4f5ff7\"",
+    "fetched_at": "2026-12-11T07:24:18.403Z",
+    "description": "Native PC port of Resident Evil 4 (iOS), recompiled from your own copy of the game. No game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T02:45:51.000Z",
+    "archived": false
+  }
 }

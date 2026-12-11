@@ -1,32 +1,45 @@
 {
   "repository": "n0madic/StarCraft64-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bf5e622dc1827af10108590b3b91b28ac628e51c9001e8b3d47a3fda8dfb7a62\"",
+  "fetched_at": "2026-12-11T13:12:00.780Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "StarCraft 64 launcher 0.2.0",
   "published_at": "2026-11-14T21:44:39.000Z",
   "assets": [
     {
       "name": "StarCraft64-0.2.0-launcher-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 6892597,
+      "digest": "sha256:273596e9169c22afca1100f744716d6665678a5427a28b076a2191028591b70b",
       "browser_download_url": "https://github.com/n0madic/StarCraft64-recomp/releases/download/v0.2.0/StarCraft64-0.2.0-launcher-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "StarCraft64-0.2.0-launcher-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 7313118,
+      "digest": "sha256:efd35d8b6eca6116d23daf2fe0cbee49b21196a52847e38ab4c1bc17ac5300ab",
       "browser_download_url": "https://github.com/n0madic/StarCraft64-recomp/releases/download/v0.2.0/StarCraft64-0.2.0-launcher-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "StarCraft64-0.2.0-launcher-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 8217410,
+      "digest": "sha256:2b33f3aaffe8ced646f860e4e2459b28f933f90ddce4ce80ab573d2301645b9e",
       "browser_download_url": "https://github.com/n0madic/StarCraft64-recomp/releases/download/v0.2.0/StarCraft64-0.2.0-launcher-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"854148fb80541d970ad5662023e8449209a24a449a24bf7ff9034d3b342e805a\"",
+    "fetched_at": "2026-12-11T07:35:34.076Z",
+    "description": "Native port of StarCraft 64",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "n64",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-14T21:44:33.000Z",
+    "archived": false
+  }
 }

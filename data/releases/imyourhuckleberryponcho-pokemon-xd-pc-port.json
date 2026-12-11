@@ -1,39 +1,49 @@
 {
   "repository": "imyourhuckleberryponcho/Pokemon-XD-PC-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.9.1",
-  "name": "v0.9.1",
-  "published_at": "2026-12-10T12:13:03.000Z",
+  "etag": "W/\"9b78ae5ac4e8ff211bd0a00d04d92e6832eea73a157de5ba9d613a717eda7b42\"",
+  "fetched_at": "2026-12-11T13:10:14.163Z",
+  "tag_name": "v0.9.2",
+  "name": "Pokemon XD PC 0.9.2 - Fixes for the walking Pokemon, the end-of-message arrow with a language pack, New Game \"As last time\"",
+  "published_at": "2026-12-11T04:05:52.000Z",
   "assets": [
     {
-      "name": "Pokemon-XD-PC-0.9.1.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/releases/download/v0.9.1/Pokemon-XD-PC-0.9.1.zip",
+      "name": "Pokemon-XD-PC-0.9.2-mac.zip",
+      "size": 60457040,
+      "digest": "sha256:213a34fbc2c93257b8bd5011afc5dec6cc837c61238d686d0a42e679cbbfb051",
+      "browser_download_url": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/releases/download/v0.9.2/Pokemon-XD-PC-0.9.2-mac.zip",
       "platform": "windows"
     },
     {
-      "name": "Pokemon-XD-PC-0.9.1-linux.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/releases/download/v0.9.1/Pokemon-XD-PC-0.9.1-linux.tar.gz",
+      "name": "Pokemon-XD-PC-0.9.2.zip",
+      "size": 65493495,
+      "digest": "sha256:fc73e8366a011d543948b3810d438e1c1b2e7d9e69cafad9308622ef59ed83f5",
+      "browser_download_url": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/releases/download/v0.9.2/Pokemon-XD-PC-0.9.2.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "Pokemon-XD-PC-0.9.2-linux.tar.gz",
+      "size": 72814065,
+      "digest": "sha256:7c98e174e192ea9bdd80abc0d476704521e3a638712b02329573aa7fd72511dc",
+      "browser_download_url": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/releases/download/v0.9.2/Pokemon-XD-PC-0.9.2-linux.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "Pokemon-XD-PC-0.9.1-mac.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/releases/download/v0.9.1/Pokemon-XD-PC-0.9.1-mac.zip",
-      "platform": "macos"
-    },
-    {
-      "name": "Pokemon-XD-PC-0.9.1-android.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/releases/download/v0.9.1/Pokemon-XD-PC-0.9.1-android.apk",
+      "name": "Pokemon-XD-PC-0.9.2-android.apk",
+      "size": 120617557,
+      "digest": "sha256:a58c6016bc31e6e269aca622a205db434f9b544a591d98e5d61d2dd1b1cb1641",
+      "browser_download_url": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/releases/download/v0.9.2/Pokemon-XD-PC-0.9.2-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6480dc5be26d0cf132f5b65eac29f24d912f1535b5f8bc1bb3ac35fabf7b7a57\"",
+    "fetched_at": "2026-12-11T07:31:12.027Z",
+    "description": "Native PC Port for Pokemon XD: Gale of Darkness",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T04:05:51.000Z",
+    "archived": false
+  }
 }

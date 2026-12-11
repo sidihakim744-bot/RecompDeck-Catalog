@@ -1,18 +1,28 @@
 {
   "repository": "shaneomac1337/Top-Spin-4-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c2fc1e6dbbbf840e49d6f2c8e71fa3f3a3d82c546d46f68e6a2d57ec6c0ddca9\"",
+  "fetched_at": "2026-12-11T13:13:44.938Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "Top Spin 4 Recomp 1.0.1",
   "published_at": "2026-11-07T06:55:23.000Z",
   "assets": [
     {
       "name": "TopSpin4Recomp-1.0.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 85253433,
+      "digest": "sha256:aa31b478550d1f3ac29aecfaf6c16c2ccaf94bec8acd21099888888f4ce3984d",
       "browser_download_url": "https://github.com/shaneomac1337/Top-Spin-4-Recomp/releases/download/v1.0.1/TopSpin4Recomp-1.0.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"edc5c8b50468b997b3c44ef0844a134fbcda79093607d55e3d3561c0e287d20e\"",
+    "fetched_at": "2026-12-11T07:39:51.777Z",
+    "description": "Unofficial PC port of Top Spin 4 (Xbox 360), statically recompiled to native x86-64 with a Vulkan renderer. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-07T06:53:14.000Z",
+    "archived": false
+  }
 }

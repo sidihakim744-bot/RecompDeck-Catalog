@@ -1,18 +1,28 @@
 {
   "repository": "xcoffeetommyx/NSMB-DS-VanillaPlus-Releases",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ea61ed40eb77aa39c6e2c6772408e03316c9616522ee8e9abfb527f88a0a2489\"",
+  "fetched_at": "2026-12-11T13:15:34.523Z",
   "tag_name": "native-v1.7",
-  "name": "native-v1.7",
+  "name": "Vanilla+ Native Windows — Offline Builder",
   "published_at": "2026-10-25T23:33:37.000Z",
   "assets": [
     {
       "name": "NSMB-VanillaPlus-Offline-Builder.zip",
-      "size": null,
-      "digest": null,
+      "size": 253301000,
+      "digest": "sha256:5802f279e8aa4a9b3fdfe50df3ee147db1ede05dcdfd22a66697c23488b589d0",
       "browser_download_url": "https://github.com/xcoffeetommyx/NSMB-DS-VanillaPlus-Releases/releases/download/native-v1.7/NSMB-VanillaPlus-Offline-Builder.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dea7093d6740e82894cc8591d2223f8cd82a104dba4a3fc8087b4bec86a3494e\"",
+    "fetched_at": "2026-12-11T13:15:34.523Z",
+    "description": "Public patch releases for New Super Mario Bros. DS: Vanilla+. USA A2DE xdelta; no ROMs or project source.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-26T17:22:29.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,49 @@
 {
   "repository": "mrOt4/babel-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"81f189be52e8e0e34b22a21f01aaf8b109c8d76e62271ea56cca46a708652332\"",
+  "fetched_at": "2026-12-11T13:11:50.363Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "Babel Recomp 1.0.1",
   "published_at": "2026-11-29T05:34:06.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "babel-recomp-1.0.1-windows-x86_64.zip",
+      "size": 5102926,
+      "digest": "sha256:b4f3a056d7c41c526a4808e17a93c118da10e20d51b7fddbec66469394a0d556",
+      "browser_download_url": "https://github.com/mrOt4/babel-recomp/releases/download/v1.0.1/babel-recomp-1.0.1-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "babel-recomp-1.0.1-linux-x86_64.zip",
+      "size": 5129432,
+      "digest": "sha256:462fdd64f3da96aba3cafb05a3e0eae9b22df1cab6eeef160c07d6a0d674aefd",
+      "browser_download_url": "https://github.com/mrOt4/babel-recomp/releases/download/v1.0.1/babel-recomp-1.0.1-linux-x86_64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "babel-recomp-1.0.1-macos-arm64.zip",
+      "size": 4056111,
+      "digest": "sha256:51bb185632478a97b76a7fa5ee5e5a5a328263037d3f3c408238d916bb7f5a55",
+      "browser_download_url": "https://github.com/mrOt4/babel-recomp/releases/download/v1.0.1/babel-recomp-1.0.1-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "babel-recomp-1.0.1-android-arm64.apk",
+      "size": 8089653,
+      "digest": "sha256:f878452230d0d1cdaa766ec228c6f932091899f6bb5cbebc0aea054d3f4c98a2",
+      "browser_download_url": "https://github.com/mrOt4/babel-recomp/releases/download/v1.0.1/babel-recomp-1.0.1-android-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e9ff74b217114fddac92648d9cf6a617e89c4438d934d3a77c72d07acb999ce5\"",
+    "fetched_at": "2026-12-11T07:35:07.634Z",
+    "description": "Illusion of Gaia (SNES) native port: Linux, Windows, macOS, Switch, Android, 3DS and PS Vita. Bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T05:34:57.000Z",
+    "archived": false
+  }
 }

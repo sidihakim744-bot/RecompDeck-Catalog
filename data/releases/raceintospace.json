@@ -1,18 +1,50 @@
 {
   "repository": "raceintospace/raceintospace",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a1b8dc6b195526430bd5be826c254e8c7387bdedab4362a56af90f7dfeeebb81\"",
+  "fetched_at": "2026-12-11T13:13:07.136Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "v2.0 Release",
   "published_at": "2025-03-27T17:48:52.000Z",
   "assets": [
     {
       "name": "raceintospace-2.0.0-win32.exe",
-      "size": null,
+      "size": 108561511,
       "digest": null,
       "browser_download_url": "https://github.com/raceintospace/raceintospace/releases/download/v2.0.0/raceintospace-2.0.0-win32.exe",
       "platform": "windows"
+    },
+    {
+      "name": "raceintospace-2.0.0-Linux.tar.gz",
+      "size": 108483098,
+      "digest": null,
+      "browser_download_url": "https://github.com/raceintospace/raceintospace/releases/download/v2.0.0/raceintospace-2.0.0-Linux.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "raceintospace-2.0.0-Darwin.dmg",
+      "size": 81253560,
+      "digest": "sha256:0d432bd1fb05566784666aaf7fa1d647828bd991e0a1f5cc502e359b2f65f5f5",
+      "browser_download_url": "https://github.com/raceintospace/raceintospace/releases/download/v2.0.0/raceintospace-2.0.0-Darwin.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f8740a92c27b236972f4025ca98b2b7879adfdfc53bf4663e591d347f450eb6d\"",
+    "fetched_at": "2026-12-11T07:38:20.381Z",
+    "description": "This is the GitHub home of Race Into Space, the computer version of the Liftoff! board game by Fritz Bronner. It was developed by Strategic Visions and published by Interplay as a disk-based game in 1993 and a CD-ROM in 1994.  It was open-sourced in 2005 and a number of improvements have been made over the original.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "lunar",
+      "lunar-lander",
+      "moon",
+      "probe",
+      "race",
+      "satellite",
+      "space"
+    ],
+    "pushed_at": "2026-12-08T05:58:12.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,47 @@
 {
   "repository": "ihhub/fheroes2",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c7dcdd91768560334022fde010bbe6a2337b121b989fa36d9c0d6629d1e7b6af\"",
+  "fetched_at": "2026-12-11T13:10:11.807Z",
   "tag_name": "1.1.18",
-  "name": "1.1.18",
+  "name": "version 1.1.18",
   "published_at": "2026-11-08T20:45:36.000Z",
   "assets": [
     {
       "name": "fheroes2_windows_x64_SDL2.zip",
-      "size": null,
-      "digest": null,
+      "size": 12887302,
+      "digest": "sha256:34cda1c1c21bcd668d13460943a4bf8eb94df7396f7f20806f807800b4de71e2",
       "browser_download_url": "https://github.com/ihhub/fheroes2/releases/download/1.1.18/fheroes2_windows_x64_SDL2.zip",
       "platform": "windows"
+    },
+    {
+      "name": "fheroes2_ubuntu_arm64_SDL2.zip",
+      "size": 5681093,
+      "digest": "sha256:f0eb41db4a3d009cdc635ee0836d720a54d8e4107ed89027f9de7b0e302fb99e",
+      "browser_download_url": "https://github.com/ihhub/fheroes2/releases/download/1.1.18/fheroes2_ubuntu_arm64_SDL2.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8eff7a39baf27fa394ae8cac104879ff357f4493db742d300c7e974167b0b2ee\"",
+    "fetched_at": "2026-12-11T07:31:05.440Z",
+    "description": "fheroes2 is a recreation of Heroes of Might and Magic II game engine",
+    "homepage": "https://ihhub.github.io/fheroes2/",
+    "license": "GPL-2.0",
+    "topics": [
+      "cpp",
+      "game",
+      "game-development",
+      "game-engine",
+      "heroes-2",
+      "heroes-of-might-and-magic-2",
+      "heroes-of-might-and-magic-ii",
+      "homm-ii",
+      "homm2",
+      "strategy-game",
+      "turn-based-strategy"
+    ],
+    "pushed_at": "2026-12-07T10:44:59.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "rcostanza/Super-Stardust-Ultra-VR-PC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b7f43323fb28779d3fc2052209215f707a8e7e7ddd38218797d663c6942045d0\"",
+  "fetched_at": "2026-12-11T13:13:15.256Z",
   "tag_name": "v0.2",
   "name": "v0.2",
   "published_at": "2026-11-23T11:51:42.000Z",
   "assets": [
     {
       "name": "stardust-pc-v0.2-2026-11-23-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 24695472,
+      "digest": "sha256:27493562506aa1f2f5c28ec075349fd58fc2e2cf0d8dd3647774812dcb707321",
       "browser_download_url": "https://github.com/rcostanza/Super-Stardust-Ultra-VR-PC/releases/download/v0.2/stardust-pc-v0.2-2026-11-23-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "stardust-pc-v0.2-2026-11-23-linux-x64.tar.gz",
+      "size": 6804182,
+      "digest": "sha256:9a65cceffdf1c1a2dc17811bff58b0d2c2d75467a4124daaf489981d572e1ee5",
+      "browser_download_url": "https://github.com/rcostanza/Super-Stardust-Ultra-VR-PC/releases/download/v0.2/stardust-pc-v0.2-2026-11-23-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2020c1f562deee86d18dca2d26a4159f40d18522203dc9d144e3fc347fe6a492\"",
+    "fetched_at": "2026-12-11T07:38:40.970Z",
+    "description": "Super Stardust Ultra VR (PS4) - now on PC",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-23T11:09:13.000Z",
+    "archived": false
+  }
 }

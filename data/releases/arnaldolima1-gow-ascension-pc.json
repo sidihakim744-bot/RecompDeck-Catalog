@@ -1,10 +1,25 @@
 {
   "repository": "arnaldolima1/gow-ascension-pc",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T07:25:15.618Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7009ba16e00d090ae124b47d6a9b358f9a2f83664148f309f0f6d993cced6081\"",
+    "fetched_at": "2026-12-11T07:25:15.618Z",
+    "description": "God of War: Ascension (PS3), an experiment in static recompilation to run natively on PC, on ps3recomp. No game data included.",
+    "homepage": "https://gow-ascension.com.br",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-12T02:26:29.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:25:15.618Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

@@ -1,18 +1,43 @@
 {
   "repository": "ravencaio/tlou-remastered-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.6.5",
-  "name": "v0.6.5",
-  "published_at": "2026-12-06T01:55:00.000Z",
+  "etag": "W/\"ae856185d93125d0fe895c0770b0ec23279da683302ed2431e22a38dd34660d7\"",
+  "fetched_at": "2026-12-11T13:13:13.854Z",
+  "tag_name": "v0.6.6",
+  "name": "Release v0.6.6",
+  "published_at": "2026-12-10T21:13:34.000Z",
   "assets": [
     {
       "name": "TLOU-Remastered-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/ravencaio/tlou-remastered-pc/releases/download/v0.6.5/TLOU-Remastered-windows.zip",
+      "size": 173915964,
+      "digest": "sha256:4fde7ec0e61a268e34aac37c099a0b307710c336cbe9f829568eedeee7479e44",
+      "browser_download_url": "https://github.com/ravencaio/tlou-remastered-pc/releases/download/v0.6.6/TLOU-Remastered-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TLOU-Remastered-linux.zip",
+      "size": 54478408,
+      "digest": "sha256:a26d69f93dabcfbe550d6acc06da5383f57569b812cd7a9a38e5bc6bb3c46a01",
+      "browser_download_url": "https://github.com/ravencaio/tlou-remastered-pc/releases/download/v0.6.6/TLOU-Remastered-linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1636d7e8808e9a576989ed2a5c4562b54431d95f39a5419f8903d6080e37bcc7\"",
+    "fetched_at": "2026-12-11T07:38:37.266Z",
+    "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "pc-port",
+      "ps4",
+      "reverse-enginnering",
+      "shadps4",
+      "the-last-of-us",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T21:13:58.000Z",
+    "archived": false
+  }
 }

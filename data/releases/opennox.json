@@ -1,18 +1,35 @@
 {
   "repository": "opennox/opennox",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5ae4aa24be5379d20a2a1cc1d60b0782e86a4eed79da15214ed3ad62f08ed92e\"",
+  "fetched_at": "2026-12-11T13:12:33.768Z",
   "tag_name": "v1.9.0-alpha13",
   "name": "v1.9.0-alpha13",
   "published_at": "2024-01-27T14:02:43.000Z",
   "assets": [
     {
       "name": "OpenNox-v1.9.0-alpha13.exe",
-      "size": null,
+      "size": 63167957,
       "digest": null,
       "browser_download_url": "https://github.com/opennox/opennox/releases/download/v1.9.0-alpha13/OpenNox-v1.9.0-alpha13.exe",
       "platform": "windows"
+    },
+    {
+      "name": "opennox-bundle-i386.AppImage",
+      "size": 67502128,
+      "digest": null,
+      "browser_download_url": "https://github.com/opennox/opennox/releases/download/v1.9.0-alpha13/opennox-bundle-i386.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aaba4e0da9e050bed98835f947a4e253e16ed2737fff4ddf3e68b55718f0260d\"",
+    "fetched_at": "2026-12-11T07:36:57.157Z",
+    "description": "OpenNox main repository.",
+    "homepage": "https://opennox.github.io/docs/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-09-21T10:50:01.000Z",
+    "archived": false
+  }
 }

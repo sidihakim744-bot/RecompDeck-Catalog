@@ -1,18 +1,28 @@
 {
   "repository": "itsbybanshee/wwe2k16-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3c394619fa33d2c04fcf6248ebf44f93a4761917883fcd06ab7ab72a59bbe52b\"",
+  "fetched_at": "2026-12-11T13:10:19.080Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "WWE 2K16 PC v1.1.0",
   "published_at": "2026-10-23T16:46:18.000Z",
   "assets": [
     {
       "name": "WWE2K16-PC-v1.1.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 84017126,
+      "digest": "sha256:41f82980deb01cd75c2d24e0372cdd423558ad937f5c1ab5749137a0f3d142e0",
       "browser_download_url": "https://github.com/itsbybanshee/wwe2k16-pc/releases/download/v1.1.0/WWE2K16-PC-v1.1.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4fc819e64134c773c61ca2bf73218950283cc814f8ba19ded07392526e6a27d1\"",
+    "fetched_at": "2026-12-11T07:31:23.597Z",
+    "description": "WWE 2K16 on PC recomp!",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-18T02:39:02.000Z",
+    "archived": false
+  }
 }

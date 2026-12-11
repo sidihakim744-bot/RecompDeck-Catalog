@@ -1,18 +1,47 @@
 {
   "repository": "saulob/ssf2t-hd-remix-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"40f4f039ddf6da09ce3879564bbd4e450eaca65c51dbb603d56c51559e1913a0\"",
+  "fetched_at": "2026-12-11T13:13:37.207Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "Super Street Fighter II Turbo HD Remix PC Port v0.4.0",
   "published_at": "2026-11-08T00:09:05.000Z",
   "assets": [
     {
       "name": "SSF2THDRemix-v0.4.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 35740362,
+      "digest": "sha256:6591054b96cdf2338d3a3119930ac4f3b4002a55d47d88f596345170d43de3ed",
       "browser_download_url": "https://github.com/saulob/ssf2t-hd-remix-recompiled/releases/download/v0.4.0/SSF2THDRemix-v0.4.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SSF2THDRemix-v0.4.0-x86_64.AppImage",
+      "size": 31279424,
+      "digest": "sha256:a09706f5f832aae91ff27ce984284189507639646888db3ae7c4329a70c805d8",
+      "browser_download_url": "https://github.com/saulob/ssf2t-hd-remix-recompiled/releases/download/v0.4.0/SSF2THDRemix-v0.4.0-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a43cce134af54c2165693209c11a27668530cec846edd5a87c638736c639db28\"",
+    "fetched_at": "2026-12-11T07:39:34.059Z",
+    "description": "Super Street Fighter II Turbo HD Remix native PC port via static recompilation, with TRG launcher, local achievements and experimental Linux support",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "capcom",
+      "game",
+      "rexglue",
+      "rexglue-recomp",
+      "static-recompilation",
+      "street-fighter",
+      "street-fighter-2",
+      "xbla",
+      "xbox",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-11-08T00:02:04.000Z",
+    "archived": false
+  }
 }

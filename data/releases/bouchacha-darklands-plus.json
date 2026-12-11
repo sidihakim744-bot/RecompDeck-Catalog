@@ -1,18 +1,28 @@
 {
   "repository": "bouchacha/Darklands-plus",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b4b60bbd74bcee29358221631515537dddb692af3450f10e9ddd55144cd0a1e4\"",
+  "fetched_at": "2026-12-11T13:08:10.373Z",
   "tag_name": "v1.6.1-beta1",
-  "name": "v1.6.1-beta1",
+  "name": "v1.6.1",
   "published_at": "2026-12-03T15:27:14.000Z",
   "assets": [
     {
       "name": "DarklandsPlus-1.6.1-RC1-b1367-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 17466316,
+      "digest": "sha256:7e9cb31b371de754c257eec63ae5ae85514158eb3a12f540cfe7c52f28a7fc2c",
       "browser_download_url": "https://github.com/bouchacha/Darklands-plus/releases/download/v1.6.1-beta1/DarklandsPlus-1.6.1-RC1-b1367-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"05e999e7bc502668d30155369cc8e7bd649a920bf6741f9e5bf988bd1b36c31d\"",
+    "fetched_at": "2026-12-11T07:26:03.489Z",
+    "description": "Darklands Source Port plus Improvements",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T15:27:14.000Z",
+    "archived": false
+  }
 }

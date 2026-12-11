@@ -1,18 +1,28 @@
 {
   "repository": "sneid1/ratchet3-pc-remaster",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"49c0b333df9fa86602f2531329b7107b7afd20ce08b90e2dd5d5a117e5bcbbce\"",
+  "fetched_at": "2026-12-11T13:13:54.425Z",
   "tag_name": "v0.4.7",
   "name": "v0.4.7",
   "published_at": "2026-12-08T03:29:53.000Z",
   "assets": [
     {
       "name": "ratchet3-pc-remaster-v0.4.7-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 348056373,
+      "digest": "sha256:2d88f587f1b4e94806042ae72cf2d61929638ca7b92242672738f70981a4083e",
       "browser_download_url": "https://github.com/sneid1/ratchet3-pc-remaster/releases/download/v0.4.7/ratchet3-pc-remaster-v0.4.7-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7387fb4ef5d59771ccd9d11341af3aa1646751dece8f062169292543a528a1b8\"",
+    "fetched_at": "2026-12-11T07:40:15.709Z",
+    "description": "A native PC port of Ratchet & Clank: Up Your Arsenal built from the player's own disc: the game's code translated ahead of time on its own runtime and renderer",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T03:29:53.000Z",
+    "archived": false
+  }
 }

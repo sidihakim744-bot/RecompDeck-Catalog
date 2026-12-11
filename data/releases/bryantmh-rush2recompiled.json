@@ -1,18 +1,42 @@
 {
   "repository": "bryantmh/rush2recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0a69e363b92d4873a3c0460601a5c86a95b89fdb93e1c8cbd135c9f4a01d9335\"",
+  "fetched_at": "2026-12-11T13:08:13.040Z",
   "tag_name": "v1.0.64",
-  "name": "v1.0.64",
+  "name": "Build 1.0.64 (5830e4c)",
   "published_at": "2026-12-04T05:48:06.000Z",
   "assets": [
     {
       "name": "Rush2Recompiled-1.0.64.zip",
-      "size": null,
-      "digest": null,
+      "size": 25065657,
+      "digest": "sha256:4a1b82b2f8b21c828e760b67775a08b12e4aa5ae667eb0e6c45e7f159dc6018b",
       "browser_download_url": "https://github.com/bryantmh/rush2recompiled/releases/download/v1.0.64/Rush2Recompiled-1.0.64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Rush2Recompiled-1.0.64-x86_64.AppImage",
+      "size": 26270200,
+      "digest": "sha256:14c2ddbf7749ee8890231993d21780634f68d217a627bda9c867f3fca3eabe8d",
+      "browser_download_url": "https://github.com/bryantmh/rush2recompiled/releases/download/v1.0.64/Rush2Recompiled-1.0.64-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Rush2Recompiled-1.0.64-macOS.dmg",
+      "size": 17540011,
+      "digest": "sha256:8a5d875ed838d35bb5ec40e967e737ddb7fe65325a7dc5ec1fd574d6e8f0ac65",
+      "browser_download_url": "https://github.com/bryantmh/rush2recompiled/releases/download/v1.0.64/Rush2Recompiled-1.0.64-macOS.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9de500840ec66344115589e31f348d3bd0d04c6874b72fa50a2c85069d645fe5\"",
+    "fetched_at": "2026-12-11T07:26:10.528Z",
+    "description": "A recompilation of the N64 Classic: Rush 2",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T05:48:05.000Z",
+    "archived": false
+  }
 }

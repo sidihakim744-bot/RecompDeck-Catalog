@@ -1,18 +1,46 @@
 {
   "repository": "Junior-Jones/SimCity-SNES-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"dcc35ccda20bbdc385391a0de05f6add582f05542729fbd528af5cdcbbd99610\"",
+  "fetched_at": "2026-12-11T13:10:46.287Z",
   "tag_name": "v2.0.1",
-  "name": "v2.0.1",
+  "name": "SimCity SNES Static Recomp 2.0.1",
   "published_at": "2026-11-24T14:46:52.000Z",
   "assets": [
     {
       "name": "SimCity-SNES-Static-Recomp-2.0.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2967576,
+      "digest": "sha256:8a6fbbb7bdd24e486d26352bf4aa228ec226c1e6e96fe76639170317ec0006da",
       "browser_download_url": "https://github.com/Junior-Jones/SimCity-SNES-Static-Recomp/releases/download/v2.0.1/SimCity-SNES-Static-Recomp-2.0.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"72e73e3af3ec34a1b71ef44e38abb51d92176988d60cc63fa6b5d3ec8e2f153d\"",
+    "fetched_at": "2026-12-11T07:32:31.654Z",
+    "description": "Static recompilation of SimCity (SNES) for Windows 10 and 11. ROM not included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "60-fps",
+      "c",
+      "cpp",
+      "game-preservation",
+      "mods",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "simcity",
+      "snes",
+      "static-recomp",
+      "static-recompilation",
+      "super-nintendo",
+      "wide-screen",
+      "windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "pushed_at": "2026-11-24T14:46:46.000Z",
+    "archived": false
+  }
 }

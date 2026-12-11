@@ -1,18 +1,36 @@
 {
   "repository": "christianortel/skate2-recompile-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ca2d35ab675766a31cefa6650d194b4c4e34cb8548767107eb262d2870ddeaad\"",
+  "fetched_at": "2026-12-11T13:08:26.753Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Skate 2 PC v0.1.1 — Native Windows launcher",
   "published_at": "2026-10-12T15:22:21.000Z",
   "assets": [
     {
       "name": "Skate2-PC-v0.1.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 23315343,
+      "digest": "sha256:55a1062c6d0e6ed74a1bf291617a60a1b74cdd6c6bdad9366652516ca17bd270",
       "browser_download_url": "https://github.com/christianortel/skate2-recompile-pc/releases/download/v0.1.1/Skate2-PC-v0.1.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5fd16c82f1b5610e084061db408931bf2cdb04210f45c5d50af585439c28cc7c\"",
+    "fetched_at": "2026-12-11T07:26:44.445Z",
+    "description": "Community Windows PC port of Skate 2, built with ReXGlue. Controller support, adjustable rendering quality, and unlocked FPS. Original game files required.",
+    "homepage": "https://github.com/christianortel/skate2-recompile-pc/releases/latest",
+    "license": "MIT",
+    "topics": [
+      "cpp",
+      "game-preservation",
+      "recompilation",
+      "rexglue",
+      "skate2",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-10-12T15:22:21.000Z",
+    "archived": false
+  }
 }

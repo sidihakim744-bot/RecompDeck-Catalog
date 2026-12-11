@@ -1,25 +1,49 @@
 {
   "repository": "tmcleroy/fighters-megamix-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f35d4e558f5124af6d77a4f8bd2ef4a7df0e95db8288cbc3bcf77473963ca7a9\"",
+  "fetched_at": "2026-12-11T13:14:44.993Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "Fighters Megamix Recomp 0.3.1",
   "published_at": "2026-12-02T22:00:37.000Z",
   "assets": [
     {
       "name": "FightersMegamix-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 27264338,
+      "digest": "sha256:d082f85c7300c13e92ce8ac8197f22223a76c2771aa5ef9084221dc8cc22c237",
       "browser_download_url": "https://github.com/tmcleroy/fighters-megamix-recomp/releases/download/v0.3.1/FightersMegamix-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "FightersMegamix-linux-x86_64.tar.gz",
+      "size": 24538767,
+      "digest": "sha256:f2e8aa6d9345400f7d3bb728cad59bc0574ed4968c86a7c01de1342ff8f83774",
+      "browser_download_url": "https://github.com/tmcleroy/fighters-megamix-recomp/releases/download/v0.3.1/FightersMegamix-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "FightersMegamix-macos.zip",
+      "size": 40190213,
+      "digest": "sha256:c76e733edad6cf1248c59c71d1d67edfdabcb246894f684380711a2336d681dd",
+      "browser_download_url": "https://github.com/tmcleroy/fighters-megamix-recomp/releases/download/v0.3.1/FightersMegamix-macos.zip",
+      "platform": "macos"
+    },
+    {
       "name": "FightersMegamix-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 20449378,
+      "digest": "sha256:eca2b32dcdbff22c1074d5b684301ea0a4da79602a083ca41c3a987426352027",
       "browser_download_url": "https://github.com/tmcleroy/fighters-megamix-recomp/releases/download/v0.3.1/FightersMegamix-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"43ef574708a714606c8e95be515958f54f621530635491c592d28b29b5335d2f\"",
+    "fetched_at": "2026-12-11T07:42:21.655Z",
+    "description": "Fighters Megamix (Sega Saturn) native port by static recompilation, on satrecomp. No game is included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T07:51:04.000Z",
+    "archived": false
+  }
 }

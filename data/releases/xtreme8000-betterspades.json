@@ -1,18 +1,45 @@
 {
   "repository": "xtreme8000/BetterSpades",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4b635363c422c09c1bb31143c5c765df868cf4b0e5552b63b26f97da147187a4\"",
+  "fetched_at": "2026-12-11T13:15:39.967Z",
   "tag_name": "v0.1.5",
   "name": "v0.1.5",
   "published_at": "2021-05-14T18:41:51.000Z",
   "assets": [
     {
       "name": "betterspades_win32_v0.1.5.zip",
-      "size": null,
+      "size": 7071164,
       "digest": null,
       "browser_download_url": "https://github.com/xtreme8000/BetterSpades/releases/download/v0.1.5/betterspades_win32_v0.1.5.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"05bc544a49f0e92df948bdcc46a8edc5a03573f03de003d4948e8dbee3b10912\"",
+    "fetched_at": "2026-12-11T13:15:39.967Z",
+    "description": "BetterSpades, an Ace of Spades client targeted at low end systems (GL/ES 1.1). Runs on your grandmother's rig!",
+    "homepage": "https://aos.party/jenkins/job/BetterSpades/",
+    "license": "GPL-3.0",
+    "topics": [
+      "075",
+      "076",
+      "ace-of-spades",
+      "aos",
+      "betterspades",
+      "enet",
+      "game",
+      "linux",
+      "macos",
+      "multiplayer",
+      "open-source",
+      "openal",
+      "opengl",
+      "voxel",
+      "voxlap",
+      "windows"
+    ],
+    "pushed_at": "2025-07-30T16:18:47.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "wootbeer/gvrecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1a5b7ba1fa597def2b7d99e1f2434f2ff8d6faf378b499010dd1fb4498425c8c\"",
+  "fetched_at": "2026-12-11T13:15:24.642Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "0.1.2",
   "published_at": "2026-12-03T23:39:39.000Z",
   "assets": [
     {
       "name": "GunValkyrieRecomp-v0.1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9911278,
+      "digest": "sha256:dc8d7b592034b1f3b7f70fdbd84670cfdaef974ad5e3cd201b6c65c521b6ec96",
       "browser_download_url": "https://github.com/wootbeer/gvrecomp/releases/download/v0.1.2/GunValkyrieRecomp-v0.1.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "GunValkyrieRecomp-v0.1.2-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9857362,
+      "digest": "sha256:5e9d8f841a2e201f1095a6357594813034f5f20950cb3bf3646ff5d637fa828e",
       "browser_download_url": "https://github.com/wootbeer/gvrecomp/releases/download/v0.1.2/GunValkyrieRecomp-v0.1.2-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f9af306722b26d8b34c24a83428c0462c94dad258c97f917b82c0d3426d0ae67\"",
+    "fetched_at": "2026-12-11T13:15:24.642Z",
+    "description": "GunValkyrie Recomp PC Port",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T16:13:01.000Z",
+    "archived": false
+  }
 }

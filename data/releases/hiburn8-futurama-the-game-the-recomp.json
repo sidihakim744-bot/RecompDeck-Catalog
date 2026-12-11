@@ -1,18 +1,35 @@
 {
   "repository": "hiburn8/Futurama-The-Game-The-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"757f079548d1eda998097b8db0e750d2144c5c3068cc3a611a563739842b7bb8\"",
+  "fetched_at": "2026-12-11T13:10:03.430Z",
   "tag_name": "v1.8.0",
-  "name": "v1.8.0",
+  "name": "v1.8.0 - A Super-Ultrawide Piece of Garbage",
   "published_at": "2026-11-06T11:54:48.000Z",
   "assets": [
     {
       "name": "FuturamaRecomp-v1.8.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2414737,
+      "digest": "sha256:8e58a4269a9e790597e5a8341f9cbb2419c058994e9f97d0df45b1261537b208",
       "browser_download_url": "https://github.com/hiburn8/Futurama-The-Game-The-Recomp/releases/download/v1.8.0/FuturamaRecomp-v1.8.0-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "FuturamaRecomp-v1.8.0-linux-x64.tar.gz",
+      "size": 9119544,
+      "digest": "sha256:94f246505541a55cd3f91b11428f9c54ddce0757f62228d0e520c781a10aeb99",
+      "browser_download_url": "https://github.com/hiburn8/Futurama-The-Game-The-Recomp/releases/download/v1.8.0/FuturamaRecomp-v1.8.0-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3e8b7a8be10e76b1b87bf7aab8fc1274cdbf5e2b6f2262e2a18d26b07abd3684\"",
+    "fetched_at": "2026-12-11T07:30:45.220Z",
+    "description": "The 2003 Futurama Xbox game, rebuilt to run natively on Windows. Bring your own disc!",
+    "homepage": null,
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-11-08T11:53:07.000Z",
+    "archived": false
+  }
 }

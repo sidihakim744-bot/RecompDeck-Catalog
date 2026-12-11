@@ -1,18 +1,38 @@
 {
   "repository": "bassobr/Far-Cry-Instincts-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7aa2472c1646555ae174e933a2509764243c1631d7eecbc38a4c8a4d6f3ca946\"",
+  "fetched_at": "2026-12-11T13:08:00.421Z",
   "tag_name": "v0.9.1",
   "name": "v0.9.1",
   "published_at": "2026-11-13T18:24:13.000Z",
   "assets": [
     {
       "name": "FarCryInstincts-Recomp-v0.9.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 65966503,
+      "digest": "sha256:b67fe72ae638a7e330f0ba11bc0075c51ef075010ad94862da3db1aa82611d8a",
       "browser_download_url": "https://github.com/bassobr/Far-Cry-Instincts-Recomp/releases/download/v0.9.1/FarCryInstincts-Recomp-v0.9.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a48e6fa1e92c6f19393babf53a4b36a6e7d66c3a2289298942936f307493324b\"",
+    "fetched_at": "2026-12-11T07:25:37.137Z",
+    "description": "Static recompilation of the original Xbox Far Cry Instincts into a native Windows x64 executable (Direct3D 11). Bring your own copy of the game; no game files included.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "direct3d11",
+      "far-cry",
+      "far-cry-instincts",
+      "original-xbox",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "steam-deck",
+      "xbox"
+    ],
+    "pushed_at": "2026-11-16T12:21:20.000Z",
+    "archived": false
+  }
 }

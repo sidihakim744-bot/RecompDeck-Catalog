@@ -1,18 +1,41 @@
 {
   "repository": "LittleBitUA/DPRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1d379282dd40230bcf65719a427353bcfa744f42d73f24d2f560d7ccf83c159a\"",
+  "fetched_at": "2026-12-11T13:11:12.545Z",
   "tag_name": "v2.0.14",
-  "name": "v2.0.14",
+  "name": "Deadly Premonition Recompilation 2.0.14",
   "published_at": "2026-10-03T19:32:08.000Z",
   "assets": [
     {
       "name": "DPRecomp-2.0.14-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 46811589,
+      "digest": "sha256:3d26da25ff910cc2c41b4d2f7d5a8d6c17f6a3e4e2a9a29d2e4afee5e38b75fe",
       "browser_download_url": "https://github.com/LittleBitUA/DPRecomp/releases/download/v2.0.14/DPRecomp-2.0.14-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5b28f798898f6f4f0bce0621d20367d7e0e216f2293064d15c09391eb4b3cc7d\"",
+    "fetched_at": "2026-12-11T07:33:34.567Z",
+    "description": "Deadly Premonition (Xbox 360) native PC port by static recompilation - v2.0.14: native DirectX 12 renderer ready for testing (up to 4x internal resolution); 60 FPS, mouse look, keyboard driving, FSR 3, ISO installer, PAL + USA",
+    "homepage": "https://github.com/LittleBitUA/DPRecomp/releases/latest",
+    "license": "MIT",
+    "topics": [
+      "access-games",
+      "d3d12",
+      "deadly-premonition",
+      "horror-game",
+      "native-port",
+      "pc-port",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "swery",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-11-18T12:33:36.000Z",
+    "archived": false
+  }
 }

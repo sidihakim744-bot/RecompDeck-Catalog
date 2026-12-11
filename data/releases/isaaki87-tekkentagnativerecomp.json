@@ -1,18 +1,42 @@
 {
   "repository": "Isaaki87/TekkenTagNativeRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d889d8727b0d7b8505487dcbf279708be591e6ac95c405bbca31f13ad1ad2f89\"",
+  "fetched_at": "2026-12-11T13:10:18.006Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "Tekken Tag Native Recomp v0.2.1",
   "published_at": "2026-12-05T10:07:14.000Z",
   "assets": [
     {
       "name": "TekkenTagNativeRecomp-v0.2.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7748190,
+      "digest": "sha256:7bfa95d8f11ed63c6ead7d6ecc42e9b1aff789aadce49f7c5fbd6d0898997311",
       "browser_download_url": "https://github.com/Isaaki87/TekkenTagNativeRecomp/releases/download/v0.2.1/TekkenTagNativeRecomp-v0.2.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d3e876bac9c1126229bed2a85ee6449978026cf49eb23b006fe2d68ad1e217d0\"",
+    "fetched_at": "2026-12-11T07:31:20.739Z",
+    "description": "Native static recompilation of Tekken Tag Tournament (PS2), focused on accuracy, performance and portability.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "cpp",
+      "game-preservation",
+      "handheld-gaming",
+      "native-port",
+      "native-ports",
+      "performance",
+      "ps2",
+      "recompilation",
+      "static-recompilation",
+      "tekken",
+      "tekken-tag-tournament",
+      "vulkan",
+      "webgpu"
+    ],
+    "pushed_at": "2026-12-05T10:07:14.000Z",
+    "archived": false
+  }
 }

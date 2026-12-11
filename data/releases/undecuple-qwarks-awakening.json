@@ -1,18 +1,46 @@
 {
   "repository": "undecuple/qwarks-awakening",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"dd86eaf98880d7c9398d5cbec8ee1734e4e12b29dc8c506423bb4e2bbf1a7c23\"",
+  "fetched_at": "2026-12-11T13:14:58.708Z",
   "tag_name": "launcher-v0.4.2",
-  "name": "launcher-v0.4.2",
+  "name": "Launcher v0.4.2",
   "published_at": "2026-12-02T16:04:52.000Z",
   "assets": [
     {
       "name": "Qwarks-Awakening-0.4.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 162080073,
+      "digest": "sha256:c44743c78f5f0570c43f39308ca55a8aa378a07979c60bacc09af98727d22f26",
       "browser_download_url": "https://github.com/undecuple/qwarks-awakening/releases/download/launcher-v0.4.2/Qwarks-Awakening-0.4.2-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "qwarks-awakening-launcher-0.4.2-x86_64.AppImage",
+      "size": 10541560,
+      "digest": "sha256:6bd1b7f7bdf0e7597853a3f306edb6f5840e743e179a2926393a14f2ed94ed21",
+      "browser_download_url": "https://github.com/undecuple/qwarks-awakening/releases/download/launcher-v0.4.2/qwarks-awakening-launcher-0.4.2-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d39d44018f65f746646e634769d52883d231dfceda4d304ad77ccf3999302164\"",
+    "fetched_at": "2026-12-11T07:42:51.503Z",
+    "description": "Qwark's Awakening: Ratchet & Clank (PS3) // Unofficial PC Port (static recompilation). Early work, not playable yet: in scripted runs from saves, All 4 One reaches its first eight locations; Tools of Destruction was played by hand from its first level.",
+    "homepage": "https://undecuple.github.io/qwarks-awakening/",
+    "license": "MIT",
+    "topics": [
+      "ai-assisted",
+      "direct3d12",
+      "game-port",
+      "ps3",
+      "ps3recomp",
+      "ratchet-and-clank",
+      "recompilation",
+      "static-recompilation",
+      "tools-of-destruction",
+      "windows"
+    ],
+    "pushed_at": "2026-12-07T20:20:53.000Z",
+    "archived": false
+  }
 }

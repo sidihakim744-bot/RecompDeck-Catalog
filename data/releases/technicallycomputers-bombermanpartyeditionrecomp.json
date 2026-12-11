@@ -1,18 +1,42 @@
 {
   "repository": "TechnicallyComputers/BombermanPartyEditionRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e1782452497255ca7d6c5272cd18238eb41821eb310bf6fad3a4e304b5057fa4\"",
+  "fetched_at": "2026-12-11T13:14:20.138Z",
   "tag_name": "v0.3.18",
-  "name": "v0.3.18",
+  "name": "Bomberman Party Edition Recompiled v0.3.18",
   "published_at": "2026-10-01T06:16:27.000Z",
   "assets": [
     {
       "name": "bpe-0.3.18-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30996808,
+      "digest": "sha256:59dd36c374b5c6b421c9b57d23784800ab2050790a4b27310f90d4ef7dfe6dc3",
       "browser_download_url": "https://github.com/TechnicallyComputers/BombermanPartyEditionRecomp/releases/download/v0.3.18/bpe-0.3.18-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "bpe-0.3.18-linux-x64.zip",
+      "size": 53541654,
+      "digest": "sha256:ad1394b036bd693de22b02704d3dd8f6aa57af92857c9002d97ce4d78ecd4010",
+      "browser_download_url": "https://github.com/TechnicallyComputers/BombermanPartyEditionRecomp/releases/download/v0.3.18/bpe-0.3.18-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "bpe-0.3.18-macos-arm64.zip",
+      "size": 28531920,
+      "digest": "sha256:3c794fad48cc7966510a404cfd793281928559421bd877ef69ee82ed6f5f3588",
+      "browser_download_url": "https://github.com/TechnicallyComputers/BombermanPartyEditionRecomp/releases/download/v0.3.18/bpe-0.3.18-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"feb0b710a3603c3ad7565229fae7a5e275f4630610b9a42cbe07fa82b70a0ef5\"",
+    "fetched_at": "2026-12-11T07:41:19.528Z",
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-10T07:57:04.000Z",
+    "archived": false
+  }
 }

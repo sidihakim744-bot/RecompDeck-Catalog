@@ -1,18 +1,28 @@
 {
   "repository": "DomazinUS/RaceWave46",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"94fc3d30a70a669a4040b22ce1c42cf6a79d0e52d88fa38c0379c898f9751d7c\"",
+  "fetched_at": "2026-12-11T13:09:01.687Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "RaceWave46 v1.0.0",
   "published_at": "2026-09-16T19:07:29.000Z",
   "assets": [
     {
       "name": "RaceWave46-Windows-x64-v1.0.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 35768574,
+      "digest": "sha256:f77f3cc10f2dc3db56992480b6906b48bfa1fd1ef614818d039ae86293135028",
       "browser_download_url": "https://github.com/DomazinUS/RaceWave46/releases/download/v1.0.0/RaceWave46-Windows-x64-v1.0.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"05a42aa6f0eb930c10ffe46252b58024b361f21bf2b629e3ea28b4a487052ecf\"",
+    "fetched_at": "2026-12-11T07:28:07.391Z",
+    "description": "An AI-assisted Wave Race 64 recompilation for Windows, with modern graphics and expanded local multiplayer.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-20T01:37:00.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,44 @@
 {
   "repository": "AquariaOSE/Aquaria",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e7067f8020071ea4e253db262d183a67bd38b7d3f631e3dfd861c8ac1508cba6\"",
+  "fetched_at": "2026-12-11T13:07:49.155Z",
   "tag_name": "OSE-v1.002",
-  "name": "OSE-v1.002",
+  "name": "AquariaOSE v1.002",
   "published_at": "2022-03-30T18:56:15.000Z",
   "assets": [
     {
       "name": "Aquaria_update_win32.zip",
-      "size": null,
+      "size": 3471190,
       "digest": null,
       "browser_download_url": "https://github.com/AquariaOSE/Aquaria/releases/download/OSE-v1.002/Aquaria_update_win32.zip",
       "platform": "windows"
     },
     {
       "name": "Aquaria_update_linux.tar.gz",
-      "size": null,
+      "size": 8290065,
       "digest": null,
       "browser_download_url": "https://github.com/AquariaOSE/Aquaria/releases/download/OSE-v1.002/Aquaria_update_linux.tar.gz",
       "platform": "linux"
     },
     {
       "name": "Aquaria_update_macosx.zip",
-      "size": null,
+      "size": 6617077,
       "digest": null,
       "browser_download_url": "https://github.com/AquariaOSE/Aquaria/releases/download/OSE-v1.002/Aquaria_update_macosx.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cac329b7fe53de430e1108a5531da5446c2faf3258496d02188761dfddfc3fcb\"",
+    "fetched_at": "2026-12-11T07:25:08.966Z",
+    "description": "Aquaria open source, forked from icculus.org due to inactivity. Has many enhancements compared to the original version.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "game"
+    ],
+    "pushed_at": "2026-11-15T19:11:24.000Z",
+    "archived": false
+  }
 }

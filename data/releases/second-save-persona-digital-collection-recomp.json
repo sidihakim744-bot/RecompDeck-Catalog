@@ -1,18 +1,42 @@
 {
   "repository": "second-save/persona-digital-collection-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5c8926fb6ab7554ca06afadfc446c41958acfdc2161d941009aed7992380ff35\"",
+  "fetched_at": "2026-12-11T13:13:39.667Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Persona Digital Collection v1.0 — Recomp by Second Save",
   "published_at": "2026-11-18T09:41:09.000Z",
   "assets": [
     {
       "name": "PersonaDC-1.0.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10782499,
+      "digest": "sha256:b817bd050afd7e353a1cd9e617f3f534df75faf3849ced4ecfba590d4363f2d0",
       "browser_download_url": "https://github.com/second-save/persona-digital-collection-recomp/releases/download/v1.0.0/PersonaDC-1.0.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "PersonaDC-1.0.0-Linux-x64.tar.gz",
+      "size": 10881877,
+      "digest": "sha256:79a09454dfd31481bf8ce56cf89448b1e64affb29867811eee0bbffd53ae49ce",
+      "browser_download_url": "https://github.com/second-save/persona-digital-collection-recomp/releases/download/v1.0.0/PersonaDC-1.0.0-Linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "PersonaDC-1.0.0-macOS.zip",
+      "size": 16102228,
+      "digest": "sha256:e9efb8183599b9ee6bc205cd5f5be23e8a2ee314e2f538cd83edac79a346f05a",
+      "browser_download_url": "https://github.com/second-save/persona-digital-collection-recomp/releases/download/v1.0.0/PersonaDC-1.0.0-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"50a2b2b96a2e16ec9628a7e9a4e273de5321cdfc072f3c0dd36fab04edc12a7f\"",
+    "fetched_at": "2026-12-11T07:39:40.594Z",
+    "description": "Static recompilation + English translation of Megami Ibunroku Persona Digital Collection (1998, Director 5) for macOS, Linux and Windows. No game data included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-18T11:24:12.000Z",
+    "archived": false
+  }
 }

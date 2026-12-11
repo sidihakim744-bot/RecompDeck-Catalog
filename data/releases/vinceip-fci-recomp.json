@@ -1,18 +1,28 @@
 {
   "repository": "VinceIP/fci-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5b573a7944fe2ed8d713087c096da7c08b1ce2d22a2bde035d75ec025b6c5be7\"",
+  "fetched_at": "2026-12-11T13:15:05.933Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "fci-recomp 0.4.0",
   "published_at": "2026-12-04T03:37:05.000Z",
   "assets": [
     {
       "name": "fci-recomp-0.4.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 97320986,
+      "digest": "sha256:a4ef01089f4796d46622551a0f3e439a2a6238c3adc5cbfb6e9be00c698dd14c",
       "browser_download_url": "https://github.com/VinceIP/fci-recomp/releases/download/v0.4.0/fci-recomp-0.4.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"640ee6562536dc3a7c01d6af4e451cfc6436b67dd7039f126ae5184a93bd622c\"",
+    "fetched_at": "2026-12-11T07:43:08.303Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-04T03:36:57.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "projectarchangelrecomped/RecompHeroes",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a6918e894217531912761596df80e0011480bf4c89f03afca1994d764eba7c26\"",
+  "fetched_at": "2026-12-11T13:13:00.312Z",
   "tag_name": "v0.9.5",
   "name": "v0.9.5",
   "published_at": "2026-12-08T23:23:32.000Z",
   "assets": [
     {
       "name": "SonicHeroes-PC.zip",
-      "size": null,
-      "digest": null,
+      "size": 50861476,
+      "digest": "sha256:51b57d264a47c472ee522436ae8333947613b8cd6d3a48cf569a84156b47ba25",
       "browser_download_url": "https://github.com/projectarchangelrecomped/RecompHeroes/releases/download/v0.9.5/SonicHeroes-PC.zip",
       "platform": "windows"
     },
     {
       "name": "SonicHeroes-Linux.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 43229216,
+      "digest": "sha256:82ac196c9ca9d2e483fdb3ad353e7de26fc00f03738850993080cb896f1d760c",
       "browser_download_url": "https://github.com/projectarchangelrecomped/RecompHeroes/releases/download/v0.9.5/SonicHeroes-Linux.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3f83e36ab7f8f53e0ca0fbeb1bdc175315d9233a0b27738363993c001f9de2bd\"",
+    "fetched_at": "2026-12-11T07:38:02.061Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T12:14:48.000Z",
+    "archived": false
+  }
 }

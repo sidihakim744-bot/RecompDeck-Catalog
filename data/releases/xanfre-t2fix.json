@@ -1,18 +1,28 @@
 {
   "repository": "Xanfre/T2Fix",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c5e2bd1a4a27b7b6bba7b708f80bf178c92f1957a0d6d2ca8b9756ae8bf96a95\"",
+  "fetched_at": "2026-12-11T13:15:31.812Z",
   "tag_name": "v1.29-2026-11-24",
-  "name": "v1.29-2026-11-24",
+  "name": "1.29 (2026-11-24)",
   "published_at": "2026-11-25T04:45:46.000Z",
   "assets": [
     {
       "name": "T2Fix_1.29-2026-11-24_with_mods.exe",
-      "size": null,
-      "digest": null,
+      "size": 198870919,
+      "digest": "sha256:a76ff33f21d0aaf2a59c9ea46b486661a59377445c5b424855b9257a20454547",
       "browser_download_url": "https://github.com/Xanfre/T2Fix/releases/download/v1.29-2026-11-24/T2Fix_1.29-2026-11-24_with_mods.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"acc087648224816b27fc6d7644c73734062fff5f6875748caf271e8a529371cc\"",
+    "fetched_at": "2026-12-11T13:15:31.812Z",
+    "description": "A Thief II: The Metal Age patcher and installer",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-25T04:45:46.000Z",
+    "archived": false
+  }
 }

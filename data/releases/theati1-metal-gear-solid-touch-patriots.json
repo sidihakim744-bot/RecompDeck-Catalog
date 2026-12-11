@@ -1,25 +1,46 @@
 {
   "repository": "TheAti1/metal-gear-solid-touch-patriots",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6d1e47a7ee1f50b6a0a77bc1746ea69f5ab9a5edc6b672087c6b8eb994b3ae05\"",
+  "fetched_at": "2026-12-11T13:14:29.371Z",
   "tag_name": "v1.2.1",
-  "name": "v1.2.1",
+  "name": "Patriots PC 1.2.1 · Verified Windows build",
   "published_at": "2026-11-21T12:29:58.000Z",
   "assets": [
     {
-      "name": "MGS_Touch_Patriots_PC_v1.2.1_Guncelleme.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/TheAti1/metal-gear-solid-touch-patriots/releases/download/v1.2.1/MGS_Touch_Patriots_PC_v1.2.1_Guncelleme.zip",
+      "name": "MGS_Touch_Patriots_PC_v1.2.1.zip",
+      "size": 277509071,
+      "digest": "sha256:aacf7d1bc949128a2b7bbf1ab5426745c6b320aa2d69be8a9cf198525996a63f",
+      "browser_download_url": "https://github.com/TheAti1/metal-gear-solid-touch-patriots/releases/download/v1.2.1/MGS_Touch_Patriots_PC_v1.2.1.zip",
       "platform": "windows"
     },
     {
-      "name": "MGS_Touch_Patriots_Android.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/TheAti1/metal-gear-solid-touch-patriots/releases/download/v1.2.1/MGS_Touch_Patriots_Android.apk",
-      "platform": "android"
+      "name": "MGS_Touch_Patriots_PC_v1.2.1_Guncelleme.zip",
+      "size": 16603129,
+      "digest": "sha256:4777031c9b1483075d7c043acca73b63cfd58e5ff6a2c04e1b9678e2858dd815",
+      "browser_download_url": "https://github.com/TheAti1/metal-gear-solid-touch-patriots/releases/download/v1.2.1/MGS_Touch_Patriots_PC_v1.2.1_Guncelleme.zip",
+      "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bb6bab60b73d56f316df897fd5d4fa2f87f70a0deea227287f15b4cc69ff030d\"",
+    "fetched_at": "2026-12-11T07:41:42.105Z",
+    "description": "Metal Gear Solid Touch for Windows x64 · AOT iOS port, independent launcher/game language packs, keyboard/gamepad controls and Discord Rich Presence.",
+    "homepage": "https://www.patriotsceviri.com.tr/",
+    "license": "GPL-3.0",
+    "topics": [
+      "aot",
+      "decompilation",
+      "discord-rich-presence",
+      "gamepad",
+      "localization",
+      "metal-gear-solid",
+      "metal-gear-solid-touch",
+      "pc-port",
+      "turkish",
+      "windows"
+    ],
+    "pushed_at": "2026-11-21T12:29:56.000Z",
+    "archived": false
+  }
 }

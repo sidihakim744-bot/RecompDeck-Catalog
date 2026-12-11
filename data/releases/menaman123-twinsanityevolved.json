@@ -1,18 +1,42 @@
 {
   "repository": "menaman123/TwinsanityEvolved",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f34a6a95b95cf2138f72f4ffe961f26900618f44715e5a32be2dc386c90102fc\"",
+  "fetched_at": "2026-12-11T13:11:37.035Z",
   "tag_name": "v0.9.3",
-  "name": "v0.9.3",
+  "name": "TwinsanityEvolved v0.9.3",
   "published_at": "2026-11-05T03:56:18.000Z",
   "assets": [
     {
       "name": "twinsanityevolved-launcher-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 45008091,
+      "digest": "sha256:6c7f4e7267bd6dcae914d05e00f479a62566df599ac50024d41617a77889e142",
       "browser_download_url": "https://github.com/menaman123/TwinsanityEvolved/releases/download/v0.9.3/twinsanityevolved-launcher-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "twinsanityevolved-launcher-linux-x86_64.AppImage",
+      "size": 32594424,
+      "digest": "sha256:7af0034725f2cf030b03ea7bc947cec8a0ec3a801d0ec0d4cb095094a190bafc",
+      "browser_download_url": "https://github.com/menaman123/TwinsanityEvolved/releases/download/v0.9.3/twinsanityevolved-launcher-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "twinsanityevolved-launcher-macos-arm64.dmg",
+      "size": 25787146,
+      "digest": "sha256:e5f987fff1285796a1b27c4f16bcf9f1139ab98ceaa2691618236767fbb3446b",
+      "browser_download_url": "https://github.com/menaman123/TwinsanityEvolved/releases/download/v0.9.3/twinsanityevolved-launcher-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"96ac673fba01c3be20b24b7a213655ea334a9b3d0d372c67c4ffea126ce8eb38\"",
+    "fetched_at": "2026-12-11T07:34:34.968Z",
+    "description": "PC Port of Crash Twinsanity",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-05T03:32:50.000Z",
+    "archived": false
+  }
 }

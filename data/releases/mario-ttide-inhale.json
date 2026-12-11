@@ -1,18 +1,35 @@
 {
   "repository": "mario-ttide/Inhale",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7f0788238094b2ff3630f975c4452e023915c7443812b0fb727f87327964a9b8\"",
+  "fetched_at": "2026-12-11T13:11:25.561Z",
   "tag_name": "v0.8.2",
-  "name": "v0.8.2",
+  "name": "Inhale v0.8.2",
   "published_at": "2026-12-04T14:34:52.000Z",
   "assets": [
     {
       "name": "Inhale-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 285027594,
+      "digest": "sha256:da4e9d0ddd57bcf981487490aab9de28f38aafd511e8be6fcafdf160815142f6",
       "browser_download_url": "https://github.com/mario-ttide/Inhale/releases/download/v0.8.2/Inhale-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Inhale-x86_64.AppImage",
+      "size": 247499256,
+      "digest": "sha256:b34fd873679f7729de75318c9080b9755b125ee7f24ed650b585d0750ff91749",
+      "browser_download_url": "https://github.com/mario-ttide/Inhale/releases/download/v0.8.2/Inhale-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"697c6c9cc151c82a94c89a753ccb7f0a73c92d6e79d7e20d38cb4d1f60c96673\"",
+    "fetched_at": "2026-12-11T07:34:06.901Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-04T15:38:39.000Z",
+    "archived": false
+  }
 }

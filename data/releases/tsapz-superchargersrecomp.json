@@ -1,18 +1,37 @@
 {
   "repository": "tsapZ/SuperChargersRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.9.0-beta.7",
-  "name": "v0.9.0-beta.7",
-  "published_at": "2026-12-10T09:03:13.000Z",
+  "fetched_at": "2026-12-11T13:14:52.567Z",
+  "tag_name": "v0.9.0-beta.8",
+  "name": "SuperChargers Recompiled 0.9.0-beta.8",
+  "published_at": "2026-12-11T09:34:15.000Z",
   "assets": [
     {
-      "name": "SuperChargersRecompSetup-0.9.0-beta.7.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.9.0-beta.7/SuperChargersRecompSetup-0.9.0-beta.7.exe",
+      "name": "SuperChargersRecompSetup-0.9.0-beta.8.exe",
+      "size": 55012323,
+      "digest": "sha256:3b0508ea1274e70bc054d4405cc9df9d97aeb580b96952284d79284c92dcaf0e",
+      "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.9.0-beta.8/SuperChargersRecompSetup-0.9.0-beta.8.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"82486fb39060b63bd62dad30ab983eaa80efc67900ce376564087f6b8e878d8c\"",
+    "fetched_at": "2026-12-11T07:42:37.725Z",
+    "description": "Unofficial native Windows port of Skylanders: SuperChargers (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "pc-port",
+      "portal-of-power",
+      "recompilation",
+      "rexglue",
+      "skylanders",
+      "static-recompilation",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-10T09:03:12.000Z",
+    "archived": false
+  }
 }

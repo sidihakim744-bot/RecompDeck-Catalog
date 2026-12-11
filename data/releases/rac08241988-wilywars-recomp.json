@@ -1,18 +1,28 @@
 {
   "repository": "rac08241988/WilyWars-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"afd0702e605fe14d03bf47f457983620ff17b02c6a31455a80919f59086b9f94\"",
+  "fetched_at": "2026-12-11T13:13:06.683Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "v1.0.1 — real-stage widescreen",
   "published_at": "2026-11-16T06:40:56.000Z",
   "assets": [
     {
       "name": "WilyWars-GenesisRecomp-windows-x64-v1.0.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 24288946,
+      "digest": "sha256:dcd3bd518993843b7c4f65e7cf1320a7e9b050b683b529ea66cd025f85b43a7f",
       "browser_download_url": "https://github.com/rac08241988/WilyWars-Recomp/releases/download/v1.0.1/WilyWars-GenesisRecomp-windows-x64-v1.0.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6d43f844549736e68fd3963be5f46093f55dbfc1857377b6f5c51a61906a2033\"",
+    "fetched_at": "2026-12-11T07:38:18.943Z",
+    "description": "Unofficial Windows PC port of Mega Man: The Wily Wars (Genesis). You supply your own ROM.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-16T06:40:44.000Z",
+    "archived": false
+  }
 }

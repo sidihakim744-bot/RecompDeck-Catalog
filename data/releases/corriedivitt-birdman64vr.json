@@ -1,25 +1,28 @@
 {
   "repository": "CorrieDivitt/Birdman64VR",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b6262950fc33e1d43002323106450f27eefe14e795360f856936dcb4c1be02f5\"",
+  "fetched_at": "2026-12-11T13:08:33.625Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "Birdman64 VR v1.0.0",
   "published_at": "2026-11-19T01:53:44.000Z",
   "assets": [
     {
       "name": "Birdman64VR-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 67990456,
+      "digest": "sha256:ae9bd1815a9661816790b6f1d33b1974fa2d18a79851ea0a77bf6ae3d3eb7e8d",
       "browser_download_url": "https://github.com/CorrieDivitt/Birdman64VR/releases/download/v1.0.0/Birdman64VR-windows-x64.zip",
       "platform": "windows"
-    },
-    {
-      "name": "birdman64-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/CorrieDivitt/Birdman64VR/releases/download/v1.0.0/birdman64-linux-x64.tar.gz",
-      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1438c88c0159a20c0a4304449647f46b1c36abbb15e01dcb6d74fbe3f40f8cbb\"",
+    "fetched_at": "2026-12-11T07:27:01.097Z",
+    "description": "Birdman64 experimental VR implementation",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-19T01:47:35.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,48 @@
 {
   "repository": "saulob/geometry-wars-retro-evolved-2-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"404a2b113dea00979f9d77676324ddb99ca0ef65187ed0e7b21dd66dcfd53847\"",
+  "fetched_at": "2026-12-11T13:13:36.058Z",
   "tag_name": "v0.6.1",
-  "name": "v0.6.1",
+  "name": "Geometry Wars: Retro Evolved 2 Recompiled v0.6.1",
   "published_at": "2026-10-25T18:56:40.000Z",
   "assets": [
     {
       "name": "GeometryWarsRetroEvolved2-v0.6.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9627860,
+      "digest": "sha256:7a3862ab73e5f5d9536d58c5eb9c15cad89a492d9266d6ae399089140d1b5b08",
       "browser_download_url": "https://github.com/saulob/geometry-wars-retro-evolved-2-recompiled/releases/download/v0.6.1/GeometryWarsRetroEvolved2-v0.6.1-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "GeometryWarsRetroEvolved2Recompiled-v0.6.1-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 11041088,
+      "digest": "sha256:15f9b5160b778bd9cd67c1ef94e95fd6831e276459b185155144f38f6d0cc7ed",
       "browser_download_url": "https://github.com/saulob/geometry-wars-retro-evolved-2-recompiled/releases/download/v0.6.1/GeometryWarsRetroEvolved2Recompiled-v0.6.1-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f06326ecad76b271e25f0a58d3a547f8cb1b4b152d8d5aca6b54d5157d7381e1\"",
+    "fetched_at": "2026-12-11T07:39:30.757Z",
+    "description": "Geometry Wars: Retro Evolved 2 native PC port via static recompilation, with TRG launcher, high frame rates, local achievements and offline leaderboards",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "decomp",
+      "decompilation",
+      "game",
+      "geometry-wars",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rexglue-recomp",
+      "static-recompilation",
+      "xbla",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-10-27T00:06:10.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "gothamor/gta-vcs-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"48646c3cd0cb9c87f888e19c3071ca2eb508a83724ab50377854199fefb9dd6a\"",
+  "fetched_at": "2026-12-11T13:09:49.764Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "GTA Vice City Stories Launcher v0.3.0",
   "published_at": "2026-11-14T13:15:02.000Z",
   "assets": [
     {
       "name": "VCS-Recomp-0.3.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 84818996,
+      "digest": "sha256:d0ac6f61dbfc407f8e7b2ffa976f009785614673d093848bdcb5b5f5d0faa805",
       "browser_download_url": "https://github.com/gothamor/gta-vcs-recomp/releases/download/v0.3.0/VCS-Recomp-0.3.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "VCS-Recomp-0.3.0-x86_64.AppImage",
+      "size": 38275576,
+      "digest": "sha256:6466c8c9ec4f5e5f43f02129e46b04b63ce7abc16299d1dae43cc077035fc345",
+      "browser_download_url": "https://github.com/gothamor/gta-vcs-recomp/releases/download/v0.3.0/VCS-Recomp-0.3.0-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "VCS-Recomp-0.3.0-macos-arm64.dmg",
+      "size": 46833918,
+      "digest": "sha256:69eb75aa2c886f635606cbc8763c76ebaf6e2ade891c5b578a72cf9130ac263d",
+      "browser_download_url": "https://github.com/gothamor/gta-vcs-recomp/releases/download/v0.3.0/VCS-Recomp-0.3.0-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d23f56170aca9adc7d194856104fb7138845c1cee6ae88516c9db415d653c0b7\"",
+    "fetched_at": "2026-12-11T07:30:09.765Z",
+    "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-27T01:16:53.000Z",
+    "archived": false
+  }
 }

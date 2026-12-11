@@ -1,18 +1,53 @@
 {
   "repository": "PeterRichardsonGolf/Halo-CE-Arena-Evolved",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"56eea226134d0ed24b5e2199609ae10773a23a80968ddcc31970a965daf1a457\"",
+  "fetched_at": "2026-12-11T13:12:50.863Z",
   "tag_name": "v1.0.0-rc11.2",
-  "name": "v1.0.0-rc11.2",
+  "name": "Arena Evolved 1.0.0-rc11.2",
   "published_at": "2026-12-07T15:37:38.000Z",
   "assets": [
     {
       "name": "arena-evolved-1.0.0-rc11.2-windows64.zip",
-      "size": null,
-      "digest": null,
+      "size": 131054515,
+      "digest": "sha256:6d86d7c26210c2242084ec8534d37d7d20a611dac88b9c25c04447f55794bdc3",
       "browser_download_url": "https://github.com/PeterRichardsonGolf/Halo-CE-Arena-Evolved/releases/download/v1.0.0-rc11.2/arena-evolved-1.0.0-rc11.2-windows64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "arena-evolved-1.0.0-rc11.2-linux64.zip",
+      "size": 115931932,
+      "digest": "sha256:c489d7566e263c7204550c17cee2d4fa4ed215c22bcd4bb1b59a03b1897d0399",
+      "browser_download_url": "https://github.com/PeterRichardsonGolf/Halo-CE-Arena-Evolved/releases/download/v1.0.0-rc11.2/arena-evolved-1.0.0-rc11.2-linux64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"85063365a400404aa7d5267f3ac6e0c2060801ea1bc63a2e7ed5ee5ec93e4772\"",
+    "fetched_at": "2026-12-11T07:37:38.880Z",
+    "description": "Halo CE: Arena Evolved — releases and issue tracker. Halo: Combat Evolved with modern quality of life, on any PC.",
+    "homepage": "https://arenaevolved.com/",
+    "license": "AGPL-3.0",
+    "topics": [
+      "arena-shooter",
+      "bots",
+      "decompilation",
+      "fps",
+      "game-port",
+      "halo",
+      "halo-ce",
+      "halo-combat-evolved",
+      "lan-party",
+      "linux",
+      "macos",
+      "mcc",
+      "multiplayer",
+      "opence",
+      "split-screen",
+      "steam-workshop",
+      "windows"
+    ],
+    "pushed_at": "2026-12-07T19:25:26.000Z",
+    "archived": false
+  }
 }

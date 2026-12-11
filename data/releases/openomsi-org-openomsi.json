@@ -1,25 +1,42 @@
 {
   "repository": "openOMSI-org/openOMSI",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"94ebf50de33a244adca27c1999a0f30f71d4a7edf9c6094dd46dfb0e2bf1b54a\"",
+  "fetched_at": "2026-12-11T13:12:33.939Z",
   "tag_name": "v0.3.52",
-  "name": "v0.3.52",
+  "name": "openOMSI 0.3.52",
   "published_at": "2026-11-07T23:04:18.000Z",
   "assets": [
     {
       "name": "openOMSI-0.3.52-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 166493699,
+      "digest": "sha256:b36d8b8f8774b698fc86af95b6afba1a37770b752aeff44ebe793c585f7c4591",
       "browser_download_url": "https://github.com/openOMSI-org/openOMSI/releases/download/v0.3.52/openOMSI-0.3.52-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "openOMSI-0.3.52-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 39458736,
+      "digest": "sha256:06f8cdeb4aca4167adc0cbe1062e9cd82de12c27f885e3e52687d9a6c6bcbcec",
       "browser_download_url": "https://github.com/openOMSI-org/openOMSI/releases/download/v0.3.52/openOMSI-0.3.52-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"81fc2ac967d7348816a80aa5396024f82e735fb65bc544b3f58d35146f473bb5\"",
+    "fetched_at": "2026-12-11T07:36:57.674Z",
+    "description": "OMSI 2 recreated from scratch in Rust, compatible with every map and mod (requires the original OMSI 2)",
+    "homepage": "https://openomsi.org",
+    "license": "AGPL-3.0",
+    "topics": [
+      "bus-simulator",
+      "game-engine",
+      "omsi",
+      "omsi-2",
+      "rust",
+      "wgpu"
+    ],
+    "pushed_at": "2026-12-10T23:59:40.000Z",
+    "archived": false
+  }
 }

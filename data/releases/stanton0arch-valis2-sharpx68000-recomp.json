@@ -1,18 +1,28 @@
 {
   "repository": "stanton0arch/valis2_sharpx68000_recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"117e592a698e08fee4506f8d52e971d8a2eeb7f3b42ca3b0e1f47f1d5b7ee065\"",
+  "fetched_at": "2026-12-11T13:14:05.213Z",
   "tag_name": "v1.2.1",
-  "name": "v1.2.1",
+  "name": "1.2.1",
   "published_at": "2026-12-07T21:33:53.000Z",
   "assets": [
     {
       "name": "Valis2-windows-x64-1.2.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 6599175,
+      "digest": "sha256:0fa252ec9b18bee5279a417605f7e034d7a7cc9bb87feafb00dea6e6d68354f2",
       "browser_download_url": "https://github.com/stanton0arch/valis2_sharpx68000_recomp/releases/download/v1.2.1/Valis2-windows-x64-1.2.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1c3d56271ec6a5676d8164d60e30d21a03cf52089d498933b72a0c65f2d40f8a\"",
+    "fetched_at": "2026-12-11T07:40:43.499Z",
+    "description": "A native recompilation of  Mugen Senshi Valis II for the Sharp X68000, targeting Windows",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T21:13:14.000Z",
+    "archived": false
+  }
 }

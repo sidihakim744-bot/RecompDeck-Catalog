@@ -1,18 +1,46 @@
 {
   "repository": "afritz1/OpenTESArena",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"123f11f96709cf45647044ff669e124b612b2e058cd91ded76e970c5192f0db1\"",
+  "fetched_at": "2026-12-11T13:07:22.053Z",
   "tag_name": "opentesarena-0.18.0",
-  "name": "opentesarena-0.18.0",
+  "name": "OpenTESArena 0.18.0",
   "published_at": "2026-08-13T03:56:58.000Z",
   "assets": [
     {
       "name": "opentesarena-0.18.0-windows_x86-64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5169920,
+      "digest": "sha256:46cee263fef055795185df629e8ee0c50a76bee549287a891c73c94b2bd036dc",
       "browser_download_url": "https://github.com/afritz1/OpenTESArena/releases/download/opentesarena-0.18.0/opentesarena-0.18.0-windows_x86-64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "opentesarena-0.18.0-linux_rpi5.tar.gz",
+      "size": 71834784,
+      "digest": "sha256:400f57ba36202019483d18d00a3ded15792c0ae64ac5023364a643fadb6b441c",
+      "browser_download_url": "https://github.com/afritz1/OpenTESArena/releases/download/opentesarena-0.18.0/opentesarena-0.18.0-linux_rpi5.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "opentesarena-0.18.0-macos_arm64.dmg",
+      "size": 9383002,
+      "digest": "sha256:9592c07dbc134d0755f82c70a76cf08587facc08e15f643b58862177de4a2456",
+      "browser_download_url": "https://github.com/afritz1/OpenTESArena/releases/download/opentesarena-0.18.0/opentesarena-0.18.0-macos_arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"29829091e91b19ceedab3db46698383a532b1ccdb4085d45befeabcfa23c6552\"",
+    "fetched_at": "2026-12-11T07:24:04.536Z",
+    "description": "Open-source re-implementation of The Elder Scrolls: Arena.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "elder-scrolls",
+      "mit",
+      "sdl2"
+    ],
+    "pushed_at": "2026-12-11T02:29:18.000Z",
+    "archived": false
+  }
 }

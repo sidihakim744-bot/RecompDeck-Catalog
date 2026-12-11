@@ -1,25 +1,28 @@
 {
   "repository": "duduke/AfterBurner2-Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:09:10.891Z",
   "tag_name": "v0.1.0-preview.8",
-  "name": "v0.1.0-preview.8",
+  "name": "Preview 8 — Haptics and object audio",
   "published_at": "2026-11-05T21:35:39.000Z",
   "assets": [
     {
-      "name": "AfterBurner2-v0.1.0-preview.8-Windows-x64-20261105-base-experimental-UNSIGNED-sources.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/duduke/AfterBurner2-Recomp/releases/download/v0.1.0-preview.8/AfterBurner2-v0.1.0-preview.8-Windows-x64-20261105-base-experimental-UNSIGNED-sources.zip",
-      "platform": "windows"
-    },
-    {
       "name": "AfterBurner2-v0.1.0-preview.8-Android-arm64-preview.apk",
-      "size": null,
-      "digest": null,
+      "size": 8221110,
+      "digest": "sha256:4ed1b32965b9feafa0ac146a83ce3f532fae6aca380dc4d74fbf016de15b89f7",
       "browser_download_url": "https://github.com/duduke/AfterBurner2-Recomp/releases/download/v0.1.0-preview.8/AfterBurner2-v0.1.0-preview.8-Android-arm64-preview.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5bacb1cf0e302ae40d0ad1b0c929e71849b69006d0210e97ff5eba7f383331dd\"",
+    "fetched_at": "2026-12-11T07:28:27.352Z",
+    "description": "Work-in-progress native reimplementation of SEGA After Burner II arcade, inspired by Cannonball.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T06:19:38.000Z",
+    "archived": false
+  }
 }

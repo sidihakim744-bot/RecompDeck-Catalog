@@ -1,18 +1,47 @@
 {
   "repository": "LostArtefacts/TRX",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"647d2d73bdb9732106a0be48359dd8be1ef6065c10b9322ef7b78e3253792262\"",
+  "fetched_at": "2026-12-11T13:11:15.760Z",
   "tag_name": "trx-1.12",
-  "name": "trx-1.12",
+  "name": "TRX 1.12",
   "published_at": "2026-11-02T22:13:18.000Z",
   "assets": [
     {
       "name": "TRX-1.12-Windows_Installer.exe",
-      "size": null,
-      "digest": null,
+      "size": 362889582,
+      "digest": "sha256:0d89d47ae92dcde29bac32726bcd073af50dbbe5f581e9fc7187bf34d2c7157b",
       "browser_download_url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.12/TRX-1.12-Windows_Installer.exe",
       "platform": "windows"
+    },
+    {
+      "name": "TRX-1.12-Linux.zip",
+      "size": 361413192,
+      "digest": "sha256:278e2bc97749971d18682189c7d737de39ff48132c8014aae74c7d72b996ef17",
+      "browser_download_url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.12/TRX-1.12-Linux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "TRX-1.12-Mac.dmg",
+      "size": 356049200,
+      "digest": "sha256:6333ba99813dcfffef00e4d2144d938fa595e23b25fcf3dfe7a25c47ca1e5b63",
+      "browser_download_url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.12/TRX-1.12-Mac.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9d411bcd21f5b3e06bc8fc4b2c3e5c5b08bebfa6c30eb46e10400e3ece87ee00\"",
+    "fetched_at": "2026-12-11T07:33:42.551Z",
+    "description": "Open source re-implementation of Tomb Raider I, Tomb Raider II and Tomb Raider III, along with additional enhancements and bugfixes",
+    "homepage": "https://lostartefacts.dev/",
+    "license": "GPL-3.0",
+    "topics": [
+      "game",
+      "game-modding",
+      "reverse-engineering",
+      "tomb-raider"
+    ],
+    "pushed_at": "2026-12-10T20:26:37.000Z",
+    "archived": false
+  }
 }

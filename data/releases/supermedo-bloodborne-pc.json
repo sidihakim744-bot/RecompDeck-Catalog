@@ -1,18 +1,28 @@
 {
   "repository": "Supermedo/bloodborne_pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"79b0699ceb623808dcdb6a250070387483ab519f349f91c07956f76d0df94d07\"",
+  "fetched_at": "2026-12-11T13:14:12.318Z",
   "tag_name": "windows-v1.9.9",
-  "name": "windows-v1.9.9",
+  "name": "Bloodborne PC 1.9.9",
   "published_at": "2026-12-08T11:04:06.000Z",
   "assets": [
     {
       "name": "Bloodborne-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 293016279,
+      "digest": "sha256:ce9d911b8aad4ec2514463f9b745f00b0bde254efa29dadb14ea709700cf9ff5",
       "browser_download_url": "https://github.com/Supermedo/bloodborne_pc/releases/download/windows-v1.9.9/Bloodborne-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9619b06dfb815b3c2d13d1823777538e860202b8f4d63f368ddfb20d61c7205f\"",
+    "fetched_at": "2026-12-11T07:40:59.505Z",
+    "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
+    "homepage": "https://discord.gg/ENPW4KMV3E",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T11:03:43.000Z",
+    "archived": false
+  }
 }

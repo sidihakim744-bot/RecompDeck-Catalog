@@ -1,18 +1,28 @@
 {
   "repository": "inflamesgo/motogp0910-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4c1177811e73a2f7ab5cd3001a1593c4476fc60355ab7e1ac20e45e5a2529e44\"",
+  "fetched_at": "2026-12-11T13:10:14.942Z",
   "tag_name": "v1.2.0",
-  "name": "v1.2.0",
+  "name": "Initial Release",
   "published_at": "2026-11-07T22:13:53.000Z",
   "assets": [
     {
       "name": "MotoGP0910-Windows-x64-v1.2.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 42690901,
+      "digest": "sha256:c096d77a52db366f566b51c9d8d983e05c2a0c16fc1ec2bfb9fd3574bf569770",
       "browser_download_url": "https://github.com/inflamesgo/motogp0910-recomp/releases/download/v1.2.0/MotoGP0910-Windows-x64-v1.2.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"37ba8b2e9c3d6826380999eb78339451de76f2fc1cdb252a2eb96edfb2c58425\"",
+    "fetched_at": "2026-12-11T07:31:14.097Z",
+    "description": "A PC port of the Xbox 360 version of MotoGP 09/10.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-08T22:27:29.000Z",
+    "archived": false
+  }
 }

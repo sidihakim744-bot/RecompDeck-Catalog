@@ -1,18 +1,49 @@
 {
   "repository": "krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"43f0ba8d960bc20438b5000ed3a0915f2dae99924126811d1fb27573c054d260\"",
+  "fetched_at": "2026-12-11T13:11:02.089Z",
   "tag_name": "v0.3.0",
   "name": "v0.3.0",
   "published_at": "2026-10-11T15:30:19.000Z",
   "assets": [
     {
       "name": "fm-editor-v0.3.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 14925102,
+      "digest": "sha256:e833c4ee9a68c198707f5e13fe3f987c62dfb89070e382591f7024a50841f980",
       "browser_download_url": "https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/releases/download/v0.3.0/fm-editor-v0.3.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "fm-editor-v0.3.0-linux.tar.gz",
+      "size": 26547746,
+      "digest": "sha256:05aca7323d7834f4bd6dd77042b3c02a4be38ca81e29fc87028c3c5b716b8fce",
+      "browser_download_url": "https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/releases/download/v0.3.0/fm-editor-v0.3.0-linux.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "yfm-redecomp-v0.3.0-macos-arm64.zip",
+      "size": 4902487,
+      "digest": "sha256:665a212671f41c5b0d70d2287e3dbcbd8136e2a0cc872bd848d509a5dc367aae",
+      "browser_download_url": "https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/releases/download/v0.3.0/yfm-redecomp-v0.3.0-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "yfm-redecomp-v0.3.0-android-arm64.apk",
+      "size": 10209482,
+      "digest": "sha256:799d1195112659d80c50ff2da7f474e7704b381df3ede1b850272de832778f8c",
+      "browser_download_url": "https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/releases/download/v0.3.0/yfm-redecomp-v0.3.0-android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"438f228ede23f12030646dadb68c86fc773c01ccdd2cd242933e02f4774818e1\"",
+    "fetched_at": "2026-12-11T07:33:10.843Z",
+    "description": "Native decompilation and recompilation of Yu-Gi-Oh! Forbidden Memories",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T02:35:14.000Z",
+    "archived": false
+  }
 }

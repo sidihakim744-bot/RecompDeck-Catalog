@@ -1,18 +1,28 @@
 {
   "repository": "iChris4/MetroidPrimePortVR",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:10:10.181Z",
   "tag_name": "v2.0.0-beta.9",
-  "name": "v2.0.0-beta.9",
+  "name": "PrimedGun v2.0.0-beta.9",
   "published_at": "2026-11-21T13:03:58.000Z",
   "assets": [
     {
       "name": "PrimedGun-v2.0.0-beta.9-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43364477,
+      "digest": "sha256:c2654a89da3806c50bba97804acdc3a2456df4209c28f4d2f95a1d0a11aed393",
       "browser_download_url": "https://github.com/iChris4/MetroidPrimePortVR/releases/download/v2.0.0-beta.9/PrimedGun-v2.0.0-beta.9-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6bfeb385cf714111f26ba244c886524b8fd3ad478d29e0cdeb81b09e32316d17\"",
+    "fetched_at": "2026-12-11T07:31:01.349Z",
+    "description": "Native VR port of Metroid Prime (GameCube) for Windows and Meta Quest, built from the PrimeDecomp decompilation. No emulator, no game assets included: bring your own disc image.",
+    "homepage": "https://github.com/Odrannnn/MetroidPrimePort/releases/latest",
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T11:47:34.000Z",
+    "archived": false
+  }
 }

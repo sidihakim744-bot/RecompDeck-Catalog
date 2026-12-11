@@ -1,18 +1,39 @@
 {
   "repository": "rages4calm/FinalFantasyMysticQuestSNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4c1106776edfa65084c8e57e2f9f923e52416a3a8d79abc9c5c79c8f3f97dca9\"",
+  "fetched_at": "2026-12-11T13:13:09.698Z",
   "tag_name": "v0.4.9",
-  "name": "v0.4.9",
+  "name": "0.4.9: RecompLauncher support",
   "published_at": "2026-12-09T20:09:56.000Z",
   "assets": [
     {
       "name": "finalfantasymysticquest-0.4.9-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 69152613,
+      "digest": "sha256:c2c7a934f9a62483e84e0199cbc240b34d187270d5768bbf72ab501ad73ab753",
       "browser_download_url": "https://github.com/rages4calm/FinalFantasyMysticQuestSNESRecomp/releases/download/v0.4.9/finalfantasymysticquest-0.4.9-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5dcb07ee223fd03d1d492f35a3e6d217a2044683a4b55eefef24acc3898ff60f\"",
+    "fetched_at": "2026-12-11T07:38:27.470Z",
+    "description": "Native PC port of Final Fantasy Mystic Quest (SNES): widescreen up to 32:9 with zoom out, run-ahead, in-game settings menu, optional bug fixes and cheats, MSU-1 music, RetroAchievements. Bring your own ROM. Public test builds: widescreen edges may still have glitches in some areas.",
+    "homepage": "https://www.youtube.com/watch?v=UUE-tU-_1zA",
+    "license": null,
+    "topics": [
+      "final-fantasy",
+      "final-fantasy-mystic-quest",
+      "msu-1",
+      "pc-port",
+      "recompilation",
+      "retroachievements",
+      "snes",
+      "snesrecomp",
+      "static-recompilation",
+      "widescreen"
+    ],
+    "pushed_at": "2026-12-09T20:09:56.000Z",
+    "archived": false
+  }
 }

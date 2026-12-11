@@ -1,18 +1,50 @@
 {
   "repository": "Asli-s/NeoTS2",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"63226a063d3b8b15e864dfc14d09a8065e6bea3a41e6bb0c8a25db14a7702b3e\"",
+  "fetched_at": "2026-12-11T13:07:54.180Z",
   "tag_name": "v0.3.4",
-  "name": "v0.3.4",
+  "name": "NeoTS2 0.3.4",
   "published_at": "2026-12-06T23:49:06.000Z",
   "assets": [
     {
       "name": "NeoTS2-0.3.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9035791,
+      "digest": "sha256:1b19e4684f74e8e8c25553b7c3051b77b4624dfa27bd873a5880aa0a9af4bedd",
       "browser_download_url": "https://github.com/Asli-s/NeoTS2/releases/download/v0.3.4/NeoTS2-0.3.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "NeoTS2-0.3.4-linux-x86_64.tar.gz",
+      "size": 17658988,
+      "digest": "sha256:84eaa07a38a5ec7891accae74811c6e1b102a81b07d4b3b1e1ead440bad3b5f2",
+      "browser_download_url": "https://github.com/Asli-s/NeoTS2/releases/download/v0.3.4/NeoTS2-0.3.4-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "NeoTS2-0.3.4-macos-arm64.zip",
+      "size": 10218277,
+      "digest": "sha256:0fe4bcbc068b0a979f0ee65ca18bd14316e541bddf8f7340280ea8007b43836b",
+      "browser_download_url": "https://github.com/Asli-s/NeoTS2/releases/download/v0.3.4/NeoTS2-0.3.4-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6cfd8ebccf0251ae2f963085c2eaa30e540b2f6343be5281f2318a5286a56010\"",
+    "fetched_at": "2026-12-11T07:25:21.061Z",
+    "description": "A 64-bit engine for The Sims 2 that runs on your own copy of the game.",
+    "homepage": "https://www.reddit.com/r/NeoTS2/",
+    "license": null,
+    "topics": [
+      "game-engine",
+      "modding",
+      "reimplementation",
+      "sims2",
+      "the-sims-2",
+      "thesims2",
+      "ts2"
+    ],
+    "pushed_at": "2026-12-10T23:17:23.000Z",
+    "archived": false
+  }
 }

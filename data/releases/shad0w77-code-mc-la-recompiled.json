@@ -1,10 +1,36 @@
 {
   "repository": "shad0w77-code/MC_LA_Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "moved:v1.0.2",
-  "name": "moved:v1.0.2",
-  "published_at": "2026-10-28T02:49:09.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "etag": "W/\"193a04b462711dfb3dd68a923e1a6177e85e704fc950312fc9b0f80388af69e2\"",
+  "fetched_at": "2026-12-11T13:13:44.195Z",
+  "tag_name": "v1.0.0",
+  "name": "Midnight Club L.A. Recompiled v1.0.0",
+  "published_at": "2026-11-24T15:53:58.000Z",
+  "assets": [
+    {
+      "name": "Midnight-Club-LA-Recompiled-Windows-x64.zip",
+      "size": 133146964,
+      "digest": "sha256:c6db62173930ca0e4b7563e79064bbe979e075ab111bb7d32b09cf799b00e8f5",
+      "browser_download_url": "https://github.com/shad0w77-code/MC_LA_Recompiled/releases/download/v1.0.0/Midnight-Club-LA-Recompiled-Windows-x64.zip",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"947ead9ed1cb4d4ca42136b156ed956643d1fa4340f14277274fd3c1a03e03c3\"",
+    "fetched_at": "2026-12-11T07:39:50.380Z",
+    "description": "Midnight Club: Los Angeles para PC — PT-BR, ultrawide automático, AMD FSR e instalador/configurador. Base mcla-recomp/ReXGlue.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "fsr",
+      "mcla",
+      "midnight-club",
+      "pt-br",
+      "recompilation",
+      "ultrawide",
+      "windows"
+    ],
+    "pushed_at": "2026-11-24T16:12:41.000Z",
+    "archived": false
+  }
 }

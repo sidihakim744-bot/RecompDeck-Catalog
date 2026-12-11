@@ -1,18 +1,28 @@
 {
   "repository": "HekamiAeon/valkyria-revolution-ps4rt",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"378b8ef9026d1cb0b316d0c7db3d948761661efbc0307cee14f6dd2df2ed1ed6\"",
+  "fetched_at": "2026-12-11T13:10:01.103Z",
   "tag_name": "v1.3",
-  "name": "v1.3",
+  "name": "Valkyria Revolution PS4RT v1.3",
   "published_at": "2026-11-19T22:58:37.000Z",
   "assets": [
     {
       "name": "valkyria-revolution-linux-x86_64-a901bd2.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 95197876,
+      "digest": "sha256:e3b2159ec52a37360a704ea47299d9afa28f348a376b9caaa8ac280ab48027a2",
       "browser_download_url": "https://github.com/HekamiAeon/valkyria-revolution-ps4rt/releases/download/v1.3/valkyria-revolution-linux-x86_64-a901bd2.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e9c006a025e1ecfa15896f39e41c16b8237e7f1f09237fb49ddb58cc1aef8cd6\"",
+    "fetched_at": "2026-12-11T07:30:39.250Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-27T05:27:26.000Z",
+    "archived": false
+  }
 }

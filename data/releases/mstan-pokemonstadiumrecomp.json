@@ -1,18 +1,28 @@
 {
   "repository": "mstan/PokemonStadiumRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8427c699855fccbd15654ddf738942d7a6a995440b83ed89c468347e575409b8\"",
+  "fetched_at": "2026-12-11T13:11:54.761Z",
   "tag_name": "v0.4.7-beta",
-  "name": "v0.4.7-beta",
+  "name": "Pokemon Stadium Recompiled v0.4.7-beta - local setup repair",
   "published_at": "2026-08-15T21:40:43.000Z",
   "assets": [
     {
       "name": "PokemonStadiumRecomp-v0.4.7-beta-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 115227902,
+      "digest": "sha256:60b24bcc21d6ae1cc92bfd1796b1c36adbfd4481f4138da66d996bb40aeddbea",
       "browser_download_url": "https://github.com/mstan/PokemonStadiumRecomp/releases/download/v0.4.7-beta/PokemonStadiumRecomp-v0.4.7-beta-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"543e62a7ab6b5d58605ebe2b002c360be13993e97d36a2e4c27fec166ba8e35a\"",
+    "fetched_at": "2026-12-11T07:35:19.608Z",
+    "description": "Pokémon Stadium (US v1.0) recompiled for the Nintendo 64 using a fork of N64Recomp · Part of the R.A.I.D. community",
+    "homepage": "https://discord.gg/Ad9BwSzctP",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-08-15T21:40:05.000Z",
+    "archived": true
+  }
 }

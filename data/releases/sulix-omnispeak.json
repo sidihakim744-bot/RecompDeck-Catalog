@@ -1,25 +1,35 @@
 {
   "repository": "sulix/omnispeak",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a64e5545d7ca992224865ff141e1d8be8775ca9ae394ab4cf08a9937897f37aa\"",
+  "fetched_at": "2026-12-11T13:14:10.131Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "Omnispeak v1.1",
   "published_at": "2021-12-16T07:58:51.000Z",
   "assets": [
     {
       "name": "omnispeak-win64-1.1.zip",
-      "size": null,
+      "size": 1485979,
       "digest": null,
       "browser_download_url": "https://github.com/sulix/omnispeak/releases/download/v1.1/omnispeak-win64-1.1.zip",
       "platform": "windows"
     },
     {
       "name": "omnispeak-linux-1.1.tar.gz",
-      "size": null,
+      "size": 2447790,
       "digest": null,
       "browser_download_url": "https://github.com/sulix/omnispeak/releases/download/v1.1/omnispeak-linux-1.1.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"48ad58fcf9e2b87a0a46d7c1087d89fda2b4b6e7e91da27e3f82fc49157a1395\"",
+    "fetched_at": "2026-12-11T07:40:54.478Z",
+    "description": "An open-source re-implementation of \"Commander Keen in Goodbye Galaxy\"",
+    "homepage": "https://davidgow.net/keen/omnispeak.html",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-02T14:05:24.000Z",
+    "archived": false
+  }
 }

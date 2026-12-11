@@ -1,25 +1,44 @@
 {
   "repository": "fte-team/fteqw",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"40ff14db8ca1c837b143b5cd30b7a5ec83092f28f1e72daf1b7f9fdd71841aba\"",
+  "fetched_at": "2026-12-11T13:09:36.564Z",
   "tag_name": "2025-09-27",
   "name": "2025-09-27",
   "published_at": "2025-09-27T08:03:30.000Z",
   "assets": [
     {
       "name": "fteqw-win64-c781d13.zip",
-      "size": null,
-      "digest": null,
+      "size": 5619890,
+      "digest": "sha256:7da75f5f6a64ee8f988507bccb0081d58e119947b3132d583273840c19cc3fa9",
       "browser_download_url": "https://github.com/fte-team/fteqw/releases/download/2025-09-27/fteqw-win64-c781d13.zip",
       "platform": "windows"
     },
     {
       "name": "fteqw-linux64-c781d13.zip",
-      "size": null,
-      "digest": null,
+      "size": 5644821,
+      "digest": "sha256:7d74f929bf155faba6bdbf7c3d1628166d0962081d347c7ec897241259fb749d",
       "browser_download_url": "https://github.com/fte-team/fteqw/releases/download/2025-09-27/fteqw-linux64-c781d13.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9129c62e779c16d876b2392ae7e66bc01aac764e489808e602c39d074948f10f\"",
+    "fetched_at": "2026-12-11T07:29:32.854Z",
+    "description": "This is the official GitHub mirror for the FTEQW project.",
+    "homepage": "https://www.fteqw.org/",
+    "license": "GPL-2.0",
+    "topics": [
+      "engine",
+      "fteqw",
+      "hexen2",
+      "q3a",
+      "qclib",
+      "quake",
+      "quake2",
+      "quake3"
+    ],
+    "pushed_at": "2026-11-02T16:34:11.000Z",
+    "archived": false
+  }
 }

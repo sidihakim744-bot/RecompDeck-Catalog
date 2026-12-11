@@ -1,18 +1,28 @@
 {
   "repository": "Saumayd/Persona2-PSP-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e160aa77fa5f127360cb4fce5acbe98b9714a0f6cedeb0df5ca80288ed63d0fd\"",
+  "fetched_at": "2026-12-11T13:13:37.526Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "Persona 2 (PSP) PC Port Recompiler v1.1",
   "published_at": "2026-12-02T18:41:27.000Z",
   "assets": [
     {
       "name": "Persona2-PSP-Recompiler-v1.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7831473,
+      "digest": "sha256:72b51aebe712d7bbbf331c8cb24fcba77caa091403c5563c7d042f7fae7545d6",
       "browser_download_url": "https://github.com/Saumayd/Persona2-PSP-Recomp/releases/download/v1.1/Persona2-PSP-Recompiler-v1.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c4de95711eed98c6a57ec92325c94f0a898b6722589b707cf19a79adb1c136d3\"",
+    "fetched_at": "2026-12-11T07:39:35.021Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-06T14:57:24.000Z",
+    "archived": false
+  }
 }

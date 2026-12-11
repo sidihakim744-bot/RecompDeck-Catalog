@@ -1,18 +1,39 @@
 {
   "repository": "undecuple/project-helghast",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:14:58.052Z",
   "tag_name": "v0.1.12",
   "name": "v0.1.12",
   "published_at": "2026-12-03T01:16:33.000Z",
   "assets": [
     {
       "name": "Project-Helghast-0.1.12-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 162585183,
+      "digest": "sha256:e557aeb71812b05dca5ef06c88ebbecaa1ad8f2c78601543937ef518476a1aea",
       "browser_download_url": "https://github.com/undecuple/project-helghast/releases/download/v0.1.12/Project-Helghast-0.1.12-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4804b1b1ea6532d0e1f21e04d0dc46c23b82558fb4d73eae858815b2662f76b1\"",
+    "fetched_at": "2026-12-11T07:42:50.250Z",
+    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+    "homepage": "https://undecuple.github.io/project-helghast/",
+    "license": "MIT",
+    "topics": [
+      "ai-assisted",
+      "direct3d12",
+      "game-port",
+      "killzone",
+      "killzone3",
+      "ps3",
+      "ps3recomp",
+      "recompilation",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-03T01:05:54.000Z",
+    "archived": false
+  }
 }

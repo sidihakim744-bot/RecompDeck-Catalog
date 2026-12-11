@@ -1,25 +1,52 @@
 {
   "repository": "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"afa31d8e7ae161cc5bc008c1b9f4d4e2009bf6db7f41dad0bd37f3396f116a2d\"",
+  "fetched_at": "2026-12-11T13:13:34.706Z",
   "tag_name": "v0.26.0",
-  "name": "v0.26.0",
+  "name": "Cyberworld Endless v0.26.0 (beta)",
   "published_at": "2026-12-08T12:53:31.000Z",
   "assets": [
     {
       "name": "cyberworld-endless-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9308524,
+      "digest": "sha256:9088166599c639630021275bbaa679f6f6858624a18fa6516794123defdec07e",
       "browser_download_url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "cyberworld-endless.apk",
-      "size": null,
-      "digest": null,
+      "size": 9174329,
+      "digest": "sha256:54372aff21c42a221303b802865efb59bcc06ef103c1c6996900b6fbd8c17366",
       "browser_download_url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"965eba13808bb7959374ac6256e26ca0466b53ee372fa791b210d826d710a4ac\"",
+    "fetched_at": "2026-12-11T07:39:26.733Z",
+    "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
+    "homepage": "https://saschb2b.github.io/Mega-Man-Battle-Network-Cyberworld-Endless/",
+    "license": "MIT",
+    "topics": [
+      "battle-network",
+      "emulation",
+      "game-boy-advance",
+      "gba",
+      "handheld",
+      "mega-man-battle-network",
+      "megaman",
+      "mgba",
+      "portmaster",
+      "procedural-generation",
+      "retro-gaming",
+      "rockman",
+      "rockman-exe",
+      "rocknix",
+      "roguelike",
+      "sdl2"
+    ],
+    "pushed_at": "2026-12-10T22:15:40.000Z",
+    "archived": false
+  }
 }

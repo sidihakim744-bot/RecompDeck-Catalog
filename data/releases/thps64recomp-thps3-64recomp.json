@@ -1,18 +1,43 @@
 {
   "repository": "THPS64Recomp/THPS3-64Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"625add018198cb94f4137b4da42ccf11fee5d113e809feba0f4dee619c027e4b\"",
+  "fetched_at": "2026-12-11T13:14:42.230Z",
   "tag_name": "v0.3.0",
   "name": "v0.3.0",
   "published_at": "2026-11-08T01:50:08.000Z",
   "assets": [
     {
       "name": "THPS3-64Recomp-v0.3.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 149142358,
+      "digest": "sha256:f070d7ece700d233ca53de26f3ba4c406b903fbd064fe90d151ef27256d113cb",
       "browser_download_url": "https://github.com/THPS64Recomp/THPS3-64Recomp/releases/download/v0.3.0/THPS3-64Recomp-v0.3.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "THPS3-64Recomp-v0.3.0-macOS-universal.zip",
+      "size": 13266799,
+      "digest": "sha256:9f512275698b1ebbdb7e2912274df57529dfa22f4ec07f1207eef81fd0776f80",
+      "browser_download_url": "https://github.com/THPS64Recomp/THPS3-64Recomp/releases/download/v0.3.0/THPS3-64Recomp-v0.3.0-macOS-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9097d803fbb9341e3b85c0a5983f79539c40da7a1a689e1149239616bb50ca03\"",
+    "fetched_at": "2026-12-11T07:42:14.560Z",
+    "description": "THPS3 64: Recompiled: a native PC port of Tony Hawk's Pro Skater 3 (N64) for macOS and Windows. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "decompilation",
+      "macos",
+      "n64",
+      "n64recomp",
+      "recomp",
+      "tony-hawk",
+      "windows"
+    ],
+    "pushed_at": "2026-11-08T01:50:35.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "HopeAero/MLBPowerPros2008Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ba502dde97b38124afb17ac11cc53cb9026e7795f73a7aefc8bb5a75c714633b\"",
+  "fetched_at": "2026-12-11T13:10:06.489Z",
   "tag_name": "v0.1.8.1",
-  "name": "v0.1.8.1",
+  "name": "v0.1.8.1 beta — two-way player fixes in MLB Life",
   "published_at": "2026-11-28T03:16:51.000Z",
   "assets": [
     {
       "name": "MLB-Power-Pros-2008-Setup-v0.1.8.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 346193766,
+      "digest": "sha256:051027e12fe71be4fe0d19f1a19ed696d7c5d351c1e81929cbb001c61614e805",
       "browser_download_url": "https://github.com/HopeAero/MLBPowerPros2008Recomp/releases/download/v0.1.8.1/MLB-Power-Pros-2008-Setup-v0.1.8.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MLB-Power-Pros-2008-SteamDeck-0.1.8.1.tar.gz",
+      "size": 8374356,
+      "digest": "sha256:85b0477120b7bce10c606c3d00db04f06dc461d3770c4c1f0955e5d3ea9cea5a",
+      "browser_download_url": "https://github.com/HopeAero/MLBPowerPros2008Recomp/releases/download/v0.1.8.1/MLB-Power-Pros-2008-SteamDeck-0.1.8.1.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6ea8a84c2295049f1e3d66177db2246b6b6c53fbd62f9fefdc53b789aa876108\"",
+    "fetched_at": "2026-12-11T07:30:52.732Z",
+    "description": "Native recompilation of MLB Power Pros 2008 (Wii) on Wiicompiled. No game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T22:54:48.000Z",
+    "archived": false
+  }
 }

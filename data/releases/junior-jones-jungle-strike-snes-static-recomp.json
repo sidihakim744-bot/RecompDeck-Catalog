@@ -1,18 +1,45 @@
 {
   "repository": "Junior-Jones/Jungle-Strike-SNES-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"00728247c482af8089b5c61554540b2317f021d5cab4868f129edd5d8489fe99\"",
+  "fetched_at": "2026-12-11T13:10:45.443Z",
   "tag_name": "v1.2.1",
-  "name": "v1.2.1",
+  "name": "Jungle Strike SNES Static Recomp 1.2.1",
   "published_at": "2026-11-18T08:08:43.000Z",
   "assets": [
     {
       "name": "Jungle-Strike-SNES-Static-Recomp-1.2.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1924670,
+      "digest": "sha256:db57a244b0ca91a62cf5b735fb7e7dff508f049433494402ac0ab5530acbb8f0",
       "browser_download_url": "https://github.com/Junior-Jones/Jungle-Strike-SNES-Static-Recomp/releases/download/v1.2.1/Jungle-Strike-SNES-Static-Recomp-1.2.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f5f41556610d53d82a05e563ddb16e7b33438075a816438ab066e0e968a5a9ee\"",
+    "fetched_at": "2026-12-11T07:32:29.268Z",
+    "description": "Static recompilation of Jungle Strike (SNES) for Windows 10 and 11. ROM not included.",
+    "homepage": null,
+    "license": "Zlib",
+    "topics": [
+      "60fps",
+      "c",
+      "cpp",
+      "game-preservation",
+      "jungle-strike",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "snes",
+      "static-recomp",
+      "static-recompilation",
+      "super-nintendo",
+      "wide-screen",
+      "windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "pushed_at": "2026-11-18T08:05:52.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "kayliox/transformers-armada-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"319098d777d3c857d2a5b1451e7487b5ab428a28d8e25cca340e738272a75bcb\"",
+  "fetched_at": "2026-12-11T13:10:52.229Z",
   "tag_name": "setup-v1.0.7",
-  "name": "setup-v1.0.7",
+  "name": "Setup v1.0.7",
   "published_at": "2026-12-08T02:43:55.000Z",
   "assets": [
     {
       "name": "tfa-setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 5656576,
+      "digest": "sha256:4875be42bddb363010096a03971461afe824772d63a1eacb5ad6f2437f742d5f",
       "browser_download_url": "https://github.com/kayliox/transformers-armada-recomp/releases/download/setup-v1.0.7/tfa-setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"76f0bc97b2a1835c7b2f74f5b99a6148b964907f6bf3c8fd00e9b2838d372dee\"",
+    "fetched_at": "2026-12-11T07:32:46.624Z",
+    "description": "Transformers (PS2, 2004) as a native PC game: static recompilation from your own disc, native Direct3D 12 renderer, up to 4K / 240 fps / ultrawide. Bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T02:43:55.000Z",
+    "archived": false
+  }
 }

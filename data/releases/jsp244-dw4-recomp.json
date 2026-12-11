@@ -1,32 +1,42 @@
 {
   "repository": "jsp244/dw4-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e2b24b82ceca8af812622cbc125eb81daa8daf7fd16a25a4b7c163b280f720db\"",
+  "fetched_at": "2026-12-11T13:10:42.745Z",
   "tag_name": "v1.3.0",
-  "name": "v1.3.0",
+  "name": "Dragon Quest IV (Dragon Warrior IV) native port 1.3.0",
   "published_at": "2026-11-24T01:26:08.000Z",
   "assets": [
     {
       "name": "dw4-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5907986,
+      "digest": "sha256:2051fd2626db3764e7a82360f6d5987e692cbf44febc81d517a358672c3943e3",
       "browser_download_url": "https://github.com/jsp244/dw4-recomp/releases/download/v1.3.0/dw4-win64.zip",
       "platform": "windows"
     },
     {
       "name": "dw4-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 7218023,
+      "digest": "sha256:f07c2768788e142d4e0c82a3804242c3c6564992b2ce7b990d424a768ca78629",
       "browser_download_url": "https://github.com/jsp244/dw4-recomp/releases/download/v1.3.0/dw4-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "dw4-android-handheld.apk",
-      "size": null,
-      "digest": null,
+      "size": 7513137,
+      "digest": "sha256:1d257d69d88f061b6d493d9e88bceba2209cf44d6e8be29c280559d80b95b1a6",
       "browser_download_url": "https://github.com/jsp244/dw4-recomp/releases/download/v1.3.0/dw4-android-handheld.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9c88edbb85a5333d8367db17842f8363455709a57572fc5cea9f64cc8ae7c6f7\"",
+    "fetched_at": "2026-12-11T07:32:22.192Z",
+    "description": "Dragon Quest IV (Dragon Warrior IV, NES) as a native program for Windows, Linux, Steam Deck and Android: static recompilation, widescreen, ROM hacks, Pixel Remaster textures. Bring your own ROM.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-24T01:25:31.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "PocketLucho/Virtua-NBA---Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d8adcff03607c3233118676d2ed0876300031a29d8caca34eb7595eca25a2bf8\"",
+  "fetched_at": "2026-12-11T13:12:56.021Z",
   "tag_name": "v20261128-B",
-  "name": "v20261128-B",
+  "name": "VIRTUA NBA - RECOMP v20261128-B",
   "published_at": "2026-11-28T20:38:43.000Z",
   "assets": [
     {
       "name": "VirtuaNBA-Recomp-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8235166,
+      "digest": "sha256:eeaad2a3c0ba1a2f7570fdf6f54e4f16fa51c22230a890bd34722b256454fa07",
       "browser_download_url": "https://github.com/PocketLucho/Virtua-NBA---Recompilation/releases/download/v20261128-B/VirtuaNBA-Recomp-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "VirtuaNBA-Recomp-linux-x64.tar.gz",
+      "size": 9425196,
+      "digest": "sha256:9ecc37032ed9da901515f3a05eb5227b03b9a1cbab77077e8a18044d754b0129",
+      "browser_download_url": "https://github.com/PocketLucho/Virtua-NBA---Recompilation/releases/download/v20261128-B/VirtuaNBA-Recomp-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f019051f2409d378179b942c7606d456d89299d2535367f09ac86422db8cce0f\"",
+    "fetched_at": "2026-12-11T07:37:51.506Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T22:21:25.000Z",
+    "archived": false
+  }
 }

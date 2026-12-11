@@ -1,18 +1,42 @@
 {
   "repository": "ToontownGrindworks/grindworks",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bbd33c59a8909bb39692340112fcdda586f05ce11e51927862b1b383f341be2e\"",
+  "fetched_at": "2026-12-11T13:14:48.269Z",
   "tag_name": "v1.2.7",
-  "name": "v1.2.7",
+  "name": "Release Version v1.2.7",
   "published_at": "2026-04-04T12:44:41.000Z",
   "assets": [
     {
       "name": "ToontownTheGrindworks.zip",
-      "size": null,
-      "digest": null,
+      "size": 806668558,
+      "digest": "sha256:40ae3878569c987d3428c0debf4243ab23066b763156680ab18c18f585a9e47f",
       "browser_download_url": "https://github.com/ToontownGrindworks/grindworks/releases/download/v1.2.7/ToontownTheGrindworks.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ToontownTheGrindworksLinux.zip",
+      "size": 799357341,
+      "digest": "sha256:219ac6856d4f4090297f38e44eac4d35efbd45ae8fcebb8ead0e84a5454cd41b",
+      "browser_download_url": "https://github.com/ToontownGrindworks/grindworks/releases/download/v1.2.7/ToontownTheGrindworksLinux.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "ToontownTheGrindworks.dmg",
+      "size": 924150034,
+      "digest": "sha256:2355dd5cbd01a1898798986c65c6ae9077d70a6543be9a445cbe1f79870c5646",
+      "browser_download_url": "https://github.com/ToontownGrindworks/grindworks/releases/download/v1.2.7/ToontownTheGrindworks.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"17862d72b9a56c18bd9e533c256d59be30ec1f585c577931ff3dea0f90d88578\"",
+    "fetched_at": "2026-12-11T07:42:30.105Z",
+    "description": "Toontown: The Grindworks",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-04-15T18:10:35.000Z",
+    "archived": false
+  }
 }

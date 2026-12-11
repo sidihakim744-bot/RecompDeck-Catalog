@@ -1,18 +1,35 @@
 {
   "repository": "wootbeer/bzrecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1530070f535519d77ef7167868462b7ad50743360cb41fcfe95e4f22f76748a2\"",
+  "fetched_at": "2026-12-11T13:15:23.740Z",
   "tag_name": "v0.1.2-beta",
-  "name": "v0.1.2-beta",
+  "name": "0.1.2 Beta",
   "published_at": "2026-11-10T23:30:42.000Z",
   "assets": [
     {
       "name": "BattlezoneRecompiled-0.1.2-beta-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 16756441,
+      "digest": "sha256:4a2350f62c3963652020962cb60217790f38c5a760014be598ffff77a36a38ba",
       "browser_download_url": "https://github.com/wootbeer/bzrecomp/releases/download/v0.1.2-beta/BattlezoneRecompiled-0.1.2-beta-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BattlezoneRecompiled-0.1.2-beta-linux.tar.gz",
+      "size": 12628904,
+      "digest": "sha256:c749cbccaeb2405ec5d8371c75c6e654e546ea01aa566294a17dab4af4a3d26b",
+      "browser_download_url": "https://github.com/wootbeer/bzrecomp/releases/download/v0.1.2-beta/BattlezoneRecompiled-0.1.2-beta-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"93435f5644ddca0a78067ea10b83f2fad6ca8a0a8b55a3b1e1ee786d183041a1\"",
+    "fetched_at": "2026-12-11T13:15:23.740Z",
+    "description": "Battlezone: Rise of the Black Dogs N64 Recomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T01:01:54.000Z",
+    "archived": false
+  }
 }

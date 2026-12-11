@@ -1,18 +1,42 @@
 {
   "repository": "ReflectionHLE/ReflectionHLE",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9129fe99b49375218709bf596b13ff631864dc20355305e400bbc94924aea298\"",
+  "fetched_at": "2026-12-11T13:13:18.716Z",
   "tag_name": "release-20260606",
-  "name": "release-20260606",
+  "name": "Jun 06, 2026 (v0.66.0)",
   "published_at": "2026-06-06T19:49:44.000Z",
   "assets": [
     {
       "name": "reflectionhle-win32-20260606.zip",
-      "size": null,
-      "digest": null,
+      "size": 6665298,
+      "digest": "sha256:d989a6607e0ffe4a7199398061350529a277b2f51177068e86170cc5c3f82850",
       "browser_download_url": "https://github.com/ReflectionHLE/ReflectionHLE/releases/download/release-20260606/reflectionhle-win32-20260606.zip",
       "platform": "windows"
+    },
+    {
+      "name": "reflectionhle-linux-x86_64-20260606.tar.xz",
+      "size": 7993508,
+      "digest": "sha256:90b251d827a53a9842677f4de0b06d26fa049597f47d1775e426129142506420",
+      "browser_download_url": "https://github.com/ReflectionHLE/ReflectionHLE/releases/download/release-20260606/reflectionhle-linux-x86_64-20260606.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "reflectionhle-android-20260606.apk",
+      "size": 24456760,
+      "digest": "sha256:183b8b6a45b9e2306a4ad5297eb65a6580727a950a0e563e77ebf1a1813a1439",
+      "browser_download_url": "https://github.com/ReflectionHLE/ReflectionHLE/releases/download/release-20260606/reflectionhle-android-20260606.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"478a8bf4f43c3c35f5ccee99ac344ccb5953ec2cbae2f15bb9d0466399e09d2a\"",
+    "fetched_at": "2026-12-11T07:38:49.134Z",
+    "description": "Ports of Keen Dreams, the 3D Catacomb games and Wolfenstein 3D and derived games, and BioMenace (DOS)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-31T21:27:40.000Z",
+    "archived": false
+  }
 }

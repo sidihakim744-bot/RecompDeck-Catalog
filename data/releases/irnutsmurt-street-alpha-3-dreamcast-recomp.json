@@ -1,18 +1,35 @@
 {
   "repository": "irnutsmurt/Street-Alpha-3-Dreamcast-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"176fd3c40b47bb5004a9f1fe2b01cc19b60af19372f53376ef8a1285fe420d14\"",
+  "fetched_at": "2026-12-11T13:10:17.671Z",
   "tag_name": "v0.2.18",
-  "name": "v0.2.18",
+  "name": "0.2.18: much lower CPU use (runs cooler)",
   "published_at": "2026-11-30T18:46:48.000Z",
   "assets": [
     {
       "name": "SFA3-Setup-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 92818707,
+      "digest": "sha256:b44987f406f711c7216bfd2e62ca419ed0bf327e04406b3595f34355d6c982ca",
       "browser_download_url": "https://github.com/irnutsmurt/Street-Alpha-3-Dreamcast-Recomp/releases/download/v0.2.18/SFA3-Setup-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SFA3-Setup-linux-x86_64.tar.xz",
+      "size": 62286208,
+      "digest": "sha256:45d7b5d591096285362e46eb99b9880888485c7eddf15dc0e9078c248475bc44",
+      "browser_download_url": "https://github.com/irnutsmurt/Street-Alpha-3-Dreamcast-Recomp/releases/download/v0.2.18/SFA3-Setup-linux-x86_64.tar.xz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"44cbb98ce294d658434c8fe6ff661318f6644bd3c3715159c24a910d5807731d\"",
+    "fetched_at": "2026-12-11T07:31:19.806Z",
+    "description": "Native PC port (Linux/Windows) of the US Dreamcast version of Street Fighter Alpha 3 via static recompilation. Bring your own legally acquired disc; no game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-30T18:46:20.000Z",
+    "archived": false
+  }
 }

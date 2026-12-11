@@ -1,18 +1,28 @@
 {
   "repository": "saxons-kicks/theorder1886-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"98ed16630cc02dd9c2c3644928c9054145c60cc507f98d9761fa498713361d13\"",
+  "fetched_at": "2026-12-11T13:13:37.765Z",
   "tag_name": "windows-v0.9.1",
-  "name": "windows-v0.9.1",
+  "name": "The Order: 1886 PC Port - Windows v0.9.1",
   "published_at": "2026-11-12T22:38:53.000Z",
   "assets": [
     {
       "name": "theorder1886-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 72105389,
+      "digest": "sha256:27ca665f82062152723138e5631cd46efd29e37c2098a25ff839950f83938fc1",
       "browser_download_url": "https://github.com/saxons-kicks/theorder1886-port/releases/download/windows-v0.9.1/theorder1886-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"46b8b046c9245957a5d806080f3329d6a789fae8e172ee0e909f2f6b146d5df8\"",
+    "fetched_at": "2026-12-11T07:39:35.494Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-24T13:34:32.000Z",
+    "archived": false
+  }
 }

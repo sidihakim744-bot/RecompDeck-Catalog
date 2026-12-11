@@ -1,18 +1,42 @@
 {
   "repository": "re-rac/rerac-launcher",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:13:15.449Z",
   "tag_name": "v0.3.1-alpha",
-  "name": "v0.3.1-alpha",
+  "name": "ReRAC Launcher v0.3.1-alpha",
   "published_at": "2026-10-23T11:24:26.000Z",
   "assets": [
     {
       "name": "rerac-launcher-windows-x64.msi",
-      "size": null,
-      "digest": null,
+      "size": 4931584,
+      "digest": "sha256:3c10da4f607d305660e31dd1c181241eb4119e3bd690a62f73fa3a2d324f2b74",
       "browser_download_url": "https://github.com/re-rac/rerac-launcher/releases/download/v0.3.1-alpha/rerac-launcher-windows-x64.msi",
       "platform": "windows"
+    },
+    {
+      "name": "rerac-launcher-linux-x86_64.AppImage",
+      "size": 83663352,
+      "digest": "sha256:e212edaf516cc53050db5eb3282144f9b32f860193e88dd8e70c1665bf6b0cd8",
+      "browser_download_url": "https://github.com/re-rac/rerac-launcher/releases/download/v0.3.1-alpha/rerac-launcher-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "rerac-launcher-macos-arm64.dmg",
+      "size": 11662665,
+      "digest": "sha256:b15780cbc6adde5b96588bfe5c86ec0e9f2312ce45db03bc5fccf8185ec99ad5",
+      "browser_download_url": "https://github.com/re-rac/rerac-launcher/releases/download/v0.3.1-alpha/rerac-launcher-macos-arm64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c92c2d4fd90343247f14931fc98f6ffc7f5f5df120af966b45977333b10a9e97\"",
+    "fetched_at": "2026-12-11T07:38:41.446Z",
+    "description": "ReRAC: The Ratchet & Clank Rewrite Launcher",
+    "homepage": null,
+    "license": "ISC",
+    "topics": [],
+    "pushed_at": "2026-10-23T11:24:28.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,48 @@
 {
   "repository": "pakompom/SpaceRangersHD_FPC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"dcc0bab6dc8e22857cbb8f77d20f5e67da2bc528c4833a3940d76e1e97e9dac2\"",
+  "fetched_at": "2026-12-11T13:12:44.255Z",
   "tag_name": "build-20261015-163828-1d1835a1e6b3",
-  "name": "build-20261015-163828-1d1835a1e6b3",
+  "name": "Build 2026-10-15 16:38:28 UTC · 1d1835a1e6b3",
   "published_at": "2026-10-15T16:44:21.000Z",
   "assets": [
     {
       "name": "SpaceRangersHD-Windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11645525,
+      "digest": "sha256:425556720dac68cfcf99e355d66b79bc0950c1626ee0ab608bc333943cdeb089",
       "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261015-163828-1d1835a1e6b3/SpaceRangersHD-Windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9806495,
+      "digest": "sha256:ad11db01642a806a679dc1a79d7e2da4e2b3f465d5ae781836c41223b5e8f3bd",
       "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261015-163828-1d1835a1e6b3/SpaceRangersHD-Linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "SpaceRangersHD-Android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 5383985,
+      "digest": "sha256:dae57c4e2640ebee346a0f86244bbeda61078000d4ef273990f04ca52c31214d",
       "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261015-163828-1d1835a1e6b3/SpaceRangersHD-Android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8e40645331f733e5684b11492c9994fa6e2f80698daeb0e7af7912fb0e1f9fdb\"",
+    "fetched_at": "2026-12-11T07:37:21.347Z",
+    "description": "A cross-platform port of Space Rangers HD: A War Apart based on the decompilation.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "fpc",
+      "game",
+      "space-rangers",
+      "space-rangers-2",
+      "space-rangers-hd"
+    ],
+    "pushed_at": "2026-10-15T16:44:21.000Z",
+    "archived": false
+  }
 }

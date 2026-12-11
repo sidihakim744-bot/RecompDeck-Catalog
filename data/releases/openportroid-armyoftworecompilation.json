@@ -1,18 +1,36 @@
 {
   "repository": "OpenPortroid/ArmyOfTwoRecompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.6.1",
-  "name": "v1.6.1",
-  "published_at": "2026-12-01T07:58:55.000Z",
+  "etag": "W/\"b41a01006d0f587c38b466ec537232c59a54ffa21d72cc7c578237c1de9273ac\"",
+  "fetched_at": "2026-12-11T13:12:34.623Z",
+  "tag_name": "v1.6.2",
+  "name": "Ao2 Recompilation v1.6.2",
+  "published_at": "2026-12-07T08:45:50.000Z",
   "assets": [
     {
-      "name": "ArmyOfTwo-v1.6.1.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/OpenPortroid/ArmyOfTwoRecompilation/releases/download/v1.6.1/ArmyOfTwo-v1.6.1.zip",
+      "name": "ArmyOfTwo-v1.6.2.zip",
+      "size": 62018264,
+      "digest": "sha256:8cad5c64b20982b4d6e8577cae73228aba1848e5223dcd3303064852b9da46da",
+      "browser_download_url": "https://github.com/OpenPortroid/ArmyOfTwoRecompilation/releases/download/v1.6.2/ArmyOfTwo-v1.6.2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"713be6a4e8a7b6693b936749800afb05a48adf2248b4889a80d9a446ff3ead9e\"",
+    "fetched_at": "2026-12-11T07:36:59.334Z",
+    "description": "Unofficial PC port of the Xbox 360 version of Army of Two (2008). Online co-op supported.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "army-of-two",
+      "online-coop",
+      "rexglue",
+      "splitscreen",
+      "static-recompilation",
+      "windows",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-07T08:45:50.000Z",
+    "archived": false
+  }
 }

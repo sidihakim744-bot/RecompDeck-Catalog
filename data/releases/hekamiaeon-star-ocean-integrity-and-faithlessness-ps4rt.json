@@ -1,18 +1,28 @@
 {
   "repository": "HekamiAeon/Star-Ocean-Integrity-and-Faithlessness-PS4RT",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"78511381da6237092050478b9e2ece1e7dd7a6e4eb3622bbfa6d582b4224a314\"",
+  "fetched_at": "2026-12-11T13:10:00.904Z",
   "tag_name": "v1.3",
-  "name": "v1.3",
+  "name": "Star Ocean: Integrity and Faithlessness PS4RT v1.3",
   "published_at": "2026-11-27T03:11:41.000Z",
   "assets": [
     {
       "name": "star-ocean-5-ps4rt-linux-x86_64-e66d654.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 41541011,
+      "digest": "sha256:b97afca050f3dea069f44c7200e4b0ae3c630523c6b4954f4899c92f86593cec",
       "browser_download_url": "https://github.com/HekamiAeon/Star-Ocean-Integrity-and-Faithlessness-PS4RT/releases/download/v1.3/star-ocean-5-ps4rt-linux-x86_64-e66d654.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fe08f9673ad90bef8fb91e75567d7bf715fb2159718d982e729fda466223d6b7\"",
+    "fetched_at": "2026-12-11T07:30:38.730Z",
+    "description": "Star Ocean 5 Compatibility Runtime for PC (Linux) through PS4RT",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-27T06:50:29.000Z",
+    "archived": false
+  }
 }

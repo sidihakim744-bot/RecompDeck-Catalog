@@ -1,18 +1,28 @@
 {
   "repository": "BrutusBossNL/DekuForge",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8c8dc3d3636e96353b2b3817c1e909283472bff9930eedea651ffb40968d3f8e\"",
+  "fetched_at": "2026-12-11T13:08:12.470Z",
   "tag_name": "v0.4.8",
-  "name": "v0.4.8",
+  "name": "DekuForge 0.4.8 - Stable",
   "published_at": "2026-12-01T19:21:35.000Z",
   "assets": [
     {
       "name": "DekuForge-0.4.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12539386,
+      "digest": "sha256:13599cefbcd6cd012075337a20ed601e3e5c3d9759727568a22d8ccc93696f82",
       "browser_download_url": "https://github.com/BrutusBossNL/DekuForge/releases/download/v0.4.8/DekuForge-0.4.8-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"802a45012ca1854b5bab8b31aaf5fcebdbce159916f8dad123cf8f045d95c9b6\"",
+    "fetched_at": "2026-12-11T07:26:09.166Z",
+    "description": "Reforging a legend. Independent launcher and game-tooling project.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-01T19:21:59.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "Yaz-Myst/ZOE-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"de56055e268fbc23b25811e4083bca988c37337328a0c4a35e63c0bdacc4b1e9\"",
+  "fetched_at": "2026-12-11T13:15:47.886Z",
   "tag_name": "v1.1.0",
-  "name": "v1.1.0",
+  "name": "ZOE-Recompiled 1.1.0",
   "published_at": "2026-11-14T14:22:43.000Z",
   "assets": [
     {
       "name": "ZOE-Recompiled-v1.1.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43984817,
+      "digest": "sha256:81147ddf761ef3449816b4e53f461427a5cdebd5bf0211993ac79d1a090dcaa1",
       "browser_download_url": "https://github.com/Yaz-Myst/ZOE-Recompiled/releases/download/v1.1.0/ZOE-Recompiled-v1.1.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"20fec0965319d6e557a1c51f80c4f769cc60aabf629f1cb72468b2904e668026\"",
+    "fetched_at": "2026-12-11T13:15:47.886Z",
+    "description": "Zone of the Enders - Static Recompilation Project for PC",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-14T14:15:04.000Z",
+    "archived": false
+  }
 }

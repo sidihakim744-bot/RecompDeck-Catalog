@@ -1,18 +1,28 @@
 {
   "repository": "sp00nznet/burnout3",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3e5f133fa8da1c62ea8e5cd367f0a2f171d9e8c275b49073793dafd60cf48d20\"",
+  "fetched_at": "2026-12-11T13:13:58.409Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Burnout 3 recomp 0.1.0",
   "published_at": "2026-10-20T09:49:10.000Z",
   "assets": [
     {
       "name": "Burnout3-Installer-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 19200000,
+      "digest": "sha256:92b7c6d7cc0634332053ee53f7a7cd3d2e14b2d54d5a985e2f38502a14b7c5bf",
       "browser_download_url": "https://github.com/sp00nznet/burnout3/releases/download/v0.1.0/Burnout3-Installer-windows-x64.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d4b2c44129df35ef8530f889818adec2011ff8e7fc6a702c6b10ba6c565151a5\"",
+    "fetched_at": "2026-12-11T07:40:25.569Z",
+    "description": "A project to statically recompile the original Xbox version of Burnout 3: Takedown (2004, Criterion Games / EA) into a native Windows 11 x86-64 executable.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-10-20T09:47:43.000Z",
+    "archived": false
+  }
 }

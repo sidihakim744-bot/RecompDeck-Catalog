@@ -1,18 +1,43 @@
 {
   "repository": "Junior-Jones/Bubble-Bobble-NES-Static-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"84228c2cace581ea29c7a84fca0deccc57b0831c6d3461954565b742ef1e6b6b\"",
+  "fetched_at": "2026-12-11T13:10:44.674Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "Bubble Bobble (NES) Static Recomp 1.1.1",
   "published_at": "2026-11-19T02:16:43.000Z",
   "assets": [
     {
       "name": "Bubble-Bobble-NES-Static-Recomp-Windows-v1.1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 1442733,
+      "digest": "sha256:d493648b54be86364d9a2efe02f5e03ea55ad460f215daba270136142ffec2f8",
       "browser_download_url": "https://github.com/Junior-Jones/Bubble-Bobble-NES-Static-Recomp/releases/download/v1.1.1/Bubble-Bobble-NES-Static-Recomp-Windows-v1.1.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0f2cc0dd3eddf690a05a0d92eba38da526e991c0ccb1ca4a990ba6e5ac6212ed\"",
+    "fetched_at": "2026-12-11T07:32:27.374Z",
+    "description": "Static recompilation of Bubble Bobble (NES) for Windows 10 and 11. ROM not included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "bubble-bobble",
+      "c",
+      "cpp",
+      "game-preservation",
+      "nes",
+      "nintendo-entertainment-system",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "static-recomp",
+      "static-recompilation",
+      "windows",
+      "windows-10",
+      "windows-11"
+    ],
+    "pushed_at": "2026-11-19T02:16:39.000Z",
+    "archived": false
+  }
 }

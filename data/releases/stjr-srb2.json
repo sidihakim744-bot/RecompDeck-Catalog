@@ -1,18 +1,35 @@
 {
   "repository": "STJr/SRB2",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"19625f6852e6016f37d7c09871d6c2d30dce4643ab1b0a37c3f30a518c29abb7\"",
+  "fetched_at": "2026-12-11T13:14:08.056Z",
   "tag_name": "SRB2_release_2.2.15",
-  "name": "SRB2_release_2.2.15",
+  "name": "2.2.15 patch release",
   "published_at": "2025-01-26T21:38:52.000Z",
   "assets": [
     {
       "name": "SRB2-v2215-Full.zip",
-      "size": null,
+      "size": 179033270,
       "digest": null,
       "browser_download_url": "https://github.com/STJr/SRB2/releases/download/SRB2_release_2.2.15/SRB2-v2215-Full.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SRB2-2.2.15-macOS-Installer.dmg",
+      "size": 187044176,
+      "digest": null,
+      "browser_download_url": "https://github.com/STJr/SRB2/releases/download/SRB2_release_2.2.15/SRB2-2.2.15-macOS-Installer.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7b6ee206d9d0ffc41d5c8d7e28d8ac043fed70adb1943f2b2ffc1d52d73f720e\"",
+    "fetched_at": "2026-12-11T07:40:49.677Z",
+    "description": "SRB2 2.2 Public (GitLab Mirror)",
+    "homepage": "https://git.do.srb2.org/STJr/SRB2",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T22:21:17.000Z",
+    "archived": false
+  }
 }

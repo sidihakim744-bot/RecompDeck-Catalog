@@ -1,18 +1,28 @@
 {
   "repository": "0herculabs/hl360-forza3",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b55f0ca4a533736972f7a1d47fee23e52fb39d1f1f09153d03272bdf09b7e32a\"",
+  "fetched_at": "2026-12-11T13:07:11.519Z",
   "tag_name": "0.1.3",
-  "name": "0.1.3",
+  "name": "Forza Motorsport 3 Native — v0.1.3",
   "published_at": "2026-10-17T10:23:38.000Z",
   "assets": [
     {
       "name": "FM3.zip",
-      "size": null,
-      "digest": null,
+      "size": 24851521,
+      "digest": "sha256:f4d7542d5f1179ee7f7bdc7b184512c7bb1fadd66a57e7ec5015136d56842933",
       "browser_download_url": "https://github.com/0herculabs/hl360-forza3/releases/download/0.1.3/FM3.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"faaf29a9aea821bf8d013ae04d824959c2b90b18328c112a70484be643ca1328\"",
+    "fetched_at": "2026-12-11T07:23:39.918Z",
+    "description": "Forza Motorsport 3 native on PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-19T20:50:43.000Z",
+    "archived": false
+  }
 }

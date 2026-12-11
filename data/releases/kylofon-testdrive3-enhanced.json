@@ -1,18 +1,28 @@
 {
   "repository": "kylofon/testdrive3-enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b7908117097fb2d6d7b94daaf587595b428ab6cdbdedbbd53d85359145f8dddc\"",
+  "fetched_at": "2026-12-11T13:11:03.629Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "Test Drive III Enhanced 0.4.0",
   "published_at": "2026-11-30T15:07:27.000Z",
   "assets": [
     {
       "name": "testdrive3-enhanced-0.4.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10817095,
+      "digest": "sha256:8937790242f365d021e4f49e67f63bf3b84c1ac87a95107596f8477bfcff78f2",
       "browser_download_url": "https://github.com/kylofon/testdrive3-enhanced/releases/download/v0.4.0/testdrive3-enhanced-0.4.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3c6414f651f865039068c5f5b03ba363388e31d8b3fcddb9b3a6de1c861e7433\"",
+    "fetched_at": "2026-12-11T07:33:14.932Z",
+    "description": "Enhanced native SDL3 port of Test Drive III: The Passion (1990) - smooth high-resolution 3D view, longer draw distance, smooth steering",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-30T15:07:22.000Z",
+    "archived": false
+  }
 }

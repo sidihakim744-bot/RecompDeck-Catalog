@@ -1,18 +1,28 @@
 {
   "repository": "gymzatan/smt-nine-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"38c9834eb70b7ac7dadb7048243fbba09485afbcddd2c10466b6a4d906e10d8a\"",
+  "fetched_at": "2026-12-11T13:09:56.251Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "v0.2.0 Native Windows release",
   "published_at": "2026-12-09T18:12:13.000Z",
   "assets": [
     {
       "name": "SMT-NINE-recomp-v0.2.0-update-japanese-chinese.zip",
-      "size": null,
-      "digest": null,
+      "size": 36048922,
+      "digest": "sha256:acac7b01bdd986f354f0d39b1342618effee8517c9c69767b0f93d93c5aaf2b6",
       "browser_download_url": "https://github.com/gymzatan/smt-nine-recomp/releases/download/v0.2.0/SMT-NINE-recomp-v0.2.0-update-japanese-chinese.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"89e714b4d0abb1dbcb0f2d8d8a2cc915b1ab5552f6d8242374693c7bd6773821\"",
+    "fetched_at": "2026-12-11T07:30:26.971Z",
+    "description": "Native Windows recompilation of Shin Megami Tensei NINE. Builds Japanese from your retail ISO, optionally Chinese; imports English-patched ISOs via Config.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T18:41:49.000Z",
+    "archived": false
+  }
 }

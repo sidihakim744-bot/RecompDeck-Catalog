@@ -1,18 +1,32 @@
 {
   "repository": "rotators/Fo1in2",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6d360ee1a742b9a134c10b0f646bf20593a5b47246cd0a04a8d0ecf9e414b013\"",
+  "fetched_at": "2026-12-11T13:13:26.155Z",
   "tag_name": "v2.0.3911",
-  "name": "v2.0.3911",
+  "name": "Fallout1in2 v2.0.3911",
   "published_at": "2026-10-14T15:01:26.000Z",
   "assets": [
     {
       "name": "Fallout1in2.zip",
-      "size": null,
-      "digest": null,
+      "size": 412718928,
+      "digest": "sha256:7510d44b55db9f8945100321c859210cf4e77aa3beb4a3958d7c00c82bfc18ee",
       "browser_download_url": "https://github.com/rotators/Fo1in2/releases/download/v2.0.3911/Fallout1in2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1706cce66395b0753154951ad86847d0c2f66a6774ecc72cc2c4ac85f17a5521\"",
+    "fetched_at": "2026-12-11T07:39:06.925Z",
+    "description": "Fallout 1 to 2 engine conversion",
+    "homepage": "https://nma-fallout.com/threads/218045/",
+    "license": null,
+    "topics": [
+      "fallout",
+      "fallout1",
+      "fallout2"
+    ],
+    "pushed_at": "2026-12-05T12:53:14.000Z",
+    "archived": false
+  }
 }

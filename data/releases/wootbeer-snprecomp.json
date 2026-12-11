@@ -1,25 +1,42 @@
 {
   "repository": "wootbeer/snprecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "0.2.12",
-  "name": "0.2.12",
-  "published_at": "2026-11-19T22:16:36.000Z",
+  "etag": "W/\"180cd75335671906f1524461e9c487b8b326719c200139c50c40ac535ea8d06a\"",
+  "fetched_at": "2026-12-11T13:15:26.625Z",
+  "tag_name": "0.2.13",
+  "name": "0.2.13",
+  "published_at": "2026-12-11T00:49:52.000Z",
   "assets": [
     {
-      "name": "SnPRecompiled-0.2.12-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/wootbeer/snprecomp/releases/download/0.2.12/SnPRecompiled-0.2.12-windows.zip",
+      "name": "SnPRecompiled-0.2.13-windows.zip",
+      "size": 17307372,
+      "digest": "sha256:064c0a98988628725d3d39e927cfc6bfb5a467c16717dd28d0d8ea4f88d503f6",
+      "browser_download_url": "https://github.com/wootbeer/snprecomp/releases/download/0.2.13/SnPRecompiled-0.2.13-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "SnPRecompiled-0.2.12-android.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/wootbeer/snprecomp/releases/download/0.2.12/SnPRecompiled-0.2.12-android.apk",
+      "name": "SnPRecompiled-0.2.13-linux-x86_64.tar.gz",
+      "size": 6894492,
+      "digest": "sha256:c645ac158b12f431080aea96f5c7ac450e328425c2509bf9242dff1dcd5dbe8e",
+      "browser_download_url": "https://github.com/wootbeer/snprecomp/releases/download/0.2.13/SnPRecompiled-0.2.13-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "SnPRecompiled-0.2.13-android.apk",
+      "size": 21486493,
+      "digest": "sha256:6d2f80dc3a793e615880abf7f714d7375ba7d9aa1e5d3add4772b2c12da2e262",
+      "browser_download_url": "https://github.com/wootbeer/snprecomp/releases/download/0.2.13/SnPRecompiled-0.2.13-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c142843b1c632504028f2be92344abe3e783349ba2433a87c5d2cd5351f123a5\"",
+    "fetched_at": "2026-12-11T13:15:26.625Z",
+    "description": "Sin and Punishment N64 Recomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T01:02:16.000Z",
+    "archived": false
+  }
 }

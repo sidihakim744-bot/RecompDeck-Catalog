@@ -1,25 +1,28 @@
 {
   "repository": "Jarrodfeng/wwe2k14-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"570f0e0d8cb5cf32a0ec0cd0d81db2b5bda87916052bc01dbf8c320848a2faac\"",
+  "fetched_at": "2026-12-11T13:10:23.736Z",
   "tag_name": "v0.5.4.3",
   "name": "v0.5.4.3",
   "published_at": "2026-12-07T22:30:29.000Z",
   "assets": [
     {
       "name": "wwe2k14-recomp-v0.5.4.3.zip",
-      "size": null,
-      "digest": null,
+      "size": 141883023,
+      "digest": "sha256:2383c57b59745735046992dbc787e2cf28000b4160b102201cf5c92b80e1ba93",
       "browser_download_url": "https://github.com/Jarrodfeng/wwe2k14-recomp/releases/download/v0.5.4.3/wwe2k14-recomp-v0.5.4.3.zip",
       "platform": "windows"
-    },
-    {
-      "name": "wwe2k14-android-v0.5.4.3.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Jarrodfeng/wwe2k14-recomp/releases/download/v0.5.4.3/wwe2k14-android-v0.5.4.3.apk",
-      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dd4de1afc64be001944207a40880a5c30af309ff13a2274da724ebc4d73db1c4\"",
+    "fetched_at": "2026-12-11T07:31:36.323Z",
+    "description": "A native PC recompilation of WWE 2K14 focused not just on improving performance, but adding features to improve the original game.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-12-07T22:30:38.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,39 @@
 {
   "repository": "Stargate-Redial/alliance-redial",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8ec03b074897c2793dcdc790c75df1e6d2b3405c3ca60f22571c7825fe36d463\"",
+  "fetched_at": "2026-12-11T13:14:05.388Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "Stargate Redial v0.2.0",
   "published_at": "2026-12-10T08:57:00.000Z",
   "assets": [
     {
       "name": "Stargate-Redial-Alliance-v0.2.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26860165,
+      "digest": "sha256:881cf6ab20745a3ea8812c09d1fa8f1ffe4a842ab92658e42e93d6e26a0e3161",
       "browser_download_url": "https://github.com/Stargate-Redial/alliance-redial/releases/download/v0.2.0/Stargate-Redial-Alliance-v0.2.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e40e43b681d4d62aba9c79b83a5a0de4fcb232c60de5d9fbd8c9f7eaa63b82e2\"",
+    "fetched_at": "2026-12-11T07:40:43.960Z",
+    "description": "Stargate SG-1: The Alliance, the unreleased 2005 Xbox game, playable on PC. Native Windows port on UT2004 (OldUnreal): up to 4K, widescreen FOV, mouse & keyboard or controller, online multiplayer with bots, auto-updates.",
+    "homepage": "https://stargatedatabase.link/en/games/alliance/",
+    "license": null,
+    "topics": [
+      "fan-project",
+      "game-preservation",
+      "oldunreal",
+      "stargate",
+      "stargate-alliance",
+      "stargate-sg1",
+      "unreal-engine-2",
+      "unreal-tournament-2004",
+      "ut2004",
+      "xbox-prototype"
+    ],
+    "pushed_at": "2026-12-10T08:56:59.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,28 @@
 {
   "repository": "joesnose/DeadBabiesX-Windows-Native-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3002e0e7f180fc549f94f877d4db41cd4088ab71970201e06be28ffdf6d59acb\"",
+  "fetched_at": "2026-12-11T13:10:35.655Z",
   "tag_name": "DeadBabiesX",
   "name": "DeadBabiesX",
-  "published_at": null,
-  "assets": [],
-  "source": "upstream-import"
+  "published_at": "2026-10-31T15:57:05.000Z",
+  "assets": [
+    {
+      "name": "DeadBabiesX-Windows-Native-x64.1.1.zip",
+      "size": 23954477,
+      "digest": "sha256:4a3604d2fd706ee4d515e7679bcc97e185fa8addeb50b618dde78a9e36e2c981",
+      "browser_download_url": "https://github.com/joesnose/DeadBabiesX-Windows-Native-port/releases/download/DeadBabiesX/DeadBabiesX-Windows-Native-x64.1.1.zip",
+      "platform": "windows"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a543ed9d05b2dd41a232b4cb8516da4ff9328a918afa76c08cd30083c1905965\"",
+    "fetched_at": "2026-12-11T07:32:03.738Z",
+    "description": "Native  port ox xbox homebrew game called DeadbabiesX xtreme",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-12T20:48:13.000Z",
+    "archived": false
+  }
 }

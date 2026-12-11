@@ -1,25 +1,49 @@
 {
   "repository": "sidreshot/openMERC",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ad243a39dff0380c68861f804b9a10df3b04e6df46250d2df20124db49153e3e\"",
+  "fetched_at": "2026-12-11T13:13:48.110Z",
   "tag_name": "v0.2.6",
-  "name": "v0.2.6",
+  "name": "openMERC 0.2.6",
   "published_at": "2026-12-08T17:33:25.000Z",
   "assets": [
     {
       "name": "openMERC-0.2.6-win32.zip",
-      "size": null,
-      "digest": null,
+      "size": 6635332,
+      "digest": "sha256:2a5608df21ff8452cbd604ebb0d1adf62274f9246a662450dff39efae555ec9d",
       "browser_download_url": "https://github.com/sidreshot/openMERC/releases/download/v0.2.6/openMERC-0.2.6-win32.zip",
       "platform": "windows"
     },
     {
+      "name": "openMERC-0.2.6-linux-x86_64.tar.gz",
+      "size": 6643272,
+      "digest": "sha256:9c2c591e5d0bb0e45e33de5bd6a451353383dd04aa885e8759a5abedc09a0e08",
+      "browser_download_url": "https://github.com/sidreshot/openMERC/releases/download/v0.2.6/openMERC-0.2.6-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "openMERC-0.2.6-macos-arm64-app.zip",
+      "size": 4416029,
+      "digest": "sha256:8118961f68348225d48c73b815a69fcf17d7e96af2efd97061b02b7d3a4b21f9",
+      "browser_download_url": "https://github.com/sidreshot/openMERC/releases/download/v0.2.6/openMERC-0.2.6-macos-arm64-app.zip",
+      "platform": "macos"
+    },
+    {
       "name": "openMERC-0.2.6-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 5847208,
+      "digest": "sha256:cfd93c7e02494f56e5578c1b0ae199466378894e38f681b06c9be2fb26d3234d",
       "browser_download_url": "https://github.com/sidreshot/openMERC/releases/download/v0.2.6/openMERC-0.2.6-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5bd0b8aad7a60acd856566647f93c5d56d09e952befb89ae2adb058741e52ad7\"",
+    "fetched_at": "2026-12-11T07:39:58.883Z",
+    "description": "Open-source (GPL v2) engine for Soldier of Fortune (2000): clean-room, Yamagi Quake II based. Bring your own licensed copy.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-10T15:41:24.000Z",
+    "archived": false
+  }
 }

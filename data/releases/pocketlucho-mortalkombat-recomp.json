@@ -1,18 +1,35 @@
 {
   "repository": "PocketLucho/MORTALKOMBAT-RECOMP",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"76632dba3c92b51a61853cda76440413feb4093c94b49997aa3f7e8434fca271\"",
+  "fetched_at": "2026-12-11T13:12:55.486Z",
   "tag_name": "v2026.12.04",
-  "name": "v2026.12.04",
+  "name": "Mortal Kombat Recomp 2026.12.04",
   "published_at": "2026-12-04T19:16:50.000Z",
   "assets": [
     {
       "name": "MKRecomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8329073,
+      "digest": "sha256:707b17a9c272d87198ba4b6cfd4a5a7b26ffdd7839312f85df45c55fa4e48466",
       "browser_download_url": "https://github.com/PocketLucho/MORTALKOMBAT-RECOMP/releases/download/v2026.12.04/MKRecomp-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MKRecomp-linux-x64.tar.gz",
+      "size": 7510430,
+      "digest": "sha256:9b81450740920b4fdab8d0113809ab9d73b815f9ae87578a84899fa83f819687",
+      "browser_download_url": "https://github.com/PocketLucho/MORTALKOMBAT-RECOMP/releases/download/v2026.12.04/MKRecomp-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c70da3a1111b460abf3b16e99e96c871cc22e62c87d1c3f717030aeeb5d4b8ec\"",
+    "fetched_at": "2026-12-11T07:37:50.113Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T19:16:50.000Z",
+    "archived": false
+  }
 }

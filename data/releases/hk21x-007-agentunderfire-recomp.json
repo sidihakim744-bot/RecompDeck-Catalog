@@ -1,18 +1,28 @@
 {
   "repository": "hk21x/007-agentunderfire-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c07f9d936b1c91e3e3414c34e373f185fa635d691d9416d930b5b343c82c403b\"",
+  "fetched_at": "2026-12-11T13:10:04.523Z",
   "tag_name": "v1.0.3",
-  "name": "v1.0.3",
+  "name": "007: Agent Under Fire PC port 1.0.3",
   "published_at": "2026-11-15T19:27:35.000Z",
   "assets": [
     {
       "name": "AgentUnderFire-PAL-package.zip",
-      "size": null,
-      "digest": null,
+      "size": 83793607,
+      "digest": "sha256:0de5c8ba1c1dbabc3def28d362e7f31ab162801cd2ec4148ea8d67d20cc518a7",
       "browser_download_url": "https://github.com/hk21x/007-agentunderfire-recomp/releases/download/v1.0.3/AgentUnderFire-PAL-package.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"209f7a2c0fd56fa124f25a43ec28df5fa1aa528a4bdddcdbf42294b38ac9c096\"",
+    "fetched_at": "2026-12-11T07:30:48.005Z",
+    "description": "007 Agent Under Fire recomp from Xbox to PC Port.",
+    "homepage": "https://discord.gg/PQjkKsdtc",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-22T12:00:12.000Z",
+    "archived": false
+  }
 }

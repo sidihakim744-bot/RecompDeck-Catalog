@@ -1,18 +1,35 @@
 {
   "repository": "Voicedrew11/verdite3",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8db00a5cb7d1fd20f256b04cc573447d8cc8804d6d9017e21d0ccfe39f3d5b1e\"",
+  "fetched_at": "2026-12-11T13:15:10.022Z",
   "tag_name": "v0.3.1",
-  "name": "v0.3.1",
+  "name": "Verdite3 v0.3.1",
   "published_at": "2026-11-20T06:36:48.000Z",
   "assets": [
     {
       "name": "Verdite3-0.3.1-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 48138273,
+      "digest": "sha256:9efffcc49064d0b152e983ceceed8f288eee15e176ec854fef1ad20d3d27012b",
       "browser_download_url": "https://github.com/Voicedrew11/verdite3/releases/download/v0.3.1/Verdite3-0.3.1-win-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Verdite3-0.3.1-x86_64.AppImage",
+      "size": 43190776,
+      "digest": "sha256:edb5d90cd48c0852e11a98494ceb7cefe0a377beb7996e92d1d07d6cf9237dd5",
+      "browser_download_url": "https://github.com/Voicedrew11/verdite3/releases/download/v0.3.1/Verdite3-0.3.1-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fd87c2c3d0346f3bf7bd8adca40c06e85214abb45a87b0f54c2466c71daf9965\"",
+    "fetched_at": "2026-12-11T07:43:18.922Z",
+    "description": "AI driven attempt at porting King's Field II (SLUS-00255) to PC with a variety of improvements",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-20T06:33:06.000Z",
+    "archived": false
+  }
 }

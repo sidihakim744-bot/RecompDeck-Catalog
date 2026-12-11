@@ -1,18 +1,35 @@
 {
   "repository": "Wndwsqrrl/ProBaseballSpirits3-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2128c75c45acb481f3a730fa5867aa4d479610f089fedd4db14db0740c03f195\"",
+  "fetched_at": "2026-12-11T13:15:21.644Z",
   "tag_name": "v0.1.0-preview.3",
   "name": "v0.1.0-preview.3",
   "published_at": "2026-12-01T18:41:32.000Z",
   "assets": [
     {
       "name": "ProSpi3-Recomp-v0.1.0-preview.3-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 20409506,
+      "digest": "sha256:a49fb1d86b25824fcd47d51815713f5d65edf704cc79d0a7c178a858abcbe602",
       "browser_download_url": "https://github.com/Wndwsqrrl/ProBaseballSpirits3-Recomp/releases/download/v0.1.0-preview.3/ProSpi3-Recomp-v0.1.0-preview.3-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c63f814dff8bf862fdcddb797959f19affc669b29b38c424a5cc895902bb49d4\"",
+    "fetched_at": "2026-12-11T13:15:21.644Z",
+    "description": "Windows recompilation of Pro Yakyuu Spirits 3 (Xbox 360) with English and original Japanese modes, powered by ReXGlue.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "baseball",
+      "localization",
+      "pro-yakyuu-spirits",
+      "recompilation",
+      "rexglue",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-01T18:41:31.000Z",
+    "archived": false
+  }
 }

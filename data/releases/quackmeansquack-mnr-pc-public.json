@@ -1,25 +1,35 @@
 {
   "repository": "quackmeansquack/mnr-pc-public",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v2026.12.10.1257",
-  "name": "v2026.12.10.1257",
-  "published_at": "2026-12-10T17:59:59.000Z",
+  "etag": "W/\"c8100360a1c89a0f06780c304a290661bdf7a7a8b3737139318e0fa81d519301\"",
+  "fetched_at": "2026-12-11T13:13:04.004Z",
+  "tag_name": "v2026.12.11.0557",
+  "name": "v2026.12.11.0557",
+  "published_at": "2026-12-11T10:59:36.000Z",
   "assets": [
     {
       "name": "runtime.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2026.12.10.1257/runtime.zip",
+      "size": 2392897,
+      "digest": "sha256:0f21349b973c1c1a0339f9d85941108ddeb399695f7307c3abba8e9a719988cd",
+      "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2026.12.11.0557/runtime.zip",
       "platform": "windows"
     },
     {
       "name": "MNRLauncher-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2026.12.10.1257/MNRLauncher-linux-x64.tar.gz",
+      "size": 41395014,
+      "digest": "sha256:d2e41c54c9311989a2bc98d05a33f65c253adb23d5c3ab76220fd5eea158448b",
+      "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2026.12.11.0557/MNRLauncher-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"84f17fc97911d9ee73ec2208d6a7e51e15e202c9266712e05bca5a42b09f640e\"",
+    "fetched_at": "2026-12-11T07:38:11.942Z",
+    "description": "ModNation Racers (PS3) as a native PC game for Windows and Linux, built on your PC from your own copy of the game",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T02:26:38.000Z",
+    "archived": false
+  }
 }

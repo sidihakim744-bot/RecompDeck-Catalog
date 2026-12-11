@@ -1,18 +1,35 @@
 {
   "repository": "n64hub/turok-3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e7fac82199d41c3bcd6c2ed5298072b16d8215691b65a68222fee86d2ca44621\"",
+  "fetched_at": "2026-12-11T13:12:03.208Z",
   "tag_name": "v0.2.17",
-  "name": "v0.2.17",
+  "name": "Turok 3: Recompiled v0.2.17",
   "published_at": "2026-12-01T16:27:32.000Z",
   "assets": [
     {
       "name": "Turok3Recompiled-v0.2.17-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 22973889,
+      "digest": "sha256:b1ba5f32b25ab7645907331fef8d2fd47fb20c6ca1a182fd989b56741d8890a4",
       "browser_download_url": "https://github.com/n64hub/turok-3-recomp/releases/download/v0.2.17/Turok3Recompiled-v0.2.17-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Turok3Recompiled-v0.2.17-linux-x64.tar.gz",
+      "size": 14482961,
+      "digest": "sha256:1cf841badfeac6d9bf109e51933e43eac788cb6d55721a643c75cb8f2fac4f2c",
+      "browser_download_url": "https://github.com/n64hub/turok-3-recomp/releases/download/v0.2.17/Turok3Recompiled-v0.2.17-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"29288d032a3994e290d27ee916f5b1c5043c3f96a1d7901f191700b23d71c47b\"",
+    "fetched_at": "2026-12-11T07:35:40.482Z",
+    "description": "AI-written static recompilation of Turok 3: Shadow of Oblivion (N64, USA) for PC and the web. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T08:16:08.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,42 @@
 {
   "repository": "cheviman/outrunners-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"377c743236dda4912f350ef9ef9ec37681811078630e7277de5646b9daf0b1b3\"",
+  "fetched_at": "2026-12-11T13:08:24.759Z",
   "tag_name": "v1.4.4",
-  "name": "v1.4.4",
+  "name": "OutRunners v1.4.4",
   "published_at": "2026-12-04T23:19:27.000Z",
   "assets": [
     {
       "name": "outrunners-v1.4.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3231148,
+      "digest": "sha256:67ca6eb7d52aac0569130aa05c51dc79afec9c68fe2882ebf82920c016edac9f",
       "browser_download_url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.4/outrunners-v1.4.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "outrunners-v1.4.4-linux-x64.tar.gz",
+      "size": 4550005,
+      "digest": "sha256:a0ab21108713021061e2fdb2d2db789d3e7f63bb8c9826e22e59004f0362d49d",
+      "browser_download_url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.4/outrunners-v1.4.4-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "outrunners-v1.4.4-macos-universal.zip",
+      "size": 7037373,
+      "digest": "sha256:b04f0157f394529e88028f640e45b9d977abe0810df74665d512476a122e3591",
+      "browser_download_url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.4/outrunners-v1.4.4-macos-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"78fcfbbaddd3379fcb93c7b63389372c3599dcf67534ad16da851f7aa7b781e3\"",
+    "fetched_at": "2026-12-11T07:26:40.526Z",
+    "description": "Native port of OutRunners (Sega arcade, 1992) for PC and consoles, built on the verified C decompilation cheviman/outrunners-decomp. Bring your own ROM.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-12-05T22:55:14.000Z",
+    "archived": false
+  }
 }

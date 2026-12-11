@@ -1,18 +1,28 @@
 {
   "repository": "dalves408/mvsc2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c9895ae2404f4b9e281fb925c7fe48d8d6bfb672b358a753640cc7a5f63c16ed\"",
+  "fetched_at": "2026-12-11T13:08:42.809Z",
   "tag_name": "v1.0.9",
-  "name": "v1.0.9",
+  "name": "Marvel vs. Capcom 2 1.0.9",
   "published_at": "2026-12-02T18:53:45.000Z",
   "assets": [
     {
       "name": "MvC2-v1.0.9-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12523785,
+      "digest": "sha256:50c6fb8ebdfe8078231d754b5c719c4bc3244154a3ac494952b6acf723ddb06f",
       "browser_download_url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.9/MvC2-v1.0.9-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5109100877f4e2e5444a985b23fd7337d27ab64bb365124e1da09837c87c90f8\"",
+    "fetched_at": "2026-12-11T07:27:22.848Z",
+    "description": "Marvel vs Capcom 2 OG Xbox Recomp to Windows PC",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-02T18:53:45.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,49 @@
 {
   "repository": "gminustwo/mgs-snakes",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1a510189cb2cb90a5a075884e0eefad9e6dbef62471ab82c797688833fd47754\"",
+  "fetched_at": "2026-12-11T13:09:44.904Z",
   "tag_name": "v1.1.2",
-  "name": "v1.1.2",
+  "name": "Twin Snakes Recomp v1.1.2",
   "published_at": "2026-12-09T07:50:49.000Z",
   "assets": [
     {
       "name": "TwinSnakesRecomp-v1.1.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 147743605,
+      "digest": "sha256:6abe5fc1a49523ea4e1e96598c9ba0afc4a35f20c1aae81beecf36cd58f921d7",
       "browser_download_url": "https://github.com/gminustwo/mgs-snakes/releases/download/v1.1.2/TwinSnakesRecomp-v1.1.2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "TwinSnakesRecomp-v1.1.2-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 118323704,
+      "digest": "sha256:78d09f99fbaee498ff73643253844b6f277d1a58cecc54373e06997f47aadb54",
       "browser_download_url": "https://github.com/gminustwo/mgs-snakes/releases/download/v1.1.2/TwinSnakesRecomp-v1.1.2-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
+      "name": "TwinSnakesRecomp-v1.1.2-macos-arm64.zip",
+      "size": 142211732,
+      "digest": "sha256:cc052ec8717f6a0cd7c5ec137d98cdfa84bc25a6074fdd1c8ce79f482cf56360",
+      "browser_download_url": "https://github.com/gminustwo/mgs-snakes/releases/download/v1.1.2/TwinSnakesRecomp-v1.1.2-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "TwinSnakesRecomp-v1.1.2-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 145421307,
+      "digest": "sha256:cdb3505bcb1a67c97134b0089778eb0b81c23bc7f0867c6614f3a153c650771f",
       "browser_download_url": "https://github.com/gminustwo/mgs-snakes/releases/download/v1.1.2/TwinSnakesRecomp-v1.1.2-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"76f8aac2cb3144ccc57b434a072f6b1957cc7d994804bd86e274adeaec56d4b7\"",
+    "fetched_at": "2026-12-11T07:29:54.537Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-09T09:01:26.000Z",
+    "archived": false
+  }
 }

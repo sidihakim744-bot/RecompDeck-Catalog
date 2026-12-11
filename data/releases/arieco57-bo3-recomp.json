@@ -1,25 +1,35 @@
 {
   "repository": "arieco57/bo3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5c0e917b46f83dd119629e6d23f70c40bc4e71209321407268f2d8436e3fc460\"",
+  "fetched_at": "2026-12-11T13:07:50.429Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "BO3 Recomp v0.2.0 (última versión)",
   "published_at": "2026-12-04T03:51:27.000Z",
   "assets": [
     {
       "name": "BO3Recomp-v0.2.0-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 33458680,
+      "digest": "sha256:8b9bc85513b1e382598a726576b0209e53e6ef13e08fb99476fba2148f47b8eb",
       "browser_download_url": "https://github.com/arieco57/bo3-recomp/releases/download/v0.2.0/BO3Recomp-v0.2.0-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "BO3Recomp-v0.2.0-Android.apk",
-      "size": null,
-      "digest": null,
+      "size": 42918466,
+      "digest": "sha256:03350153cb93a765b5e30180b18591a0fed6723dfc0247e261f419884500b5f5",
       "browser_download_url": "https://github.com/arieco57/bo3-recomp/releases/download/v0.2.0/BO3Recomp-v0.2.0-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e719351309a2ba9503bd6df370f8e424b91c2dfb3aa475b941f71e8589be15f1\"",
+    "fetched_at": "2026-12-11T07:25:12.316Z",
+    "description": "Black Ops III (Xbox 360) recompilado a Linux y Android - proyecto personal, muy beta",
+    "homepage": "https://discord.gg/zr2nxmc9E",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T03:51:27.000Z",
+    "archived": false
+  }
 }

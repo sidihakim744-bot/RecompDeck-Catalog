@@ -1,18 +1,53 @@
 {
   "repository": "OpenSC2K/OpenSC2K",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7fd92bc4e3df2f17780040eccd02e6f28e110b53083716727e6b4904d0268b59\"",
+  "fetched_at": "2026-12-11T13:12:36.151Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "OpenSC2K 0.4.0",
   "published_at": "2026-11-16T23:11:39.000Z",
   "assets": [
     {
       "name": "OpenSC2K-0.4.0-windows-arm64-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 45502496,
+      "digest": "sha256:1cec8935e67363b291221856dec9f58033cebe73817ad2f708b93487a02d6076",
       "browser_download_url": "https://github.com/OpenSC2K/OpenSC2K/releases/download/v0.4.0/OpenSC2K-0.4.0-windows-arm64-portable.zip",
       "platform": "windows"
+    },
+    {
+      "name": "OpenSC2K-0.4.0-linux-arm64.tar.gz",
+      "size": 56621417,
+      "digest": "sha256:4d85819e0542ed78b07abca3c0c9b715a43f48340aed215cf89d08536ba34e91",
+      "browser_download_url": "https://github.com/OpenSC2K/OpenSC2K/releases/download/v0.4.0/OpenSC2K-0.4.0-linux-arm64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenSC2K-0.4.0-macos-universal.dmg",
+      "size": 99437535,
+      "digest": "sha256:e04d0b707d7540a8099743695aaa59e7388d37972b5761957a385ae92d522e12",
+      "browser_download_url": "https://github.com/OpenSC2K/OpenSC2K/releases/download/v0.4.0/OpenSC2K-0.4.0-macos-universal.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6748c9efc43b289f613392c736d473d4fb140fdd8e29fc933dffadbf17726344\"",
+    "fetched_at": "2026-12-11T07:37:02.996Z",
+    "description": "OpenSC2K - Open Source remake of Sim City 2000 using rust and godot. Available for macOS, Windows and Linux",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "godot",
+      "maxis",
+      "opensc2k",
+      "sc2",
+      "sc2000",
+      "sc2k",
+      "sc2x",
+      "simcity",
+      "simcity-2000",
+      "simcity2000"
+    ],
+    "pushed_at": "2026-11-20T17:07:03.000Z",
+    "archived": false
+  }
 }

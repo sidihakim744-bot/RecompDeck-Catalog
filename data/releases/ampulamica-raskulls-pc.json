@@ -1,18 +1,28 @@
 {
   "repository": "AmPulaMica/Raskulls-PC",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.1.1",
-  "name": "v0.1.1",
-  "published_at": "2026-12-08T00:49:41.000Z",
+  "fetched_at": "2026-12-11T13:07:43.139Z",
+  "tag_name": "v0.1.3",
+  "name": "Raskulls PC v0.1.3 Beta",
+  "published_at": "2026-12-11T00:02:22.000Z",
   "assets": [
     {
-      "name": "Raskulls-PC-v0.1.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/AmPulaMica/Raskulls-PC/releases/download/v0.1.1/Raskulls-PC-v0.1.0-Windows-x64.zip",
+      "name": "Raskulls-PC-v0.1.3-Windows-x64.zip",
+      "size": 15580830,
+      "digest": "sha256:a7a424d565921b19a860f135d3fdbc35d2a9ed621162bd583c5d6f875df49592",
+      "browser_download_url": "https://github.com/AmPulaMica/Raskulls-PC/releases/download/v0.1.3/Raskulls-PC-v0.1.3-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fb241960ca700eb3be68882ca8cc011957c6ecac117dac8f38ac21dc5bfcd60d\"",
+    "fetched_at": "2026-12-11T07:24:55.103Z",
+    "description": "Native Unofficial PC port of Raskulls powered by ReXGlue.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T00:02:21.000Z",
+    "archived": false
+  }
 }

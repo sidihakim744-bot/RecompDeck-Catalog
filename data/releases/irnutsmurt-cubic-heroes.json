@@ -1,18 +1,35 @@
 {
   "repository": "irnutsmurt/Cubic.Heroes",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:10:17.171Z",
   "tag_name": "v0.2.0-beta.7",
-  "name": "v0.2.0-beta.7",
+  "name": "Cubic.Heroes 0.2.0-beta.7 (beta)",
   "published_at": "2026-12-06T16:32:46.000Z",
   "assets": [
     {
       "name": "Cubic.Heroes-0.2.0-beta.7-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 130312256,
+      "digest": "sha256:51aced52dc9bc8a5cf06b3d4b2703f0ef6729bbf2e04ab4cb0baf05d4088025e",
       "browser_download_url": "https://github.com/irnutsmurt/Cubic.Heroes/releases/download/v0.2.0-beta.7/Cubic.Heroes-0.2.0-beta.7-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Cubic.Heroes-0.2.0-beta.7-x86_64.AppImage",
+      "size": 124230136,
+      "digest": "sha256:4e52f0427859824adaa037e46a4f831865c140efd481d78bb44539dca703f6d5",
+      "browser_download_url": "https://github.com/irnutsmurt/Cubic.Heroes/releases/download/v0.2.0-beta.7/Cubic.Heroes-0.2.0-beta.7-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e8c79c057f45579c1655e70165fc2548ebdafc1d024b6f7033fc6dd73fe10f1e\"",
+    "fetched_at": "2026-12-11T07:31:18.993Z",
+    "description": "Native PC port (Windows/Linux) of the US PS3 version of 3D Dot Game Heroes via static recompilation. Bring your own legally acquired disc; no game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T17:41:03.000Z",
+    "archived": false
+  }
 }

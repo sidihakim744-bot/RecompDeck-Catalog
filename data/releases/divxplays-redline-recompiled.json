@@ -1,18 +1,28 @@
 {
   "repository": "DivxPlays/redline-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f7794150de9904680a1ad0ef595195613b9dd3dfe67f70d0c4efd3b29aa49a7d\"",
+  "fetched_at": "2026-12-11T13:08:58.970Z",
   "tag_name": "v0.3.0-alpha",
-  "name": "v0.3.0-alpha",
+  "name": "0.3.0 Alpha",
   "published_at": "2026-11-13T00:56:39.000Z",
   "assets": [
     {
       "name": "RedlineRecompiled-0.3.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 5685636,
+      "digest": "sha256:07a77502deb9167b58fb4e0519f5a340c90751303bfb37a25d726170ec135bd2",
       "browser_download_url": "https://github.com/DivxPlays/redline-recompiled/releases/download/v0.3.0-alpha/RedlineRecompiled-0.3.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5aa29b7a621eee2f9ffeecee9f711583cd9856e83e5bc5e1bbfe7788748ce3d4\"",
+    "fetched_at": "2026-12-11T07:28:00.790Z",
+    "description": "A PC port of Forza Motorsport (Xbox, 2005) by static recompilation: up to 144 fps, 4x resolution, ultrawide, DLSS and FSR. Bring your own disc. Early version: performance may be unstable; expect bugs and crashes. MADE WITH THE HELP OF AI.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-13T01:11:01.000Z",
+    "archived": false
+  }
 }

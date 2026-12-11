@@ -1,18 +1,39 @@
 {
   "repository": "wk0t/pbr-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ad7234c6b9eca11b57b3d1836142119200af4d2de5c4ac492bdc0ec58a6ddf4b\"",
+  "fetched_at": "2026-12-11T13:15:18.536Z",
   "tag_name": "v1.6.1",
-  "name": "v1.6.1",
+  "name": "v1.6.1 — RAM/VRAM Reduction & Poliwhirl Texture Fix",
   "published_at": "2026-12-05T17:49:08.000Z",
   "assets": [
     {
       "name": "pbr-pc-port-v1.6.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13414358,
+      "digest": "sha256:c12f1aa98077e373f0859f2562ade639f85d830f038f8a7b18da5d5c62a9fc00",
       "browser_download_url": "https://github.com/wk0t/pbr-pc-port/releases/download/v1.6.1/pbr-pc-port-v1.6.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2a8559b28155c7dff04f06d067d0ee125391449e1d7550baef8cbe2d32991b9d\"",
+    "fetched_at": "2026-12-11T13:15:18.536Z",
+    "description": "Native Windows PC port of Pokémon Battle Revolution (Wii) via static recompilation — OpenGL 3.3, up to 8x, RecompLauncher 6/6. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "c",
+      "decomp",
+      "opengl",
+      "pc-port",
+      "pokemon-battle-revolution",
+      "powerpc",
+      "recomplauncher",
+      "static-recompilation",
+      "wii",
+      "windows"
+    ],
+    "pushed_at": "2026-12-06T18:26:37.000Z",
+    "archived": false
+  }
 }

@@ -1,10 +1,50 @@
 {
   "repository": "dea7hsmiless/Midnight-Club-3-ReDUB",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b8a1a970ea1bc9f479bc2f2a68bfbd7d67ec3a19cec71ed98245aadb856d594b\"",
+  "fetched_at": "2026-12-11T13:08:51.644Z",
   "tag_name": "v0.2.10",
-  "name": "v0.2.10",
+  "name": "ReDUB 0.2.10 - the minimap stops drawing racers that are not there",
   "published_at": "2026-12-05T15:37:23.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "ReDUB-0.2.10-Windows-x86_64.zip",
+      "size": 86714070,
+      "digest": "sha256:e66360585fc047b086f3060237452857a5c6099e2420035375ee69d78dad018b",
+      "browser_download_url": "https://github.com/dea7hsmiless/Midnight-Club-3-ReDUB/releases/download/v0.2.10/ReDUB-0.2.10-Windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "ReDUB-0.2.10-x86_64.tar.gz",
+      "size": 23213400,
+      "digest": "sha256:c84b123cce1be6ce0f06a94bbfb96e7a9f9c3b38a0b6e2efbe121390fae3d532",
+      "browser_download_url": "https://github.com/dea7hsmiless/Midnight-Club-3-ReDUB/releases/download/v0.2.10/ReDUB-0.2.10-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "ReDUB-0.2.10-android.apk",
+      "size": 51383172,
+      "digest": "sha256:f244ed5cdbaa83a7da5256809d561e94f0730fe24a461ba6731867122044df22",
+      "browser_download_url": "https://github.com/dea7hsmiless/Midnight-Club-3-ReDUB/releases/download/v0.2.10/ReDUB-0.2.10-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"559cda8568d6b901c22015c5f5c8e74dacfe4356e89a8383cbe45fb742798598\"",
+    "fetched_at": "2026-12-11T07:27:44.150Z",
+    "description": "A Windows community edition of Midnight Club 3: DUB Edition Remix, built from the original Xbox game through static recompilation.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "dlss",
+      "game-preservation",
+      "midnight-club-3",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-06T21:31:18.000Z",
+    "archived": false
+  }
 }

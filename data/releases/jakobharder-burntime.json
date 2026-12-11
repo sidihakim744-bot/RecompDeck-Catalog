@@ -1,39 +1,54 @@
 {
   "repository": "jakobharder/burntime",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"443cb4bd39ad9bbf6e9689fc9144e89cca2a3d355dc34c8bf8e0d2e41046a822\"",
+  "fetched_at": "2026-12-11T13:10:23.365Z",
   "tag_name": "v1.3.2",
   "name": "v1.3.2",
   "published_at": "2026-11-25T21:42:37.000Z",
   "assets": [
     {
       "name": "burntime-v1.3.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 98433003,
+      "digest": "sha256:748d747dd3011c26344b1098ebd3da14133d09ec04661963b4fb0029e4600022",
       "browser_download_url": "https://github.com/jakobharder/burntime/releases/download/v1.3.2/burntime-v1.3.2.zip",
       "platform": "windows"
     },
     {
       "name": "burntime-v1.3.2-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 98480469,
+      "digest": "sha256:945407a302bf057344a73f8b7615bf19abfd6fa3110e25ee7ca7f0626d45c226",
       "browser_download_url": "https://github.com/jakobharder/burntime/releases/download/v1.3.2/burntime-v1.3.2-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "Burntime-v1.3.2-macOS-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 104226831,
+      "digest": "sha256:72ac2617e5fce05a511780e6be57417c8d33aa84ddf4facddca2f9a3e23dd1ca",
       "browser_download_url": "https://github.com/jakobharder/burntime/releases/download/v1.3.2/Burntime-v1.3.2-macOS-arm64.dmg",
       "platform": "macos"
     },
     {
       "name": "Burntime-v1.3.2-Android-arm64-release.apk",
-      "size": null,
-      "digest": null,
+      "size": 70196390,
+      "digest": "sha256:a35da784507a48c49819c0b3f8aa96bac0fc4640a5f70c1f1e9947a122f76fb2",
       "browser_download_url": "https://github.com/jakobharder/burntime/releases/download/v1.3.2/Burntime-v1.3.2-Android-arm64-release.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bfe1dfcdd30ac7cc865f63c61a723cfc13c723a11fb78d1b0144582535442321\"",
+    "fetched_at": "2026-12-11T07:31:35.401Z",
+    "description": "Remaster and expansion of Max Design's 1993 strategy game 'Burntime'",
+    "homepage": "https://store.steampowered.com/app/3269080",
+    "license": null,
+    "topics": [
+      "game",
+      "remake",
+      "remaster",
+      "retrogame"
+    ],
+    "pushed_at": "2026-11-29T20:00:50.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "PipeKnight/toca-race-driver-3",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"af1dd221660bfce94194cb1b224428056538f9cc1dd8f7c0184d74ea8fbddeab\"",
+  "fetched_at": "2026-12-11T13:12:53.047Z",
   "tag_name": "v1.0.3",
-  "name": "v1.0.3",
+  "name": "TOCA Race Driver 3 Recomp v1.0.3",
   "published_at": "2026-12-07T23:30:27.000Z",
   "assets": [
     {
       "name": "TocaRecomp-v1.0.3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13035513,
+      "digest": "sha256:037bc153e4a40ae0621afd8161be9bc9d6da2c9fc88eadd423217e909d48154a",
       "browser_download_url": "https://github.com/PipeKnight/toca-race-driver-3/releases/download/v1.0.3/TocaRecomp-v1.0.3-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TocaRecomp-v1.0.0-Linux-x64.AppImage",
+      "size": 2591224,
+      "digest": "sha256:33b2efaecf53d333d919f1f828737619537e556bdccd8d2f5dc43006eecf5566",
+      "browser_download_url": "https://github.com/PipeKnight/toca-race-driver-3/releases/download/v1.0.3/TocaRecomp-v1.0.0-Linux-x64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cff4b834924cab15095727cb1635cd6ba16e56f8bbd5cbd78041d312156f3316\"",
+    "fetched_at": "2026-12-11T07:37:44.216Z",
+    "description": "Experimental native recompilation of the PlayStation 2 release of TOCA Race Driver 3.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T23:30:26.000Z",
+    "archived": false
+  }
 }

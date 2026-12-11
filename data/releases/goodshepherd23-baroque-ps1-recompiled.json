@@ -1,18 +1,42 @@
 {
   "repository": "goodshepherd23/Baroque-PS1-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0deaed5cee24321b17347f68e3a16f9463253b916c1762987ce89fd4bab98e29\"",
+  "fetched_at": "2026-12-11T13:09:48.053Z",
   "tag_name": "v0.1.7",
-  "name": "v0.1.7",
+  "name": "Baroque Recompiled 0.1.7: cheats",
   "published_at": "2026-11-22T22:16:30.000Z",
   "assets": [
     {
       "name": "baroque-0.1.7-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26758646,
+      "digest": "sha256:57504e4a6e385b5ccca439208f1eec1f1ce6152186a3ed4dd22140263eafbc77",
       "browser_download_url": "https://github.com/goodshepherd23/Baroque-PS1-Recompiled/releases/download/v0.1.7/baroque-0.1.7-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "baroque-0.1.7-linux-x64.zip",
+      "size": 24717716,
+      "digest": "sha256:a046deb47a3eec65deb96feb7d41699299437d119e3ee0d68d4b20bf7a257d5f",
+      "browser_download_url": "https://github.com/goodshepherd23/Baroque-PS1-Recompiled/releases/download/v0.1.7/baroque-0.1.7-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "baroque-0.1.7-macos-arm64.zip",
+      "size": 23517956,
+      "digest": "sha256:981a656c3c1093252519a8f1adc550b66b801e978665303c609928f113ee4c1f",
+      "browser_download_url": "https://github.com/goodshepherd23/Baroque-PS1-Recompiled/releases/download/v0.1.7/baroque-0.1.7-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4aea5f6307ee6875596881c1bedf04153adcf9eaa40d1809352153f88c4696c6\"",
+    "fetched_at": "2026-12-11T07:30:04.007Z",
+    "description": "Native PC build of Baroque (PlayStation, SLPM-86328, English v1.02) with PSXRecomp. Bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-28T06:48:03.000Z",
+    "archived": false
+  }
 }

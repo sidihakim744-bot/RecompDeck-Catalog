@@ -1,18 +1,42 @@
 {
   "repository": "Xarishark/bounce-re",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"589076dad3c1b2405b1d9ad29076fea739fc509ca295795ec5f63070e164e8e8\"",
+  "fetched_at": "2026-12-11T13:15:32.350Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "Bounce RE 1.0.1",
   "published_at": "2026-11-13T21:54:57.000Z",
   "assets": [
     {
       "name": "BounceRE-v1.0.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 2493026,
+      "digest": "sha256:26fb4d9ec270004dd3a7ad85f7dfb2eb7640447c54199889299d7ec0e9a452ee",
       "browser_download_url": "https://github.com/Xarishark/bounce-re/releases/download/v1.0.1/BounceRE-v1.0.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BounceRE-v1.0.1-Linux-x64.tar.gz",
+      "size": 1976194,
+      "digest": "sha256:7be309968a3b32026b0f9d3c9ef67755f875c29d2d21a39e4fbfc142f0352096",
+      "browser_download_url": "https://github.com/Xarishark/bounce-re/releases/download/v1.0.1/BounceRE-v1.0.1-Linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "BounceRE-v1.0.1-macOS-arm64.zip",
+      "size": 1517064,
+      "digest": "sha256:837287f1610143899c54e79f8c713423af931efce05ce595f1ef1b802038a6e3",
+      "browser_download_url": "https://github.com/Xarishark/bounce-re/releases/download/v1.0.1/BounceRE-v1.0.1-macOS-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"797997bc4bde1d0875f7ba9649caccb5470b6139a7221a79a9b227dca7b7d510\"",
+    "fetched_at": "2026-12-11T13:15:32.350Z",
+    "description": "Native PC port of Nokia's 2002 J2ME game Bounce (bring your own JAR)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-13T21:51:59.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "openprototype-game/openprototype",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6796995212d43be831689084bf9abaabd70ced23948839c7c71bab203c8ef3ca\"",
+  "fetched_at": "2026-12-11T13:12:34.812Z",
   "tag_name": "v0.3.0",
   "name": "v0.3.0",
   "published_at": "2026-07-04T11:25:44.000Z",
   "assets": [
     {
       "name": "openprototype-x86_64-pc-windows-msvc.zip",
-      "size": null,
-      "digest": null,
+      "size": 3617140,
+      "digest": "sha256:2e9ec3fb01236eb20cdba294c230f002f99f73a0bd40b47dffb7146a6b2f1279",
       "browser_download_url": "https://github.com/openprototype-game/openprototype/releases/download/v0.3.0/openprototype-x86_64-pc-windows-msvc.zip",
       "platform": "windows"
+    },
+    {
+      "name": "openprototype-x86_64-unknown-linux-gnu.tar.gz",
+      "size": 5149524,
+      "digest": "sha256:1e0a91d6c7eb7a5bf8080726c5c72f15b38e19fdf3eeef2267d06a1ba1328e09",
+      "browser_download_url": "https://github.com/openprototype-game/openprototype/releases/download/v0.3.0/openprototype-x86_64-unknown-linux-gnu.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"560f2ebb41b3148dff8e8607857d751aeb9c97b87d8907353c188c51c6a33296\"",
+    "fetched_at": "2026-12-11T07:36:59.791Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-07-04T11:25:44.000Z",
+    "archived": false
+  }
 }

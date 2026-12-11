@@ -1,18 +1,28 @@
 {
   "repository": "Rotmill/Dino-Crisis-Modern-Edition",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3af1318637ce213380919a3f5d0b70f38c833324ab6d75b1873e89c51901f441\"",
+  "fetched_at": "2026-12-11T13:13:26.334Z",
   "tag_name": "v1.07",
-  "name": "v1.07",
+  "name": "Dino Crisis - Modern Edition v1.07",
   "published_at": "2026-11-01T18:10:04.000Z",
   "assets": [
     {
       "name": "DinoCrisisME_unpacked.zip",
-      "size": null,
-      "digest": null,
+      "size": 143067474,
+      "digest": "sha256:94b2ed4a052edf032454453db04706728dac97a256d2a5bff1314b69cbff8e6c",
       "browser_download_url": "https://github.com/Rotmill/Dino-Crisis-Modern-Edition/releases/download/v1.07/DinoCrisisME_unpacked.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3ac88ad69754e978bac10e9865ffef32fab78eb2f6b3bd56dee141f8bfc8d621\"",
+    "fetched_at": "2026-12-11T07:39:07.401Z",
+    "description": "Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements, and plenty of Quality of Life settings to customize the experience to your liking.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-01T18:10:03.000Z",
+    "archived": false
+  }
 }

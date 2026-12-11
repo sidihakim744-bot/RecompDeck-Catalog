@@ -1,18 +1,35 @@
 {
   "repository": "wootbeer/btrecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c80040c21c15d2c7d85d23bfec1cd13be47a2d77827d06d227c314b986b4b3e7\"",
+  "fetched_at": "2026-12-11T13:15:23.261Z",
   "tag_name": "0.1.5",
   "name": "0.1.5",
   "published_at": "2026-11-22T19:23:29.000Z",
   "assets": [
     {
       "name": "BattleTanxRecompiled-0.1.5-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 16105731,
+      "digest": "sha256:994072e943cd35d862a4537a13b56f53b1eeab8ae6364daebdfd2e59d821b404",
       "browser_download_url": "https://github.com/wootbeer/btrecomp/releases/download/0.1.5/BattleTanxRecompiled-0.1.5-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BattleTanxRecompiled-0.1.5-linux-x86_64.tar.gz",
+      "size": 5816654,
+      "digest": "sha256:aa45dfdde272c61ea53c229b37b980b426dfec4aad6f746164421cfbd39fff35",
+      "browser_download_url": "https://github.com/wootbeer/btrecomp/releases/download/0.1.5/BattleTanxRecompiled-0.1.5-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9dc7a07ae13339c36837c6a3fe112a27aa9d6c602efc6846d1420adf34059401\"",
+    "fetched_at": "2026-12-11T13:15:23.261Z",
+    "description": "BattleTanx (1999 N64) Recomp and Port",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T01:02:41.000Z",
+    "archived": false
+  }
 }

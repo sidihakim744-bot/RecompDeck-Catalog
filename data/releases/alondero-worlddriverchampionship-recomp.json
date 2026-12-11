@@ -1,18 +1,41 @@
 {
   "repository": "alondero/worlddriverchampionship-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f4680935474cb067f67c31675001b992bdf3b8f2ac8afb375fad35cd261e2e5c\"",
+  "fetched_at": "2026-12-11T13:07:41.637Z",
   "tag_name": "v0.3.4",
-  "name": "v0.3.4",
+  "name": "World Driver Championship Recompiled v0.3.4",
   "published_at": "2026-12-01T08:16:04.000Z",
   "assets": [
     {
       "name": "worlddriverchampionship-recomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28184328,
+      "digest": "sha256:6142ec27cfdec4597625f0f4c16cf5ed3908490fa9356735a24c372785349870",
       "browser_download_url": "https://github.com/alondero/worlddriverchampionship-recomp/releases/download/v0.3.4/worlddriverchampionship-recomp-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "worlddriverchampionship-recomp-linux-x64.zip",
+      "size": 15260917,
+      "digest": "sha256:7838587dbce5cc0b177ce3d838868c8cede6997457281dcc8f51baa91c0f624e",
+      "browser_download_url": "https://github.com/alondero/worlddriverchampionship-recomp/releases/download/v0.3.4/worlddriverchampionship-recomp-linux-x64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c90402d3271061cfb991d22a817a671834a30f0c6dfa81ae51e4d0cefc0b7c76\"",
+    "fetched_at": "2026-12-11T07:24:51.509Z",
+    "description": "First playable World Driver Championship N64 recompilation using N64Recomp, N64ModernRuntime, and RT64",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "n64",
+      "n64recomp",
+      "nintendo",
+      "nintendo-64",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-03T23:57:55.000Z",
+    "archived": false
+  }
 }

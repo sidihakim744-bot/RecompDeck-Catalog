@@ -1,25 +1,35 @@
 {
   "repository": "FlyinRabit205/STH-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"35b41aaefa1dff30e0a8dc250cd41a549e6eb76f16a21d8b646962eb401c4a9f\"",
+  "fetched_at": "2026-12-11T13:09:32.549Z",
   "tag_name": "v1.2",
-  "name": "v1.2",
+  "name": "STH Recompiled v1.2: Goal Ring fix and custom keyboard controls",
   "published_at": "2026-11-05T12:57:37.000Z",
   "assets": [
     {
       "name": "ShadowNativePort-v1.2-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 54039647,
+      "digest": "sha256:04bcb149d41db8e5add855fe76f4bdc0dca390c8d50c7b9bbde8fbb49f10f5d2",
       "browser_download_url": "https://github.com/FlyinRabit205/STH-Recompiled/releases/download/v1.2/ShadowNativePort-v1.2-Windows.zip",
       "platform": "windows"
     },
     {
       "name": "ShadowNativePort-v1.2-Linux.zip",
-      "size": null,
-      "digest": null,
+      "size": 53469245,
+      "digest": "sha256:e65e85e8e3bcb71075fcf24e11e45eb2c389f787bab0c8cc682bd61543d5896c",
       "browser_download_url": "https://github.com/FlyinRabit205/STH-Recompiled/releases/download/v1.2/ShadowNativePort-v1.2-Linux.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0cefa86820231eceb11369811c04fe8db85828192eacebf69c5d6e75351bd405\"",
+    "fetched_at": "2026-12-11T07:29:21.849Z",
+    "description": "A Recompilation of Shadow The Hedgehog (2005) for PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-14T17:38:44.000Z",
+    "archived": false
+  }
 }

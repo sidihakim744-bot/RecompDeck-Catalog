@@ -1,18 +1,31 @@
 {
   "repository": "CarlosExabyte/Arceuszada",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v1.2.3",
-  "name": "v1.2.3",
-  "published_at": "2026-12-04T22:36:52.000Z",
+  "etag": "W/\"6367b53707cbeb6169b9a3141d009874c7d8f2eedd77734f361adba92c87e62a\"",
+  "fetched_at": "2026-12-11T13:08:20.735Z",
+  "tag_name": "v1.2.4",
+  "name": "Arceuszada v1.2.4",
+  "published_at": "2026-12-11T01:35:36.000Z",
   "assets": [
     {
-      "name": "Arceuszada.v1.2.3.rar",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/CarlosExabyte/Arceuszada/releases/download/v1.2.3/Arceuszada.v1.2.3.rar",
+      "name": "Arceuszada.v1.2.4.Windows.-.Proton.rar",
+      "size": 69919865,
+      "digest": "sha256:13c774c97f27a187a99694793992a97643773afc81a78c8e859f40d6091c2249",
+      "browser_download_url": "https://github.com/CarlosExabyte/Arceuszada/releases/download/v1.2.4/Arceuszada.v1.2.4.Windows.-.Proton.rar",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2442b54693d81b8b27376b030b152692d4976558035be992474c70535ea3629c\"",
+    "fetched_at": "2026-12-11T07:26:30.331Z",
+    "description": "Amateur Pokémon Legends: Arceus recompilation project. Requires your own game files. More optimizations and size reductions are coming in future updates!",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "pokemon",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-11T01:35:36.000Z",
+    "archived": false
+  }
 }

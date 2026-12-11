@@ -1,32 +1,45 @@
 {
   "repository": "freeserf/freeserf",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e6fec6229bc594fa90b287f3f54c50b13a9a7f70f83ac1cd733033695df9ac20\"",
+  "fetched_at": "2026-12-11T13:09:35.201Z",
   "tag_name": "v0.5",
-  "name": "v0.5",
+  "name": "0.5",
   "published_at": "2026-10-05T15:26:55.000Z",
   "assets": [
     {
       "name": "FreeSerf-x64-Release.exe",
-      "size": null,
-      "digest": null,
+      "size": 8612380,
+      "digest": "sha256:9a5ecbe273a3ab7e19d1e24c7ac785874901d42d4bd7338e23e1ace6e3a298b6",
       "browser_download_url": "https://github.com/freeserf/freeserf/releases/download/v0.5/FreeSerf-x64-Release.exe",
       "platform": "windows"
     },
     {
       "name": "FreeSerf-0.5.0-Linux.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9141849,
+      "digest": "sha256:b43cfad3dbae532bbd6ba7bc17e7141e8780ad8b14fe9a195d6ec01896bf0cfd",
       "browser_download_url": "https://github.com/freeserf/freeserf/releases/download/v0.5/FreeSerf-0.5.0-Linux.tar.gz",
       "platform": "linux"
     },
     {
       "name": "FreeSerf.dmg",
-      "size": null,
-      "digest": null,
+      "size": 13362218,
+      "digest": "sha256:c3ebb47bb0e8c3a0e41614d69b0ec3636fada1a80d9eb53221aeeedcfd64b0e7",
       "browser_download_url": "https://github.com/freeserf/freeserf/releases/download/v0.5/FreeSerf.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2cd0bd62c7067688d1fc6c7d873dff0bc3e17d587dd11a6b339c025d08aa0020\"",
+    "fetched_at": "2026-12-11T07:29:28.747Z",
+    "description": "Settlers 1 (Serf City) clone.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "game",
+      "remake"
+    ],
+    "pushed_at": "2026-12-10T16:57:44.000Z",
+    "archived": false
+  }
 }

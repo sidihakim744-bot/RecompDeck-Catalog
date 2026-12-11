@@ -1,32 +1,42 @@
 {
   "repository": "alox-dev/redbound",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5ed776e21421a1fe1776e2e756f085926ff46486f24d42f7a60289b206d3142a\"",
+  "fetched_at": "2026-12-11T13:07:41.810Z",
   "tag_name": "v1.2.0",
   "name": "v1.2.0",
   "published_at": "2026-11-09T03:24:41.000Z",
   "assets": [
     {
       "name": "redbound-1.2.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10057138,
+      "digest": "sha256:b9e1f45738025ba5c23184886c742f9f234d72132b9f51bd9bd601c37ca7b033",
       "browser_download_url": "https://github.com/alox-dev/redbound/releases/download/v1.2.0/redbound-1.2.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "redbound-1.2.0-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 3557880,
+      "digest": "sha256:14322b909222df6f73389432ec8072c839b318e4138b8cf1cbfdf28d6acf19e1",
       "browser_download_url": "https://github.com/alox-dev/redbound/releases/download/v1.2.0/redbound-1.2.0-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "redbound-1.2.0-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 9484202,
+      "digest": "sha256:4a9163e722f7f9319c29278720985b7c819cfa4add0c4cc320c4de32f6bbb2c6",
       "browser_download_url": "https://github.com/alox-dev/redbound/releases/download/v1.2.0/redbound-1.2.0-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"707d094a65cc92beff7af5a7b3b63bf51f1f75e765cef7cdf13ae01f98fc4229\"",
+    "fetched_at": "2026-12-11T07:24:51.973Z",
+    "description": "Redbound is a source port of Bounce Evolution, the 3D tech demo that Rovio Mobile made for the Nokia N900 in 2009. The goal is to free the demo from the N900: the original levels, physics, logic, sounds and menus running natively on modern devices, with modern controls, without emulation.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-16T07:24:10.000Z",
+    "archived": false
+  }
 }

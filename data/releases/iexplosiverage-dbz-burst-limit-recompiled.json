@@ -1,25 +1,41 @@
 {
   "repository": "iExplosiveRage/DBZ-Burst-Limit-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c1c39963917cff7afa92cdf6297b31ca1100986b36a4c04d1e99a37e0d1b07aa\"",
+  "fetched_at": "2026-12-11T13:10:11.166Z",
   "tag_name": "v0.8.4",
-  "name": "v0.8.4",
+  "name": "v0.8.4 - Version 8.4 (Training+ round 2, faster HD texture packs)",
   "published_at": "2026-12-09T16:54:17.000Z",
   "assets": [
     {
-      "name": "DBZ-Burst-Limit-Recompiled-v0.8.4.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/iExplosiveRage/DBZ-Burst-Limit-Recompiled/releases/download/v0.8.4/DBZ-Burst-Limit-Recompiled-v0.8.4.zip",
+      "name": "DBZ-Burst-Limit-Recompiled-v0.8.4-linux.zip",
+      "size": 75580577,
+      "digest": "sha256:c72f353702caf92d127654c2ca22ba8c00155e1616dcd11b579eead80b1154e8",
+      "browser_download_url": "https://github.com/iExplosiveRage/DBZ-Burst-Limit-Recompiled/releases/download/v0.8.4/DBZ-Burst-Limit-Recompiled-v0.8.4-linux.zip",
       "platform": "windows"
     },
     {
-      "name": "DBZ-Burst-Limit-Recompiled-v0.8.4-linux.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/iExplosiveRage/DBZ-Burst-Limit-Recompiled/releases/download/v0.8.4/DBZ-Burst-Limit-Recompiled-v0.8.4-linux.zip",
-      "platform": "linux"
+      "name": "DBZ-Burst-Limit-Recompiled-v0.8.4.zip",
+      "size": 70833726,
+      "digest": "sha256:0ed9c0f8e1325fbf0b72819b53be5bd01d204cc3689213fcfab736614f9f0255",
+      "browser_download_url": "https://github.com/iExplosiveRage/DBZ-Burst-Limit-Recompiled/releases/download/v0.8.4/DBZ-Burst-Limit-Recompiled-v0.8.4.zip",
+      "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"481d923577a229d76bf2a9fd12815fdd9d58a1b281ba9adf8f35f46b277d5f10\"",
+    "fetched_at": "2026-12-11T07:31:03.765Z",
+    "description": "Dragon Ball Z: Burst Limit Recompiled - native PC port via ReXGlue static recompilation",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "dragon-ball-z",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-09T16:53:51.000Z",
+    "archived": false
+  }
 }

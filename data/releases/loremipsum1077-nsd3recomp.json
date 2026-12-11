@@ -1,25 +1,42 @@
 {
   "repository": "loremipsum1077/NSD3Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.4.43",
-  "name": "v0.4.43",
-  "published_at": "2026-12-10T16:53:08.000Z",
+  "etag": "W/\"1a6e516f27d5d08ad8ab83e85a3fc9db0d08adb7e079ddaa3735fc9c2c5beb12\"",
+  "fetched_at": "2026-12-11T13:11:15.165Z",
+  "tag_name": "v0.4.47",
+  "name": "v0.4.47",
+  "published_at": "2026-12-11T04:32:54.000Z",
   "assets": [
     {
-      "name": "NSD3Recomp-v0.4.43-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/loremipsum1077/NSD3Recomp/releases/download/v0.4.43/NSD3Recomp-v0.4.43-windows-x64.zip",
+      "name": "NSD3Recomp-v0.4.47-windows-x64.zip",
+      "size": 402409708,
+      "digest": "sha256:606fc8c2df75233f3937290ff04dc20ae13f86d5140a3125f950f613a6e7267f",
+      "browser_download_url": "https://github.com/loremipsum1077/NSD3Recomp/releases/download/v0.4.47/NSD3Recomp-v0.4.47-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "NSD3Recomp-v0.4.43-linux-x64.tar.xz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/loremipsum1077/NSD3Recomp/releases/download/v0.4.43/NSD3Recomp-v0.4.43-linux-x64.tar.xz",
+      "name": "NSD3Recomp-v0.4.47-linux-x64.tar.xz",
+      "size": 327970000,
+      "digest": "sha256:cd778ab706aec9f56d9339fc48427b8456170fae477276e3a7f1edc4786e3833",
+      "browser_download_url": "https://github.com/loremipsum1077/NSD3Recomp/releases/download/v0.4.47/NSD3Recomp-v0.4.47-linux-x64.tar.xz",
       "platform": "linux"
+    },
+    {
+      "name": "NSD3Recomp-v0.4.47-macos-arm64.zip",
+      "size": 117279353,
+      "digest": "sha256:98a354590a783d5add3dfbaab1a6e77cfcab15d7280943e803682e5467e89eb3",
+      "browser_download_url": "https://github.com/loremipsum1077/NSD3Recomp/releases/download/v0.4.47/NSD3Recomp-v0.4.47-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8de1a90e6ddd6608f2d423f5b618a10a5bca32051f5d8a5cc815f7f00d0ed35b\"",
+    "fetched_at": "2026-12-11T07:33:41.078Z",
+    "description": "Diablo III: Eternal Collection rebuilt from its decompiled source code",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T07:26:48.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "DinosaurPlanetRecomp/dino-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d5bb44bc666460c4e7fbad54d2fa95194e1d8d4f4319d9c195e6b837216aed78\"",
+  "fetched_at": "2026-12-11T13:08:58.139Z",
   "tag_name": "v0.3.0",
   "name": "v0.3.0",
   "published_at": "2026-05-31T00:23:46.000Z",
   "assets": [
     {
       "name": "DinosaurPlanetRecompiled-v0.3.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 20998063,
+      "digest": "sha256:4a1ea0a9d41516f33a8d90aaa50a221d3a5be749b1864c8e1225207d663472a8",
       "browser_download_url": "https://github.com/DinosaurPlanetRecomp/dino-recomp/releases/download/v0.3.0/DinosaurPlanetRecompiled-v0.3.0-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DinosaurPlanetRecompiled-v0.3.0-Linux-x64.AppImage",
+      "size": 15264248,
+      "digest": "sha256:b39d08cf89627ad8172945f1ed8d638d9df724fa2ab5cb87cd0e6cd8e4cba1d9",
+      "browser_download_url": "https://github.com/DinosaurPlanetRecomp/dino-recomp/releases/download/v0.3.0/DinosaurPlanetRecompiled-v0.3.0-Linux-x64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7bbede59bf03f77ccc60908dae5b6287601344833e02b1e275ae43197739943e\"",
+    "fetched_at": "2026-12-11T07:27:58.536Z",
+    "description": "A static recompilation/native port of Dinosaur Planet (Dec 2000 prototype).",
+    "homepage": "https://dinosaurplanetrecomp.github.io/",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T23:10:27.000Z",
+    "archived": false
+  }
 }

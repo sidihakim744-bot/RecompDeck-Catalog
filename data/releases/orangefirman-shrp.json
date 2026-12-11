@@ -1,18 +1,28 @@
 {
   "repository": "OrangeFirman/SHRP",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"090465cec427bc662a4b9656e111024f5462c1fe93d5a8e0edd3288748880f03\"",
+  "fetched_at": "2026-12-11T13:12:39.709Z",
   "tag_name": "v0.4.1",
-  "name": "v0.4.1",
+  "name": "SHRP 0.4.1",
   "published_at": "2026-12-07T06:05:14.000Z",
   "assets": [
     {
       "name": "SweetHomeRecomp-0.4.1-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 104182398,
+      "digest": "sha256:6343467cf3dec0b9d09c4c1bfcd0d4736a4dfff29d5ac473e01b29af10aa7e28",
       "browser_download_url": "https://github.com/OrangeFirman/SHRP/releases/download/v0.4.1/SweetHomeRecomp-0.4.1-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"612eebdbf832ee899c65fbea6ef1df8c0b30aafa35c38fb59d17e7c543271309\"",
+    "fetched_at": "2026-12-11T07:37:10.832Z",
+    "description": "Sweet Home Recompilation Project",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T06:01:01.000Z",
+    "archived": false
+  }
 }

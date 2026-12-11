@@ -1,18 +1,28 @@
 {
   "repository": "jcoker85/MarioParty123Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bca7d1727bfccc00cc9c21c7d57b89fa2c0fa42dec1c0a384da8977f6929df38\"",
+  "fetched_at": "2026-12-11T13:10:26.121Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "MarioParty123Recomp 1.0.0",
   "published_at": "2026-11-08T22:47:44.000Z",
   "assets": [
     {
       "name": "MarioParty123Recomp-1.0.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 41927780,
+      "digest": "sha256:783993f9c00c103473ae34f3d93f210e8bb8daa3fd2382eefdb6ebf139bf255b",
       "browser_download_url": "https://github.com/jcoker85/MarioParty123Recomp/releases/download/v1.0.0/MarioParty123Recomp-1.0.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"750c8a0ae5be1b521cf3891435fea2d8ece945c3f60129f0b6f0c6e64a9e6e03\"",
+    "fetched_at": "2026-12-11T07:31:42.092Z",
+    "description": "Mario Party 1-3 (USA) recompiled for PC using n64recomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-08T22:49:13.000Z",
+    "archived": false
+  }
 }

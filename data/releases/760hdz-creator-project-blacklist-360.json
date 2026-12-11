@@ -1,18 +1,28 @@
 {
   "repository": "760hdz-creator/Project-Blacklist-360",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8721469f7871b1156b3e39a35999788d4de56b887296aaa1bdc00709be6a0697\"",
+  "fetched_at": "2026-12-11T13:07:15.412Z",
   "tag_name": "v0.1.2",
-  "name": "v0.1.2",
+  "name": "Blacklist Recomp 0.1.2",
   "published_at": "2026-12-08T04:41:07.000Z",
   "assets": [
     {
       "name": "BlacklistRecomp-0.1.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 33081828,
+      "digest": "sha256:5bf2636a2cc8e89a9358ca1c4f48d85da67ba82582439acb3c1069b3cf516325",
       "browser_download_url": "https://github.com/760hdz-creator/Project-Blacklist-360/releases/download/v0.1.2/BlacklistRecomp-0.1.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"de28b2bdc00768da83f4b961128b7ee31c858bc9e50c373966127cec4670c653\"",
+    "fetched_at": "2026-12-11T07:23:49.105Z",
+    "description": "Tom Clancy's Splinter Cell: Blacklist (Xbox 360) static recompilation to native PC",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-08T04:41:18.000Z",
+    "archived": false
+  }
 }

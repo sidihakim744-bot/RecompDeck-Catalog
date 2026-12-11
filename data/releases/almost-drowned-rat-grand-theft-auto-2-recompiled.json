@@ -1,18 +1,48 @@
 {
   "repository": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9ddf9cc35efb506988f1c4b074b06ae63a4c00fd5d96e072160e7fea6dff3cc0\"",
+  "fetched_at": "2026-12-11T13:07:40.226Z",
   "tag_name": "v1.3.5",
   "name": "v1.3.5",
   "published_at": "2026-12-08T19:03:04.000Z",
   "assets": [
     {
       "name": "GTA2-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 102308042,
+      "digest": "sha256:a13fcc540aae8c3babee6dd1d5a96b3963d46c70d9fa8e1a2789fdf62217f8a1",
       "browser_download_url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled/releases/download/v1.3.5/GTA2-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GTA2-linux-x86_64.tar.gz",
+      "size": 135138353,
+      "digest": "sha256:6a8403ab7ffeef7b995b387815749d61cff2a1bc8a1b0f8208fe1d53fd459b26",
+      "browser_download_url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled/releases/download/v1.3.5/GTA2-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"37d1fed1633310b59295c5e03505127880f01e5685f723bb4f974458445ee6c9\"",
+    "fetched_at": "2026-12-11T07:24:48.436Z",
+    "description": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "grand-theft-auto",
+      "grand-theft-auto-2",
+      "gta",
+      "gta2",
+      "linux",
+      "recomp",
+      "retro-gaming",
+      "sdl3",
+      "source-port",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-08T23:56:47.000Z",
+    "archived": false
+  }
 }

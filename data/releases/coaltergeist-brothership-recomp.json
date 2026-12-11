@@ -1,18 +1,35 @@
 {
   "repository": "Coaltergeist/Brothership-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"25da77a185419325ca39ce74144a75f96d1ba34e46cdce6f480fb649473f550c\"",
+  "fetched_at": "2026-12-11T13:08:30.775Z",
   "tag_name": "Release1.0.1",
-  "name": "Release1.0.1",
+  "name": "Release 1.0.1",
   "published_at": "2026-11-15T21:19:18.000Z",
   "assets": [
     {
       "name": "BrothershipRecomp-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 80169414,
+      "digest": "sha256:8e50a674abd935cf0e6cc7960b2533ec5928fbc9281305110a146b3204cbbe35",
       "browser_download_url": "https://github.com/Coaltergeist/Brothership-Recomp/releases/download/Release1.0.1/BrothershipRecomp-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BrothershipRecomp-Linux.zip",
+      "size": 149993029,
+      "digest": "sha256:b4cffe526a617162cbd29960ab18a6518898cc277fa241ddab777bec31ad73bc",
+      "browser_download_url": "https://github.com/Coaltergeist/Brothership-Recomp/releases/download/Release1.0.1/BrothershipRecomp-Linux.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6149addd33e39cf8061e5caf2c62bb92ca4b0354a260fac228ed10a5520aa6c7\"",
+    "fetched_at": "2026-12-11T07:26:54.615Z",
+    "description": "A native recompilation of Mario & Luigi: Brothership",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-15T21:19:18.000Z",
+    "archived": false
+  }
 }

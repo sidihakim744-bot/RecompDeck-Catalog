@@ -1,25 +1,35 @@
 {
   "repository": "ecruells/resident-evil-pc-decomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f52c4d867a16cf31a705f93519ffb8fa5d845452d1375b0ad9311b434e182f4e\"",
+  "fetched_at": "2026-12-11T13:09:15.118Z",
   "tag_name": "residentevil-v1.4.3",
-  "name": "residentevil-v1.4.3",
+  "name": "residentevil: v1.4.3",
   "published_at": "2026-11-04T18:41:32.000Z",
   "assets": [
     {
       "name": "residentevil-1.4.3-windows-x86.zip",
-      "size": null,
-      "digest": null,
+      "size": 4033472,
+      "digest": "sha256:1f63ac514aa7ce69e8f637c134260c67d53eda01d2827559de69b1cad221dcaa",
       "browser_download_url": "https://github.com/ecruells/resident-evil-pc-decomp/releases/download/residentevil-v1.4.3/residentevil-1.4.3-windows-x86.zip",
       "platform": "windows"
     },
     {
       "name": "asset-migrator-1.4.3-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 30867400,
+      "digest": "sha256:bcb9bdb34f965c73494dafd5979b12dca089411a18d7446076afd1743abbc3c6",
       "browser_download_url": "https://github.com/ecruells/resident-evil-pc-decomp/releases/download/residentevil-v1.4.3/asset-migrator-1.4.3-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"501c7893c41944a3133df33fac268a5fc95212020b1e78d27c3ccb54b953aa97\"",
+    "fetched_at": "2026-12-11T07:28:36.620Z",
+    "description": "Resident Evil 1 PC Port Decomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-04T18:41:31.000Z",
+    "archived": false
+  }
 }

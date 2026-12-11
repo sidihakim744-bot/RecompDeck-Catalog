@@ -1,18 +1,35 @@
 {
   "repository": "coccofresco/TriAevum",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:08:31.119Z",
   "tag_name": "v0.8.0-beta.2",
-  "name": "v0.8.0-beta.2",
+  "name": "Echoes of Time v0.8.0-beta.2 - Nintendo Copied Me (I Will Not Be Pressing Charges)",
   "published_at": "2026-11-12T20:36:23.000Z",
   "assets": [
     {
       "name": "TriAevum-v0.8.0-beta.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 545377549,
+      "digest": "sha256:2ea1761b4c00a597bd55bf87a836f831a929d99c940264647d52611b9bab1ddf",
       "browser_download_url": "https://github.com/coccofresco/TriAevum/releases/download/v0.8.0-beta.2/TriAevum-v0.8.0-beta.2-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "TriAevum-v0.8.0-beta.2-Linux-x86_64.AppImage",
+      "size": 450992632,
+      "digest": "sha256:aea791af2bbb15829af9ce4923ef8b25831e423afcc76305c1587f0d0b543f3a",
+      "browser_download_url": "https://github.com/coccofresco/TriAevum/releases/download/v0.8.0-beta.2/TriAevum-v0.8.0-beta.2-Linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"59c87da8473f5c4c88040d7f4b3debf132925d20c4b74d97d7ddf236306b967c\"",
+    "fetched_at": "2026-12-11T07:26:55.523Z",
+    "description": "Experimental native PC recompilation runtime for Ocarina of Time 3D. Windows x64, NRI/Vulkan, single-screen UI and ROM-only setup.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-12T20:56:17.000Z",
+    "archived": false
+  }
 }

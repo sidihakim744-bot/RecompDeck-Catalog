@@ -1,18 +1,35 @@
 {
   "repository": "ThatGuyMcd/Glover-R",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f79116ccc214a0867c51e55127379ef60ad30932b822d814d07f4023dabc5287\"",
+  "fetched_at": "2026-12-11T13:14:28.262Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "Glover-R v1.0.1",
   "published_at": "2026-10-06T14:53:06.000Z",
   "assets": [
     {
       "name": "Glover-R-1.0.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 18291453,
+      "digest": "sha256:03c42de2f16412ac95e400c079bbb47144ad2457d697196b57e6d058bf639f53",
       "browser_download_url": "https://github.com/ThatGuyMcd/Glover-R/releases/download/v1.0.1/Glover-R-1.0.1-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Glover-R-1.0.1-Linux-x86_64.AppImage",
+      "size": 18987512,
+      "digest": "sha256:765325f48cbe2fc4646a638faf75d971c7f122980b08b6bdedb148a8513296ca",
+      "browser_download_url": "https://github.com/ThatGuyMcd/Glover-R/releases/download/v1.0.1/Glover-R-1.0.1-Linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d57be2b0d58d4ea38bbf3b3c201ec4c89a28da5c0b6f3d6d18160d6da4b148c4\"",
+    "fetched_at": "2026-12-11T07:41:39.530Z",
+    "description": "A Static Recompilation of Glover by ThatGuyMcd",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-06T14:56:34.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "mpolizel/CGPS4Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:46.506Z",
   "tag_name": "v0.0.4rc",
-  "name": "v0.0.4rc",
+  "name": "CGPS4Recomp 0.0.4rc",
   "published_at": "2026-12-09T11:03:49.000Z",
   "assets": [
     {
       "name": "CGPS4Recomp-v0.0.4rc-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 70301255,
+      "digest": "sha256:d7ee7a569f104b51a067530a2d41b269052d91ef7b2faf22687a6087af75cbca",
       "browser_download_url": "https://github.com/mpolizel/CGPS4Recomp/releases/download/v0.0.4rc/CGPS4Recomp-v0.0.4rc-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9939e94b27d4d49369e2c5bb62e03403911a810af9ecc25ea13f0ac116a3e21c\"",
+    "fetched_at": "2026-12-11T07:34:57.389Z",
+    "description": "Concrete Genie PS4 Recomp",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T11:03:42.000Z",
+    "archived": false
+  }
 }

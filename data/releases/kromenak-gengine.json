@@ -1,18 +1,42 @@
 {
   "repository": "kromenak/gengine",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a19c7baad241f8a3c3c31b4d9eb8f384d4af1cc07afee7446ca62ec1c5c378f9\"",
+  "fetched_at": "2026-12-11T13:11:01.343Z",
   "tag_name": "v0.5.1",
   "name": "v0.5.1",
   "published_at": "2025-10-17T19:41:48.000Z",
   "assets": [
     {
       "name": "GK3-Win-0.5.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 4699319,
+      "digest": "sha256:f28a07a18f0a8ff6167c253f07de725779b2900523c6e7b4e997476c93742b48",
       "browser_download_url": "https://github.com/kromenak/gengine/releases/download/v0.5.1/GK3-Win-0.5.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GK3-Linux-0.5.1.zip",
+      "size": 4687623,
+      "digest": "sha256:48027148fcc26b69d4bbc9d05efdf049de2a3f335be178b033b2b89b216584ff",
+      "browser_download_url": "https://github.com/kromenak/gengine/releases/download/v0.5.1/GK3-Linux-0.5.1.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "GK3-Mac-0.5.1.zip",
+      "size": 6785901,
+      "digest": "sha256:3faed31a259bc2aaa4e9d6ca39ff26dafea140f813fa38ae281161fe88a10a3d",
+      "browser_download_url": "https://github.com/kromenak/gengine/releases/download/v0.5.1/GK3-Mac-0.5.1.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"398c100c6be71c921452a79065e6f222f8d3b86bca959f988c50a8ea7277d140\"",
+    "fetched_at": "2026-12-11T07:33:09.166Z",
+    "description": "A 3D game engine capable of parsing and running data files from the classic Sierra Studio's adventure game Gabriel Knight 3",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-01T01:20:13.000Z",
+    "archived": false
+  }
 }

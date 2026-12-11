@@ -1,18 +1,35 @@
 {
   "repository": "DreaXer/GGARecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:09:07.459Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "GGA Recompiled v0.3.0",
   "published_at": "2026-11-12T13:09:10.000Z",
   "assets": [
     {
       "name": "GGARecompiled-v0.3.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 40258542,
+      "digest": "sha256:19c8e7fd7a009e48675742a6af453a8e7e8934adac4a4d7f0fa41bb084241e3c",
       "browser_download_url": "https://github.com/DreaXer/GGARecomp/releases/download/v0.3.0/GGARecompiled-v0.3.0-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "GGARecompiled-v0.3.0-linux-x86_64.tar.gz",
+      "size": 31790347,
+      "digest": "sha256:6ddc98f7c80d3edbbf9cbb076d90e3669ce344520cd07e91aed3c1acf613858c",
+      "browser_download_url": "https://github.com/DreaXer/GGARecomp/releases/download/v0.3.0/GGARecompiled-v0.3.0-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"db3cd6a03b6d8eab65efde072c10615dab158bdc76d3f1060bf20d0495700fff\"",
+    "fetched_at": "2026-12-11T07:28:18.589Z",
+    "description": "Goemon's Great Adventure Recompiled",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-12T13:19:12.000Z",
+    "archived": false
+  }
 }

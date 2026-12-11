@@ -1,32 +1,42 @@
 {
   "repository": "Chomenor/ioef-cmod",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b6c38ecd80e362901583ec061ed09361680e3ab02b33d987ac238537532922d1\"",
+  "fetched_at": "2026-12-11T13:08:25.630Z",
   "tag_name": "v1.32",
-  "name": "v1.32",
+  "name": "cMod v1.32",
   "published_at": "2026-11-08T03:08:25.000Z",
   "assets": [
     {
       "name": "ioEF-cMod_v1.32_win_x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3633832,
+      "digest": "sha256:c4e6d6f4a26a9353ce1c1d16c21636e878f0ed402e4f5233d502fd8fc752b449",
       "browser_download_url": "https://github.com/Chomenor/ioef-cmod/releases/download/v1.32/ioEF-cMod_v1.32_win_x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "ioEF-cMod_v1.32_linux_x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 3117217,
+      "digest": "sha256:e7eb7b6bf8c041eb316deeee22a08ed2fe477c6935bdd7923669831240af1fde",
       "browser_download_url": "https://github.com/Chomenor/ioef-cmod/releases/download/v1.32/ioEF-cMod_v1.32_linux_x86_64.zip",
       "platform": "linux"
     },
     {
       "name": "ioEF-cMod_v1.32_mac_ub2.zip",
-      "size": null,
-      "digest": null,
+      "size": 6543099,
+      "digest": "sha256:10ac85237e8907f83faa14f1584a8d802662339923c2d31565ddb101b8227755",
       "browser_download_url": "https://github.com/Chomenor/ioef-cmod/releases/download/v1.32/ioEF-cMod_v1.32_mac_ub2.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7cc380a9b7d58453222b0b8071bd186f732c4f076cf824cd9734eb7df10adfed\"",
+    "fetched_at": "2026-12-11T07:26:42.399Z",
+    "description": "Improved Elite Force multiplayer client and server based on ioEF",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-08T03:08:24.000Z",
+    "archived": false
+  }
 }

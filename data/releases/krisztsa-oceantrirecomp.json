@@ -1,18 +1,28 @@
 {
   "repository": "krisztsa/OceanTriRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"56f926011e7509bcfe10b6418e8b4877277de9a86386106bf19ef9869c81c2d7\"",
+  "fetched_at": "2026-12-11T13:11:01.017Z",
   "tag_name": "v1.9.5",
-  "name": "v1.9.5",
+  "name": "OceanTriRecomp v1.9.5",
   "published_at": "2026-10-24T17:56:25.000Z",
   "assets": [
     {
       "name": "Windows-OceanTriRecomp.1.9.5.zip",
-      "size": null,
-      "digest": null,
+      "size": 68596541,
+      "digest": "sha256:e9b1f17310c80f31bfc123079ea2e084f9c7b2666a0932163ce4680ee581537a",
       "browser_download_url": "https://github.com/krisztsa/OceanTriRecomp/releases/download/v1.9.5/Windows-OceanTriRecomp.1.9.5.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"717929c4c7671b5c2147bdf5501120bd6cf1f6b7dc93ad1cffb107362552657a\"",
+    "fetched_at": "2026-12-11T07:33:08.260Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-24T22:58:16.000Z",
+    "archived": false
+  }
 }

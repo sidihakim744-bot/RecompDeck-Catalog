@@ -1,18 +1,28 @@
 {
   "repository": "SunJaycy/GoldenEye-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b13c2d1d842fc3725416b7c13e9db9c6b8e7e1b72ceff6ddfc522029deca4e49\"",
+  "fetched_at": "2026-12-11T13:14:11.985Z",
   "tag_name": "Goldeneye1.2.4",
-  "name": "Goldeneye1.2.4",
+  "name": "Goldeneye Recomp v1.2.4",
   "published_at": "2026-06-18T18:28:00.000Z",
   "assets": [
     {
       "name": "GoldenEye-Recomp-Win.rar",
-      "size": null,
-      "digest": null,
+      "size": 9588424,
+      "digest": "sha256:78793e2e4651709de0ae9e929be03096c23c50e6ba814c5ef4e8137fb557e635",
       "browser_download_url": "https://github.com/SunJaycy/GoldenEye-Recomp/releases/download/Goldeneye1.2.4/GoldenEye-Recomp-Win.rar",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6af0a061137360e483f4427d624c719de34b7230c2caab17ceec5b62b26226b1\"",
+    "fetched_at": "2026-12-11T07:40:58.639Z",
+    "description": null,
+    "homepage": null,
+    "license": "Unlicense",
+    "topics": [],
+    "pushed_at": "2026-06-18T18:28:00.000Z",
+    "archived": false
+  }
 }

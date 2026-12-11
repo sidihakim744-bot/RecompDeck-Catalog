@@ -1,18 +1,49 @@
 {
   "repository": "BTFighter/Super-Mario-World-Remastered-Plus",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e7f5b6c0ce09c2fd4a51ce86eda07d60cc9e03aec7c51dac09148d0d5b6e3422\"",
+  "fetched_at": "2026-12-11T13:08:13.203Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "Remastered+ v1.1",
   "published_at": "2026-01-16T10:43:49.000Z",
   "assets": [
     {
       "name": "SMW.Remastered+.Windows.rar",
-      "size": null,
-      "digest": null,
+      "size": 71543487,
+      "digest": "sha256:1a1f5d6b0966b617151c6ab14164dcc28aa640508e010e4190caa8facf2b81e9",
       "browser_download_url": "https://github.com/BTFighter/Super-Mario-World-Remastered-Plus/releases/download/v1.1/SMW.Remastered%2B.Windows.rar",
       "platform": "windows"
+    },
+    {
+      "name": "SMW.Remastered+.Linux.Untested.rar",
+      "size": 65693799,
+      "digest": "sha256:e41fc6a4711815adb2f0f79c173d6d0d4e5cb46597a4d255d935eb51d0ae6ea2",
+      "browser_download_url": "https://github.com/BTFighter/Super-Mario-World-Remastered-Plus/releases/download/v1.1/SMW.Remastered%2B.Linux.Untested.rar",
+      "platform": "linux"
+    },
+    {
+      "name": "SMW.Remastered+.MacOS.Untested.rar",
+      "size": 108874718,
+      "digest": "sha256:7986d61cae7c18ee9f621b6c8b79d39d04b5b38052009ead24bce87c29d903af",
+      "browser_download_url": "https://github.com/BTFighter/Super-Mario-World-Remastered-Plus/releases/download/v1.1/SMW.Remastered%2B.MacOS.Untested.rar",
+      "platform": "macos"
+    },
+    {
+      "name": "SuperMarioWorldRemasteredPlus.apk",
+      "size": 163529520,
+      "digest": "sha256:28bff0311878487cecfbe0915b37757459fadd17ce9b69cdd97aef6138732bb3",
+      "browser_download_url": "https://github.com/BTFighter/Super-Mario-World-Remastered-Plus/releases/download/v1.1/SuperMarioWorldRemasteredPlus.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"88aef3c640a8552ae2a046bea42d59102a25f2267fe9df5b11c9436fd3ffe14f\"",
+    "fetched_at": "2026-12-11T07:26:11.019Z",
+    "description": "A Remake / Remaster of the original Super Mario World, in Godot. Adds new features / improvements!",
+    "homepage": null,
+    "license": "ISC",
+    "topics": [],
+    "pushed_at": "2026-03-21T23:54:43.000Z",
+    "archived": false
+  }
 }

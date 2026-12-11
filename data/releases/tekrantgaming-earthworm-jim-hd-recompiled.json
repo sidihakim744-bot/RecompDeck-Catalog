@@ -1,18 +1,35 @@
 {
   "repository": "TekRantGaming/earthworm-jim-hd-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d385a965b8080a45a5e96e45d9d7dbb968253a524c996e8aab3e68199c71960e\"",
+  "fetched_at": "2026-12-11T13:14:23.415Z",
   "tag_name": "v2.0.0",
-  "name": "v2.0.0",
+  "name": "Earthworm Jim HD Recompiled v2.0.0",
   "published_at": "2026-12-03T17:34:33.000Z",
   "assets": [
     {
       "name": "EarthwormJimHD-v2.0.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 33257052,
+      "digest": "sha256:e1fc77ac4c26deb90e820f306e81e9e6001cdb79b5c9545a9c806a1a8655756e",
       "browser_download_url": "https://github.com/TekRantGaming/earthworm-jim-hd-recompiled/releases/download/v2.0.0/EarthwormJimHD-v2.0.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "EarthwormJimHD-v2.0.0-linux-x86_64.AppImage",
+      "size": 34204152,
+      "digest": "sha256:d6b04d980054564f19c88e399f8287af3fe34a4a66f061b2c93334527196120d",
+      "browser_download_url": "https://github.com/TekRantGaming/earthworm-jim-hd-recompiled/releases/download/v2.0.0/EarthwormJimHD-v2.0.0-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c4eca9f58523c6e41b5c16689b908fd73a7420673863e41d63bea3b645defd43\"",
+    "fetched_at": "2026-12-11T07:41:27.672Z",
+    "description": "Native PC port of Earthworm Jim HD (Xbox Live Arcade) via static recompilation, with the TRG launcher",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-03T21:00:53.000Z",
+    "archived": false
+  }
 }

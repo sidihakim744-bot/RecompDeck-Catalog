@@ -1,25 +1,35 @@
 {
   "repository": "Buyukcaglar/Lale-Savascilari",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5092252c6453645f5627aee6322867143de6d42a4842162ee15a2a627c2b9395\"",
+  "fetched_at": "2026-12-11T13:08:15.134Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "V1.0",
   "published_at": "2026-11-24T21:31:41.000Z",
   "assets": [
     {
       "name": "Lale64-1.0-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 2663721,
+      "digest": "sha256:8da229a3dc9fd61f15836cff7d09e60febf6198bc562d5290973eb4f606f4217",
       "browser_download_url": "https://github.com/Buyukcaglar/Lale-Savascilari/releases/download/v1.0/Lale64-1.0-Windows.zip",
       "platform": "windows"
     },
     {
       "name": "Lale64-1.0-macOS.zip",
-      "size": null,
-      "digest": null,
+      "size": 6271153,
+      "digest": "sha256:e938dd686fc7185cdbd9208e4aae20e336858756dfeb2ecf6ab3d2a3124f0780",
       "browser_download_url": "https://github.com/Buyukcaglar/Lale-Savascilari/releases/download/v1.0/Lale64-1.0-macOS.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8579d13d9786488395bbe63bd0656713513e7b0a5df17be2c2b1c76371da6535\"",
+    "fetched_at": "2026-12-11T07:26:15.909Z",
+    "description": "İstanbul Efsaneleri - Lale Savaşçıları: decompilation of the DOS game to portable C (SDL3)",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T17:57:46.000Z",
+    "archived": false
+  }
 }

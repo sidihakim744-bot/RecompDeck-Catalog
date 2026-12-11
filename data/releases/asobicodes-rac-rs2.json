@@ -1,18 +1,28 @@
 {
   "repository": "AsobiCodes/rac-rs2",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b155b36cbb7b7fff3da388ead0b75d3a2268eb1a3daa0f89b9785f06446457a5\"",
+  "fetched_at": "2026-12-11T13:07:54.571Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "RAC-RS 2 v0.3.0",
   "published_at": "2026-12-06T16:05:07.000Z",
   "assets": [
     {
       "name": "rac-rs2-0.3.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 35333413,
+      "digest": "sha256:e9f20aa53ec405d23374f51177ff140c0ea61c58970ddf98ae45c50ab1aad836",
       "browser_download_url": "https://github.com/AsobiCodes/rac-rs2/releases/download/v0.3.0/rac-rs2-0.3.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"13a355cd18858db33b1c61b973fd979f5ab96fd40bde04a1502bd8a41f465a30\"",
+    "fetched_at": "2026-12-11T07:25:22.070Z",
+    "description": "RAC-RS 2: unofficial PC port of Ratchet & Clank 2 (Going Commando), built from your own disc",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T16:07:33.000Z",
+    "archived": false
+  }
 }

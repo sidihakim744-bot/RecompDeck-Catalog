@@ -1,18 +1,35 @@
 {
   "repository": "thefixinhixon/ComicJumperRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"293b1d5f4c5b4f1f9f53aba32ee6afa15061cf32976349dfe32f75e3cff10175\"",
+  "fetched_at": "2026-12-11T13:14:33.794Z",
   "tag_name": "v1.0.1",
-  "name": "v1.0.1",
+  "name": "Comic Jumper Recomp v1.0.1 (Linux + Windows test build)",
   "published_at": "2026-11-16T04:46:40.000Z",
   "assets": [
     {
       "name": "ComicJumper-windows-x86_64-v1.0.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 66457971,
+      "digest": "sha256:ece0e091a59033e6898fd2ee626dbaa2c1c25267be08ff9c74de882b32516186",
       "browser_download_url": "https://github.com/thefixinhixon/ComicJumperRecomp/releases/download/v1.0.1/ComicJumper-windows-x86_64-v1.0.1.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ComicJumper-x86_64-v1.0.1.AppImage",
+      "size": 59546104,
+      "digest": "sha256:e3e2ccc40e599e42803b4acf6416b3d4b37afa52f46e8d84886467400d88cacc",
+      "browser_download_url": "https://github.com/thefixinhixon/ComicJumperRecomp/releases/download/v1.0.1/ComicJumper-x86_64-v1.0.1.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ab0cbd25532e40d9abd4fd78c9813950e7bf07e68a4cd424cf432269a037acbb\"",
+    "fetched_at": "2026-12-11T07:41:53.273Z",
+    "description": "Native Linux port of Comic Jumper: The Adventures of Captain Smiley (Xbox 360 XBLA, 58410A20) - ReXGlue recomp with a TP launcher, FSR and an in-game options menu. Bring your own game data.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T01:15:18.000Z",
+    "archived": false
+  }
 }

@@ -1,32 +1,42 @@
 {
   "repository": "ausnick2001/OpenFF3-Enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f434894b3bfcfec58cf9fbd518035c6e9def35126ac38e42bb851c7bb132ee5c\"",
+  "fetched_at": "2026-12-11T13:07:56.567Z",
   "tag_name": "v1.1.5",
   "name": "v1.1.5",
   "published_at": "2026-12-10T00:48:51.000Z",
   "assets": [
     {
       "name": "OpenFF3-Enhanced-1.1.5-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 44982405,
+      "digest": "sha256:27060a4a7ddd851f418dc3796b4f16c531a547b8df62f8ee853522b5cc6dc6f5",
       "browser_download_url": "https://github.com/ausnick2001/OpenFF3-Enhanced/releases/download/v1.1.5/OpenFF3-Enhanced-1.1.5-win-x64.zip",
       "platform": "windows"
     },
     {
       "name": "OpenFF3-Enhanced-1.1.5-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 43078609,
+      "digest": "sha256:ddd4debac5721f711c2f5c84066292e4218c07e8db3d566dfb7f1780bbc3566a",
       "browser_download_url": "https://github.com/ausnick2001/OpenFF3-Enhanced/releases/download/v1.1.5/OpenFF3-Enhanced-1.1.5-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "OpenFF3-Enhanced-1.1.5-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 55850560,
+      "digest": "sha256:666e096c64323ebf2cb7a8a3e093a3352b90230fd305d21c2a514e00b9b5a291",
       "browser_download_url": "https://github.com/ausnick2001/OpenFF3-Enhanced/releases/download/v1.1.5/OpenFF3-Enhanced-1.1.5-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"036eef5e8c6fc293fc560bfce1a13989958f7ff975799c4b5e7632a2459eab21\"",
+    "fetched_at": "2026-12-11T07:25:27.017Z",
+    "description": "An enhanced version of Final Fantasy III (3D remake) on PC (with experimental Android and Steam Deck/Linux builds) built on the foundations of Zerratar’s OpenFF. Features include FFX style turn-based battles, a full customisable dungeon minimap, upscaled textures, encounter rate modifiers, easier to read fonts, dual screen device support and more!",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T00:44:13.000Z",
+    "archived": false
+  }
 }

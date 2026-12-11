@@ -1,18 +1,35 @@
 {
   "repository": "Wndwsqrrl/blitz360-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"cad414fb4755dff9ac741c9e82c101284a08561300c9e9bb051b7752eb148727\"",
+  "fetched_at": "2026-12-11T13:15:20.557Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "v0.1.0 – Initial release",
   "published_at": "2026-11-30T23:16:14.000Z",
   "assets": [
     {
       "name": "blitz360-recomp-v0.1.0-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 107594577,
+      "digest": "sha256:f7e401d510bea6cc40c46d1954a830a629dfc667e450fa97694755da50ac1354",
       "browser_download_url": "https://github.com/Wndwsqrrl/blitz360-recomp/releases/download/v0.1.0/blitz360-recomp-v0.1.0-win64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0d11192b1d5dcfe9d0fe52bb29b53c3b2d8880a98011c60280404b01544394a0\"",
+    "fetched_at": "2026-12-11T13:15:20.557Z",
+    "description": "A native PC port of the game NFL Blitz (Xbox Live Arcade, 2012), made by static recompilation.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "ea",
+      "nfl",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rexglue-recomp"
+    ],
+    "pushed_at": "2026-11-30T23:16:14.000Z",
+    "archived": false
+  }
 }

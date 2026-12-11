@@ -1,18 +1,28 @@
 {
   "repository": "DiamondDogz/Valkyria-Revolution-PS4RT-Windows",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d4e808ba6f273d7739806b9d6d8ae5a6610a5c008068bf77f58a475603afda70\"",
+  "fetched_at": "2026-12-11T13:08:56.656Z",
   "tag_name": "windows-1.2.2",
-  "name": "windows-1.2.2",
+  "name": "Ravn windows-1.2.2",
   "published_at": "2026-11-13T22:59:25.000Z",
   "assets": [
     {
       "name": "Ravn-windows-1.2.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 85146760,
+      "digest": "sha256:7e2659f5a87ef2dc99484288ea169cc643d5213642f195acc231c791ed17bc29",
       "browser_download_url": "https://github.com/DiamondDogz/Valkyria-Revolution-PS4RT-Windows/releases/download/windows-1.2.2/Ravn-windows-1.2.2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"33010a10b1bb2743e188ca8fde19757059e3c368d77f7c83da4b77265f00ff72\"",
+    "fetched_at": "2026-12-11T07:27:55.253Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-13T23:11:59.000Z",
+    "archived": false
+  }
 }

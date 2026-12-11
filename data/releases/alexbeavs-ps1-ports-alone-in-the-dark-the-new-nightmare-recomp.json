@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/alone-in-the-dark-the-new-nightmare-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a85af05518f694b9d9cea70b03758a1974b3798032aab668bf8e980f4ff4e4aa\"",
+  "fetched_at": "2026-12-11T13:07:30.143Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "Alone in the Dark: The New Nightmare v0.3.8",
   "published_at": "2026-11-15T15:48:06.000Z",
   "assets": [
     {
       "name": "Alone-in-the-Dark-The-New-Nightmare-Recompiled-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47978910,
+      "digest": "sha256:bd263e51c914c4794c585f6844cecd724b6448bf34316c33f1550de98b7d5026",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/alone-in-the-dark-the-new-nightmare-recomp/releases/download/v0.3.8/Alone-in-the-Dark-The-New-Nightmare-Recompiled-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Alone-in-the-Dark-The-New-Nightmare-Recompiled-0.3.8-linux-x64.zip",
+      "size": 45783823,
+      "digest": "sha256:667a7598c7091c201bf2f601ae9eb5417ee13903061505caacd874627f2ea7b9",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/alone-in-the-dark-the-new-nightmare-recomp/releases/download/v0.3.8/Alone-in-the-Dark-The-New-Nightmare-Recompiled-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Alone-in-the-Dark-The-New-Nightmare-Recompiled-0.3.8-macos-arm64.zip",
+      "size": 43064268,
+      "digest": "sha256:cc9cfa5f6a6a4ba569e3a98ae07b19819f5799800ef48fe81c2fa2302aa612f5",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/alone-in-the-dark-the-new-nightmare-recomp/releases/download/v0.3.8/Alone-in-the-Dark-The-New-Nightmare-Recompiled-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"48f835fee8e504c07706ff45d88d76104e3278eff6a391525a3027214605e6f0\"",
+    "fetched_at": "2026-12-11T07:24:23.947Z",
+    "description": "Owned-input PSX recompilation project for Alone in the Dark: The New Nightmare",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:18:38.000Z",
+    "archived": false
+  }
 }

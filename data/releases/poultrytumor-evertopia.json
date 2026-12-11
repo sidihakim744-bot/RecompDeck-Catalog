@@ -1,25 +1,42 @@
 {
   "repository": "PoultryTumor/Evertopia",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d8023bd4aa2f4ed30c7097eb1787b40357f7e2549fac1b21d1c1497356ac2b65\"",
+  "fetched_at": "2026-12-11T13:12:58.710Z",
   "tag_name": "v1.2.2",
-  "name": "v1.2.2",
+  "name": "Evertopia v1.2.2",
   "published_at": "2026-12-07T23:22:28.000Z",
   "assets": [
     {
       "name": "evertopia-1.2.2-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 223328261,
+      "digest": "sha256:79617c250c5687eeaeafea97bf3955afee8ea8273f923f583b2de8d54fa07859",
       "browser_download_url": "https://github.com/PoultryTumor/Evertopia/releases/download/v1.2.2/evertopia-1.2.2-windows-x64.zip",
       "platform": "windows"
     },
     {
+      "name": "evertopia-1.2.2-linux-x64.zip",
+      "size": 18943202,
+      "digest": "sha256:79414479bd1037a4f6e1e0889594028fe21994936862085e260cabfb18b29128",
+      "browser_download_url": "https://github.com/PoultryTumor/Evertopia/releases/download/v1.2.2/evertopia-1.2.2-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
       "name": "Evertopia-1.2.2-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 11964883,
+      "digest": "sha256:59122223260beb1621a7eb66e36ee3765bfd71acdda6f03ffc1ff54307fed64b",
       "browser_download_url": "https://github.com/PoultryTumor/Evertopia/releases/download/v1.2.2/Evertopia-1.2.2-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4b1fdd8163648061d1f593592f8eed0eda75952a27f0bfed6665071ce9b9d1c9\"",
+    "fetched_at": "2026-12-11T07:37:57.753Z",
+    "description": "PC Static recompilation of Secret of Evermore",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T23:22:27.000Z",
+    "archived": false
+  }
 }

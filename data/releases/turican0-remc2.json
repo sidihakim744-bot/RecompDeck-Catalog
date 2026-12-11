@@ -1,18 +1,41 @@
 {
   "repository": "turican0/remc2",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"34b145f529620ad8a42428cab0d8c70c5634a4e43b9b75cce4d603473b6114c3\"",
+  "fetched_at": "2026-12-11T13:14:54.591Z",
   "tag_name": "0.99",
-  "name": "0.99",
+  "name": "0.99(binary included) - BETA 1.00",
   "published_at": "2021-04-15T09:24:57.000Z",
   "assets": [
     {
       "name": "Release_0.99.zip",
-      "size": null,
+      "size": 263576851,
       "digest": null,
       "browser_download_url": "https://github.com/turican0/remc2/releases/download/0.99/Release_0.99.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1c0c54a9e3d82c123278b305bd8cecb5e35c0be88c0e6c959b20361b25493906\"",
+    "fetched_at": "2026-12-11T07:42:41.005Z",
+    "description": "Recode Binary code of game Magic Carpet2 to C/C++ language(remake MC2 for any platform)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "assembly",
+      "bullfrog",
+      "carpet",
+      "dos-like",
+      "dosbox",
+      "dosgame",
+      "engine",
+      "game",
+      "magic",
+      "old-games",
+      "old-school",
+      "remake"
+    ],
+    "pushed_at": "2026-12-11T00:06:04.000Z",
+    "archived": false
+  }
 }

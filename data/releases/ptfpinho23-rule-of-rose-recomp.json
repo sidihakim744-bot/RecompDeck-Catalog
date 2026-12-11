@@ -1,25 +1,35 @@
 {
   "repository": "ptfpinho23/rule-of-rose-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"db67da31ca76ebac03f0d56be01f394093366f5a43b1b931ff734cd11ddcf332\"",
+  "fetched_at": "2026-12-11T13:13:02.464Z",
   "tag_name": "v0.1.5",
   "name": "v0.1.5",
   "published_at": "2026-11-28T10:05:07.000Z",
   "assets": [
     {
       "name": "RuleOfRose-0.1.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 124979038,
+      "digest": "sha256:f78e2b2a544dbaed8822e3880cf7e6b1a08e78a8772dd02f859e1823b461a726",
       "browser_download_url": "https://github.com/ptfpinho23/rule-of-rose-recomp/releases/download/v0.1.5/RuleOfRose-0.1.5-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "RuleOfRose-0.1.5-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 121621854,
+      "digest": "sha256:30412aa05a475ed093b8de4d243cfe7211462da75fd4244ea9ffbe8f1cada122",
       "browser_download_url": "https://github.com/ptfpinho23/rule-of-rose-recomp/releases/download/v0.1.5/RuleOfRose-0.1.5-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"02d851dd3aba38bedfe805291d4c92bf460fb6288b9e5cc7f6fd2681cfa720aa\"",
+    "fetched_at": "2026-12-11T07:38:08.003Z",
+    "description": "A native PC port of the cult classic survival horror game Rule of Rose",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-28T10:01:57.000Z",
+    "archived": false
+  }
 }

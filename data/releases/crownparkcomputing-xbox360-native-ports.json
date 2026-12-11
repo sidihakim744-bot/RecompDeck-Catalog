@@ -1,18 +1,35 @@
 {
   "repository": "CrownParkComputing/Xbox360-Native-Ports",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ab741d26023378782b637c9e8f514638597a22405bd265aff562bf109bcde045\"",
+  "fetched_at": "2026-12-11T13:08:38.325Z",
   "tag_name": "geometrywars3-v1",
-  "name": "geometrywars3-v1",
+  "name": "Geometry Wars 3: Dimensions - launcher v1",
   "published_at": "2026-09-16T16:43:30.000Z",
   "assets": [
     {
       "name": "geometrywars3-launcher-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16793859,
+      "digest": "sha256:927fd983c1db19908c331b96acca019e9add8df7183eca0a8159b802ebf4554f",
       "browser_download_url": "https://github.com/CrownParkComputing/Xbox360-Native-Ports/releases/download/geometrywars3-v1/geometrywars3-launcher-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "geometrywars3-launcher-linux-x86_64.tar.zst",
+      "size": 16159390,
+      "digest": "sha256:4398362feb06241e45ea56b43d30d09b2bf11fc9cf9d8bcf59490f780d44834d",
+      "browser_download_url": "https://github.com/CrownParkComputing/Xbox360-Native-Ports/releases/download/geometrywars3-v1/geometrywars3-launcher-linux-x86_64.tar.zst",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c3a29cf76d13a91d129d71d6dfb5da9ef64015f9fd5ad81785670408bd37c3db\"",
+    "fetched_at": "2026-12-11T07:27:11.940Z",
+    "description": "Xbox 360 titles recompiled to native Linux - launchers only. You import your own copy of each game; releases carry no game data.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-09-23T16:20:05.000Z",
+    "archived": false
+  }
 }

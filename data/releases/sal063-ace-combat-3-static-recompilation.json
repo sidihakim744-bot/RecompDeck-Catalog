@@ -1,18 +1,28 @@
 {
   "repository": "sal063/Ace-Combat-3-static-recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5ecdfae690e88c2abeec014bc7ffb8155d29beb1528a9c17c6b3d6c2b2a97905\"",
+  "fetched_at": "2026-12-11T13:13:30.848Z",
   "tag_name": "V0.5-BETA",
-  "name": "V0.5-BETA",
+  "name": "V0.5 BETA",
   "published_at": "2026-10-02T22:21:54.000Z",
   "assets": [
     {
       "name": "release.rar",
-      "size": null,
-      "digest": null,
+      "size": 14700068,
+      "digest": "sha256:fc89129dcddecc820e8a88053d1b4593296ba213fca8f20fe9ecac6ca8b2d953",
       "browser_download_url": "https://github.com/sal063/Ace-Combat-3-static-recompilation/releases/download/V0.5-BETA/release.rar",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9c40cc850566f8332e5f5cf8f202a96d5cc10f3f146cb83236c9379c2ffe107d\"",
+    "fetched_at": "2026-12-11T07:39:17.812Z",
+    "description": "A static recompilation of Ace Combat 3, with native rendering and enhanced rendering",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-02T22:21:54.000Z",
+    "archived": false
+  }
 }

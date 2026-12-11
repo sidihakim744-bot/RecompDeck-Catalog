@@ -1,18 +1,35 @@
 {
   "repository": "Atecep/50Cent-Bulletproof-PC-Port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fb526c7b8a2b7ecf930ccb699a3e5f40f3891a90bb34c69e5cd01e8db8519f15\"",
+  "fetched_at": "2026-12-11T13:07:55.220Z",
   "tag_name": "v0.8.5",
-  "name": "v0.8.5",
+  "name": "v0.8.5 - Performance, Stability & Controller Improvements",
   "published_at": "2026-12-06T10:44:54.000Z",
   "assets": [
     {
       "name": "Bulletproof-v0.8.5-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 80021561,
+      "digest": "sha256:6d8f6460f74ec82202c54e590c020f1976152efff1539a16bf05d3f2e91175b2",
       "browser_download_url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.5/Bulletproof-v0.8.5-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Bulletproof-v0.8.5-linux-x86_64.tar.xz",
+      "size": 49286448,
+      "digest": "sha256:cb241401032c2f2bbbc840fdbb668907b2d9a4ec9a85efd4986624f56ec4cead",
+      "browser_download_url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.5/Bulletproof-v0.8.5-linux-x86_64.tar.xz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fc987c0e13ba8cd14075d62f9360f71e59f11e6fb7da6f71abf2d5789570227e\"",
+    "fetched_at": "2026-12-11T07:25:23.988Z",
+    "description": "An unofficial native PC port of 50 Cent: Bulletproof for Windows and Linux, powered by Vulkan, featuring high-resolution rendering, enhanced controls and automatic game recompilation.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-06T10:44:53.000Z",
+    "archived": false
+  }
 }

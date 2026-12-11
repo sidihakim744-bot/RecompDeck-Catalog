@@ -1,18 +1,35 @@
 {
   "repository": "sackchief/dqix-enhanced",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"27440178db55a5a60ec3de7cbc7960cb7a6305f4042d52511bc37462342e6387\"",
+  "fetched_at": "2026-12-11T13:13:29.469Z",
   "tag_name": "v36.5",
-  "name": "v36.5",
+  "name": "v36.5 (stable)",
   "published_at": "2026-12-06T19:10:51.000Z",
   "assets": [
     {
       "name": "DQIX-Enhanced-v36.5-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 10145309,
+      "digest": "sha256:46c7d91e3fa5cfb7b676e25ebd1b3fdb588deaddb2b44a7bbfb9aa339041a3e6",
       "browser_download_url": "https://github.com/sackchief/dqix-enhanced/releases/download/v36.5/DQIX-Enhanced-v36.5-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DQIX-Enhanced-v36.5-Linux-x64.zip",
+      "size": 10139422,
+      "digest": "sha256:e7071e9f8ea674d1994d1de2f60ed29f54f39376311eb82550dbd02ff6afa274",
+      "browser_download_url": "https://github.com/sackchief/dqix-enhanced/releases/download/v36.5/DQIX-Enhanced-v36.5-Linux-x64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7ec0595f24cb85ef6ffff12cee2c10419c76d3db2459b691fb03f7a3fad653a0\"",
+    "fetched_at": "2026-12-11T07:39:14.715Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-06T20:21:42.000Z",
+    "archived": false
+  }
 }

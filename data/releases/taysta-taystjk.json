@@ -1,25 +1,35 @@
 {
   "repository": "taysta/TaystJK",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7bdfd5d4d4211ab02839f099732d9b41d6a42609075f0a0bdd894a97bc68e6cd\"",
+  "fetched_at": "2026-12-11T13:14:18.100Z",
   "tag_name": "latest-build",
-  "name": "latest-build",
+  "name": "Latest Build",
   "published_at": "2026-11-09T17:58:41.000Z",
   "assets": [
     {
       "name": "TaystJK-windows-x86_64-AddressSanitizer.zip",
-      "size": null,
-      "digest": null,
+      "size": 90327631,
+      "digest": "sha256:9f477789251ae6572f94141f3527d0c4fc4273d930d35826a2917bd6feaeb005",
       "browser_download_url": "https://github.com/taysta/TaystJK/releases/download/latest-build/TaystJK-windows-x86_64-AddressSanitizer.zip",
       "platform": "windows"
     },
     {
       "name": "TaystJK-macos-universal2.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 62666138,
+      "digest": "sha256:bb2c820ec4605238fb3ba972decb464e199ec672556acf9fd5d0a7d7b1231d1d",
       "browser_download_url": "https://github.com/taysta/TaystJK/releases/download/latest-build/TaystJK-macos-universal2.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"00d90f3aea6bc8146904def88fd777cf08841e39b03d493d446bc63553453363\"",
+    "fetched_at": "2026-12-11T07:41:15.072Z",
+    "description": "Effort to maintain and improve EternalJK",
+    "homepage": "https://taysta.github.io/TaystJK/",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-15T18:18:16.000Z",
+    "archived": false
+  }
 }

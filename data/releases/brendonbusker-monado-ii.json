@@ -1,18 +1,35 @@
 {
   "repository": "brendonbusker/Monado-II",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"836b70ac2f4c3da2c84e1c339352ade5cfb25e3daee8f26d5e34f87507d409a9\"",
+  "fetched_at": "2026-12-11T13:08:11.436Z",
   "tag_name": "v0.1.30",
-  "name": "v0.1.30",
+  "name": "Linux 0.1.30 | Final Release",
   "published_at": "2026-11-19T02:11:55.000Z",
   "assets": [
     {
       "name": "monado-ii-windows-0.1.0-setup.zip",
-      "size": null,
-      "digest": null,
+      "size": 7922265,
+      "digest": "sha256:a922106605784dffbaded87f559859288cc40774edd600d4e303ab1ccf2b3f8d",
       "browser_download_url": "https://github.com/brendonbusker/Monado-II/releases/download/v0.1.30/monado-ii-windows-0.1.0-setup.zip",
       "platform": "windows"
+    },
+    {
+      "name": "monado-ii-0.1.30-linux-setup.tar.gz",
+      "size": 7135738,
+      "digest": "sha256:73db51ef5d61962a64cf9ab2decb14907ac46a3cd6c2b4a05921d437efba08dc",
+      "browser_download_url": "https://github.com/brendonbusker/Monado-II/releases/download/v0.1.30/monado-ii-0.1.30-linux-setup.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"9e1e35959164ca298f8d0f3e0fca64667a98f6b130c73f20e3cca01313d05d66\"",
+    "fetched_at": "2026-12-11T07:26:06.306Z",
+    "description": "Monado II: a Monado fork for Linux. Requires your own legally dumped Xenoblade Chronicles: Definitive Edition 2.0.0 files.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-19T02:11:55.000Z",
+    "archived": false
+  }
 }

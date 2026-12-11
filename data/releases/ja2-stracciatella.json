@@ -1,32 +1,59 @@
 {
   "repository": "ja2-stracciatella/ja2-stracciatella",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"956ed1d9d7338ba77e573ab315c51dd2b66bacf32f79006ee4a5da0e5fb8b74e\"",
+  "fetched_at": "2026-12-11T13:10:20.933Z",
   "tag_name": "v0.22.1",
   "name": "v0.22.1",
   "published_at": "2025-10-05T09:26:01.000Z",
   "assets": [
     {
       "name": "ja2-stracciatella_0.22.1-git+11e9430_win-mingw64-cross.zip",
-      "size": null,
-      "digest": null,
+      "size": 41420888,
+      "digest": "sha256:ec61d1a4ab9530cec450f8a831d634878f4eed775ed2d64c82d0741fd26e6db0",
       "browser_download_url": "https://github.com/ja2-stracciatella/ja2-stracciatella/releases/download/v0.22.1/ja2-stracciatella_0.22.1-git%2B11e9430_win-mingw64-cross.zip",
       "platform": "windows"
     },
     {
       "name": "ja2-stracciatella_0.22.1-git+11e9430_armhf.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 24387808,
+      "digest": "sha256:da19ed59bd5e6c4d82d71c202f445e9cb6b0bc0948f307807ab5e2091b881aad",
       "browser_download_url": "https://github.com/ja2-stracciatella/ja2-stracciatella/releases/download/v0.22.1/ja2-stracciatella_0.22.1-git%2B11e9430_armhf.AppImage",
       "platform": "linux"
     },
     {
       "name": "ja2-stracciatella_0.22.1-git+11e9430_macos.dmg",
-      "size": null,
-      "digest": null,
+      "size": 25020060,
+      "digest": "sha256:88c233a009a81abf6fff38ca6e4e76b3f5d5027cb9245d82ae61416bfccf7848",
       "browser_download_url": "https://github.com/ja2-stracciatella/ja2-stracciatella/releases/download/v0.22.1/ja2-stracciatella_0.22.1-git%2B11e9430_macos.dmg",
       "platform": "macos"
+    },
+    {
+      "name": "ja2-stracciatella_0.22.1-git+11e9430_android.apk",
+      "size": 43817006,
+      "digest": "sha256:de46715b7580f7acaf61a3e50f8efe8f0b425097d21bc2a07faeb50fc079d25e",
+      "browser_download_url": "https://github.com/ja2-stracciatella/ja2-stracciatella/releases/download/v0.22.1/ja2-stracciatella_0.22.1-git%2B11e9430_android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cb4639df10a2eb0fc00993e09c1e9dd09865d2175b9e9c1855ff543fbdadcae1\"",
+    "fetched_at": "2026-12-11T07:31:28.438Z",
+    "description": "The continuation of the venerable JA2-Stracciatella project.",
+    "homepage": "https://ja2-stracciatella.github.io/",
+    "license": null,
+    "topics": [
+      "c-plus-plus",
+      "game",
+      "hacktoberfest",
+      "jagged-alliance2",
+      "original-game",
+      "rust",
+      "sdl2",
+      "strategy-game",
+      "tactics"
+    ],
+    "pushed_at": "2026-12-10T22:19:20.000Z",
+    "archived": false
+  }
 }

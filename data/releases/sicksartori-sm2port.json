@@ -1,18 +1,28 @@
 {
   "repository": "SickSartori/sm2port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f5d10e1a21eab6516d2b9931bec792ad805323e8528f89c9bc9475a0f8ca253e\"",
+  "fetched_at": "2026-12-11T13:13:47.900Z",
   "tag_name": "v0.2.3",
-  "name": "v0.2.3",
+  "name": "sm2port v0.2.3",
   "published_at": "2026-12-02T17:58:57.000Z",
   "assets": [
     {
       "name": "sm2port-0.2.3-windows-portable.zip",
-      "size": null,
-      "digest": null,
+      "size": 8186402,
+      "digest": "sha256:ef18577baf81ee264ba5cc1945c619c3443647dcbe4cbd9857d0aba7546d8ccf",
       "browser_download_url": "https://github.com/SickSartori/sm2port/releases/download/v0.2.3/sm2port-0.2.3-windows-portable.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ae509e367549e8f7ee9b7c35ed97bf02be6d3cfeb59a4d7f9b9efdb52f135795\"",
+    "fetched_at": "2026-12-11T07:39:58.447Z",
+    "description": "Unofficial native Windows port of Spider-Man 2 (Xbox). Bring your own disc image.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T10:17:09.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "OddTrie/MotorstormPCificRift",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.1.5",
-  "name": "v0.1.5",
-  "published_at": "2026-12-08T10:47:03.000Z",
+  "etag": "W/\"23bc059c651361674ec912e9fb4f7410bb467d858c8a7006b65c21f858b66a92\"",
+  "fetched_at": "2026-12-11T13:12:22.190Z",
+  "tag_name": "v0.1.8",
+  "name": "v0.1.8",
+  "published_at": "2026-12-10T22:08:58.000Z",
   "assets": [
     {
-      "name": "MotorStormPR-0.1.5-windows-x64-setup.exe",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/OddTrie/MotorstormPCificRift/releases/download/v0.1.5/MotorStormPR-0.1.5-windows-x64-setup.exe",
+      "name": "MotorStormPR-0.1.8-windows-x64-setup.exe",
+      "size": 15389508,
+      "digest": "sha256:7ded649b8a11a11de86634a4e2b5d8b13d1e736990b6cd1eafa38b91d10863c8",
+      "browser_download_url": "https://github.com/OddTrie/MotorstormPCificRift/releases/download/v0.1.8/MotorStormPR-0.1.8-windows-x64-setup.exe",
       "platform": "windows"
+    },
+    {
+      "name": "MotorStormPR-0.1.8-linux-x64.tar.xz",
+      "size": 13656600,
+      "digest": "sha256:2b8060b21c4e10f27d6afefc81ed6fbb4e4077d3cba6dc5631fbff59abc1a9fc",
+      "browser_download_url": "https://github.com/OddTrie/MotorstormPCificRift/releases/download/v0.1.8/MotorStormPR-0.1.8-linux-x64.tar.xz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1fa008729e24259d81460cad7642ce3adeffc95d8105f7189ca34fdc05d284d0\"",
+    "fetched_at": "2026-12-11T07:36:28.411Z",
+    "description": "Static recompilation of MotorStorm: Pacific Rift (PS3) for PC. No game files included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T22:08:57.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "bc160201983/medievil_2019_pc_port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c6f24e51a01910640f38f1b0126f287b7326c53afcd8afef1fdab6441cab2c93\"",
+  "fetched_at": "2026-12-11T13:08:01.458Z",
   "tag_name": "v1.4.0",
-  "name": "v1.4.0",
+  "name": "MediEvil 1.4.0: BevelTipDrip's performance work, DLSS, EU debug menu",
   "published_at": "2026-11-10T13:15:06.000Z",
   "assets": [
     {
       "name": "medievil-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 79174168,
+      "digest": "sha256:0396da7b995b0f6d64ad1c6a7541d141e139048d09c136196a18ca186e196ff2",
       "browser_download_url": "https://github.com/bc160201983/medievil_2019_pc_port/releases/download/v1.4.0/medievil-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0bd9eb85e9536e0081c93dc1d555dda6d5ffd694abb8e6db9e1721a357d87025\"",
+    "fetched_at": "2026-12-11T07:25:39.820Z",
+    "description": "MediEvil (PS4, CUSA11227) native PC port on the gow3_pc runtime: PKG install, up to 4K, launcher. No game files included.",
+    "homepage": "https://www.patreon.com/c/bilalreloaded",
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-10T13:03:34.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,45 @@
 {
   "repository": "Lordingard/SacredStonesRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"94befbebf13d612fa7c2581d29d2e597803251b44e1078a9eb8f398fc053fc69\"",
+  "fetched_at": "2026-12-11T13:11:14.690Z",
   "tag_name": "v0.1.20",
-  "name": "v0.1.20",
+  "name": "v0.1.20 - Item controls and Android drag panning",
   "published_at": "2026-10-17T22:04:00.000Z",
   "assets": [
     {
       "name": "SacredStonesRecomp-0.1.20-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 34451861,
+      "digest": "sha256:1b336e6eee584ff290f219e6a9337a6c8e62775a1b9f81af2a118ffba0680499",
       "browser_download_url": "https://github.com/Lordingard/SacredStonesRecomp/releases/download/v0.1.20/SacredStonesRecomp-0.1.20-win64.zip",
       "platform": "windows"
     },
     {
       "name": "SacredStonesRecomp-0.1.20-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 25635917,
+      "digest": "sha256:031818433c534f46dd7b202d1669d6887c257024a42e088901925750f682560d",
       "browser_download_url": "https://github.com/Lordingard/SacredStonesRecomp/releases/download/v0.1.20/SacredStonesRecomp-0.1.20-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"dfff5f43224d344e4910ff104742edc955d93979671abb22cc9f71361933cf39\"",
+    "fetched_at": "2026-12-11T07:33:39.775Z",
+    "description": "Playable Windows and Android ARM64 recompilation of Fire Emblem: The Sacred Stones (GBA).",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "android",
+      "fireemblem",
+      "gba",
+      "nintendo",
+      "nintendo-port",
+      "recomp",
+      "recompilation",
+      "retrogaming",
+      "windows"
+    ],
+    "pushed_at": "2026-10-17T22:03:45.000Z",
+    "archived": false
+  }
 }

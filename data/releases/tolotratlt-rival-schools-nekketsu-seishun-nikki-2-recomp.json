@@ -1,18 +1,28 @@
 {
   "repository": "tolotratlt/rival-schools-nekketsu-seishun-nikki-2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f4887a46b391f404ba3e93a0c6e1393d8522a81e72a49ad32ceb51c45788c165\"",
+  "fetched_at": "2026-12-11T13:14:46.461Z",
   "tag_name": "v0.2.0",
   "name": "v0.2.0",
   "published_at": "2026-10-25T11:30:52.000Z",
   "assets": [
     {
       "name": "rival-schools-sjgnsn-0.2.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 34023806,
+      "digest": "sha256:aafe64c8c15e41c00d8c16337cc0372d9fcd56217a2b914c0a96c14c75050bd7",
       "browser_download_url": "https://github.com/tolotratlt/rival-schools-nekketsu-seishun-nikki-2-recomp/releases/download/v0.2.0/rival-schools-sjgnsn-0.2.0-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4578ac76576a94bc19e2e4a75f9852d75e9bc9421b5833c703d88762f636f850\"",
+    "fetched_at": "2026-12-11T07:42:25.174Z",
+    "description": "Native PC port of Shiritsu Justice Gakuen: Nekketsu Seishun Nikki 2 (Rival Schools 2, PS1)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-25T11:25:23.000Z",
+    "archived": false
+  }
 }

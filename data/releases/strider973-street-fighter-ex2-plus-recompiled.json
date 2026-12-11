@@ -1,18 +1,42 @@
 {
   "repository": "strider973/Street-Fighter-EX2-Plus-Recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9f0f58c54095ac2c4597d8f4c613a7c88a281bca2400e001af5261d4201255fe\"",
+  "fetched_at": "2026-12-11T13:14:09.169Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Street Fighter EX2 Plus v0.1.0",
   "published_at": "2026-08-29T15:23:00.000Z",
   "assets": [
     {
       "name": "sfex2p-0.1.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 32974888,
+      "digest": "sha256:a62f99942f27f38f4e7b0de49af23a3e3e25f7ac7af58aafce0debfe6a14eaad",
       "browser_download_url": "https://github.com/strider973/Street-Fighter-EX2-Plus-Recompiled/releases/download/v0.1.0/sfex2p-0.1.0-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "sfex2p-0.1.0-linux-x64.zip",
+      "size": 30942372,
+      "digest": "sha256:2fb74fa486cf663dd2ce595bffaf73aeca769a0e0dbc46bed703933b8ca715c0",
+      "browser_download_url": "https://github.com/strider973/Street-Fighter-EX2-Plus-Recompiled/releases/download/v0.1.0/sfex2p-0.1.0-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "sfex2p-0.1.0-macos-arm64.zip",
+      "size": 28387476,
+      "digest": "sha256:46bad9def9e8b15dcaf0e2a607cc52756602b89a7e357de4d26b4ee3564ea843",
+      "browser_download_url": "https://github.com/strider973/Street-Fighter-EX2-Plus-Recompiled/releases/download/v0.1.0/sfex2p-0.1.0-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a51e7ef150714938c69ce598e4628fa3c76636fef720f8457afa8eb9b96ef10d\"",
+    "fetched_at": "2026-12-11T07:40:52.267Z",
+    "description": "Static recompilation of Street Fighter EX2 Plus (PS1, SLUS-01105) on psxrecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-29T15:26:50.000Z",
+    "archived": false
+  }
 }

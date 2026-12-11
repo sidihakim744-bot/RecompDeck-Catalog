@@ -1,18 +1,42 @@
 {
   "repository": "arichmondphoto/DragonWarrior4NESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6fe85c2deb108077baafde256b575744ead07f0d3e9c4f5f354963a88f953390\"",
+  "fetched_at": "2026-12-11T13:07:50.261Z",
   "tag_name": "v1.0.159",
-  "name": "v1.0.159",
+  "name": "Dragon Warrior IV — v1.0.159",
   "published_at": "2026-11-19T01:32:05.000Z",
   "assets": [
     {
       "name": "DragonWarriorIV-windows-x64-1.0.159.zip",
-      "size": null,
-      "digest": null,
+      "size": 221818647,
+      "digest": "sha256:5f8ba758645e10b598c6ef9253167eba1926c32c4f5c53062391ab38b2f89507",
       "browser_download_url": "https://github.com/arichmondphoto/DragonWarrior4NESRecomp/releases/download/v1.0.159/DragonWarriorIV-windows-x64-1.0.159.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DragonWarriorIV-linux-x86_64-1.0.159.tar.gz",
+      "size": 215926799,
+      "digest": "sha256:5499e8adec8efcbe2e11f61a9a27d9df4d598b73089f5912a7e9d7e9d3b2db64",
+      "browser_download_url": "https://github.com/arichmondphoto/DragonWarrior4NESRecomp/releases/download/v1.0.159/DragonWarriorIV-linux-x86_64-1.0.159.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "DragonWarriorIV-macOS-arm64-1.0.159.zip",
+      "size": 222037530,
+      "digest": "sha256:31bf129003cac89bc147431dc4b7e0a7fcf51d911ef168ebf0b8f186c8fd3ac4",
+      "browser_download_url": "https://github.com/arichmondphoto/DragonWarrior4NESRecomp/releases/download/v1.0.159/DragonWarriorIV-macOS-arm64-1.0.159.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"936ad9076665adccad4d0e63abe4b01ac99d372294816ffa6ce922ce30ce1e8f\"",
+    "fetched_at": "2026-12-11T07:25:11.813Z",
+    "description": "A static recompilation of Dragon Warrior IV for the NES.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-11-19T01:43:45.000Z",
+    "archived": false
+  }
 }

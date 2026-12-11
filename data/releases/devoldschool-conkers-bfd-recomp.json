@@ -1,18 +1,54 @@
 {
   "repository": "DevOldSchool/conkers-bfd-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:08:55.493Z",
   "tag_name": "v0.1.2-beta.1",
   "name": "v0.1.2-beta.1",
   "published_at": "2026-11-24T10:17:17.000Z",
   "assets": [
     {
       "name": "Conkers-Bad-Fur-Day-Recompiled-v0.1.2-beta.1-windows-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 19725703,
+      "digest": "sha256:2b1c0c720f57d0fb8cf6b13b64e4f555a5b7e0ae514ffcc5bed04a5cc8a21fea",
       "browser_download_url": "https://github.com/DevOldSchool/conkers-bfd-recomp/releases/download/v0.1.2-beta.1/Conkers-Bad-Fur-Day-Recompiled-v0.1.2-beta.1-windows-arm64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Conkers-Bad-Fur-Day-Recompiled-v0.1.2-beta.1-linux-amd64.tar.gz",
+      "size": 41824819,
+      "digest": "sha256:58ef8afcba5f394309a1abe75047c143c280b76ad663fc9f5a60997104552bf8",
+      "browser_download_url": "https://github.com/DevOldSchool/conkers-bfd-recomp/releases/download/v0.1.2-beta.1/Conkers-Bad-Fur-Day-Recompiled-v0.1.2-beta.1-linux-amd64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Conkers-Bad-Fur-Day-Recompiled-v0.1.2-beta.1-macos.zip",
+      "size": 11470082,
+      "digest": "sha256:57bff131ed2b978704a42df0b65f3e0404281465259c71a4f0286c022dcd10db",
+      "browser_download_url": "https://github.com/DevOldSchool/conkers-bfd-recomp/releases/download/v0.1.2-beta.1/Conkers-Bad-Fur-Day-Recompiled-v0.1.2-beta.1-macos.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"22ed43424cc64195693ec0239d6d4c097d56dbcc298120cf39d976502479e09c\"",
+    "fetched_at": "2026-12-11T07:27:52.546Z",
+    "description": "Native recompilation of Conker’s Bad Fur Day for macOS, Linux and Windows, with widescreen, online multiplayer, mod support and more. Requires your own ROM.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "conker",
+      "conkers-bad-fur-day",
+      "game-port",
+      "modding",
+      "n64",
+      "n64recomp",
+      "nintendo-64",
+      "online-multiplayer",
+      "pc-port",
+      "recompilation",
+      "rt64"
+    ],
+    "pushed_at": "2026-11-24T09:53:49.000Z",
+    "archived": false
+  }
 }

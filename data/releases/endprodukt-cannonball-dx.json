@@ -1,18 +1,28 @@
 {
   "repository": "Endprodukt/cannonball-dx",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c735b82973684b6fedc51e575fd6c9cf03ca1b311222af48eebb385a529626b1\"",
+  "fetched_at": "2026-12-11T13:09:22.732Z",
   "tag_name": "1.04",
-  "name": "1.04",
+  "name": "Cannonball DX 1.04",
   "published_at": "2026-09-29T08:13:38.000Z",
   "assets": [
     {
       "name": "CannonballDX_1.04.zip",
-      "size": null,
-      "digest": null,
+      "size": 6548824,
+      "digest": "sha256:d5104e1a886213994fdcdd5dc781753145f7e9ac33e87b4ae15cde485dc9a362",
       "browser_download_url": "https://github.com/Endprodukt/cannonball-dx/releases/download/1.04/CannonballDX_1.04.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2a5a9ec00dd5a092e878e10b46a78f93270f64cba97b6404dc3eb67c68199fec\"",
+    "fetched_at": "2026-12-11T07:28:57.388Z",
+    "description": "CannonBall DX – OutRun fork focused on modern racing wheels, multi-device input, expanded FFB, 21:9 ultrawide and arcade cabinets.",
+    "homepage": "https://github.com/J1mbo/cannonball-se/releases/tag/v1.3",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-12T19:06:54.000Z",
+    "archived": false
+  }
 }

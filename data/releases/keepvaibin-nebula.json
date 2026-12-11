@@ -1,32 +1,42 @@
 {
   "repository": "keepvaibin/nebula",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"749673ab491a2d25fe09f7b474fbf7c369d465fa4f406778f4b72f72da782736\"",
+  "fetched_at": "2026-12-11T13:10:52.409Z",
   "tag_name": "v2.0.0-beta.1",
-  "name": "v2.0.0-beta.1",
+  "name": "Nebula 2.0.0-beta.1",
   "published_at": "2026-11-23T23:15:40.000Z",
   "assets": [
     {
       "name": "Nebula-Beta-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 189339648,
+      "digest": "sha256:7df9db8a0e18726e4a9d6533b5685eae37e4e29bda9e7fc0ee05b62081afab13",
       "browser_download_url": "https://github.com/keepvaibin/nebula/releases/download/v2.0.0-beta.1/Nebula-Beta-Setup.exe",
       "platform": "windows"
     },
     {
       "name": "Nebula-Beta-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 69559105,
+      "digest": "sha256:fd114facddd1725a3bb923050895ddef43482e8613a978a47d78c749ea72b364",
       "browser_download_url": "https://github.com/keepvaibin/nebula/releases/download/v2.0.0-beta.1/Nebula-Beta-Linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "Nebula-Beta-Android.apk",
-      "size": null,
-      "digest": null,
+      "size": 129272377,
+      "digest": "sha256:a7ec7b6fd73229536af57be867c3ca2ad43062ef24d25f6370b3ffaa7ba14f4a",
       "browser_download_url": "https://github.com/keepvaibin/nebula/releases/download/v2.0.0-beta.1/Nebula-Beta-Android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"674340d33c3441101a8146872eb5200316f1376097c7ed7e767e2350481de77d\"",
+    "fetched_at": "2026-12-11T07:32:47.210Z",
+    "description": "A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T06:45:04.000Z",
+    "archived": false
+  }
 }

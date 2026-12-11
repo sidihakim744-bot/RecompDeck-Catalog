@@ -1,18 +1,28 @@
 {
   "repository": "Hotwire114/ReBruised",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"46ff0c661d85912ff4adc52dadd84a978ca23b44a9e0cae442b78d302abd831b\"",
+  "fetched_at": "2026-12-11T13:10:07.186Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "ReBruised 0.5.0: first public release",
   "published_at": "2026-11-21T20:04:58.000Z",
   "assets": [
     {
       "name": "ReBruised-0.5.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 179646346,
+      "digest": "sha256:f64feee2b89a201999dd3b9fe1965c570cf087f7ffadff2397a049c411ef9b5b",
       "browser_download_url": "https://github.com/Hotwire114/ReBruised/releases/download/v0.5.0/ReBruised-0.5.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2ee01d7eaed07fe98529061795c05646072ced0341bca56d578f59bfbdefd5f4\"",
+    "fetched_at": "2026-12-11T07:30:54.623Z",
+    "description": "A native PC recompilation of Black & Bruised (PS2, PAL). Bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-21T21:54:54.000Z",
+    "archived": false
+  }
 }

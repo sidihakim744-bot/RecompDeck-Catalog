@@ -1,18 +1,28 @@
 {
   "repository": "GameBreaker20XX/FullRumble",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"98f60ce4af81116b69e5aac26f131b7c276d084eb2f9a75b1ca4dede2c0a1136\"",
+  "fetched_at": "2026-12-11T13:09:40.005Z",
   "tag_name": "v0.2.0.0",
-  "name": "v0.2.0.0",
+  "name": "Race 1.1",
   "published_at": "2026-11-02T01:51:57.000Z",
   "assets": [
     {
       "name": "FullRumble-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 49087867,
+      "digest": "sha256:008d313354b1f892d3c6e34145e50796014fc5e9181aaaa4e438d3da513db37a",
       "browser_download_url": "https://github.com/GameBreaker20XX/FullRumble/releases/download/v0.2.0.0/FullRumble-Windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ef361d49b48181697af00e734d591762b961b3e7b0dcdd0c5f2eaf0c66499d3d\"",
+    "fetched_at": "2026-12-11T07:29:41.681Z",
+    "description": "Full Rumble — a static recompilation of NASCAR Rumble (PS1, SLUS-01068). No game files included: you supply your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-03T12:10:06.000Z",
+    "archived": false
+  }
 }

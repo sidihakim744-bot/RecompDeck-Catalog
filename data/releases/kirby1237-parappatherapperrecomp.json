@@ -1,25 +1,35 @@
 {
   "repository": "kirby1237/PaRappaTheRapperRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b4b371e870cff76e6b530c499c39f685e340f490ae735a75efe046817e470677\"",
+  "fetched_at": "2026-12-11T13:10:58.567Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "PaRappaTheRapper Recomp v0.1.1",
   "published_at": "2026-10-08T07:54:30.000Z",
   "assets": [
     {
       "name": "prtr-v0.1.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 12287439,
+      "digest": "sha256:27a91511d7011b93ac7b182db65f441ec77ff20ff69052e6261574f9143143ec",
       "browser_download_url": "https://github.com/kirby1237/PaRappaTheRapperRecomp/releases/download/v0.1.1/prtr-v0.1.1-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "prtr-v0.1.1-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 50494630,
+      "digest": "sha256:db88c6c4ccabc471ed36b4f235c4cce7bb9dcf75f0100eb425afd741fbad9a6d",
       "browser_download_url": "https://github.com/kirby1237/PaRappaTheRapperRecomp/releases/download/v0.1.1/prtr-v0.1.1-linux-x64.zip",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1b3e10ae7362da0633a91bb63616ed959ca54d1530eefe8b0ab3b73aa29a77c7\"",
+    "fetched_at": "2026-12-11T07:33:01.777Z",
+    "description": "a static recompilation of PaRappa the Rapper made with psxrecomp",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-04T11:26:48.000Z",
+    "archived": false
+  }
 }

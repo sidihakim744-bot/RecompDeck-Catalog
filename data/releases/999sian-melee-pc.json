@@ -1,18 +1,49 @@
 {
   "repository": "999sian/melee-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"67d1c4c6479fc2e98a33d0aec7ff8478fed4f5f9ed20e0b533ad775a2c3071be\"",
+  "fetched_at": "2026-12-11T13:07:17.818Z",
   "tag_name": "v0.4.2",
   "name": "v0.4.2",
   "published_at": "2026-10-21T00:08:51.000Z",
   "assets": [
     {
       "name": "Melee-Windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26605743,
+      "digest": "sha256:87f1cb3053ea536744920ecd47057ceb9d3b21018f3f90bcbc0a9d37d8b16044",
       "browser_download_url": "https://github.com/999sian/melee-pc/releases/download/v0.4.2/Melee-Windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Melee-x86_64.AppImage",
+      "size": 20797944,
+      "digest": "sha256:5287c20c1198e6c42974cdc25765e17674c26526f1820ecaa736e6ab26e1fe5d",
+      "browser_download_url": "https://github.com/999sian/melee-pc/releases/download/v0.4.2/Melee-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Melee-macOS-arm64.zip",
+      "size": 12706671,
+      "digest": "sha256:168bd5113f4296e871a198e9c3f1f877e54f0833c2fe5dd8ba8b6a4136a5ffe1",
+      "browser_download_url": "https://github.com/999sian/melee-pc/releases/download/v0.4.2/Melee-macOS-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "Melee-Android-arm64.apk",
+      "size": 38522201,
+      "digest": "sha256:b7908f6ed433aabdd97542b3f152679fde943cb9f3712a00dcaa6defb270b9f2",
+      "browser_download_url": "https://github.com/999sian/melee-pc/releases/download/v0.4.2/Melee-Android-arm64.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"99d3066ef4a45d95df9cec6a89cfb1e54e3e971d025b60d62df2877645076d61\"",
+    "fetched_at": "2026-12-11T07:23:54.220Z",
+    "description": "Native PC port of Super Smash Bros. Melee (NTSC-U 1.02), built from doldecomp/melee on aurora. No game data; bring your own disc.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-20T23:52:18.000Z",
+    "archived": false
+  }
 }

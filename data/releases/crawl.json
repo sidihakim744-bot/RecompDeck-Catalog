@@ -1,18 +1,42 @@
 {
   "repository": "crawl/crawl",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"46100bc14497705098324b78179418f2f6e0f74036513bb55fb380da83b17158\"",
+  "fetched_at": "2026-12-11T13:08:36.810Z",
   "tag_name": "0.35.0",
-  "name": "0.35.0",
+  "name": "0.35.0: \"Winds of Chaos\"",
   "published_at": "2026-12-04T00:17:24.000Z",
   "assets": [
     {
       "name": "dcss-0.35.0-win32-console.zip",
-      "size": null,
-      "digest": null,
+      "size": 10655439,
+      "digest": "sha256:9da6b9e6f3c9390136e0144c2a70b0fee1857b03f96987e5761f4100eedc4f77",
       "browser_download_url": "https://github.com/crawl/crawl/releases/download/0.35.0/dcss-0.35.0-win32-console.zip",
       "platform": "windows"
+    },
+    {
+      "name": "dcss-0.35.0-linux-console.x86_64.AppImage",
+      "size": 12229112,
+      "digest": "sha256:318711216f57704a25f1d58b9c998c0d3647686c26e86dadd992d17b50831044",
+      "browser_download_url": "https://github.com/crawl/crawl/releases/download/0.35.0/dcss-0.35.0-linux-console.x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "dcss-0.35.0-macos-console-universal.zip",
+      "size": 27833809,
+      "digest": "sha256:c03334159a62211ae9366d31a8c6eae1a9f18293f195a9f393f39cd3f069a856",
+      "browser_download_url": "https://github.com/crawl/crawl/releases/download/0.35.0/dcss-0.35.0-macos-console-universal.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"768f2f0b036be1da8e349da26445382e4d7bf7e065ca9c5cb8c4df56b50a79ab\"",
+    "fetched_at": "2026-12-11T07:27:08.436Z",
+    "description": "Dungeon Crawl: Stone Soup official repository",
+    "homepage": "https://crawl.develz.org/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T21:07:32.000Z",
+    "archived": false
+  }
 }

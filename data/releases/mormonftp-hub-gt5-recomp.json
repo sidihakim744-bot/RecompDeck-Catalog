@@ -1,18 +1,39 @@
 {
   "repository": "MormonFTP-hub/gt5-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.1.219",
-  "name": "v0.1.219",
-  "published_at": "2026-12-10T18:06:03.000Z",
+  "etag": "W/\"ef8743742ae751a07d54cf727056efdd86389eda98eb4107536ddb94c48d4de7\"",
+  "fetched_at": "2026-12-11T13:11:44.841Z",
+  "tag_name": "v0.1.224",
+  "name": "v0.1.224: Detail: Original puts every detail setting back; Speed Wheel settings in the docs",
+  "published_at": "2026-12-11T12:58:11.000Z",
   "assets": [
     {
-      "name": "GT5-Recomp-v0.1.219-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/download/v0.1.219/GT5-Recomp-v0.1.219-Windows-x64.zip",
+      "name": "GT5-Recomp-v0.1.224-Windows-x64.zip",
+      "size": 5860720,
+      "digest": "sha256:a770c72646cb4868b8bc7949e3e294ed00738ae046479866f82828032ef9f2fa",
+      "browser_download_url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/download/v0.1.224/GT5-Recomp-v0.1.224-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6debcb592aced2ff4961c26319c6f512716887ef1404c9eaadc61c193bc80656\"",
+    "fetched_at": "2026-12-11T07:34:53.539Z",
+    "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "directx12",
+      "gran-turismo",
+      "gran-turismo-5",
+      "modding",
+      "ps3",
+      "ps3recomp",
+      "racing-game",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-11T05:47:59.000Z",
+    "archived": false
+  }
 }

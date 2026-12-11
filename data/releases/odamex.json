@@ -1,18 +1,46 @@
 {
   "repository": "odamex/odamex",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f2654168f2d454194447dbe24a73c0559aa8772a85bca72b433cbbe29855f00d\"",
+  "fetched_at": "2026-12-11T13:12:21.996Z",
   "tag_name": "12.4.0",
-  "name": "12.4.0",
+  "name": "Odamex 12.4.0",
   "published_at": "2026-12-05T05:27:02.000Z",
   "assets": [
     {
       "name": "odamex-win-12.4.0.exe",
-      "size": null,
-      "digest": null,
+      "size": 44097402,
+      "digest": "sha256:88095ff13d2bbf40a4bd1e5f0b5e2c159b85a64d957d021202a3157b4bb8e3eb",
       "browser_download_url": "https://github.com/odamex/odamex/releases/download/12.4.0/odamex-win-12.4.0.exe",
       "platform": "windows"
+    },
+    {
+      "name": "odamex-linux-x86_64-12.4.0.flatpak",
+      "size": 30420984,
+      "digest": "sha256:b0ab0e8600c90fa46f3d6b7a0671583750dcd29fbd6be3f74bbd025a0472da2c",
+      "browser_download_url": "https://github.com/odamex/odamex/releases/download/12.4.0/odamex-linux-x86_64-12.4.0.flatpak",
+      "platform": "linux"
+    },
+    {
+      "name": "odamex-macos-12.4.0.dmg",
+      "size": 43820603,
+      "digest": "sha256:577803300ddc24e7ff5eebe4848c24135ae58ef3791ebc6d22b502190ca89490",
+      "browser_download_url": "https://github.com/odamex/odamex/releases/download/12.4.0/odamex-macos-12.4.0.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2cacfc6ad9d56fb412116f5af3d694993b24d5ac9d7294f4272e1cae14d92a39\"",
+    "fetched_at": "2026-12-11T07:36:27.984Z",
+    "description": "Odamex - Online Multiplayer Doom port with a strong focus on the original gameplay while providing a breadth of enhancements.",
+    "homepage": "https://odamex.net",
+    "license": "GPL-2.0",
+    "topics": [
+      "doom",
+      "game",
+      "multiplayer"
+    ],
+    "pushed_at": "2026-12-10T20:14:26.000Z",
+    "archived": false
+  }
 }

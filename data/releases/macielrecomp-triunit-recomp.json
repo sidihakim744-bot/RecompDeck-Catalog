@@ -1,18 +1,28 @@
 {
   "repository": "macielrecomp/triunit-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2c39f351a074c5fc12ab1a24da88d3874afd939e03bd3aba04d9e6859969ef80\"",
+  "fetched_at": "2026-12-11T13:11:21.436Z",
   "tag_name": "v0.30.0",
-  "name": "v0.30.0",
+  "name": "TriUnit Recomp v0.30.0",
   "published_at": "2026-12-10T17:44:31.000Z",
   "assets": [
     {
       "name": "TriUnit-Recomp-v0.30.0-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 4886931,
+      "digest": "sha256:8978e0d30653d169b1809016c7e6a32821b239ad5f4418004d6aec618a7583d7",
       "browser_download_url": "https://github.com/macielrecomp/triunit-recomp/releases/download/v0.30.0/TriUnit-Recomp-v0.30.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d781a55733d67597ec765fb4aeafb7db9d5230603e83ed1b61537f85b0291c4a\"",
+    "fetched_at": "2026-12-11T07:33:57.158Z",
+    "description": "Static recompiler for TMS34010 arcade boards (T-Unit, Wolf Unit): turns the program of your own ROM into native C++ for Windows, generated and built locally. Visual setup, CRT filters, VRR. No game files included.",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-12-10T17:44:02.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "gabrielmedeiros1337/digimonra2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3523589a069dcc95817a4d43df44df1ab01646c0712370b0c468e930bad8ca58\"",
+  "fetched_at": "2026-12-11T13:09:38.907Z",
   "tag_name": "1.0.1",
   "name": "1.0.1",
   "published_at": "2026-11-18T13:14:23.000Z",
   "assets": [
     {
       "name": "DigimonRA2_PC_Windows_x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 15203114,
+      "digest": "sha256:68fb550f0258017ce62d5f61825a0dfea52dd9dee3eaee0370ce5e5ef76396e9",
       "browser_download_url": "https://github.com/gabrielmedeiros1337/digimonra2-recomp/releases/download/1.0.1/DigimonRA2_PC_Windows_x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DigimonRA2_PC_Linux_x64.zip",
+      "size": 20991112,
+      "digest": "sha256:e8d2a6c35d193e69c3b61e4c134923f42631fbc010f93cf48d11c480e3d44f53",
+      "browser_download_url": "https://github.com/gabrielmedeiros1337/digimonra2-recomp/releases/download/1.0.1/DigimonRA2_PC_Linux_x64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d3d4bee727f019cd4c2103bd00482d20515e3aab8d07d4dd4a237e049c010af5\"",
+    "fetched_at": "2026-12-11T07:29:38.876Z",
+    "description": "Native PC port (Windows & Linux) of Digimon Rumble Arena 2 (GameCube USA) built via static recompilation to C, OpenGL 3.3, and SDL2.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-18T13:14:23.000Z",
+    "archived": false
+  }
 }

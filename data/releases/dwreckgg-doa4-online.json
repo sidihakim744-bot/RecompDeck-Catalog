@@ -1,25 +1,35 @@
 {
   "repository": "dwreckgg/doa4-online",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "alpha-v0.4.26",
-  "name": "alpha-v0.4.26",
-  "published_at": "2026-12-10T13:52:00.000Z",
+  "fetched_at": "2026-12-11T13:09:13.178Z",
+  "tag_name": "alpha-v0.4.27",
+  "name": "Dead or Alive 4 Online alpha-v0.4.27",
+  "published_at": "2026-12-11T08:49:29.000Z",
   "assets": [
     {
-      "name": "DOA4-alpha-v0.4.26-Windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/dwreckgg/doa4-online/releases/download/alpha-v0.4.26/DOA4-alpha-v0.4.26-Windows-x64.zip",
+      "name": "DOA4-alpha-v0.4.27-Windows-x64.zip",
+      "size": 23443944,
+      "digest": "sha256:0cd3af9880a199a6a42f3c2635a09920ab173fc3721e1d221a0029c03c5e69bc",
+      "browser_download_url": "https://github.com/dwreckgg/doa4-online/releases/download/alpha-v0.4.27/DOA4-alpha-v0.4.27-Windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "DOA4-alpha-v0.4.26-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/dwreckgg/doa4-online/releases/download/alpha-v0.4.26/DOA4-alpha-v0.4.26-Linux-x64.tar.gz",
+      "name": "DOA4-alpha-v0.4.27-Linux-x64.tar.gz",
+      "size": 25254431,
+      "digest": "sha256:804bf2412afdb1a5deda070cdbbbfad5d1dae9ccd5ec7d68b65bea939462c957",
+      "browser_download_url": "https://github.com/dwreckgg/doa4-online/releases/download/alpha-v0.4.27/DOA4-alpha-v0.4.27-Linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"314305e71ee72c0cc257e816d1b6018528f98e81e914aaf502ce59cc861d78bd\"",
+    "fetched_at": "2026-12-11T07:28:32.707Z",
+    "description": "Dead or Alive 4 Online PC Recomp :  DoA4 recomp with original Xbox Live Online Mode",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T13:51:59.000Z",
+    "archived": false
+  }
 }

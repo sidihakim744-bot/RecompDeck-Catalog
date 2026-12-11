@@ -1,18 +1,28 @@
 {
   "repository": "Starkka15/spyro-aht-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4bec9c53ce84347ddfbd3f1ab1a0aab3a1bf6639b8ecf7d78a2b7119212d370d\"",
+  "fetched_at": "2026-12-11T13:14:05.940Z",
   "tag_name": "v1.1.1",
-  "name": "v1.1.1",
+  "name": "1.1.1",
   "published_at": "2026-11-13T12:07:13.000Z",
   "assets": [
     {
       "name": "SpyroAHT-PC-1.1.1-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 16697119,
+      "digest": "sha256:fd3ee14a83fbf3be7a8ad02a359a6de184da078a3ca9417bbc9fbd5a1e0298b3",
       "browser_download_url": "https://github.com/Starkka15/spyro-aht-pc/releases/download/v1.1.1/SpyroAHT-PC-1.1.1-Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"db60b1dfa07dbceed3b8f9ab68c5b51d5e91518c25b5f10aba957cd8db88d7c8\"",
+    "fetched_at": "2026-12-11T07:40:45.179Z",
+    "description": "Spyro: A Hero's Tail (original Xbox) native PC port via static recompilation - bring your own game",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-02T00:43:42.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,37 @@
 {
   "repository": "YodaMMM/NightfirePort",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"97e660f4210669e0793ac66190a2481c58c647977889ec8267ead2705409635b\"",
+  "fetched_at": "2026-12-11T13:15:49.293Z",
   "tag_name": "v0.1.50",
-  "name": "v0.1.50",
+  "name": "Nightfire Rust 0.1.50 alpha",
   "published_at": "2026-12-03T10:16:02.000Z",
   "assets": [
     {
       "name": "NightfirePort.exe",
-      "size": null,
-      "digest": null,
+      "size": 18926080,
+      "digest": "sha256:931ee7581c0da9046a293204db5b850e4862329f7d219b71c7181ef021e5321d",
       "browser_download_url": "https://github.com/YodaMMM/NightfirePort/releases/download/v0.1.50/NightfirePort.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4535d8ab390eb6b247a05ae02a53ebd96c1f8d63cc63975bfde691b0379f23db\"",
+    "fetched_at": "2026-12-11T13:15:49.293Z",
+    "description": "Nightfire Rust: a native Windows PC port of 007: Nightfire (PS2), written in Rust",
+    "homepage": null,
+    "license": "ISC",
+    "topics": [
+      "007",
+      "game-port",
+      "james-bond",
+      "nightfire",
+      "pc-port",
+      "ps2",
+      "rust",
+      "windows"
+    ],
+    "pushed_at": "2026-12-04T16:39:28.000Z",
+    "archived": false
+  }
 }

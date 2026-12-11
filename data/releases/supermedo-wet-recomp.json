@@ -1,18 +1,28 @@
 {
   "repository": "Supermedo/wet-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b6f3cdf669b9c471ba7ef9c7b8097b7481321918a81b6d35962413f145e71e14\"",
+  "fetched_at": "2026-12-11T13:14:13.015Z",
   "tag_name": "v0.6.0",
   "name": "v0.6.0",
   "published_at": "2026-10-05T20:19:04.000Z",
   "assets": [
     {
       "name": "wet-recomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28822030,
+      "digest": "sha256:7476db9b6270d3a6abf03ce9b5506734dda66d1a305efffc7c8dcdc82e9c2937",
       "browser_download_url": "https://github.com/Supermedo/wet-recomp/releases/download/v0.6.0/wet-recomp-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"28ca381c92413c911397ca25311e139193092b83d21f54f292f6fc855177d1bb\"",
+    "fetched_at": "2026-12-11T07:41:01.381Z",
+    "description": "Fan PC port of WET (Xbox 360) using ReXGlue. Does not include game files.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-11T19:24:45.000Z",
+    "archived": false
+  }
 }

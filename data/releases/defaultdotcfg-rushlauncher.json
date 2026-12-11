@@ -1,18 +1,31 @@
 {
   "repository": "defaultdotcfg/rushlauncher",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"eae2e734d5663e2f2e7ead084505ff9fd3680a68ff501f0fd899d439e3befae3\"",
+  "fetched_at": "2026-12-11T13:08:52.353Z",
   "tag_name": "v0.4.1",
-  "name": "v0.4.1",
+  "name": "rushlauncher v0.4.1",
   "published_at": "2026-12-08T17:56:40.000Z",
   "assets": [
     {
       "name": "rushlauncher-v0.4.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 84336747,
+      "digest": "sha256:f6888bda4b3891fff6eba88ce407310c21a9f08206f2e663f433e5b1c88d67ad",
       "browser_download_url": "https://github.com/defaultdotcfg/rushlauncher/releases/download/v0.4.1/rushlauncher-v0.4.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fbade64a35b6a29354b9b03fe93c8c80432270d15067b47de3069c586a112156\"",
+    "fetched_at": "2026-12-11T07:27:45.826Z",
+    "description": "Port de Onrush (Xbox One) para Windows",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "onrush",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-08T18:49:47.000Z",
+    "archived": false
+  }
 }

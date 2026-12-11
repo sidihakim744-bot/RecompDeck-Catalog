@@ -1,18 +1,28 @@
 {
   "repository": "ElKev118/summitstrike-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2722e4ab2b54b184bb6ab6b4c55435c1e24ea5317799e923bb3861ec79fd5c83\"",
+  "fetched_at": "2026-12-11T13:09:19.094Z",
   "tag_name": "v1.1",
-  "name": "v1.1",
+  "name": "Ghost Recon 2: Summit Strike — native PC port v1.1",
   "published_at": "2026-11-02T02:43:10.000Z",
   "assets": [
     {
       "name": "SummitStrike-v1.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 19649428,
+      "digest": "sha256:66750d491f6f4795c813e5899c9d43007f6df80ad4555d67014e93b7528494cb",
       "browser_download_url": "https://github.com/ElKev118/summitstrike-recomp/releases/download/v1.1/SummitStrike-v1.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1de5bd61e2096b1a2912756596ea9393117575ccd57e8a0ecbf72c0d9e3e326d\"",
+    "fetched_at": "2026-12-11T07:28:47.112Z",
+    "description": "Native Windows port of Tom Clancy's Ghost Recon 2: Summit Strike (Xbox) via static recompilation — Vulkan renderer, up to 6x resolution, SMAA, FSR 1. Bring your own game files",
+    "homepage": "https://github.com/ElKev118/ghostrecon2-recomp",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-02T02:36:39.000Z",
+    "archived": false
+  }
 }

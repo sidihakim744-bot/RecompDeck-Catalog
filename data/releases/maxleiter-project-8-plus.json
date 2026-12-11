@@ -1,18 +1,40 @@
 {
   "repository": "MaxLeiter/project-8-plus",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5ee58ca4790dfe31324c6c9ac45cad745a7b1471a72b3535262934fd48326e18\"",
+  "fetched_at": "2026-12-11T13:11:34.426Z",
   "tag_name": "v0.9.3",
-  "name": "v0.9.3",
+  "name": "Project 8 Plus 0.9.3 (early release)",
   "published_at": "2026-12-06T12:05:30.000Z",
   "assets": [
     {
       "name": "Project8Plus-0.9.3-hd-pack-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 45627999,
+      "digest": "sha256:ce4f9f5be622153471a48dfa3f652925b7d3d9d6942db957f0abe33c20e3efad",
       "browser_download_url": "https://github.com/MaxLeiter/project-8-plus/releases/download/v0.9.3/Project8Plus-0.9.3-hd-pack-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Project8Plus-0.9.3-linux-x86_64.tar.xz",
+      "size": 8029376,
+      "digest": "sha256:eb125b570e68ae5d0825ae6816aada987c020fd4d2511e53c92f291c8d04af56",
+      "browser_download_url": "https://github.com/MaxLeiter/project-8-plus/releases/download/v0.9.3/Project8Plus-0.9.3-linux-x86_64.tar.xz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f64a0035924553ed85486df5280bf446fc975aa5a9aa556783da37c1fa9f27c4\"",
+    "fetched_at": "2026-12-11T07:34:26.999Z",
+    "description": "A PC recomp of Tony Hawk's Project 8, with HD textures, 60+ fps and mods",
+    "homepage": "https://project8.maxleiter.com/",
+    "license": "MIT",
+    "topics": [
+      "recomp",
+      "recompilation",
+      "tony-hawk",
+      "tony-hawks-project-8"
+    ],
+    "pushed_at": "2026-12-06T12:05:29.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,46 @@
 {
   "repository": "LunarLaurus/adams-ant-farm-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9189d5153f9da378c150ef85d091946b26fda516b063ca29dd071cb0273ff143\"",
+  "fetched_at": "2026-12-11T13:11:18.105Z",
   "tag_name": "v0.11.144",
-  "name": "v0.11.144",
+  "name": "0.12.0 RC1",
   "published_at": "2026-12-10T12:55:35.000Z",
   "assets": [
     {
       "name": "adams-ant-farm-windows-x86_64-v0.11.144.zip",
-      "size": null,
-      "digest": null,
+      "size": 19156598,
+      "digest": "sha256:ac6dcd01c84cb8bffd9a57bfca7f4b646cb9d16083324ad8a10fb0b6aaadfc47",
       "browser_download_url": "https://github.com/LunarLaurus/adams-ant-farm-recomp/releases/download/v0.11.144/adams-ant-farm-windows-x86_64-v0.11.144.zip",
       "platform": "windows"
     },
     {
       "name": "adams-ant-farm-linux-x86_64-v0.11.144.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 18454146,
+      "digest": "sha256:856ac638b5a03fbaccbeba72a23119033ba10d22872f971644ba26b56af70368",
       "browser_download_url": "https://github.com/LunarLaurus/adams-ant-farm-recomp/releases/download/v0.11.144/adams-ant-farm-linux-x86_64-v0.11.144.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a9e14dcffabdfb008e26d062292d77681e5bf7834d6e246882f3b13e1a14513e\"",
+    "fetched_at": "2026-12-11T07:33:48.560Z",
+    "description": "Adam's Ant Farm (Body Harvest): a native PC port of Body Harvest (N64), built on the decompilation.",
+    "homepage": null,
+    "license": "Apache-2.0",
+    "topics": [
+      "body-harvest",
+      "decompilation",
+      "game-port",
+      "n64",
+      "n64recomp",
+      "nintendo-64",
+      "pc-port",
+      "recompilation",
+      "rt64",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-11T00:51:09.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,62 @@
 {
   "repository": "MatyMeatBoy/DynaBroCollection",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"0896666b51431f42a5595f6d1757cca979c6ab5fc30dd8b7bbb96190cb1053bd\"",
+  "fetched_at": "2026-12-11T13:11:31.402Z",
   "tag_name": "v0.5.5-beta",
-  "name": "v0.5.5-beta",
+  "name": "Dyna Brothers v0.5.5 Beta",
   "published_at": "2026-11-21T23:22:36.000Z",
   "assets": [
     {
       "name": "DynaBrothers-v0.5.5-beta-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 71647749,
+      "digest": "sha256:52085d93ace41433fc2d0da60bc0d754888ea5a2375c049f3ac27eeee8b58705",
       "browser_download_url": "https://github.com/MatyMeatBoy/DynaBroCollection/releases/download/v0.5.5-beta/DynaBrothers-v0.5.5-beta-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DynaBrothers-v0.5.5-beta-linux-x64.tar.gz",
+      "size": 67198571,
+      "digest": "sha256:37f40a09ef91bda1b02399cc874da3be3267b41157a0a8ab3538b16289506259",
+      "browser_download_url": "https://github.com/MatyMeatBoy/DynaBroCollection/releases/download/v0.5.5-beta/DynaBrothers-v0.5.5-beta-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "DynaBrothers-v0.5.5-beta-macos-arm64.zip",
+      "size": 68219085,
+      "digest": "sha256:e67d68a314b5ea7c0e315c1de5776002dfb1c3cb198107b303abe9390f3ceb71",
+      "browser_download_url": "https://github.com/MatyMeatBoy/DynaBroCollection/releases/download/v0.5.5-beta/DynaBrothers-v0.5.5-beta-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "DynaBrothers-v0.5.5-beta-android-parallel.apk",
+      "size": 197949666,
+      "digest": "sha256:d3658d96b3df4d7f772007aa6329c346f9b2664e60d533e14c4943da3a5e21ba",
+      "browser_download_url": "https://github.com/MatyMeatBoy/DynaBroCollection/releases/download/v0.5.5-beta/DynaBrothers-v0.5.5-beta-android-parallel.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"462bfa731d80faaac74a67a5db19c2fcf521c74b91a55dc5e70cc116a3382b7f\"",
+    "fetched_at": "2026-12-11T07:34:19.176Z",
+    "description": "DynaBroCollection - Dyna Brothers 1 + 2: native Windows x64 recompilation and English fan translation (alpha)",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "decompilation",
+      "dyna-brothers",
+      "fan-translation",
+      "game-preservation",
+      "genesis",
+      "launcher",
+      "mega-drive",
+      "recompilation",
+      "sega-mega-drive",
+      "source-port",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-03T22:58:41.000Z",
+    "archived": false
+  }
 }

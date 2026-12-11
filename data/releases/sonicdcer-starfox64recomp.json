@@ -1,18 +1,42 @@
 {
   "repository": "sonicdcer/Starfox64Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"db9692cbbe8ec235233be8e604b03881d16af462f02fb681d421e5d54c5b1628\"",
+  "fetched_at": "2026-12-11T13:13:56.726Z",
   "tag_name": "1.0.3",
-  "name": "1.0.3",
+  "name": "Starfox 64: Recompiled 1.0.3",
   "published_at": "2025-12-30T04:13:00.000Z",
   "assets": [
     {
       "name": "Starfox64Recompiled-v1.0.3-Windows-RelWithDebInfo.zip",
-      "size": null,
-      "digest": null,
+      "size": 24382268,
+      "digest": "sha256:768c18b0aeb325a0102f722338f09a270a76eeebea29154764147a93d0bde530",
       "browser_download_url": "https://github.com/sonicdcer/Starfox64Recomp/releases/download/1.0.3/Starfox64Recompiled-v1.0.3-Windows-RelWithDebInfo.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Starfox64Recompiled-v1.0.3-Flatpak-X64-Release.zip",
+      "size": 9912130,
+      "digest": "sha256:832e8cd50605bca08e3b38df341f86e7a77eb44c39358e63f0a8dd9663639780",
+      "browser_download_url": "https://github.com/sonicdcer/Starfox64Recomp/releases/download/1.0.3/Starfox64Recompiled-v1.0.3-Flatpak-X64-Release.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Starfox64Recompiled-v1.0.3-macOS-Release.zip",
+      "size": 22848885,
+      "digest": "sha256:36d9da91eb4a895440f96092ef66729bdc69b814a8d6b076810f2ad3cf198b18",
+      "browser_download_url": "https://github.com/sonicdcer/Starfox64Recomp/releases/download/1.0.3/Starfox64Recompiled-v1.0.3-macOS-Release.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"17cb6d90e4ddb8847b3eac88be158f92b350c386a7be130ff55bf86190345416\"",
+    "fetched_at": "2026-12-11T07:40:21.492Z",
+    "description": "Starfox 64 for PC (Windows/Linux/MacOS)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-08-11T17:36:21.000Z",
+    "archived": false
+  }
 }

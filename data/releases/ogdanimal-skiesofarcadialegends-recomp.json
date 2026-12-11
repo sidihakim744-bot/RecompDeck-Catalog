@@ -1,18 +1,49 @@
 {
   "repository": "ogdanimal/SkiesOfArcadiaLegends-Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:12:23.490Z",
   "tag_name": "v0.94.0-beta",
-  "name": "v0.94.0-beta",
+  "name": "Skies of Arcadia Legends: Recompiled v0.94.0-beta",
   "published_at": "2026-11-25T05:02:25.000Z",
   "assets": [
     {
       "name": "SkiesOfArcadiaLegends-v0.94.0-beta-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 139186793,
+      "digest": "sha256:7d620a855999c333aea88913e419840d46e92b5a87f3167f792762cb8d2a7b20",
       "browser_download_url": "https://github.com/ogdanimal/SkiesOfArcadiaLegends-Recomp/releases/download/v0.94.0-beta/SkiesOfArcadiaLegends-v0.94.0-beta-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SkiesOfArcadiaLegends-v0.94.0-beta-x86_64.AppImage",
+      "size": 127982072,
+      "digest": "sha256:bda1b7e8ff9e7661faa953bdd1b7b6f0a7c1c9816d767a062ec26b5fde16c9e2",
+      "browser_download_url": "https://github.com/ogdanimal/SkiesOfArcadiaLegends-Recomp/releases/download/v0.94.0-beta/SkiesOfArcadiaLegends-v0.94.0-beta-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "SkiesOfArcadiaLegends-v0.94.0-beta-macos.zip",
+      "size": 132239049,
+      "digest": "sha256:ed34fe76b9ca83d5cfa7afa4d2f3169733fd2b40dad77e4f98c6ccf465ebd556",
+      "browser_download_url": "https://github.com/ogdanimal/SkiesOfArcadiaLegends-Recomp/releases/download/v0.94.0-beta/SkiesOfArcadiaLegends-v0.94.0-beta-macos.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "SkiesOfArcadiaLegends-v0.94.0-beta-android.apk",
+      "size": 138056437,
+      "digest": "sha256:ecb683c250768c8cc7e7688b55e6d515d4c84993dc21177b9e5c27eccec66555",
+      "browser_download_url": "https://github.com/ogdanimal/SkiesOfArcadiaLegends-Recomp/releases/download/v0.94.0-beta/SkiesOfArcadiaLegends-v0.94.0-beta-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0dbe9924a024a4368b9278d659821b5c17af1cf19ca2815970f54ed4cd62b6d3\"",
+    "fetched_at": "2026-12-11T07:36:31.794Z",
+    "description": "Native port of Skies of Arcadia Legends (GameCube) via static recompilation. Bring your own disc.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-25T03:48:16.000Z",
+    "archived": false
+  }
 }

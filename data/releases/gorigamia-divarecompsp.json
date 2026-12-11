@@ -1,18 +1,35 @@
 {
   "repository": "gorigamia/DIVARECOMPSP",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b3e5878686c9cb919cc20ec1307a9ab9d3a3079b01d00254b57f769f9ac8b589\"",
+  "fetched_at": "2026-12-11T13:09:49.297Z",
   "tag_name": "v0.12",
-  "name": "v0.12",
+  "name": "V.0.1.2",
   "published_at": "2026-11-29T20:06:47.000Z",
   "assets": [
     {
       "name": "DIVARECOMPSP-v0.1.2-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 124532428,
+      "digest": "sha256:3df418b65dbc80c04aae3698e672c35988a36059cdbebe6072c29a69c6ce37a4",
       "browser_download_url": "https://github.com/gorigamia/DIVARECOMPSP/releases/download/v0.12/DIVARECOMPSP-v0.1.2-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DIVARECOMPSP-v0.1.2-Linux-x64-Wine.tar.gz",
+      "size": 124536202,
+      "digest": "sha256:4adb0c2f7890f9129486481e28d86420bc9c13611338a6555936617090feae9d",
+      "browser_download_url": "https://github.com/gorigamia/DIVARECOMPSP/releases/download/v0.12/DIVARECOMPSP-v0.1.2-Linux-x64-Wine.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ea21b15a58fb2054c0596ffa7755d4efc08bef1e07d92e5c7d6a8067d3dd9bed\"",
+    "fetched_at": "2026-12-11T07:30:08.142Z",
+    "description": "Experimental native recompilation of Hatsune Miku: Project DIVA (PSP, ULJM05472) for Windows x64 - prototype, bring your own ISO",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T20:06:46.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,43 @@
 {
   "repository": "JackRushante/DBZ-Super-Saiya-Densetsu-Rust",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:10:22.026Z",
   "tag_name": "v0.6.9",
   "name": "v0.6.9",
   "published_at": "2026-12-08T12:38:24.000Z",
   "assets": [
     {
       "name": "dbz-ssd-recompiled-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 11626495,
+      "digest": "sha256:440ab7c9d7555f4f04efc00e4c42f6308512eaeb4050c8da04406918d7554191",
       "browser_download_url": "https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust/releases/download/v0.6.9/dbz-ssd-recompiled-windows.zip",
       "platform": "windows"
     },
     {
       "name": "dbz-ssd-recompiled-android.apk",
-      "size": null,
-      "digest": null,
+      "size": 25257001,
+      "digest": "sha256:40d24220788b7a0b05350ca844abbb5c47fa13cd382ea60cb0a15b6e6288644b",
       "browser_download_url": "https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust/releases/download/v0.6.9/dbz-ssd-recompiled-android.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5e1d58be6ec408350808bd5152292ddf544fdbb09a4bcc00ac677813b7dd12e3\"",
+    "fetched_at": "2026-12-11T07:31:31.374Z",
+    "description": "Dragon Ball Z: Super Saiya Densetsu (SNES) — Classic, Recompiled and HD Remastered, rewritten in Rust. Bring your own ROM.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "decompilation",
+      "dragon-ball",
+      "emulation",
+      "recompilation",
+      "remaster",
+      "rust",
+      "snes"
+    ],
+    "pushed_at": "2026-12-08T12:38:23.000Z",
+    "archived": false
+  }
 }

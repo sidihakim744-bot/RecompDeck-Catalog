@@ -1,18 +1,28 @@
 {
   "repository": "Spark198rus/black-pc",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"ed7575a101922e121dfd5d3af61c02952d520c458f762d75fdf8cb91b19936b6\"",
+  "fetched_at": "2026-12-11T13:14:01.678Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "BLACK PC port 0.4.0",
   "published_at": "2026-11-14T12:52:13.000Z",
   "assets": [
     {
       "name": "black-pc-0.4.0-win32.zip",
-      "size": null,
-      "digest": null,
+      "size": 594123,
+      "digest": "sha256:643e8492bcd8bd32fa45c0376384121db31b33b6b7cfe70b4251ae3799b5a365",
       "browser_download_url": "https://github.com/Spark198rus/black-pc/releases/download/v0.4.0/black-pc-0.4.0-win32.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d1f396771873256c223390698a7e4b3343c8225df6d477014a1bdb53780a8ef4\"",
+    "fetched_at": "2026-12-11T07:40:34.779Z",
+    "description": "Unofficial native Windows port of BLACK (Xbox, NTSC-U). Runs your own copy of the game's code on the PC; no game data included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-14T12:51:59.000Z",
+    "archived": false
+  }
 }

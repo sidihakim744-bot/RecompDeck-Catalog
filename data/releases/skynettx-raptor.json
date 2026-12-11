@@ -1,18 +1,46 @@
 {
   "repository": "skynettx/raptor",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f191eb67f803f849ff403249ae5f186a7fc1dbdd4c7721316ec0e80e961415e7\"",
+  "fetched_at": "2026-12-11T13:13:51.771Z",
   "tag_name": "v0.8.2",
-  "name": "v0.8.2",
+  "name": "Raptor 0.8.2",
   "published_at": "2026-09-28T19:16:00.000Z",
   "assets": [
     {
       "name": "raptor-0.8.2-win32.exe",
-      "size": null,
-      "digest": null,
+      "size": 1271116,
+      "digest": "sha256:d6ca01d37f475a69b8cf9f7405dd3fb15e13980c48d8532bdb20534a40ee604c",
       "browser_download_url": "https://github.com/skynettx/raptor/releases/download/v0.8.2/raptor-0.8.2-win32.exe",
       "platform": "windows"
+    },
+    {
+      "name": "raptor-0.8.2-aarch64.dmg",
+      "size": 2028178,
+      "digest": "sha256:befcdedeffe4a41b4a529421ebf773a4a996a72646e28f9c73ba838e57a98624",
+      "browser_download_url": "https://github.com/skynettx/raptor/releases/download/v0.8.2/raptor-0.8.2-aarch64.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "raptor-0.8.2-android.apk",
+      "size": 4467567,
+      "digest": "sha256:ee9965da56eb3a8e69c71bbebbc56a35ab1e087a6076b686eee76f913531114f",
+      "browser_download_url": "https://github.com/skynettx/raptor/releases/download/v0.8.2/raptor-0.8.2-android.apk",
+      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c526a52f9ba71d56aef3736671426f542e916714f8c95ac965485b9fb8343044\"",
+    "fetched_at": "2026-12-11T07:40:08.551Z",
+    "description": "Reversed-engineered source port from Raptor Call Of The Shadows",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "raptor",
+      "source-code",
+      "source-port"
+    ],
+    "pushed_at": "2026-09-28T19:16:00.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "CapsLock4284/DoDonPachi-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e49a4b18a2120e1dbe79bb7a831fa11420f40c2e08418f4de74b476c4900eb61\"",
+  "fetched_at": "2026-12-11T13:08:19.866Z",
   "tag_name": "v0.10.2",
-  "name": "v0.10.2",
+  "name": "DoDonPachi Recomp v0.10.2",
   "published_at": "2026-12-10T16:30:52.000Z",
   "assets": [
     {
       "name": "DoDonPachi-0.10.2-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 7000651,
+      "digest": "sha256:c549085b015b3e4b0a971b50db375367fa3a190988bfe1a63d58fb9014cbdf1c",
       "browser_download_url": "https://github.com/CapsLock4284/DoDonPachi-Recomp/releases/download/v0.10.2/DoDonPachi-0.10.2-win64.zip",
       "platform": "windows"
     },
     {
       "name": "DoDonPachi-0.10.2-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 5859233,
+      "digest": "sha256:2446240a735fe8fa350d6700d3e03d879effa4854284f7c04605da2317b8cfd7",
       "browser_download_url": "https://github.com/CapsLock4284/DoDonPachi-Recomp/releases/download/v0.10.2/DoDonPachi-0.10.2-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"24acd1c08326374c245d44e67e646835228be7a35f007f9f2c49c83ac1e2aa7c\"",
+    "fetched_at": "2026-12-11T07:26:27.926Z",
+    "description": "Recomp of DoDonPachi from the Arcade to C",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-12-10T16:30:51.000Z",
+    "archived": false
+  }
 }

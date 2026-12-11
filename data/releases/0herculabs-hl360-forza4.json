@@ -1,18 +1,28 @@
 {
   "repository": "0herculabs/hl360-forza4",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"97f8b6de213a985cce0d9dcbbe13ca1bf8370deaaf435ecaf6cfa03f1d2f396a\"",
+  "fetched_at": "2026-12-11T13:07:11.746Z",
   "tag_name": "v0.3.11",
-  "name": "v0.3.11",
+  "name": "FM4 v0.3.11 - Native PC Port (Windows x64)",
   "published_at": "2026-11-10T17:11:22.000Z",
   "assets": [
     {
       "name": "FM4-v0.3.11-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 82360472,
+      "digest": "sha256:47ef90b4481b6bf2067d997fc2995b02cdc0aabe91125f657667e5365cf59bae",
       "browser_download_url": "https://github.com/0herculabs/hl360-forza4/releases/download/v0.3.11/FM4-v0.3.11-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aa2f223203e5e95954048237b8201c366e9f4dae4ae8d406bca42b6f26ea2c22\"",
+    "fetched_at": "2026-12-11T07:23:40.354Z",
+    "description": "Forza Motorsport 4 native on PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-10T23:20:39.000Z",
+    "archived": false
+  }
 }

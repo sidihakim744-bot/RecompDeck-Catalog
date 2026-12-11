@@ -1,18 +1,31 @@
 {
   "repository": "TGP482/SCDA-XBERecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a90f951d0302b6a25f16763d59653752edb1b4c19ecae8ccde6df6877e3288d4\"",
+  "fetched_at": "2026-12-11T13:14:27.959Z",
   "tag_name": "V4",
-  "name": "V4",
+  "name": "SCDA XBERecomp V4",
   "published_at": "2026-11-30T17:26:21.000Z",
   "assets": [
     {
       "name": "SCDA-XBERecomp.zip",
-      "size": null,
-      "digest": null,
+      "size": 82550692,
+      "digest": "sha256:8f67bae70363b9916b57b57b109f53dceafa9cbc5084b068c0d5986286ea3a94",
       "browser_download_url": "https://github.com/TGP482/SCDA-XBERecomp/releases/download/V4/SCDA-XBERecomp.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"82422778372880d90ac2322e3ff51d1a560fa191c5d9b69ccff6c8b955e95a03\"",
+    "fetched_at": "2026-12-11T07:41:38.678Z",
+    "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
+    "homepage": "https://discord.gg/8dAn4ZSsap",
+    "license": "MIT",
+    "topics": [
+      "original-xbox",
+      "recompilation"
+    ],
+    "pushed_at": "2026-11-30T17:26:21.000Z",
+    "archived": false
+  }
 }

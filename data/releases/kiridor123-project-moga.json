@@ -1,25 +1,37 @@
 {
   "repository": "Kiridor123/Project-Moga",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1078e9da75f24f4ed923128bed9f8363b266f7bf865162ddae2296a453a820ea\"",
+  "fetched_at": "2026-12-11T13:10:58.739Z",
   "tag_name": "v1.8.5",
-  "name": "v1.8.5",
+  "name": "Project Moga v1.8.5",
   "published_at": "2026-12-09T00:02:46.000Z",
   "assets": [
     {
       "name": "Project-Moga-Linux-v1.8.5-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 22600184,
+      "digest": "sha256:b95f7e6a341ab8360321ae2b8a713c16ee2016147a78ca6f776db074a01a4882",
       "browser_download_url": "https://github.com/Kiridor123/Project-Moga/releases/download/v1.8.5/Project-Moga-Linux-v1.8.5-x86_64.AppImage",
       "platform": "linux"
-    },
-    {
-      "name": "OceanTriRecomp-Android-v1.6.5-arm64.apk",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Kiridor123/Project-Moga/releases/download/v1.8.5/OceanTriRecomp-Android-v1.6.5-arm64.apk",
-      "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8ca4805b33d1ba37f193f8b902790dff2ce4a80aad517f6bbde7997722784050\"",
+    "fetched_at": "2026-12-11T07:33:02.309Z",
+    "description": "Project Moga — Bifurcación multiplataforma (Windows, Linux y Android) de OceanTriRecomp: Monster Hunter Tri nativo AOT con crossplay online (MH3SP), transmog, cámara de objetivo y 120 FPS",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "crossplay",
+      "linux",
+      "monster-hunter-tri",
+      "oceantrirecomp",
+      "project-moga",
+      "recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-09T00:02:45.000Z",
+    "archived": false
+  }
 }

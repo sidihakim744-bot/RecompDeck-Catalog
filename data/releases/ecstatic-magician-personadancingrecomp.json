@@ -1,18 +1,28 @@
 {
   "repository": "Ecstatic-Magician/PersonaDancingRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a6b599d474f3bffe7c065652b2e541a30237e4d9ade75ea26fa81a52fda5759f\"",
+  "fetched_at": "2026-12-11T13:09:15.371Z",
   "tag_name": "v0.9.1",
-  "name": "v0.9.1",
+  "name": "PersonaDancingRecomp v0.9.1",
   "published_at": "2026-11-07T01:37:16.000Z",
   "assets": [
     {
       "name": "PersonaDancingRecomp-P4D.zip",
-      "size": null,
-      "digest": null,
+      "size": 255155635,
+      "digest": "sha256:28af566bd060c93f13b7d7264e93d6dea2e3a10433baf22a1facf554a4d186ae",
       "browser_download_url": "https://github.com/Ecstatic-Magician/PersonaDancingRecomp/releases/download/v0.9.1/PersonaDancingRecomp-P4D.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5ef0d0ca8d9a2af9591eee1d87ae12711ca94fdfd0df6bbe7409f0323053727e\"",
+    "fetched_at": "2026-12-11T07:28:37.120Z",
+    "description": "Persona Dancing Vita games running natively on PC, built on Project Nativ. Bring your own Vita dumps: no game data included.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-07T01:37:16.000Z",
+    "archived": false
+  }
 }

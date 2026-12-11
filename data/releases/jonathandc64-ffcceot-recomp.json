@@ -1,18 +1,49 @@
 {
   "repository": "JonathanDC64/FFCCEOT-Recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:10:37.222Z",
   "tag_name": "v0.3.1-alpha",
   "name": "v0.3.1-alpha",
   "published_at": "2026-10-12T14:57:22.000Z",
   "assets": [
     {
       "name": "FFCCEOT-Recomp-0.3.1-alpha-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 92362395,
+      "digest": "sha256:817f2a12385db4c81d32e7cfd73fb22344955e4f914ba0ba2374f77044ed995e",
       "browser_download_url": "https://github.com/JonathanDC64/FFCCEOT-Recomp/releases/download/v0.3.1-alpha/FFCCEOT-Recomp-0.3.1-alpha-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "FFCCEOT-Recomp-0.3.1-alpha-x86_64.AppImage",
+      "size": 223877624,
+      "digest": "sha256:d0520c4ae663d0ecfa6fc8e78141f7b875aa24943fd1c1a114f222e6413c5b7c",
+      "browser_download_url": "https://github.com/JonathanDC64/FFCCEOT-Recomp/releases/download/v0.3.1-alpha/FFCCEOT-Recomp-0.3.1-alpha-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"bb59282b6d04086ea26ca55e968cbcec711bc437ac82fe2817730aac0e8a7955\"",
+    "fetched_at": "2026-12-11T07:32:07.364Z",
+    "description": "Native PC port of Final Fantasy Crystal Chronicles: Echoes of Time (DS) by static recompilation. Bring your own ROM: the game is built on your PC, nothing of the game is included. Windows and Linux. Alpha.",
+    "homepage": "https://jonathandc64.github.io/FFCCEOT-Recomp/",
+    "license": "GPL-3.0",
+    "topics": [
+      "appimage",
+      "crystal-chronicles",
+      "echoes-of-time",
+      "final-fantasy",
+      "game-port",
+      "linux",
+      "melonds",
+      "nintendo-ds",
+      "pc-port",
+      "recompilation",
+      "sdl3",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-10-18T01:44:00.000Z",
+    "archived": false
+  }
 }

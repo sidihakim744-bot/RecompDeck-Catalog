@@ -1,18 +1,35 @@
 {
   "repository": "LegendaryXP/Mechassault2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"090aea8af9d80c5a9ca98da06bdc499f34a029973b5ec520a85b6531b50f04fe\"",
+  "fetched_at": "2026-12-11T13:11:06.683Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "MechAssault 2 PC v0.1.0",
   "published_at": "2026-10-25T03:49:57.000Z",
   "assets": [
     {
       "name": "MechAssault2-PC-v0.1.0-win-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 16668501,
+      "digest": "sha256:2484d2b3fc189521cec67d5569ba5f137c8f0b689c927725632cee9e64a3db07",
       "browser_download_url": "https://github.com/LegendaryXP/Mechassault2-recomp/releases/download/v0.1.0/MechAssault2-PC-v0.1.0-win-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5d57cf2fa656a7a802c2917456b383632e206c1caa459741c292794c25a09747\"",
+    "fetched_at": "2026-12-11T07:33:21.527Z",
+    "description": "An Xbox recomp of MechAssault 2: Lone Wolf with increased graphic fidelity and keyboard and mouse support.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "mechassault",
+      "mechassault-2",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "xbox"
+    ],
+    "pushed_at": "2026-10-25T20:56:34.000Z",
+    "archived": false
+  }
 }

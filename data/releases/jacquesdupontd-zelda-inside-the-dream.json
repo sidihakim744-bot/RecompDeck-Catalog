@@ -1,32 +1,42 @@
 {
   "repository": "jacquesdupontd/zelda-inside-the-dream",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e744095dbe74e7938c7897d815f1e8cd6187b70eb0e25ea98bb0da49f6693a19\"",
+  "fetched_at": "2026-12-11T13:10:22.709Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Zelda: Inside The Dream v0.1.1",
   "published_at": "2026-11-17T18:43:22.000Z",
   "assets": [
     {
       "name": "InsideTheDream-v0.1.1-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 115032246,
+      "digest": "sha256:f0c95bd31e6f645bee7ce161b4cfd21a627b3fe7320b3192ccb8784df89a09c4",
       "browser_download_url": "https://github.com/jacquesdupontd/zelda-inside-the-dream/releases/download/v0.1.1/InsideTheDream-v0.1.1-windows.zip",
       "platform": "windows"
     },
     {
       "name": "InsideTheDream-v0.1.1-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 127248888,
+      "digest": "sha256:21f918206b6c138199b02b782d679995979a118b26feccf99171dd216a5fcc69",
       "browser_download_url": "https://github.com/jacquesdupontd/zelda-inside-the-dream/releases/download/v0.1.1/InsideTheDream-v0.1.1-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "InsideTheDream-v0.1.1-macos.dmg",
-      "size": null,
-      "digest": null,
+      "size": 119187275,
+      "digest": "sha256:4e53730a21fc463299099553786c28c2f97c577e919c0f1d3c9dfde8e42ac129",
       "browser_download_url": "https://github.com/jacquesdupontd/zelda-inside-the-dream/releases/download/v0.1.1/InsideTheDream-v0.1.1-macos.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"951da3322dec3f7aa50063ab1653cdbc02e753f8df35ef151347d380bdc65367\"",
+    "fetched_at": "2026-12-11T07:31:32.847Z",
+    "description": "Zelda: Inside The Dream, a Port0r project: Link's Awakening in first person, in VR on PC or on the screen on Windows, Linux and Mac. Built on LAS Recomp by Peiikai. No game data included.",
+    "homepage": "https://port0r.com/zelda-inside-the-dream/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-17T18:43:21.000Z",
+    "archived": false
+  }
 }

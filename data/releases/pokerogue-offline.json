@@ -1,25 +1,49 @@
 {
   "repository": "PokeRogue-Offline/pokerogue-offline",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7d44b7d5190240df96a3b572dec911821ecab7f76fda4087c29c92441f3b4ae9\"",
+  "fetched_at": "2026-12-11T13:12:56.751Z",
   "tag_name": "v1.12.2.8-390",
-  "name": "v1.12.2.8-390",
+  "name": "v1.12.2.8",
   "published_at": "2026-11-18T09:46:54.000Z",
   "assets": [
     {
       "name": "PokeRogueOffline.exe",
-      "size": null,
-      "digest": null,
+      "size": 706994526,
+      "digest": "sha256:308114459fd2f5d706b2d4a4a805776aed51f5fbbe6505dc55910576946cc855",
       "browser_download_url": "https://github.com/PokeRogue-Offline/pokerogue-offline/releases/download/v1.12.2.8-390/PokeRogueOffline.exe",
       "platform": "windows"
     },
     {
+      "name": "PokeRogueOffline-arm64.app.tar.gz",
+      "size": 809061502,
+      "digest": "sha256:832ca8163762839abf1ecb830c030354e3a89a8f87b7e98658f887b2248105b2",
+      "browser_download_url": "https://github.com/PokeRogue-Offline/pokerogue-offline/releases/download/v1.12.2.8-390/PokeRogueOffline-arm64.app.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "PokeRogueOffline-arm64.dmg",
+      "size": 826020269,
+      "digest": "sha256:39757209a9ef847325a769712daf02198b6a351edc6d2810305fd2329c9e9408",
+      "browser_download_url": "https://github.com/PokeRogue-Offline/pokerogue-offline/releases/download/v1.12.2.8-390/PokeRogueOffline-arm64.dmg",
+      "platform": "macos"
+    },
+    {
       "name": "PokeRogueOffline.apk",
-      "size": null,
-      "digest": null,
+      "size": 574570771,
+      "digest": "sha256:0ab1d7f017b378d2c19df565bce706aa3fc579b5d5d9f3561612a31f9c966b59",
       "browser_download_url": "https://github.com/PokeRogue-Offline/pokerogue-offline/releases/download/v1.12.2.8-390/PokeRogueOffline.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c78cab57aa900df9be90c577b7320559ab68eefb5a44065963b869a053e50d6d\"",
+    "fetched_at": "2026-12-11T07:37:53.347Z",
+    "description": "Offline PokeRogue App",
+    "homepage": "https://scooom.xyz/",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-11T00:01:09.000Z",
+    "archived": false
+  }
 }

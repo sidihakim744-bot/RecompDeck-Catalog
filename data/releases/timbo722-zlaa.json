@@ -1,25 +1,61 @@
 {
   "repository": "timbo722/ZLAA",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4b1df5097a6c4257c71fb6748b3c6048d336d85d3ad6f3135c7cc6cbb609cea0\"",
+  "fetched_at": "2026-12-11T13:14:43.406Z",
   "tag_name": "v0.4.0",
-  "name": "v0.4.0",
+  "name": "ZLAA 0.4.0",
   "published_at": "2026-12-03T22:41:44.000Z",
   "assets": [
     {
       "name": "ZLAA-Builder-0.4.0-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 74345146,
+      "digest": "sha256:d53a416258f5780dfe4e08be1eca2471eb4fda30c6ef9bd148f50bc9f2cc51f7",
       "browser_download_url": "https://github.com/timbo722/ZLAA/releases/download/v0.4.0/ZLAA-Builder-0.4.0-windows.zip",
       "platform": "windows"
     },
     {
+      "name": "ZLAA-Builder-0.4.0-linux.tar.gz",
+      "size": 60374838,
+      "digest": "sha256:21b23f06f8f8d8f7487184ceb90caeeba57715af3a370fabdaa3f6fb811418b5",
+      "browser_download_url": "https://github.com/timbo722/ZLAA/releases/download/v0.4.0/ZLAA-Builder-0.4.0-linux.tar.gz",
+      "platform": "linux"
+    },
+    {
       "name": "ZLAA.apk",
-      "size": null,
-      "digest": null,
+      "size": 75624212,
+      "digest": "sha256:75f50fc73bde670beaa0080e3b7cd902ace77aea5f222749c6d602fb4ac30f22",
       "browser_download_url": "https://github.com/timbo722/ZLAA/releases/download/v0.4.0/ZLAA.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3ad67d150caac5c652ca314824a1d33debfa5dcc50291367e6a182378e903fff\"",
+    "fetched_at": "2026-12-11T07:42:17.892Z",
+    "description": "The Legend of Zelda: Link's Awakening (Switch) recompiled to run natively on Android",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "aarch64",
+      "android",
+      "android-handheld",
+      "arm64",
+      "ayn-thor",
+      "links-awakening",
+      "nintendo-switch",
+      "recomp",
+      "recompilation",
+      "recompiler",
+      "sdl3",
+      "spirv",
+      "static-recompilation",
+      "switch",
+      "the-legend-of-zelda",
+      "vulkan",
+      "zelda",
+      "zelda-links-awakening"
+    ],
+    "pushed_at": "2026-12-04T23:44:00.000Z",
+    "archived": false
+  }
 }

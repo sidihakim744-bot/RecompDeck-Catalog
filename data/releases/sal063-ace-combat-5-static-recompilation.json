@@ -1,18 +1,28 @@
 {
   "repository": "sal063/Ace-Combat-5-Static-recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5764ec20e0454b515bb3cdcb9a6b527233e045988288b343df41be11af8fecbd\"",
+  "fetched_at": "2026-12-11T13:13:31.004Z",
   "tag_name": "V3.0",
   "name": "V3.0",
   "published_at": "2026-10-24T18:30:45.000Z",
   "assets": [
     {
       "name": "Release.rar",
-      "size": null,
-      "digest": null,
+      "size": 12747852,
+      "digest": "sha256:0bb98ade5279bc3785cd892fbcbd9acc44b562cdaa079118546d52b5bb2edf41",
       "browser_download_url": "https://github.com/sal063/Ace-Combat-5-Static-recompilation/releases/download/V3.0/Release.rar",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"607b51214aedccc36914d8e48726dd9d3b9746fef039241ca06814368a22d6bf\"",
+    "fetched_at": "2026-12-11T07:39:18.229Z",
+    "description": "A Static recompilation of Ace Combat 5 with native rendering",
+    "homepage": null,
+    "license": "Apache-2.0",
+    "topics": [],
+    "pushed_at": "2026-10-24T18:30:45.000Z",
+    "archived": false
+  }
 }

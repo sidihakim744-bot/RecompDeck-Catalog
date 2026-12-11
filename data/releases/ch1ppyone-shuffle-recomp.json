@@ -1,25 +1,48 @@
 {
   "repository": "ch1ppyone/shuffle-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4e8482cab963af5df1673e3b78d79a0663dd884d980592c4b5b9b04dcb9c4905\"",
+  "fetched_at": "2026-12-11T13:08:23.895Z",
   "tag_name": "v0.1.0",
-  "name": "v0.1.0",
+  "name": "Sonic Shuffle Recompiled v0.1.0",
   "published_at": "2026-11-23T14:56:10.000Z",
   "assets": [
     {
       "name": "Sonic.Shuffle.Recompiled.Windows.x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 95751683,
+      "digest": "sha256:ccca4ec57120888dc3c142a5a2982973ba242d6948ac4179f3def03e30d69c15",
       "browser_download_url": "https://github.com/ch1ppyone/shuffle-recomp/releases/download/v0.1.0/Sonic.Shuffle.Recompiled.Windows.x64.zip",
       "platform": "windows"
     },
     {
       "name": "Sonic.Shuffle.Recompiled.Android.arm64-v8a.apk",
-      "size": null,
-      "digest": null,
+      "size": 46370386,
+      "digest": "sha256:8a835e19cffd312aac7a8c9c921fc025649ea9af1844c5a8c11647d19abf23dd",
       "browser_download_url": "https://github.com/ch1ppyone/shuffle-recomp/releases/download/v0.1.0/Sonic.Shuffle.Recompiled.Android.arm64-v8a.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e3503c72eb5e41410dd4ba114b1559e7a6745314bb57e95503c4b4dbf6dd9179\"",
+    "fetched_at": "2026-12-11T07:26:38.362Z",
+    "description": "Sonic Shuffle recompiled for macOS Apple Silicon, Windows x64 and Android arm64. Linux support planned.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [
+      "android",
+      "arm64",
+      "dreamcast",
+      "game-port",
+      "linux-planned",
+      "macos",
+      "native-port",
+      "recompilation",
+      "sdl3",
+      "sonic-shuffle",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-11-23T14:56:08.000Z",
+    "archived": false
+  }
 }

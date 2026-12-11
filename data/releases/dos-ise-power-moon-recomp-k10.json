@@ -1,32 +1,42 @@
 {
   "repository": "dos-ise/power-moon-recomp-k10",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9aebc4214900ae29b00ff87da255cd5fdf76517104974dbf75f40adfe69f11b8\"",
+  "fetched_at": "2026-12-11T13:09:02.901Z",
   "tag_name": "v0.2.30",
-  "name": "v0.2.30",
+  "name": "Power Moon Recomp 0.2.30",
   "published_at": "2026-11-16T08:03:22.000Z",
   "assets": [
     {
       "name": "Power.Moon.Recomp-0.2.30-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 198641688,
+      "digest": "sha256:b56e4ba0264b250be58ea867703e6610750f80398f0255cc2b7e3f9e77175b5b",
       "browser_download_url": "https://github.com/dos-ise/power-moon-recomp-k10/releases/download/v0.2.30/Power.Moon.Recomp-0.2.30-windows.zip",
       "platform": "windows"
     },
     {
       "name": "Power.Moon.Recomp-0.2.30-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 70904312,
+      "digest": "sha256:906aab943d2b9a588bc0964ea3ef32df1407fb6ed202e8ffd2df46edb3096d1a",
       "browser_download_url": "https://github.com/dos-ise/power-moon-recomp-k10/releases/download/v0.2.30/Power.Moon.Recomp-0.2.30-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "Power.Moon.Recomp-0.2.30-macOS.dmg",
-      "size": null,
-      "digest": null,
+      "size": 73089000,
+      "digest": "sha256:ce2f99b93cf6987ed18796b405de5bdf0c8973260dca91fd12acc56ee068d0ca",
       "browser_download_url": "https://github.com/dos-ise/power-moon-recomp-k10/releases/download/v0.2.30/Power.Moon.Recomp-0.2.30-macOS.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a08e75e051d79cd6f97b7ef938ef72a4645a35b44f4bc72e2ad5a69d7d9fa12f\"",
+    "fetched_at": "2026-12-11T07:28:10.247Z",
+    "description": "Power Moon Recomp (Super Mario Odyssey static recompilation) Fork of gitlab.com/zzzarathustra-dev/power-moon-recomp. No game files included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-18T21:17:01.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,49 @@
 {
   "repository": "mstan/BattleArenaToshindenRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c97228a3ef889d9e1e71414f2deb487ac81576782299a544f680f297830d0812\"",
+  "fetched_at": "2026-12-11T13:11:51.382Z",
   "tag_name": "v0.1.5",
-  "name": "v0.1.5",
+  "name": "Battle Arena Toshinden Recompiled v0.1.5",
   "published_at": "2026-11-23T14:48:57.000Z",
   "assets": [
     {
+      "name": "BattleArenaToshindenRecomp-v0.1.5-playtest-windows-x64.zip",
+      "size": 11523401,
+      "digest": "sha256:38472c55c360a4f11bfa37ccddb6d0921dad4674876a74c27ae8fba21b965883",
+      "browser_download_url": "https://github.com/mstan/BattleArenaToshindenRecomp/releases/download/v0.1.5/BattleArenaToshindenRecomp-v0.1.5-playtest-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
       "name": "BattleArenaToshindenRecomp-v0.1.5-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11523156,
+      "digest": "sha256:c10b00786194a29920a84d081da3ae4c7abd4504cfdcda8b839d5169f26fff4b",
       "browser_download_url": "https://github.com/mstan/BattleArenaToshindenRecomp/releases/download/v0.1.5/BattleArenaToshindenRecomp-v0.1.5-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BattleArenaToshindenRecomp-v0.1.5-linux-x86_64.AppImage",
+      "size": 13826552,
+      "digest": "sha256:34ed8a6b8585a8343c84adf28d37b3fe5370a753169809259990e14a1c1f4fe7",
+      "browser_download_url": "https://github.com/mstan/BattleArenaToshindenRecomp/releases/download/v0.1.5/BattleArenaToshindenRecomp-v0.1.5-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "BattleArenaToshindenRecomp-v0.1.5-playtest-linux-x86_64.AppImage",
+      "size": 13826552,
+      "digest": "sha256:c3ec62ab6895cea6631193431dcbc7e3ed83329d645255969bd44bc64c08f5b9",
+      "browser_download_url": "https://github.com/mstan/BattleArenaToshindenRecomp/releases/download/v0.1.5/BattleArenaToshindenRecomp-v0.1.5-playtest-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"44d8c22c9e0132f78e89671009280aaa282760957f9903e42b2b7005d47b4367\"",
+    "fetched_at": "2026-12-11T07:35:10.303Z",
+    "description": "Battle Arena Toshinden (USA) static recompilation with optional adaptive widescreen, Extra Roster mods, and two-player rollback netplay.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T09:11:16.000Z",
+    "archived": false
+  }
 }

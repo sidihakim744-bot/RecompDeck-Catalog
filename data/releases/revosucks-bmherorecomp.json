@@ -1,18 +1,42 @@
 {
   "repository": "RevoSucks/BMHeroRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:13:22.120Z",
   "tag_name": "v0.7.1",
-  "name": "v0.7.1",
+  "name": "Bomberman Hero: Recompiled (v0.7.1) (stable beta)",
   "published_at": "2026-05-03T20:48:20.000Z",
   "assets": [
     {
       "name": "BMHeroRecompiled-Windows-RelWithDebInfo.zip",
-      "size": null,
-      "digest": null,
+      "size": 18577511,
+      "digest": "sha256:d6a865b4e1adb17860ccc6faf15306ce4a7c885b4dc16b0989e01e1c7bbcb58d",
       "browser_download_url": "https://github.com/RevoSucks/BMHeroRecomp/releases/download/v0.7.1/BMHeroRecompiled-Windows-RelWithDebInfo.zip",
       "platform": "windows"
+    },
+    {
+      "name": "BMHeroRecompiled-AppImage-X64-Release.zip",
+      "size": 36895785,
+      "digest": "sha256:8798e5e7736051691bfc9a12f31cb57513de9e6e41056f76f878ae2d2a795866",
+      "browser_download_url": "https://github.com/RevoSucks/BMHeroRecomp/releases/download/v0.7.1/BMHeroRecompiled-AppImage-X64-Release.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "BMHeroRecompiled-macOS-Release.zip",
+      "size": 16243888,
+      "digest": "sha256:3b2f0f38313ec1fc38b5da24b5e10055bbd30de0189c6ecba1555ac11a00f42c",
+      "browser_download_url": "https://github.com/RevoSucks/BMHeroRecomp/releases/download/v0.7.1/BMHeroRecompiled-macOS-Release.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"93f163fbfa3a9bcb68dfca9a375c8d95ad2d265dd3e9e9cb9eae05ee87288ead\"",
+    "fetched_at": "2026-12-11T07:38:56.634Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-05-12T03:54:09.000Z",
+    "archived": false
+  }
 }

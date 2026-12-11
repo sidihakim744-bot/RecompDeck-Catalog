@@ -1,18 +1,48 @@
 {
   "repository": "ctrh-org/cuttherope-dx",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"75d35935e8eaa2677b8370016e2bc65bc52b156c62e31ceb2f86489eaa65d9e4\"",
+  "fetched_at": "2026-12-11T13:08:39.654Z",
   "tag_name": "v2.50.1",
   "name": "v2.50.1",
   "published_at": "2026-10-10T02:10:12.000Z",
   "assets": [
     {
       "name": "CutTheRopeDX-v2.50.1-Windows-x64.7z",
-      "size": null,
-      "digest": null,
+      "size": 322405029,
+      "digest": "sha256:bcb5a91ee78e74aa5ea80c94a422e0a78fe46f5f79269ceb5da71721d23fb5d1",
       "browser_download_url": "https://github.com/ctrh-org/cuttherope-dx/releases/download/v2.50.1/CutTheRopeDX-v2.50.1-Windows-x64.7z",
       "platform": "windows"
+    },
+    {
+      "name": "CutTheRopeDX-v2.50.1-x86_64.AppImage",
+      "size": 378321400,
+      "digest": "sha256:623ebb4246dadf00bb7a7a986a5bd25b41e7ceacbf87ba58f80d863ad1824ca9",
+      "browser_download_url": "https://github.com/ctrh-org/cuttherope-dx/releases/download/v2.50.1/CutTheRopeDX-v2.50.1-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "CutTheRopeDX-v2.50.1-macOS-arm64-avfoundation.dmg",
+      "size": 311611344,
+      "digest": "sha256:063901049e5b15ca35c3c916a260201ec701e2f4a5ca8fafd35c3ef7ee739f50",
+      "browser_download_url": "https://github.com/ctrh-org/cuttherope-dx/releases/download/v2.50.1/CutTheRopeDX-v2.50.1-macOS-arm64-avfoundation.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"26c4e20062dadcfdc599d4c12891dd539d46c364f38b37d59c8150be54d65f74\"",
+    "fetched_at": "2026-12-11T07:27:14.570Z",
+    "description": "Cut the Rope DX, a fan-made enhancement of the PC version of Cut the Rope. Now available on web!",
+    "homepage": "https://ctrh-org.github.io/cuttherope-dx/",
+    "license": null,
+    "topics": [
+      "csharp",
+      "cuttherope",
+      "skiasharp",
+      "web",
+      "webassembly"
+    ],
+    "pushed_at": "2026-12-10T07:06:10.000Z",
+    "archived": false
+  }
 }

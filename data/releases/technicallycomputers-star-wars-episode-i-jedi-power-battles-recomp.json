@@ -1,32 +1,42 @@
 {
   "repository": "TechnicallyComputers/Star-wars---Episode-I---Jedi-Power-Battles-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9608935366283122c18c2084c5b35563765e9d8503fd21e80637c49f5ff2f207\"",
+  "fetched_at": "2026-12-11T13:14:21.343Z",
   "tag_name": "v0.1.3",
-  "name": "v0.1.3",
+  "name": "Star wars - Episode I - Jedi Power Battles Recompiled v0.1.3",
   "published_at": "2026-10-01T06:29:46.000Z",
   "assets": [
     {
       "name": "seijpb-0.1.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 30822615,
+      "digest": "sha256:1ae97b0ca2facbfec3ca7ad3997858c55482317891c0d0aecbadcdbc80625e27",
       "browser_download_url": "https://github.com/TechnicallyComputers/Star-wars---Episode-I---Jedi-Power-Battles-Recomp/releases/download/v0.1.3/seijpb-0.1.3-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "seijpb-0.1.3-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 53403882,
+      "digest": "sha256:8023803a10db81883a26be098dfc3127d7a859a513c55362bfe1e9f96ec5228f",
       "browser_download_url": "https://github.com/TechnicallyComputers/Star-wars---Episode-I---Jedi-Power-Battles-Recomp/releases/download/v0.1.3/seijpb-0.1.3-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "seijpb-0.1.3-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 28554571,
+      "digest": "sha256:131598c6ba44f47d89be7431bdd58d588dd71767e555612c524a6dc8df9fda8b",
       "browser_download_url": "https://github.com/TechnicallyComputers/Star-wars---Episode-I---Jedi-Power-Battles-Recomp/releases/download/v0.1.3/seijpb-0.1.3-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"56c669d6b2abbfb5815dc54e6ecd327a3cfc95532397a6f7608cf38807ff5c7d\"",
+    "fetched_at": "2026-12-11T07:41:22.625Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-10T07:57:33.000Z",
+    "archived": false
+  }
 }

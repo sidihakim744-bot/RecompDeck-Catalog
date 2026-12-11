@@ -1,18 +1,45 @@
 {
   "repository": "SickSartori/mc3port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"904113efcd0b93d99bd603f40e4d578291cec4ff9d063d6db5fc5467a516acda\"",
+  "fetched_at": "2026-12-11T13:13:47.698Z",
   "tag_name": "v0.4.3",
-  "name": "v0.4.3",
+  "name": "mc3port v0.4.3",
   "published_at": "2026-12-02T20:31:51.000Z",
   "assets": [
     {
       "name": "mc3port-0.4.3-windows-setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 10601536,
+      "digest": "sha256:4a0ab66251f92f3b139b478d2a3e7933e3c2ff89595acba77ec5a91cf6862a07",
       "browser_download_url": "https://github.com/SickSartori/mc3port/releases/download/v0.4.3/mc3port-0.4.3-windows-setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"4ae7481cf4d5b94a84a04264e599538631d156d1f3752a63dc37f2d965195604\"",
+    "fetched_at": "2026-12-11T07:39:57.959Z",
+    "description": "Midnight Club 3: DUB Edition Remix PC port. Unofficial native Windows and Linux (Wine) port of the Xbox game, with 60 fps, true 16:9 and up to 5K resolution. Bring your own disc image: no game files included.",
+    "homepage": "https://recomplauncher.com/game/mc3port",
+    "license": "MIT",
+    "topics": [
+      "60fps",
+      "cpp",
+      "direct3d11",
+      "directx11",
+      "game-port",
+      "game-preservation",
+      "midnight-club",
+      "midnight-club-3",
+      "pc-port",
+      "racing-game",
+      "recompilation",
+      "static-recompilation",
+      "widescreen",
+      "windows",
+      "xbox",
+      "xbox-port"
+    ],
+    "pushed_at": "2026-12-09T08:49:32.000Z",
+    "archived": false
+  }
 }

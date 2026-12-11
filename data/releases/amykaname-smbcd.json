@@ -1,18 +1,28 @@
 {
   "repository": "amykaname/smbcd",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:07:43.784Z",
   "tag_name": "beta-0.9",
-  "name": "beta-0.9",
+  "name": "beta 0.9",
   "published_at": "2024-04-10T13:09:34.000Z",
   "assets": [
     {
       "name": "SMBCD_beta0.9_setup.exe",
-      "size": null,
+      "size": 34454600,
       "digest": null,
       "browser_download_url": "https://github.com/amykaname/smbcd/releases/download/beta-0.9/SMBCD_beta0.9_setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0f090668df3781aa44a2b4511083e7ff912e1fcf2162f3307e51e3b581621ad7\"",
+    "fetched_at": "2026-12-11T07:24:56.238Z",
+    "description": "Fork of Mari0_AE to act as a faithful PC port of the SMBCD rom hack",
+    "homepage": null,
+    "license": "WTFPL",
+    "topics": [],
+    "pushed_at": "2024-05-22T20:48:06.000Z",
+    "archived": false
+  }
 }

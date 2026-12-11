@@ -1,18 +1,28 @@
 {
   "repository": "AntAir267/1nsane-recompiled",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:07:46.890Z",
   "tag_name": "v0.2.0-alpha",
-  "name": "v0.2.0-alpha",
+  "name": "1NSANE: Recompiled 0.2.0 alpha (Linux)",
   "published_at": "2026-11-24T21:25:53.000Z",
   "assets": [
     {
       "name": "1NSANE_Recompiled-0.2.0-alpha-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 110377464,
+      "digest": "sha256:09f2f17aa59971940b07fe53375afa7c2f530b0e8ae8db0e40095e6f7183d5cb",
       "browser_download_url": "https://github.com/AntAir267/1nsane-recompiled/releases/download/v0.2.0-alpha/1NSANE_Recompiled-0.2.0-alpha-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5036324974cf90a18e33ae656971427fc1d26b868c88f45d769925b537299d93\"",
+    "fetched_at": "2026-12-11T07:25:03.657Z",
+    "description": "1NSANE: Recompiled — an unofficial native Linux and Windows version of 1NSANE (2000), recompiled from your own GOG copy. Ray tracing, widescreen, 16 cars, fan cars and maps.",
+    "homepage": null,
+    "license": "Unlicense",
+    "topics": [],
+    "pushed_at": "2026-11-30T20:54:26.000Z",
+    "archived": false
+  }
 }

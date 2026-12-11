@@ -1,18 +1,28 @@
 {
   "repository": "thegh0sts/NHL-19-PS4-PORT-WINDOWS",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e13c718948c0913f9252b624da8a0ad20279cb306b19b37e9c4b8500218895db\"",
+  "fetched_at": "2026-12-11T13:14:35.513Z",
   "tag_name": "v0.4.2",
-  "name": "v0.4.2",
+  "name": "NHL 19 port v0.4.2",
   "published_at": "2026-12-09T08:34:14.000Z",
   "assets": [
     {
       "name": "NHL19Native-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 23192593,
+      "digest": "sha256:f96bcc13dd445f48b5d7de06fe430a93874b8734df76a57fd5257a06a5e6fa00",
       "browser_download_url": "https://github.com/thegh0sts/NHL-19-PS4-PORT-WINDOWS/releases/download/v0.4.2/NHL19Native-windows-x86_64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0d8f139833a169822cd8b3e81e6882018c677c4c2b18409a8ae8f6f27988dade\"",
+    "fetched_at": "2026-12-11T07:41:58.001Z",
+    "description": "EA SPORTS NHL 19 (PS4) native port for Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T08:34:40.000Z",
+    "archived": false
+  }
 }

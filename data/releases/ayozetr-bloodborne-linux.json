@@ -1,18 +1,44 @@
 {
   "repository": "ayozetr/bloodborne_linux",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2aca4ff2990ee7452d27ffce041a17a38c8d8cd9bca7014cbc511f6d03fbd138\"",
+  "fetched_at": "2026-12-11T13:07:57.334Z",
   "tag_name": "0.70-linux.11",
-  "name": "0.70-linux.11",
+  "name": "bbport Linux 0.70-linux.11",
   "published_at": "2026-12-05T14:50:53.000Z",
   "assets": [
     {
       "name": "Bloodborne-bbport-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 214747873,
+      "digest": "sha256:a0c109f45e9e2fa852796f3bd9fcae4ca6c8a7ab398999a1b01c8232b35c8aa3",
       "browser_download_url": "https://github.com/ayozetr/bloodborne_linux/releases/download/0.70-linux.11/Bloodborne-bbport-x86_64.AppImage",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3daafe6c57782ef5f6e5d61a44e006e8dd20f636b3a6df49af9d0db0055e31bb\"",
+    "fetched_at": "2026-12-11T07:25:28.703Z",
+    "description": "Bloodborne running natively on Linux and the Steam Deck, built on bbport: online play and Seamless Co-op, unlocked FPS, ultrawide, FSR and DLSS, any controller, trophies, Add to Steam and a self-updating AppImage. Requires your own legally dumped copy of the game.",
+    "homepage": "https://ayozetr.github.io/bloodborne_linux/",
+    "license": "GPL-3.0",
+    "topics": [
+      "appimage",
+      "bloodborne",
+      "coop",
+      "dlss",
+      "fsr",
+      "game-port",
+      "linux",
+      "native-port",
+      "ps4",
+      "seamless-coop",
+      "steam",
+      "steam-deck",
+      "trophies",
+      "ultrawide",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-10T12:47:25.000Z",
+    "archived": false
+  }
 }

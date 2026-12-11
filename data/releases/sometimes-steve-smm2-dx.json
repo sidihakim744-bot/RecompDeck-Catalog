@@ -1,18 +1,28 @@
 {
   "repository": "sometimes-steve/smm2-dx",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"436858734a900b80f7ff6cc55a3d6336372e8ea66f6205b3dfdb35efc9239b61\"",
+  "fetched_at": "2026-12-11T13:13:56.386Z",
   "tag_name": "v0.7.17",
-  "name": "v0.7.17",
+  "name": "v0.7.17 \"Right Size\"",
   "published_at": "2026-12-09T14:48:20.000Z",
   "assets": [
     {
       "name": "smm2-dx-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 131954410,
+      "digest": "sha256:e0d6b1b72d8b587bff5c37e745d9c1bbaecefe3fb39757dccd086ae98c347b30",
       "browser_download_url": "https://github.com/sometimes-steve/smm2-dx/releases/download/v0.7.17/smm2-dx-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f758c829fd5cf39e6ed0b3d48d91f2fcb47df5c7187cbf50745dbd1194e5d8c8\"",
+    "fetched_at": "2026-12-11T07:40:20.610Z",
+    "description": "SMM2 DX - the Super Mario Maker 2 recomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-09T15:04:54.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "Taktloss/MicroManRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"03e20ad3e675d0b19ce5c8506bbd6ac8c3b398bf94f37e0392da2dd68e4da85f\"",
+  "fetched_at": "2026-12-11T13:14:16.864Z",
   "tag_name": "v0.1.1",
-  "name": "v0.1.1",
+  "name": "Micro Maniacs Recompiled 0.1.1",
   "published_at": "2026-11-08T18:53:23.000Z",
   "assets": [
     {
       "name": "MicroManiacsRecomp-0.1.1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 50077130,
+      "digest": "sha256:b9bece72f4aa20597750ac91d609890dd354c0034da088ec72560d83cab4e54b",
       "browser_download_url": "https://github.com/Taktloss/MicroManRecomp/releases/download/v0.1.1/MicroManiacsRecomp-0.1.1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MicroManiacsRecomp-0.1.1-linux-x64.zip",
+      "size": 48729985,
+      "digest": "sha256:e22b1e060be9cf98e4891b97c6fd61d73adebf24b6879cf885f6849f6453849f",
+      "browser_download_url": "https://github.com/Taktloss/MicroManRecomp/releases/download/v0.1.1/MicroManiacsRecomp-0.1.1-linux-x64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"69eb3551357c966c552dc680cd8bd3cc1646684a6329ca28f3c48f3cce4ce989\"",
+    "fetched_at": "2026-12-11T07:41:11.653Z",
+    "description": "Native PC-Port von Micro Maniacs (PS1) per statischer Recompilation (psxrecomp) – Netplay bis 5 Spieler, Widescreen, FSR 1. Ohne Spieldaten.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-04T15:26:30.000Z",
+    "archived": false
+  }
 }

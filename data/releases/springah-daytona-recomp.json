@@ -1,25 +1,53 @@
 {
   "repository": "springah/daytona_recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"86d2a9348ced8ff66e8c1175f2840a387f05824d877a9f7cdf485bddfbd171e9\"",
+  "fetched_at": "2026-12-11T13:14:03.676Z",
   "tag_name": "v1.2.4",
-  "name": "v1.2.4",
+  "name": "v1.2.4: sky fix on very wide pictures, settings text size",
   "published_at": "2026-12-10T05:14:24.000Z",
   "assets": [
     {
       "name": "Daytona-USA-PC-v1.2.4.zip",
-      "size": null,
-      "digest": null,
+      "size": 11261808,
+      "digest": "sha256:bfd5182b1c7c8d7e4dbf59d9a56ca2c34ba59f95595be30ef463a6424bad2b6b",
       "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.2.4/Daytona-USA-PC-v1.2.4.zip",
       "platform": "windows"
     },
     {
       "name": "Daytona-USA-Deck-v1.2.4-Linux-x64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 13916664,
+      "digest": "sha256:246850c92413c0f09a80e97bde7720b10b055bac135c98866e96d0b853fd921a",
       "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.2.4/Daytona-USA-Deck-v1.2.4-Linux-x64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "Daytona-USA-macOS-v1.2.4.zip",
+      "size": 14657424,
+      "digest": "sha256:dd5545a818ef495362e1e00395bf4c82864a09f5be8bb40c7644d8003f09d3d7",
+      "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.2.4/Daytona-USA-macOS-v1.2.4.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2213d88fbe5fab7fdb1eca18bb3eeb5a9f5c6d877ca576a4d2fb7801f70d20bf\"",
+    "fetched_at": "2026-12-11T07:40:39.727Z",
+    "description": "Daytona USA (Xbox 360/XBLA) static recompilation for PC, Steam Deck & macOS -- native D3D12/Vulkan renderer, no emulation at runtime",
+    "homepage": "https://github.com/springah/daytona_recomp/releases/latest",
+    "license": "BSD-3-Clause",
+    "topics": [
+      "daytona-usa",
+      "macos",
+      "recomp",
+      "rexglue",
+      "sega",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan",
+      "windows",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-10T05:15:46.000Z",
+    "archived": false
+  }
 }

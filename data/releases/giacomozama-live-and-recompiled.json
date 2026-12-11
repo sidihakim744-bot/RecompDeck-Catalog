@@ -1,18 +1,47 @@
 {
   "repository": "giacomozama/live-and-recompiled",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"2a1e2c11428f8bbba70d8e5f5ca256b6c5aa553680d5cc31c5fd6fe99d4b007b\"",
+  "fetched_at": "2026-12-11T13:09:42.307Z",
   "tag_name": "v7.0.0",
   "name": "v7.0.0",
   "published_at": "2026-12-05T17:33:29.000Z",
   "assets": [
     {
       "name": "LiveAndRecompiled-v7.0.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 142034466,
+      "digest": "sha256:61d55a75b5c8a1a10b2d19bea68dfab423ce596b6fc35f5b2623253729be4877",
       "browser_download_url": "https://github.com/giacomozama/live-and-recompiled/releases/download/v7.0.0/LiveAndRecompiled-v7.0.0-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "LiveAndRecompiled-v7.0.0-linux-x86_64.tar.gz",
+      "size": 108640835,
+      "digest": "sha256:b370c18cf87f566590df215248c91369d5252ddbf8f69b119e14c3c4cc68178a",
+      "browser_download_url": "https://github.com/giacomozama/live-and-recompiled/releases/download/v7.0.0/LiveAndRecompiled-v7.0.0-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2ea1fa6285840d382f293564a43e3ca15c3870682e7bfd35f1e28afcdadc68fe\"",
+    "fetched_at": "2026-12-11T07:29:47.564Z",
+    "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "conker",
+      "conker-live-and-reloaded",
+      "live",
+      "live-and-reloaded",
+      "pc-port",
+      "port",
+      "recomp",
+      "recompilation",
+      "recompiled",
+      "reloaded",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-10T17:04:49.000Z",
+    "archived": false
+  }
 }

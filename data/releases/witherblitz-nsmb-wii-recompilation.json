@@ -1,32 +1,42 @@
 {
   "repository": "WitherBlitz/NSMB-Wii-Recompilation",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bcdbdbf7b2a2db582c1a33eef26dc430c8ca82e4701ea07f0ec9b7161f70a3eb\"",
+  "fetched_at": "2026-12-11T13:15:17.897Z",
   "tag_name": "v0.5.0",
-  "name": "v0.5.0",
+  "name": "NSMBW 0.5.0: New Settings, HD Texture Pack, Newer on PC, Bluetooth Passthrough and more",
   "published_at": "2026-11-08T05:12:13.000Z",
   "assets": [
     {
       "name": "NSMBW-0.5.0-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 139270477,
+      "digest": "sha256:671204f87cc4dd5a9d35e984bb11950610db65f362108fb6e78b2b3fe692f00d",
       "browser_download_url": "https://github.com/WitherBlitz/NSMB-Wii-Recompilation/releases/download/v0.5.0/NSMBW-0.5.0-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "NSMBW-0.5.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 154139976,
+      "digest": "sha256:48a89df2707058582f51930761b12bc86657554470ed8627936e5f20e8db33cf",
       "browser_download_url": "https://github.com/WitherBlitz/NSMB-Wii-Recompilation/releases/download/v0.5.0/NSMBW-0.5.0-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "NSMBW-0.5.0-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 132318648,
+      "digest": "sha256:c9d3d7fd488b40f7c238ef5d223f74610d8d76702667a931e4b1e848b20e0116",
       "browser_download_url": "https://github.com/WitherBlitz/NSMB-Wii-Recompilation/releases/download/v0.5.0/NSMBW-0.5.0-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8837f68fe9816c5da0771e7ad3ece10f755cc89f683ec193a43dfbcfc10e8cc5\"",
+    "fetched_at": "2026-12-11T07:43:37.637Z",
+    "description": "Recompilation of New Super Mario Bros Wii. Running on Android, Linux and Windows Natively. Languages suppoorted: English, Spanish, French, Italian. LAN and Tailscale Multiplayer Included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-29T04:16:14.000Z",
+    "archived": false
+  }
 }

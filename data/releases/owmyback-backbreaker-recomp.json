@@ -1,18 +1,35 @@
 {
   "repository": "owmyback/backbreaker-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"02e7c42b1c7da17c2f9b19cf4adc24f31366d2118f15b10423756c25881d2032\"",
+  "fetched_at": "2026-12-11T13:12:42.993Z",
   "tag_name": "v0.6.2",
-  "name": "v0.6.2",
+  "name": "Backbreaker installer v0.6.2",
   "published_at": "2026-12-07T02:13:14.000Z",
   "assets": [
     {
       "name": "Backbreaker-Recompiled-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 106802161,
+      "digest": "sha256:49f12828de62c0aaf8125bc64995c4860c53e92017bbc753199e83e7aea4066a",
       "browser_download_url": "https://github.com/owmyback/backbreaker-recomp/releases/download/v0.6.2/Backbreaker-Recompiled-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Backbreaker-Recompiled-x86_64.AppImage",
+      "size": 125925880,
+      "digest": "sha256:239bb87bbb914715188ccf6541819fe8ffa2766b22824d8fcf4016f38adc0556",
+      "browser_download_url": "https://github.com/owmyback/backbreaker-recomp/releases/download/v0.6.2/Backbreaker-Recompiled-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cf3235a4dcbcecd3fbd7bc2958278ca57c8a78bcb21bc2711da720f3ed72c6ce\"",
+    "fetched_at": "2026-12-11T07:37:18.099Z",
+    "description": "Static recompilation of Backbreaker (Xbox 360) for native Linux via XenonRecomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-07T02:19:59.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "josuloku-new/Fenix-Reborn",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"43def2d070eb964f39f95447f121ccac6c12cc2e22074e33140f975d54a3ed11\"",
+  "fetched_at": "2026-12-11T13:10:42.033Z",
   "tag_name": "V0.1",
-  "name": "V0.1",
+  "name": "Fenix Reborn V0.1",
   "published_at": "2026-10-23T14:21:39.000Z",
   "assets": [
     {
       "name": "Fenix-Reborn-Setup-0.1.exe",
-      "size": null,
-      "digest": null,
+      "size": 13054976,
+      "digest": "sha256:259a30374bc1520a605a825ca4eb026378b6f837f7fd710369d84ea93c2e9be3",
       "browser_download_url": "https://github.com/josuloku-new/Fenix-Reborn/releases/download/V0.1/Fenix-Reborn-Setup-0.1.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fe711e1710349abe380f8feefcef5da78e5e08d8ad3bbf221cc3df15a7e4d633\"",
+    "fetched_at": "2026-12-11T07:32:20.310Z",
+    "description": "Gears of War 2 PC recompilation (XenonRecomp) with HD texture pack support. WIP",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-10-23T16:35:22.000Z",
+    "archived": false
+  }
 }

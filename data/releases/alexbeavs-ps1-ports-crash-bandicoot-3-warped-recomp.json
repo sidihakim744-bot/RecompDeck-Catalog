@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/crash-bandicoot-3-warped-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"7f44aed5348d4b5bac1d2a00fe5787eafc54f4f597026f6368714f5381336ebc\"",
+  "fetched_at": "2026-12-11T13:07:32.237Z",
   "tag_name": "v0.1.4",
   "name": "v0.1.4",
   "published_at": "2026-11-15T16:39:13.000Z",
   "assets": [
     {
       "name": "crash-bandicoot-3-warped-0.1.4-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47850755,
+      "digest": "sha256:6a7bf9d59244957c239d0ad3e9d20742f01fd3e64a26570324797e3e684db366",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/crash-bandicoot-3-warped-recomp/releases/download/v0.1.4/crash-bandicoot-3-warped-0.1.4-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "crash-bandicoot-3-warped-0.1.4-linux-x64.zip",
+      "size": 45779626,
+      "digest": "sha256:6ef46a42f21c8e519d823da5597eb457529d936ec6798e117481ec0ad9ba81f1",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/crash-bandicoot-3-warped-recomp/releases/download/v0.1.4/crash-bandicoot-3-warped-0.1.4-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "crash-bandicoot-3-warped-0.1.4-macos-arm64.zip",
+      "size": 44131478,
+      "digest": "sha256:b365b0812bc8db74af05ec862e9c4ec636cfc9565da9adc34992043c116f19b2",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/crash-bandicoot-3-warped-recomp/releases/download/v0.1.4/crash-bandicoot-3-warped-0.1.4-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"884ff8538e35bf6f120aeb4b21fe3e7902941e6d327bb3ced0fce4a70d453eae\"",
+    "fetched_at": "2026-12-11T07:24:28.766Z",
+    "description": "Portable PSXRecomp setup candidate. Owned game disc and retail BIOS required.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:19:39.000Z",
+    "archived": false
+  }
 }

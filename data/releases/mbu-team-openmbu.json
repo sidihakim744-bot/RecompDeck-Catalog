@@ -1,18 +1,37 @@
 {
   "repository": "MBU-Team/OpenMBU",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:35.271Z",
   "tag_name": "Beta-1.17.4",
-  "name": "Beta-1.17.4",
+  "name": "Beta 1.17.4",
   "published_at": "2024-03-31T18:42:51.000Z",
   "assets": [
     {
       "name": "OpenMBU-Beta-1.17.4.zip",
-      "size": null,
+      "size": 38612272,
       "digest": null,
       "browser_download_url": "https://github.com/MBU-Team/OpenMBU/releases/download/Beta-1.17.4/OpenMBU-Beta-1.17.4.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"a3ddd9cbe8c399a7956f88eb4156c58560917779120006543bdc8718a1d88a30\"",
+    "fetched_at": "2026-12-11T07:34:29.573Z",
+    "description": "OpenMBU is a revival of Marble Blast Ultra, the 2006 Xbox 360 arcade classic.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "marble-blast",
+      "marble-blast-ultra",
+      "mbu",
+      "openmbu",
+      "reverse-engineered",
+      "xbox",
+      "xbox-360",
+      "xbox-live-arcade"
+    ],
+    "pushed_at": "2026-12-06T04:59:19.000Z",
+    "archived": false
+  }
 }

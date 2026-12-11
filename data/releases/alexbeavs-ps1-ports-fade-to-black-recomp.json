@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/fade-to-black-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e9d162c5b21888c68bbebc821c6c59a7dd8453804d771ecd3c49a143695e977e\"",
+  "fetched_at": "2026-12-11T13:07:33.880Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8",
+  "name": "fade-to-black- Recompiled v0.3.8",
   "published_at": "2026-11-15T18:00:26.000Z",
   "assets": [
     {
       "name": "Fade-to-Black-Recomp-0.3.8-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47969266,
+      "digest": "sha256:80585ff97fa436de5a30c63c8ce6477894a13f711e71a5b649aeb124a66536df",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/fade-to-black-recomp/releases/download/v0.3.8/Fade-to-Black-Recomp-0.3.8-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Fade-to-Black-Recomp-0.3.8-linux-x64.zip",
+      "size": 45774026,
+      "digest": "sha256:0ec64b5639aa30422625585c973cffc2af1886a0a0f770ff2157a438afbf16e6",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/fade-to-black-recomp/releases/download/v0.3.8/Fade-to-Black-Recomp-0.3.8-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "Fade-to-Black-Recomp-0.3.8-macos-arm64.zip",
+      "size": 43055000,
+      "digest": "sha256:fb2f18531a643c84696a2e69ce2e54d5c6706e35e81d62697d7472dd60be458b",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/fade-to-black-recomp/releases/download/v0.3.8/Fade-to-Black-Recomp-0.3.8-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"af8d7fed77602d24a8e7a1c85810711da5c14a60ad3d7a5d400849dad33a1543\"",
+    "fetched_at": "2026-12-11T07:24:33.050Z",
+    "description": "Source-only Windows setup host for Fade to Black; Wave 2 release draft.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:20:26.000Z",
+    "archived": false
+  }
 }

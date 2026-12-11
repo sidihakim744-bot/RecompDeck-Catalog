@@ -1,18 +1,31 @@
 {
   "repository": "defaultdotcfg/XenoRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"1c4134954cdbc2dee6d9c7dc24152ca4c20d53af587d768fdda92785b9ddcdfa\"",
+  "fetched_at": "2026-12-11T13:08:52.514Z",
   "tag_name": "v0.3",
-  "name": "v0.3",
+  "name": "XenoRecomp v0.3",
   "published_at": "2026-11-26T19:55:40.000Z",
   "assets": [
     {
       "name": "XenoRecomp-v0.3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 133797,
+      "digest": "sha256:1be26f2a0a013c66efb41dee80963fc2ef4d6a40a7fee27d64c099b5887726f0",
       "browser_download_url": "https://github.com/defaultdotcfg/XenoRecomp/releases/download/v0.3/XenoRecomp-v0.3-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"378035f799e0ef44a4648d21b8a6c94d4139846147c1768c922c966644b3578a\"",
+    "fetched_at": "2026-12-11T07:27:46.302Z",
+    "description": "Xenowerk 2.0.7 static recompilation for Windows + launcher",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "recompilation",
+      "xenowerk"
+    ],
+    "pushed_at": "2026-11-30T03:48:11.000Z",
+    "archived": false
+  }
 }

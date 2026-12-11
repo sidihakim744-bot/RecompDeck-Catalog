@@ -1,18 +1,35 @@
 {
   "repository": "erikomis/resistance-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9118057d10ba35881ec998df0f3f18ba992b4678a304e74397cb10e0f30531a0\"",
+  "fetched_at": "2026-12-11T13:09:24.315Z",
   "tag_name": "v0.4.10",
-  "name": "v0.4.10",
+  "name": "Resistance Recomp v0.4.10 — the install no longer stops at the HLE NID table on Macs without Xcode or Homebrew",
   "published_at": "2026-12-03T02:49:56.000Z",
   "assets": [
     {
       "name": "resistance-launcher_0.4.10_macos_aarch64.app.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 5644518,
+      "digest": "sha256:32563feab8fe461c8cd6fbfee582c4f2d69fc153c94437334195d8cf52aec474",
       "browser_download_url": "https://github.com/erikomis/resistance-recomp/releases/download/v0.4.10/resistance-launcher_0.4.10_macos_aarch64.app.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "resistance-launcher_0.4.10_macos_aarch64.dmg",
+      "size": 5606340,
+      "digest": "sha256:7fc6f760048c2e083688977daf0c31e0a4968b51728754c8231831f7e194f33c",
+      "browser_download_url": "https://github.com/erikomis/resistance-recomp/releases/download/v0.4.10/resistance-launcher_0.4.10_macos_aarch64.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"10b8a977ebcc8d4a2127ae9084900c190186b2eceb944e8e32d9af93e169468a\"",
+    "fetched_at": "2026-12-11T07:29:01.613Z",
+    "description": "Resistance: Fall of Man (PS3, BCUS98107) statically recompiled to native macOS/arm64 with ps3recomp. No game data included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-08T13:33:55.000Z",
+    "archived": false
+  }
 }

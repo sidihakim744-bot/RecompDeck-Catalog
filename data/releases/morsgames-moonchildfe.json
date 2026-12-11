@@ -1,18 +1,42 @@
 {
   "repository": "MorsGames/MoonChildFE",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"672f379e5c70729f12a77e687e5241ecbcaf8612220a895938686b5ad7bb7235\"",
+  "fetched_at": "2026-12-11T13:11:45.014Z",
   "tag_name": "v1.1.1",
   "name": "v1.1.1",
   "published_at": "2026-06-05T11:06:41.000Z",
   "assets": [
     {
       "name": "MoonChildFE-WindowsX64.zip",
-      "size": null,
-      "digest": null,
+      "size": 171887869,
+      "digest": "sha256:30c6c0981852c19c86e40d845435d2d9df40ce0ac1398f004aba52364e97a256",
       "browser_download_url": "https://github.com/MorsGames/MoonChildFE/releases/download/v1.1.1/MoonChildFE-WindowsX64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MoonChildFE-LinuxX64.tar.gz",
+      "size": 172186525,
+      "digest": "sha256:36fe3c65e94ae85ef4667b4e3c616c8a4f464daea99bc7555f79007b63e33e63",
+      "browser_download_url": "https://github.com/MorsGames/MoonChildFE/releases/download/v1.1.1/MoonChildFE-LinuxX64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "MoonChildFE-macOSUniversal.dmg",
+      "size": 174568667,
+      "digest": "sha256:23d2b6fdeba15ff156d95c7c0e2d63aa559ecc1f29f0b987445341b96e312bfe",
+      "browser_download_url": "https://github.com/MorsGames/MoonChildFE/releases/download/v1.1.1/MoonChildFE-macOSUniversal.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6a92cfc1190e4ab2751a9836175c65502890c9065000698fa889b31ff482dcff\"",
+    "fetched_at": "2026-12-11T07:34:53.995Z",
+    "description": "You've got the power to be his friend!",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-08-12T12:12:48.000Z",
+    "archived": false
+  }
 }

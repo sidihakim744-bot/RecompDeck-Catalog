@@ -1,25 +1,35 @@
 {
   "repository": "Kendoismebutmaybenot/wondershot",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.1.1-alpha.82",
-  "name": "v0.1.1-alpha.82",
-  "published_at": "2026-12-10T17:28:09.000Z",
+  "fetched_at": "2026-12-11T13:10:53.036Z",
+  "tag_name": "v0.1.1-alpha.84",
+  "name": "Wondershot v0.1.1-alpha.84",
+  "published_at": "2026-12-11T10:55:32.000Z",
   "assets": [
     {
-      "name": "WondershotBuilder-v0.1.1-alpha.82.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/download/v0.1.1-alpha.82/WondershotBuilder-v0.1.1-alpha.82.zip",
+      "name": "WondershotBuilder-Linux-x86_64-v0.1.1-alpha.84.zip",
+      "size": 308960798,
+      "digest": "sha256:e7a62148121cdedfaabd42ba07b446c3a18a322095b885446c3ad51486306bd7",
+      "browser_download_url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/download/v0.1.1-alpha.84/WondershotBuilder-Linux-x86_64-v0.1.1-alpha.84.zip",
       "platform": "windows"
     },
     {
-      "name": "WondershotBuilder-Linux-x86_64-v0.1.1-alpha.82.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/download/v0.1.1-alpha.82/WondershotBuilder-Linux-x86_64-v0.1.1-alpha.82.zip",
-      "platform": "linux"
+      "name": "WondershotBuilder-v0.1.1-alpha.84.zip",
+      "size": 393257993,
+      "digest": "sha256:81803c8cef410bc9480a9ee3fa401a5c6904a4a6faf012c11b10e1748ab38ffb",
+      "browser_download_url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/download/v0.1.1-alpha.84/WondershotBuilder-v0.1.1-alpha.84.zip",
+      "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"df9a4615072dc29607ea4fb1bb9e4a7d6e08fce2f759f2d55a90bf43e06178a2\"",
+    "fetched_at": "2026-12-11T07:32:48.953Z",
+    "description": "Super Mario Bros. Wonder (Switch 2 Edition) recompilation for PC, built on Longshot. Get WondershotBuilder from Releases. No game files included.",
+    "homepage": "https://github.com/Kendoismebutmaybenot/wondershot/releases",
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T04:27:44.000Z",
+    "archived": false
+  }
 }

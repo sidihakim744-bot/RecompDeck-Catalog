@@ -1,32 +1,49 @@
 {
   "repository": "sp00nznet/Rampage",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:13:58.743Z",
   "tag_name": "v0.3.0",
-  "name": "v0.3.0",
+  "name": "Rampage Recompiled 0.3.0",
   "published_at": "2026-10-26T10:35:56.000Z",
   "assets": [
     {
       "name": "Rampage-Installer-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 19223552,
+      "digest": "sha256:0dbee48977e9739d629eefa63052d1d52df1e213944d86051dd5f68f66d7fd5c",
       "browser_download_url": "https://github.com/sp00nznet/Rampage/releases/download/v0.3.0/Rampage-Installer-windows-x64.exe",
       "platform": "windows"
     },
     {
       "name": "Rampage-Installer-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9650842,
+      "digest": "sha256:5ef2a5e60892b944e8a7200715ad6ca4bba5ba9110a11f5bd2aa72785008a81b",
       "browser_download_url": "https://github.com/sp00nznet/Rampage/releases/download/v0.3.0/Rampage-Installer-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "Rampage-Installer-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9551613,
+      "digest": "sha256:22150a14462a95063cd12540c4e145db8118583268a4fe889d27e031de8c84eb",
       "browser_download_url": "https://github.com/sp00nznet/Rampage/releases/download/v0.3.0/Rampage-Installer-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cb26175db5b9170f5cec3e54cb56519f1a159bbeb759579489b5c22b7b01a7a6\"",
+    "fetched_at": "2026-12-11T07:40:26.487Z",
+    "description": "Native Windows ports of Rampage: World Tour and Rampage 2: Universal Tour (N64), statically recompiled with N64Recomp. Bring your own ROM.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "game-port",
+      "n64",
+      "n64recomp",
+      "rampage",
+      "recompilation",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-03T17:39:15.000Z",
+    "archived": false
+  }
 }

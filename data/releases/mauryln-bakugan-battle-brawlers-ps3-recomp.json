@@ -1,18 +1,48 @@
 {
   "repository": "Mauryln/Bakugan-Battle-Brawlers-PS3-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"d9c8089e0c47ffc52433dea72ed7de1f6b95ee88224c1f82d8263d4250ee09dc\"",
+  "fetched_at": "2026-12-11T13:11:32.769Z",
   "tag_name": "v1.5.2.7",
   "name": "v1.5.2.7",
   "published_at": "2026-12-07T19:56:17.000Z",
   "assets": [
     {
       "name": "Bakugan-Battle-Brawlers-Recomp-1.5.2.7-win64.zip",
-      "size": null,
-      "digest": null,
+      "size": 82446801,
+      "digest": "sha256:6036fee2f1ff536da64d7d37dac059304779c777e7638e4e2992d43ff1712ffe",
       "browser_download_url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/releases/download/v1.5.2.7/Bakugan-Battle-Brawlers-Recomp-1.5.2.7-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Bakugan-Battle-Brawlers-Recomp-1.5.2.7-x86_64.AppImage",
+      "size": 75745784,
+      "digest": "sha256:02c7bbcbe47fba7a013798093811697b3d49fa206a7d96f4f4857252ad28a623",
+      "browser_download_url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/releases/download/v1.5.2.7/Bakugan-Battle-Brawlers-Recomp-1.5.2.7-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"8b37739c63f5f9e13dc15061a43b2e6d87b0df8f614b6224137ec6aabf15bda2\"",
+    "fetched_at": "2026-12-11T07:34:22.833Z",
+    "description": "Native Windows x64 & Linux (AppImage/Proton) port of Bakugan: Battle Brawlers (PS3, BLES00758 PAL + BLUS30356 NTSC-U) built by static PPU+SPU recompilation — no emulator. Fully playable campaign, local multiplayer, FSR 3.1, SMAA, optional HD texture pack, keyboard/mouse, Sixaxis and per-device controller profiles.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "bakugan-battle-brawlers",
+      "d3d12",
+      "game-port",
+      "homebrew",
+      "ppu",
+      "ps3",
+      "ps3recomp",
+      "recompilation",
+      "reverse-enginnering",
+      "spu",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-07T19:55:53.000Z",
+    "archived": false
+  }
 }

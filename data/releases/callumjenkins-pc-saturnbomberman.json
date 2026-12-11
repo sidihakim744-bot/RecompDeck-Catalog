@@ -1,32 +1,42 @@
 {
   "repository": "callumjenkins/pc-saturnbomberman",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:08:19.031Z",
   "tag_name": "playtest-20261010-8547fb94",
-  "name": "playtest-20261010-8547fb94",
+  "name": "Playtest build 20261010-8547fb94",
   "published_at": "2026-10-10T12:42:08.000Z",
   "assets": [
     {
       "name": "playtest-20261010-8547fb94-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 23676726,
+      "digest": "sha256:a8bf72fee18640231286e3ced376a60cf759a3cbe20c7c9b10690c02893f5d80",
       "browser_download_url": "https://github.com/callumjenkins/pc-saturnbomberman/releases/download/playtest-20261010-8547fb94/playtest-20261010-8547fb94-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "playtest-20261010-8547fb94-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 38166152,
+      "digest": "sha256:fc2e0a4ad14cd1249244b7c174552355422ad31f4a52f6930cfed787a1e7f897",
       "browser_download_url": "https://github.com/callumjenkins/pc-saturnbomberman/releases/download/playtest-20261010-8547fb94/playtest-20261010-8547fb94-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "playtest-20261010-8547fb94-android-arm64.apk",
-      "size": null,
-      "digest": null,
+      "size": 47969921,
+      "digest": "sha256:a582d79cd397e8868a1d6a9c97e8720ea7c4aead448333d0f6202c5f5d59ec94",
       "browser_download_url": "https://github.com/callumjenkins/pc-saturnbomberman/releases/download/playtest-20261010-8547fb94/playtest-20261010-8547fb94-android-arm64.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"69edbb21d511a4a1ec1a902c0ae9f219dcd803e234cc4e1a0df98e10575e1a0c\"",
+    "fetched_at": "2026-12-11T07:26:26.080Z",
+    "description": null,
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-08T16:22:37.000Z",
+    "archived": false
+  }
 }

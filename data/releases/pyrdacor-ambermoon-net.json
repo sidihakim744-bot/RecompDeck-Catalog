@@ -1,10 +1,61 @@
 {
   "repository": "Pyrdacor/Ambermoon.net",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f64638415b043dc54218a306c261ef100da4ccca62669282903dd7ee4593d030\"",
+  "fetched_at": "2026-12-11T13:13:02.974Z",
   "tag_name": "v1.17.0",
   "name": "v1.17.0",
   "published_at": "2026-12-06T14:39:16.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "Ambermoon.net-Windows.zip",
+      "size": 90000277,
+      "digest": "sha256:9aaf727432b4ecc99dbd472ef0b02219e4a5c3d1bd4599d245195c8443a9dd5d",
+      "browser_download_url": "https://github.com/Pyrdacor/Ambermoon.net/releases/download/v1.17.0/Ambermoon.net-Windows.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "Ambermoon.net-Linux.tar.gz",
+      "size": 90578731,
+      "digest": "sha256:90bfce775c1a00583bbbf350a7cc39a91e3a43ef0a186c2f37e52b112fa9dd9d",
+      "browser_download_url": "https://github.com/Pyrdacor/Ambermoon.net/releases/download/v1.17.0/Ambermoon.net-Linux.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Ambermoon.net-Mac-ARM.zip",
+      "size": 85757256,
+      "digest": "sha256:7b7714ffb04db07598588b6b4e9e5062470ed44a47d399ca280168d67184a414",
+      "browser_download_url": "https://github.com/Pyrdacor/Ambermoon.net/releases/download/v1.17.0/Ambermoon.net-Mac-ARM.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "com.pyrdacor.AmbermoonAndroid-Signed.apk",
+      "size": 244777943,
+      "digest": "sha256:bbe2d59b1f0a896ee7de6e77119a28704401cfb9a73a90acd841213a3827411d",
+      "browser_download_url": "https://github.com/Pyrdacor/Ambermoon.net/releases/download/v1.17.0/com.pyrdacor.AmbermoonAndroid-Signed.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ef7dc5db0df9e602bedd61156f24b5a983be172d66a64d6d908ae077745bf4eb\"",
+    "fetched_at": "2026-12-11T07:38:09.403Z",
+    "description": "Ambermoon rewrite in C#",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "amiga",
+      "fantasy",
+      "game-development",
+      "games",
+      "indie",
+      "open-source",
+      "port",
+      "remake",
+      "remaster",
+      "rewrite",
+      "rpg"
+    ],
+    "pushed_at": "2026-12-04T14:49:30.000Z",
+    "archived": false
+  }
 }

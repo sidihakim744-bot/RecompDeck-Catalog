@@ -1,10 +1,42 @@
 {
   "repository": "OTPR26/ReMasked",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"6bf47fd11b578305b1a949b7eb3c98eb42103a870c46b15a434ca22a5d2f6170\"",
+  "fetched_at": "2026-12-11T13:12:41.463Z",
   "tag_name": "v0.4.7",
-  "name": "v0.4.7",
+  "name": "Majora ReMasked 0.4.7 — Android, iPhone, iPad, and Apple TV",
   "published_at": "2026-11-29T17:04:44.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "Majora-ReMasked-0.4.6-Windows-x64-Hotfix.zip",
+      "size": 102664686,
+      "digest": "sha256:75c92014059c32cd3175c3f50c3ebadebae0da3a2b89ab18638638996b21e714",
+      "browser_download_url": "https://github.com/OTPR26/ReMasked/releases/download/v0.4.7/Majora-ReMasked-0.4.6-Windows-x64-Hotfix.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "Majora-ReMasked-0.4.6-Linux-x86_64.tar.gz",
+      "size": 152560081,
+      "digest": "sha256:69b868d948d205d3d944e1839db6d1b6eeebe1b1a8b3902d021a6dab71145f91",
+      "browser_download_url": "https://github.com/OTPR26/ReMasked/releases/download/v0.4.7/Majora-ReMasked-0.4.6-Linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Majora-ReMasked-0.4.7-Android-arm64.apk",
+      "size": 60784819,
+      "digest": "sha256:075802544792925513fa9e32d059a0a3a4103547bc24e320a6896add7dc5e0b2",
+      "browser_download_url": "https://github.com/OTPR26/ReMasked/releases/download/v0.4.7/Majora-ReMasked-0.4.7-Android-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"42598ba6bb2699f579f966877fe4f6f7cc12e35175fc81b470c584dda81c82f1\"",
+    "fetched_at": "2026-12-11T07:37:14.647Z",
+    "description": "Majora ReMasked. Single-screen Majora’s Mask 3D for Android, Windows, Linux and macOS, with optional player model mods.",
+    "homepage": null,
+    "license": "GPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T00:45:59.000Z",
+    "archived": false
+  }
 }

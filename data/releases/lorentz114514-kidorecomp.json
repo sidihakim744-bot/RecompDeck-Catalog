@@ -1,18 +1,28 @@
 {
   "repository": "Lorentz114514/KidoRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"bc7e4df700a56ad3c576abcabc9ca94ed3f572327c9a7bde067d5b91cf5f35b2\"",
+  "fetched_at": "2026-12-11T13:11:15.343Z",
   "tag_name": "v1.2.1",
-  "name": "v1.2.1",
+  "name": "KidoRecomp v1.2.1",
   "published_at": "2026-12-01T11:29:33.000Z",
   "assets": [
     {
       "name": "KidoRecomp-v1.2.1-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 35100166,
+      "digest": "sha256:7a8826940ac80a8e660ff4328872a8af0ab6b754d47012bcde1a1e265be58cc5",
       "browser_download_url": "https://github.com/Lorentz114514/KidoRecomp/releases/download/v1.2.1/KidoRecomp-v1.2.1-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1f58cb8ea564b36aaf1e2091bd0f2daf99cd50f08d009bb57dbda103fa4b5e3a\"",
+    "fetched_at": "2026-12-11T07:33:41.564Z",
+    "description": "A samlple recomp for PS4 game KIDO:RIDE ON TIME,powered by google antigravity",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-01T11:29:33.000Z",
+    "archived": false
+  }
 }

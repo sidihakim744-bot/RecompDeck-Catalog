@@ -1,18 +1,35 @@
 {
   "repository": "JoeyAW/TPVR",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"219f688f77222d7021fa348a94e91c52f3262ba34d4fe3cd841c52d74c72dcbe\"",
+  "fetched_at": "2026-12-11T13:10:35.841Z",
   "tag_name": "2.5.0",
-  "name": "2.5.0",
+  "name": "v2.5.0: The Physical Interaction Update",
   "published_at": "2026-11-18T08:09:25.000Z",
   "assets": [
     {
       "name": "tpvr-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 54146019,
+      "digest": "sha256:c168e7ab88fe65d6f002f76f7cae4cd4ac05912449d94f503c35aaaad9d0147d",
       "browser_download_url": "https://github.com/JoeyAW/TPVR/releases/download/2.5.0/tpvr-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "tpvr-linux-x86_64.AppImage",
+      "size": 47950328,
+      "digest": "sha256:4bbee7e68bb3d1abc16dc3dcb440e98118a4c87d887c6c3a485c8a8b5fc101f0",
+      "browser_download_url": "https://github.com/JoeyAW/TPVR/releases/download/2.5.0/tpvr-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"01e5e5d32291f5fe3381b97600a12653ef1f2f1e094cc41a537d4f9e88d0d389\"",
+    "fetched_at": "2026-12-11T07:32:04.163Z",
+    "description": "TPVR (short for Twilight Princess VR) is a modification of the Dusklight PC port for The Legend of Zelda: Twilight Princess.",
+    "homepage": "https://discord.gg/CxQJ9PjnjA",
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-11-21T00:29:31.000Z",
+    "archived": false
+  }
 }

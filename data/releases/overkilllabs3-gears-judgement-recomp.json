@@ -1,18 +1,28 @@
 {
   "repository": "OverkillLabs3/gears-judgement-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3d39a3eb9969ba262d8159454dc4c8416e28486851323198f7159a9104cd1489\"",
+  "fetched_at": "2026-12-11T13:12:41.943Z",
   "tag_name": "v0.2.1",
-  "name": "v0.2.1",
+  "name": "Gears of War: Judgment Recomp v0.2.1",
   "published_at": "2026-10-11T12:20:44.000Z",
   "assets": [
     {
       "name": "GearsOfWarJudgment-PC-v0.2.1.zip",
-      "size": null,
-      "digest": null,
+      "size": 33349047,
+      "digest": "sha256:eef1dd50d4bc2a24809e68721a4db45093d1e63d04945d4b7675d49f86670f6f",
       "browser_download_url": "https://github.com/OverkillLabs3/gears-judgement-recomp/releases/download/v0.2.1/GearsOfWarJudgment-PC-v0.2.1.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"41c56b0d420ac66445f09fe6c4df5b9d1b7133e4f2131b906975b0256e42a848\"",
+    "fetched_at": "2026-12-11T07:37:15.992Z",
+    "description": "Gears of War Judgement Native on Windows",
+    "homepage": null,
+    "license": "BSD-3-Clause",
+    "topics": [],
+    "pushed_at": "2026-10-11T12:20:26.000Z",
+    "archived": false
+  }
 }

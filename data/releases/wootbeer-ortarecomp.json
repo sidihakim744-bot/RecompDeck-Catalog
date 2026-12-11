@@ -1,10 +1,42 @@
 {
   "repository": "wootbeer/ortarecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"25d965ad29d0df7f050fe4a819bfdb5487efaa8e02a227f39104ed45f69e3e6c\"",
+  "fetched_at": "2026-12-11T13:15:25.631Z",
   "tag_name": "v0.1.17",
-  "name": "v0.1.17",
+  "name": "v0.1.17 (beta)",
   "published_at": "2026-12-03T22:42:02.000Z",
-  "assets": [],
-  "source": "upstream-import"
+  "assets": [
+    {
+      "name": "OrtaRecomp-v0.1.17-windows-x64.zip",
+      "size": 26639010,
+      "digest": "sha256:c232024c16b31ea9b5651021812ec43e7e670e3f8231160152a30d4bb4f43349",
+      "browser_download_url": "https://github.com/wootbeer/ortarecomp/releases/download/v0.1.17/OrtaRecomp-v0.1.17-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "OrtaRecomp-v0.1.17-linux-x86_64.tar.gz",
+      "size": 22894673,
+      "digest": "sha256:927256eb0262901240a04bd932d35cb28c40cc9a7ea714aafc0f2e8f031203c1",
+      "browser_download_url": "https://github.com/wootbeer/ortarecomp/releases/download/v0.1.17/OrtaRecomp-v0.1.17-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "OrtaRecomp-v0.1.17-android.apk",
+      "size": 19758065,
+      "digest": "sha256:5b9e68d00c372eca9517e55aaa457853369b0e8e74be2c9210c32ac08bd5d9dd",
+      "browser_download_url": "https://github.com/wootbeer/ortarecomp/releases/download/v0.1.17/OrtaRecomp-v0.1.17-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d1b42e863a504213335c24192f0c16d9685ddb55375a2adf2de4ab87a9c5d6a1\"",
+    "fetched_at": "2026-12-11T13:15:25.631Z",
+    "description": "Panzer Dragoon Orta Recomp and Port",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-04T01:59:47.000Z",
+    "archived": false
+  }
 }

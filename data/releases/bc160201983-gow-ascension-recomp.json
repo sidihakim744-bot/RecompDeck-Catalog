@@ -1,18 +1,28 @@
 {
   "repository": "bc160201983/GoW-Ascension-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.2.1",
-  "name": "v0.2.1",
-  "published_at": "2026-12-03T01:43:45.000Z",
+  "etag": "W/\"ba4bde38fde792dca53808a31dfee11c6f36b807efd813d59fe15760e2c4fd9c\"",
+  "fetched_at": "2026-12-11T13:08:01.123Z",
+  "tag_name": "v0.2.2",
+  "name": "0.2.2: Xbox and keyboard button icons, older CPUs without AVX2",
+  "published_at": "2026-12-11T12:34:41.000Z",
   "assets": [
     {
-      "name": "GodOfWarAscension-0.2.1-windows.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/bc160201983/GoW-Ascension-Recomp/releases/download/v0.2.1/GodOfWarAscension-0.2.1-windows.zip",
+      "name": "GodOfWarAscension-0.2.2-windows.zip",
+      "size": 357888481,
+      "digest": "sha256:65a5e31403da7aa802c65fef7c0d08b5c069268e43eb0543f07cb0d783b962f1",
+      "browser_download_url": "https://github.com/bc160201983/GoW-Ascension-Recomp/releases/download/v0.2.2/GodOfWarAscension-0.2.2-windows.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"17f2ddafb54d91bbce4bba59556c6babc678838a2f8028497f551e5ee1e6bb2c\"",
+    "fetched_at": "2026-12-11T07:25:38.966Z",
+    "description": "Static recompilation of God of War: Ascension (PS3) to native Windows. Bring your own game. Single player and community online multiplayer.",
+    "homepage": "https://www.patreon.com/c/bilalreloaded",
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-03T01:43:44.000Z",
+    "archived": false
+  }
 }

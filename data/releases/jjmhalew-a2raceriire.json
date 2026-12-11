@@ -1,25 +1,35 @@
 {
   "repository": "jjmhalew/A2RacerIIRE",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"86f12b4171def9250db2ecad8284a32b73f9fdf03fe82e931aabb9935dec302c\"",
+  "fetched_at": "2026-12-11T13:10:32.630Z",
   "tag_name": "v1.0.0",
-  "name": "v1.0.0",
+  "name": "A2RacerIIRE v1.0.0",
   "published_at": "2026-10-18T11:59:13.000Z",
   "assets": [
     {
       "name": "A2RacerIIRE-v1.0.0-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 318194,
+      "digest": "sha256:b46cbd3dd688d80936570376051e3e4732256140be6b95815d16d294ebece51e",
       "browser_download_url": "https://github.com/jjmhalew/A2RacerIIRE/releases/download/v1.0.0/A2RacerIIRE-v1.0.0-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "A2RacerIIRE-v1.0.0.apk",
-      "size": null,
-      "digest": null,
+      "size": 4314714,
+      "digest": "sha256:2ec85795d6068393bc75accffe959d975b889a278372e55811e4ebe7cf587cdb",
       "browser_download_url": "https://github.com/jjmhalew/A2RacerIIRE/releases/download/v1.0.0/A2RacerIIRE-v1.0.0.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f4fccbd708754610b2f8f9617d0eaf93dd3ccb3ef18ed6db715c0da8d33c2331\"",
+    "fetched_at": "2026-12-11T07:31:56.180Z",
+    "description": "A reimplementation of the engine of A2 Racer II (Davilex Games, 1998)",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-11-14T18:27:01.000Z",
+    "archived": false
+  }
 }

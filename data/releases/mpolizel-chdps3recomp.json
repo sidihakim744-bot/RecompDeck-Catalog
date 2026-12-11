@@ -1,18 +1,28 @@
 {
   "repository": "mpolizel/CHDPS3Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"afabc9bc8c236d9dc4399418f8ef374ddc8f64fbb36571a164f86ba2c962b37e\"",
+  "fetched_at": "2026-12-11T13:11:46.933Z",
   "tag_name": "v0.1.3",
-  "name": "v0.1.3",
+  "name": "Castlevania: Harmony of Despair PS3 Recomp 0.1.3",
   "published_at": "2026-12-09T11:12:38.000Z",
   "assets": [
     {
       "name": "CHDPS3Recomp-v0.1.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 26147761,
+      "digest": "sha256:cd7d7d1a8769fed64a0efb7aaeb4d9a2556d1f98c998b55101261d800df6c074",
       "browser_download_url": "https://github.com/mpolizel/CHDPS3Recomp/releases/download/v0.1.3/CHDPS3Recomp-v0.1.3-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b3579cd140c74ca7f07ec40c44e6f37e077dd1f67953a60576fbf95cd68b2166\"",
+    "fetched_at": "2026-12-11T07:34:58.193Z",
+    "description": "Castlevania - Harmony of Despair PS3 Recomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-10T16:44:36.000Z",
+    "archived": false
+  }
 }

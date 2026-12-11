@@ -1,18 +1,28 @@
 {
   "repository": "Hotwire114/project-kida",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c9e2ef309aec31d1eeab7a9b7c91c4105ec03eefb838997153d2c3d3f02e6b96\"",
+  "fetched_at": "2026-12-11T13:10:07.030Z",
   "tag_name": "v0.9.2",
-  "name": "v0.9.2",
+  "name": "Project Kida 0.9.2",
   "published_at": "2026-12-06T14:31:39.000Z",
   "assets": [
     {
       "name": "ProjectKida_0.9.2.zip",
-      "size": null,
-      "digest": null,
+      "size": 4503463,
+      "digest": "sha256:0b29c2a58b6e529d6fa23e468e1146fe7b4e0bd660364c0f2ce5ed4d955340c2",
       "browser_download_url": "https://github.com/Hotwire114/project-kida/releases/download/v0.9.2/ProjectKida_0.9.2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"de5bacbc21dcf9e938b0ded14a073234d82498d16caf7ce24cdcf291c469d3eb\"",
+    "fetched_at": "2026-12-11T07:30:54.164Z",
+    "description": "Unofficial native PC port of Disney's Atlantis: The Lost Empire (PS1, Europe) by static recompilation. Bring your own disc image.",
+    "homepage": null,
+    "license": "LGPL-2.1",
+    "topics": [],
+    "pushed_at": "2026-12-06T14:31:27.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,31 @@
 {
   "repository": "TGP482/007FRWL-XBERecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8b0111a990d34a3b7be9f62b785d1be1ef4f82a725cd36ff986364b0fe84acba\"",
+  "fetched_at": "2026-12-11T13:14:26.912Z",
   "tag_name": "V2",
-  "name": "V2",
+  "name": "FRWL XBERecomp V2",
   "published_at": "2026-10-29T15:39:55.000Z",
   "assets": [
     {
       "name": "007FRWL-XBERecomp.zip",
-      "size": null,
-      "digest": null,
+      "size": 70964784,
+      "digest": "sha256:038482a48081eb554b008d06eed3bee4558392ac7217c05b9f8970e21e4e41d4",
       "browser_download_url": "https://github.com/TGP482/007FRWL-XBERecomp/releases/download/V2/007FRWL-XBERecomp.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"16ef8afc33dcca1e36082c3809bc849e4d285e7d8b6c6351fe96d318286b8989\"",
+    "fetched_at": "2026-12-11T07:41:36.020Z",
+    "description": "An unofficial original Xbox version PC port of 007: From Russia With Love via static recompilation.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "original-xbox",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-06T00:20:50.000Z",
+    "archived": false
+  }
 }

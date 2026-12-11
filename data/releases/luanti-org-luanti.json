@@ -1,25 +1,51 @@
 {
   "repository": "luanti-org/luanti",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"e6019b97e11a9df5c520308dea769d2b7b7db466ac3a14bbc9cdd8e937688534\"",
+  "fetched_at": "2026-12-11T13:11:16.130Z",
   "tag_name": "5.18.1",
-  "name": "5.18.1",
+  "name": "Luanti 5.18.1",
   "published_at": "2026-12-01T16:22:13.000Z",
   "assets": [
     {
       "name": "luanti-5.18.1-win32.zip",
-      "size": null,
-      "digest": null,
+      "size": 18178581,
+      "digest": "sha256:a478ea518cec4d6fb292fbaeb892896da32c6bff13e69c57ff662eb72ac78c90",
       "browser_download_url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1-win32.zip",
       "platform": "windows"
     },
     {
+      "name": "luanti_5.18.1_macos12.3_arm64.zip",
+      "size": 13713436,
+      "digest": "sha256:97d520040c8ac7079b7e085a129be15691c088e0396d00add248603a1891d673",
+      "browser_download_url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti_5.18.1_macos12.3_arm64.zip",
+      "platform": "macos"
+    },
+    {
       "name": "luanti-5.18.1-arm64-v8a.apk",
-      "size": null,
-      "digest": null,
+      "size": 17820933,
+      "digest": "sha256:c421f0afa5ff25c0473c5df764ec1b38dc76090de58e4a490c633eaa6c1dfdc1",
       "browser_download_url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1-arm64-v8a.apk",
       "platform": "android"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"008155db1ce0d4a2d7f14195109a78846c932c6c8d32bc43ff71c01a22a77fb5\"",
+    "fetched_at": "2026-12-11T07:33:43.561Z",
+    "description": "Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation",
+    "homepage": "https://www.luanti.org/",
+    "license": null,
+    "topics": [
+      "c-plus-plus",
+      "cpp17",
+      "game-engine",
+      "lua",
+      "luanti",
+      "minetest",
+      "voxel",
+      "voxel-engine"
+    ],
+    "pushed_at": "2026-12-09T16:24:34.000Z",
+    "archived": false
+  }
 }

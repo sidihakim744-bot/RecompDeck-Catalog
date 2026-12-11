@@ -1,18 +1,28 @@
 {
   "repository": "mpolizel/KSSSNESRecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"aae450acec78af41616207f30ecdedf684c8fd76321783882b1018e0d4e0abce\"",
+  "fetched_at": "2026-12-11T13:11:47.842Z",
   "tag_name": "v0.1.7",
-  "name": "v0.1.7",
+  "name": "Kirby Super Star Recomp 0.1.7",
   "published_at": "2026-12-04T16:00:18.000Z",
   "assets": [
     {
       "name": "kirbysuperstar-0.1.7-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 50810122,
+      "digest": "sha256:14dbdde773f2945719b72de59b789c3dd467da28cfa98d59528f02856ac0c02c",
       "browser_download_url": "https://github.com/mpolizel/KSSSNESRecomp/releases/download/v0.1.7/kirbysuperstar-0.1.7-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"374db0df98d1393bae87633b017efe2341802afb60ebd0dac86b16740b4088f3\"",
+    "fetched_at": "2026-12-11T07:35:00.982Z",
+    "description": "Kirby Super Star Snes Recomp",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-04T16:00:12.000Z",
+    "archived": false
+  }
 }

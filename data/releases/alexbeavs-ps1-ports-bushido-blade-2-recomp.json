@@ -1,32 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/bushido-blade-2-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"49b0fd97f6b5e4b72ab830874ab9ea5aadf56f2a420d2539936cb0ff18fe4ff9\"",
+  "fetched_at": "2026-12-11T13:07:31.816Z",
   "tag_name": "v0.1.3",
   "name": "v0.1.3",
   "published_at": "2026-11-15T16:19:10.000Z",
   "assets": [
     {
       "name": "bushidoblade2-0.1.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47747330,
+      "digest": "sha256:6591fe9792864da82cd9cdbaa8af133f10ba65fc0cde60a557dae43e69ed25f3",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/bushido-blade-2-recomp/releases/download/v0.1.3/bushidoblade2-0.1.3-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "bushidoblade2-0.1.3-linux-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 45634790,
+      "digest": "sha256:a1b8d43ec21b8bcaede63f0fa0dcf1a69a8d53447e337889fa625be18565b85d",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/bushido-blade-2-recomp/releases/download/v0.1.3/bushidoblade2-0.1.3-linux-x64.zip",
       "platform": "linux"
     },
     {
       "name": "bushidoblade2-0.1.3-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 43991701,
+      "digest": "sha256:02934ef34150aba21cdaf48cb023fa12b91c7544ea1443751b82ea5caecaf0bd",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/bushido-blade-2-recomp/releases/download/v0.1.3/bushidoblade2-0.1.3-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5cf0764257d642234ac11198284b586953e0065d96da41fb2ca1e9cf9060e53b\"",
+    "fetched_at": "2026-12-11T07:24:27.764Z",
+    "description": "Static recompilation of Bushido Blade 2 (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:19:15.000Z",
+    "archived": false
+  }
 }

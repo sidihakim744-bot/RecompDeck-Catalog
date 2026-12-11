@@ -1,32 +1,48 @@
 {
   "repository": "veritr1x/populous-recomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:15:02.966Z",
   "tag_name": "latest",
-  "name": "latest",
+  "name": "Latest (main)",
   "published_at": "2026-09-12T18:25:41.000Z",
   "assets": [
     {
       "name": "PopRecomp-latest-4-gb450dfa-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11843168,
+      "digest": "sha256:db2c28f15c5990fd8599ac6674d433aa991a2c1cb275d922387211726ccd7947",
       "browser_download_url": "https://github.com/veritr1x/populous-recomp/releases/download/latest/PopRecomp-latest-4-gb450dfa-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "PopRecomp-latest-4-gb450dfa-linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 37624930,
+      "digest": "sha256:009670ff7347da4eebbaee6ed39fd88540b9b0f9e9f9bf53064cbaf289920ef0",
       "browser_download_url": "https://github.com/veritr1x/populous-recomp/releases/download/latest/PopRecomp-latest-4-gb450dfa-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "PopRecomp-latest-4-gb450dfa-macos-arm64.zip",
-      "size": null,
-      "digest": null,
+      "size": 11797619,
+      "digest": "sha256:7bb7e4c9ef013fd86c9dbb368596a2219e9d1afbcfc4e85f313681d0fadd0a61",
       "browser_download_url": "https://github.com/veritr1x/populous-recomp/releases/download/latest/PopRecomp-latest-4-gb450dfa-macos-arm64.zip",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2d426f827e1e8d56355cef177a171fd500fb5158bffb46bc77c6cc83d5bdc35d\"",
+    "fetched_at": "2026-12-11T07:43:01.852Z",
+    "description": "Native macOS recompilation of Populous: The Beginning with Metal rendering, native audio and a C/Lua mod API. Bring your own game files.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "macos",
+      "metal",
+      "modding",
+      "populous",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-11-08T09:53:31.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,35 @@
 {
   "repository": "Miggas/JSRF-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"4ca726bb9deca7faf3b77779d8591b734b49c47fea7c4253d45237db68206f35\"",
+  "fetched_at": "2026-12-11T13:11:39.235Z",
   "tag_name": "launcher-v3k",
-  "name": "launcher-v3k",
+  "name": "Tenth Release",
   "published_at": "2026-11-24T00:21:32.000Z",
   "assets": [
     {
       "name": "jsrf_launcher-windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 1181464,
+      "digest": "sha256:35b129e478627157bdc163f54e73bdd9655a199256e0911cd270bd1a9001bbde",
       "browser_download_url": "https://github.com/Miggas/JSRF-Recomp/releases/download/launcher-v3k/jsrf_launcher-windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "jsrf_launcher-linux.tar.gz",
+      "size": 521558,
+      "digest": "sha256:7330235aed066af831528ab94aceacfeab483063db149a44c82349884670564b",
+      "browser_download_url": "https://github.com/Miggas/JSRF-Recomp/releases/download/launcher-v3k/jsrf_launcher-linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f63e56a480ba19c09d913ee60440bd71603c00ef7c6e9284efeec4c2bedff6ec\"",
+    "fetched_at": "2026-12-11T07:34:41.154Z",
+    "description": "Static recompilation of Jet Set Radio Future (Xbox) to Windows — bring your own game files",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-07T23:17:02.000Z",
+    "archived": false
+  }
 }

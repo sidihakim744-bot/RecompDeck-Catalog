@@ -1,18 +1,35 @@
 {
   "repository": "Azzulin/EXCUUUUSE-ME-PRINCESS-",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"61f6019afcc0bde0d90c257115c72f932be914d5712dfd42284e245f09434536\"",
+  "fetched_at": "2026-12-11T13:07:58.148Z",
   "tag_name": "v0.3.11",
-  "name": "v0.3.11",
+  "name": "AoC Recomp 0.3.11",
   "published_at": "2026-12-03T19:02:38.000Z",
   "assets": [
     {
       "name": "AoC-Recomp-0.3.11-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 72286373,
+      "digest": "sha256:4814c8485745637c0ddf08eba4b8782a178ba554f23fc750d304f73e07b2f375",
       "browser_download_url": "https://github.com/Azzulin/EXCUUUUSE-ME-PRINCESS-/releases/download/v0.3.11/AoC-Recomp-0.3.11-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "AoC-Recomp-0.3.11-Linux.tar.gz",
+      "size": 5898411,
+      "digest": "sha256:9b0766ec4be0646aa598f3301402fa4caf488527c36098840049fdfc68d70a2f",
+      "browser_download_url": "https://github.com/Azzulin/EXCUUUUSE-ME-PRINCESS-/releases/download/v0.3.11/AoC-Recomp-0.3.11-Linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"eea2aff928327ad4559e1df05215f76fa864fa59969975c9be3d63b957d21a81\"",
+    "fetched_at": "2026-12-11T07:25:31.127Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-03T19:03:11.000Z",
+    "archived": false
+  }
 }

@@ -1,18 +1,28 @@
 {
   "repository": "whompay/SaintsReborn",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"41923bc1ce6aedcc77bc657294905b1b496b179374a2d650dd986485b8d66a6e\"",
+  "fetched_at": "2026-12-11T13:15:16.801Z",
   "tag_name": "V1.2.2",
-  "name": "V1.2.2",
+  "name": "Saints Reborn 1.2.2",
   "published_at": "2026-10-02T19:29:40.000Z",
   "assets": [
     {
       "name": "SaintsReborn-Setup.exe",
-      "size": null,
-      "digest": null,
+      "size": 12738048,
+      "digest": "sha256:6d65e305bd02882225c2a7dd2fccc4eaf4f60ded31084a455e050963ce6d6de2",
       "browser_download_url": "https://github.com/whompay/SaintsReborn/releases/download/V1.2.2/SaintsReborn-Setup.exe",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"376fee1678fc5890f4f772d8867c23751c03456ded6030c4b8ddad2b26fa10c8\"",
+    "fetched_at": "2026-12-11T07:43:34.993Z",
+    "description": null,
+    "homepage": null,
+    "license": "Apache-2.0",
+    "topics": [],
+    "pushed_at": "2026-11-16T23:10:36.000Z",
+    "archived": false
+  }
 }

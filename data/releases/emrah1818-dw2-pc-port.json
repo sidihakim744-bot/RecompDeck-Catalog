@@ -1,18 +1,35 @@
 {
   "repository": "emrah1818/dw2-pc-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fde40bea3d3cf499644b5e2c93e2c8ef94ab13d476700a898735a48f45328395\"",
+  "fetched_at": "2026-12-11T13:09:22.383Z",
   "tag_name": "v1.6.0",
-  "name": "v1.6.0",
+  "name": "DW2 PC-Port v1.6.0",
   "published_at": "2026-11-08T08:41:29.000Z",
   "assets": [
     {
       "name": "DW2-PC-Port-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 8287993,
+      "digest": "sha256:096e43905e9e4c21d34ac7bcc1854705ab3081cc267ce2c2b012df5598b96018",
       "browser_download_url": "https://github.com/emrah1818/dw2-pc-port/releases/download/v1.6.0/DW2-PC-Port-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DW2-PC-Port-linux-x64.zip",
+      "size": 7059284,
+      "digest": "sha256:4a6a8e521ab33a1c48c3988bd7576f9e70ff0e020e2b932959964fb6eb5cf974",
+      "browser_download_url": "https://github.com/emrah1818/dw2-pc-port/releases/download/v1.6.0/DW2-PC-Port-linux-x64.zip",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"22a59151d357070f3e84401d6ca01af19e17a638a0a8f89a9c2a12689ca556d1\"",
+    "fetched_at": "2026-12-11T07:28:56.386Z",
+    "description": "Native Digimon World 2 PC port for Windows & Linux featuring HD graphics, 4K, ultrawide support, German fanmade translation, modern UI, modding tools and ongoing improvements.",
+    "homepage": "https://github.com/emrah1818/dw2-pc-port",
+    "license": "CC0-1.0",
+    "topics": [],
+    "pushed_at": "2026-11-21T23:49:59.000Z",
+    "archived": false
+  }
 }

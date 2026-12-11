@@ -1,18 +1,42 @@
 {
   "repository": "Voicedrew11/holyland",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.4.2",
-  "name": "v0.4.2",
-  "published_at": "2026-12-06T17:29:32.000Z",
+  "etag": "W/\"431a64aaf2d9ff29ed04ec0dd897518bf76bd79fb5ed39fbe5544301a7a71412\"",
+  "fetched_at": "2026-12-11T13:15:09.631Z",
+  "tag_name": "v0.4.3",
+  "name": "v0.4.3",
+  "published_at": "2026-12-11T06:04:11.000Z",
   "assets": [
     {
-      "name": "Holyland-0.4.2-win-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/Voicedrew11/holyland/releases/download/v0.4.2/Holyland-0.4.2-win-x64.zip",
+      "name": "Holyland-0.4.3-win-x64.zip",
+      "size": 150581070,
+      "digest": "sha256:c64be98f4317badadecfce76bfe00e7cf0599632e2f257d730b17feeb3b24aa6",
+      "browser_download_url": "https://github.com/Voicedrew11/holyland/releases/download/v0.4.3/Holyland-0.4.3-win-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Holyland-0.4.3-x86_64.AppImage",
+      "size": 184252920,
+      "digest": "sha256:a463c01aeae0e952d02b9fa5a0ed70fcb0db123de852ecb674f11d38ede43da9",
+      "browser_download_url": "https://github.com/Voicedrew11/holyland/releases/download/v0.4.3/Holyland-0.4.3-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "Holyland-0.4.3-macos-arm64.zip",
+      "size": 65665112,
+      "digest": "sha256:a8dd5723d9dfe237c7293fad21b6663a1b6a3ea2314d32e6e12a4577d996dc4c",
+      "browser_download_url": "https://github.com/Voicedrew11/holyland/releases/download/v0.4.3/Holyland-0.4.3-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0d4b5747c060a67a3d4d098e3c600caaabaa1142970b4dd7756b8d62ac06eaa1\"",
+    "fetched_at": "2026-12-11T07:43:18.033Z",
+    "description": "AI driven attempt at porting King's Field: The Ancient City (SLUS-20318) to PC with a variety of improvements",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-11T07:41:12.000Z",
+    "archived": false
+  }
 }

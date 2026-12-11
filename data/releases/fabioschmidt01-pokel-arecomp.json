@@ -1,18 +1,35 @@
 {
   "repository": "fabioschmidt01/PokeL-ARecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"600cbd133602452c1a3768148ca4fbf6dfc23ddcccbbd97fec873f061e06345a\"",
+  "fetched_at": "2026-12-11T13:09:27.622Z",
   "tag_name": "v0.27.3",
-  "name": "v0.27.3",
+  "name": "PokeL-ARecomp v0.27.3",
   "published_at": "2026-12-06T14:46:49.000Z",
   "assets": [
     {
       "name": "PokeL-ARecomp-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 257608243,
+      "digest": "sha256:ab6dcd1467dcd3650ad5977758020fec63fc760d6dc45326ea8c101516ba3cee",
       "browser_download_url": "https://github.com/fabioschmidt01/PokeL-ARecomp/releases/download/v0.27.3/PokeL-ARecomp-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "PokeL-ARecomp-v0.27.3-linux-x86_64.AppImage",
+      "size": 196655608,
+      "digest": "sha256:bbe462fbe8245fa8ba24d744e5f228624c0bed0e7c2f6d1e3164258cbc8f780a",
+      "browser_download_url": "https://github.com/fabioschmidt01/PokeL-ARecomp/releases/download/v0.27.3/PokeL-ARecomp-v0.27.3-linux-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"3ee45b817baab8d19113ab0552286e5690d45a2f505f70dc3c5accefec0a7a23\"",
+    "fetched_at": "2026-12-11T07:29:09.750Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-06T14:34:24.000Z",
+    "archived": false
+  }
 }

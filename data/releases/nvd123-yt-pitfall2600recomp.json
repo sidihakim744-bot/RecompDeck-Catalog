@@ -1,32 +1,42 @@
 {
   "repository": "nvd123-YT/Pitfall2600Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"fc6b250735b5a9b1725bfcc7ee51dac8ddf5c1aecaba270c91c1250457558f02\"",
+  "fetched_at": "2026-12-11T13:12:19.329Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "Pitfall! Atari 2600 Recomp v1.0",
   "published_at": "2026-12-10T14:10:55.000Z",
   "assets": [
     {
       "name": "Pitfall-2600-Recomp-v1.0-windows-x64.exe",
-      "size": null,
-      "digest": null,
+      "size": 3015168,
+      "digest": "sha256:d2fe0d890a1a2ead0c390f7f5cbfa1e81941251cf686232ac3b3a99e542ec911",
       "browser_download_url": "https://github.com/nvd123-YT/Pitfall2600Recomp/releases/download/v1.0/Pitfall-2600-Recomp-v1.0-windows-x64.exe",
       "platform": "windows"
     },
     {
       "name": "Pitfall-2600-Recomp-v1.0-linux-x86_64.AppImage",
-      "size": null,
-      "digest": null,
+      "size": 2755064,
+      "digest": "sha256:5b159f30fb902c37faa9596ecd522e670f59c99d7333ed8e20e921c302210c09",
       "browser_download_url": "https://github.com/nvd123-YT/Pitfall2600Recomp/releases/download/v1.0/Pitfall-2600-Recomp-v1.0-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "Pitfall-2600-Recomp-v1.0-macos-arm64.dmg",
-      "size": null,
-      "digest": null,
+      "size": 1819297,
+      "digest": "sha256:f1ec86642099b88d981a0e311a6996496305d338536967f7e13e7634f38353b2",
       "browser_download_url": "https://github.com/nvd123-YT/Pitfall2600Recomp/releases/download/v1.0/Pitfall-2600-Recomp-v1.0-macos-arm64.dmg",
       "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"6bab056153804aa0c6a2eb1caaf86366c34319a697465a4f81f01e3473efffa6\"",
+    "fetched_at": "2026-12-11T07:36:21.187Z",
+    "description": "PITFALL! Fall in a Pit!",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-12-10T14:10:54.000Z",
+    "archived": false
+  }
 }

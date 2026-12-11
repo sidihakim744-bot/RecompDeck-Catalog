@@ -1,10 +1,32 @@
 {
   "repository": "Dyotson/RecompiledHaloReach",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T07:28:34.166Z",
   "tag_name": null,
   "name": null,
   "published_at": null,
   "assets": [],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"722ba89c3424e708ed2536149585479900dff17572cebbd843d2c628b2db3533\"",
+    "fetched_at": "2026-12-11T07:28:34.166Z",
+    "description": "Native PC port of Halo: Reach (Xbox 360) via static recompilation with ReXGlue. No game code or assets included - bring your own copy.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "decompilation",
+      "halo",
+      "halo-reach",
+      "reverse-engineering",
+      "static-recompilation",
+      "xbox360"
+    ],
+    "pushed_at": "2026-10-12T18:45:56.000Z",
+    "archived": false
+  },
+  "error": {
+    "at": "2026-12-11T07:28:34.166Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
+  }
 }

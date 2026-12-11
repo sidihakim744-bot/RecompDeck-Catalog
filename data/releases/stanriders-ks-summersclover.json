@@ -1,18 +1,31 @@
 {
   "repository": "stanriders/ks-summersclover",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"a81445e108eddc7d9fd2a00eab63f10d0c598f71f57d122df8698ab6e41b4bea\"",
+  "fetched_at": "2026-12-11T13:14:05.017Z",
   "tag_name": "v1.2",
-  "name": "v1.2",
+  "name": "Summer's Clover v1.2",
   "published_at": "2015-06-01T22:59:05.000Z",
   "assets": [
     {
       "name": "ks-summersclover-v12-release.zip",
-      "size": null,
+      "size": 174384815,
       "digest": null,
       "browser_download_url": "https://github.com/stanriders/ks-summersclover/releases/download/v1.2/ks-summersclover-v12-release.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"fdd5a04e8d7d4477db9d02931aba097f2c90bf3c349497ebdfb4a9f252f4bc40\"",
+    "fetched_at": "2026-12-11T07:40:43.013Z",
+    "description": "Katawa Shoujo: Summer's Clover",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "katawa-shoujo",
+      "visual-novel"
+    ],
+    "pushed_at": "2017-06-15T17:21:54.000Z",
+    "archived": true
+  }
 }

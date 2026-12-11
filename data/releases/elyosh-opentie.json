@@ -1,18 +1,42 @@
 {
   "repository": "elyosh/OpenTIE",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"08f7435c49695f0a76c1915c493044ad851ee8ee7822b9989dab93c69a619a45\"",
+  "fetched_at": "2026-12-11T13:09:21.067Z",
   "tag_name": "v0.0.7",
-  "name": "v0.0.7",
+  "name": "OpenTIE v0.0.7",
   "published_at": "2026-10-04T17:49:52.000Z",
   "assets": [
     {
       "name": "opentie-0.0.7-windows-x86_64-release.zip",
-      "size": null,
-      "digest": null,
+      "size": 15004783,
+      "digest": "sha256:1943eeb5192b70d032c1298386862ad159f2e2643071fb4b998a72bd93e1138f",
       "browser_download_url": "https://github.com/elyosh/OpenTIE/releases/download/v0.0.7/opentie-0.0.7-windows-x86_64-release.zip",
       "platform": "windows"
+    },
+    {
+      "name": "opentie-0.0.7-linux-x86_64-release.tar.xz",
+      "size": 4624284,
+      "digest": "sha256:f68230a698f2a4a70ccf00d0dd9575e26a9f6da6ffcda00499a0c0605b286e63",
+      "browser_download_url": "https://github.com/elyosh/OpenTIE/releases/download/v0.0.7/opentie-0.0.7-linux-x86_64-release.tar.xz",
+      "platform": "linux"
+    },
+    {
+      "name": "opentie-0.0.7-macos-arm64-release.dmg",
+      "size": 6418063,
+      "digest": "sha256:8c45af5165e85be56864c4ca60afe81fa4601c61193af0094921f5913d0839f1",
+      "browser_download_url": "https://github.com/elyosh/OpenTIE/releases/download/v0.0.7/opentie-0.0.7-macos-arm64-release.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"371ba0d4968ae45a98f663e7f5e4d1e385a3127f58954839202432784641f1f4\"",
+    "fetched_at": "2026-12-11T07:28:52.751Z",
+    "description": null,
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-04T17:43:13.000Z",
+    "archived": false
+  }
 }

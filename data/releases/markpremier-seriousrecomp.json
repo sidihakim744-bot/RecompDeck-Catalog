@@ -1,18 +1,28 @@
 {
   "repository": "MarkPremier/SeriousRecomp",
   "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "fetched_at": "2026-12-11T13:11:27.014Z",
   "tag_name": "v0.1.9-beta",
-  "name": "v0.1.9-beta",
+  "name": "Beta v0.1.9",
   "published_at": "2026-11-29T03:35:40.000Z",
   "assets": [
     {
       "name": "SeriousRecomp-Beta-v0.1.9.zip",
-      "size": null,
-      "digest": null,
+      "size": 13058319,
+      "digest": "sha256:1cb615b01bc1e5c45ba17a5bb0251fdfad9be436fb660f032c48a6223b374a45",
       "browser_download_url": "https://github.com/MarkPremier/SeriousRecomp/releases/download/v0.1.9-beta/SeriousRecomp-Beta-v0.1.9.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"940917d3d581af8303e9d18b091a8f1d8dde93e96bbe86503bd434a3f88b1b3b\"",
+    "fetched_at": "2026-12-11T07:34:09.527Z",
+    "description": "Static recompilation of Serious Sam (Xbox, 2002) to native PC",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T03:35:40.000Z",
+    "archived": false
+  }
 }

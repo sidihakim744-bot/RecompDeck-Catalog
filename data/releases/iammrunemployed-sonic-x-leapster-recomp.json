@@ -1,18 +1,28 @@
 {
   "repository": "IamMrUnemployed/sonic-x-leapster-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"c4ac1dbda8b936887cba0718aadfcba32dd0560173314f80963a551e2e595f93\"",
+  "fetched_at": "2026-12-11T13:10:08.950Z",
   "tag_name": "windows",
-  "name": "windows",
+  "name": "Sonic X (Leapster) | RecompStore Windows build",
   "published_at": "2026-11-07T20:01:04.000Z",
   "assets": [
     {
       "name": "Sonic-X-Leapster-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 5977759,
+      "digest": "sha256:61f6b32bebee30f6c3fd5d3c35eea283fb50de463de66fc67e38a5ed014baa90",
       "browser_download_url": "https://github.com/IamMrUnemployed/sonic-x-leapster-recomp/releases/download/windows/Sonic-X-Leapster-Windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"60d3c7cce4c612edcb8100dd0a805c9ca22159e1f429b769846a5524446761d8\"",
+    "fetched_at": "2026-12-11T07:30:58.861Z",
+    "description": "Unofficial Sonic X Leapster recompilation for Windows x64. RecompStore edition; requires your own game data.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-07T20:01:03.000Z",
+    "archived": false
+  }
 }

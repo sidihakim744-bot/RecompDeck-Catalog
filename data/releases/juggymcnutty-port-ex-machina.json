@@ -1,18 +1,44 @@
 {
   "repository": "JuggyMcNutty/port-ex-machina",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"061c9c6446b281e8f3b1a67c573b6bb51fbe25c12760cc61ff671828a6359cc8\"",
+  "fetched_at": "2026-12-11T13:10:43.966Z",
   "tag_name": "2026.12.04-012d54d4",
   "name": "2026.12.04-012d54d4",
   "published_at": "2026-12-04T16:10:34.000Z",
   "assets": [
     {
       "name": "DX-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13895625,
+      "digest": "sha256:3f9edd135cbb17283007d85d03fb4fc9f3aec63f7fda45ad914331a7f8bafd11",
       "browser_download_url": "https://github.com/JuggyMcNutty/port-ex-machina/releases/download/2026.12.04-012d54d4/DX-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "DX-linux-aarch64.tar.gz",
+      "size": 15967397,
+      "digest": "sha256:9f3bf84681b33a594cbdf9dfded847a87d249faf1c396bdfc2c55615db7c76da",
+      "browser_download_url": "https://github.com/JuggyMcNutty/port-ex-machina/releases/download/2026.12.04-012d54d4/DX-linux-aarch64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"e03ca5525fabd48a25392bfc71309f8aa11103df74a64320ed3fcae365fa21c2\"",
+    "fetched_at": "2026-12-11T07:32:25.439Z",
+    "description": "Deus Ex on Linux, Windows and game consoles, on our own engine and launcher.",
+    "homepage": null,
+    "license": "Zlib",
+    "topics": [
+      "deus-ex",
+      "game-port",
+      "handheld",
+      "linux-gaming",
+      "trimui-smart-pro",
+      "unreal-engine-1",
+      "vulkan",
+      "xbox-360"
+    ],
+    "pushed_at": "2026-12-04T16:14:17.000Z",
+    "archived": false
+  }
 }

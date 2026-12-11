@@ -1,18 +1,36 @@
 {
   "repository": "navasemanuel-lab/TimeSplitters-2-XBERecomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"9bc02c6db5d3adfe86dee89b8f7419a39088be055dc941d06621d61012daaa78\"",
+  "fetched_at": "2026-12-11T13:12:05.495Z",
   "tag_name": "v1.1",
   "name": "v1.1",
   "published_at": "2026-11-16T16:46:39.000Z",
   "assets": [
     {
       "name": "TS2.zip",
-      "size": null,
-      "digest": null,
+      "size": 37217653,
+      "digest": "sha256:c1a61db2d053092df6e11d7754fa9f0317bc76bed2869a736c6b494c5797c9b5",
       "browser_download_url": "https://github.com/navasemanuel-lab/TimeSplitters-2-XBERecomp/releases/download/v1.1/TS2.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"f60e407b0e11573f3786dc6065e8d12473503644d3c1104e0e6cbc135ed42759\"",
+    "fetched_at": "2026-12-11T07:35:46.260Z",
+    "description": "An unofficial original Xbox PC port of TimeSplitters 2(2002) via XBERecomp.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "port",
+      "recomp",
+      "recompilation",
+      "timesplitters",
+      "timesplitters-2",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-11-16T21:24:20.000Z",
+    "archived": false
+  }
 }

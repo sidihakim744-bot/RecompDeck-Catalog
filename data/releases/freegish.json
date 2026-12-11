@@ -1,18 +1,31 @@
 {
   "repository": "freegish/freegish",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"3da6a8f7553db9a4eaeed0eaf99310315810a170fded0b90cc4bec186e09de6a\"",
+  "fetched_at": "2026-12-11T13:09:35.038Z",
   "tag_name": "v2.0.0",
   "name": "v2.0.0",
   "published_at": "2026-08-13T02:54:46.000Z",
   "assets": [
     {
       "name": "v2.0.0.zip",
-      "size": null,
-      "digest": null,
+      "size": 16631366,
+      "digest": "sha256:93315ecfd56ce92224a1304e3c8c55fa3f7515053f0088596c990bcdbfebccf5",
       "browser_download_url": "https://github.com/freegish/freegish/releases/download/v2.0.0/v2.0.0.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"36a95b53f7ec547febc28b97d0fd1a7abb4ae5975b5bde021c6d4493feacc72a\"",
+    "fetched_at": "2026-12-11T07:29:28.169Z",
+    "description": "A free version of the game Gish",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "gish",
+      "sdl2"
+    ],
+    "pushed_at": "2026-12-05T13:32:44.000Z",
+    "archived": false
+  }
 }

@@ -1,25 +1,35 @@
 {
   "repository": "dalves408/nhlhitz2003recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"966e3314ced5173fa12244a340707080e525a90c8a343a99ac920d93c3dc2685\"",
+  "fetched_at": "2026-12-11T13:08:43.174Z",
   "tag_name": "v1.0.3",
-  "name": "v1.0.3",
+  "name": "NHL Hitz 2003 1.0.3 — Windows and Linux",
   "published_at": "2026-11-05T10:11:27.000Z",
   "assets": [
     {
       "name": "NHLHitz2003-1.0.3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 13773438,
+      "digest": "sha256:6ad05001bb1072c4f32c4f45141802113cd20387a6df10f44ec233c2144d4fdd",
       "browser_download_url": "https://github.com/dalves408/nhlhitz2003recomp/releases/download/v1.0.3/NHLHitz2003-1.0.3-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "NHLHitz2003-1.0.3-Linux-x64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 9079309,
+      "digest": "sha256:39d555f1a7d0f25cb5b5b2f06bf375ff5698c82bf0d1e69a1bc013ab56ddf608",
       "browser_download_url": "https://github.com/dalves408/nhlhitz2003recomp/releases/download/v1.0.3/NHLHitz2003-1.0.3-Linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"7aa822e1e8627f10fa0364a69dae4913b5dbbdd221b0f62dac771aa5ffe4a81c\"",
+    "fetched_at": "2026-12-11T07:27:23.794Z",
+    "description": "NHL Hitz 2003 (Xbox) statically recompiled to native Windows x64: x86 XBE lifted to C with xboxrecomp, D3D11/XAudio2/XInput runtime. Work in progress, no game data included.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-07T02:35:23.000Z",
+    "archived": false
+  }
 }

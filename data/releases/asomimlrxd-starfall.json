@@ -1,18 +1,28 @@
 {
   "repository": "asomimlrxd/Starfall",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
-  "tag_name": "v0.1.3",
-  "name": "v0.1.3",
-  "published_at": "2026-12-08T21:33:54.000Z",
+  "etag": "W/\"3f24d30008f5463080c21323dfba98b09d69c030909493bccf9f6059f4705c38\"",
+  "fetched_at": "2026-12-11T13:07:54.720Z",
+  "tag_name": "v0.1.4",
+  "name": "Starfall v0.1.4",
+  "published_at": "2026-12-11T04:37:12.000Z",
   "assets": [
     {
-      "name": "Starfall-0.1.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/asomimlrxd/Starfall/releases/download/v0.1.3/Starfall-0.1.3-windows-x64.zip",
+      "name": "Starfall-0.1.4-windows-x64.zip",
+      "size": 23395678,
+      "digest": "sha256:0c0829277d8a68ca608e189bc8b4ccdab31657ca4fb19d68b5c870289d920e77",
+      "browser_download_url": "https://github.com/asomimlrxd/Starfall/releases/download/v0.1.4/Starfall-0.1.4-windows-x64.zip",
       "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1ebeff3dd39a2ae85862b5b869d2f16201986a29550d935ffdc5f126b9a01f8f\"",
+    "fetched_at": "2026-12-11T07:25:22.520Z",
+    "description": "Starfall: a fork of Liftoff, the native PC port of Orbitals (Switch 2), built by static recompilation from your own copy. No game files included.",
+    "homepage": null,
+    "license": "AGPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T04:47:17.000Z",
+    "archived": false
+  }
 }

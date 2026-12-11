@@ -1,18 +1,35 @@
 {
   "repository": "bertibertig/Amped2-Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"955bd536036c902cc33194722293fcbd5ddf27383e93fd3f2e586fa97127290d\"",
+  "fetched_at": "2026-12-11T13:08:03.513Z",
   "tag_name": "v0.2.0",
-  "name": "v0.2.0",
+  "name": "Amped2-Recomp v0.2.0",
   "published_at": "2026-10-21T01:28:37.000Z",
   "assets": [
     {
       "name": "Amped2-Recomp-v0.2.0-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 9881710,
+      "digest": "sha256:da7eb844a6736a42b88a048875f60eeaaab863b76b8e1ad3e5ff0e2c1d2db7f0",
       "browser_download_url": "https://github.com/bertibertig/Amped2-Recomp/releases/download/v0.2.0/Amped2-Recomp-v0.2.0-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Amped2-Recomp-v0.2.0-linux-x86_64.tar.gz",
+      "size": 11695323,
+      "digest": "sha256:92b9025d3fb49173b48a92cee19b71ac0181774c1ff5bc7996a8b40c3807764c",
+      "browser_download_url": "https://github.com/bertibertig/Amped2-Recomp/releases/download/v0.2.0/Amped2-Recomp-v0.2.0-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b4ddebc92b348c350cd67573e6a746aaca9e561a68c493a439d8ebda1825c68a\"",
+    "fetched_at": "2026-12-11T07:25:45.417Z",
+    "description": "Static recompilation of Amped 2 (original Xbox) to a native PC port with xboxrecomp",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-10-21T17:05:19.000Z",
+    "archived": false
+  }
 }

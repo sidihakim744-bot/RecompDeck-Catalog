@@ -1,18 +1,47 @@
 {
   "repository": "petarov/saboteur2",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"58ded33cf40358dd12c7e7fec619fa4b16fac36ad8fc29f059f52413f2b030b6\"",
+  "fetched_at": "2026-12-11T13:12:50.718Z",
   "tag_name": "1.1",
-  "name": "1.1",
+  "name": "Saboteur II v1.1",
   "published_at": "2026-10-18T09:04:35.000Z",
   "assets": [
     {
       "name": "saboteur2-1.1-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 814017,
+      "digest": "sha256:82d2315e41c4499f0c862d67fd5b74a39bbb059d40e21ba05839caae64be92cc",
       "browser_download_url": "https://github.com/petarov/saboteur2/releases/download/1.1/saboteur2-1.1-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "saboteur2-1.1-linux-x86_64.tar.gz",
+      "size": 92289,
+      "digest": "sha256:9c1002934fc5b89400fd550eb6b400a37a67d1feb0ea9dcebbc1b08d75fd86c6",
+      "browser_download_url": "https://github.com/petarov/saboteur2/releases/download/1.1/saboteur2-1.1-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"761b1cab1cbf1f788c4ba44ee38a2cb560f87463a79f409597a16f71edad11c6\"",
+    "fetched_at": "2026-12-11T07:37:38.452Z",
+    "description": "A recompilation of Saboteur II: Avenging Angel (1987) from its original DOS executable to x86_64 platforms",
+    "homepage": "https://petarov.github.io/saboteur2/",
+    "license": "Unlicense",
+    "topics": [
+      "dos-game",
+      "dos-games",
+      "dosgame",
+      "ninja-game",
+      "pc-port",
+      "pcrecomp",
+      "recomp",
+      "recompilation",
+      "retrogame",
+      "retrogaming",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-10-18T18:53:59.000Z",
+    "archived": false
+  }
 }

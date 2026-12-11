@@ -1,18 +1,41 @@
 {
   "repository": "DahSidiAbdallah/ConkerBFDReloaded",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"5792ec29472699862e6c64aea0139817a85f3b61e0d277296148ac0528b56757\"",
+  "fetched_at": "2026-12-11T13:08:41.627Z",
   "tag_name": "v1.4.8",
-  "name": "v1.4.8",
+  "name": "Conker's Bad Fur Day: Reloaded 1.4.8",
   "published_at": "2026-12-03T10:44:23.000Z",
   "assets": [
     {
       "name": "ConkerBFDReloaded-v1.4.8-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 41242140,
+      "digest": "sha256:a59871184c075ac443d18fb8e277501dcd6a73a0da499b79aa104cfcb3a948c0",
       "browser_download_url": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/download/v1.4.8/ConkerBFDReloaded-v1.4.8-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "ConkerBFDReloaded-v1.4.8-Linux.tar.gz",
+      "size": 43674796,
+      "digest": "sha256:32397085187bda07dc0c01c837454a665c2dfb62c5c108ce6e10929090c51474",
+      "browser_download_url": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/download/v1.4.8/ConkerBFDReloaded-v1.4.8-Linux.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"c28aee0273123aade512661e6cdc05e6c92996d387d285063293551e42dc0ebf\"",
+    "fetched_at": "2026-12-11T07:27:19.692Z",
+    "description": "Conker's Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode (widescreen, smooth frame rate, free camera).",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "conker",
+      "n64",
+      "n64recomp",
+      "recompilation",
+      "rt64"
+    ],
+    "pushed_at": "2026-12-03T10:44:04.000Z",
+    "archived": false
+  }
 }

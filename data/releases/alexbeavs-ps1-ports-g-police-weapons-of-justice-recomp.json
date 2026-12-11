@@ -1,18 +1,42 @@
 {
   "repository": "alexbeavs-ps1-ports/g-police-weapons-of-justice-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"41f1b18f92fd4748da9c32e980964484427cb35a2835d082b4eb54cbd1a133b3\"",
+  "fetched_at": "2026-12-11T13:07:34.670Z",
   "tag_name": "v0.1.3",
   "name": "v0.1.3",
   "published_at": "2026-11-15T17:40:37.000Z",
   "assets": [
     {
       "name": "gpoliceweaponsofjustice-0.1.3-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47746115,
+      "digest": "sha256:df1fabe1107dcbc45cbf68574d35ecdee976eb2cdb300ee25eba7c6afcf5ea32",
       "browser_download_url": "https://github.com/alexbeavs-ps1-ports/g-police-weapons-of-justice-recomp/releases/download/v0.1.3/gpoliceweaponsofjustice-0.1.3-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "gpoliceweaponsofjustice-0.1.3-linux-x64.zip",
+      "size": 45633564,
+      "digest": "sha256:1b195d3e11df9edc78ab7422bded8f5125e372dbee3587b5d0dd1aa4c21e829c",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/g-police-weapons-of-justice-recomp/releases/download/v0.1.3/gpoliceweaponsofjustice-0.1.3-linux-x64.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "gpoliceweaponsofjustice-0.1.3-macos-arm64.zip",
+      "size": 43991039,
+      "digest": "sha256:e209ae40d25057112f32775a18e72eb822de04ef216a594ad8939b8211e87fde",
+      "browser_download_url": "https://github.com/alexbeavs-ps1-ports/g-police-weapons-of-justice-recomp/releases/download/v0.1.3/gpoliceweaponsofjustice-0.1.3-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5edaa4feaca51615feebcb260bad88a1d63dc8b28106e5647e1a28525ac6b002\"",
+    "fetched_at": "2026-12-11T07:24:35.033Z",
+    "description": "Static recompilation of G-Police: Weapons of Justice (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-15T23:21:02.000Z",
+    "archived": false
+  }
 }

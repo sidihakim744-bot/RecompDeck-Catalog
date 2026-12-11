@@ -1,18 +1,42 @@
 {
   "repository": "second-save/icarus-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"b1be8d1d045cdb2f552372451c0ad15684891fdc2f86427d519d6440324a497b\"",
+  "fetched_at": "2026-12-11T13:13:39.527Z",
   "tag_name": "v1.0",
-  "name": "v1.0",
+  "name": "Icarus v1.0 — Recomp by Second Save",
   "published_at": "2026-11-04T04:03:05.000Z",
   "assets": [
     {
       "name": "Icarus-Windows.zip",
-      "size": null,
-      "digest": null,
+      "size": 3449668,
+      "digest": "sha256:8bec341a0e6133db7f86af8c6bf4346a43b6ee3832af46f6f6c8f85c3720ee74",
       "browser_download_url": "https://github.com/second-save/icarus-recomp/releases/download/v1.0/Icarus-Windows.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Icarus-Linux-x86_64.tar.gz",
+      "size": 3471564,
+      "digest": "sha256:94ae9222688fbe8ec77a6a6317d65504d624e7dd9498f0461733d7c4da51e2b2",
+      "browser_download_url": "https://github.com/second-save/icarus-recomp/releases/download/v1.0/Icarus-Linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "Icarus-macOS.zip",
+      "size": 5614911,
+      "digest": "sha256:676fe7f39d3cb81ad078c36cc0f4503cae5ef2b781c0cb615fae5577fbca9763",
+      "browser_download_url": "https://github.com/second-save/icarus-recomp/releases/download/v1.0/Icarus-macOS.zip",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ae90e1b77c37f022c88910672e7415b6e7c6daa107f7508f467573752db722b4\"",
+    "fetched_at": "2026-12-11T07:39:40.060Z",
+    "description": "Static recompilation of the 1998 RPG Icarus: Sanctuary of the Gods (Droiyan) to native macOS / Linux / Windows via SDL3. Bring your own discs.",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-04T04:03:04.000Z",
+    "archived": false
+  }
 }

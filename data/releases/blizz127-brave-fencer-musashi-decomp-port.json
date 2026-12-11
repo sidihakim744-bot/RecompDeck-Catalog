@@ -1,18 +1,35 @@
 {
   "repository": "Blizz127/Brave-Fencer-Musashi-decomp-port",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"32adb9f2e062c1df616d594d3b6ca8f6833b2b1c639866f6f00a5c0944ae4eb6\"",
+  "fetched_at": "2026-12-11T13:08:07.833Z",
   "tag_name": "bfm-desktop-524cecda1",
-  "name": "bfm-desktop-524cecda1",
+  "name": "Brave Fencer Musashi desktop preview 524cecda1",
   "published_at": "2026-11-29T00:10:54.000Z",
   "assets": [
     {
       "name": "bfm-524cecda1-windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 1640400,
+      "digest": "sha256:83ed3e50fa739e3c9b0696ea4629cecd206f9258fd85bdef32615a84f1547e9c",
       "browser_download_url": "https://github.com/Blizz127/Brave-Fencer-Musashi-decomp-port/releases/download/bfm-desktop-524cecda1/bfm-524cecda1-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "bfm-524cecda1-linux-x86_64.tar.gz",
+      "size": 1943530,
+      "digest": "sha256:c037ea72909a0906f2381db531b60edad257b955237304985da467f606a788f0",
+      "browser_download_url": "https://github.com/Blizz127/Brave-Fencer-Musashi-decomp-port/releases/download/bfm-desktop-524cecda1/bfm-524cecda1-linux-x86_64.tar.gz",
+      "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"622619298b2aecac1769cd2d5917283d74ffa955fc4065caff3fa1c26707cb7b\"",
+    "fetched_at": "2026-12-11T07:25:56.553Z",
+    "description": null,
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "pushed_at": "2026-11-29T07:34:15.000Z",
+    "archived": false
+  }
 }

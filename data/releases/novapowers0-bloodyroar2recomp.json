@@ -1,25 +1,44 @@
 {
   "repository": "novapowers0/BloodyRoar2Recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8bff2c4e8139f5aba19da55d943d9b52071454532646f305ef81f9d239c3f548\"",
+  "fetched_at": "2026-12-11T13:12:16.302Z",
   "tag_name": "v0.7.1",
-  "name": "v0.7.1",
+  "name": "Bloody Roar II Recompiled v0.7.1",
   "published_at": "2026-09-26T09:39:14.000Z",
   "assets": [
     {
-      "name": "BloodyRoar2-v0.7.1.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/novapowers0/BloodyRoar2Recomp/releases/download/v0.7.1/BloodyRoar2-v0.7.1.zip",
+      "name": "BloodyRoar2-linux-x64-0.7.1.zip",
+      "size": 19640058,
+      "digest": "sha256:19892a26be947eef2fc21a7ed47bd8e7c239f26f5aa5968da84c66595a72f551",
+      "browser_download_url": "https://github.com/novapowers0/BloodyRoar2Recomp/releases/download/v0.7.1/BloodyRoar2-linux-x64-0.7.1.zip",
       "platform": "windows"
     },
     {
-      "name": "BloodyRoar2-linux-x64-0.7.1.zip",
-      "size": null,
-      "digest": null,
-      "browser_download_url": "https://github.com/novapowers0/BloodyRoar2Recomp/releases/download/v0.7.1/BloodyRoar2-linux-x64-0.7.1.zip",
-      "platform": "linux"
+      "name": "BloodyRoar2-v0.7.1.zip",
+      "size": 20650840,
+      "digest": "sha256:745c2ae512a37b6a02087b418710ba92833c900393b133293fde54269aefd779",
+      "browser_download_url": "https://github.com/novapowers0/BloodyRoar2Recomp/releases/download/v0.7.1/BloodyRoar2-v0.7.1.zip",
+      "platform": "windows"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0852d60ffa15ff05712ae4260ab7689d578957f5433d4b156342494f4fe2239c\"",
+    "fetched_at": "2026-12-11T07:36:13.421Z",
+    "description": "PSX recompilation of Bloody Roar II (SLES-01722 EU / SCUS-94424 USA). Anti-copyright: bring your own disc. Dual-region builds, from-scratch widescreen + curated mods.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "bloody-roar-2",
+      "native-pc-port",
+      "playstation",
+      "ps1",
+      "psx",
+      "recomp",
+      "static-recompilation",
+      "widescreen"
+    ],
+    "pushed_at": "2026-10-13T00:41:10.000Z",
+    "archived": false
+  }
 }

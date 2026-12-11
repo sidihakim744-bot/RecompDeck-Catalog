@@ -1,18 +1,48 @@
 {
   "repository": "CorsixTH/CorsixTH",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"f1e896bd7f7578bf0a5fca44e45a5d043d722ec4d423e332242490319cd1eab6\"",
+  "fetched_at": "2026-12-11T13:08:34.508Z",
   "tag_name": "v0.70.3",
-  "name": "v0.70.3",
+  "name": "CorsixTH 0.70.3",
   "published_at": "2026-11-22T12:33:02.000Z",
   "assets": [
     {
       "name": "CorsixTH-v0.70.3-Windows-x64.zip",
-      "size": null,
-      "digest": null,
+      "size": 32838540,
+      "digest": "sha256:b9a741f43c54fdb1df7786b123e31d72ed1478cd8141a26f4402d17b9ee80bf6",
       "browser_download_url": "https://github.com/CorsixTH/CorsixTH/releases/download/v0.70.3/CorsixTH-v0.70.3-Windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "CorsixTH-v0.70.3-x86_64.AppImage",
+      "size": 82872824,
+      "digest": "sha256:399af964a58477e5b207de6473b7c8a96f47a6d6da9406b08c4ea0d9818304cf",
+      "browser_download_url": "https://github.com/CorsixTH/CorsixTH/releases/download/v0.70.3/CorsixTH-v0.70.3-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "CorsixTH-0.70.3.dmg",
+      "size": 99645666,
+      "digest": "sha256:eb92be1ad1703790721b3474627540a40e126d080f43b1437cbc28064e521804",
+      "browser_download_url": "https://github.com/CorsixTH/CorsixTH/releases/download/v0.70.3/CorsixTH-0.70.3.dmg",
+      "platform": "macos"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"0e4623cc936fbc92618e343768d6ea0d3f4894f4701323e380aaa7145ec91286\"",
+    "fetched_at": "2026-12-11T07:27:03.394Z",
+    "description": "Open source clone of Theme Hospital",
+    "homepage": "https://corsixth.com",
+    "license": null,
+    "topics": [
+      "game",
+      "opensource",
+      "remake",
+      "strategy-game",
+      "theme-hospital"
+    ],
+    "pushed_at": "2026-12-11T02:34:12.000Z",
+    "archived": false
+  }
 }

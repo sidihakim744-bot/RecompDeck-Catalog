@@ -1,25 +1,41 @@
 {
   "repository": "rashevskyv/cvhd-recomp",
-  "etag": null,
-  "fetched_at": "2026-12-10T21:33:56.000Z",
+  "etag": "W/\"8c77f8a179e7c60918628294ff17a9de42f3de1d2f428e5df2766d04bb8b6d93\"",
+  "fetched_at": "2026-12-11T13:13:13.032Z",
   "tag_name": "v0.316.7794b47",
-  "name": "v0.316.7794b47",
+  "name": "Castlevania HD 0.316 (test build): Switch, Windows, Linux",
   "published_at": "2026-12-09T20:06:43.000Z",
   "assets": [
     {
       "name": "cvhd-0.316.7794b47-windows-x86_64.zip",
-      "size": null,
-      "digest": null,
+      "size": 47542801,
+      "digest": "sha256:9914658ca48f91beab914fd03cde79569f2b689fd9aa5f99c7ec92f507c65fb5",
       "browser_download_url": "https://github.com/rashevskyv/cvhd-recomp/releases/download/v0.316.7794b47/cvhd-0.316.7794b47-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "cvhd-0.316.7794b47-linux-x86_64.tar.gz",
-      "size": null,
-      "digest": null,
+      "size": 32429955,
+      "digest": "sha256:abeca4fc54b92b98b35acab40954fd2840f1fb38fa98aa78b79abcf81ab08a73",
       "browser_download_url": "https://github.com/rashevskyv/cvhd-recomp/releases/download/v0.316.7794b47/cvhd-0.316.7794b47-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
-  "source": "upstream-import"
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b55efad32869e22f20f9bebab8c3a15e8a462bca081bd6ad34aba1c8728c18fa\"",
+    "fetched_at": "2026-12-11T07:38:35.488Z",
+    "description": "Castlevania: Harmony of Despair (Xbox 360) on Nintendo Switch: static recompilation (ReXGlue) + deko3d renderer. Experimental, ~40 fps, no multiplayer. No game data included.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "castlevania",
+      "homebrew",
+      "nintendo-switch",
+      "static-recompilation",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-09T20:06:43.000Z",
+    "archived": false
+  }
 }
