@@ -1,0 +1,49 @@
+{
+  "repository": "sawtoothcurtis/OpenXIII",
+  "etag": "W/\"eac4a39512b1772163ee88c54daabd0feeebbadb0d35da727dc6c37c8e71f4c6\"",
+  "fetched_at": "2026-12-12T23:16:59.998Z",
+  "tag_name": "v0.1.10",
+  "name": "OpenXIII 0.1.10",
+  "published_at": "2026-12-11T19:57:47.000Z",
+  "assets": [
+    {
+      "name": "OpenXIII-Classic-windows.zip",
+      "size": 9017272,
+      "digest": "sha256:9cd62f68c271fc5d7a70a60f7c632d87b9e979746307125ab0c9661e18786ffe",
+      "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.10/OpenXIII-Classic-windows.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "OpenXIII-Enhanced-windows.zip",
+      "size": 12638834,
+      "digest": "sha256:6c81488fb68993c54569419e62ceabe3034dcff4c8ab5e30f4c65dd267de176c",
+      "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.10/OpenXIII-Enhanced-windows.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "OpenXIII-Classic-android.apk",
+      "size": 31159130,
+      "digest": "sha256:8fcd698d608e1db673b0128e3d55b695b00b376c6eac868ad8ffccdd905aa4c4",
+      "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.10/OpenXIII-Classic-android.apk",
+      "platform": "android"
+    },
+    {
+      "name": "OpenXIII-Enhanced-android.apk",
+      "size": 43513056,
+      "digest": "sha256:13652044c6687786398caceaf1300e255259473899f0e4b51e4c2ff1bd185159",
+      "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.10/OpenXIII-Enhanced-android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"023b56251a89c22b33a4e2f793ad5d6b442dd50020bf9b7256af7a3fede7c6f0\"",
+    "fetched_at": "2026-12-12T23:16:59.998Z",
+    "description": "Open-source reimplementation of XIII (2003), reverse-engineered from the original PC game. Windows and Android. Requires the original game.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-11T22:40:33.000Z",
+    "archived": false
+  }
+}

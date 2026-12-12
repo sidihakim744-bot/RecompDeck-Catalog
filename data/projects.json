@@ -398868,6 +398868,266 @@
         "upstream_url": "https://recomplauncher.com/pc-catalog.json"
       },
       "launcher": null
+    },
+    {
+      "id": "st4rwhx-resident-evil-4-native-port",
+      "name": "Nightjar",
+      "aliases": [
+        "Resident Evil 4 Native Port"
+      ],
+      "console": "gc",
+      "developer": "st4rwhx",
+      "description": "Native port of Resident Evil 4 (GameCube) built from the game's decompilation. Android, iOS and Windows.",
+      "provider": "github",
+      "repository": "st4rwhx/Resident-Evil-4-Native-Port",
+      "homepage": "https://discord.gg/AXAzExECSv",
+      "license": "CC0-1.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Resident Evil 4",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [],
+      "tags": [],
+      "players": null,
+      "downloads": null,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-04",
+      "platforms": [
+        "windows",
+        "android",
+        "ios"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "Nightjar-Native-Nightly-Windows-x64.zip"
+          ],
+          "android": [
+            "Nightjar-Native-Nightly-Android-arm64.apk"
+          ],
+          "ios": [
+            "Nightjar-Native-Nightly-iOS.ipa"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": null,
+      "source_refs": {
+        "upstream_id": null,
+        "upstream_url": null
+      },
+      "launcher": null
+    },
+    {
+      "id": "zinexda-sonic-r-android",
+      "name": "Sonic R Android",
+      "aliases": [],
+      "console": "pc",
+      "developer": "ZinexDa",
+      "description": "Native Android port of the Sonic R PC decompilation (jnmartin84), with GLES2 backend and touch controls.",
+      "provider": "github",
+      "repository": "ZinexDa/sonic-r-android",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Sonic R",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [],
+      "tags": [],
+      "players": null,
+      "downloads": null,
+      "features": [],
+      "credits": null,
+      "released": "2026-11-21",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "SonicR-release.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": null,
+      "source_refs": {
+        "upstream_id": null,
+        "upstream_url": null
+      },
+      "launcher": null
+    },
+    {
+      "id": "mokomis-open-rune",
+      "name": "Open Rune",
+      "aliases": [],
+      "console": "pc",
+      "developer": "Mokomis",
+      "description": "Native 64-bit source port and remaster of Rune Classic for Windows, Linux, macOS and Android. Original game data required.",
+      "provider": "github",
+      "repository": "Mokomis/open-rune",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Rune Classic",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [],
+      "tags": [],
+      "players": null,
+      "downloads": null,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-10",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "open-rune-*-windows-x64-client.zip"
+          ],
+          "linux": [
+            "open-rune-*-linux-x64-client.tar.gz"
+          ],
+          "macos": [
+            "open-rune-*-macos-arm64.zip"
+          ],
+          "android": [
+            "open-rune-*-android-arm64.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": null,
+      "source_refs": {
+        "upstream_id": null,
+        "upstream_url": null
+      },
+      "launcher": null
+    },
+    {
+      "id": "sawtoothcurtis-openxiii",
+      "name": "OpenXIII",
+      "aliases": [],
+      "console": "pc",
+      "developer": "sawtoothcurtis",
+      "description": "Open-source reimplementation of XIII (2003), reverse-engineered from the original PC game. Windows and Android.",
+      "provider": "github",
+      "repository": "sawtoothcurtis/OpenXIII",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "XIII",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [],
+      "tags": [],
+      "players": null,
+      "downloads": null,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-11",
+      "platforms": [
+        "windows",
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "OpenXIII-Classic-windows.zip",
+            "OpenXIII-Enhanced-windows.zip"
+          ],
+          "android": [
+            "OpenXIII-Classic-android.apk",
+            "OpenXIII-Enhanced-android.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": null,
+      "source_refs": {
+        "upstream_id": null,
+        "upstream_url": null
+      },
+      "launcher": null
+    },
+    {
+      "id": "nlwstein-tidewater",
+      "name": "Tidewater",
+      "aliases": [],
+      "console": "pc",
+      "developer": "nlwstein",
+      "description": "From-scratch Rust reimplementation of the Warcraft II: Battle.net Edition engine, on your own copy of the game.",
+      "provider": "github",
+      "repository": "nlwstein/tidewater",
+      "homepage": null,
+      "license": "MPL-2.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Warcraft II: Battle.net Edition",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [],
+      "tags": [],
+      "players": null,
+      "downloads": null,
+      "features": [],
+      "credits": null,
+      "released": "2026-11-27",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "tidewater-*-windows-x64-setup.exe"
+          ],
+          "linux": [
+            "tidewater-*-linux-x64.tar.gz",
+            "tidewater-*-linux-x86_64.AppImage"
+          ],
+          "macos": [
+            "tidewater-*-macos.dmg"
+          ],
+          "android": [
+            "tidewater-*-android.apk"
+          ],
+          "ios": [
+            "tidewater-*-ios.ipa"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": null,
+      "source_refs": {
+        "upstream_id": null,
+        "upstream_url": null
+      },
+      "launcher": null
     }
   ]
 }

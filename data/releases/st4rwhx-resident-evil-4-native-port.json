@@ -1,0 +1,63 @@
+{
+  "repository": "st4rwhx/Resident-Evil-4-Native-Port",
+  "etag": "W/\"ef48e7bc1f877a95c62f1a41d6dffdf5e901be7edaf2a5d39d133212791548e3\"",
+  "fetched_at": "2026-12-12T23:17:00.892Z",
+  "tag_name": "nightly-20261204-2",
+  "name": "Nightjar 0.2.3 (native build 2026-12-04, second): village bell, map and document crashes fixed, frame rate changes without restarting",
+  "published_at": "2026-12-04T11:47:40.000Z",
+  "assets": [
+    {
+      "name": "Nightjar-Native-Nightly-Windows-x64.zip",
+      "size": 10519900,
+      "digest": "sha256:bd4f1b1f797c30a04fd9707df5dfb12a70fe349dfdd9af02d8142694f2d3224e",
+      "browser_download_url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261204-2/Nightjar-Native-Nightly-Windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+      "size": 28793436,
+      "digest": "sha256:6e0633316d4dcd928951a62d11d2ebcc9c886f01f152093671f8b6a7d44a9838",
+      "browser_download_url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261204-2/Nightjar-Native-Nightly-Android-arm64.apk",
+      "platform": "android"
+    },
+    {
+      "name": "Nightjar-Native-Nightly-iOS.ipa",
+      "size": 11963321,
+      "digest": "sha256:3cfc0f3bd99880b6e3d92ca2f0ee5402b983f71167976c8b6de796b5fb5d0532",
+      "browser_download_url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261204-2/Nightjar-Native-Nightly-iOS.ipa",
+      "platform": "ios"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"acb839c9fb1643aab83ad8bcc63b0751202206f92c7fd05cb924a2044eb56ea2\"",
+    "fetched_at": "2026-12-12T23:17:00.892Z",
+    "description": "Android · iOS · Windows · Linux — Nightjar, a native port of Resident Evil 4 (GameCube) built from the game's decompilation. No emulator. Touch, controller, keyboard and mouse. Bring your own disc. Linux build in progress.",
+    "homepage": "https://discord.gg/AXAzExECSv",
+    "license": "CC0-1.0",
+    "topics": [
+      "android",
+      "android-port",
+      "biohazard-4",
+      "decompilation",
+      "game-preservation",
+      "gamecube",
+      "gamecube-port",
+      "ios",
+      "iphone",
+      "linux",
+      "native-port",
+      "nightjar",
+      "pc-port",
+      "re4",
+      "resident-evil",
+      "resident-evil-4",
+      "reverse-engineering",
+      "source-port",
+      "survival-horror",
+      "windows"
+    ],
+    "pushed_at": "2026-12-10T13:09:22.000Z",
+    "archived": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "repository": "ZinexDa/sonic-r-android",
+  "etag": "W/\"03cccd417e4d396d9123e07f9222ce6869b3d5f4b36de5766a59215beda7b255\"",
+  "fetched_at": "2026-12-12T23:17:01.888Z",
+  "tag_name": "v1.3.2",
+  "name": "Sonic R Android v1.3.2",
+  "published_at": "2026-11-21T03:35:28.000Z",
+  "assets": [
+    {
+      "name": "SonicR-release.apk",
+      "size": 13728980,
+      "digest": "sha256:6d55876614bd27a890f2d7c2e9a506f4143a414c9abf38ccfb100355d1acc2ca",
+      "browser_download_url": "https://github.com/ZinexDa/sonic-r-android/releases/download/v1.3.2/SonicR-release.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"04e8b4c3e2a3a3e4942deb753be335c49939f7bb8cdc0c745c52d5bc71a75443\"",
+    "fetched_at": "2026-12-12T23:17:01.888Z",
+    "description": "Native Android port of the Sonic R PC decompilation (jnmartin84). Features a custom GLES2 shader pipeline, 60 FPS, customizable touch controls, and SAF asset installation. Requires original PC game files (no retail assets included). Non-commercial open-source project.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "android",
+      "android-port",
+      "c",
+      "game-port",
+      "gles2",
+      "kotlin",
+      "opengl-es",
+      "sdl2",
+      "sdl2-mixer",
+      "sega",
+      "sonic",
+      "sonic-r",
+      "sonic-the-hedgehog"
+    ],
+    "pushed_at": "2026-11-21T03:35:27.000Z",
+    "archived": false
+  }
+}

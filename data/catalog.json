@@ -232522,6 +232522,112 @@
       }
     },
     {
+      "id": "mokomis-open-rune",
+      "name": "Open Rune",
+      "aliases": [],
+      "console": "pc",
+      "developer": "Mokomis",
+      "description": "Native 64-bit source port and remaster of Rune Classic for Windows, Linux, macOS and Android. Original game data required.",
+      "provider": "github",
+      "repository": "Mokomis/open-rune",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Rune Classic",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [],
+      "tags": [
+        "android",
+        "cpp20",
+        "game-engine",
+        "jolt-physics",
+        "linux",
+        "macos",
+        "multiplayer",
+        "open-rune",
+        "rune-classic",
+        "source-port",
+        "steam-deck",
+        "surrealengine",
+        "unreal-engine-1",
+        "vulkan",
+        "windows"
+      ],
+      "players": null,
+      "downloads": null,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-10",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "open-rune-*-windows-x64-client.zip"
+          ],
+          "linux": [
+            "open-rune-*-linux-x64-client.tar.gz"
+          ],
+          "macos": [
+            "open-rune-*-macos-arm64.zip"
+          ],
+          "android": [
+            "open-rune-*-android-arm64.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-10T21:19:38.000Z",
+      "source_refs": {
+        "upstream_id": null,
+        "upstream_url": null
+      },
+      "launcher": null,
+      "release": {
+        "tag_name": "v1.2.17",
+        "name": "Open Rune v1.2.17 (Build 64)",
+        "published_at": "2026-12-10T21:33:32.000Z",
+        "assets": [
+          {
+            "name": "open-rune-1.2.17-windows-x64-client.zip",
+            "size": 54979430,
+            "digest": "sha256:01184a14324cf42bf7efed1393ac94a51d98debe622a90bdc36a679e2aa7c2ff",
+            "browser_download_url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.17/open-rune-1.2.17-windows-x64-client.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "open-rune-1.2.17-linux-x64-client.tar.gz",
+            "size": 55969454,
+            "digest": "sha256:f2a7398c66aacd9da7f2399608f492e237f16aa6c9432e6d5e2c6b6199da06be",
+            "browser_download_url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.17/open-rune-1.2.17-linux-x64-client.tar.gz",
+            "platform": "linux"
+          },
+          {
+            "name": "open-rune-1.2.17-macos-arm64.zip",
+            "size": 59800984,
+            "digest": "sha256:64ed1b85cc145b9ddfc36a66f96b07c898d7c51098ae360bffdc5cd4b21c3374",
+            "browser_download_url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.17/open-rune-1.2.17-macos-arm64.zip",
+            "platform": "macos"
+          },
+          {
+            "name": "open-rune-1.2.17-android-arm64.apk",
+            "size": 116946198,
+            "digest": "sha256:a294d7b77100632f3dc8fcc6fe2a2e9e2b0bd99d18c4e016dc13bf388a8bbc7c",
+            "browser_download_url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.17/open-rune-1.2.17-android-arm64.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
       "id": "monscriser-hydrothunderport",
       "name": "HydroThunderPORT",
       "aliases": [],
@@ -262881,6 +262987,121 @@
             "digest": "sha256:e0e4ff5899b13f94050fd6bb6d60b3dfe84e1bfe186bc7e831a4d57bd929ccb4",
             "browser_download_url": "https://github.com/NJH-1001/Wipeout2K97XL/releases/download/v0.2.0/wipeoutxl-0.2.0-macos-arm64.zip",
             "platform": "macos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nlwstein-tidewater",
+      "name": "Tidewater",
+      "aliases": [],
+      "console": "pc",
+      "developer": "nlwstein",
+      "description": "From-scratch Rust reimplementation of the Warcraft II: Battle.net Edition engine, on your own copy of the game.",
+      "provider": "github",
+      "repository": "nlwstein/tidewater",
+      "homepage": "https://github.com/nlwstein/tidewater/releases/latest",
+      "license": "MPL-2.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Warcraft II: Battle.net Edition",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [],
+      "tags": [
+        "game-engine",
+        "reimplementation",
+        "rust",
+        "sdl3",
+        "warcraft-2"
+      ],
+      "players": null,
+      "downloads": null,
+      "features": [],
+      "credits": null,
+      "released": "2026-11-27",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "tidewater-*-windows-x64-setup.exe"
+          ],
+          "linux": [
+            "tidewater-*-linux-x64.tar.gz",
+            "tidewater-*-linux-x86_64.AppImage"
+          ],
+          "macos": [
+            "tidewater-*-macos.dmg"
+          ],
+          "android": [
+            "tidewater-*-android.apk"
+          ],
+          "ios": [
+            "tidewater-*-ios.ipa"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-11-27T14:39:05.000Z",
+      "source_refs": {
+        "upstream_id": null,
+        "upstream_url": null
+      },
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.12.1",
+        "name": "Tidewater 0.12.1",
+        "published_at": "2026-11-27T14:39:05.000Z",
+        "assets": [
+          {
+            "name": "tidewater-0.12.1-windows-x64-setup.exe",
+            "size": 5463767,
+            "digest": "sha256:57392985afa1913cdea0ecf5900894f1fe09c965840b479f3efe99cc5319226a",
+            "browser_download_url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-windows-x64-setup.exe",
+            "platform": "windows"
+          },
+          {
+            "name": "tidewater-0.12.1-linux-x64.tar.gz",
+            "size": 5734315,
+            "digest": "sha256:89c8aa75b234c9597b87b130e3ffaa26922fdd6959f43f3633d8d005f8fe0644",
+            "browser_download_url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-linux-x64.tar.gz",
+            "platform": "linux"
+          },
+          {
+            "name": "tidewater-0.12.1-linux-x86_64.AppImage",
+            "size": 6216184,
+            "digest": "sha256:52ceca4b47cfe762b1361e8a971fc27b4752d531b1962ec3932ebd6a55fb3574",
+            "browser_download_url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-linux-x86_64.AppImage",
+            "platform": "linux"
+          },
+          {
+            "name": "tidewater-0.12.1-macos.dmg",
+            "size": 11401620,
+            "digest": "sha256:0d8039d61b10573051cf1d02d074f8190bcbc2b7684f87c036db58c31edc3d08",
+            "browser_download_url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-macos.dmg",
+            "platform": "macos"
+          },
+          {
+            "name": "tidewater-0.12.1-android.apk",
+            "size": 26608033,
+            "digest": "sha256:cb05c0330051a50179f4dbb5df2a89cfdc2deef7992bc388b7a6cf5eceb73aa4",
+            "browser_download_url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-android.apk",
+            "platform": "android"
+          },
+          {
+            "name": "tidewater-0.12.1-ios.ipa",
+            "size": 4440913,
+            "digest": "sha256:913d913b587ea63867b9e22c2b52baf23257fc4b0d2a22c7624381e713114425",
+            "browser_download_url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-ios.ipa",
+            "platform": "ios"
           }
         ]
       }
@@ -338733,6 +338954,90 @@
       }
     },
     {
+      "id": "sawtoothcurtis-openxiii",
+      "name": "OpenXIII",
+      "aliases": [],
+      "console": "pc",
+      "developer": "sawtoothcurtis",
+      "description": "Open-source reimplementation of XIII (2003), reverse-engineered from the original PC game. Windows and Android.",
+      "provider": "github",
+      "repository": "sawtoothcurtis/OpenXIII",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "XIII",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [],
+      "tags": [],
+      "players": null,
+      "downloads": null,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-11",
+      "platforms": [
+        "windows",
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "OpenXIII-Classic-windows.zip",
+            "OpenXIII-Enhanced-windows.zip"
+          ],
+          "android": [
+            "OpenXIII-Classic-android.apk",
+            "OpenXIII-Enhanced-android.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-11T22:40:33.000Z",
+      "source_refs": {
+        "upstream_id": null,
+        "upstream_url": null
+      },
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.1.10",
+        "name": "OpenXIII 0.1.10",
+        "published_at": "2026-12-11T19:57:47.000Z",
+        "assets": [
+          {
+            "name": "OpenXIII-Classic-windows.zip",
+            "size": 9017272,
+            "digest": "sha256:9cd62f68c271fc5d7a70a60f7c632d87b9e979746307125ab0c9661e18786ffe",
+            "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.10/OpenXIII-Classic-windows.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "OpenXIII-Enhanced-windows.zip",
+            "size": 12638834,
+            "digest": "sha256:6c81488fb68993c54569419e62ceabe3034dcff4c8ab5e30f4c65dd267de176c",
+            "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.10/OpenXIII-Enhanced-windows.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "OpenXIII-Classic-android.apk",
+            "size": 31159130,
+            "digest": "sha256:8fcd698d608e1db673b0128e3d55b695b00b376c6eac868ad8ffccdd905aa4c4",
+            "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.10/OpenXIII-Classic-android.apk",
+            "platform": "android"
+          },
+          {
+            "name": "OpenXIII-Enhanced-android.apk",
+            "size": 43513056,
+            "digest": "sha256:13652044c6687786398caceaf1300e255259473899f0e4b51e4c2ff1bd185159",
+            "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.10/OpenXIII-Enhanced-android.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
       "id": "saxons-kicks-theorder1886-port",
       "name": "The Order: 1886 PC Native Port",
       "aliases": [],
@@ -362707,6 +363012,108 @@
             "digest": "sha256:0c8b42754949eca68567fa538954a54bd7a880ae7b24086802c17fa4cd62b0a2",
             "browser_download_url": "https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port/releases/download/1.4/open_nectar_1.4.apk",
             "platform": "android"
+          }
+        ]
+      }
+    },
+    {
+      "id": "st4rwhx-resident-evil-4-native-port",
+      "name": "Nightjar",
+      "aliases": [
+        "Resident Evil 4 Native Port"
+      ],
+      "console": "gc",
+      "developer": "st4rwhx",
+      "description": "Native port of Resident Evil 4 (GameCube) built from the game's decompilation. Android, iOS and Windows.",
+      "provider": "github",
+      "repository": "st4rwhx/Resident-Evil-4-Native-Port",
+      "homepage": "https://discord.gg/AXAzExECSv",
+      "license": "CC0-1.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Resident Evil 4",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [],
+      "tags": [
+        "android",
+        "android-port",
+        "biohazard-4",
+        "decompilation",
+        "game-preservation",
+        "gamecube",
+        "gamecube-port",
+        "ios",
+        "iphone",
+        "linux",
+        "native-port",
+        "nightjar",
+        "pc-port",
+        "re4",
+        "resident-evil",
+        "resident-evil-4",
+        "reverse-engineering",
+        "source-port",
+        "survival-horror",
+        "windows"
+      ],
+      "players": null,
+      "downloads": null,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-04",
+      "platforms": [
+        "windows",
+        "android",
+        "ios"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "Nightjar-Native-Nightly-Windows-x64.zip"
+          ],
+          "android": [
+            "Nightjar-Native-Nightly-Android-arm64.apk"
+          ],
+          "ios": [
+            "Nightjar-Native-Nightly-iOS.ipa"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-10T13:09:22.000Z",
+      "source_refs": {
+        "upstream_id": null,
+        "upstream_url": null
+      },
+      "launcher": null,
+      "release": {
+        "tag_name": "nightly-20261204-2",
+        "name": "Nightjar 0.2.3 (native build 2026-12-04, second): village bell, map and document crashes fixed, frame rate changes without restarting",
+        "published_at": "2026-12-04T11:47:40.000Z",
+        "assets": [
+          {
+            "name": "Nightjar-Native-Nightly-Windows-x64.zip",
+            "size": 10519900,
+            "digest": "sha256:bd4f1b1f797c30a04fd9707df5dfb12a70fe349dfdd9af02d8142694f2d3224e",
+            "browser_download_url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261204-2/Nightjar-Native-Nightly-Windows-x64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+            "size": 28793436,
+            "digest": "sha256:6e0633316d4dcd928951a62d11d2ebcc9c886f01f152093671f8b6a7d44a9838",
+            "browser_download_url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261204-2/Nightjar-Native-Nightly-Android-arm64.apk",
+            "platform": "android"
+          },
+          {
+            "name": "Nightjar-Native-Nightly-iOS.ipa",
+            "size": 11963321,
+            "digest": "sha256:3cfc0f3bd99880b6e3d92ca2f0ee5402b983f71167976c8b6de796b5fb5d0532",
+            "browser_download_url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261204-2/Nightjar-Native-Nightly-iOS.ipa",
+            "platform": "ios"
           }
         ]
       }
@@ -449577,6 +449984,77 @@
             "digest": "sha256:9eb59a638dbaca0bcc0fd34a6b2047160f789bf80a0312aa7b1f05474dd6a525",
             "browser_download_url": "https://github.com/Zexyen/Witch-Time/releases/download/v0.23.1/WitchTime-v0.23.1-linux-x86_64.tar.gz",
             "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zinexda-sonic-r-android",
+      "name": "Sonic R Android",
+      "aliases": [],
+      "console": "pc",
+      "developer": "ZinexDa",
+      "description": "Native Android port of the Sonic R PC decompilation (jnmartin84), with GLES2 backend and touch controls.",
+      "provider": "github",
+      "repository": "ZinexDa/sonic-r-android",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Sonic R",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [],
+      "tags": [
+        "android",
+        "android-port",
+        "c",
+        "game-port",
+        "gles2",
+        "kotlin",
+        "opengl-es",
+        "sdl2",
+        "sdl2-mixer",
+        "sega",
+        "sonic",
+        "sonic-r",
+        "sonic-the-hedgehog"
+      ],
+      "players": null,
+      "downloads": null,
+      "features": [],
+      "credits": null,
+      "released": "2026-11-21",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "SonicR-release.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-11-21T03:35:27.000Z",
+      "source_refs": {
+        "upstream_id": null,
+        "upstream_url": null
+      },
+      "launcher": null,
+      "release": {
+        "tag_name": "v1.3.2",
+        "name": "Sonic R Android v1.3.2",
+        "published_at": "2026-11-21T03:35:28.000Z",
+        "assets": [
+          {
+            "name": "SonicR-release.apk",
+            "size": 13728980,
+            "digest": "sha256:6d55876614bd27a890f2d7c2e9a506f4143a414c9abf38ccfb100355d1acc2ca",
+            "browser_download_url": "https://github.com/ZinexDa/sonic-r-android/releases/download/v1.3.2/SonicR-release.apk",
+            "platform": "android"
           }
         ]
       }

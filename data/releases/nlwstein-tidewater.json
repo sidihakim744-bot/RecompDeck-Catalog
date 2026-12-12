@@ -1,0 +1,69 @@
+{
+  "repository": "nlwstein/tidewater",
+  "etag": "W/\"5334ed716ec442abc61da5eef9ef8bde760c6bde515d250eef7bb6111100c6ef\"",
+  "fetched_at": "2026-12-12T23:16:58.978Z",
+  "tag_name": "v0.12.1",
+  "name": "Tidewater 0.12.1",
+  "published_at": "2026-11-27T14:39:05.000Z",
+  "assets": [
+    {
+      "name": "tidewater-0.12.1-windows-x64-setup.exe",
+      "size": 5463767,
+      "digest": "sha256:57392985afa1913cdea0ecf5900894f1fe09c965840b479f3efe99cc5319226a",
+      "browser_download_url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-windows-x64-setup.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "tidewater-0.12.1-linux-x64.tar.gz",
+      "size": 5734315,
+      "digest": "sha256:89c8aa75b234c9597b87b130e3ffaa26922fdd6959f43f3633d8d005f8fe0644",
+      "browser_download_url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "tidewater-0.12.1-linux-x86_64.AppImage",
+      "size": 6216184,
+      "digest": "sha256:52ceca4b47cfe762b1361e8a971fc27b4752d531b1962ec3932ebd6a55fb3574",
+      "browser_download_url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "tidewater-0.12.1-macos.dmg",
+      "size": 11401620,
+      "digest": "sha256:0d8039d61b10573051cf1d02d074f8190bcbc2b7684f87c036db58c31edc3d08",
+      "browser_download_url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-macos.dmg",
+      "platform": "macos"
+    },
+    {
+      "name": "tidewater-0.12.1-android.apk",
+      "size": 26608033,
+      "digest": "sha256:cb05c0330051a50179f4dbb5df2a89cfdc2deef7992bc388b7a6cf5eceb73aa4",
+      "browser_download_url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-android.apk",
+      "platform": "android"
+    },
+    {
+      "name": "tidewater-0.12.1-ios.ipa",
+      "size": 4440913,
+      "digest": "sha256:913d913b587ea63867b9e22c2b52baf23257fc4b0d2a22c7624381e713114425",
+      "browser_download_url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-ios.ipa",
+      "platform": "ios"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"b016bfb433076b648cafb1a9ba29849f6a98995314b8aa6cb5740774a223c7f0\"",
+    "fetched_at": "2026-12-12T23:16:58.978Z",
+    "description": "A from-scratch Rust reimplementation of the Warcraft II: Battle.net Edition engine (with Beyond the Dark Portal) that runs on your own copy of the game. Campaigns, custom games and LAN play on Windows, macOS, Linux, iOS and Android. No game data included.",
+    "homepage": "https://github.com/nlwstein/tidewater/releases/latest",
+    "license": "MPL-2.0",
+    "topics": [
+      "game-engine",
+      "reimplementation",
+      "rust",
+      "sdl3",
+      "warcraft-2"
+    ],
+    "pushed_at": "2026-11-27T14:39:05.000Z",
+    "archived": false
+  }
+}
