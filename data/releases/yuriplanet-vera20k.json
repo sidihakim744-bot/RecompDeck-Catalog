@@ -1,30 +1,37 @@
 {
   "repository": "YuriPlanet/vera20k",
-  "etag": "W/\"fe0909864f3ed6a65d61640bdee106a2ca846e17f991a321e75d982006906bd9\"",
-  "fetched_at": "2026-12-11T19:06:05.704Z",
-  "tag_name": "v0.4.8",
-  "name": "VERA20K v0.4.8",
-  "published_at": "2026-12-10T02:33:53.000Z",
+  "etag": "W/\"d44a8ed057705b43a1408764027eb5bd83ff0c26f82a4abb5b01acdaf49da8a8\"",
+  "fetched_at": "2026-12-12T01:07:32.932Z",
+  "tag_name": "v0.4.9",
+  "name": "VERA20K v0.4.9",
+  "published_at": "2026-12-12T00:26:59.000Z",
   "assets": [
     {
-      "name": "vera20k-0.4.8-windows-x64-setup.exe",
-      "size": 46015536,
-      "digest": "sha256:c15d4538ecb1a7d44b44032359c67c80de96cebac52b898b80aea61ca201f65c",
-      "browser_download_url": "https://github.com/YuriPlanet/vera20k/releases/download/v0.4.8/vera20k-0.4.8-windows-x64-setup.exe",
+      "name": "vera20k-0.4.9-windows-x64-setup.exe",
+      "size": 46730744,
+      "digest": "sha256:285592a2faee1bb3667512901568489ce33a8f3e2c63cc4e971dd4021a24056f",
+      "browser_download_url": "https://github.com/YuriPlanet/vera20k/releases/download/v0.4.9/vera20k-0.4.9-windows-x64-setup.exe",
       "platform": "windows"
     },
     {
-      "name": "vera20k-0.4.8-linux-x64.AppImage",
-      "size": 51968504,
-      "digest": "sha256:b82f6c8283e542e148d689fd51cb26a37a5e125ed784edc4874efeb690fffbc7",
-      "browser_download_url": "https://github.com/YuriPlanet/vera20k/releases/download/v0.4.8/vera20k-0.4.8-linux-x64.AppImage",
+      "name": "vera20k-launcher-0.4.9-windows-x64-setup.exe",
+      "size": 38098101,
+      "digest": "sha256:c76e98ef4d5659ad06454206bf6f7ccc285f8e0ae1ce498c450d546382cf9a89",
+      "browser_download_url": "https://github.com/YuriPlanet/vera20k/releases/download/v0.4.9/vera20k-launcher-0.4.9-windows-x64-setup.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "vera20k-0.4.9-linux-x64.AppImage",
+      "size": 53185016,
+      "digest": "sha256:a78565061a1e7e29d01fe0dfb6dc9b1fff78356463424a9ae1d96933b8f070c5",
+      "browser_download_url": "https://github.com/YuriPlanet/vera20k/releases/download/v0.4.9/vera20k-0.4.9-linux-x64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "vera20k-0.4.8-macos-arm64.dmg",
-      "size": 54990163,
-      "digest": "sha256:ed2a455387e8b01dffc89a286c6a8842a97514d2f23c8a60c03866cd220fce90",
-      "browser_download_url": "https://github.com/YuriPlanet/vera20k/releases/download/v0.4.8/vera20k-0.4.8-macos-arm64.dmg",
+      "name": "vera20k-0.4.9-macos-arm64.dmg",
+      "size": 56308859,
+      "digest": "sha256:602e6c9003ebb57c9ea915859b1c27fd5ae09b43e60e771f8bd76a65050cafd1",
+      "browser_download_url": "https://github.com/YuriPlanet/vera20k/releases/download/v0.4.9/vera20k-0.4.9-macos-arm64.dmg",
       "platform": "macos"
     }
   ],

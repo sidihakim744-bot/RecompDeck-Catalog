@@ -1,17 +1,24 @@
 {
   "repository": "tsapZ/SwapForceRecomp",
   "etag": null,
-  "fetched_at": "2026-12-11T19:05:27.138Z",
-  "tag_name": "v0.9.0-beta.8",
-  "name": "Swap Force Recompiled 0.9.0-beta.8",
-  "published_at": "2026-12-11T09:33:50.000Z",
+  "fetched_at": "2026-12-12T01:06:50.176Z",
+  "tag_name": "v0.9.0-beta.9",
+  "name": "Swap Force Recompiled 0.9.0-beta.9",
+  "published_at": "2026-12-12T00:10:15.000Z",
   "assets": [
     {
-      "name": "SwapForceRecompSetup-0.9.0-beta.8.exe",
-      "size": 24828797,
-      "digest": "sha256:c1ab61bb93d2c414c8055aa36fc23fdc4ed5a110e306131738a2abeca380fdfd",
-      "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.9.0-beta.8/SwapForceRecompSetup-0.9.0-beta.8.exe",
+      "name": "SwapForceRecompSetup-0.9.0-beta.9.exe",
+      "size": 24827561,
+      "digest": "sha256:94953a32ed672bf15a2c472921d3e7fd8e73c1a76dc5670264a818a157d30ed5",
+      "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.9.0-beta.9/SwapForceRecompSetup-0.9.0-beta.9.exe",
       "platform": "windows"
+    },
+    {
+      "name": "SwapForceRecomp-linux-amd64.tar.gz",
+      "size": 53607468,
+      "digest": "sha256:abd9044a0b2c3e2cc396e7a2b3ebcc36d1fcb1cabf002f83f25f94d412d9fcc5",
+      "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.9.0-beta.9/SwapForceRecomp-linux-amd64.tar.gz",
+      "platform": "linux"
     }
   ],
   "source": "github-api",
