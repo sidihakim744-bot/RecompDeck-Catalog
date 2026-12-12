@@ -2,11 +2,35 @@
   "name": "RecompDeck test source",
   "downloads": [
     {
-      "title": "RecompDeck Test File (source zip)",
+      "title": "RecompDeck Mobile APK (arm64, 30 MB)",
+      "fileSize": "30 MB",
+      "uploadDate": "2026-12-12T00:00:00.000Z",
+      "uris": [
+        "https://github.com/sidihakim744-bot/RecompDeck-Mobile/releases/download/v1.0.3/RecompDeck_1.0.3_arm64.apk"
+      ]
+    },
+    {
+      "title": "RecompDeck PC source (zip, 14 MB)",
       "fileSize": "14 MB",
-      "uploadDate": "2026-12-11T00:00:00.000Z",
+      "uploadDate": "2026-12-12T00:00:00.000Z",
       "uris": [
         "https://github.com/sidihakim744-bot/RecompDeck/releases/download/v1.0.12/RecompDeck-1.0.12-source.zip"
+      ]
+    },
+    {
+      "title": "RecompDeck Mobile source (zip, 14 MB)",
+      "fileSize": "14 MB",
+      "uploadDate": "2026-12-12T00:00:00.000Z",
+      "uris": [
+        "https://github.com/sidihakim744-bot/RecompDeck-Mobile/releases/download/v1.0.3/RecompDeck-1.0.3-source.zip"
+      ]
+    },
+    {
+      "title": "RecompDeck Arch package (zst, 16 MB)",
+      "fileSize": "16 MB",
+      "uploadDate": "2026-12-12T00:00:00.000Z",
+      "uris": [
+        "https://github.com/sidihakim744-bot/RecompDeck/releases/download/v1.0.12/recompdeck-1.0.12-1-x86_64.pkg.tar.zst"
       ]
     }
   ]
