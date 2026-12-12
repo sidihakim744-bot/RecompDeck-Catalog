@@ -174,7 +174,7 @@ GitHub Search API ──discover──▶ data/candidates.json   (side queue, ne
    assets through `release_policy` (plus default source/debug/symbols
    exclusions) and refreshes the caches. In the same pass it refreshes the
    per-project repository metadata (see *Source precedence* above) when the
-   cached block is absent/incomplete or ≥ 7 days old. Runs every 6 hours
+   cached block is absent/incomplete or ≥ 7 days old. Runs hourly
    in CI.
 4. **build** (`scripts/build-catalog.ts`) merges projects + overrides +
    caches into `data/catalog.json`.
@@ -266,6 +266,9 @@ Via issue: use the “Submit a recompilation project” form. Via PR:
 |---|---|
 | `npm run import -- --input <file>` / `-- --url <url>` | Re-import from the RecompLauncher catalog (`--dry-run` to preview) |
 | `npm run resolve -- [--limit N] [--ids a,b] [--dry-run]` | Refresh `data/releases/*.json` (releases + weekly repository metadata) from the GitHub API |
+| `npm run update` | `resolve` + `build` + `validate` (the hourly workflow's pipeline, locally) |
+| `npm run update-push` | `update`, commit generated data if changed, rebase onto `origin/main`, push (dirty-tree guard first; never stages `data/test-source.json`) |
+| `npm run add-project -- owner/repo [--id slug] [--name Display] [--original "Game Title"] [--console CODE] [--requires-original] [--dry-run] [--projects PATH]` | Append one curated GitHub entry to `data/projects.json` (metadata from the GitHub API; duplicates/invalid input rejected without writing; `--dry-run` prints the entry and writes nothing) |
 | `npm run build` | Regenerate `data/catalog.json` |
 | `npm run validate [-- --check-remote]` | Schema + semantic validation (exit 1 on errors) |
 | `npm run discover [-- --dry-run]` | Refresh `data/candidates.json` from GitHub Search |
@@ -287,9 +290,17 @@ scope forever: only official project releases are referenced.
 
 ## Rate limits and workflows
 
-- `update-catalog.yml` runs every 6 hours: resolve → build → validate →
-  commit-if-changed → push. GitHub Pages (branch `main`, root) redeploys
-  on its own; there is deliberately no deploy job.
+- `update-catalog.yml` runs hourly (`0 * * * *`): resolve → build →
+  validate → commit-if-changed → push. ETags make the steady state
+  nearly free (most checks are conditional `304`s), and a workflow-level
+  `concurrency` group (`catalog-update`, never cancelling in progress)
+  serialises runs against each other and manual pushes. GitHub Pages
+  (branch `main`, root) redeploys on its own; there is deliberately no
+  deploy job. Locally, `npm run update` is the same pipeline and
+  `npm run update-push` adds the guarded commit/rebase/push (it refuses
+  to start with uncommitted changes under `data/projects.json`,
+  `data/catalog.json`, `data/releases/` or `data/test-source.json`, and
+  never stages `data/test-source.json`).
 - The resolver stops cleanly on GitHub rate limits (403/429 with
   `x-ratelimit-remaining: 0` or `Retry-After`), keeps previous caches and
   exits 0; the partial progress is still built, validated and committed.
@@ -321,6 +332,6 @@ scope forever: only official project releases are referenced.
   visible on the PR.
 - `--check-remote` costs one API request per GitHub project on top of
   the resolver's. It is therefore manual-dispatch-only in
-  `validate.yml`, never part of the 6-hour update.
+  `validate.yml`, never part of the hourly update.
 - `discover.yml` runs weekly (Mondays 06:00 UTC) plus manual dispatch,
   and only ever commits `data/candidates.json`.

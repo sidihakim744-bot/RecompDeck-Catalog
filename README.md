@@ -32,8 +32,34 @@ npm test
   resolve/build time — see the section in
   [`docs/CATALOG-API.md`](docs/CATALOG-API.md).
 - `data/catalog.json` is generated. Never edit it by hand.
-- Workflows: validate on push/PR, resolve+build+commit every 6 hours,
+- Workflows: validate on push/PR, resolve+build+commit hourly,
   discovery weekly. Commits to `main` redeploy GitHub Pages by themselves.
+
+## Updating the catalog (no app release needed)
+
+- **Automatic:** the `Update catalog` workflow runs hourly
+  (`0 * * * *` — ETags make the steady state nearly free, so the catalog
+  stays fresh without an app release): resolve → build → validate →
+  commit-if-changed → push to `main`, and GitHub Pages redeploys on its
+  own. Trigger it manually anytime via Actions → **Update catalog** →
+  Run workflow.
+- **Local:** `npm run update` (resolve + build + validate), then check
+  `git diff data/catalog.json` before committing/pushing. Or
+  `npm run update-push`: it refuses to start when `data/projects.json`,
+  `data/catalog.json`, `data/releases/` or `data/test-source.json` carry
+  uncommitted changes, then runs the same update, commits the generated
+  data if it changed, rebases onto `origin/main` and pushes.
+  `data/test-source.json` is never included automatically.
+- **Adding a project:** `npm run add-project -- owner/repo --original "Game Title" --console n64`
+  (`--dry-run` previews the entry without writing; `--requires-original`
+  and `--id` are also supported), then
+  `npm run resolve -- --ids <id> && npm run build && npm run validate`,
+  review the diff by hand, and commit/push.
+- **Client side:** the apps re-read this catalog at their TTL (6 hours
+  by default, adjustable from 1 to 168 hours) or immediately via
+  Settings → Catalog → Refresh now — no release of the apps is ever
+  required to publish catalog changes. Never edit `data/catalog.json`
+  by hand: it is generated and deterministic.
 
 ## Contributing a project
 
