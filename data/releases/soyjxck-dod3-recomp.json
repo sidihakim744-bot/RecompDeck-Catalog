@@ -1,17 +1,31 @@
 {
   "repository": "soyjxck/dod3-recomp",
   "etag": null,
-  "fetched_at": "2026-12-13T01:31:16.958Z",
-  "tag_name": "v0.8.5-alpha",
-  "name": "Drakengard 3 Recompiled 0.8.5 alpha",
-  "published_at": "2026-12-13T01:00:10.000Z",
+  "fetched_at": "2026-12-13T03:42:36.596Z",
+  "tag_name": "v0.8.6-alpha",
+  "name": "Drakengard 3 Recompiled 0.8.6 alpha",
+  "published_at": "2026-12-13T03:12:50.000Z",
   "assets": [
     {
-      "name": "dod3-recomp-v0.8.5-alpha-win64.zip",
-      "size": 301656211,
-      "digest": "sha256:543339313a32f9c00985856e48ab81f413ad0f8fccee6ba509d6cd04836979a9",
-      "browser_download_url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.5-alpha/dod3-recomp-v0.8.5-alpha-win64.zip",
+      "name": "dod3-recomp-v0.8.6-alpha-win64.zip",
+      "size": 301710175,
+      "digest": "sha256:3ee5748d91f3ce2def99fa41cff952fb5dcba63c67bd3280dfe9781b198aabeb",
+      "browser_download_url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.6-alpha/dod3-recomp-v0.8.6-alpha-win64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "dod3-recomp-v0.8.6-alpha-macos-arm64.zip",
+      "size": 137270174,
+      "digest": "sha256:720663d8aaba791b5c87e62ec21ad9e73be86fd2915f746316674b6ac53de29d",
+      "browser_download_url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.6-alpha/dod3-recomp-v0.8.6-alpha-macos-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "dod3-recomp-v0.8.6-alpha-android-arm64.apk",
+      "size": 156278910,
+      "digest": "sha256:341ae54d04ac862a964f67692699753f22bb2fdee971c22bb3f0294defdb706f",
+      "browser_download_url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.6-alpha/dod3-recomp-v0.8.6-alpha-android-arm64.apk",
+      "platform": "android"
     }
   ],
   "source": "github-api",

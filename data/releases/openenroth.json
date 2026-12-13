@@ -1,36 +1,36 @@
 {
   "repository": "OpenEnroth/OpenEnroth",
   "etag": null,
-  "fetched_at": "2026-12-13T01:29:48.787Z",
+  "fetched_at": "2026-12-13T03:41:20.035Z",
   "tag_name": "nightly",
   "name": "nightly",
   "published_at": "2026-09-28T18:33:48.000Z",
   "assets": [
     {
       "name": "OpenEnroth_nightly_Windows_x86_RelWithDebInfo.zip",
-      "size": 34482837,
-      "digest": "sha256:ef4988ca86c6cc6ac790df8d3c3020120ca7a0d15c39928eae6ec655dddafb9a",
+      "size": 35392226,
+      "digest": "sha256:8522998d7668db3ba303ef3fe3c86d251963424d29326534cb269405b8056baf",
       "browser_download_url": "https://github.com/OpenEnroth/OpenEnroth/releases/download/nightly/OpenEnroth_nightly_Windows_x86_RelWithDebInfo.zip",
       "platform": "windows"
     },
     {
       "name": "OpenEnroth_nightly_Linux_x86_64_RelWithDebInfo.flatpak",
-      "size": 6308752,
-      "digest": "sha256:d4062d8c5845b6c73b8f7891cecf029b80d62a0d28052e6b45e4c0eaa58d8a56",
+      "size": 6308208,
+      "digest": "sha256:3f9cb19ce6460b88bfb6cf2357037ed5dbe2e904f06f5337fc026abe4ddd0005",
       "browser_download_url": "https://github.com/OpenEnroth/OpenEnroth/releases/download/nightly/OpenEnroth_nightly_Linux_x86_64_RelWithDebInfo.flatpak",
       "platform": "linux"
     },
     {
       "name": "OpenEnroth_nightly_macOS_arm64_RelWithDebInfo.dmg",
-      "size": 8164864,
-      "digest": "sha256:ebe476c6ec4bae4843b90636f9c45d6848d50ccf67d2d32f2777f7f0dd6b287e",
+      "size": 8163840,
+      "digest": "sha256:79d26989ff78af56c7f50958dd56f7216c715c1f72090834cf55befcd472895b",
       "browser_download_url": "https://github.com/OpenEnroth/OpenEnroth/releases/download/nightly/OpenEnroth_nightly_macOS_arm64_RelWithDebInfo.dmg",
       "platform": "macos"
     },
     {
       "name": "OpenEnroth_nightly_Android_universal_RelWithDebInfo.apk",
-      "size": 20579827,
-      "digest": "sha256:0c443b1395a4bba7158d8aea7fb4a8f492db24b90c879cfca93e1c1b438c8f85",
+      "size": 20579843,
+      "digest": "sha256:6cbf990056739cc02ebbcac031a9056401fadb5a84e1cb68a67a66b6b12d938f",
       "browser_download_url": "https://github.com/OpenEnroth/OpenEnroth/releases/download/nightly/OpenEnroth_nightly_Android_universal_RelWithDebInfo.apk",
       "platform": "android"
     }
