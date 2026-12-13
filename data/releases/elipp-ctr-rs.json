@@ -1,37 +1,30 @@
 {
   "repository": "elipp/ctr-rs",
-  "etag": "W/\"0efee74556731b450cde8ed20721729471e0105504bcf8af4693bb795cd626d7\"",
-  "fetched_at": "2026-12-13T13:02:29.871Z",
-  "tag_name": "v0.3.6",
-  "name": "v0.3.6 - small memory optimization + reserves bar",
-  "published_at": "2026-12-09T19:25:18.000Z",
+  "etag": "W/\"8c7ad3fcf0aacbea07eefeb93903611e1676f34fc95738e92acb85378d9e129a\"",
+  "fetched_at": "2026-12-13T15:00:26.268Z",
+  "tag_name": "v0.3.8",
+  "name": "v0.3.8 - boring CI stuff",
+  "published_at": "2026-12-13T14:31:04.000Z",
   "assets": [
     {
-      "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
-      "size": 34907245,
-      "digest": "sha256:2631bc99e204898cf3e6c238d001d2b11dd899ceaa53aec4fcbc0b39ca5a34ae",
-      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.6/ctr-rs-x86_64-pc-windows-msvc.zip",
-      "platform": "windows"
-    },
-    {
       "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
-      "size": 37022200,
-      "digest": "sha256:1e3c9174579ebb7fff22df0cb8f671b41f828f163038d99a6a683de9fa11bd2f",
-      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.6/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+      "size": 37227000,
+      "digest": "sha256:e36b94ce790d6969f4cf19969f4927e81f9a27946ba3d308b91776a175fc68b8",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.8/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
       "platform": "linux"
     },
     {
       "name": "ctr-rs-aarch64-apple-darwin.zip",
-      "size": 34527867,
-      "digest": "sha256:3b25673b0f07ddb71537f620a9c7f202dc33574385bb4eaf8a8d16f0b0b1e6ff",
-      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.6/ctr-rs-aarch64-apple-darwin.zip",
+      "size": 34733415,
+      "digest": "sha256:1ab54aef15abf8ccceee41194d3313f841ef0c3d6df5bfaac4797a573033df57",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.8/ctr-rs-aarch64-apple-darwin.zip",
       "platform": "macos"
     },
     {
       "name": "ctr-rs-android-beta.apk",
-      "size": 85660473,
-      "digest": "sha256:f10f7f1907cf8d4049cc2849d01491a300b43ca72d51ca8b9ee7f8b7bfe4ebf4",
-      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.6/ctr-rs-android-beta.apk",
+      "size": 86233257,
+      "digest": "sha256:bee580110a6449eb46012c63f71fbe9f5998a635bfd3fcfb657e8e383c74389e",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.8/ctr-rs-android-beta.apk",
       "platform": "android"
     }
   ],
