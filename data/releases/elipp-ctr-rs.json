@@ -1,11 +1,18 @@
 {
   "repository": "elipp/ctr-rs",
-  "etag": "W/\"8c7ad3fcf0aacbea07eefeb93903611e1676f34fc95738e92acb85378d9e129a\"",
-  "fetched_at": "2026-12-13T15:00:26.268Z",
+  "etag": "W/\"843854eef25b9eedbe327937010102980222c50434e883594f1a44a1e1b0cf2b\"",
+  "fetched_at": "2026-12-13T16:02:37.245Z",
   "tag_name": "v0.3.8",
-  "name": "v0.3.8 - boring CI stuff",
+  "name": "v0.3.8 - 8P split screen, fixes",
   "published_at": "2026-12-13T14:31:04.000Z",
   "assets": [
+    {
+      "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+      "size": 35204758,
+      "digest": "sha256:21ad6983e3d3c3b6d19ba2cbb76c5347ca3ff431bd8a283f840fd9af54fbf777",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.8/ctr-rs-x86_64-pc-windows-msvc.zip",
+      "platform": "windows"
+    },
     {
       "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
       "size": 37227000,

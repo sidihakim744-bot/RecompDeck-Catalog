@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T15:02:44.000Z",
+  "generated_at": "2026-12-13T15:53:18.000Z",
   "projects": [
     {
       "id": "0c0de-splatterhouse-decomp",
@@ -74183,22 +74183,22 @@
         "assets": [
           {
             "name": "eqoa-vanilla-windows-x86_64.exe",
-            "size": 33791488,
-            "digest": "sha256:1f17bf25c3ee39abaf811c43d83953ce5edbbeb89ea3c26c5518f50c3be2cab0",
+            "size": 33795584,
+            "digest": "sha256:09a057daa7d03abe4b60bf01c0b01da9efe03253bf3f180ae405d71b9cd69eb1",
             "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-windows-x86_64.exe",
             "platform": "windows"
           },
           {
             "name": "eqoa-vanilla-linux-x86_64.tar.gz",
-            "size": 14307136,
-            "digest": "sha256:b51dabd5bd32c74f8139cf6ca1e6d94d7e9161ea5661a103fb919b3da275d6f3",
+            "size": 14308332,
+            "digest": "sha256:9e893b51197e86d9435a42f142f047edfa8f68e1c8bb1840c7b37f2b1c7ca53d",
             "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-linux-x86_64.tar.gz",
             "platform": "linux"
           },
           {
             "name": "eqoa-vanilla-android.apk",
-            "size": 75605060,
-            "digest": "sha256:85438de367176dd6347fbb366302ddfce0ec3306892b6ccbd5ca8e89af43164d",
+            "size": 75588676,
+            "digest": "sha256:b5515bb16d390406a9f54b73cb60089c534e3bf3c15644824e4ac51a4eea3e49",
             "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-android.apk",
             "platform": "android"
           }
@@ -107305,36 +107305,36 @@
         ]
       },
       "release": {
-        "tag_name": "v0.7.0-alpha",
-        "name": "v0.7.0-alpha",
-        "published_at": "2026-12-05T11:55:20.000Z",
+        "tag_name": "v0.8.0-alpha",
+        "name": "v0.8.0-alpha",
+        "published_at": "2026-12-13T15:53:18.000Z",
         "assets": [
           {
             "name": "WondersBeyondRecomp-Setup-Windows.zip",
-            "size": 14698827,
-            "digest": "sha256:0acabfe6f8eeb91fb3068617e5c353d55d9bc189889c40eb00f9642274dfeb76",
-            "browser_download_url": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/download/v0.7.0-alpha/WondersBeyondRecomp-Setup-Windows.zip",
+            "size": 14703193,
+            "digest": "sha256:4f13330437766f37d6169d3347d39c6c8f91b8eee8b4678c55967c8373c4cc84",
+            "browser_download_url": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/download/v0.8.0-alpha/WondersBeyondRecomp-Setup-Windows.zip",
             "platform": "windows"
           },
           {
             "name": "WondersBeyondRecomp-Setup-Linux-x86_64.zip",
-            "size": 15962154,
-            "digest": "sha256:f07bf6d291d079807cebe1e4438f4093f5c5492be28f947f3d1d3b1dc14d4bd7",
-            "browser_download_url": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/download/v0.7.0-alpha/WondersBeyondRecomp-Setup-Linux-x86_64.zip",
+            "size": 16521093,
+            "digest": "sha256:375c834a035e7a29945e0eaee7d421e649050df62e8153312af5c47eda3edf92",
+            "browser_download_url": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/download/v0.8.0-alpha/WondersBeyondRecomp-Setup-Linux-x86_64.zip",
             "platform": "linux"
           },
           {
             "name": "WondersBeyondRecomp-Setup-macOS.zip",
-            "size": 1296399,
-            "digest": "sha256:c312c26fe3a5f6cfe54b911c9355f6f939ddc38236864cfa14580d8fec22e4d8",
-            "browser_download_url": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/download/v0.7.0-alpha/WondersBeyondRecomp-Setup-macOS.zip",
+            "size": 1300931,
+            "digest": "sha256:f389baf59645a9393cf453780208a4df13d239ac5ac79096c09882b02f9cc794",
+            "browser_download_url": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/download/v0.8.0-alpha/WondersBeyondRecomp-Setup-macOS.zip",
             "platform": "macos"
           },
           {
             "name": "WondersBeyondRecomp.apk",
-            "size": 22311824,
-            "digest": "sha256:ff03afcaf30aea2fa304cb82029cc52b598929f60315aa940ecfc831fea4cb8b",
-            "browser_download_url": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/download/v0.7.0-alpha/WondersBeyondRecomp.apk",
+            "size": 20935568,
+            "digest": "sha256:0c7a7cfbfe8b20a5f3a4fc317354722f65c9f939e44f4f701a7261ab381a4598",
+            "browser_download_url": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/download/v0.8.0-alpha/WondersBeyondRecomp.apk",
             "platform": "android"
           }
         ]
@@ -107643,9 +107643,16 @@
       },
       "release": {
         "tag_name": "v0.3.8",
-        "name": "v0.3.8 - boring CI stuff",
+        "name": "v0.3.8 - 8P split screen, fixes",
         "published_at": "2026-12-13T14:31:04.000Z",
         "assets": [
+          {
+            "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+            "size": 35204758,
+            "digest": "sha256:21ad6983e3d3c3b6d19ba2cbb76c5347ca3ff431bd8a283f840fd9af54fbf777",
+            "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.8/ctr-rs-x86_64-pc-windows-msvc.zip",
+            "platform": "windows"
+          },
           {
             "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
             "size": 37227000,
@@ -225332,15 +225339,15 @@
         }
       },
       "release": {
-        "tag_name": "v1.0.21",
-        "name": "Sin & Punishment: Star Successor Recompiled v1.0.21",
-        "published_at": "2026-12-07T07:16:33.000Z",
+        "tag_name": "v1.0.22",
+        "name": "Sin & Punishment: Star Successor Recompiled v1.0.22",
+        "published_at": "2026-12-13T15:42:52.000Z",
         "assets": [
           {
-            "name": "SinAndPunishmentRecomp-1.0.21-Windows-x64.zip",
-            "size": 564890875,
-            "digest": "sha256:40c48cf8297a36ea44032f4d63b4436acd42387fd597538c516524951982ffed",
-            "browser_download_url": "https://github.com/meathax/sinandpun/releases/download/v1.0.21/SinAndPunishmentRecomp-1.0.21-Windows-x64.zip",
+            "name": "SinAndPunishmentRecomp-1.0.22-Windows-x64.zip",
+            "size": 571136269,
+            "digest": "sha256:4b8be18b6e4d1fb8134410b7053be163d52f88b33f4e51d437fd6ce5fbff15fe",
+            "browser_download_url": "https://github.com/meathax/sinandpun/releases/download/v1.0.22/SinAndPunishmentRecomp-1.0.22-Windows-x64.zip",
             "platform": "windows"
           }
         ]
@@ -254717,15 +254724,15 @@
         ]
       },
       "release": {
-        "tag_name": "v1.18.2",
-        "name": "1.18.2: draw distance and wide-screen pop-in",
-        "published_at": "2026-12-12T13:01:09.000Z",
+        "tag_name": "v1.18.3",
+        "name": "1.18.3: boost effect fix",
+        "published_at": "2026-12-13T15:06:31.000Z",
         "assets": [
           {
-            "name": "CrimsonSkiesRecomp-1.18.2-win64.zip",
-            "size": 76851441,
-            "digest": "sha256:2b3a439567b48120e0f8726a8df7ed991b30a998cb2c422f2db7087171a89b1b",
-            "browser_download_url": "https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo/releases/download/v1.18.2/CrimsonSkiesRecomp-1.18.2-win64.zip",
+            "name": "CrimsonSkiesRecomp-1.18.3-win64.zip",
+            "size": 76852930,
+            "digest": "sha256:74fc6aab47b6a70c3cb2cbace934b4d1800f2704047ea2489dd03d8cf7c35c53",
+            "browser_download_url": "https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo/releases/download/v1.18.3/CrimsonSkiesRecomp-1.18.3-win64.zip",
             "platform": "windows"
           }
         ]
@@ -394486,22 +394493,22 @@
         ]
       },
       "release": {
-        "tag_name": "v2.0.1",
-        "name": "2.0.1",
-        "published_at": "2026-12-12T17:10:51.000Z",
+        "tag_name": "v2.0.2",
+        "name": "2.0.2",
+        "published_at": "2026-12-13T14:50:55.000Z",
         "assets": [
           {
-            "name": "Catherine-Full-Body-PC-2.0.1-Windows-x86_64.zip",
-            "size": 181899301,
-            "digest": "sha256:3303797aa29f87c64bbfbfb559dd612705b53762db566d6a59efa59e0de2cec7",
-            "browser_download_url": "https://github.com/ThreeToucansInATrenchcoat/catherinefullbody/releases/download/v2.0.1/Catherine-Full-Body-PC-2.0.1-Windows-x86_64.zip",
+            "name": "Catherine-Full-Body-PC-2.0.2-Windows-x86_64.zip",
+            "size": 54386822,
+            "digest": "sha256:e833d15d85f0edabd67e2c13de667694f4dfc5f0bbbda4846799d372a5c4bba9",
+            "browser_download_url": "https://github.com/ThreeToucansInATrenchcoat/catherinefullbody/releases/download/v2.0.2/Catherine-Full-Body-PC-2.0.2-Windows-x86_64.zip",
             "platform": "windows"
           },
           {
-            "name": "Catherine-Full-Body-PC-2.0.1-Linux-x86_64.tar.gz",
-            "size": 224340257,
-            "digest": "sha256:9f36b146bab037c8f00673232c2e367c18f3a2fabc36ae8cb8cceb05d58256d4",
-            "browser_download_url": "https://github.com/ThreeToucansInATrenchcoat/catherinefullbody/releases/download/v2.0.1/Catherine-Full-Body-PC-2.0.1-Linux-x86_64.tar.gz",
+            "name": "Catherine-Full-Body-PC-2.0.2-Linux-x86_64.tar.gz",
+            "size": 96719906,
+            "digest": "sha256:08dfcb1aa82acd62e495ecb112439a478a542bb2da56e61d41af217c4caa8152",
+            "browser_download_url": "https://github.com/ThreeToucansInATrenchcoat/catherinefullbody/releases/download/v2.0.2/Catherine-Full-Body-PC-2.0.2-Linux-x86_64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -440022,29 +440029,29 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "5.0.6",
+        "tag_name": "5.0.7",
         "name": null,
-        "published_at": "2026-12-06T12:39:29.000Z",
+        "published_at": "2026-12-13T15:42:28.000Z",
         "assets": [
           {
             "name": "Unciv-Windows64.zip",
-            "size": 105153692,
-            "digest": "sha256:ec0f79d6bb23668a19d5e37310d77927f30cc10a1efba3d4d15bea0c662362a1",
-            "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.6/Unciv-Windows64.zip",
+            "size": 105166265,
+            "digest": "sha256:c7e91df02f98cf7220c106bdbec7ad1b6e16e04ad6663da594fa39ae35dc280d",
+            "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.7/Unciv-Windows64.zip",
             "platform": "windows"
           },
           {
             "name": "Unciv-Linux64.zip",
-            "size": 109040553,
-            "digest": "sha256:0d76a39495582df56dffa759aa84b36ff7d03c3f4ca1589d1cc6261c357fc0f6",
-            "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.6/Unciv-Linux64.zip",
+            "size": 109053126,
+            "digest": "sha256:8ad093aea7e243413b6df3d6b10c7b0b6f2bc726c14c2663433dc54d7de06441",
+            "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.7/Unciv-Linux64.zip",
             "platform": "linux"
           },
           {
             "name": "Unciv-signed.apk",
-            "size": 27662625,
-            "digest": "sha256:69d88b09cb8a13bb182697d2e11b452a7536c62076c70de462409d1ae5cf0659",
-            "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.6/Unciv-signed.apk",
+            "size": 27666721,
+            "digest": "sha256:4e68042b1a16a478535e5e5fc9043be0199c885290e60c547ba1db0e35070ae0",
+            "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.7/Unciv-signed.apk",
             "platform": "android"
           }
         ]
@@ -440752,15 +440759,15 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.5.1.1",
-        "name": "PowerfulMoon 0.5.1.1",
-        "published_at": "2026-11-20T13:33:10.000Z",
+        "tag_name": "v1.4.4.1",
+        "name": "PowerfulMoon 1.4.4.1",
+        "published_at": "2026-12-13T15:10:57.000Z",
         "assets": [
           {
-            "name": "PowerfulMoon-0.5.1.1-windows.zip",
-            "size": 231253084,
-            "digest": "sha256:e457870e28f1a5cbe95e41853686fb68371122ac749e899fe67ae5cd39faad34",
-            "browser_download_url": "https://github.com/yngvifreyr1810/PowerfulMoon/releases/download/v0.5.1.1/PowerfulMoon-0.5.1.1-windows.zip",
+            "name": "PowerfulMoon-1.4.4.1-windows.zip",
+            "size": 232002470,
+            "digest": "sha256:b2277b740736d1cab023b4ca1640eb65989d3778f6b759629bd92b558b962d94",
+            "browser_download_url": "https://github.com/yngvifreyr1810/PowerfulMoon/releases/download/v1.4.4.1/PowerfulMoon-1.4.4.1-windows.zip",
             "platform": "windows"
           }
         ]
