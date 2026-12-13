@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T09:38:42.000Z",
+  "generated_at": "2026-12-13T11:05:47.000Z",
   "projects": [
     {
       "id": "0c0de-splatterhouse-decomp",
@@ -37067,29 +37067,29 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v1.1.6",
-        "name": "v1.1.6",
-        "published_at": "2026-12-12T00:57:50.000Z",
+        "tag_name": "v1.1.7",
+        "name": "v1.1.7",
+        "published_at": "2026-12-13T09:41:03.000Z",
         "assets": [
           {
-            "name": "OpenFF3-Enhanced-1.1.6-win-x64.zip",
-            "size": 44985773,
-            "digest": "sha256:ed74d569c9b089415038b1ab7eabf26396ecff16e733eb97bcead657712116e5",
-            "browser_download_url": "https://github.com/ausnick2001/OpenFF3-Enhanced/releases/download/v1.1.6/OpenFF3-Enhanced-1.1.6-win-x64.zip",
+            "name": "OpenFF3-Enhanced-1.1.7-win-x64.zip",
+            "size": 45110967,
+            "digest": "sha256:1efa6f3c9e0b309591fddb3c29e628fac2a82e740de589292a598fa8419997cb",
+            "browser_download_url": "https://github.com/ausnick2001/OpenFF3-Enhanced/releases/download/v1.1.7/OpenFF3-Enhanced-1.1.7-win-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "OpenFF3-Enhanced-1.1.6-linux-x64.tar.gz",
-            "size": 43081910,
-            "digest": "sha256:7ca1420d2bd043136c6b36831cb081f4104b9daf8f1b67d8cd60363567435352",
-            "browser_download_url": "https://github.com/ausnick2001/OpenFF3-Enhanced/releases/download/v1.1.6/OpenFF3-Enhanced-1.1.6-linux-x64.tar.gz",
+            "name": "OpenFF3-Enhanced-1.1.7-linux-x64.tar.gz",
+            "size": 43377322,
+            "digest": "sha256:e4149caf98ccee9f865e69e75d8ee6695fd06d7bb896c8b12c16bbbc719f3c12",
+            "browser_download_url": "https://github.com/ausnick2001/OpenFF3-Enhanced/releases/download/v1.1.7/OpenFF3-Enhanced-1.1.7-linux-x64.tar.gz",
             "platform": "linux"
           },
           {
-            "name": "OpenFF3-Enhanced-1.1.6-android.apk",
-            "size": 55965248,
-            "digest": "sha256:bc0853ca6f312e677e8751266677791231ece133c1847fe4305f1fe74a0580a5",
-            "browser_download_url": "https://github.com/ausnick2001/OpenFF3-Enhanced/releases/download/v1.1.6/OpenFF3-Enhanced-1.1.6-android.apk",
+            "name": "OpenFF3-Enhanced-1.1.7-android.apk",
+            "size": 56143176,
+            "digest": "sha256:d4b7d38af118aa8ba854b4da1423b8f44dd855d0f2277a507f0de2e767c9e12b",
+            "browser_download_url": "https://github.com/ausnick2001/OpenFF3-Enhanced/releases/download/v1.1.7/OpenFF3-Enhanced-1.1.7-android.apk",
             "platform": "android"
           }
         ]
@@ -49982,36 +49982,36 @@
         }
       },
       "release": {
-        "tag_name": "v0.4.10",
-        "name": "0.4.10",
-        "published_at": "2026-12-07T18:09:14.000Z",
+        "tag_name": "v0.4.11",
+        "name": "0.4.11",
+        "published_at": "2026-12-13T10:51:53.000Z",
         "assets": [
           {
-            "name": "gen1recomp-0.4.10-windows.zip",
-            "size": 39787727,
-            "digest": "sha256:e4bee94a0a268178c3b90bd399c7d21d58ec4466aa3363e08c93fab769012057",
-            "browser_download_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-windows.zip",
+            "name": "gen1recomp-0.4.11-windows.zip",
+            "size": 39793148,
+            "digest": "sha256:5de35dd053af53c5f4beae78c6b7d224a5459a22bce135e7a053f3e764d16c17",
+            "browser_download_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.11/gen1recomp-0.4.11-windows.zip",
             "platform": "windows"
           },
           {
-            "name": "gen1recomp-0.4.10-linux-x86_64.AppImage",
-            "size": 39564480,
-            "digest": "sha256:07a08ccbc4153f298e8bfc944c6b3473c52fe365c445dc51bccd7436e207ceac",
-            "browser_download_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-linux-x86_64.AppImage",
+            "name": "gen1recomp-0.4.11-linux-x86_64.AppImage",
+            "size": 39568576,
+            "digest": "sha256:8e978cbc55d2afc463d79573d61fe69a5812224ec2a2052ce8d8cff5b3b0290c",
+            "browser_download_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.11/gen1recomp-0.4.11-linux-x86_64.AppImage",
             "platform": "linux"
           },
           {
-            "name": "gen1recomp-0.4.10-macos.zip",
-            "size": 49836827,
-            "digest": "sha256:619386ad7e768cccee2d80211e552dcc1307a5571d0499c494fa4fd93e23779d",
-            "browser_download_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-macos.zip",
+            "name": "gen1recomp-0.4.11-macos.zip",
+            "size": 49842241,
+            "digest": "sha256:d7e267b38fe644419894f91baf575c4538361d19f5ab7e837577ea223ed28ca2",
+            "browser_download_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.11/gen1recomp-0.4.11-macos.zip",
             "platform": "macos"
           },
           {
-            "name": "gen1recomp-0.4.10-android.apk",
-            "size": 46590211,
-            "digest": "sha256:e391df66804c0a6786dba3f801f23e6aab946dcf650f024cc69f67cbe1595991",
-            "browser_download_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-android.apk",
+            "name": "gen1recomp-0.4.11-android.apk",
+            "size": 46595701,
+            "digest": "sha256:8985b78f02be8b1ad4ef3810636e8c19b5568770d85d661262c22312614e7b4c",
+            "browser_download_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.11/gen1recomp-0.4.11-android.apk",
             "platform": "android"
           }
         ]
@@ -69090,22 +69090,22 @@
         ]
       },
       "release": {
-        "tag_name": "v0.9.0-beta",
-        "name": "Project Geo-Fortress 0.9.0 Beta — Geo RT v2 & High-FPS 3D Interpolation",
-        "published_at": "2026-12-10T01:57:44.000Z",
+        "tag_name": "v0.9.1-beta",
+        "name": "Project Geo-Fortress 0.9.1 Beta — Native Keyboard & Mouse Controls & AMD Vulkan Hardening",
+        "published_at": "2026-12-13T09:42:01.000Z",
         "assets": [
           {
-            "name": "ProjectGeoFortress-v0.9.0-Windows-x64.zip",
-            "size": 54753790,
-            "digest": "sha256:4fb47680605c88e651354ed38a75d1db68bb5fb6df0c9d287698f8fc1ec0177b",
-            "browser_download_url": "https://github.com/coasterpop/Project-GeoFortress/releases/download/v0.9.0-beta/ProjectGeoFortress-v0.9.0-Windows-x64.zip",
+            "name": "ProjectGeoFortress-v0.9.1-Windows-x64.zip",
+            "size": 55134125,
+            "digest": "sha256:b2b7c8f07da24aadc4a53098545f7566e0ac3df40c7ebc548893d1657c6cb990",
+            "browser_download_url": "https://github.com/coasterpop/Project-GeoFortress/releases/download/v0.9.1-beta/ProjectGeoFortress-v0.9.1-Windows-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "ProjectGeoFortress-v0.9.0-Linux-x64-Experimental.tar.gz",
-            "size": 44840298,
-            "digest": "sha256:f0f32cb31a0c38e1f744b27520cd1a9634b0f863234e8e46a9834cc0c76e5903",
-            "browser_download_url": "https://github.com/coasterpop/Project-GeoFortress/releases/download/v0.9.0-beta/ProjectGeoFortress-v0.9.0-Linux-x64-Experimental.tar.gz",
+            "name": "ProjectGeoFortress-v0.9.1-Linux-x64-Experimental.tar.gz",
+            "size": 45041360,
+            "digest": "sha256:5d741e511b688c96320894047fcb42ba6a10b991baf7cf82a5dea70eb10f599d",
+            "browser_download_url": "https://github.com/coasterpop/Project-GeoFortress/releases/download/v0.9.1-beta/ProjectGeoFortress-v0.9.1-Linux-x64-Experimental.tar.gz",
             "platform": "linux"
           }
         ]
@@ -101527,29 +101527,29 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.7.4",
-        "name": "CR2-U v0.7.4",
-        "published_at": "2026-11-17T20:27:10.000Z",
+        "tag_name": "v0.7.5",
+        "name": "CR2-U v0.7.5",
+        "published_at": "2026-12-13T09:52:21.000Z",
         "assets": [
           {
             "name": "CR2-U-windows-x64.zip",
-            "size": 14958493,
-            "digest": "sha256:a7718a75c61528d63b2a7e41e2ac412c8402cbd8d908ed2a46d5a891700669b4",
-            "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.7.4/CR2-U-windows-x64.zip",
+            "size": 14986122,
+            "digest": "sha256:a7077ca6f4ec83f05b11a1dcd54a45246904e43df7ae115b9ce7d750258a6ead",
+            "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.7.5/CR2-U-windows-x64.zip",
             "platform": "windows"
           },
           {
             "name": "CR2-U-x86_64.AppImage",
-            "size": 4803064,
-            "digest": "sha256:9d264fb27b5efa2a3aa7f0a776e7e18f2903c2e92d04de2ed9a876b41315ea19",
-            "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.7.4/CR2-U-x86_64.AppImage",
+            "size": 4889080,
+            "digest": "sha256:a8c87545bcd48225de3b1f498a7ee221f8fb354b1352468c566c9af7d0ea9c9a",
+            "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.7.5/CR2-U-x86_64.AppImage",
             "platform": "linux"
           },
           {
             "name": "CR2-U-android.apk",
-            "size": 17436961,
-            "digest": "sha256:c0ab16633054310a0be6c48564307d6bf7bd8f1b6fb1e2d7b4a5589d1cf8beb2",
-            "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.7.4/CR2-U-android.apk",
+            "size": 17687381,
+            "digest": "sha256:8fe61b1a872c9e0127cea7c9a136d24ca0d9ff64bc2b000396371d5e3b62faee",
+            "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.7.5/CR2-U-android.apk",
             "platform": "android"
           }
         ]
@@ -191497,22 +191497,22 @@
         ]
       },
       "release": {
-        "tag_name": "v0.1.1-alpha.90",
-        "name": "Wondershot v0.1.1-alpha.90",
-        "published_at": "2026-12-12T17:58:31.000Z",
+        "tag_name": "v0.1.1-alpha.91",
+        "name": "Wondershot v0.1.1-alpha.91",
+        "published_at": "2026-12-13T09:49:13.000Z",
         "assets": [
           {
-            "name": "WondershotBuilder-Linux-x86_64-v0.1.1-alpha.90.zip",
+            "name": "WondershotBuilder-Linux-x86_64-v0.1.1-alpha.91.zip",
             "size": 309104217,
-            "digest": "sha256:91c9b9dcc499ebe89a3296f96db0a3ad368e526dce0305f5a2380c523710804c",
-            "browser_download_url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/download/v0.1.1-alpha.90/WondershotBuilder-Linux-x86_64-v0.1.1-alpha.90.zip",
+            "digest": "sha256:de6405a225fa1668ee7f40443ad042b9121da6c7015fd92bb205af63ec31d8c6",
+            "browser_download_url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/download/v0.1.1-alpha.91/WondershotBuilder-Linux-x86_64-v0.1.1-alpha.91.zip",
             "platform": "windows"
           },
           {
-            "name": "WondershotBuilder-v0.1.1-alpha.90.zip",
-            "size": 394269216,
-            "digest": "sha256:f2cd135e9a263ff0315265855f9d64a8d4dabf2d6a70d2af4896f36cc95b79ff",
-            "browser_download_url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/download/v0.1.1-alpha.90/WondershotBuilder-v0.1.1-alpha.90.zip",
+            "name": "WondershotBuilder-v0.1.1-alpha.91.zip",
+            "size": 394270499,
+            "digest": "sha256:9a82612e9edba5732ca2c03ea1ee9959584d50d488a85bf72373fcbd8e804719",
+            "browser_download_url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/download/v0.1.1-alpha.91/WondershotBuilder-v0.1.1-alpha.91.zip",
             "platform": "windows"
           }
         ]
@@ -191784,29 +191784,29 @@
         }
       },
       "release": {
-        "tag_name": "v0.3.1-beta.3",
-        "name": "Breath of Fire III - bof3x v0.3.1-beta.3",
-        "published_at": "2026-12-10T14:48:23.000Z",
+        "tag_name": "v0.4.0-beta.4",
+        "name": "Breath of Fire III - bof3x v0.4.0-beta.4",
+        "published_at": "2026-12-13T11:05:47.000Z",
         "assets": [
           {
-            "name": "bof3x-v0.3.1-beta.3-win-x64.zip",
-            "size": 43835512,
-            "digest": "sha256:d16c4f6f67219bcace6c370d486721aa295735e9c20bb824d85e48466f0738ab",
-            "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.3.1-beta.3/bof3x-v0.3.1-beta.3-win-x64.zip",
+            "name": "bof3x-v0.4.0-beta.4-win-x64.zip",
+            "size": 44022464,
+            "digest": "sha256:916c040ea1f6a379d76a086cd9279c62f02932988fd5945e84c4896447636c01",
+            "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.4.0-beta.4/bof3x-v0.4.0-beta.4-win-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "bof3x-v0.3.1-beta.3-linux-x86_64.tar.gz",
-            "size": 15046188,
-            "digest": "sha256:223edf8adb7c31fa9ac840f147f3522f4847147c4170f6de2ed794f833e2856f",
-            "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.3.1-beta.3/bof3x-v0.3.1-beta.3-linux-x86_64.tar.gz",
+            "name": "bof3x-v0.4.0-beta.4-linux-x86_64.tar.gz",
+            "size": 15233299,
+            "digest": "sha256:15c907e68f1549eaf52c8d5ef3c0815e9db22cf382fa94e2d5c1159be25a7a83",
+            "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.4.0-beta.4/bof3x-v0.4.0-beta.4-linux-x86_64.tar.gz",
             "platform": "linux"
           },
           {
-            "name": "bof3x-v0.3.1-beta.3-android.apk",
-            "size": 34900678,
-            "digest": "sha256:1b76f7f8cb9f5a8f63378402350dd37a9060a087a11de9b40e25e4590aaf508f",
-            "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.3.1-beta.3/bof3x-v0.3.1-beta.3-android.apk",
+            "name": "bof3x-v0.4.0-beta.4-android.apk",
+            "size": 35560982,
+            "digest": "sha256:6282130c548d502e96756e77b0d6c2c1c1a4edfd063a40577c56463928f6e398",
+            "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.4.0-beta.4/bof3x-v0.4.0-beta.4-android.apk",
             "platform": "android"
           }
         ]
@@ -219473,22 +219473,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "0.6.1",
-        "name": "F1 Championship Edition PC – 0.6.1: freeze fixes, shadows with motion blur off, menu fixes",
-        "published_at": "2026-11-29T12:04:24.000Z",
+        "tag_name": "0.7",
+        "name": "F1 Championship Edition PC – 0.7.1: faster on 4-core CPUs, support for older processors, new race options and the new Content Manager",
+        "published_at": "2026-12-13T10:23:48.000Z",
         "assets": [
           {
-            "name": "F1CE_launcher_0.6.1_windows.zip",
-            "size": 32314063,
-            "digest": "sha256:450b4ced93a6c6f550cade7d7fe8e4d53fd3aa87e4034d480ce39ee0c25f76ec",
-            "browser_download_url": "https://github.com/mauricristiano95-hub/F1_CE_PS3/releases/download/0.6.1/F1CE_launcher_0.6.1_windows.zip",
+            "name": "F1CE_launcher_0.7.1_windows.zip",
+            "size": 113281056,
+            "digest": "sha256:87fe741921244c3e2fdc17199a8bb8c638ba715be371276b18f114e2cef10fc9",
+            "browser_download_url": "https://github.com/mauricristiano95-hub/F1_CE_PS3/releases/download/0.7/F1CE_launcher_0.7.1_windows.zip",
             "platform": "windows"
           },
           {
-            "name": "F1CE_0.6.1_linux.zip",
-            "size": 67513431,
-            "digest": "sha256:53ae764ccafe00ebb0a9daee40aad018331e7156877f9918beef10e1c71ffb78",
-            "browser_download_url": "https://github.com/mauricristiano95-hub/F1_CE_PS3/releases/download/0.6.1/F1CE_0.6.1_linux.zip",
+            "name": "F1CE_0.7.1_linux.zip",
+            "size": 191484063,
+            "digest": "sha256:249c6e46773a4472411ce290ea1510b4eddcd1d905d8bb4b8c129ecb6db6ef9a",
+            "browser_download_url": "https://github.com/mauricristiano95-hub/F1_CE_PS3/releases/download/0.7/F1CE_0.7.1_linux.zip",
             "platform": "linux"
           }
         ]
@@ -248096,22 +248096,22 @@
         }
       },
       "release": {
-        "tag_name": "v0.2.85",
-        "name": "Mario Party 3: Recompiled v0.2.85",
-        "published_at": "2026-12-12T20:46:33.000Z",
+        "tag_name": "v0.2.86",
+        "name": "Mario Party 3: Recompiled v0.2.86",
+        "published_at": "2026-12-13T10:35:09.000Z",
         "assets": [
           {
-            "name": "MarioParty3Recompiled-v0.2.85-windows-x64.zip",
-            "size": 26832275,
-            "digest": "sha256:79a1f08d583a1f7510919616da65f491dfca271b68711a8c0b24af89ef26aa41",
-            "browser_download_url": "https://github.com/n64hub/mario-party-3-recomp/releases/download/v0.2.85/MarioParty3Recompiled-v0.2.85-windows-x64.zip",
+            "name": "MarioParty3Recompiled-v0.2.86-windows-x64.zip",
+            "size": 26833199,
+            "digest": "sha256:d9b35a33a5f359b8b05dfef5f9f4fd4bc4e0e21feb64ed0b8bb19932b64449a8",
+            "browser_download_url": "https://github.com/n64hub/mario-party-3-recomp/releases/download/v0.2.86/MarioParty3Recompiled-v0.2.86-windows-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "MarioParty3Recompiled-v0.2.85-linux-x64.tar.gz",
-            "size": 18634538,
-            "digest": "sha256:944a0c188d8f64d803966094bd26f364ca0438ef62f22cbbaacc3de7a4619ca9",
-            "browser_download_url": "https://github.com/n64hub/mario-party-3-recomp/releases/download/v0.2.85/MarioParty3Recompiled-v0.2.85-linux-x64.tar.gz",
+            "name": "MarioParty3Recompiled-v0.2.86-linux-x64.tar.gz",
+            "size": 18635541,
+            "digest": "sha256:a27c40c8c96c15c2b99d0c742db2fc0250860e38c8e946e5ba2866e4bc58c413",
+            "browser_download_url": "https://github.com/n64hub/mario-party-3-recomp/releases/download/v0.2.86/MarioParty3Recompiled-v0.2.86-linux-x64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -420545,29 +420545,29 @@
         }
       },
       "release": {
-        "tag_name": "v0.8.0",
-        "name": "ss-delta v0.8.0",
-        "published_at": "2026-12-12T17:50:57.000Z",
+        "tag_name": "v0.8.1",
+        "name": "ss-delta v0.8.1",
+        "published_at": "2026-12-13T11:01:39.000Z",
         "assets": [
           {
-            "name": "ss-delta-v0.8.0-windows.zip",
-            "size": 234846033,
-            "digest": "sha256:328f6032f900b9429ff71159780e717359386699fb8731f2994326773e530c06",
-            "browser_download_url": "https://github.com/vita-recomps/ss-delta/releases/download/v0.8.0/ss-delta-v0.8.0-windows.zip",
+            "name": "ss-delta-v0.8.1-windows.zip",
+            "size": 234850506,
+            "digest": "sha256:8d34a943575f15eac52cf9f48cf4073be50f3de28f5a6565a1eda063e86ac1fd",
+            "browser_download_url": "https://github.com/vita-recomps/ss-delta/releases/download/v0.8.1/ss-delta-v0.8.1-windows.zip",
             "platform": "windows"
           },
           {
-            "name": "ss-delta-v0.8.0-linux.tar.gz",
-            "size": 276134970,
-            "digest": "sha256:91d1e224bed3f6fdfdebe21ca81fe3d55bfd75315e1409a117faa64bbf0bdc33",
-            "browser_download_url": "https://github.com/vita-recomps/ss-delta/releases/download/v0.8.0/ss-delta-v0.8.0-linux.tar.gz",
+            "name": "ss-delta-v0.8.1-linux.tar.gz",
+            "size": 276127974,
+            "digest": "sha256:bcc7cb45d97bfd554b4f5943ed984d19e0e2b260881e02f1937230d2d1bfbbb0",
+            "browser_download_url": "https://github.com/vita-recomps/ss-delta/releases/download/v0.8.1/ss-delta-v0.8.1-linux.tar.gz",
             "platform": "linux"
           },
           {
-            "name": "ss-delta-v0.8.0-android.apk",
-            "size": 100644219,
-            "digest": "sha256:a592be51f770c958ccb7bbfc405f56f33ea9ca855de9fc817dff1b99f394e020",
-            "browser_download_url": "https://github.com/vita-recomps/ss-delta/releases/download/v0.8.0/ss-delta-v0.8.0-android.apk",
+            "name": "ss-delta-v0.8.1-android.apk",
+            "size": 100647815,
+            "digest": "sha256:bf4027ec9f4604911d7487990a3abc26d7774e4ff3e191d05ffa5279785f618b",
+            "browser_download_url": "https://github.com/vita-recomps/ss-delta/releases/download/v0.8.1/ss-delta-v0.8.1-android.apk",
             "platform": "android"
           }
         ]
