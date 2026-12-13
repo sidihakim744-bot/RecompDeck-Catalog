@@ -1,30 +1,23 @@
 {
   "repository": "springah/daytona_recomp",
-  "etag": "W/\"c907e30b4db3d795fb24930a7774b07c6d308d6a9585bf3ef4a49cdf7bda0678\"",
-  "fetched_at": "2026-12-13T22:02:32.895Z",
-  "tag_name": "v1.2.6",
-  "name": "v1.2.6: fixes from the first real steering-wheel report",
-  "published_at": "2026-12-13T20:52:54.000Z",
+  "etag": "W/\"316a3f1ff4bed3036299830e3e652a4e308fb00a2447eb3a2945b1a3246b6290\"",
+  "fetched_at": "2026-12-13T23:04:03.662Z",
+  "tag_name": "v1.2.7",
+  "name": "v1.2.7: the Linux download runs on older systems",
+  "published_at": "2026-12-13T22:10:35.000Z",
   "assets": [
     {
-      "name": "Daytona-USA-PC-v1.2.6.zip",
-      "size": 11328395,
-      "digest": "sha256:236d158fcf8d27f00e23a1f3f227faa437674382920a4044aed01a89a2f3be30",
-      "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.2.6/Daytona-USA-PC-v1.2.6.zip",
+      "name": "Daytona-USA-PC-v1.2.7.zip",
+      "size": 11328519,
+      "digest": "sha256:2ed1f900b56231d4c5fbcbe4649da650d7769305050384df20855f4585e3fe9e",
+      "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.2.7/Daytona-USA-PC-v1.2.7.zip",
       "platform": "windows"
     },
     {
-      "name": "Daytona-USA-Deck-v1.2.6-Linux-x64.AppImage",
-      "size": 13961720,
-      "digest": "sha256:31f73004acd8ebcd57b4384256ae9b44f48a05954efd1aedc6b61aa06f3add52",
-      "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.2.6/Daytona-USA-Deck-v1.2.6-Linux-x64.AppImage",
-      "platform": "linux"
-    },
-    {
-      "name": "Daytona-USA-macOS-v1.2.6.zip",
-      "size": 14713753,
-      "digest": "sha256:35db4eeee083297f9428ce1628c3574a67e2976edab8e42cc278a3a519fa904c",
-      "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.2.6/Daytona-USA-macOS-v1.2.6.zip",
+      "name": "Daytona-USA-macOS-v1.2.7.zip",
+      "size": 14713863,
+      "digest": "sha256:cac8a53d2b5d133d802b2dea00fc7b48329207e4bdf6afcc9e2a492d91c0f003",
+      "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.2.7/Daytona-USA-macOS-v1.2.7.zip",
       "platform": "macos"
     }
   ],
