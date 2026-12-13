@@ -1,24 +1,31 @@
 {
   "repository": "spacestate1/albw-native",
-  "etag": "W/\"496159ee470a3cf6c4491ba5611cc99a4526bac3b0874a61f088abc0c8356295\"",
-  "fetched_at": "2026-12-12T18:56:02.054Z",
-  "tag_name": "v0.5.0",
-  "name": "v0.5.0",
-  "published_at": "2026-12-11T23:08:48.000Z",
+  "etag": "W/\"5f54d40b03c4feff9c14711e540091973335700153728144c6f1fa9bd39ae80c\"",
+  "fetched_at": "2026-12-13T01:31:25.682Z",
+  "tag_name": "v0.6.1",
+  "name": "v0.6.1",
+  "published_at": "2026-12-13T01:14:40.000Z",
   "assets": [
     {
-      "name": "ALBW-windows-v0.5.0-experimental.zip",
-      "size": 20914709,
-      "digest": "sha256:dca96f3d8f2dbc7ce91a7001a670f689a6bd0d03eac42a14767fa24f7c7eaeb2",
-      "browser_download_url": "https://github.com/spacestate1/albw-native/releases/download/v0.5.0/ALBW-windows-v0.5.0-experimental.zip",
+      "name": "ALBW-windows-v0.6.1-experimental.zip",
+      "size": 20870088,
+      "digest": "sha256:e9054bb82a1428cf2fbb5879036a03e57597f419e05cf07565a78a952d0e04d9",
+      "browser_download_url": "https://github.com/spacestate1/albw-native/releases/download/v0.6.1/ALBW-windows-v0.6.1-experimental.zip",
       "platform": "windows"
     },
     {
-      "name": "ALBW-native-v0.5.0-x86_64.AppImage",
-      "size": 17418744,
-      "digest": "sha256:fb0a776c949f6c80b06e99f823b696889be84917e2ecad1532396b3901f3bdf6",
-      "browser_download_url": "https://github.com/spacestate1/albw-native/releases/download/v0.5.0/ALBW-native-v0.5.0-x86_64.AppImage",
+      "name": "ALBW-native-v0.6.1-x86_64.AppImage",
+      "size": 17598968,
+      "digest": "sha256:205404a9b77f851a04afe669a3a99a945c04675ff1bcd331f97ed92a9a13a3f0",
+      "browser_download_url": "https://github.com/spacestate1/albw-native/releases/download/v0.6.1/ALBW-native-v0.6.1-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "ALBW-native-v0.6.1-armeabi-v7a.apk",
+      "size": 30835874,
+      "digest": "sha256:68e9ead89c96524975a7939b7341ecc9c36359736a7b63691fd8b7001a89faeb",
+      "browser_download_url": "https://github.com/spacestate1/albw-native/releases/download/v0.6.1/ALBW-native-v0.6.1-armeabi-v7a.apk",
+      "platform": "android"
     }
   ],
   "source": "github-api",

@@ -1,7 +1,7 @@
 {
   "repository": "danisandoval/fukami",
   "etag": "W/\"751465b892efad406609f0b0d0a05fc008a5bb242021517faacf457bbab62041\"",
-  "fetched_at": "2026-12-12T18:50:40.393Z",
+  "fetched_at": "2026-12-13T01:26:11.521Z",
   "tag_name": "v1.1.0",
   "name": "Fukami 1.1.0",
   "published_at": "2026-10-14T11:05:05.000Z",
@@ -38,5 +38,10 @@
     "topics": [],
     "pushed_at": "2026-10-14T11:05:05.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2026-12-13T01:26:11.521Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }
