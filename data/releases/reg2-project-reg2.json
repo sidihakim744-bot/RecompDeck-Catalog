@@ -1,38 +1,31 @@
 {
   "repository": "reG2-project/reG2",
-  "etag": "W/\"1bf3c4ea5bc4b1e9b91e033345a2ae179890fc574cf5387721f5c69668b7682f\"",
-  "fetched_at": "2026-12-13T07:52:20.153Z",
-  "tag_name": "v0.9.1",
-  "name": "reG2 0.9.1",
-  "published_at": "2026-12-08T18:56:42.000Z",
+  "etag": "W/\"026d28a1ea52ffd949320ce823e0efb8da8fc674c1801298ca150684339d6dfa\"",
+  "fetched_at": "2026-12-13T09:45:29.467Z",
+  "tag_name": "v0.10.0",
+  "name": "reG2 0.10.0",
+  "published_at": "2026-12-13T08:30:51.000Z",
   "assets": [
     {
       "name": "reG2-windows-x64.zip",
-      "size": 8308648,
-      "digest": "sha256:3490654ba24b10d50d16200007defc8dcb88f58c9efb8f692448673d4b7cc161",
-      "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.9.1/reG2-windows-x64.zip",
+      "size": 8905977,
+      "digest": "sha256:698295f5d2187d5235e969ce243280d919314c8ee02e1931c74bedddf840be43",
+      "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.10.0/reG2-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "reG2-linux-x86_64.AppImage",
-      "size": 6236664,
-      "digest": "sha256:2e9bce5b2abfa1ea4f43f9c224147aa5a171d17af177a861b6701626901b2bf2",
-      "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.9.1/reG2-linux-x86_64.AppImage",
+      "size": 6785528,
+      "digest": "sha256:34c9cbd287bba6654f26009f207fa7f5eb7e7ad7cbfc8ad6d96a59915a6c6a89",
+      "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.10.0/reG2-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "reG2-macos-universal.zip",
-      "size": 9611301,
-      "digest": "sha256:27ae8b64b76a99592b2fc4a06eb998fa1d14e5a7dd61af8d8ac637e276297f7f",
-      "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.9.1/reG2-macos-universal.zip",
+      "size": 10808165,
+      "digest": "sha256:e121847f5c1b8478626d1c05af68bbbeb695553f65972236de11bb38554b33ff",
+      "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.10.0/reG2-macos-universal.zip",
       "platform": "macos"
-    },
-    {
-      "name": "reG2-android-arm64-v8a.apk",
-      "size": 9055317,
-      "digest": "sha256:990e534819908e409d7a403e825248851f844b7839d6731e464d0e91fe8337ed",
-      "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.9.1/reG2-android-arm64-v8a.apk",
-      "platform": "android"
     }
   ],
   "source": "github-api",

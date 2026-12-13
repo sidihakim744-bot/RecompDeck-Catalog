@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T07:45:07.000Z",
+  "generated_at": "2026-12-13T09:38:42.000Z",
   "projects": [
     {
       "id": "0c0de-splatterhouse-decomp",
@@ -31182,6 +31182,13 @@
             "digest": "sha256:97facdeaf0c59b350d15dd5cb6429ea2170a58358fb220d3ad15b98523b323d5",
             "browser_download_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.1/uprising-recompiled-linux-x64.tar.gz",
             "platform": "linux"
+          },
+          {
+            "name": "uprising-recompiled-macos-arm64.dmg",
+            "size": 20218279,
+            "digest": "sha256:5b43f629c2cd0af2a6291bd254c50ee6ca0e68b295ae86fd5ebd5e05d38b7fe4",
+            "browser_download_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.1/uprising-recompiled-macos-arm64.dmg",
+            "platform": "macos"
           }
         ]
       }
@@ -35931,29 +35938,29 @@
         ]
       },
       "release": {
-        "tag_name": "v0.3.7",
-        "name": "Shiloh v0.3.7",
-        "published_at": "2026-12-12T20:16:52.000Z",
+        "tag_name": "v0.3.8",
+        "name": "Shiloh v0.3.8",
+        "published_at": "2026-12-13T08:27:13.000Z",
         "assets": [
           {
-            "name": "shiloh-v0.3.7-windows-x86_64.zip",
-            "size": 3825396,
-            "digest": "sha256:7d14b7cbb3b0ade776a57ececc474bcde89f583797f8685142dfa4d9e3a134dc",
-            "browser_download_url": "https://github.com/Asterber/shiloh/releases/download/v0.3.7/shiloh-v0.3.7-windows-x86_64.zip",
+            "name": "shiloh-v0.3.8-windows-x86_64.zip",
+            "size": 3835565,
+            "digest": "sha256:5dba62dd151048cc40066ee91d5f8474fae19bf0d0dcb849b178bdf44371fffc",
+            "browser_download_url": "https://github.com/Asterber/shiloh/releases/download/v0.3.8/shiloh-v0.3.8-windows-x86_64.zip",
             "platform": "windows"
           },
           {
-            "name": "shiloh-v0.3.7-linux-x86_64.tar.gz",
-            "size": 4661197,
-            "digest": "sha256:14a2fd55f71bae38c1b893214acebe45d4321579ea67dd8b8e0a3c732bafb40f",
-            "browser_download_url": "https://github.com/Asterber/shiloh/releases/download/v0.3.7/shiloh-v0.3.7-linux-x86_64.tar.gz",
+            "name": "shiloh-v0.3.8-linux-x86_64.tar.gz",
+            "size": 4644127,
+            "digest": "sha256:cb77e35fc72121a91c467a22af997ad59bdb0f3332655cb9fbf346ac9ab0101b",
+            "browser_download_url": "https://github.com/Asterber/shiloh/releases/download/v0.3.8/shiloh-v0.3.8-linux-x86_64.tar.gz",
             "platform": "linux"
           },
           {
-            "name": "shiloh-v0.3.7-macos-universal.zip",
-            "size": 7369600,
-            "digest": "sha256:7558e87f82ce02d1f86c3e55787e3d2de8d516b93046101dd12debb2724d4f78",
-            "browser_download_url": "https://github.com/Asterber/shiloh/releases/download/v0.3.7/shiloh-v0.3.7-macos-universal.zip",
+            "name": "shiloh-v0.3.8-macos-universal.zip",
+            "size": 7368633,
+            "digest": "sha256:0987ec5ce2432e2b27697a977b35cf4a8e63f7f018ae31c286f6fe34d4740719",
+            "browser_download_url": "https://github.com/Asterber/shiloh/releases/download/v0.3.8/shiloh-v0.3.8-macos-universal.zip",
             "platform": "macos"
           }
         ]
@@ -101439,29 +101446,29 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.7.4",
-        "name": "CR1-U v0.7.4",
-        "published_at": "2026-11-17T22:29:46.000Z",
+        "tag_name": "v0.7.5",
+        "name": "CR1-U v0.7.5",
+        "published_at": "2026-12-13T08:58:43.000Z",
         "assets": [
           {
             "name": "CR1-U-windows-x64.zip",
-            "size": 15042692,
-            "digest": "sha256:967040735dee52ef1f6739106727fc9d86141988badb2920fd05104d150c820c",
-            "browser_download_url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.4/CR1-U-windows-x64.zip",
+            "size": 15098201,
+            "digest": "sha256:77a7c5053c9edadec56c32fc65a6d3f5c29a931f9888fa6cc82a2ac222cb6fbc",
+            "browser_download_url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.5/CR1-U-windows-x64.zip",
             "platform": "windows"
           },
           {
             "name": "CR1-U-x86_64.AppImage",
-            "size": 4626936,
-            "digest": "sha256:6f15dc405b4edb10e49c7cf12e65f0b77c2a1ee1c7b851c2205fc92b30f6b4d9",
-            "browser_download_url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.4/CR1-U-x86_64.AppImage",
+            "size": 4729336,
+            "digest": "sha256:01ff1bed8c91fb0d0872b286ae5570ed3f5dd89d61d87127353f9005ba30300e",
+            "browser_download_url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.5/CR1-U-x86_64.AppImage",
             "platform": "linux"
           },
           {
             "name": "CR1-U-android.apk",
-            "size": 15193165,
-            "digest": "sha256:6b9e7080ae75e85fcb40a170e297614849c8204391a6e793eff1e4062c77ac08",
-            "browser_download_url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.4/CR1-U-android.apk",
+            "size": 15508213,
+            "digest": "sha256:86712332c172891768e6f1956d41830775463a9f960afd881e5028e476d227b4",
+            "browser_download_url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.5/CR1-U-android.apk",
             "platform": "android"
           }
         ]
@@ -101601,29 +101608,29 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.7.4",
-        "name": "CR3-U v0.7.4",
-        "published_at": "2026-12-06T01:19:39.000Z",
+        "tag_name": "v0.7.5",
+        "name": "CR3-U v0.7.5",
+        "published_at": "2026-12-13T09:38:42.000Z",
         "assets": [
           {
             "name": "CR3-U-windows-x64.zip",
-            "size": 17897671,
-            "digest": "sha256:52ca6b2a40f74a64853ebf65e769ee1cc7c6800b61b3088db1acbbf80e80d24d",
-            "browser_download_url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.4/CR3-U-windows-x64.zip",
+            "size": 17921502,
+            "digest": "sha256:0de8da0ae01848aa579d481765768de70ea061464acd7fcb2319ee268a595048",
+            "browser_download_url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.5/CR3-U-windows-x64.zip",
             "platform": "windows"
           },
           {
             "name": "CR3-U-x86_64.AppImage",
-            "size": 6498808,
-            "digest": "sha256:7c897fbcaf1b9e1a0f07907c4b83b8edad9725962946d64be7d69774fba4c00f",
-            "browser_download_url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.4/CR3-U-x86_64.AppImage",
+            "size": 6515192,
+            "digest": "sha256:c4fa7e202dbbf749fe5eeeb4c6fe2c19ce9d5ce8516e9f8bdf00141990d8baf1",
+            "browser_download_url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.5/CR3-U-x86_64.AppImage",
             "platform": "linux"
           },
           {
             "name": "CR3-U-android.apk",
-            "size": 25249189,
-            "digest": "sha256:8d466749e78a82752b38a6a33b244570e06885466f194d4831eef95e954cd41a",
-            "browser_download_url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.4/CR3-U-android.apk",
+            "size": 25295701,
+            "digest": "sha256:a3fefd3b560adbaf1363427ad0f641dbfa8516883b2d007ef4f8e22a32f2b99d",
+            "browser_download_url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.5/CR3-U-android.apk",
             "platform": "android"
           }
         ]
@@ -101682,29 +101689,29 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.7.4",
-        "name": "CRO-U v0.7.4",
-        "published_at": "2026-11-17T19:33:01.000Z",
+        "tag_name": "v0.7.5",
+        "name": "CRO-U v0.7.5",
+        "published_at": "2026-12-13T08:53:03.000Z",
         "assets": [
           {
             "name": "CRO-U-windows-x64.zip",
-            "size": 15039595,
-            "digest": "sha256:d74e9dae4193dc021c20dbb8b1c2ced37fa5c7221cb2192aaecc48459b35f3ce",
-            "browser_download_url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.4/CRO-U-windows-x64.zip",
+            "size": 15091589,
+            "digest": "sha256:4d87b12a77650145cccbabed11b97adea7777b02b1b00bbbf7bfbb8445c91b1d",
+            "browser_download_url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.5/CRO-U-windows-x64.zip",
             "platform": "windows"
           },
           {
             "name": "CRO-U-x86_64.AppImage",
-            "size": 4614648,
-            "digest": "sha256:d8c4d40cb70a02e9a2dff92cd93c910daaca61a3f32ed8080d5f61fd2baacb03",
-            "browser_download_url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.4/CRO-U-x86_64.AppImage",
+            "size": 4717048,
+            "digest": "sha256:ac45885b97d0cad091cf0c5e85b1a519496f2c073bdc647a3764bdcd83db72e5",
+            "browser_download_url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.5/CRO-U-x86_64.AppImage",
             "platform": "linux"
           },
           {
             "name": "CRO-U-android.apk",
-            "size": 15200745,
-            "digest": "sha256:a699104c42c31334e2c878845d78d947824bbe402eed628df8a2e8a859a26bf5",
-            "browser_download_url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.4/CRO-U-android.apk",
+            "size": 15491325,
+            "digest": "sha256:918b79963bcd007ff8752eceee0950f9c57b94f45f6878b624af618c3a85fc60",
+            "browser_download_url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.5/CRO-U-android.apk",
             "platform": "android"
           }
         ]
@@ -102149,22 +102156,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "alpha-v0.4.31",
-        "name": "Dead or Alive 4 Online alpha-v0.4.31",
-        "published_at": "2026-12-12T22:38:26.000Z",
+        "tag_name": "alpha-v0.4.32",
+        "name": "Dead or Alive 4 Online alpha-v0.4.32",
+        "published_at": "2026-12-13T09:23:56.000Z",
         "assets": [
           {
-            "name": "DOA4-alpha-v0.4.31-Windows-x64.zip",
-            "size": 44324719,
-            "digest": "sha256:8e04fa5f36a8e91dc61bf35c073f4d36a0cbcd2966984377939c640318c2b9d0",
-            "browser_download_url": "https://github.com/dwreckgg/doa4-online/releases/download/alpha-v0.4.31/DOA4-alpha-v0.4.31-Windows-x64.zip",
+            "name": "DOA4-alpha-v0.4.32-Windows-x64.zip",
+            "size": 44310950,
+            "digest": "sha256:2b847ea9797ce3fca87ec66cc16bf332639eefb802be62ac7a3aa4276055b8db",
+            "browser_download_url": "https://github.com/dwreckgg/doa4-online/releases/download/alpha-v0.4.32/DOA4-alpha-v0.4.32-Windows-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "DOA4-alpha-v0.4.31-Linux-x64.tar.gz",
-            "size": 25533849,
-            "digest": "sha256:8c2aca563a766b9d2285e4dbc5efb26fff9ffa9fdc18f24ed679781b33787c4e",
-            "browser_download_url": "https://github.com/dwreckgg/doa4-online/releases/download/alpha-v0.4.31/DOA4-alpha-v0.4.31-Linux-x64.tar.gz",
+            "name": "DOA4-alpha-v0.4.32-Linux-x64.tar.gz",
+            "size": 25535281,
+            "digest": "sha256:032c499a5dde792f077798df6a713d17cbebf921de1889036c3ca5f3c65f80ed",
+            "browser_download_url": "https://github.com/dwreckgg/doa4-online/releases/download/alpha-v0.4.32/DOA4-alpha-v0.4.32-Linux-x64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -155096,15 +155103,15 @@
         ]
       },
       "release": {
-        "tag_name": "v0.1.11",
-        "name": "FAST Fusion Recomp v0.1.11",
-        "published_at": "2026-12-12T02:04:20.000Z",
+        "tag_name": "v0.1.12",
+        "name": "FAST Fusion Recomp v0.1.12",
+        "published_at": "2026-12-13T08:21:08.000Z",
         "assets": [
           {
-            "name": "FASTFusion-v0.1.11-Windows-x64.zip",
-            "size": 88143957,
-            "digest": "sha256:67d3896642f0610979c6f54bdcda1f56617cfd18b761014f38ac320cc433b9e3",
-            "browser_download_url": "https://github.com/hcc35980-ai/FASTFusion-Recomp/releases/download/v0.1.11/FASTFusion-v0.1.11-Windows-x64.zip",
+            "name": "FASTFusion-v0.1.12-Windows-x64.zip",
+            "size": 88147793,
+            "digest": "sha256:ac027ed15a61a0f8f6d006e24a98bfdc229ece062ee046be4f7e43b9ccb5ba04",
+            "browser_download_url": "https://github.com/hcc35980-ai/FASTFusion-Recomp/releases/download/v0.1.12/FASTFusion-v0.1.12-Windows-x64.zip",
             "platform": "windows"
           }
         ]
@@ -186903,29 +186910,29 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v1.21",
-        "name": "GR2port v1.21: crash fixes, bug fixes, new features",
-        "published_at": "2026-12-07T23:30:27.000Z",
+        "tag_name": "v1.22",
+        "name": "GR2port v1.22: Linux ARM64 release, bug fixes, new features",
+        "published_at": "2026-12-13T09:19:54.000Z",
         "assets": [
           {
-            "name": "GR2port.build.ae695738.Windows.zip",
-            "size": 140494632,
-            "digest": "sha256:15242c7016e167f3688300f7b818c221ea46dbd5af3cea54f394cb333313b5ca",
-            "browser_download_url": "https://github.com/junminlee2004/GR2port/releases/download/v1.21/GR2port.build.ae695738.Windows.zip",
+            "name": "GR2port.build.462274be.Windows.zip",
+            "size": 140999149,
+            "digest": "sha256:37d9115d24d94a11380f27dde442b04b4b31dd5a5d6a1c87e551f702109a445f",
+            "browser_download_url": "https://github.com/junminlee2004/GR2port/releases/download/v1.22/GR2port.build.462274be.Windows.zip",
             "platform": "windows"
           },
           {
-            "name": "GR2port.build.ae695738.Linux.zip",
-            "size": 101639744,
-            "digest": "sha256:bdf7f654ce2648cd9c285bf7aaf7eaff803abfea3a5303784d00b3fc3cd2c60c",
-            "browser_download_url": "https://github.com/junminlee2004/GR2port/releases/download/v1.21/GR2port.build.ae695738.Linux.zip",
+            "name": "GR2port.build.462274be.Linux.zip",
+            "size": 102020374,
+            "digest": "sha256:c3d33e4f201fb82d855639fc43dd9c123079b2f71953de7743658eac78788f0a",
+            "browser_download_url": "https://github.com/junminlee2004/GR2port/releases/download/v1.22/GR2port.build.462274be.Linux.zip",
             "platform": "linux"
           },
           {
-            "name": "GR2port.build.ae695738.macOS.zip",
-            "size": 74409515,
-            "digest": "sha256:745868c080ebd9463d3552c123ef17388074fc97729a94026cb03bbd18b3baf7",
-            "browser_download_url": "https://github.com/junminlee2004/GR2port/releases/download/v1.21/GR2port.build.ae695738.macOS.zip",
+            "name": "GR2port.build.462274be.macOS.zip",
+            "size": 74931263,
+            "digest": "sha256:395b52f4d9fa3875286247efe0f503b8286793e829e432100b05d9a338c01eed",
+            "browser_download_url": "https://github.com/junminlee2004/GR2port/releases/download/v1.22/GR2port.build.462274be.macOS.zip",
             "platform": "macos"
           }
         ]
@@ -300178,29 +300185,29 @@
         }
       },
       "release": {
-        "tag_name": "v18",
-        "name": "AlbaRecomp v18",
-        "published_at": "2026-12-12T02:21:06.000Z",
+        "tag_name": "v19",
+        "name": "AlbaRecomp v19",
+        "published_at": "2026-12-13T09:00:04.000Z",
         "assets": [
           {
             "name": "AlbaRecompLauncher_windows.exe",
-            "size": 171074560,
-            "digest": "sha256:07812277d89a76ba26da2ddef03389364870f66f02e96e34facc0e5aeeccedae",
-            "browser_download_url": "https://github.com/ps4star/AlbaRecomp/releases/download/v18/AlbaRecompLauncher_windows.exe",
+            "size": 85679104,
+            "digest": "sha256:20940a7a3fb6c46e209f638b84dfe7ae60104f82cbece5465cb4e09547f60db0",
+            "browser_download_url": "https://github.com/ps4star/AlbaRecomp/releases/download/v19/AlbaRecompLauncher_windows.exe",
             "platform": "windows"
           },
           {
-            "name": "AlbaRecomp-v18-linux-x64.tar.gz",
-            "size": 162906677,
-            "digest": "sha256:7e29b249acd2ab46ada22e21790af6a2e7f2954079ac640cf9d36a0765b501b5",
-            "browser_download_url": "https://github.com/ps4star/AlbaRecomp/releases/download/v18/AlbaRecomp-v18-linux-x64.tar.gz",
+            "name": "AlbaRecomp-v19-linux-x64.tar.gz",
+            "size": 77410497,
+            "digest": "sha256:c56fe091c5e9cc74a3eab1e931002b60e0318ae57999ecf8f88be852c41840cc",
+            "browser_download_url": "https://github.com/ps4star/AlbaRecomp/releases/download/v19/AlbaRecomp-v19-linux-x64.tar.gz",
             "platform": "linux"
           },
           {
             "name": "AlbaRecompLauncher_macos.zip",
-            "size": 474489585,
-            "digest": "sha256:0f747541bf49074322ef4ef7517c31936a7548b7c908469b755b8ea686dd411a",
-            "browser_download_url": "https://github.com/ps4star/AlbaRecomp/releases/download/v18/AlbaRecompLauncher_macos.zip",
+            "size": 302642492,
+            "digest": "sha256:4a31fbfc57ba869d4ad57de00630062df2f009e2823bf7f02332eebe436a6c91",
+            "browser_download_url": "https://github.com/ps4star/AlbaRecomp/releases/download/v19/AlbaRecompLauncher_macos.zip",
             "platform": "macos"
           }
         ]
@@ -301228,29 +301235,29 @@
         }
       },
       "release": {
-        "tag_name": "v0.0.38",
-        "name": "WhiteRecomp v0.0.38",
-        "published_at": "2026-12-12T02:18:44.000Z",
+        "tag_name": "v0.0.39",
+        "name": "WhiteRecomp v0.0.39",
+        "published_at": "2026-12-13T08:57:24.000Z",
         "assets": [
           {
             "name": "WhiteRecompLauncher_windows.exe",
-            "size": 88198656,
-            "digest": "sha256:9815b5942a55a073383911c4c9a162996c34df37c301771531c944b87a9e85e4",
-            "browser_download_url": "https://github.com/ps4star/WhiteRecomp/releases/download/v0.0.38/WhiteRecompLauncher_windows.exe",
+            "size": 88914944,
+            "digest": "sha256:39e43b181b2d43281c43b5deba403eee85e9adb7b1abbb029ef7134d7f1d610b",
+            "browser_download_url": "https://github.com/ps4star/WhiteRecomp/releases/download/v0.0.39/WhiteRecompLauncher_windows.exe",
             "platform": "windows"
           },
           {
-            "name": "WhiteRecomp-v0.0.38-linux-x64.tar.gz",
-            "size": 79874820,
-            "digest": "sha256:671e62e24587d5282a3ad5495b0457586dfac145c3a867f1758ca18909c36f79",
-            "browser_download_url": "https://github.com/ps4star/WhiteRecomp/releases/download/v0.0.38/WhiteRecomp-v0.0.38-linux-x64.tar.gz",
+            "name": "WhiteRecomp-v0.0.39-linux-x64.tar.gz",
+            "size": 80532574,
+            "digest": "sha256:cad7bbff1dbe90b71827eaecb7a84a84ca89d0908479367cf70a82696512e34a",
+            "browser_download_url": "https://github.com/ps4star/WhiteRecomp/releases/download/v0.0.39/WhiteRecomp-v0.0.39-linux-x64.tar.gz",
             "platform": "linux"
           },
           {
             "name": "WhiteRecompLauncher_macos.zip",
-            "size": 307481151,
-            "digest": "sha256:01142671c7e6bcc96cc6c37bb37c83791d3a94f6756abd56fca4d5aca221ccbe",
-            "browser_download_url": "https://github.com/ps4star/WhiteRecomp/releases/download/v0.0.38/WhiteRecompLauncher_macos.zip",
+            "size": 308801979,
+            "digest": "sha256:e34d64ef684810b6ab38e45d5825cea740241d2913a01122f4590a98cb199718",
+            "browser_download_url": "https://github.com/ps4star/WhiteRecomp/releases/download/v0.0.39/WhiteRecompLauncher_macos.zip",
             "platform": "macos"
           }
         ]
@@ -301465,22 +301472,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.1.5",
-        "name": "v0.1.5",
-        "published_at": "2026-11-28T10:05:07.000Z",
+        "tag_name": "v0.1.6",
+        "name": "v0.1.6",
+        "published_at": "2026-12-13T09:03:35.000Z",
         "assets": [
           {
-            "name": "RuleOfRose-0.1.5-windows-x64.zip",
-            "size": 124979038,
-            "digest": "sha256:f78e2b2a544dbaed8822e3880cf7e6b1a08e78a8772dd02f859e1823b461a726",
-            "browser_download_url": "https://github.com/ptfpinho23/rule-of-rose-recomp/releases/download/v0.1.5/RuleOfRose-0.1.5-windows-x64.zip",
+            "name": "RuleOfRose-0.1.6-windows-x64.zip",
+            "size": 125476203,
+            "digest": "sha256:dfc52ffd8fc28e62c935736ad79f2a4970ed100eea90d2835a193bd520bb13ba",
+            "browser_download_url": "https://github.com/ptfpinho23/rule-of-rose-recomp/releases/download/v0.1.6/RuleOfRose-0.1.6-windows-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "RuleOfRose-0.1.5-linux-x64.tar.gz",
-            "size": 121621854,
-            "digest": "sha256:30412aa05a475ed093b8de4d243cfe7211462da75fd4244ea9ffbe8f1cada122",
-            "browser_download_url": "https://github.com/ptfpinho23/rule-of-rose-recomp/releases/download/v0.1.5/RuleOfRose-0.1.5-linux-x64.tar.gz",
+            "name": "RuleOfRose-0.1.6-linux-x64.tar.gz",
+            "size": 122082205,
+            "digest": "sha256:189140ca4e0c687f65812575d7cdf5b9021331c3a28bec46b1ef861a050ab6ea",
+            "browser_download_url": "https://github.com/ptfpinho23/rule-of-rose-recomp/releases/download/v0.1.6/RuleOfRose-0.1.6-linux-x64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -307888,36 +307895,36 @@
         }
       },
       "release": {
-        "tag_name": "v0.1.8.2",
-        "name": "v0.1.8.2",
-        "published_at": "2026-12-13T00:20:11.000Z",
+        "tag_name": "v0.1.8.3",
+        "name": "v0.1.8.3",
+        "published_at": "2026-12-13T08:23:12.000Z",
         "assets": [
           {
-            "name": "p4pc-win64-v0.1.8.2.zip",
-            "size": 37486422,
-            "digest": "sha256:259911f7309135c1e9e0e5eab88a58d0cf721d38c807cf0282e8239da91d77a2",
-            "browser_download_url": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.8.2/p4pc-win64-v0.1.8.2.zip",
+            "name": "p4pc-win64-v0.1.8.3.zip",
+            "size": 37486518,
+            "digest": "sha256:bf430f1edb2c1536ff72a28b22bc6dd4def3410a76cffa749185583b4976aa9d",
+            "browser_download_url": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.8.3/p4pc-win64-v0.1.8.3.zip",
             "platform": "windows"
           },
           {
-            "name": "p4pc-linux64-v0.1.8.2.AppImage",
-            "size": 57108984,
-            "digest": "sha256:d1468096c08c0dc1a02ec61cfff3660d2021a69719258475c374b406a29a0966",
-            "browser_download_url": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.8.2/p4pc-linux64-v0.1.8.2.AppImage",
+            "name": "p4pc-linux64-v0.1.8.3.AppImage",
+            "size": 57100792,
+            "digest": "sha256:8293a613ced605bbe8af54b221edec3c5c7d3bd8de80799b1e0306ca76c2264a",
+            "browser_download_url": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.8.3/p4pc-linux64-v0.1.8.3.AppImage",
             "platform": "linux"
           },
           {
-            "name": "p4pc-macos-arm64-v0.1.8.2.zip",
-            "size": 27154651,
-            "digest": "sha256:3d1fd5814a1212c49b1591513d62e7ebb9fdfb191939c3fd0611c31fb56f05ed",
-            "browser_download_url": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.8.2/p4pc-macos-arm64-v0.1.8.2.zip",
+            "name": "p4pc-macos-arm64-v0.1.8.3.zip",
+            "size": 27157272,
+            "digest": "sha256:fcf6abea47dbba917a3ca98cc5fd173a803bfeb94ee2ae58b7e9b88a5f6f401e",
+            "browser_download_url": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.8.3/p4pc-macos-arm64-v0.1.8.3.zip",
             "platform": "macos"
           },
           {
-            "name": "p4pc-android-arm64-v0.1.8.2.apk",
+            "name": "p4pc-android-arm64-v0.1.8.3.apk",
             "size": 67715333,
-            "digest": "sha256:f09d024ccd9f103497e3549648a71742c4cdb7944f7546b106d3f1399a2f02f1",
-            "browser_download_url": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.8.2/p4pc-android-arm64-v0.1.8.2.apk",
+            "digest": "sha256:a0605e34be6e2d08a4e81aef49084a5b06f5d99135e1c2ab2e79256187658083",
+            "browser_download_url": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.8.3/p4pc-android-arm64-v0.1.8.3.apk",
             "platform": "android"
           }
         ]
@@ -316198,37 +316205,30 @@
         ]
       },
       "release": {
-        "tag_name": "v0.9.1",
-        "name": "reG2 0.9.1",
-        "published_at": "2026-12-08T18:56:42.000Z",
+        "tag_name": "v0.10.0",
+        "name": "reG2 0.10.0",
+        "published_at": "2026-12-13T08:30:51.000Z",
         "assets": [
           {
             "name": "reG2-windows-x64.zip",
-            "size": 8308648,
-            "digest": "sha256:3490654ba24b10d50d16200007defc8dcb88f58c9efb8f692448673d4b7cc161",
-            "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.9.1/reG2-windows-x64.zip",
+            "size": 8905977,
+            "digest": "sha256:698295f5d2187d5235e969ce243280d919314c8ee02e1931c74bedddf840be43",
+            "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.10.0/reG2-windows-x64.zip",
             "platform": "windows"
           },
           {
             "name": "reG2-linux-x86_64.AppImage",
-            "size": 6236664,
-            "digest": "sha256:2e9bce5b2abfa1ea4f43f9c224147aa5a171d17af177a861b6701626901b2bf2",
-            "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.9.1/reG2-linux-x86_64.AppImage",
+            "size": 6785528,
+            "digest": "sha256:34c9cbd287bba6654f26009f207fa7f5eb7e7ad7cbfc8ad6d96a59915a6c6a89",
+            "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.10.0/reG2-linux-x86_64.AppImage",
             "platform": "linux"
           },
           {
             "name": "reG2-macos-universal.zip",
-            "size": 9611301,
-            "digest": "sha256:27ae8b64b76a99592b2fc4a06eb998fa1d14e5a7dd61af8d8ac637e276297f7f",
-            "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.9.1/reG2-macos-universal.zip",
+            "size": 10808165,
+            "digest": "sha256:e121847f5c1b8478626d1c05af68bbbeb695553f65972236de11bb38554b33ff",
+            "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.10.0/reG2-macos-universal.zip",
             "platform": "macos"
-          },
-          {
-            "name": "reG2-android-arm64-v8a.apk",
-            "size": 9055317,
-            "digest": "sha256:990e534819908e409d7a403e825248851f844b7839d6731e464d0e91fe8337ed",
-            "browser_download_url": "https://github.com/reG2-project/reG2/releases/download/v0.9.1/reG2-android-arm64-v8a.apk",
-            "platform": "android"
           }
         ]
       }
@@ -399910,22 +399910,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.7.0-beta.1",
-        "name": "Core of Light 0.7.0-beta.1",
-        "published_at": "2026-12-10T11:30:29.000Z",
+        "tag_name": "v0.7.0-beta.2",
+        "name": "Core of Light 0.7.0-beta.2",
+        "published_at": "2026-12-13T09:05:49.000Z",
         "assets": [
           {
-            "name": "CoreOfLightPortable-0.7.0-beta.1.zip",
-            "size": 3189008,
-            "digest": "sha256:16e1e9c53c4d9040e8b03b2bf4d022caff16eec0dc7911ac1a3f0350d463f60f",
-            "browser_download_url": "https://github.com/tsapZ/SkylandersCoreOfLight/releases/download/v0.7.0-beta.1/CoreOfLightPortable-0.7.0-beta.1.zip",
+            "name": "CoreOfLightPortable-0.7.0-beta.2.zip",
+            "size": 3189089,
+            "digest": "sha256:fed46e3fec2bc54a5e6dac106333594c712c03e779df935f86cd73849289516b",
+            "browser_download_url": "https://github.com/tsapZ/SkylandersCoreOfLight/releases/download/v0.7.0-beta.2/CoreOfLightPortable-0.7.0-beta.2.zip",
             "platform": "windows"
           },
           {
-            "name": "CoreOfLight-0.7.0-beta.1-x86_64.AppImage",
-            "size": 4684280,
-            "digest": "sha256:86db281357cb65accc2d2ab5c477ec9af48235023777d916fb5f0933c08279fd",
-            "browser_download_url": "https://github.com/tsapZ/SkylandersCoreOfLight/releases/download/v0.7.0-beta.1/CoreOfLight-0.7.0-beta.1-x86_64.AppImage",
+            "name": "CoreOfLight-0.7.0-beta.2-x86_64.AppImage",
+            "size": 4688376,
+            "digest": "sha256:48f206864c055512356471b6e229b51a8dba9b24cadf79b88948ced14844966e",
+            "browser_download_url": "https://github.com/tsapZ/SkylandersCoreOfLight/releases/download/v0.7.0-beta.2/CoreOfLight-0.7.0-beta.2-x86_64.AppImage",
             "platform": "linux"
           }
         ]
@@ -408609,29 +408609,29 @@
         ]
       },
       "release": {
-        "tag_name": "v0.10.0",
-        "name": "v0.10.0",
-        "published_at": "2026-12-08T10:40:00.000Z",
+        "tag_name": "v0.10.1",
+        "name": "v0.10.1",
+        "published_at": "2026-12-13T08:47:57.000Z",
         "assets": [
           {
-            "name": "Dissidia012-PC-0.10.0-Windows-x64-Portable.zip",
-            "size": 129780810,
-            "digest": "sha256:39cf2a3deaad0ebf1923adbdeacf977d05bdb75afe6a8a451f6643234cfe902f",
-            "browser_download_url": "https://github.com/VCKing101/Dissidia012-pc/releases/download/v0.10.0/Dissidia012-PC-0.10.0-Windows-x64-Portable.zip",
+            "name": "Dissidia012-PC-0.10.1-Windows-x64-Portable.zip",
+            "size": 129937510,
+            "digest": "sha256:2857792fa3a220f9402d760530a5439c325a33b2312b717aca1709f442f71203",
+            "browser_download_url": "https://github.com/VCKing101/Dissidia012-pc/releases/download/v0.10.1/Dissidia012-PC-0.10.1-Windows-x64-Portable.zip",
             "platform": "windows"
           },
           {
-            "name": "Dissidia012-Setup-0.10.0-x86_64.AppImage",
-            "size": 166230520,
-            "digest": "sha256:a7139454df9599547657956c47fa692b2199774570d135c185afb51aa5537938",
-            "browser_download_url": "https://github.com/VCKing101/Dissidia012-pc/releases/download/v0.10.0/Dissidia012-Setup-0.10.0-x86_64.AppImage",
+            "name": "Dissidia012-Setup-0.10.1-x86_64.AppImage",
+            "size": 166390264,
+            "digest": "sha256:67d78e4bb71ee4b7793ea71a66b174c9819be5a50c2142ebdabca455eba6eead",
+            "browser_download_url": "https://github.com/VCKing101/Dissidia012-pc/releases/download/v0.10.1/Dissidia012-Setup-0.10.1-x86_64.AppImage",
             "platform": "linux"
           },
           {
-            "name": "Dissidia012-0.10.0-Android-arm64.apk",
-            "size": 81548565,
-            "digest": "sha256:75689b271b277e8481093787b63c359c93b03e8726864280c313895dd37f8a2a",
-            "browser_download_url": "https://github.com/VCKing101/Dissidia012-pc/releases/download/v0.10.0/Dissidia012-0.10.0-Android-arm64.apk",
+            "name": "Dissidia012-0.10.1-Android-arm64.apk",
+            "size": 81696021,
+            "digest": "sha256:50be62db2dbabe4f2d4485313dcb9b66119dd7f1dd79db0bcc1c84457f962b26",
+            "browser_download_url": "https://github.com/VCKing101/Dissidia012-pc/releases/download/v0.10.1/Dissidia012-0.10.1-Android-arm64.apk",
             "platform": "android"
           }
         ]
@@ -421344,29 +421344,29 @@
         }
       },
       "release": {
-        "tag_name": "v0.4.0",
-        "name": "utakata v0.4.0",
-        "published_at": "2026-12-03T18:55:25.000Z",
+        "tag_name": "v0.5.0",
+        "name": "utakata v0.5.0",
+        "published_at": "2026-12-13T08:58:26.000Z",
         "assets": [
           {
-            "name": "utakata-v0.4.0-windows.zip",
-            "size": 234004493,
-            "digest": "sha256:0de22022186978b6ed1f2fcfeb3fb422a91f800343467c14375db5c3e77c6ea3",
-            "browser_download_url": "https://github.com/vita-recomps/utakata/releases/download/v0.4.0/utakata-v0.4.0-windows.zip",
+            "name": "utakata-v0.5.0-windows.zip",
+            "size": 234519453,
+            "digest": "sha256:b2ec88f6ec34d5199618a9fc855ccdbadd20e53d676b3e03436c8577baaabb80",
+            "browser_download_url": "https://github.com/vita-recomps/utakata/releases/download/v0.5.0/utakata-v0.5.0-windows.zip",
             "platform": "windows"
           },
           {
-            "name": "utakata-v0.4.0-linux.tar.gz",
-            "size": 275285849,
-            "digest": "sha256:bf39943ce2f8b83e2ee1a82f7de13523b9bac8a4a46e46d9bddde9b9ba023834",
-            "browser_download_url": "https://github.com/vita-recomps/utakata/releases/download/v0.4.0/utakata-v0.4.0-linux.tar.gz",
+            "name": "utakata-v0.5.0-linux.tar.gz",
+            "size": 275824941,
+            "digest": "sha256:43cc2f6868d7d4427de35a197604d87d1e5cf59f3599ad52a10fc63b03fa4947",
+            "browser_download_url": "https://github.com/vita-recomps/utakata/releases/download/v0.5.0/utakata-v0.5.0-linux.tar.gz",
             "platform": "linux"
           },
           {
-            "name": "utakata-v0.4.0-android.apk",
-            "size": 100173238,
-            "digest": "sha256:60443d5adb822ab63992836c51b225bf7e4c8f65abd3933fe3a6cec3f61de911",
-            "browser_download_url": "https://github.com/vita-recomps/utakata/releases/download/v0.4.0/utakata-v0.4.0-android.apk",
+            "name": "utakata-v0.5.0-android.apk",
+            "size": 100498873,
+            "digest": "sha256:6405a500a7997769c56a087155243f1ca1496ed66f5280c7bfb5125b4b5e8df7",
+            "browser_download_url": "https://github.com/vita-recomps/utakata/releases/download/v0.5.0/utakata-v0.5.0-android.apk",
             "platform": "android"
           }
         ]
@@ -441788,36 +441788,36 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.16.3",
-        "name": "0.16.3",
-        "published_at": "2026-12-12T18:46:44.000Z",
+        "tag_name": "v0.16.4",
+        "name": "0.16.4",
+        "published_at": "2026-12-13T08:27:56.000Z",
         "assets": [
           {
-            "name": "ChaotixRecompiled-0.16.3-windows-x64.zip",
-            "size": 10008291,
-            "digest": "sha256:11fefe474a424816acfded19afc279a088c82d1e4d70ff82227f1c6a063a0d3d",
-            "browser_download_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.3/ChaotixRecompiled-0.16.3-windows-x64.zip",
+            "name": "ChaotixRecompiled-0.16.4-windows-x64.zip",
+            "size": 10010640,
+            "digest": "sha256:e2d057e4ae5e76cde7d434d75a00f69ef2045f06be67f37d6e054b574c4b4c77",
+            "browser_download_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.4/ChaotixRecompiled-0.16.4-windows-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "ChaotixRecompiled-0.16.3-linux-x64.tar.gz",
-            "size": 5461049,
-            "digest": "sha256:5a1e31a49389e254e1d0f5cc228c8273321719bb0e51198ee44b024dbcc16276",
-            "browser_download_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.3/ChaotixRecompiled-0.16.3-linux-x64.tar.gz",
+            "name": "ChaotixRecompiled-0.16.4-linux-x64.tar.gz",
+            "size": 5461423,
+            "digest": "sha256:989342228e977b262ea0820b406f40197a516ed24f63705627f08c299db8b6cf",
+            "browser_download_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.4/ChaotixRecompiled-0.16.4-linux-x64.tar.gz",
             "platform": "linux"
           },
           {
-            "name": "ChaotixRecompiled-0.16.3-macos-arm64.zip",
-            "size": 5317659,
-            "digest": "sha256:5436fed2dfbf000b0bd71232abe38f9fb199129988000ef3f2420e5e9a93f95e",
-            "browser_download_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.3/ChaotixRecompiled-0.16.3-macos-arm64.zip",
+            "name": "ChaotixRecompiled-0.16.4-macos-arm64.zip",
+            "size": 5320161,
+            "digest": "sha256:9dc6c426da87f7ff5f2720008b7b2cf5a564483b1902221455b2dbad93d80a27",
+            "browser_download_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.4/ChaotixRecompiled-0.16.4-macos-arm64.zip",
             "platform": "macos"
           },
           {
-            "name": "ChaotixRecompiled-0.16.3-android.apk",
-            "size": 33559096,
-            "digest": "sha256:f2851bc5e155e300f4a19d215d93202d46583a47f57525d53434d67605b32671",
-            "browser_download_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.3/ChaotixRecompiled-0.16.3-android.apk",
+            "name": "ChaotixRecompiled-0.16.4-android.apk",
+            "size": 33561000,
+            "digest": "sha256:7a5df7db2a3173194e9b8c29de7b4c6bb3dbec0d3687ae672d83ff76a74ff9de",
+            "browser_download_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.4/ChaotixRecompiled-0.16.4-android.apk",
             "platform": "android"
           }
         ]
