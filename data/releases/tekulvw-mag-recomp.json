@@ -1,11 +1,33 @@
 {
   "repository": "tekulvw/mag-recomp",
-  "etag": "W/\"95f706c08d5e384ca20cbfa41409a5777cec61e0e8e2d25651f422af6ded41a8\"",
-  "fetched_at": "2026-12-14T00:03:53.296Z",
+  "etag": "W/\"3eaaa824393a1ef53879204a446525f00381684283a423b7e3b2ece536aa95b7\"",
+  "fetched_at": "2026-12-14T01:29:05.716Z",
   "tag_name": "v0.18.0",
   "name": "v0.18.0",
   "published_at": "2026-12-13T23:55:46.000Z",
-  "assets": [],
+  "assets": [
+    {
+      "name": "mag-installer-v0.18.0-windows-x86_64.zip",
+      "size": 154785896,
+      "digest": "sha256:986c703bc2dac8263f53aa08e43e1e06349d0c57cc23b611760e493cfbe1c82f",
+      "browser_download_url": "https://github.com/tekulvw/mag-recomp/releases/download/v0.18.0/mag-installer-v0.18.0-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "mag-installer-v0.18.0-linux-x86_64.tar.gz",
+      "size": 139584635,
+      "digest": "sha256:3c0d7d4dc7229c206558eebb28e4336fdc53738b3fbde58dd20e061a13df6954",
+      "browser_download_url": "https://github.com/tekulvw/mag-recomp/releases/download/v0.18.0/mag-installer-v0.18.0-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "mag-installer-v0.18.0-macos-arm64.zip",
+      "size": 124805507,
+      "digest": "sha256:8ea00df5f939f498d7cdd13b963bc71fa55b051a4759add63c06b5abcf89aff7",
+      "browser_download_url": "https://github.com/tekulvw/mag-recomp/releases/download/v0.18.0/mag-installer-v0.18.0-macos-arm64.zip",
+      "platform": "macos"
+    }
+  ],
   "source": "github-api",
   "repository_meta": {
     "etag": "W/\"c82abca4a197b86751acb0cb22bee963bb0993bc35840ca9b39fe1182d899f4c\"",

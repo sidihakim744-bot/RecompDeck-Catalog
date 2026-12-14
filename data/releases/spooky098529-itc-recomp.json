@@ -1,11 +1,26 @@
 {
   "repository": "Spooky098529/ITC-Recomp",
-  "etag": "W/\"3e6f4847991e05ff2ca4b67787fe70231ea665a142946ea11a030a5a97236d64\"",
-  "fetched_at": "2026-12-14T00:03:30.511Z",
+  "etag": "W/\"1d685c630007fab11c7538acd742580a5f2a0acbc8215622f797ac4179eb1219\"",
+  "fetched_at": "2026-12-14T01:28:41.141Z",
   "tag_name": "v0.9.7",
-  "name": "v0.9.7",
+  "name": "v0.9.7: Faster game logic",
   "published_at": "2026-12-14T00:03:02.000Z",
-  "assets": [],
+  "assets": [
+    {
+      "name": "itc-v0.9.7-win-amd64.zip",
+      "size": 29033693,
+      "digest": "sha256:b7f351b52d35f49a873de9a27234d1206cdc0f0de0af445bb61bb700dc1085b6",
+      "browser_download_url": "https://github.com/Spooky098529/ITC-Recomp/releases/download/v0.9.7/itc-v0.9.7-win-amd64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "itc-v0.9.7-linux-amd64.zip",
+      "size": 27538962,
+      "digest": "sha256:30a6dba583b372f612000f64c8dd236b7c9137051099d79333ccaf942bff4c17",
+      "browser_download_url": "https://github.com/Spooky098529/ITC-Recomp/releases/download/v0.9.7/itc-v0.9.7-linux-amd64.zip",
+      "platform": "linux"
+    }
+  ],
   "source": "github-api",
   "repository_meta": {
     "etag": "W/\"8ce5d7f77c4cd9428b0adad938777ee81b0747a58294b720bf44defb65f777c9\"",
