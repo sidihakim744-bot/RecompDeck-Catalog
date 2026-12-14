@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T12:34:31.000Z",
+  "generated_at": "2026-12-14T14:35:56.000Z",
   "projects": [
     {
       "id": "0c0de-splatterhouse-decomp",
@@ -43427,15 +43427,15 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v1.0.0",
-        "name": "Drakengard-PC Version 1",
-        "published_at": "2026-11-17T03:52:16.000Z",
+        "tag_name": "v1.5.0",
+        "name": "Drakengard-PC_v1.5.0",
+        "published_at": "2026-12-14T14:35:56.000Z",
         "assets": [
           {
-            "name": "DrakengardPC-v1.0.0-windows.zip",
-            "size": 114023341,
-            "digest": "sha256:69cf7877ab4b2ec6d2c269db1dd2b94ede4d40e454361ae324e5563917c8da94",
-            "browser_download_url": "https://github.com/Berry-Wilson/Drakengard-PC/releases/download/v1.0.0/DrakengardPC-v1.0.0-windows.zip",
+            "name": "DrakengardPC-v1.5.0-windows.zip",
+            "size": 127501048,
+            "digest": "sha256:ef086af8556e441ebac7da2a760d780275f5ed207510a7172095619de57fc5bd",
+            "browser_download_url": "https://github.com/Berry-Wilson/Drakengard-PC/releases/download/v1.5.0/DrakengardPC-v1.5.0-windows.zip",
             "platform": "windows"
           }
         ]
@@ -74183,22 +74183,22 @@
         "assets": [
           {
             "name": "eqoa-vanilla-windows-x86_64.exe",
-            "size": 34559488,
-            "digest": "sha256:4916ce03912ab8390b9afad99998a3f69804c9a23a4392fa2ec1129e0256a20a",
+            "size": 34587136,
+            "digest": "sha256:56551154c36ce76d35a4a3000f7fef24b44b1c65f6b9414e3078077a6c1ad681",
             "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-windows-x86_64.exe",
             "platform": "windows"
           },
           {
             "name": "eqoa-vanilla-linux-x86_64.tar.gz",
-            "size": 14492505,
-            "digest": "sha256:508860683d2fa05ebd393a9f48b6dded14f9acd1dbac4ad8fe882c0a11ea39c9",
+            "size": 14499874,
+            "digest": "sha256:5cdc2293bd5bf6772f066f6273e45b0ad3273ffbfe3b44028aa9bd1db4737a31",
             "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-linux-x86_64.tar.gz",
             "platform": "linux"
           },
           {
             "name": "eqoa-vanilla-android.apk",
-            "size": 75080772,
-            "digest": "sha256:63a9bacbb7bfbc82da2fd5cd0c6f26fc4d387683ecff28be566f596ddab1fcba",
+            "size": 73770052,
+            "digest": "sha256:ea988dea607aa762fdffa5b753a26a0bfe57b0f030ea40c5d706fe81623436ce",
             "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-android.apk",
             "platform": "android"
           }
@@ -94830,22 +94830,22 @@
         }
       },
       "release": {
-        "tag_name": "v0.5.1",
-        "name": "Hellmouth 0.5.1 (experimental)",
-        "published_at": "2026-12-13T17:39:56.000Z",
+        "tag_name": "v0.5.2",
+        "name": "Hellmouth 0.5.2 (experimental)",
+        "published_at": "2026-12-14T14:18:36.000Z",
         "assets": [
           {
-            "name": "Hellmouth-0.5.1-macos-arm64.zip",
-            "size": 59567715,
-            "digest": "sha256:5a506bb12ebca57cef1c134b7b2d6a8efa0acbfce54351914dc32f859d115642",
-            "browser_download_url": "https://github.com/djrobson5/Hellmouth-buffy-recomp/releases/download/v0.5.1/Hellmouth-0.5.1-macos-arm64.zip",
+            "name": "Hellmouth-0.5.2-macos-arm64.zip",
+            "size": 59616093,
+            "digest": "sha256:22d413ffddfb4d8134f4f307679189e780e3eeffeed8139840ab8e48b918cb43",
+            "browser_download_url": "https://github.com/djrobson5/Hellmouth-buffy-recomp/releases/download/v0.5.2/Hellmouth-0.5.2-macos-arm64.zip",
             "platform": "windows"
           },
           {
-            "name": "Hellmouth-0.5.1-windows-x64.zip",
-            "size": 58210067,
-            "digest": "sha256:eb7331dba1c6ce438f705975c735e44482a4c9405be4f2b9935e7b559f5b533d",
-            "browser_download_url": "https://github.com/djrobson5/Hellmouth-buffy-recomp/releases/download/v0.5.1/Hellmouth-0.5.1-windows-x64.zip",
+            "name": "Hellmouth-0.5.2-windows-x64.zip",
+            "size": 58261160,
+            "digest": "sha256:8383010197d62d97c2ea531a844478324d882c90fa75fe4b7b83090d9c3bb29d",
+            "browser_download_url": "https://github.com/djrobson5/Hellmouth-buffy-recomp/releases/download/v0.5.2/Hellmouth-0.5.2-windows-x64.zip",
             "platform": "windows"
           }
         ]
@@ -126403,29 +126403,29 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.54.0",
-        "name": "Tenchu Native v0.54.0",
-        "published_at": "2026-12-14T12:30:36.000Z",
+        "tag_name": "v0.55.0",
+        "name": "Tenchu Native v0.55.0",
+        "published_at": "2026-12-14T13:05:26.000Z",
         "assets": [
           {
             "name": "tenchu-windows-x86_64.zip",
-            "size": 64334365,
-            "digest": "sha256:30ae198def62de9de68aca22489d595da09fa30146787905de5cfe9e0b1feaf8",
-            "browser_download_url": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.54.0/tenchu-windows-x86_64.zip",
+            "size": 64352875,
+            "digest": "sha256:fe63c493b779c3f315d4c08bcc70afff84e7b461f6a5aaf0dc27d7063380b1cb",
+            "browser_download_url": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.55.0/tenchu-windows-x86_64.zip",
             "platform": "windows"
           },
           {
             "name": "tenchu-linux-x86_64.tar.gz",
-            "size": 46992645,
-            "digest": "sha256:b539dfabd528fa7817b04a4fef6fafcb27b77e473898e3eeceff3ca60ab30f8f",
-            "browser_download_url": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.54.0/tenchu-linux-x86_64.tar.gz",
+            "size": 46954324,
+            "digest": "sha256:fe9683d6626778e3f1ea79c103e30d4ed1f060bb5fc3ad2cce7451cb1ffd5e44",
+            "browser_download_url": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.55.0/tenchu-linux-x86_64.tar.gz",
             "platform": "linux"
           },
           {
             "name": "tenchu-android-arm64.apk",
-            "size": 24578806,
-            "digest": "sha256:553074736143f564455f8b16ece29272d3782b06eca88261c5610903d13133ab",
-            "browser_download_url": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.54.0/tenchu-android-arm64.apk",
+            "size": 24591094,
+            "digest": "sha256:fa139d4c3d343e1ca3cc88e1f48bba3a3c2ba12c3bdc828f66a5dc77132310c7",
+            "browser_download_url": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.55.0/tenchu-android-arm64.apk",
             "platform": "android"
           }
         ]
@@ -204014,36 +204014,36 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.6.0",
-        "name": "Paper Cut 0.6.0",
-        "published_at": "2026-11-28T18:23:10.000Z",
+        "tag_name": "v0.7.0",
+        "name": "Paper Cut 0.7.0",
+        "published_at": "2026-12-14T12:50:42.000Z",
         "assets": [
           {
-            "name": "papercut-0.6.0-windows-x64.zip",
-            "size": 91703796,
-            "digest": "sha256:842242cb35079a82fd173aab958bc36cf2e91c1aeff904e4c355c8ad6e2b98d5",
-            "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.6.0/papercut-0.6.0-windows-x64.zip",
+            "name": "papercut-0.7.0-windows-x64.zip",
+            "size": 107946856,
+            "digest": "sha256:6026f182690bca53a2cd620279f1d9c982165fcd78eb05f8a24e89eb2ecebffa",
+            "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-windows-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "papercut-0.6.0-linux-x64.AppImage",
-            "size": 107350520,
-            "digest": "sha256:c5df8e6010e59664541f76b311e07b4d1c32c5ba0540bfb3c794f7fb7842b6aa",
-            "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.6.0/papercut-0.6.0-linux-x64.AppImage",
+            "name": "papercut-0.7.0-linux-x64.AppImage",
+            "size": 123013624,
+            "digest": "sha256:216f7d3fa22e7f397e91449e87e1d116caa53d867fec31b813cd4ff1ddce0f58",
+            "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-linux-x64.AppImage",
             "platform": "linux"
           },
           {
-            "name": "papercut-0.6.0-macos-arm64.zip",
-            "size": 164390374,
-            "digest": "sha256:56f3c542933711564c87a01fbaeb499c85dd104a041c8f76ed4b3f40cb0bc711",
-            "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.6.0/papercut-0.6.0-macos-arm64.zip",
+            "name": "papercut-0.7.0-macos-arm64.zip",
+            "size": 192978882,
+            "digest": "sha256:b8752297407d2e37cbe27da57f3dd4f2d8f96241e1b0fe3f7532c727a331ce1a",
+            "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-macos-arm64.zip",
             "platform": "macos"
           },
           {
-            "name": "papercut-0.6.0-us-android-arm64.apk",
-            "size": 110934319,
-            "digest": "sha256:bcddb5b7c44d6c94fb9b459ae30ec11ec03f6ddc2e65b78fab81e6da7135ac16",
-            "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.6.0/papercut-0.6.0-us-android-arm64.apk",
+            "name": "papercut-0.7.0-us-android-arm64.apk",
+            "size": 132519141,
+            "digest": "sha256:b6fc8365ac05ac1145b87ca4103d49987eba68064374782a810cb5709cd7c157",
+            "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-us-android-arm64.apk",
             "platform": "android"
           }
         ]
@@ -247415,22 +247415,22 @@
         }
       },
       "release": {
-        "tag_name": "v0.2.71",
-        "name": "Mario Party 2: Recompiled v0.2.71",
-        "published_at": "2026-12-14T09:14:55.000Z",
+        "tag_name": "v0.2.72",
+        "name": "Mario Party 2: Recompiled v0.2.72",
+        "published_at": "2026-12-14T13:59:28.000Z",
         "assets": [
           {
-            "name": "MarioParty2Recompiled-v0.2.71-windows-x64.zip",
-            "size": 25598241,
-            "digest": "sha256:c0bcb291ebaf435705c243917d33ae72a07822c8140d425a9985a5a216c79999",
-            "browser_download_url": "https://github.com/n64hub/mario-party-2-recomp/releases/download/v0.2.71/MarioParty2Recompiled-v0.2.71-windows-x64.zip",
+            "name": "MarioParty2Recompiled-v0.2.72-windows-x64.zip",
+            "size": 25598775,
+            "digest": "sha256:86827ee573e34545db028b0ae38b9692443a1002ef062e4080a2b1d14d67136c",
+            "browser_download_url": "https://github.com/n64hub/mario-party-2-recomp/releases/download/v0.2.72/MarioParty2Recompiled-v0.2.72-windows-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "MarioParty2Recompiled-v0.2.71-linux-x64.tar.gz",
-            "size": 17327754,
-            "digest": "sha256:4734ad79c0bed65684a5ab2d6b26aebc919e8f6a59174a03a64feeae651e4017",
-            "browser_download_url": "https://github.com/n64hub/mario-party-2-recomp/releases/download/v0.2.71/MarioParty2Recompiled-v0.2.71-linux-x64.tar.gz",
+            "name": "MarioParty2Recompiled-v0.2.72-linux-x64.tar.gz",
+            "size": 17328325,
+            "digest": "sha256:9219ac5cb209dfec708153552c6775cd60e07df7cd5b729287472f6cb8bcee2b",
+            "browser_download_url": "https://github.com/n64hub/mario-party-2-recomp/releases/download/v0.2.72/MarioParty2Recompiled-v0.2.72-linux-x64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -296855,15 +296855,15 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v20261214-2026",
-        "name": "GT6 PC 20261214-2026 (Patch 0153)",
-        "published_at": "2026-12-14T11:27:58.000Z",
+        "tag_name": "v20261214-2333",
+        "name": "GT6 PC 20261214-2333 (Patch 0155)",
+        "published_at": "2026-12-14T14:34:13.000Z",
         "assets": [
           {
-            "name": "GT6_PC_20261214-2026.zip",
-            "size": 93692854,
-            "digest": "sha256:c62fd25fdcd88a2ca3c5df97eed29e3a66e171aaa42422de68027bf557bb8771",
-            "browser_download_url": "https://github.com/PrimeTimerer/Project-Grand-Tourer-Advanced/releases/download/v20261214-2026/GT6_PC_20261214-2026.zip",
+            "name": "GT6_PC_20261214-2333.zip",
+            "size": 93708829,
+            "digest": "sha256:491040a38e95c951307bb6670881f729192f57c5352bab9aa4f68e4f823ce7a2",
+            "browser_download_url": "https://github.com/PrimeTimerer/Project-Grand-Tourer-Advanced/releases/download/v20261214-2333/GT6_PC_20261214-2333.zip",
             "platform": "windows"
           }
         ]
@@ -301286,32 +301286,10 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.17.0",
-        "name": "D2: Decomped - v0.17.0",
-        "published_at": "2026-12-10T10:30:37.000Z",
-        "assets": [
-          {
-            "name": "d2d-0.17.0-Windows-AMD64.zip",
-            "size": 86277772,
-            "digest": "sha256:4e64dfab5c6fde874b685ea9c4ad323e24ad6768194eee2f489e9e1ed0830b56",
-            "browser_download_url": "https://github.com/psi29a/d2decomped/releases/download/v0.17.0/d2d-0.17.0-Windows-AMD64.zip",
-            "platform": "windows"
-          },
-          {
-            "name": "d2d-v0.17.0-x86_64.AppImage",
-            "size": 295221752,
-            "digest": "sha256:534b820b5651326d18bcfabf505d5533a2855b384d8f50cf53c2377a7df6872e",
-            "browser_download_url": "https://github.com/psi29a/d2decomped/releases/download/v0.17.0/d2d-v0.17.0-x86_64.AppImage",
-            "platform": "linux"
-          },
-          {
-            "name": "d2d-0.17.0-android.apk",
-            "size": 43326051,
-            "digest": "sha256:1441754eca0e4323179f9b4f7ac2426bf5e7aa152279c2aad4560ebfbe20aa6b",
-            "browser_download_url": "https://github.com/psi29a/d2decomped/releases/download/v0.17.0/d2d-0.17.0-android.apk",
-            "platform": "android"
-          }
-        ]
+        "tag_name": "v0.18.0",
+        "name": "D2: Decomped - v0.18.0",
+        "published_at": "2026-12-14T14:02:33.000Z",
+        "assets": []
       }
     },
     {
@@ -302191,23 +302169,16 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v2026.12.14.0154",
-        "name": "v2026.12.14.0154",
-        "published_at": "2026-12-14T06:56:31.000Z",
+        "tag_name": "v2026.12.14.0934",
+        "name": "v2026.12.14.0934",
+        "published_at": "2026-12-14T14:35:07.000Z",
         "assets": [
           {
             "name": "runtime.zip",
-            "size": 2516745,
-            "digest": "sha256:fc4028138e2e1bd1a28699672ba4c4792f8ce1787b6f8e88bff9dfcc3b2b78cb",
-            "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2026.12.14.0154/runtime.zip",
+            "size": 2517723,
+            "digest": "sha256:8a229fbd92cfd6712ea835058f50b416bf83eedd5fc42bef005b9177790f529a",
+            "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2026.12.14.0934/runtime.zip",
             "platform": "windows"
-          },
-          {
-            "name": "MNRLauncher-linux-x64.tar.gz",
-            "size": 41429483,
-            "digest": "sha256:983711d9f487bad03565e49c1adf597e521380f23f4150ed6013f348e98b6ab3",
-            "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2026.12.14.0154/MNRLauncher-linux-x64.tar.gz",
-            "platform": "linux"
           }
         ]
       }
@@ -371888,22 +371859,22 @@
         ]
       },
       "release": {
-        "tag_name": "v0.21.0-release",
-        "name": "v0.21.0-release (2026-12-13 · 6d0ec5f)",
-        "published_at": "2026-12-13T11:53:32.000Z",
+        "tag_name": "v0.22.0-release",
+        "name": "v0.22.0-release (2026-12-14 · d53dc0e)",
+        "published_at": "2026-12-14T14:26:42.000Z",
         "assets": [
           {
             "name": "tlg-windows-x86_64.zip",
-            "size": 170895833,
-            "digest": "sha256:3dd7e81379c5e63e83570790b1fa86b3dc8697342c34d4bc34fa0e1bec4fbdc0",
-            "browser_download_url": "https://github.com/tabnul/the-last-guardian-definitive/releases/download/v0.21.0-release/tlg-windows-x86_64.zip",
+            "size": 170908135,
+            "digest": "sha256:fb410251e3ada995e6daecd69705df7e6fa89fc977c40697e226fd5a81dae780",
+            "browser_download_url": "https://github.com/tabnul/the-last-guardian-definitive/releases/download/v0.22.0-release/tlg-windows-x86_64.zip",
             "platform": "windows"
           },
           {
             "name": "tlg-linux-x86_64.tar.gz",
-            "size": 62886619,
-            "digest": "sha256:42ee527d1f904bcfd7e17f2af6308ab6df05b9210b2bec67a35dd8cc4c9bd776",
-            "browser_download_url": "https://github.com/tabnul/the-last-guardian-definitive/releases/download/v0.21.0-release/tlg-linux-x86_64.tar.gz",
+            "size": 62905345,
+            "digest": "sha256:025b129fec81aee6a8e9320bb9ece66b01359789da0ce4a1d9b73d3cd373c51b",
+            "browser_download_url": "https://github.com/tabnul/the-last-guardian-definitive/releases/download/v0.22.0-release/tlg-linux-x86_64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -373080,15 +373051,15 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v1.81",
-        "name": "PGR4 2026 v1.81",
-        "published_at": "2026-12-10T20:33:06.000Z",
+        "tag_name": "v1.83",
+        "name": "PGR4 2026 v1.83",
+        "published_at": "2026-12-14T14:32:04.000Z",
         "assets": [
           {
-            "name": "PGR4_v1.81.zip",
-            "size": 144526583,
-            "digest": "sha256:ec3976bc4237f726b38a327f781545a4e08d1d0aaf90d1e8d52f0da350f3ad28",
-            "browser_download_url": "https://github.com/tazzkiller/PGR4_2026/releases/download/v1.81/PGR4_v1.81.zip",
+            "name": "PGR4_v1.83.zip",
+            "size": 217759209,
+            "digest": "sha256:18ff59e67a1ccb9f639920a0ea5f3294e526e67c0180f434fdbb09b9296d5cb8",
+            "browser_download_url": "https://github.com/tazzkiller/PGR4_2026/releases/download/v1.83/PGR4_v1.83.zip",
             "platform": "windows"
           }
         ]
@@ -399705,22 +399676,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.10.0-beta.1",
-        "name": "Giants Recompiled 0.10.0-beta.1",
-        "published_at": "2026-12-14T01:25:02.000Z",
+        "tag_name": "v0.10.0-beta.2",
+        "name": "Giants Recompiled 0.10.0-beta.2",
+        "published_at": "2026-12-14T13:29:20.000Z",
         "assets": [
           {
-            "name": "GiantsRecompSetup-0.10.0-beta.1.exe",
-            "size": 15974774,
-            "digest": "sha256:50a60979feb51205be5b0560f909fa4cdee74beb699431d4ed2a88c500013798",
-            "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.10.0-beta.1/GiantsRecompSetup-0.10.0-beta.1.exe",
+            "name": "GiantsRecompSetup-0.10.0-beta.2.exe",
+            "size": 15982837,
+            "digest": "sha256:e343a1914f0b8e247ba6a8caa002b755a23744c3e46ead17a0701830ef0be562",
+            "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.10.0-beta.2/GiantsRecompSetup-0.10.0-beta.2.exe",
             "platform": "windows"
           },
           {
             "name": "GiantsRecomp-linux-amd64.tar.gz",
-            "size": 28464225,
-            "digest": "sha256:7941c6a5388b2fd11792e9f0a6a76a416907b68f6c8e60438af33086e9a2913d",
-            "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.10.0-beta.1/GiantsRecomp-linux-amd64.tar.gz",
+            "size": 28464426,
+            "digest": "sha256:0bfd9b38ff80f7af0f586bf329ece9c6ad7e870adf699c63566ca2546e47d80a",
+            "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.10.0-beta.2/GiantsRecomp-linux-amd64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -399784,22 +399755,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.10.0-beta.5",
-        "name": "Imaginators Recompiled 0.10.0-beta.5",
-        "published_at": "2026-12-14T01:25:43.000Z",
+        "tag_name": "v0.10.0-beta.6",
+        "name": "Imaginators Recompiled 0.10.0-beta.6",
+        "published_at": "2026-12-14T13:30:02.000Z",
         "assets": [
           {
-            "name": "ImaginatorsRecompSetup-0.10.0-beta.5.exe",
-            "size": 31054755,
-            "digest": "sha256:ceef7b630ef6988285637ee19a48511c921a77dff74caa4bf8748d25c288adcf",
-            "browser_download_url": "https://github.com/tsapZ/ImaginatorsRecomp/releases/download/v0.10.0-beta.5/ImaginatorsRecompSetup-0.10.0-beta.5.exe",
+            "name": "ImaginatorsRecompSetup-0.10.0-beta.6.exe",
+            "size": 31063862,
+            "digest": "sha256:2a1d5ae9b53ceb395d54fde2fad1ec7cc2b646b9861326c4ac6f9b3b4fe5d82d",
+            "browser_download_url": "https://github.com/tsapZ/ImaginatorsRecomp/releases/download/v0.10.0-beta.6/ImaginatorsRecompSetup-0.10.0-beta.6.exe",
             "platform": "windows"
           },
           {
             "name": "ImaginatorsRecomp-linux-amd64.tar.gz",
-            "size": 74610547,
-            "digest": "sha256:16d623b8de9de8572fa56bd4c45b18db483ffb4ce4d844fe5b84713df9707ef4",
-            "browser_download_url": "https://github.com/tsapZ/ImaginatorsRecomp/releases/download/v0.10.0-beta.5/ImaginatorsRecomp-linux-amd64.tar.gz",
+            "size": 74611959,
+            "digest": "sha256:551646f9b8cd11a64a86546c6810b142500349112c5b0944939d4577a2696446",
+            "browser_download_url": "https://github.com/tsapZ/ImaginatorsRecomp/releases/download/v0.10.0-beta.6/ImaginatorsRecomp-linux-amd64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -399945,22 +399916,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.10.0-beta.8",
-        "name": "Spyro's Adventure Recompiled 0.10.0-beta.8",
-        "published_at": "2026-12-14T01:24:56.000Z",
+        "tag_name": "v0.10.0-beta.9",
+        "name": "Spyro's Adventure Recompiled 0.10.0-beta.9",
+        "published_at": "2026-12-14T13:29:13.000Z",
         "assets": [
           {
-            "name": "SSARecompSetup-0.10.0-beta.8.exe",
-            "size": 20801498,
-            "digest": "sha256:c6c7f0899396920793cee41060cfdce630e6e1031ca5d610b155414d73625eb5",
-            "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.10.0-beta.8/SSARecompSetup-0.10.0-beta.8.exe",
+            "name": "SSARecompSetup-0.10.0-beta.9.exe",
+            "size": 20811023,
+            "digest": "sha256:4ee5e20cd9e206994e0f4b3af18768d8e6b3e875d5d6a61a4ffe556d586fc6cf",
+            "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.10.0-beta.9/SSARecompSetup-0.10.0-beta.9.exe",
             "platform": "windows"
           },
           {
             "name": "SSARecomp-linux-amd64.tar.gz",
-            "size": 42349221,
-            "digest": "sha256:a95b85c5606dddeea25828eb3f85ef711045d2b4b0ca561e369ff362d87bbf5d",
-            "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.10.0-beta.8/SSARecomp-linux-amd64.tar.gz",
+            "size": 42352709,
+            "digest": "sha256:edfb5129c1aa737e02cdbba75ea45bbf5013e497a3fed9d3490b0d64c31de706",
+            "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.10.0-beta.9/SSARecomp-linux-amd64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -400024,22 +399995,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.10.0-beta.3",
-        "name": "SuperChargers Recompiled 0.10.0-beta.3",
-        "published_at": "2026-12-14T01:25:33.000Z",
+        "tag_name": "v0.10.0-beta.4",
+        "name": "SuperChargers Recompiled 0.10.0-beta.4",
+        "published_at": "2026-12-14T13:29:52.000Z",
         "assets": [
           {
-            "name": "SuperChargersRecompSetup-0.10.0-beta.3.exe",
-            "size": 55374883,
-            "digest": "sha256:6cce2df4388b9e464e53695c73b75a35c78f0e3144058a37b019ca00c871674b",
-            "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.10.0-beta.3/SuperChargersRecompSetup-0.10.0-beta.3.exe",
+            "name": "SuperChargersRecompSetup-0.10.0-beta.4.exe",
+            "size": 55381393,
+            "digest": "sha256:d8108c7db2601fdfbdf55c9e1749cc24c81bae3ba8813c8eeb63b930cef92a1d",
+            "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.10.0-beta.4/SuperChargersRecompSetup-0.10.0-beta.4.exe",
             "platform": "windows"
           },
           {
             "name": "SuperChargersRecomp-linux-amd64.tar.gz",
-            "size": 139226851,
-            "digest": "sha256:ca6a8ab2b2ce09aa8661e86fb1e922e5cca6f88f971df73efb1737130546fe19",
-            "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.10.0-beta.3/SuperChargersRecomp-linux-amd64.tar.gz",
+            "size": 139239469,
+            "digest": "sha256:5c68431327ff615728437bfb2485c38cc83e352766548503eb14a4b7f3007910",
+            "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.10.0-beta.4/SuperChargersRecomp-linux-amd64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -400103,22 +400074,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.10.0-beta.3",
-        "name": "Swap Force Recompiled 0.10.0-beta.3",
-        "published_at": "2026-12-14T01:25:11.000Z",
+        "tag_name": "v0.10.0-beta.4",
+        "name": "Swap Force Recompiled 0.10.0-beta.4",
+        "published_at": "2026-12-14T13:29:30.000Z",
         "assets": [
           {
-            "name": "SwapForceRecompSetup-0.10.0-beta.3.exe",
-            "size": 25173491,
-            "digest": "sha256:bbaf7eb5c08dcc789dead459d2edafcfae6f5559566d943a1e24b26c4eafcfdc",
-            "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.10.0-beta.3/SwapForceRecompSetup-0.10.0-beta.3.exe",
+            "name": "SwapForceRecompSetup-0.10.0-beta.4.exe",
+            "size": 25182479,
+            "digest": "sha256:84286cad528b92a25c861ed5628b88a70514b957183da054faf1e98db50fa8ed",
+            "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.10.0-beta.4/SwapForceRecompSetup-0.10.0-beta.4.exe",
             "platform": "windows"
           },
           {
             "name": "SwapForceRecomp-linux-amd64.tar.gz",
-            "size": 54413110,
-            "digest": "sha256:ae91155ee460a86cbdef3fe97dfa44e3260cfd1212faf7da9c2da95bebbcf890",
-            "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.10.0-beta.3/SwapForceRecomp-linux-amd64.tar.gz",
+            "size": 54422189,
+            "digest": "sha256:80854a16be44514d956f3d1616ab8663c42c6a050ee34d46cdb6953e97b9ac9f",
+            "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.10.0-beta.4/SwapForceRecomp-linux-amd64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -400182,22 +400153,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.10.0-beta.5",
-        "name": "Trap Team Recompiled 0.10.0-beta.5",
-        "published_at": "2026-12-14T01:25:18.000Z",
+        "tag_name": "v0.10.0-beta.6",
+        "name": "Trap Team Recompiled 0.10.0-beta.6",
+        "published_at": "2026-12-14T13:29:37.000Z",
         "assets": [
           {
-            "name": "TrapTeamRecompSetup-0.10.0-beta.5.exe",
-            "size": 17501148,
-            "digest": "sha256:6fff6deaae6e18a7c2ae17099907de02f3c9e34fb5dd6fc389e1bc99460f3a1c",
-            "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.10.0-beta.5/TrapTeamRecompSetup-0.10.0-beta.5.exe",
+            "name": "TrapTeamRecompSetup-0.10.0-beta.6.exe",
+            "size": 17510501,
+            "digest": "sha256:4673197061d74478c41966fd718183c403a871994418bbabae1108daf28ef7a5",
+            "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.10.0-beta.6/TrapTeamRecompSetup-0.10.0-beta.6.exe",
             "platform": "windows"
           },
           {
             "name": "TrapTeamRecomp-linux-amd64.tar.gz",
-            "size": 33682120,
-            "digest": "sha256:450e2a46d455c71d853096ba7d815d4b38b15380001592837b564898e60476c4",
-            "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.10.0-beta.5/TrapTeamRecomp-linux-amd64.tar.gz",
+            "size": 33688781,
+            "digest": "sha256:e301662b67d9d7b0f40f14a7290867afd80d17788901e39f020cf6a4479c3e61",
+            "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.10.0-beta.6/TrapTeamRecomp-linux-amd64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -404994,29 +404965,29 @@
         }
       },
       "release": {
-        "tag_name": "v0.86.036",
-        "name": "UCMR 0.86.036",
-        "published_at": "2026-12-14T06:11:06.000Z",
+        "tag_name": "v0.86.037",
+        "name": "UCMR 0.86.037",
+        "published_at": "2026-12-14T13:08:51.000Z",
         "assets": [
           {
             "name": "UCMR_windows_x64.zip",
-            "size": 104138129,
-            "digest": "sha256:072a9c857534241503e3b631ccdfa97a4ae1611a101cac3825aed978fdd9406e",
-            "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.036/UCMR_windows_x64.zip",
+            "size": 104142515,
+            "digest": "sha256:e86167c4d41f90a2cf8e1c044f18681c71975b23998eebd9f34fe59fd1ba8d22",
+            "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.037/UCMR_windows_x64.zip",
             "platform": "windows"
           },
           {
             "name": "UCMR_linux_x64.tar.gz",
-            "size": 75198723,
-            "digest": "sha256:68e2bfb2448fbfb186ad90533636fa786b707db0b44535c108c67d9675b9dc84",
-            "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.036/UCMR_linux_x64.tar.gz",
+            "size": 75208933,
+            "digest": "sha256:87ac4af6f90c2bbf81a00b796601f8d7ea1c523a3217106b385f73e660c876a8",
+            "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.037/UCMR_linux_x64.tar.gz",
             "platform": "linux"
           },
           {
             "name": "UCMR_macos_arm64.zip",
-            "size": 65845588,
-            "digest": "sha256:2c34c5ff278b1fc54bd0906517b80a25ccec3ea5244be63ca6bbab9f9c0998f4",
-            "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.036/UCMR_macos_arm64.zip",
+            "size": 65852121,
+            "digest": "sha256:a4e25a4ab59e8608543d208aebe3b115c94a185be4eea1eeadf1b09de5287ce2",
+            "browser_download_url": "https://github.com/UC-Resurrected/UCMR/releases/download/v0.86.037/UCMR_macos_arm64.zip",
             "platform": "macos"
           }
         ]
@@ -409374,22 +409345,22 @@
         }
       },
       "release": {
-        "tag_name": "v1.0.3",
-        "name": "re[in]comp 1.0.3",
-        "published_at": "2026-12-14T11:40:53.000Z",
+        "tag_name": "v1.0.4",
+        "name": "re[in]comp 1.0.4",
+        "published_at": "2026-12-14T13:37:40.000Z",
         "assets": [
           {
-            "name": "reincomp-toolchain-1.0.3-windows-x86_64.zip",
-            "size": 5159355,
-            "digest": "sha256:54caf3dd5d24867435ae26350dddf95bb826312aa66e37bcc2bb3ccd1617057c",
-            "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.0.3/reincomp-toolchain-1.0.3-windows-x86_64.zip",
+            "name": "reincomp-toolchain-1.0.4-windows-x86_64.zip",
+            "size": 5159392,
+            "digest": "sha256:3abe53a9b94930f96253d11346296572bc3394c82997baea9dc27c0fbd663907",
+            "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.0.4/reincomp-toolchain-1.0.4-windows-x86_64.zip",
             "platform": "windows"
           },
           {
-            "name": "reincomp-1.0.3-linux-x64.tar.gz",
-            "size": 622064294,
-            "digest": "sha256:7873515c9d6bf649cd6190f7f3c42e08fedc90c576ffcc47c07f6b6316287ee3",
-            "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.0.3/reincomp-1.0.3-linux-x64.tar.gz",
+            "name": "reincomp-1.0.4-linux-x64.tar.gz",
+            "size": 622060258,
+            "digest": "sha256:73b316cefef16b35b9228bfef6f4123df6e88a269ca0490bcba873631afff343",
+            "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.0.4/reincomp-1.0.4-linux-x64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -447243,22 +447214,22 @@
         ]
       },
       "release": {
-        "tag_name": "v0.14.0",
-        "name": "Moon-River v0.14.0",
-        "published_at": "2026-12-14T11:59:35.000Z",
+        "tag_name": "v0.14.1",
+        "name": "Moon-River v0.14.1",
+        "published_at": "2026-12-14T13:30:52.000Z",
         "assets": [
           {
-            "name": "MoonRiver-v0.14.0-windows-x86_64.zip",
-            "size": 92006582,
-            "digest": "sha256:21e86e1084714dec600534919678f765a32ff113311f2c52e4bd69176761989c",
-            "browser_download_url": "https://github.com/Zexyen/Moon-River/releases/download/v0.14.0/MoonRiver-v0.14.0-windows-x86_64.zip",
+            "name": "MoonRiver-v0.14.1-windows-x86_64.zip",
+            "size": 92009752,
+            "digest": "sha256:107cbee15516d17fd805d5b6eee48adbeb33f6591f71066f6193eed125ff3bfd",
+            "browser_download_url": "https://github.com/Zexyen/Moon-River/releases/download/v0.14.1/MoonRiver-v0.14.1-windows-x86_64.zip",
             "platform": "windows"
           },
           {
-            "name": "MoonRiver-v0.14.0-linux-x86_64.tar.gz",
-            "size": 157027705,
-            "digest": "sha256:6e62e2d15838a46a5d5d740d39ea67972e72a93cd5c44f827e4e0db7cf174611",
-            "browser_download_url": "https://github.com/Zexyen/Moon-River/releases/download/v0.14.0/MoonRiver-v0.14.0-linux-x86_64.tar.gz",
+            "name": "MoonRiver-v0.14.1-linux-x86_64.tar.gz",
+            "size": 157031942,
+            "digest": "sha256:4c0e3de6522b34b9f795c5946c27f65e6ce57524f4483f5ce369a32526da8776",
+            "browser_download_url": "https://github.com/Zexyen/Moon-River/releases/download/v0.14.1/MoonRiver-v0.14.1-linux-x86_64.tar.gz",
             "platform": "linux"
           }
         ]
