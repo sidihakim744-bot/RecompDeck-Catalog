@@ -1,29 +1,29 @@
 {
   "repository": "DabDavis/eqoa-rust-client-vanilla",
   "etag": null,
-  "fetched_at": "2026-12-14T14:50:15.749Z",
+  "fetched_at": "2026-12-14T16:32:22.249Z",
   "tag_name": "dev",
   "name": "Dev build",
   "published_at": "2026-10-22T04:26:39.000Z",
   "assets": [
     {
       "name": "eqoa-vanilla-windows-x86_64.exe",
-      "size": 34587136,
-      "digest": "sha256:56551154c36ce76d35a4a3000f7fef24b44b1c65f6b9414e3078077a6c1ad681",
+      "size": 34590720,
+      "digest": "sha256:463f61a0b10804bd70579af9c199d4a88ec456482438076a19047b7bb07ed3a2",
       "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-windows-x86_64.exe",
       "platform": "windows"
     },
     {
       "name": "eqoa-vanilla-linux-x86_64.tar.gz",
-      "size": 14499874,
-      "digest": "sha256:5cdc2293bd5bf6772f066f6273e45b0ad3273ffbfe3b44028aa9bd1db4737a31",
+      "size": 14502257,
+      "digest": "sha256:8b04722dfb7576a01a8507f6fe97c6ee2d1204305231ab2b0a3f1f8defd0b83b",
       "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "eqoa-vanilla-android.apk",
-      "size": 73770052,
-      "digest": "sha256:ea988dea607aa762fdffa5b753a26a0bfe57b0f030ea40c5d706fe81623436ce",
+      "size": 75056196,
+      "digest": "sha256:086211bf307be0111b36eeef20036187480158aa367a91cb2a782c3a56b8ee5b",
       "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-android.apk",
       "platform": "android"
     }

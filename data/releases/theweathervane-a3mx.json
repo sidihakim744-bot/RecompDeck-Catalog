@@ -1,31 +1,24 @@
 {
   "repository": "theweathervane/a3mx",
   "etag": null,
-  "fetched_at": "2026-12-14T14:56:54.553Z",
+  "fetched_at": "2026-12-14T16:40:39.907Z",
   "tag_name": "nightly",
-  "name": "A3MX nightly 0.339.4-nightly.20261213+e9ee64e7",
-  "published_at": "2026-12-13T14:34:19.000Z",
+  "name": "A3MX nightly 0.340.1-nightly.20261214+9c15eefe",
+  "published_at": "2026-12-14T15:50:50.000Z",
   "assets": [
     {
-      "name": "a3mx-0.339.4-nightly.20261213.e9ee64e7-windows-x64.zip",
-      "size": 21387080,
-      "digest": "sha256:841a67b5376e38daeb992ca6fd1e536d167d74dfe82a5af2d76e71f8e3d66828",
-      "browser_download_url": "https://github.com/theweathervane/a3mx/releases/download/nightly/a3mx-0.339.4-nightly.20261213.e9ee64e7-windows-x64.zip",
+      "name": "a3mx-0.340.1-nightly.20261214.9c15eefe-windows-x64.zip",
+      "size": 21417352,
+      "digest": "sha256:516728708c87a349ac2d045445cfc69d3f700887f666622453dd6859476a9378",
+      "browser_download_url": "https://github.com/theweathervane/a3mx/releases/download/nightly/a3mx-0.340.1-nightly.20261214.9c15eefe-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "a3mx-0.339.4-nightly.20261213.e9ee64e7-linux-x64.zip",
-      "size": 20470791,
-      "digest": "sha256:8d7298e7e4d57c39e354edc8a4ebea5e889cc2e5823816abb3be6e37d669f7ba",
-      "browser_download_url": "https://github.com/theweathervane/a3mx/releases/download/nightly/a3mx-0.339.4-nightly.20261213.e9ee64e7-linux-x64.zip",
+      "name": "a3mx-0.340.1-nightly.20261214.9c15eefe-linux-x64.zip",
+      "size": 20500877,
+      "digest": "sha256:a5d33fae5f847ffa4080fe440093ad4eacdaeab07c76ffb5d89939a7403e2afe",
+      "browser_download_url": "https://github.com/theweathervane/a3mx/releases/download/nightly/a3mx-0.340.1-nightly.20261214.9c15eefe-linux-x64.zip",
       "platform": "linux"
-    },
-    {
-      "name": "a3mx-0.339.4-nightly.20261213.e9ee64e7-macos-arm64.zip",
-      "size": 20404178,
-      "digest": "sha256:f849a020f5ac20320d15a39652a30d366fd4bdcb087e64e4e36293f1c58df7dc",
-      "browser_download_url": "https://github.com/theweathervane/a3mx/releases/download/nightly/a3mx-0.339.4-nightly.20261213.e9ee64e7-macos-arm64.zip",
-      "platform": "macos"
     }
   ],
   "source": "github-api",
