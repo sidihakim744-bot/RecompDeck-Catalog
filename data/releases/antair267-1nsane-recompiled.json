@@ -1,16 +1,23 @@
 {
   "repository": "AntAir267/1nsane-recompiled",
   "etag": null,
-  "fetched_at": "2026-12-14T18:12:14.411Z",
-  "tag_name": "v0.2.0-alpha",
-  "name": "1NSANE: Recompiled 0.2.0 alpha (Linux)",
-  "published_at": "2026-11-24T21:25:53.000Z",
+  "fetched_at": "2026-12-14T20:12:20.950Z",
+  "tag_name": "v0.2.4-alpha",
+  "name": "1NSANE: Recompiled 0.2.4 alpha (Linux and Windows)",
+  "published_at": "2026-12-14T18:52:52.000Z",
   "assets": [
     {
-      "name": "1NSANE_Recompiled-0.2.0-alpha-x86_64.AppImage",
-      "size": 110377464,
-      "digest": "sha256:09f2f17aa59971940b07fe53375afa7c2f530b0e8ae8db0e40095e6f7183d5cb",
-      "browser_download_url": "https://github.com/AntAir267/1nsane-recompiled/releases/download/v0.2.0-alpha/1NSANE_Recompiled-0.2.0-alpha-x86_64.AppImage",
+      "name": "1NSANE_Recompiled-0.2.4-alpha-windows-x86_64.zip",
+      "size": 158950737,
+      "digest": "sha256:1c445cb17c5e669c9bd5fa466e21e25a334387b3489bef4d2cfbc20aa5387292",
+      "browser_download_url": "https://github.com/AntAir267/1nsane-recompiled/releases/download/v0.2.4-alpha/1NSANE_Recompiled-0.2.4-alpha-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "1NSANE_Recompiled-0.2.4-alpha-x86_64.AppImage",
+      "size": 100379128,
+      "digest": "sha256:c7418904c87b6165c62955ffb541f86642f7a6337412fb1cbe3f8ead5ab4c4a1",
+      "browser_download_url": "https://github.com/AntAir267/1nsane-recompiled/releases/download/v0.2.4-alpha/1NSANE_Recompiled-0.2.4-alpha-x86_64.AppImage",
       "platform": "linux"
     }
   ],

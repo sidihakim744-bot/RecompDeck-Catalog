@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T18:15:48.000Z",
+  "generated_at": "2026-12-14T20:16:56.000Z",
   "projects": [
     {
       "id": "0c0de-splatterhouse-decomp",
@@ -13000,23 +13000,16 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.80",
-        "name": "v0.80 — Rectangles fixed, SotC Enhance, trophies",
-        "published_at": "2026-12-09T13:33:57.000Z",
+        "tag_name": "v0.80.1",
+        "name": "v0.80.1",
+        "published_at": "2026-12-14T20:07:37.000Z",
         "assets": [
           {
             "name": "SotC-PC.zip",
-            "size": 99811151,
-            "digest": "sha256:4f75d0b36816e0880866692d142e91166a44fe41a51b180e48f3423aeb12e9cf",
-            "browser_download_url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/download/v0.80/SotC-PC.zip",
+            "size": 99814692,
+            "digest": "sha256:e0a3b926051a5600965263865703f46e3d1d7ad87ddf31c4c5f6d5e67307400c",
+            "browser_download_url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/download/v0.80.1/SotC-PC.zip",
             "platform": "windows"
-          },
-          {
-            "name": "SotC-PC-linux-x86_64.AppImage",
-            "size": 33806840,
-            "digest": "sha256:ae30223fb2cf0a243f1ee1cabf2c8eca75913b1e1eaba718c374870f573d0620",
-            "browser_download_url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/download/v0.80/SotC-PC-linux-x86_64.AppImage",
-            "platform": "linux"
           }
         ]
       }
@@ -25213,22 +25206,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v1.3.8",
-        "name": "v1.3.8",
-        "published_at": "2026-12-13T22:09:18.000Z",
+        "tag_name": "v1.4.0",
+        "name": "SSX 3 PC Port 1.4.0",
+        "published_at": "2026-12-14T18:32:11.000Z",
         "assets": [
           {
-            "name": "ssx3-recomp-v1.3.8-Windows-x64.zip",
-            "size": 107653,
-            "digest": "sha256:4de214e01f4c036bf18db7f1af0c50ba6c9fc62c512364eb73e8b4a0684a22ab",
-            "browser_download_url": "https://github.com/AmarilloNL/ssx3-recomp/releases/download/v1.3.8/ssx3-recomp-v1.3.8-Windows-x64.zip",
+            "name": "ssx3-recomp-v1.4.0-Windows-x64.zip",
+            "size": 107648,
+            "digest": "sha256:2c3875cfdfe8046b9800dd38a5f5701e0482c853711f870a4342745f04b3bf91",
+            "browser_download_url": "https://github.com/AmarilloNL/ssx3-recomp/releases/download/v1.4.0/ssx3-recomp-v1.4.0-Windows-x64.zip",
             "platform": "windows"
           },
           {
             "name": "ssx3-builder-x86_64.AppImage",
-            "size": 371902968,
-            "digest": "sha256:d04080890c37d259f3f88ebf5280c029d3b7f28cfcaa49127cac764bba862ea4",
-            "browser_download_url": "https://github.com/AmarilloNL/ssx3-recomp/releases/download/v1.3.8/ssx3-builder-x86_64.AppImage",
+            "size": 371894776,
+            "digest": "sha256:891840ec27fe0dfc6db84ec6ab8cf1787b7afcf4a21f65a52efa4f5944e7b5fa",
+            "browser_download_url": "https://github.com/AmarilloNL/ssx3-recomp/releases/download/v1.4.0/ssx3-builder-x86_64.AppImage",
             "platform": "linux"
           }
         ]
@@ -31447,15 +31440,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.2.0-alpha",
-        "name": "1NSANE: Recompiled 0.2.0 alpha (Linux)",
-        "published_at": "2026-11-24T21:25:53.000Z",
+        "tag_name": "v0.2.4-alpha",
+        "name": "1NSANE: Recompiled 0.2.4 alpha (Linux and Windows)",
+        "published_at": "2026-12-14T18:52:52.000Z",
         "assets": [
           {
-            "name": "1NSANE_Recompiled-0.2.0-alpha-x86_64.AppImage",
-            "size": 110377464,
-            "digest": "sha256:09f2f17aa59971940b07fe53375afa7c2f530b0e8ae8db0e40095e6f7183d5cb",
-            "browser_download_url": "https://github.com/AntAir267/1nsane-recompiled/releases/download/v0.2.0-alpha/1NSANE_Recompiled-0.2.0-alpha-x86_64.AppImage",
+            "name": "1NSANE_Recompiled-0.2.4-alpha-windows-x86_64.zip",
+            "size": 158950737,
+            "digest": "sha256:1c445cb17c5e669c9bd5fa466e21e25a334387b3489bef4d2cfbc20aa5387292",
+            "browser_download_url": "https://github.com/AntAir267/1nsane-recompiled/releases/download/v0.2.4-alpha/1NSANE_Recompiled-0.2.4-alpha-windows-x86_64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "1NSANE_Recompiled-0.2.4-alpha-x86_64.AppImage",
+            "size": 100379128,
+            "digest": "sha256:c7418904c87b6165c62955ffb541f86642f7a6337412fb1cbe3f8ead5ab4c4a1",
+            "browser_download_url": "https://github.com/AntAir267/1nsane-recompiled/releases/download/v0.2.4-alpha/1NSANE_Recompiled-0.2.4-alpha-x86_64.AppImage",
             "platform": "linux"
           }
         ]
@@ -32932,22 +32932,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.9.7.2",
-        "name": "Dark Sun Shattered Lands Enhanced 0.9.7.2",
-        "published_at": "2026-12-14T06:36:57.000Z",
+        "tag_name": "v0.9.7.3",
+        "name": "Dark Sun Shattered Lands Enhanced 0.9.7.3",
+        "published_at": "2026-12-14T19:45:13.000Z",
         "assets": [
           {
-            "name": "DarkSunShatteredLandsEnhanced-0.9.7.2-win-x64.zip",
-            "size": 35600901,
-            "digest": "sha256:7401c7e40665b0e332cdd359f2dc5bea803ccfded77fd4235f1e2e9fd1c58192",
-            "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/dark-sun-shattered-lands-enhanced/releases/download/v0.9.7.2/DarkSunShatteredLandsEnhanced-0.9.7.2-win-x64.zip",
+            "name": "DarkSunShatteredLandsEnhanced-0.9.7.3-win-x64.zip",
+            "size": 35601173,
+            "digest": "sha256:23e2f66f4890fbe857d45d5180aa62bb241b20fb616fa1cadc5c4d752abf110d",
+            "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/dark-sun-shattered-lands-enhanced/releases/download/v0.9.7.3/DarkSunShatteredLandsEnhanced-0.9.7.3-win-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "DarkSunShatteredLandsEnhanced-0.9.7.2-linux-x64.tar.gz",
-            "size": 35635901,
-            "digest": "sha256:b9232659b212b35eeef80bb7d26f686a798ec7e63a41553ba921532b9d9cf461",
-            "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/dark-sun-shattered-lands-enhanced/releases/download/v0.9.7.2/DarkSunShatteredLandsEnhanced-0.9.7.2-linux-x64.tar.gz",
+            "name": "DarkSunShatteredLandsEnhanced-0.9.7.3-linux-x64.tar.gz",
+            "size": 35635949,
+            "digest": "sha256:a7661958cf19a3d5cd947f8fb6482eb1497d98e0649c552923aadaac1500bc72",
+            "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/dark-sun-shattered-lands-enhanced/releases/download/v0.9.7.3/DarkSunShatteredLandsEnhanced-0.9.7.3-linux-x64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -36716,14 +36716,14 @@
       "launcher": null,
       "release": {
         "tag_name": "v0.9.7.1-beta",
-        "name": "Alien Trilogy: Atlantean98 Enhanced Version v0.9.7.1-beta",
+        "name": "Alien Trilogy: Enhanced Version v0.9.7.1-beta",
         "published_at": "2026-12-10T16:31:02.000Z",
         "assets": [
           {
             "name": "Alien_Trilogy_Remastered_v0.9.7.1-beta.zip",
             "size": 262760564,
             "digest": "sha256:c44190b3c47a82f7116e0c7a6cc145535af50312654d4f0574c12c036277a204",
-            "browser_download_url": "https://github.com/Atlantean98/Alien-Trilogy-Remastered/releases/download/v0.9.7.1-beta/Alien_Trilogy_Remastered_v0.9.7.1-beta.zip",
+            "browser_download_url": "https://github.com/Atlantean98/Alien-Trilogy-Enhanced-Version/releases/download/v0.9.7.1-beta/Alien_Trilogy_Remastered_v0.9.7.1-beta.zip",
             "platform": "windows"
           }
         ]
@@ -51161,6 +51161,13 @@
             "digest": "sha256:62682d823db224c8fa4bd126164d6776b8878ce0601fa6c45ef997991343befd",
             "browser_download_url": "https://github.com/Buguinha0202/SuperstarsRecomp/releases/download/v0.6.3/SuperstarsRecomp-v0.6.3-Windows-x64.zip",
             "platform": "windows"
+          },
+          {
+            "name": "SuperstarsRecomp-v0.6.3-Linux-x64.AppImage",
+            "size": 213236216,
+            "digest": "sha256:341ae3c1b0fa9229444fca7f6f14435abce3d8f88e8615901f443d7770de79ca",
+            "browser_download_url": "https://github.com/Buguinha0202/SuperstarsRecomp/releases/download/v0.6.3/SuperstarsRecomp-v0.6.3-Linux-x64.AppImage",
+            "platform": "linux"
           }
         ]
       }
@@ -57864,22 +57871,22 @@
         }
       },
       "release": {
-        "tag_name": "v2.6.2",
-        "name": "MKDSrust v2.6.2",
-        "published_at": "2026-12-14T16:17:21.000Z",
+        "tag_name": "v2.6.3",
+        "name": "MKDSrust v2.6.3",
+        "published_at": "2026-12-14T19:32:31.000Z",
         "assets": [
           {
             "name": "MKDSrust-windows-x64.zip",
-            "size": 8416250,
-            "digest": "sha256:983b24b7f0072921020dca3bcba3cc90862ff69f3afdc9f86be158b752187aaa",
-            "browser_download_url": "https://github.com/CameronStorer/MKDSrust/releases/download/v2.6.2/MKDSrust-windows-x64.zip",
+            "size": 8416481,
+            "digest": "sha256:a0684fa0677b76b28d4908529042136d0f3f5c20e07923fac222c2842520211e",
+            "browser_download_url": "https://github.com/CameronStorer/MKDSrust/releases/download/v2.6.3/MKDSrust-windows-x64.zip",
             "platform": "windows"
           },
           {
             "name": "MKDSrust-linux-x64.tar.gz",
-            "size": 13061257,
-            "digest": "sha256:613d859f76c64602eeaa124bd5a97d2de3ff899db9a2e5d66c65aac0fb0fa75d",
-            "browser_download_url": "https://github.com/CameronStorer/MKDSrust/releases/download/v2.6.2/MKDSrust-linux-x64.tar.gz",
+            "size": 13061713,
+            "digest": "sha256:9ab69f1f9e1c810e11e2488d6e51528e35e8eb87a6c7f6cd4eceecb311756ed8",
+            "browser_download_url": "https://github.com/CameronStorer/MKDSrust/releases/download/v2.6.3/MKDSrust-linux-x64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -60596,15 +60603,15 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "cataclysm-tlg-1.0-2026-12-12-2113",
-        "name": "Cataclysm-TLG 1.0 2026-12-12-2113",
-        "published_at": "2026-12-12T21:13:44.000Z",
+        "tag_name": "cataclysm-tlg-1.0-2026-12-14-1830",
+        "name": "Cataclysm-TLG 1.0 2026-12-14-1830",
+        "published_at": "2026-12-14T18:30:51.000Z",
         "assets": [
           {
-            "name": "ctlg-windows-tiles-2026-12-12-2113.zip",
-            "size": 233547115,
-            "digest": "sha256:e5ecdf3c0f48f62c7b49f230e0ebd86657b443777617b39e5e383dfedfe81ccb",
-            "browser_download_url": "https://github.com/Cataclysm-TLG/Cataclysm-TLG/releases/download/cataclysm-tlg-1.0-2026-12-12-2113/ctlg-windows-tiles-2026-12-12-2113.zip",
+            "name": "ctlg-windows-tiles-2026-12-14-1830.zip",
+            "size": 233562077,
+            "digest": "sha256:e1938f6f870be17e3d0abd769c522b1f2117851547fc530c492655d3b88c895a",
+            "browser_download_url": "https://github.com/Cataclysm-TLG/Cataclysm-TLG/releases/download/cataclysm-tlg-1.0-2026-12-14-1830/ctlg-windows-tiles-2026-12-14-1830.zip",
             "platform": "windows"
           }
         ]
@@ -72467,36 +72474,36 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.9.19",
-        "name": "OpenSGolf v0.9.19",
-        "published_at": "2026-12-12T09:18:33.000Z",
+        "tag_name": "v0.9.20",
+        "name": "OpenSGolf v0.9.20",
+        "published_at": "2026-12-14T20:10:08.000Z",
         "assets": [
           {
             "name": "opensgolf-windows-arm64.zip",
-            "size": 36021068,
-            "digest": "sha256:2e2f9b3ce3cf91220a05f0c7eb59e6be85b5003db40eff753cc8d7d1b81cd0b2",
-            "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.19/opensgolf-windows-arm64.zip",
+            "size": 36020939,
+            "digest": "sha256:d420e88aa10d4205a6edeee19665c20013482a1a4b65a4b5c62faf3b9e2469cb",
+            "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.20/opensgolf-windows-arm64.zip",
             "platform": "windows"
           },
           {
             "name": "opensgolf-linux-x86_64.AppImage",
-            "size": 37394936,
-            "digest": "sha256:bb59872f003e8f2bc442b7230ac8d5ee8ed07290361ec629ea926dd2bf18a37e",
-            "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.19/opensgolf-linux-x86_64.AppImage",
+            "size": 37382648,
+            "digest": "sha256:e52567597cb11288e52664328148560346751cb31b0cdc8283536fbcadc34733",
+            "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.20/opensgolf-linux-x86_64.AppImage",
             "platform": "linux"
           },
           {
             "name": "opensgolf-macos.zip",
-            "size": 73600888,
-            "digest": "sha256:fc6c7b9f565baf008b4126d938f8d5ec5e101d57b1756423e64c1f7b9e642c79",
-            "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.19/opensgolf-macos.zip",
+            "size": 73607871,
+            "digest": "sha256:b15f2c6ca97e6d524b296aa8b1ca529f85861a8523a1f4d633b4e98ff824f2e0",
+            "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.20/opensgolf-macos.zip",
             "platform": "macos"
           },
           {
             "name": "opensgolf-android.apk",
-            "size": 66442314,
-            "digest": "sha256:d83806590c796ceae204d05fa11fd20a23269a1d3d814d82b300ae49492c4eec",
-            "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.19/opensgolf-android.apk",
+            "size": 66438218,
+            "digest": "sha256:7eec3246451bbde8804b4d87b18d2041f3f9a28d30f67c1909c1a139bc3ecc0d",
+            "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.20/opensgolf-android.apk",
             "platform": "android"
           }
         ]
@@ -74176,22 +74183,22 @@
         "assets": [
           {
             "name": "eqoa-vanilla-windows-x86_64.exe",
-            "size": 34590720,
-            "digest": "sha256:463f61a0b10804bd70579af9c199d4a88ec456482438076a19047b7bb07ed3a2",
+            "size": 34710016,
+            "digest": "sha256:2373925a4318260813e3e830de0084fc4862ffc206122f7f7b3d853cfd3b3e2c",
             "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-windows-x86_64.exe",
             "platform": "windows"
           },
           {
             "name": "eqoa-vanilla-linux-x86_64.tar.gz",
-            "size": 14502257,
-            "digest": "sha256:8b04722dfb7576a01a8507f6fe97c6ee2d1204305231ab2b0a3f1f8defd0b83b",
+            "size": 14683766,
+            "digest": "sha256:9d7300bb9a307f3db10cd7f8a09bd4678aab1e97021ea60a1201eaabdd5095bd",
             "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-linux-x86_64.tar.gz",
             "platform": "linux"
           },
           {
             "name": "eqoa-vanilla-android.apk",
-            "size": 75056196,
-            "digest": "sha256:086211bf307be0111b36eeef20036187480158aa367a91cb2a782c3a56b8ee5b",
+            "size": 75449412,
+            "digest": "sha256:2873f2dcac6ec71ea3f8536541cff86fa56bb97a893a7b77555d4c6d36093f82",
             "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-android.apk",
             "platform": "android"
           }
@@ -94243,22 +94250,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.5.50",
-        "name": "VF4 Final Tuned recomp 0.5.50",
-        "published_at": "2026-12-12T23:47:14.000Z",
+        "tag_name": "v0.5.51",
+        "name": "VF4 Final Tuned recomp 0.5.51",
+        "published_at": "2026-12-14T19:22:43.000Z",
         "assets": [
           {
-            "name": "vf4ft-0.5.50-windows.zip",
-            "size": 18741704,
-            "digest": "sha256:73afcfd72f85f255796e6aebfe355b5697cd6ccde973e2d0c3266b8f55b806f7",
-            "browser_download_url": "https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp/releases/download/v0.5.50/vf4ft-0.5.50-windows.zip",
+            "name": "vf4ft-0.5.51-windows.zip",
+            "size": 18907141,
+            "digest": "sha256:8e6c371768d1170576c880dc54a1d6bc2235429d063d2df1027102a9411d09e6",
+            "browser_download_url": "https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp/releases/download/v0.5.51/vf4ft-0.5.51-windows.zip",
             "platform": "windows"
           },
           {
-            "name": "vf4ft-0.5.50-linux.zip",
-            "size": 6306486,
-            "digest": "sha256:d6efecb1fc7aa456dafbb798e66fe35bbd6f33bb3f5fb784b097d4e7b04f9657",
-            "browser_download_url": "https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp/releases/download/v0.5.50/vf4ft-0.5.50-linux.zip",
+            "name": "vf4ft-0.5.51-linux.zip",
+            "size": 6473900,
+            "digest": "sha256:11a402e44bd3fce90326208a76bca970f63600389db416e60a0632507cb9b30e",
+            "browser_download_url": "https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp/releases/download/v0.5.51/vf4ft-0.5.51-linux.zip",
             "platform": "linux"
           }
         ]
@@ -108273,22 +108280,22 @@
         ]
       },
       "release": {
-        "tag_name": "0.67.0-beta",
-        "name": "0.67.0-beta: faster on CPUs without AVX2",
-        "published_at": "2026-12-14T17:55:19.000Z",
+        "tag_name": "0.68.0-beta",
+        "name": "0.68.0-beta: settings for a modest PC",
+        "published_at": "2026-12-14T20:02:09.000Z",
         "assets": [
           {
-            "name": "SMRPG-Recomp-0.67.0-beta-Windows-x64.zip",
-            "size": 178208509,
-            "digest": "sha256:2e0bfff6df97a774b4df9176c3225de92bab92c35aa9fbb6e1394f1a37d9be43",
-            "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.67.0-beta/SMRPG-Recomp-0.67.0-beta-Windows-x64.zip",
+            "name": "SMRPG-Recomp-0.68.0-beta-Windows-x64.zip",
+            "size": 178212977,
+            "digest": "sha256:54665198324c1b48dad90b5a155b51e75c2390418bfb4f8be2bf58f271269157",
+            "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.68.0-beta/SMRPG-Recomp-0.68.0-beta-Windows-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "SMRPG-Recomp-0.67.0-beta-Linux-x64.AppImage",
-            "size": 118045176,
-            "digest": "sha256:1a9a12e2d0534e41c2899f15fb992bcc1a9a74f43c501a30fb58a2ec123de250",
-            "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.67.0-beta/SMRPG-Recomp-0.67.0-beta-Linux-x64.AppImage",
+            "name": "SMRPG-Recomp-0.68.0-beta-Linux-x64.AppImage",
+            "size": 118049272,
+            "digest": "sha256:8c9b75d7b01109128444b95d506b7bfacf6a727e9b58aa89d2c88f0926c28790",
+            "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.68.0-beta/SMRPG-Recomp-0.68.0-beta-Linux-x64.AppImage",
             "platform": "linux"
           }
         ]
@@ -110093,25 +110100,10 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v1.0.2-linux-preview",
-        "name": "TMNT IV PC Recomp v1.0.2 - Windows + Linux experimental",
-        "published_at": "2026-11-01T03:14:21.000Z",
-        "assets": [
-          {
-            "name": "TMNT-IV-Turtles-in-Time-PC-Setup-v1.0.2.exe",
-            "size": 5695642,
-            "digest": "sha256:a598b2434027b401bb1e683df6ece08afb859f5cd74780f8fe429ba561d1de71",
-            "browser_download_url": "https://github.com/emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp/releases/download/v1.0.2-linux-preview/TMNT-IV-Turtles-in-Time-PC-Setup-v1.0.2.exe",
-            "platform": "windows"
-          },
-          {
-            "name": "TMNT-IV-Turtles-in-Time-PC-v1.0.2-linux-x86_64.tar.gz",
-            "size": 4668720,
-            "digest": "sha256:a25a571291be3035b0d487333d389624e63e9c3a0beeb1b6479b73a4ceba58fc",
-            "browser_download_url": "https://github.com/emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp/releases/download/v1.0.2-linux-preview/TMNT-IV-Turtles-in-Time-PC-v1.0.2-linux-x86_64.tar.gz",
-            "platform": "linux"
-          }
-        ]
+        "tag_name": "v1.0.3",
+        "name": "TMNT IV: Turtles in Time PC Recomp v1.0.3",
+        "published_at": "2026-12-14T19:17:29.000Z",
+        "assets": []
       }
     },
     {
@@ -152894,22 +152886,22 @@
         }
       },
       "release": {
-        "tag_name": "v0.3.4",
-        "name": "v0.3.4",
-        "published_at": "2026-12-10T12:51:07.000Z",
+        "tag_name": "v0.3.5",
+        "name": "v0.3.5",
+        "published_at": "2026-12-14T19:55:20.000Z",
         "assets": [
           {
-            "name": "fepor-recomp-0.3.4-windows-x64.zip",
-            "size": 11315246,
-            "digest": "sha256:e52152677b4e5af124ac57895913c37a0b0cefa5ce6169d676719a5ee70127c1",
-            "browser_download_url": "https://github.com/haegemonia76/fepor-recomp/releases/download/v0.3.4/fepor-recomp-0.3.4-windows-x64.zip",
+            "name": "fepor-recomp-0.3.5-windows-x64.zip",
+            "size": 11376725,
+            "digest": "sha256:e9013fd237327fcc9537f4a85098e250f3377a3c3929c00ea50c71d584da1da5",
+            "browser_download_url": "https://github.com/haegemonia76/fepor-recomp/releases/download/v0.3.5/fepor-recomp-0.3.5-windows-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "fepor-recomp-0.3.4-linux-x64.tar.xz",
-            "size": 9942184,
-            "digest": "sha256:91a89a6e56d92976e6641c2bae8281c57e2726dbf9fde2ecbdb09a7be071742c",
-            "browser_download_url": "https://github.com/haegemonia76/fepor-recomp/releases/download/v0.3.4/fepor-recomp-0.3.4-linux-x64.tar.xz",
+            "name": "fepor-recomp-0.3.5-linux-x64.tar.xz",
+            "size": 10005760,
+            "digest": "sha256:cf826998ba8f0d5fd9b5d2bf7ff6bf826ba39f312d0078bfa4e1b669c1c5a3d2",
+            "browser_download_url": "https://github.com/haegemonia76/fepor-recomp/releases/download/v0.3.5/fepor-recomp-0.3.5-linux-x64.tar.xz",
             "platform": "linux"
           }
         ]
@@ -200389,10 +200381,32 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v1.3.0",
-        "name": "v1.3.0",
-        "published_at": "2026-12-14T05:18:16.000Z",
-        "assets": []
+        "tag_name": "v1.2.3",
+        "name": "v1.2.3",
+        "published_at": "2026-12-05T06:57:32.000Z",
+        "assets": [
+          {
+            "name": "Builder.exe",
+            "size": 286278453,
+            "digest": "sha256:b69759a2a96bbb0384ee9e56274f8381baddccda8027d67146a71584f8cc30e0",
+            "browser_download_url": "https://github.com/leomoon/tank-battles-recomp/releases/download/v1.2.3/Builder.exe",
+            "platform": "windows"
+          },
+          {
+            "name": "Builder.AppImage",
+            "size": 208116216,
+            "digest": "sha256:20c8f11085c559521efed19e4f540a8230266e00c94b7a069f86e7d735197e2d",
+            "browser_download_url": "https://github.com/leomoon/tank-battles-recomp/releases/download/v1.2.3/Builder.AppImage",
+            "platform": "linux"
+          },
+          {
+            "name": "Builder-macOS-arm64.zip",
+            "size": 128093261,
+            "digest": "sha256:14870a239849af17ac435b7cecb0cc4553eba3372faf9f625902a84bee61e5f1",
+            "browser_download_url": "https://github.com/leomoon/tank-battles-recomp/releases/download/v1.2.3/Builder-macOS-arm64.zip",
+            "platform": "macos"
+          }
+        ]
       }
     },
     {
@@ -212572,36 +212586,36 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v1.9.1",
-        "name": "FullDex 1.9.1",
-        "published_at": "2026-12-09T22:55:03.000Z",
+        "tag_name": "v1.9.2",
+        "name": "FullDex 1.9.2",
+        "published_at": "2026-12-14T19:28:42.000Z",
         "assets": [
           {
             "name": "pokemon-ds-wide-pc-windows-x86_64.zip",
-            "size": 102971765,
-            "digest": "sha256:93eb6077a062fc06e6a2e570bf6ac870492653283d31cab7b758db79cb17d2fe",
-            "browser_download_url": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-windows-x86_64.zip",
+            "size": 103566361,
+            "digest": "sha256:229613eb8789a5acfd43ce5a7885f3267b174c68b2ad7cf44881e2b488e8f600",
+            "browser_download_url": "https://github.com/mamesj/fulldex/releases/download/v1.9.2/pokemon-ds-wide-pc-windows-x86_64.zip",
             "platform": "windows"
           },
           {
             "name": "pokemon-ds-wide-pc-linux-aarch64.AppImage",
-            "size": 17037832,
-            "digest": "sha256:c27b50445507799c173f0ff26a861c41f03353c1cb7a45ab04b8f7e435d31e82",
-            "browser_download_url": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-linux-aarch64.AppImage",
+            "size": 17369608,
+            "digest": "sha256:0eaaf2d78569857e67e09c5332add55ae5ba4562d18af929f414db86c1f3491a",
+            "browser_download_url": "https://github.com/mamesj/fulldex/releases/download/v1.9.2/pokemon-ds-wide-pc-linux-aarch64.AppImage",
             "platform": "linux"
           },
           {
             "name": "pokemon-ds-wide-pc-macos-arm64.zip",
-            "size": 133077808,
-            "digest": "sha256:aa588c73b3d680aa440ed15f7c1266fb9ee5ecb4eeceafd8dd4c5b7fdafae86f",
-            "browser_download_url": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-pc-macos-arm64.zip",
+            "size": 134670618,
+            "digest": "sha256:690f367e8c5547d295cd847ff7d77250859659be4633fbe9f165cac5c7a6afa5",
+            "browser_download_url": "https://github.com/mamesj/fulldex/releases/download/v1.9.2/pokemon-ds-wide-pc-macos-arm64.zip",
             "platform": "macos"
           },
           {
             "name": "pokemon-ds-wide-android.apk",
-            "size": 116658304,
-            "digest": "sha256:eb8572615a21ebb20a0dd6efcd773c4d57e05fcaf1bad79c2da2b33904fe2e84",
-            "browser_download_url": "https://github.com/mamesj/fulldex/releases/download/v1.9.1/pokemon-ds-wide-android.apk",
+            "size": 117899392,
+            "digest": "sha256:a9e0560a746267af92841e4be105ac03c7f7cbf993cfeb217b617a8a30418ae7",
+            "browser_download_url": "https://github.com/mamesj/fulldex/releases/download/v1.9.2/pokemon-ds-wide-android.apk",
             "platform": "android"
           }
         ]
@@ -212680,22 +212694,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.16.0",
-        "name": "MHForever 0.16.0: Android preview and hold to gather",
-        "published_at": "2026-12-10T18:09:11.000Z",
+        "tag_name": "v0.17.0",
+        "name": "MHForever 0.17.0: Monster Hunter Portable 3rd, a sharpness gauge on the blade and Android fixes",
+        "published_at": "2026-12-14T19:56:03.000Z",
         "assets": [
           {
-            "name": "MHForever-0.16.0-windows-x64.zip",
-            "size": 612777197,
-            "digest": "sha256:65b8d96a4363d116b203b08b4348a81d1c7116dd49f86965996cf8eecfae0402",
-            "browser_download_url": "https://github.com/Mango77x/MHForever/releases/download/v0.16.0/MHForever-0.16.0-windows-x64.zip",
+            "name": "MHForever-0.17.0-windows-x64.zip",
+            "size": 640813263,
+            "digest": "sha256:247f3a23a4cb50b403131a6513f4a6c4f45dad07fa913eeb619a20ff3167758c",
+            "browser_download_url": "https://github.com/Mango77x/MHForever/releases/download/v0.17.0/MHForever-0.17.0-windows-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "MHForever-0.16.0-linux-x64.tar.gz",
-            "size": 587902490,
-            "digest": "sha256:3c94d026af5889602969bde868e7acad1480e2091927deb062c8036113cdea2a",
-            "browser_download_url": "https://github.com/Mango77x/MHForever/releases/download/v0.16.0/MHForever-0.16.0-linux-x64.tar.gz",
+            "name": "MHForever-0.17.0-linux-x64.tar.gz",
+            "size": 613189573,
+            "digest": "sha256:c2c98957102de4bb7878762891d7f379d65f63ac9ce84de91ba3a91424f29a32",
+            "browser_download_url": "https://github.com/Mango77x/MHForever/releases/download/v0.17.0/MHForever-0.17.0-linux-x64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -232965,15 +232979,15 @@
         }
       },
       "release": {
-        "tag_name": "v0.1.236",
-        "name": "v0.1.236: Built-in frame generation: no second tail light, exhaust or shadow beside the car, no doubled posts",
-        "published_at": "2026-12-14T06:53:58.000Z",
+        "tag_name": "v0.1.237",
+        "name": "v0.1.237: DLSS without copies of the car on the road, frame generation only in replays, the sky's movement on game version 2.11",
+        "published_at": "2026-12-14T18:39:34.000Z",
         "assets": [
           {
-            "name": "GT5-Recomp-v0.1.236-Windows-x64.zip",
-            "size": 5991265,
-            "digest": "sha256:8db6d87c04a45b51a3e17c11d6e75a8492eb466d1ebc1ac233e1b32ae29606ad",
-            "browser_download_url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/download/v0.1.236/GT5-Recomp-v0.1.236-Windows-x64.zip",
+            "name": "GT5-Recomp-v0.1.237-Windows-x64.zip",
+            "size": 6000950,
+            "digest": "sha256:a9f1b6ceaee0e9445e130b472f5a042a99a849fdf5f5ca6b39c831607297b466",
+            "browser_download_url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/download/v0.1.237/GT5-Recomp-v0.1.237-Windows-x64.zip",
             "platform": "windows"
           }
         ]
@@ -234723,15 +234737,15 @@
         }
       },
       "release": {
-        "tag_name": "v0.1.5",
-        "name": "Castlevania: Harmony of Despair PS3 Recomp 0.1.5",
-        "published_at": "2026-12-14T15:25:16.000Z",
+        "tag_name": "v0.1.6",
+        "name": "Castlevania: Harmony of Despair PS3 Recomp 0.1.6",
+        "published_at": "2026-12-14T18:51:28.000Z",
         "assets": [
           {
-            "name": "CHDPS3Recomp-v0.1.5-windows-x64.zip",
-            "size": 26153758,
-            "digest": "sha256:496b115be17d19072e624825b416c6b824b8826b835ecee1eb7a4cbe1d253fec",
-            "browser_download_url": "https://github.com/mpolizel/CHDPS3Recomp/releases/download/v0.1.5/CHDPS3Recomp-v0.1.5-windows-x64.zip",
+            "name": "CHDPS3Recomp-v0.1.6-windows-x64.zip",
+            "size": 26158187,
+            "digest": "sha256:a7abd84fd2391e7d3538cb3ed8b8359eb0dcf808f14be459646edd9cc8edfb93",
+            "browser_download_url": "https://github.com/mpolizel/CHDPS3Recomp/releases/download/v0.1.6/CHDPS3Recomp-v0.1.6-windows-x64.zip",
             "platform": "windows"
           }
         ]
@@ -238866,15 +238880,15 @@
         }
       },
       "release": {
-        "tag_name": "v0.2.5",
-        "name": "Yoshi's Island Recomp 0.2.5",
-        "published_at": "2026-12-08T12:15:56.000Z",
+        "tag_name": "v0.2.6",
+        "name": "Yoshi's Island Recomp 0.2.6",
+        "published_at": "2026-12-14T19:53:53.000Z",
         "assets": [
           {
-            "name": "yoshisisland-0.2.5-windows-x64.zip",
-            "size": 52759389,
-            "digest": "sha256:2651ea7ce0f5423a591c3e5756a911ca7527ad7546d925f78e8bfcec17d420e3",
-            "browser_download_url": "https://github.com/mpolizel/SMW2Recomp/releases/download/v0.2.5/yoshisisland-0.2.5-windows-x64.zip",
+            "name": "yoshisisland-0.2.6-windows-x64.zip",
+            "size": 56078582,
+            "digest": "sha256:0320b81154f05907672d416a9ca087f04372e775117095eb2600931f9ed9d1fd",
+            "browser_download_url": "https://github.com/mpolizel/SMW2Recomp/releases/download/v0.2.6/yoshisisland-0.2.6-windows-x64.zip",
             "platform": "windows"
           }
         ]
@@ -248037,22 +248051,22 @@
         }
       },
       "release": {
-        "tag_name": "v0.2.90",
-        "name": "Mario Party 3: Recompiled v0.2.90",
-        "published_at": "2026-12-14T01:41:39.000Z",
+        "tag_name": "v0.2.91",
+        "name": "Mario Party 3: Recompiled v0.2.91",
+        "published_at": "2026-12-14T19:34:54.000Z",
         "assets": [
           {
-            "name": "MarioParty3Recompiled-v0.2.90-windows-x64.zip",
-            "size": 26835470,
-            "digest": "sha256:2279277908bce6fed21d9447dfa67180dc11a5e816e0196b11791623fcfe57d5",
-            "browser_download_url": "https://github.com/n64hub/mario-party-3-recomp/releases/download/v0.2.90/MarioParty3Recompiled-v0.2.90-windows-x64.zip",
+            "name": "MarioParty3Recompiled-v0.2.91-windows-x64.zip",
+            "size": 26835828,
+            "digest": "sha256:3a76293a48322110664134290ffcacb3a45de59d1506a0a0550c6f0f2a042f2a",
+            "browser_download_url": "https://github.com/n64hub/mario-party-3-recomp/releases/download/v0.2.91/MarioParty3Recompiled-v0.2.91-windows-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "MarioParty3Recompiled-v0.2.90-linux-x64.tar.gz",
-            "size": 18638156,
-            "digest": "sha256:52edc4718510aae35b8b7f218c9c0f1dd0c2d20b934905fffcb6b7e3184e5395",
-            "browser_download_url": "https://github.com/n64hub/mario-party-3-recomp/releases/download/v0.2.90/MarioParty3Recompiled-v0.2.90-linux-x64.tar.gz",
+            "name": "MarioParty3Recompiled-v0.2.91-linux-x64.tar.gz",
+            "size": 18637781,
+            "digest": "sha256:c16af778e3c631cd2756e5c5615bbb2370bdc233bade06f406774a13ecea1ea0",
+            "browser_download_url": "https://github.com/n64hub/mario-party-3-recomp/releases/download/v0.2.91/MarioParty3Recompiled-v0.2.91-linux-x64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -258713,23 +258727,16 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "0.2.0",
-        "name": "0.2.0",
-        "published_at": "2026-11-01T04:56:06.000Z",
+        "tag_name": "0.2.1",
+        "name": "AC1Recomp 0.2.1",
+        "published_at": "2026-12-14T19:27:55.000Z",
         "assets": [
           {
-            "name": "armored-core-recomp-0.2.0-windows-x64.zip",
-            "size": 43389512,
-            "digest": "sha256:79b60d935ed0029dd90df51a9925951af8ab90a274ff075842086ee90ef8cd7f",
-            "browser_download_url": "https://github.com/NeonLightning/AC1Recomp/releases/download/0.2.0/armored-core-recomp-0.2.0-windows-x64.zip",
+            "name": "armored-core-recomp-0.2.1-windows-x64.zip",
+            "size": 69964207,
+            "digest": "sha256:6ab4f3b155f2319a381c3a4e203f226712b8ad103c82623cb80f9cd142ae45fc",
+            "browser_download_url": "https://github.com/NeonLightning/AC1Recomp/releases/download/0.2.1/armored-core-recomp-0.2.1-windows-x64.zip",
             "platform": "windows"
-          },
-          {
-            "name": "armored-core-recomp-0.2.0-linux-x64.AppImage",
-            "size": 26356216,
-            "digest": "sha256:09a59512c9c53aa01508c0554cfff637f6f342952f0ad9f105f1029392c447e2",
-            "browser_download_url": "https://github.com/NeonLightning/AC1Recomp/releases/download/0.2.0/armored-core-recomp-0.2.0-linux-x64.AppImage",
-            "platform": "linux"
           }
         ]
       }
@@ -282336,9 +282343,9 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v2026.12.14-6c918d4",
-        "name": "Rayman Revolution PC port 2026.12.14-6c918d4",
-        "published_at": "2026-12-14T17:26:10.000Z",
+        "tag_name": "v2026.12.14-d2ec1c4",
+        "name": "Rayman Revolution PC port 2026.12.14-d2ec1c4",
+        "published_at": "2026-12-14T20:14:46.000Z",
         "assets": []
       }
     },
@@ -285264,29 +285271,29 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "build-20261212-155340-0d4b3fa2ed0b",
-        "name": "Build 2026-12-12 15:53:40 UTC · 0d4b3fa2ed0b",
-        "published_at": "2026-12-12T16:05:16.000Z",
+        "tag_name": "build-20261214-174551-20f8ac036ba1",
+        "name": "Build 2026-12-14 17:45:51 UTC · 20f8ac036ba1",
+        "published_at": "2026-12-14T18:37:13.000Z",
         "assets": [
           {
             "name": "SpaceRangersHD-Windows-x86_64.zip",
-            "size": 11677825,
-            "digest": "sha256:3593c7d2e5dbeaba939e76dc7abd0f858918e835fce60e746bf170fe9601351c",
-            "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261212-155340-0d4b3fa2ed0b/SpaceRangersHD-Windows-x86_64.zip",
+            "size": 11819096,
+            "digest": "sha256:6697133c3efdb739261003c86c42c3fbfa6b4f22ead2ae7ce121fb5d94c8c66d",
+            "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261214-174551-20f8ac036ba1/SpaceRangersHD-Windows-x86_64.zip",
             "platform": "windows"
           },
           {
             "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
-            "size": 9843057,
-            "digest": "sha256:3e36a79f297db7bfbd323e031c30cba6b068a9eb05a8d6d07dfa7117491806c1",
-            "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261212-155340-0d4b3fa2ed0b/SpaceRangersHD-Linux-x86_64.tar.gz",
+            "size": 9991134,
+            "digest": "sha256:bf072d3dfe42d2165c715baf4f6c4f96da1a0ea32a6b4f17f1a2dad86c2d3b22",
+            "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261214-174551-20f8ac036ba1/SpaceRangersHD-Linux-x86_64.tar.gz",
             "platform": "linux"
           },
           {
             "name": "SpaceRangersHD-Android-arm64.apk",
-            "size": 5392251,
-            "digest": "sha256:13cfe2ec288a9d50066547e945a32917d0eee2957f08cfddcfc7b1fd0dbb36b4",
-            "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261212-155340-0d4b3fa2ed0b/SpaceRangersHD-Android-arm64.apk",
+            "size": 5478267,
+            "digest": "sha256:cb689886fa062b22675335e4ca9c19ecd94e63b69146fa45a7bc31aa8fe4391d",
+            "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261214-174551-20f8ac036ba1/SpaceRangersHD-Android-arm64.apk",
             "platform": "android"
           }
         ]
@@ -297236,22 +297243,22 @@
         ]
       },
       "release": {
-        "tag_name": "0.7.0",
-        "name": "0.7.0.0 This one is for all of my Shaders",
-        "published_at": "2026-12-11T21:52:03.000Z",
+        "tag_name": "0.7.4",
+        "name": "0.7.4 All your ini are belong to us",
+        "published_at": "2026-12-14T19:57:55.000Z",
         "assets": [
           {
-            "name": "PokiNative-0.7.0-Windows-x64.zip",
-            "size": 79037438,
-            "digest": "sha256:0d258029738299abe431356bfb496975965a16ddc8524ab2a8ff2f68554aeb53",
-            "browser_download_url": "https://github.com/privacymatters42069-del/PokiNative/releases/download/0.7.0/PokiNative-0.7.0-Windows-x64.zip",
+            "name": "PokiNative-0.7.4-Windows-x64.zip",
+            "size": 79064234,
+            "digest": "sha256:f9d74684dfe02404f37b99ae1f3507773fa2cddb92019da2a447a4da23077e44",
+            "browser_download_url": "https://github.com/privacymatters42069-del/PokiNative/releases/download/0.7.4/PokiNative-0.7.4-Windows-x64.zip",
             "platform": "windows"
           },
           {
-            "name": "PokiNative-0.7.0-linux-x86_64.AppImage",
-            "size": 280209912,
-            "digest": "sha256:56827561eee70fb35663430dc0152d783e6edc21231ce5ab6d8db61808ebed2b",
-            "browser_download_url": "https://github.com/privacymatters42069-del/PokiNative/releases/download/0.7.0/PokiNative-0.7.0-linux-x86_64.AppImage",
+            "name": "PokiNative-0.7.4-linux-x86_64.AppImage",
+            "size": 280234488,
+            "digest": "sha256:e2790ac5e7fb8a799232b1bac66896da9ae60d96b18ae05dd7967490210dbbe3",
+            "browser_download_url": "https://github.com/privacymatters42069-del/PokiNative/releases/download/0.7.4/PokiNative-0.7.4-linux-x86_64.AppImage",
             "platform": "linux"
           }
         ]
@@ -317764,21 +317771,21 @@
       },
       "release": {
         "tag_name": "nightly",
-        "name": "Nightly 0.7.1-beta.1-nightly.202612141616",
-        "published_at": "2026-12-14T16:27:21.000Z",
+        "name": "Nightly 0.7.1-beta.1-nightly.202612141852",
+        "published_at": "2026-12-14T19:16:28.000Z",
         "assets": [
           {
-            "name": "SavageWind-0.7.1-beta.1-nightly.202612141616-windows.zip",
-            "size": 130470903,
-            "digest": "sha256:11ced27a9e6348f798191f79c1b5e4cc9f38c100b322b55ca2bdeb863e72e54a",
-            "browser_download_url": "https://github.com/Revivedx/SavageWindRecomp/releases/download/nightly/SavageWind-0.7.1-beta.1-nightly.202612141616-windows.zip",
+            "name": "SavageWind-0.7.1-beta.1-nightly.202612141852-windows.zip",
+            "size": 130476231,
+            "digest": "sha256:8d37843cacea3732ff56f2525085155583785916d250cffebcccf24f2d88d4b5",
+            "browser_download_url": "https://github.com/Revivedx/SavageWindRecomp/releases/download/nightly/SavageWind-0.7.1-beta.1-nightly.202612141852-windows.zip",
             "platform": "windows"
           },
           {
-            "name": "Savage_Wind-0.7.1-beta.1-nightly.202612141616-x86_64.AppImage",
-            "size": 112785912,
-            "digest": "sha256:04c1303a5da726ca2ed053bfddc5f716b0de1657e72f51127e6ceb519bad4bf0",
-            "browser_download_url": "https://github.com/Revivedx/SavageWindRecomp/releases/download/nightly/Savage_Wind-0.7.1-beta.1-nightly.202612141616-x86_64.AppImage",
+            "name": "Savage_Wind-0.7.1-beta.1-nightly.202612141852-x86_64.AppImage",
+            "size": 112798200,
+            "digest": "sha256:860198cd09639f1dc0b467d79340591d93d5fa6f32356655df5f462806813b55",
+            "browser_download_url": "https://github.com/Revivedx/SavageWindRecomp/releases/download/nightly/Savage_Wind-0.7.1-beta.1-nightly.202612141852-x86_64.AppImage",
             "platform": "linux"
           }
         ]
@@ -336417,22 +336424,22 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.27.0",
-        "name": "Cyberworld Endless v0.27.0 (beta)",
-        "published_at": "2026-12-11T18:27:00.000Z",
+        "tag_name": "v0.28.0",
+        "name": "Cyberworld Endless v0.28.0 (beta)",
+        "published_at": "2026-12-14T20:16:56.000Z",
         "assets": [
           {
             "name": "cyberworld-endless-linux-x86_64.tar.gz",
-            "size": 9546744,
-            "digest": "sha256:09cb356544dd22e67bb1b706fa2efd783afb2db4bb03737a660485f6a4704f6e",
-            "browser_download_url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.27.0/cyberworld-endless-linux-x86_64.tar.gz",
+            "size": 9665894,
+            "digest": "sha256:dda0265434d4f1ce2c5893a264233ccf10e288f7ff287941c53eeeff0d3fc331",
+            "browser_download_url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.0/cyberworld-endless-linux-x86_64.tar.gz",
             "platform": "linux"
           },
           {
             "name": "cyberworld-endless.apk",
-            "size": 9345665,
-            "digest": "sha256:6eae4581cfd81f8e306b62eda1857de555181b09c9ace53accab50878732393f",
-            "browser_download_url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.27.0/cyberworld-endless.apk",
+            "size": 9432663,
+            "digest": "sha256:41d854b649a712e147bd315cbeba1c1d6123f5c67365e425608205a3fb97370b",
+            "browser_download_url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.0/cyberworld-endless.apk",
             "platform": "android"
           }
         ]
@@ -368639,15 +368646,15 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v0.1.5",
-        "name": "v0.1.5",
-        "published_at": "2026-12-13T19:01:28.000Z",
+        "tag_name": "v0.1.6",
+        "name": "v0.1.6",
+        "published_at": "2026-12-14T19:40:00.000Z",
         "assets": [
           {
-            "name": "GOWC-PC-v0.1.5.zip",
-            "size": 41099947,
-            "digest": "sha256:8440e17b36e3eeb42aed0663df2a184bce02d0138e766f4e52638251a428766b",
-            "browser_download_url": "https://github.com/Supermedo/gowc-pc/releases/download/v0.1.5/GOWC-PC-v0.1.5.zip",
+            "name": "GOWC-PC-v0.1.6.zip",
+            "size": 43819956,
+            "digest": "sha256:0f9951a558220705ac900f13e17a06c61135630876aa799a587f056c70e22ef7",
+            "browser_download_url": "https://github.com/Supermedo/gowc-pc/releases/download/v0.1.6/GOWC-PC-v0.1.6.zip",
             "platform": "windows"
           }
         ]
@@ -371072,29 +371079,29 @@
         ]
       },
       "release": {
-        "tag_name": "v1.8.1",
-        "name": "v1.8.1",
-        "published_at": "2026-12-11T19:13:43.000Z",
+        "tag_name": "v1.9.1",
+        "name": "v1.9.1",
+        "published_at": "2026-12-14T18:56:43.000Z",
         "assets": [
           {
-            "name": "SuperSaga-1.8.1-Windows-x64.exe",
-            "size": 5009408,
-            "digest": "sha256:5a7318d05878f88d69ad16b734cde6c0517aeab7730beb085ed5f2d97aa87fe3",
-            "browser_download_url": "https://github.com/sweatyeggs69/SuperSaga/releases/download/v1.8.1/SuperSaga-1.8.1-Windows-x64.exe",
+            "name": "SuperSaga-1.9.1-Windows-x64.exe",
+            "size": 5010432,
+            "digest": "sha256:71498a570f11ca75a95d22d624895918000ed0e2c0510f173748803072f5d209",
+            "browser_download_url": "https://github.com/sweatyeggs69/SuperSaga/releases/download/v1.9.1/SuperSaga-1.9.1-Windows-x64.exe",
             "platform": "windows"
           },
           {
-            "name": "SuperSaga-1.8.1-Linux-x64.AppImage",
+            "name": "SuperSaga-1.9.1-Linux-x64.AppImage",
             "size": 4159992,
-            "digest": "sha256:1dc28ae223a79df685a1aaf5ed681a2c72d12cb147cdbd530b178946de0d0156",
-            "browser_download_url": "https://github.com/sweatyeggs69/SuperSaga/releases/download/v1.8.1/SuperSaga-1.8.1-Linux-x64.AppImage",
+            "digest": "sha256:8c8644f093cbb10b80c3404b36464025a9d457b85fbfbc81a3546b9ed57a0fd8",
+            "browser_download_url": "https://github.com/sweatyeggs69/SuperSaga/releases/download/v1.9.1/SuperSaga-1.9.1-Linux-x64.AppImage",
             "platform": "linux"
           },
           {
-            "name": "SuperSaga-1.8.1-macOS.dmg",
-            "size": 5925696,
-            "digest": "sha256:d7e0dc276d2388bfc53caa2a52b3634ca7672fbb70e81f58ad66cb4a0be3095c",
-            "browser_download_url": "https://github.com/sweatyeggs69/SuperSaga/releases/download/v1.8.1/SuperSaga-1.8.1-macOS.dmg",
+            "name": "SuperSaga-1.9.1-macOS.dmg",
+            "size": 5927738,
+            "digest": "sha256:2c40ca8fd2da2c0ce080a23d619c26c81034f13a6bccf423f75dc7b5e2accaa9",
+            "browser_download_url": "https://github.com/sweatyeggs69/SuperSaga/releases/download/v1.9.1/SuperSaga-1.9.1-macOS.dmg",
             "platform": "macos"
           }
         ]
@@ -375175,15 +375182,15 @@
         }
       },
       "release": {
-        "tag_name": "v1.0.9",
-        "name": "TeKComps Punisher v1.0.9: Slaughter mode stripes in widescreen fixed",
-        "published_at": "2026-12-11T06:53:23.000Z",
+        "tag_name": "v1.0.10",
+        "name": "TeKComps Punisher v1.0.10: no more black shapes on the road, level movies have sound, easy updates",
+        "published_at": "2026-12-14T19:09:04.000Z",
         "assets": [
           {
-            "name": "TeKComps-Punisher-v1.0.9-windows-x64.zip",
-            "size": 204406648,
-            "digest": "sha256:bd8e0191882fbf1a3c77df5911234951a7e6da32cca4d6889c74afb65aa1f0ab",
-            "browser_download_url": "https://github.com/TeKComps/TeKComps-Punisher/releases/download/v1.0.9/TeKComps-Punisher-v1.0.9-windows-x64.zip",
+            "name": "TeKComps-Punisher-v1.0.10-windows-x64.zip",
+            "size": 204444050,
+            "digest": "sha256:07d9c157d320d31738741c36c5206b5c5365a0e30dfc1304247cacecea967085",
+            "browser_download_url": "https://github.com/TeKComps/TeKComps-Punisher/releases/download/v1.0.10/TeKComps-Punisher-v1.0.10-windows-x64.zip",
             "platform": "windows"
           }
         ]
@@ -375895,22 +375902,22 @@
         ]
       },
       "release": {
-        "tag_name": "v0.4.8.9",
-        "name": "1943 Reborn 0.4.8.9",
-        "published_at": "2026-12-06T09:15:29.000Z",
+        "tag_name": "v0.4.8.10",
+        "name": "1943 Reborn 0.4.8.10",
+        "published_at": "2026-12-14T19:11:20.000Z",
         "assets": [
           {
-            "name": "BF1943-Reborn-0.4.8.9-windows-x64.zip",
-            "size": 100407511,
-            "digest": "sha256:a34640b09de2da176dc483ab43f727fafde26859586d6c8884efaf390489930b",
-            "browser_download_url": "https://github.com/TekRantGaming/Battlefield-1943-Reborn/releases/download/v0.4.8.9/BF1943-Reborn-0.4.8.9-windows-x64.zip",
+            "name": "BF1943-Reborn-0.4.8.10-windows-x64.zip",
+            "size": 109841309,
+            "digest": "sha256:d686b08853e095973239b7d7f1112d086da37d2294f4b4a36fd1f7ec79895811",
+            "browser_download_url": "https://github.com/TekRantGaming/Battlefield-1943-Reborn/releases/download/v0.4.8.10/BF1943-Reborn-0.4.8.10-windows-x64.zip",
             "platform": "windows"
           },
           {
             "name": "BF1943-Reborn-linux-x86_64.AppImage",
-            "size": 96766456,
-            "digest": "sha256:f28b8436393288aa4fb2d3ee632daf30566149d25bfb9be6fbf123cbd431624c",
-            "browser_download_url": "https://github.com/TekRantGaming/Battlefield-1943-Reborn/releases/download/v0.4.8.9/BF1943-Reborn-linux-x86_64.AppImage",
+            "size": 125999608,
+            "digest": "sha256:d96760fc849e248f168f48a934e5775818130a01c46a46c3694de652f233265e",
+            "browser_download_url": "https://github.com/TekRantGaming/Battlefield-1943-Reborn/releases/download/v0.4.8.10/BF1943-Reborn-linux-x86_64.AppImage",
             "platform": "linux"
           }
         ]
@@ -385748,15 +385755,15 @@
         }
       },
       "release": {
-        "tag_name": "v0.4.2",
-        "name": "SoulCaliburIII_Recomp 0.4.2",
-        "published_at": "2026-12-13T19:27:05.000Z",
+        "tag_name": "v0.5.0",
+        "name": "SoulCaliburIII_Recomp 0.5.0",
+        "published_at": "2026-12-14T20:00:48.000Z",
         "assets": [
           {
-            "name": "SoulCaliburIII_Recomp-0.4.2-linux.tar.gz",
-            "size": 16386480,
-            "digest": "sha256:fbacad8c6a1ae9f053a4b26ee267f25e3c1f1f1dca6006b025256347963711e6",
-            "browser_download_url": "https://github.com/TheBozos/SoulCaliburIII_Recomp/releases/download/v0.4.2/SoulCaliburIII_Recomp-0.4.2-linux.tar.gz",
+            "name": "SoulCaliburIII_Recomp-0.5.0-linux.tar.gz",
+            "size": 17090226,
+            "digest": "sha256:6b7ebaf5f445495b2e9b35297bbc57db824511afd74683878dce5443e4edda7b",
+            "browser_download_url": "https://github.com/TheBozos/SoulCaliburIII_Recomp/releases/download/v0.5.0/SoulCaliburIII_Recomp-0.5.0-linux.tar.gz",
             "platform": "linux"
           }
         ]
@@ -393295,36 +393302,36 @@
       },
       "launcher": null,
       "release": {
-        "tag_name": "v1.5.0",
-        "name": "The Oracles Project 1.5.0",
-        "published_at": "2026-11-15T14:05:57.000Z",
+        "tag_name": "v1.6.0",
+        "name": "The Oracles Project 1.6.0",
+        "published_at": "2026-12-14T18:33:57.000Z",
         "assets": [
           {
-            "name": "the-oracles-project-1.5.0-windows.zip",
-            "size": 4453307,
-            "digest": "sha256:8dc414b652e0789a16f163621dbdff898996be1f8629f90e0f8a7a7805422c4a",
-            "browser_download_url": "https://github.com/thibautbus/top/releases/download/v1.5.0/the-oracles-project-1.5.0-windows.zip",
+            "name": "the-oracles-project-1.6.0-windows.zip",
+            "size": 4606678,
+            "digest": "sha256:a1b0e9516ee746cc5ca4ac6d2a20e5481199f66e99a20220ce9d37ef6bd3c2ab",
+            "browser_download_url": "https://github.com/thibautbus/top/releases/download/v1.6.0/the-oracles-project-1.6.0-windows.zip",
             "platform": "windows"
           },
           {
-            "name": "the-oracles-project-1.5.0-linux-arm64.AppImage",
-            "size": 4692488,
-            "digest": "sha256:7e7d5a0635b063c1628feb61e69482d3f6b1ebfa5426889dd26919bd65c1a666",
-            "browser_download_url": "https://github.com/thibautbus/top/releases/download/v1.5.0/the-oracles-project-1.5.0-linux-arm64.AppImage",
+            "name": "the-oracles-project-1.6.0-linux-arm64.AppImage",
+            "size": 4823560,
+            "digest": "sha256:23ccc7b80737abbd40e74d6fa3f1f3ea3d19c5b6da019023c56c809321cd5bc1",
+            "browser_download_url": "https://github.com/thibautbus/top/releases/download/v1.6.0/the-oracles-project-1.6.0-linux-arm64.AppImage",
             "platform": "linux"
           },
           {
-            "name": "the-oracles-project-1.5.0-macos.zip",
-            "size": 7058442,
-            "digest": "sha256:48cf3256a5e5287b381df55e5cbb3058565a356af417b3f35c9a0b299607c5d6",
-            "browser_download_url": "https://github.com/thibautbus/top/releases/download/v1.5.0/the-oracles-project-1.5.0-macos.zip",
+            "name": "the-oracles-project-1.6.0-macos.zip",
+            "size": 7324534,
+            "digest": "sha256:04fce28858629ec3a74f3743f615a691b0e2160f74d68d4f7693f3a514cdf5ed",
+            "browser_download_url": "https://github.com/thibautbus/top/releases/download/v1.6.0/the-oracles-project-1.6.0-macos.zip",
             "platform": "macos"
           },
           {
-            "name": "the-oracles-project-1.5.0-android.apk",
-            "size": 15226988,
-            "digest": "sha256:015eed158b9b4572a5031c36cd342963b53e923e2305eb3d1e3f77674a489138",
-            "browser_download_url": "https://github.com/thibautbus/top/releases/download/v1.5.0/the-oracles-project-1.5.0-android.apk",
+            "name": "the-oracles-project-1.6.0-android.apk",
+            "size": 15933760,
+            "digest": "sha256:d03983d62a8ceaba494ffeca22035120fcfe4c90f73c065a1577379d91c77149",
+            "browser_download_url": "https://github.com/thibautbus/top/releases/download/v1.6.0/the-oracles-project-1.6.0-android.apk",
             "platform": "android"
           }
         ]
@@ -407905,22 +407912,22 @@
         }
       },
       "release": {
-        "tag_name": "v0.5.2",
-        "name": "0.5.2",
-        "published_at": "2026-12-05T10:38:32.000Z",
+        "tag_name": "v0.5.3",
+        "name": "0.5.3",
+        "published_at": "2026-12-14T19:56:12.000Z",
         "assets": [
           {
-            "name": "TotK-Setup-0.5.2-windows.zip",
-            "size": 169416491,
-            "digest": "sha256:efd557e3fde696798c546dd455da1042520da359659b69f683edadc4e1af5e95",
-            "browser_download_url": "https://github.com/valentderah/totk-pc-recomp/releases/download/v0.5.2/TotK-Setup-0.5.2-windows.zip",
+            "name": "TotK-Setup-0.5.3-windows.zip",
+            "size": 171049542,
+            "digest": "sha256:2d9580b10699c7e22fa5bd65b4b1a9a4659b535ac36f519b2c95e6b786fecc3f",
+            "browser_download_url": "https://github.com/valentderah/totk-pc-recomp/releases/download/v0.5.3/TotK-Setup-0.5.3-windows.zip",
             "platform": "windows"
           },
           {
-            "name": "TotK-Setup-0.5.2-x86_64-pgo.AppImage",
-            "size": 251132408,
-            "digest": "sha256:bf4eb21876a7e6c4f19f63066e0b9ae8f2491046f25434cb835599c639310461",
-            "browser_download_url": "https://github.com/valentderah/totk-pc-recomp/releases/download/v0.5.2/TotK-Setup-0.5.2-x86_64-pgo.AppImage",
+            "name": "TotK-Setup-0.5.3-x86_64-pgo.AppImage",
+            "size": 252361208,
+            "digest": "sha256:0b192a0a014f5efea2e3770d304f0baaf15f7b5cf0c848ad8b82a5562de3628b",
+            "browser_download_url": "https://github.com/valentderah/totk-pc-recomp/releases/download/v0.5.3/TotK-Setup-0.5.3-x86_64-pgo.AppImage",
             "platform": "linux"
           }
         ]
