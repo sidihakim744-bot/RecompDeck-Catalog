@@ -32,13 +32,13 @@ npm test
   resolve/build time — see the section in
   [`docs/CATALOG-API.md`](docs/CATALOG-API.md).
 - `data/catalog.json` is generated. Never edit it by hand.
-- Workflows: validate on push/PR, resolve+build+commit hourly,
+- Workflows: validate on push/PR, resolve+build+commit every 3 days,
   discovery weekly. Commits to `main` redeploy GitHub Pages by themselves.
 
 ## Updating the catalog (no app release needed)
 
-- **Automatic:** the `Update catalog` workflow runs hourly
-  (`0 * * * *` — ETags make the steady state nearly free, so the catalog
+- **Automatic:** the `Update catalog` workflow runs every 3 days
+  (`0 6 */3 * *` — ETags make the steady state nearly free, so the catalog
   stays fresh without an app release): resolve → build → validate →
   commit-if-changed → push to `main`, and GitHub Pages redeploys on its
   own. Trigger it manually anytime via Actions → **Update catalog** →
