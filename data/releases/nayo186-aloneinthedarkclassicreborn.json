@@ -1,11 +1,25 @@
 {
   "repository": "nayo186/AloneInTheDarkClassicReborn",
-  "etag": "W/\"82cc03f69d3f88af8e474c46b974589f09b6ba2303da7eea888ed86f69cb2177\"",
-  "fetched_at": "2026-12-14T01:26:18.558Z",
+  "etag": "W/\"f93ef9d31f11f4f60f68f2180e31157d19c16c82bea84f7b5bd347f23acb3af8\"",
+  "fetched_at": "2026-12-14T03:34:50.008Z",
   "tag_name": "v1.8.11",
   "name": "Alone in the Dark: Classic Reborn v1.8.11",
   "published_at": "2026-12-14T01:20:34.000Z",
   "assets": [
+    {
+      "name": "ClassicReborn-1.8.11-windows-x64.zip",
+      "size": 10399463,
+      "digest": "sha256:35c1dd66acecfad3034c1e398697494954adfb10799e46ca33227a65c29388af",
+      "browser_download_url": "https://github.com/nayo186/AloneInTheDarkClassicReborn/releases/download/v1.8.11/ClassicReborn-1.8.11-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "ClassicReborn-1.8.11-linux-x64.tar.gz",
+      "size": 12986407,
+      "digest": "sha256:1ddbfabd2458f9b1de5e0e9d50a1b552f2fab5edf77757286f8144923ca12455",
+      "browser_download_url": "https://github.com/nayo186/AloneInTheDarkClassicReborn/releases/download/v1.8.11/ClassicReborn-1.8.11-linux-x64.tar.gz",
+      "platform": "linux"
+    },
     {
       "name": "ClassicReborn-1.8.11-android.apk",
       "size": 13584842,
