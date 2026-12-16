@@ -1,37 +1,37 @@
 {
   "repository": "elipp/ctr-rs",
-  "etag": "W/\"f51477ee515ca380b985347b30eec13eaf2572e2b58533efa2f051b656e71f8a\"",
-  "fetched_at": "2026-12-14T20:14:09.173Z",
-  "tag_name": "v0.3.8",
-  "name": "v0.3.8 - 8P split screen, fixes",
-  "published_at": "2026-12-13T14:31:04.000Z",
+  "etag": "W/\"023fe852329b885f0398836f13410f202452f9baae8e3e435b97ef67645f9638\"",
+  "fetched_at": "2026-12-16T06:52:06.517Z",
+  "tag_name": "v0.3.9",
+  "name": "v0.3.9 - \"press to join\" feature (split screen), Android crash log",
+  "published_at": "2026-12-15T16:46:34.000Z",
   "assets": [
     {
       "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
-      "size": 35204758,
-      "digest": "sha256:21ad6983e3d3c3b6d19ba2cbb76c5347ca3ff431bd8a283f840fd9af54fbf777",
-      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.8/ctr-rs-x86_64-pc-windows-msvc.zip",
+      "size": 35238601,
+      "digest": "sha256:b34630ffc5ee9c262926fa5eb8cb7ad31beb6dc43748ff2cc2d06c7f76a994a2",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.9/ctr-rs-x86_64-pc-windows-msvc.zip",
       "platform": "windows"
     },
     {
       "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
-      "size": 37227000,
-      "digest": "sha256:e36b94ce790d6969f4cf19969f4927e81f9a27946ba3d308b91776a175fc68b8",
-      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.8/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+      "size": 37267960,
+      "digest": "sha256:5349f46823ad878b99d4ffd81a226693cf691a1102faf1c6041d0fd46a578f15",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.9/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
       "platform": "linux"
     },
     {
       "name": "ctr-rs-aarch64-apple-darwin.zip",
-      "size": 34733415,
-      "digest": "sha256:1ab54aef15abf8ccceee41194d3313f841ef0c3d6df5bfaac4797a573033df57",
-      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.8/ctr-rs-aarch64-apple-darwin.zip",
+      "size": 34773282,
+      "digest": "sha256:8d1f2c18c662fb605413a5032d1112eb8de98cf01e503909b37dbfb5d5802d61",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.9/ctr-rs-aarch64-apple-darwin.zip",
       "platform": "macos"
     },
     {
       "name": "ctr-rs-android-beta.apk",
-      "size": 86233257,
-      "digest": "sha256:bee580110a6449eb46012c63f71fbe9f5998a635bfd3fcfb657e8e383c74389e",
-      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.8/ctr-rs-android-beta.apk",
+      "size": 86319125,
+      "digest": "sha256:c91ba40b15673196d4fefcfe4406059a08c6aaa3cb76f9ca918b09a062d12667",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.9/ctr-rs-android-beta.apk",
       "platform": "android"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "repository": "larpcity/larp",
   "etag": "W/\"8a84958782e64c76f9b418e0ecbe9fc54c99e628a4af962bafe7f2db2523830e\"",
-  "fetched_at": "2026-12-14T20:16:17.791Z",
+  "fetched_at": "2026-12-16T06:54:08.497Z",
   "tag_name": "v1.3.1",
   "name": "LarpCity v1.3.1 - NVIDIA, AMD, Intel Arc and Linux",
   "published_at": "2026-12-11T20:04:54.000Z",
@@ -31,5 +31,10 @@
     "topics": [],
     "pushed_at": "2026-12-11T07:29:29.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2026-12-16T06:54:08.497Z",
+    "message": "GitHub API returned HTTP 451 for latest release and no usable fallback release",
+    "status": 451
   }
 }

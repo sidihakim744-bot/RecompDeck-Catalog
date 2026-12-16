@@ -1,7 +1,7 @@
 {
   "repository": "MaxDeadBear/Re-Cherry",
   "etag": null,
-  "fetched_at": "2026-12-14T20:16:51.097Z",
+  "fetched_at": "2026-12-16T06:54:39.980Z",
   "tag_name": "beta",
   "name": "Re-Cherry beta",
   "published_at": "2026-10-18T08:01:16.000Z",
@@ -24,5 +24,10 @@
     "topics": [],
     "pushed_at": "2026-10-18T08:03:06.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2026-12-16T06:54:39.980Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }

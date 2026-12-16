@@ -1,36 +1,36 @@
 {
   "repository": "isledecomp/isle-portable",
-  "etag": "W/\"b4412bb4d78e0fb17e0fa2025ed43bb59c96ebcfea38f97a003de95969272cf3\"",
-  "fetched_at": "2026-12-14T20:15:20.158Z",
+  "etag": "W/\"1ee5958a9d05737a000d37d39b00e92e1c23d09774b714a92fe5b72bfa760f5b\"",
+  "fetched_at": "2026-12-16T06:53:14.715Z",
   "tag_name": "continuous",
   "name": "Continuous build",
-  "published_at": "2026-12-12T17:24:07.000Z",
+  "published_at": "2026-12-15T02:28:56.000Z",
   "assets": [
     {
       "name": "isle-0.1-Windows-arm64.zip",
-      "size": 2237402,
-      "digest": "sha256:2824e20c499b1c46b11c0dd09f9fcb188a6a99fac974a4a5dfbae216d7104104",
+      "size": 2240662,
+      "digest": "sha256:a8a617e1615d3c79101e575a88bea12acee9f3a92333d9a31a11d4251f4f84d6",
       "browser_download_url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
       "platform": "windows"
     },
     {
       "name": "isle-0.1-DOS-x86.tar.gz",
-      "size": 2393570,
-      "digest": "sha256:9e35d477f5aba307e66a985201a2fd397683135d2167db18f828f7962dd719d2",
+      "size": 2395576,
+      "digest": "sha256:855a787bc4f9aa8510648d4e4c83a6cc54b517ba86e33c617569041d43c2e436",
       "browser_download_url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
       "platform": "linux"
     },
     {
       "name": "isle-0.1-Darwin-arm64.dmg",
-      "size": 23614118,
-      "digest": "sha256:bc7a1427dc9df583b3f01e9cd564f44dedf512635d347eda8f23335f86f113aa",
+      "size": 23619314,
+      "digest": "sha256:c934103cdfddd402c3f8e98a574498040835ebc8c9861d65a114f62bf1769a38",
       "browser_download_url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
       "platform": "macos"
     },
     {
       "name": "app-release.apk",
-      "size": 12614192,
-      "digest": "sha256:3348a38e4f8e477d5d74f5f620156e03d63ff96a536f03ee69fa6fbc83559d63",
+      "size": 12627777,
+      "digest": "sha256:c476410ae47c2449e41f2d44ed0894faf77d86b2564e504521029f8340f10c51",
       "browser_download_url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
       "platform": "android"
     }

@@ -1,23 +1,30 @@
 {
   "repository": "veritr1x/reincomp",
-  "etag": "W/\"e8c69d06e0231e7633e4759ff689baa7bcfeaa05721f752e8ade3b35ef38a25b\"",
-  "fetched_at": "2026-12-14T20:21:07.110Z",
-  "tag_name": "v1.0.4",
-  "name": "re[in]comp 1.0.4",
-  "published_at": "2026-12-14T13:37:40.000Z",
+  "etag": "W/\"f503e7ee966b30a52473827a37fac296a3514bd889cee3d05faf271c7fd731fd\"",
+  "fetched_at": "2026-12-16T06:58:43.807Z",
+  "tag_name": "v1.0.5",
+  "name": "re[in]comp 1.0.5",
+  "published_at": "2026-12-15T03:33:46.000Z",
   "assets": [
     {
-      "name": "reincomp-toolchain-1.0.4-windows-x86_64.zip",
-      "size": 5159392,
-      "digest": "sha256:3abe53a9b94930f96253d11346296572bc3394c82997baea9dc27c0fbd663907",
-      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.0.4/reincomp-toolchain-1.0.4-windows-x86_64.zip",
+      "name": "reincomp-toolchain-1.0.5-windows-x86_64.zip",
+      "size": 5159238,
+      "digest": "sha256:e5b06b1cea7fc455c50d719acf6429965eb5a7e7e02fa8227af4e4c2831e10a6",
+      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.0.5/reincomp-toolchain-1.0.5-windows-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "reincomp-1.0.4-linux-x64.tar.gz",
-      "size": 622060258,
-      "digest": "sha256:73b316cefef16b35b9228bfef6f4123df6e88a269ca0490bcba873631afff343",
-      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.0.4/reincomp-1.0.4-linux-x64.tar.gz",
+      "name": "reincomp-1.0.5-linux-x64.tar.gz",
+      "size": 622059266,
+      "digest": "sha256:3bfec52eca9c00470a50e7a6d027c11feb7a547e40fed1b8a621616b8d99fad7",
+      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.0.5/reincomp-1.0.5-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "reincomp-jp-1.0.5-linux-x64.tar.gz",
+      "size": 619851303,
+      "digest": "sha256:9fbcf8902245b90d335c330780dd45478cc2a758e09c1810ba96fbdd3df52b82",
+      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.0.5/reincomp-jp-1.0.5-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
