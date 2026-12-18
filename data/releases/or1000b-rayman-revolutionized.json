@@ -1,7 +1,7 @@
 {
   "repository": "or1000b/Rayman-Revolutionized",
   "etag": "W/\"959b407b061b12f19b56ffa77e6943dfa9fda72b0b878d1a5ddeb879a67196e5\"",
-  "fetched_at": "2026-12-16T06:55:54.560Z",
+  "fetched_at": "2026-12-18T06:47:58.110Z",
   "tag_name": "v2026.12.15-a31eb96",
   "name": "Rayman Revolution PC port 2026.12.15-a31eb96",
   "published_at": "2026-12-15T10:18:21.000Z",
@@ -16,5 +16,10 @@
     "topics": [],
     "pushed_at": "2026-11-19T17:31:13.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2026-12-18T06:47:58.110Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }

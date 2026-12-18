@@ -1,23 +1,23 @@
 {
   "repository": "STS78721/YATMB",
-  "etag": "W/\"b3d313d5d0712100cf099acf7256311b1da0b102d6ca61e6e86ec81b54b19a44\"",
-  "fetched_at": "2026-12-16T06:57:44.078Z",
-  "tag_name": "0.6.2",
-  "name": "SteelTemple YATMB 0.6.2 — Fast Incremental Per-Batch Shader Prewarm Packing & Zero-Timeout Watchdog",
-  "published_at": "2026-12-15T20:48:39.000Z",
+  "etag": "W/\"94c958ec3c723e5249c15e6ef9e1b134d6c3a2eee3ec6f28890ea811ee177472\"",
+  "fetched_at": "2026-12-18T06:49:35.726Z",
+  "tag_name": "0.6.3",
+  "name": "SteelTemple YATMB 0.6.3 — Direct Rayon Prewarm (5.5x Faster), Zstd TKSPACK2 (3.5x Smaller), Ch6 Ampere Opcodes & DWM-Safe Borderless",
+  "published_at": "2026-12-16T13:54:22.000Z",
   "assets": [
     {
-      "name": "SteelTemple-YATMB-0.6.2-Portable-StandAlone.zip",
-      "size": 271156846,
-      "digest": "sha256:e4ac939ef6109952b2efe0c18807795c318f72af927c76b77af8f02282d1bf7a",
-      "browser_download_url": "https://github.com/STS78721/YATMB/releases/download/0.6.2/SteelTemple-YATMB-0.6.2-Portable-StandAlone.zip",
+      "name": "SteelTemple-YATMB-0.6.3-Portable-StandAlone.zip",
+      "size": 271333551,
+      "digest": "sha256:3ae61ad10a872bc572d696cbdd6c86ecf572f39b9a38966a3886584d11abf956",
+      "browser_download_url": "https://github.com/STS78721/YATMB/releases/download/0.6.3/SteelTemple-YATMB-0.6.3-Portable-StandAlone.zip",
       "platform": "windows"
     },
     {
-      "name": "SteelTemple-YATMB-0.6.2-x86_64.AppImage",
-      "size": 220756472,
-      "digest": "sha256:85e40fde0267fcf6c34abd884fe939ced4f65e317eafac31f8496340cf90349d",
-      "browser_download_url": "https://github.com/STS78721/YATMB/releases/download/0.6.2/SteelTemple-YATMB-0.6.2-x86_64.AppImage",
+      "name": "SteelTemple-YATMB-0.6.3-x86_64.AppImage",
+      "size": 220994040,
+      "digest": "sha256:a6e795be139931d716999f246dd2776a94a8407838c13a33a20d118062540d7c",
+      "browser_download_url": "https://github.com/STS78721/YATMB/releases/download/0.6.3/SteelTemple-YATMB-0.6.3-x86_64.AppImage",
       "platform": "linux"
     }
   ],

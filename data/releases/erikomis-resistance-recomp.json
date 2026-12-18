@@ -1,23 +1,23 @@
 {
   "repository": "erikomis/resistance-recomp",
-  "etag": "W/\"71404ead9c19d6fb2efa20a39d22a7e4e9622a1a50c61121020f47c5de0ffec6\"",
-  "fetched_at": "2026-12-16T06:52:13.138Z",
-  "tag_name": "v0.4.10",
-  "name": "Resistance Recomp v0.4.10 — the install no longer stops at the HLE NID table on Macs without Xcode or Homebrew",
-  "published_at": "2026-12-03T02:49:56.000Z",
+  "etag": "W/\"9d031f493244545f89eb7ff97ddea859bba2c0ae51cf3c60efc75d16f4e59bd2\"",
+  "fetched_at": "2026-12-18T06:44:21.574Z",
+  "tag_name": "v0.5.0",
+  "name": "Resistance Recomp v0.5.0 — build the Android APK (experimental) from the launcher",
+  "published_at": "2026-12-17T17:47:46.000Z",
   "assets": [
     {
-      "name": "resistance-launcher_0.4.10_macos_aarch64.app.tar.gz",
-      "size": 5644518,
-      "digest": "sha256:32563feab8fe461c8cd6fbfee582c4f2d69fc153c94437334195d8cf52aec474",
-      "browser_download_url": "https://github.com/erikomis/resistance-recomp/releases/download/v0.4.10/resistance-launcher_0.4.10_macos_aarch64.app.tar.gz",
+      "name": "resistance-launcher_0.5.0_macos_aarch64.app.tar.gz",
+      "size": 5668024,
+      "digest": "sha256:f1f7853b1a5ad95bbce01592bf83c3c461e2710e87e4c2bf3887d545ff85b100",
+      "browser_download_url": "https://github.com/erikomis/resistance-recomp/releases/download/v0.5.0/resistance-launcher_0.5.0_macos_aarch64.app.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "resistance-launcher_0.4.10_macos_aarch64.dmg",
-      "size": 5606340,
-      "digest": "sha256:7fc6f760048c2e083688977daf0c31e0a4968b51728754c8231831f7e194f33c",
-      "browser_download_url": "https://github.com/erikomis/resistance-recomp/releases/download/v0.4.10/resistance-launcher_0.4.10_macos_aarch64.dmg",
+      "name": "resistance-launcher_0.5.0_macos_aarch64.dmg",
+      "size": 5621807,
+      "digest": "sha256:d063db551ccaf89c20f30cc8a43b1351f7150aeec879ce3db627244476a470f3",
+      "browser_download_url": "https://github.com/erikomis/resistance-recomp/releases/download/v0.5.0/resistance-launcher_0.5.0_macos_aarch64.dmg",
       "platform": "macos"
     }
   ],
