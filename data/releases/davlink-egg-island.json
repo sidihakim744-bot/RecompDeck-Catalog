@@ -1,0 +1,35 @@
+{
+  "repository": "DavLink/egg-island",
+  "etag": "W/\"8bc723d28f21e28c78229f23debb2e612e0f47b2ed4bb6da98e25408d31e2558\"",
+  "fetched_at": "2026-12-18T16:57:05.056Z",
+  "tag_name": "v1.0.2",
+  "name": "Egg Island 1.0.2",
+  "published_at": "2026-12-16T05:33:23.000Z",
+  "assets": [
+    {
+      "name": "EggIsland-1.0.2-windows-x64.zip",
+      "size": 853516,
+      "digest": "sha256:1bfb8d7958ce9ea681f0a955c9df6153ee71ed68e5d0b206515277dd5c6e395c",
+      "browser_download_url": "https://github.com/DavLink/egg-island/releases/download/v1.0.2/EggIsland-1.0.2-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "EggIsland-1.0.2-linux-x64.AppImage",
+      "size": 2710008,
+      "digest": "sha256:f773deb457d4c3224675f70b1d4819d37d49727052267d34c743d54d16a55d65",
+      "browser_download_url": "https://github.com/DavLink/egg-island/releases/download/v1.0.2/EggIsland-1.0.2-linux-x64.AppImage",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"709d2d27bd74c1b0aa686eacdc285b047a862637a142cabd5d9c88919fec4950\"",
+    "fetched_at": "2026-12-18T16:57:05.056Z",
+    "description": "PC port of an NES platformer via static recompilation. Bring your own ROM; no game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-18T14:38:22.000Z",
+    "archived": false
+  }
+}

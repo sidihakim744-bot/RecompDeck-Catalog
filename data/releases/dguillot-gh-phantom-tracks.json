@@ -1,0 +1,42 @@
+{
+  "repository": "dguillot-gh/phantom-tracks",
+  "etag": "W/\"726a13c9538fb45e7ae806a547a29dfd6903ee6314ad1b80c27e5c3c7fcf7236\"",
+  "fetched_at": "2026-12-18T16:14:45.747Z",
+  "tag_name": "suite-v0.1.1",
+  "name": "Phantom Tracks v0.1.1",
+  "published_at": "2026-12-18T15:34:07.000Z",
+  "assets": [
+    {
+      "name": "PhantomTracks.exe",
+      "size": 173084672,
+      "digest": "sha256:ed466bbb101d638ef68f455e652001c0c71f71e43eb4da561f87e04d52c57f7f",
+      "browser_download_url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/suite-v0.1.1/PhantomTracks.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "PhantomTracks-x86_64.AppImage",
+      "size": 13998584,
+      "digest": "sha256:3bccef0268bd5f5c59e8f04768f98d63395fe418830e18a4ade1df53e3009580",
+      "browser_download_url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/suite-v0.1.1/PhantomTracks-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "PhantomTracks.apk",
+      "size": 83722821,
+      "digest": "sha256:6c06449588f7697299affaa13eb385ea73a26217dd0727c4a16d57ed0ee203ff",
+      "browser_download_url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/suite-v0.1.1/PhantomTracks.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"d1cab4e9d5e3b3e6741d83546124507d3ddabf5c9c4a016720984b40e6e27c24\"",
+    "fetched_at": "2026-12-18T16:14:45.747Z",
+    "description": "Native PC and Android port of The Legend of Zelda: Phantom Hourglass by static recompilation. Bring your own ROM: no game data included.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [],
+    "pushed_at": "2026-12-18T15:58:53.000Z",
+    "archived": false
+  }
+}

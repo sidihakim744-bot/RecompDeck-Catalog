@@ -1,0 +1,66 @@
+{
+  "repository": "HAB3X/OpenOutbreak",
+  "etag": "W/\"fee94dac418073fdc8642883d40c5b081dd2df19612607254199130c08efa2c2\"",
+  "fetched_at": "2026-12-18T16:57:23.283Z",
+  "tag_name": "v0.2.0",
+  "name": "OpenOutbreak 0.3.0 test build 1 (replaces the 0.2.0 downloads)",
+  "published_at": "2026-12-01T02:10:55.000Z",
+  "assets": [
+    {
+      "name": "OpenOutbreak-0.3.0-test1-Windows-x64.zip",
+      "size": 77497564,
+      "digest": "sha256:4eed38608d05dd94e6dd0b7f9848a277edc360b469d3833e29977670e01d7713",
+      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.2.0/OpenOutbreak-0.3.0-test1-Windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "OpenOutbreak-0.3.0-test1-Linux-arm64.tar.gz",
+      "size": 27266678,
+      "digest": "sha256:7eadd736801327db806cb95d5d92500915339effb4b9522ff97fc700a2739f33",
+      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.2.0/OpenOutbreak-0.3.0-test1-Linux-arm64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenOutbreak-0.3.0-test1-Linux-x86_64.tar.gz",
+      "size": 28010731,
+      "digest": "sha256:e17765954895f8bc93aad2709b2eb4ddd42752d29943891783ce0178a51cae8e",
+      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.2.0/OpenOutbreak-0.3.0-test1-Linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "OpenOutbreak-0.3.0-test1-macOS.zip",
+      "size": 116676417,
+      "digest": "sha256:00da19643111c8c210688f2554ac656f6d5fc4c54f6020beae9c12723a2f6885",
+      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.2.0/OpenOutbreak-0.3.0-test1-macOS.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1fc556d222a0663e1c56ffed66923971be37ef1feab0d49b792fbc52bdeb4520\"",
+    "fetched_at": "2026-12-18T16:57:23.283Z",
+    "description": "Resident Evil Outbreak File 1 & File 2 (Biohazard Outbreak) native PC port for Windows, macOS (Apple Silicon and Intel) and Linux. Recompiled from PS2, not emulated, English, online play.",
+    "homepage": "https://github.com/HAB3X/Biohazard-Outbreak-PC/releases/latest",
+    "license": null,
+    "topics": [
+      "apple-silicon",
+      "biohazard-outbreak",
+      "capcom",
+      "game-preservation",
+      "linux",
+      "macos",
+      "native-port",
+      "online-multiplayer",
+      "pc-port",
+      "playstation2",
+      "ps2",
+      "recompilation",
+      "resident-evil",
+      "resident-evil-outbreak",
+      "static-recompilation",
+      "windows"
+    ],
+    "pushed_at": "2026-12-17T23:30:32.000Z",
+    "archived": false
+  }
+}

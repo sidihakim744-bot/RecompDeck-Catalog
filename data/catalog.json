@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T06:38:23.000Z",
+  "generated_at": "2026-12-18T16:45:26.000Z",
   "projects": [
     {
       "id": "0c0de-splatterhouse-decomp",
@@ -8471,6 +8471,70 @@
             "digest": "sha256:5f5c333c0be9fa5c66034e5ceb4f7761cb7f4422e7f20cc8b84fda9f2fe7814a",
             "browser_download_url": "https://github.com/abilliontokens/urbz-recomp/releases/download/v0.6.0/Urbz-linux-x64.tar.zst",
             "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ablindingnight-nice-crash",
+      "name": "NiceCrash",
+      "aliases": [],
+      "console": "wii",
+      "developer": "ablindingnight",
+      "description": "Unofficial native PC port of Excite Truck (Wii), built from the matching decompilation. Bring your own disc: no game files included.",
+      "provider": "github",
+      "repository": "ablindingnight/nice-crash",
+      "homepage": "https://github.com/ablindingnight/nice-crash/releases",
+      "license": "CC0-1.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Excite Truck",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "decompilation",
+        "excite-truck",
+        "game-port",
+        "native-port",
+        "pc-port",
+        "port",
+        "wii"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "NiceCrash-v*-windows-x64.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T04:41:45.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.5.4",
+        "name": "Nice Crash v0.5.4",
+        "published_at": "2026-12-18T04:41:51.000Z",
+        "assets": [
+          {
+            "name": "NiceCrash-v0.5.4-windows-x64.zip",
+            "size": 44405698,
+            "digest": "sha256:45077d824102ab3600acc11619392532d9c4849e3fd8ad4a34d22eaa48092534",
+            "browser_download_url": "https://github.com/ablindingnight/nice-crash/releases/download/v0.5.4/NiceCrash-v0.5.4-windows-x64.zip",
+            "platform": "windows"
           }
         ]
       }
@@ -28419,6 +28483,84 @@
       }
     },
     {
+      "id": "andersfischernielsen-ssx3-decomp",
+      "name": "SSX3 Decomp",
+      "aliases": [],
+      "console": "ps2",
+      "developer": "andersfischernielsen",
+      "description": "A decompilation/port of SSX 3 in Rust.",
+      "provider": "github",
+      "repository": "andersfischernielsen/ssx3-decomp",
+      "homepage": null,
+      "license": "MIT",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "SSX 3",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "sports"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "SSX3-Launcher-windows-x64.exe"
+          ],
+          "linux": [
+            "SSX3-Launcher-linux-x64.tar.gz"
+          ],
+          "macos": [
+            "SSX3-Launcher-macos-arm64.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T07:54:57.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.1.168",
+        "name": "v0.1.168",
+        "published_at": "2026-12-18T07:54:58.000Z",
+        "assets": [
+          {
+            "name": "SSX3-Launcher-windows-x64.exe",
+            "size": 44740608,
+            "digest": "sha256:0604a372f358a5c76fbbef6dee2613b032e862d6266cce3ec17d1b625cb5733f",
+            "browser_download_url": "https://github.com/andersfischernielsen/ssx3-decomp/releases/download/v0.1.168/SSX3-Launcher-windows-x64.exe",
+            "platform": "windows"
+          },
+          {
+            "name": "SSX3-Launcher-linux-x64.tar.gz",
+            "size": 20984877,
+            "digest": "sha256:ee4b29c0a91ef12470842db0a71b30ef7b45a2525d632200e99da65792fbc12f",
+            "browser_download_url": "https://github.com/andersfischernielsen/ssx3-decomp/releases/download/v0.1.168/SSX3-Launcher-linux-x64.tar.gz",
+            "platform": "linux"
+          },
+          {
+            "name": "SSX3-Launcher-macos-arm64.zip",
+            "size": 18361977,
+            "digest": "sha256:402456abdebab6663779e462f33b8428171a8045eee5ab436d3b89e4bd1d7bed",
+            "browser_download_url": "https://github.com/andersfischernielsen/ssx3-decomp/releases/download/v0.1.168/SSX3-Launcher-macos-arm64.zip",
+            "platform": "macos"
+          }
+        ]
+      }
+    },
+    {
       "id": "andiweli-zgloom-macos",
       "name": "ZGloom-mac OS",
       "aliases": [],
@@ -28726,6 +28868,63 @@
       }
     },
     {
+      "id": "andrew-2435-mega-man-zero-1-4-native-recompilation",
+      "name": "Mega Man Zero 1-4 Native Recompilation",
+      "aliases": [],
+      "console": "gba",
+      "developer": "Andrew-2435",
+      "description": "Mega Man Zero 1-4 — Native Recompilation (PC)  Native (static-recomp) ports of Mega Man Zero 1 , Mega Man Zero 2, Mega Man Zero 3, Mega Man Zero 4",
+      "provider": "github",
+      "repository": "Andrew-2435/Mega-Man-Zero-1-4-native-recompilation",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Mega Man Zero 1-4",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "platformer"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-11-18",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "MegaManZero-1-4-native-recomp-v*.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-11-18T14:17:28.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Per README: Mega Man Zero 1 playable; 2-4 playable with bring-up in progress. Each game recompiled from its GBA ROM with gbarecomp + recomp-ui into a standalone Windows executable with an ImGui launcher; bring your own ROMs.",
+      "release": {
+        "tag_name": "v0.1.2",
+        "name": "Mega Man Zero 1–4 — Native Recomp v0.1.2",
+        "published_at": "2026-11-18T14:17:28.000Z",
+        "assets": [
+          {
+            "name": "MegaManZero-1-4-native-recomp-v0.1.2.zip",
+            "size": 68342957,
+            "digest": "sha256:74ee3266489e3a6603cdef81996eaa11422dcdf73b0866dbfaddeffd51ebdc01",
+            "browser_download_url": "https://github.com/Andrew-2435/Mega-Man-Zero-1-4-native-recompilation/releases/download/v0.1.2/MegaManZero-1-4-native-recomp-v0.1.2.zip",
+            "platform": "windows"
+          }
+        ]
+      }
+    },
+    {
       "id": "andrewnakas-gtav-recomp",
       "name": "GTA V Recomp",
       "aliases": [],
@@ -28812,6 +29011,139 @@
             "size": 180475225,
             "digest": "sha256:0856e2fc8cfebc610b1af0ed52d3f3f9fe7ce3180ee8184de58cb6b7adfbe615",
             "browser_download_url": "https://github.com/andrewnakas/gtav-recomp/releases/download/v0.5.0/GTAV.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
+      "id": "andrlshk-bpr-nx2android",
+      "name": "Burnout Paradise Remastered (Android)",
+      "aliases": [],
+      "console": "switch",
+      "developer": "andrlshk",
+      "description": "Native Android port of Burnout Paradise Remastered (Switch) built on nx2android. Features Vulkan BDA/Bindless rendering, adaptive touch HUD, FSR 1.0, and custom launcher.",
+      "provider": "github",
+      "repository": "andrlshk/bpr_nx2android",
+      "homepage": null,
+      "license": "MIT",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Burnout Paradise Remastered",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "adreno",
+        "android",
+        "android-port",
+        "arm64",
+        "burnout-paradise",
+        "burnout-paradise-remastered",
+        "mali",
+        "port",
+        "recompilation",
+        "recompiled",
+        "vulkan"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-14",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "BPR_v*_full.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-14T16:16:10.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v2.0.2",
+        "name": "Burnout Paradise v2.0.2",
+        "published_at": "2026-12-14T16:16:10.000Z",
+        "assets": [
+          {
+            "name": "BPR_v2.0.2_full.apk",
+            "size": 37189182,
+            "digest": "sha256:288bf4f7c77becbfc54e7dcf8147d7ac0acd02c2b239cde365f1afe86306c90d",
+            "browser_download_url": "https://github.com/andrlshk/bpr_nx2android/releases/download/v2.0.2/BPR_v2.0.2_full.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
+      "id": "andrlshk-nfshpr-nx2android",
+      "name": "Need for Speed: Hot Pursuit Remastered (Android)",
+      "aliases": [],
+      "console": "switch",
+      "developer": "andrlshk",
+      "description": "Native ARM64 Android port of Need for Speed: Hot Pursuit Remastered (Switch) with Vulkan renderer, 60 FPS, and AAudio.",
+      "provider": "github",
+      "repository": "andrlshk/nfshpr_nx2android",
+      "homepage": null,
+      "license": "MIT",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Need for Speed: Hot Pursuit Remastered",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "android",
+        "launcher",
+        "native",
+        "need-for-speed",
+        "need-for-speed-hot-pursuit-remastered",
+        "recompilation",
+        "recompiled",
+        "static-recompilation"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-14",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "NFSHPR_v*_full.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-14T15:00:24.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v2.1.2",
+        "name": "NFSHPR v2.1.2-beta",
+        "published_at": "2026-12-14T15:00:24.000Z",
+        "assets": [
+          {
+            "name": "NFSHPR_v2.1.2_full.apk",
+            "size": 44614781,
+            "digest": "sha256:82161bb7150a519b7e66ef4d2ca7f938d267cf7ee8262c6e58e2e5722ca066d5",
+            "browser_download_url": "https://github.com/andrlshk/nfshpr_nx2android/releases/download/v2.1.2/NFSHPR_v2.1.2_full.apk",
             "platform": "android"
           }
         ]
@@ -33622,6 +33954,62 @@
             "digest": null,
             "browser_download_url": "https://github.com/ArnoAnsems/CatacombGL/releases/download/v0.5.7-beta/CatacombGL-Linux-0-5-7.tar.xz",
             "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "artem03r-spawn-demon-recomp",
+      "name": "Spawn Recomp",
+      "aliases": [],
+      "console": "dc",
+      "developer": "artem03r",
+      "description": "Clean-room static recompilation of Spawn: In the Demon's Hand (Dreamcast) for Windows x64, built on dreamcomp.",
+      "provider": "github",
+      "repository": "artem03r/spawn-demon-recomp",
+      "homepage": null,
+      "license": "GPL-2.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Spawn: In the Demon's Hand",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "action"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "spawn-recomp-v*-win64.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T14:31:00.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.1.0",
+        "name": "Spawn: In the Demon's Hand: Recompiled v0.1.0 (Windows x64)",
+        "published_at": "2026-12-18T14:09:44.000Z",
+        "assets": [
+          {
+            "name": "spawn-recomp-v0.1.0-win64.zip",
+            "size": 17326795,
+            "digest": "sha256:606ec6771aa1de8fd2e16f5305bb54add24e7c53db9a3ed1db2e571f1ee66e9a",
+            "browser_download_url": "https://github.com/artem03r/spawn-demon-recomp/releases/download/v0.1.0/spawn-recomp-v0.1.0-win64.zip",
+            "platform": "windows"
           }
         ]
       }
@@ -39323,6 +39711,78 @@
       }
     },
     {
+      "id": "baiconhair-kirby-adventure-recomp",
+      "name": "Kirby Adventure Recomp",
+      "aliases": [],
+      "console": "nes",
+      "developer": "baiconhair",
+      "description": "Experimental native static recompilation of Kirby's Adventure (USA) for Linux, Windows and Android using NESRecomp (no ROMs or copyrighted assets included).",
+      "provider": "github",
+      "repository": "baiconhair/kirby-adventure-recomp",
+      "homepage": null,
+      "license": null,
+      "status": "experimental",
+      "requires_original_game": true,
+      "original_game": "Kirby's Adventure",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "platformer"
+      ],
+      "tags": [
+        "kirby",
+        "recomp",
+        "recompilation"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "KirbyAdventureRecomp-v*-Windows-x64.zip"
+          ],
+          "linux": [
+            "KirbyAdventureRecomp-v*-Linux-x64.tar.xz"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T16:31:09.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Self-described experimental project; all releases are marked prerelease. Bring your own ROM of Kirby's Adventure (USA).",
+      "release": {
+        "tag_name": "v0.2.4",
+        "name": "v0.2.4",
+        "published_at": "2026-12-18T16:27:49.000Z",
+        "assets": [
+          {
+            "name": "KirbyAdventureRecomp-v0.2.4-Windows-x64.zip",
+            "size": 2310636,
+            "digest": "sha256:dfa4f74d51db8d3466f0a11a9c39e671a58600559a3bce2fbddea37d938445a2",
+            "browser_download_url": "https://github.com/baiconhair/kirby-adventure-recomp/releases/download/v0.2.4/KirbyAdventureRecomp-v0.2.4-Windows-x64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "KirbyAdventureRecomp-v0.2.4-Linux-x64.tar.xz",
+            "size": 946964,
+            "digest": "sha256:2efafc28492481bfff8e0ec4706e28e1f68e7dba684f5421c4de6e8905deb271",
+            "browser_download_url": "https://github.com/baiconhair/kirby-adventure-recomp/releases/download/v0.2.4/KirbyAdventureRecomp-v0.2.4-Linux-x64.tar.xz",
+            "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
       "id": "bangmcpe3321-sp2recomp",
       "name": "Sploon2recomp",
       "aliases": [],
@@ -40594,6 +41054,118 @@
             "digest": "sha256:b67fe72ae638a7e330f0ba11bc0075c51ef075010ad94862da3db1aa82611d8a",
             "browser_download_url": "https://github.com/bassobr/Far-Cry-Instincts-Recomp/releases/download/v0.9.1/FarCryInstincts-Recomp-v0.9.1-win64.zip",
             "platform": "windows"
+          }
+        ]
+      }
+    },
+    {
+      "id": "batinium-gta-sa-ps2-recompiled",
+      "name": "GTA San Andreas PS2 Recompiled",
+      "aliases": [],
+      "console": "ps2",
+      "developer": "batinium",
+      "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
+      "provider": "github",
+      "repository": "batinium/gta-sa-ps2-recompiled",
+      "homepage": "https://batinium.github.io/gta-sa-ps2-recompiled/",
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Grand Theft Auto: San Andreas",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "Widescreen",
+        "High FPS",
+        "Mods",
+        "Controller",
+        "Upscaling",
+        "Multiplayer"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [
+        "San Andreas (PS2, USA v1.03), built from your own disc image",
+        "Online multiplayer for up to 8 players, plus two-player couch co-op",
+        "Widescreen up to 32:9, more than 30 fps, higher resolution and longer draw distance",
+        "DLSS and frame generation on RTX cards, MetalFX on Mac, LSFG on Android",
+        "One-click mod packs, RetroAchievements, CRT filter",
+        "Quick saves, autosaves and PS2 memory card import/export",
+        "Mouse and keyboard with free aim, remappable gamepads, touch controls"
+      ],
+      "credits": null,
+      "released": "2026-12-17",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "GTA-SA-PS2-Recompiled-*-Windows-x64.zip"
+          ],
+          "linux": [
+            "GTA-SA-PS2-Recompiled-*-Linux-*.AppImage"
+          ],
+          "macos": [
+            "GTA-SA-PS2-Recompiled-*-macOS.zip"
+          ],
+          "android": [
+            "GTA-SA-PS2-Recompiled-*-Android-arm64.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T15:30:28.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "The Windows-x64.zip asset is a source tree (SHA256-identical to Linux-source.zip); the project compiles the game on the user's machine (manifest prepare downloads the build tools). The Linux AppImages (x64/arm64), macOS zip and Android APK are prebuilt. Manifest present at repo root.",
+      "release": {
+        "tag_name": "v0.1.2",
+        "name": "GTA San Andreas Recompiled 0.1.2",
+        "published_at": "2026-12-17T22:25:53.000Z",
+        "assets": [
+          {
+            "name": "GTA-SA-PS2-Recompiled-0.1.2-Windows-x64.zip",
+            "size": 13275637,
+            "digest": "sha256:dea2c547d2e3a262b996187b659d3a41041786d0c31fb47459f60b2bdbdb2cf3",
+            "browser_download_url": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/download/v0.1.2/GTA-SA-PS2-Recompiled-0.1.2-Windows-x64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "GTA-SA-PS2-Recompiled-0.1.2-Linux-arm64.AppImage",
+            "size": 167393800,
+            "digest": "sha256:57e032785283187b4b6509210553272475ab8c06dd8dff8eebd5fbc5dfaee575",
+            "browser_download_url": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/download/v0.1.2/GTA-SA-PS2-Recompiled-0.1.2-Linux-arm64.AppImage",
+            "platform": "linux"
+          },
+          {
+            "name": "GTA-SA-PS2-Recompiled-0.1.2-Linux-x64.AppImage",
+            "size": 176204280,
+            "digest": "sha256:c37692d0c087a0d7122fa0f0b9e771ed917855232bf88b538e166d4989b1c982",
+            "browser_download_url": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/download/v0.1.2/GTA-SA-PS2-Recompiled-0.1.2-Linux-x64.AppImage",
+            "platform": "linux"
+          },
+          {
+            "name": "GTA-SA-PS2-Recompiled-0.1.2-macOS.zip",
+            "size": 42664678,
+            "digest": "sha256:0c3c95e99de912de7e10c7905c065e6a511e72c28ca1453b327ae41608ce417b",
+            "browser_download_url": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/download/v0.1.2/GTA-SA-PS2-Recompiled-0.1.2-macOS.zip",
+            "platform": "macos"
+          },
+          {
+            "name": "GTA-SA-PS2-Recompiled-0.1.2-Android-arm64.apk",
+            "size": 73641912,
+            "digest": "sha256:7530b5b0ad6fc8b1d49893c0b0d0e169330f1c09d5502940d06f91203245f55f",
+            "browser_download_url": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/download/v0.1.2/GTA-SA-PS2-Recompiled-0.1.2-Android-arm64.apk",
+            "platform": "android"
           }
         ]
       }
@@ -43635,6 +44207,70 @@
       }
     },
     {
+      "id": "bhuiyah-ff7-recomp-android",
+      "name": "FF7 Recomp Android",
+      "aliases": [],
+      "console": "pc",
+      "developer": "bhuiyah",
+      "description": "FINAL FANTASY VII (PC) statically recompiled to native ARM64 Android, with an FFNx renderer and a 7th Heaven-style mod launcher. No game files included.",
+      "provider": "github",
+      "repository": "bhuiyah/ff7-recomp-android",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Final Fantasy VII",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "rpg"
+      ],
+      "tags": [
+        "7th-heaven",
+        "android",
+        "ayn-thor",
+        "ffnx",
+        "final-fantasy-vii",
+        "static-recompilation"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "FF7Recomp-*.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T08:22:08.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "FINAL FANTASY VII (PC) statically recompiled to native ARM64 Android with an FFNx renderer; needs your own copy of the game.",
+      "release": {
+        "tag_name": "v2.0.58",
+        "name": "v2.0.58",
+        "published_at": "2026-12-18T08:22:08.000Z",
+        "assets": [
+          {
+            "name": "FF7Recomp-2.0.58.apk",
+            "size": 105252776,
+            "digest": "sha256:75169be2dd8bda264e930fdd0347fb5e5496e727afc55102a94e301e8aa1898a",
+            "browser_download_url": "https://github.com/bhuiyah/ff7-recomp-android/releases/download/v2.0.58/FF7Recomp-2.0.58.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
       "id": "bibendovsky-bstone",
       "name": "Bstone",
       "aliases": [],
@@ -43717,6 +44353,63 @@
             "digest": "sha256:0c12f5b0ef1b0bde07d600fdaf778cdab8efab089603406408fc7a7d7b3b8337",
             "browser_download_url": "https://github.com/bibendovsky/bstone/releases/download/v1.3.4/bstone-1.3.4%2Be65a6b40-Darwin.zip",
             "platform": "macos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bifftannen1-dead-space-2-recomp",
+      "name": "Dead Space 2 Recomp",
+      "aliases": [],
+      "console": "x360",
+      "developer": "bifftannen1",
+      "description": "A static recompilation of the Xbox 360 version of Dead Space 2 that runs natively on PC: the whole executable (Title Update 2) is translated to C++ with ReXGlue and laid out using the game's PDB. Prerelease playtest — bring your own retail copy.",
+      "provider": "github",
+      "repository": "bifftannen1/Dead-Space-2-Recomp",
+      "homepage": null,
+      "license": null,
+      "status": "experimental",
+      "requires_original_game": true,
+      "original_game": "Dead Space 2",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "shooter"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-10-17",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "DS2-TU2-Playtest-*.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-10-17T15:30:59.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Prerelease playtest build (tag tu2-playtest-20261017, marked prerelease); README: expect bugs. Goals: portability of the 360 version to ARM devices and PDB-guided name/place mapping; mods via a hook API keyed by PDB names.",
+      "release": {
+        "tag_name": "tu2-playtest-20261017",
+        "name": "TU2 Playtest",
+        "published_at": "2026-10-17T15:20:10.000Z",
+        "assets": [
+          {
+            "name": "DS2-TU2-Playtest-20261017.zip",
+            "size": 37454952,
+            "digest": "sha256:687acb7f82c0ea6f68cc7a6105819c0e127b4a31616e3434c50a98f800f84295",
+            "browser_download_url": "https://github.com/bifftannen1/Dead-Space-2-Recomp/releases/download/tu2-playtest-20261017/DS2-TU2-Playtest-20261017.zip",
+            "platform": "windows"
           }
         ]
       }
@@ -48045,6 +48738,69 @@
             "digest": "sha256:109b7d8a46e9cb824cf2a2a63b6e1bb80a62d15ea7cb3fe7bd07e276ca73e046",
             "browser_download_url": "https://github.com/boricuapab/quest64tale-recompiled/releases/download/v1.1.6/quest64tale-recompiled-linux_v1.1.6.zip",
             "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bossman-ct-sfassault-recomp",
+      "name": "Star Fox Assault Recomp",
+      "aliases": [],
+      "console": "gc",
+      "developer": "bossman-CT",
+      "description": "Native PC port of Star Fox Assault (GameCube) via static recompilation with gcn-recomp. Bring your own disc; no game data included.",
+      "provider": "github",
+      "repository": "bossman-CT/sfassault-recomp",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Star Fox Assault",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "gamecube",
+        "pc-port",
+        "recompilation",
+        "star-fox",
+        "static-recompilation"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-13",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "sfassault-recomp-v*.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T14:58:05.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "All releases are marked prerelease (no stable /releases/latest). The 2 MB release zip is the self-contained builder (Play.bat): it recompiles from your own GameCube disc image on your machine; no prebuilt game is distributed.",
+      "release": {
+        "tag_name": "v0.2.0",
+        "name": "v0.2.0: free camera and aim, Modern controls, smoother Katina",
+        "published_at": "2026-12-13T21:48:27.000Z",
+        "assets": [
+          {
+            "name": "sfassault-recomp-v0.2.0.zip",
+            "size": 2583188,
+            "digest": "sha256:b9be6b978e181ee9479610b8b989ecf81a5eae21c78fb140b2f248760e8b1547",
+            "browser_download_url": "https://github.com/bossman-CT/sfassault-recomp/releases/download/v0.2.0/sfassault-recomp-v0.2.0.zip",
+            "platform": "windows"
           }
         ]
       }
@@ -63489,6 +64245,63 @@
       }
     },
     {
+      "id": "chocoguy-macandreas",
+      "name": "MacAndreas",
+      "aliases": [],
+      "console": "pc",
+      "developer": "chocoguy",
+      "description": "Static Recomp port of GTA SA for macOS",
+      "provider": "github",
+      "repository": "chocoguy/MacAndreas",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Grand Theft Auto: San Andreas",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "action"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-05",
+      "platforms": [
+        "macos"
+      ],
+      "release_policy": {
+        "match": {
+          "macos": [
+            "MacAndreas.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-05T22:28:23.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "One of two catalog entries named MacAndreas (see also mac-andreas-app): different repository and implementation. Converts your GTA SA PC 1.0 US gta_sa.exe on your Mac (10-25 min, ~1.5 GB free); ships a signed, notarized MacAndreas.app with SilentPatch, Widescreen Fix and Project2DFX built in.",
+      "release": {
+        "tag_name": "v2.0.1",
+        "name": "MacAndreas 2.0.1",
+        "published_at": "2026-12-05T22:29:23.000Z",
+        "assets": [
+          {
+            "name": "MacAndreas.zip",
+            "size": 43149573,
+            "digest": "sha256:279cd63aa21a3ac9adc85b3345044d72714c3f54d1046044f80df6c0fe9a7349",
+            "browser_download_url": "https://github.com/chocoguy/MacAndreas/releases/download/v2.0.1/MacAndreas.zip",
+            "platform": "macos"
+          }
+        ]
+      }
+    },
+    {
       "id": "chomenor-ioef-cmod",
       "name": "ioEF cMod",
       "aliases": [],
@@ -69145,6 +69958,181 @@
       }
     },
     {
+      "id": "codepdbh-nfscarbonpc-androidevolved",
+      "name": "Need for Speed Carbon (PC) Recompiled",
+      "aliases": [],
+      "console": "pc",
+      "developer": "codepdbh",
+      "description": "Need for Speed Carbon PC (2006) statically recompiled for Android, with the NFSCO online mod",
+      "provider": "github",
+      "repository": "codepdbh/nfscarbonpc-androidevolved",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Need for Speed: Carbon",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "racing"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "NFSCarbonPC-AndroidEvolved-v*.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T14:53:13.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.1.17",
+        "name": "Need for Speed Carbon Android Evolved v0.1.17",
+        "published_at": "2026-12-18T14:53:14.000Z",
+        "assets": [
+          {
+            "name": "NFSCarbonPC-AndroidEvolved-v0.1.17-arm64.apk",
+            "size": 115314111,
+            "digest": "sha256:308811cec111a4a7a3574fa5a44b7aa89217e1f9bdcd8c597bdfcfb9574c3652",
+            "browser_download_url": "https://github.com/codepdbh/nfscarbonpc-androidevolved/releases/download/v0.1.17/NFSCarbonPC-AndroidEvolved-v0.1.17-arm64.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
+      "id": "codepdbh-nfsmw-android",
+      "name": "NFSMW Android Evolved",
+      "aliases": [],
+      "console": "x360",
+      "developer": "codepdbh",
+      "description": "Need for Speed: Most Wanted (2005) for Android ARM64: native APK with a Vulkan renderer, touch controls and on-device shader generation, built from the nfsmw-nx recompilation and the ReXGlue SDK. No game files included — bring your own copy.",
+      "provider": "github",
+      "repository": "codepdbh/nfsmw-android",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Need for Speed: Most Wanted",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "racing"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-10-27",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "NFSMW-Android-Evolved-v*.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-10-27T14:06:34.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.8.2",
+        "name": "NFSMW Android Evolved 0.8.2 — compilaciones por edición",
+        "published_at": "2026-10-27T14:04:17.000Z",
+        "assets": [
+          {
+            "name": "NFSMW-Android-Evolved-v0.8.2-arm64.apk",
+            "size": 31923793,
+            "digest": "sha256:e691e2bb6685f7bf44a1a36d91c2dcad69ed9260daed5a4b24ab1fb43dbb3cd4",
+            "browser_download_url": "https://github.com/codepdbh/nfsmw-android/releases/download/v0.8.2/NFSMW-Android-Evolved-v0.8.2-arm64.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
+      "id": "codepdbh-nfsmwpc-recompiled",
+      "name": "Need for Speed Most Wanted (PC) Recompiled",
+      "aliases": [],
+      "console": "pc",
+      "developer": "codepdbh",
+      "description": "Need for Speed Most Wanted 2005 (PC version) - static recompilation to native Windows and Android ARM64 (NFS Android Evolved)",
+      "provider": "github",
+      "repository": "codepdbh/nfsmwpc-recompiled",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Need for Speed: Most Wanted",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "racing"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "NFSMWPC-AndroidEvolved-v*.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T14:52:05.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.1.20",
+        "name": "Need for Speed Most Wanted Android Evolved v0.1.20",
+        "published_at": "2026-12-18T14:52:06.000Z",
+        "assets": [
+          {
+            "name": "NFSMWPC-AndroidEvolved-v0.1.20-arm64.apk",
+            "size": 62054901,
+            "digest": "sha256:339565663b9b69d2f4392fe02897712dd812a621d6ecd27f6fb7b14c47632e2d",
+            "browser_download_url": "https://github.com/codepdbh/nfsmwpc-recompiled/releases/download/v0.1.20/NFSMWPC-AndroidEvolved-v0.1.20-arm64.apk",
+            "platform": "android"
+          },
+          {
+            "name": "NFSMWPC-AndroidEvolved-v0.1.20-armeabi-v7a.apk",
+            "size": 68158079,
+            "digest": "sha256:2e31170554181b8b2f4ddd3eecded1012d49d945d4254a135dc98b96a52f7f9f",
+            "browser_download_url": "https://github.com/codepdbh/nfsmwpc-recompiled/releases/download/v0.1.20/NFSMWPC-AndroidEvolved-v0.1.20-armeabi-v7a.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
       "id": "codepdbh-nfsu1-recompiled",
       "name": "Need for Speed: Underground",
       "aliases": [],
@@ -71330,6 +72318,91 @@
             "size": 60109734,
             "digest": "sha256:81566670bc6bf36dde5c87e18576b98f4b1758737fef1a534c25c6b997694dfa",
             "browser_download_url": "https://github.com/cpressland/tpw-recomp/releases/download/v1.5.7/Theme-Park-World-1.5.7.dmg",
+            "platform": "macos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr1tika7-motortoongrandprixrecomp",
+      "name": "MotorToon Grand Prix Recomp",
+      "aliases": [],
+      "console": "ps1",
+      "developer": "Cr1TiKa7",
+      "description": "A native PC port of Motor Toon Grand Prix (PlayStation, 1996), made by static recompilation: the game's MIPS code is translated to C and compiled for your machine.",
+      "provider": "github",
+      "repository": "Cr1TiKa7/MotorToonGrandPrixRecomp",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Motor Toon Grand Prix",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "racing"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-11-01",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "mtgp-*-windows-x64.zip"
+          ],
+          "linux": [
+            "mtgp-*-linux-x64.zip"
+          ],
+          "macos": [
+            "mtgp-*-macos-*.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-11-02T08:54:31.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.1.0",
+        "name": "MotorToonGrandPrix Recompiled v0.1.0",
+        "published_at": "2026-11-01T14:06:14.000Z",
+        "assets": [
+          {
+            "name": "mtgp-0.1.0-windows-x64.zip",
+            "size": 37306990,
+            "digest": "sha256:47786385f6a92182fcf23f2a8309725956ecf24110759cd9b638c4f295c1e552",
+            "browser_download_url": "https://github.com/Cr1TiKa7/MotorToonGrandPrixRecomp/releases/download/v0.1.0/mtgp-0.1.0-windows-x64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "mtgp-0.1.0-linux-x64.zip",
+            "size": 60259812,
+            "digest": "sha256:973ff0779328034a3e3495e81a5896dcd1dde1024416e1a853859bcf202a0b80",
+            "browser_download_url": "https://github.com/Cr1TiKa7/MotorToonGrandPrixRecomp/releases/download/v0.1.0/mtgp-0.1.0-linux-x64.zip",
+            "platform": "linux"
+          },
+          {
+            "name": "mtgp-0.1.0-macos-arm64.zip",
+            "size": 35232781,
+            "digest": "sha256:e226c1cfdaa526f05255745a5386c6e33c21fb1937907229b58687212c9c4df5",
+            "browser_download_url": "https://github.com/Cr1TiKa7/MotorToonGrandPrixRecomp/releases/download/v0.1.0/mtgp-0.1.0-macos-arm64.zip",
+            "platform": "macos"
+          },
+          {
+            "name": "mtgp-0.1.0-macos-x64.zip",
+            "size": 38104693,
+            "digest": "sha256:490de43ba46d7f60904e8607a97ad90aee2322c141c1eaf578a937e2364d7108",
+            "browser_download_url": "https://github.com/Cr1TiKa7/MotorToonGrandPrixRecomp/releases/download/v0.1.0/mtgp-0.1.0-macos-x64.zip",
             "platform": "macos"
           }
         ]
@@ -82952,6 +84025,74 @@
       }
     },
     {
+      "id": "davlink-egg-island",
+      "name": "Egg Island",
+      "aliases": [],
+      "console": "nes",
+      "developer": "DavLink",
+      "description": "PC port of an NES platformer via static recompilation. Bring your own ROM; no game data included.",
+      "provider": "github",
+      "repository": "DavLink/egg-island",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Adventure Island II",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "platformer"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-16",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "EggIsland-*-windows-x64.zip"
+          ],
+          "linux": [
+            "EggIsland-*-linux-x64.AppImage"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T14:38:22.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Egg Island is the project's PC port of the NES game Adventure Island II (USA): 6502 code translated to C over a small NES hardware layer; needs your own legally obtained ROM.",
+      "release": {
+        "tag_name": "v1.0.2",
+        "name": "Egg Island 1.0.2",
+        "published_at": "2026-12-16T05:33:23.000Z",
+        "assets": [
+          {
+            "name": "EggIsland-1.0.2-windows-x64.zip",
+            "size": 853516,
+            "digest": "sha256:1bfb8d7958ce9ea681f0a955c9df6153ee71ed68e5d0b206515277dd5c6e395c",
+            "browser_download_url": "https://github.com/DavLink/egg-island/releases/download/v1.0.2/EggIsland-1.0.2-windows-x64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "EggIsland-1.0.2-linux-x64.AppImage",
+            "size": 2710008,
+            "digest": "sha256:f773deb457d4c3224675f70b1d4819d37d49727052267d34c743d54d16a55d65",
+            "browser_download_url": "https://github.com/DavLink/egg-island/releases/download/v1.0.2/EggIsland-1.0.2-linux-x64.AppImage",
+            "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
       "id": "dawoodtogoo2020-code-folklore-native-port",
       "name": "Folklore Native Port",
       "aliases": [],
@@ -86677,6 +87818,70 @@
       }
     },
     {
+      "id": "desm0nt-doom-port",
+      "name": "DOOM Mobile",
+      "aliases": [],
+      "console": "switch",
+      "developer": "Desm0nt",
+      "description": "DOOM Mobile: the Nintendo Switch release of DOOM (2016) running natively on ARM64 Android (Vulkan). Bring your own game files.",
+      "provider": "github",
+      "repository": "Desm0nt/doom-port",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "DOOM (2016)",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "shooter"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-11",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "DOOM-Mobile-*.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-11T12:45:44.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Native Android port of the Nintendo Switch version of DOOM (2016): the game's own AArch64 program runs on the phone's CPU, a small host provides the Switch system services and NVN is replayed on Vulkan. Per README you need your own game dump, update v262144 and prod.keys; no game content in the repository. Tested on Adreno 730-750.",
+      "release": {
+        "tag_name": "v0.5.9",
+        "name": "v0.5.9",
+        "published_at": "2026-12-11T13:00:38.000Z",
+        "assets": [
+          {
+            "name": "DOOM-Mobile-v0.5.9-arm64-android10.apk",
+            "size": 41547894,
+            "digest": "sha256:e4d7c36877ca3e4cc9c85956de47f39d420a5b5d3a76df8f5e5a479e5f045f6e",
+            "browser_download_url": "https://github.com/Desm0nt/doom-port/releases/download/v0.5.9/DOOM-Mobile-v0.5.9-arm64-android10.apk",
+            "platform": "android"
+          },
+          {
+            "name": "DOOM-Mobile-v0.5.9-arm64.apk",
+            "size": 41494646,
+            "digest": "sha256:111d84fcf591a59e67b21adb7c22989769d5d33a0dc71904505e0e869493732b",
+            "browser_download_url": "https://github.com/Desm0nt/doom-port/releases/download/v0.5.9/DOOM-Mobile-v0.5.9-arm64.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
       "id": "desmou-mmxcmrecomp",
       "name": "Desmou",
       "aliases": [],
@@ -89681,6 +90886,96 @@
             "digest": "sha256:05379868effc7cdc04050ccddc689aae35093e81b223e8b2cd7fa92fbc1cdb0a",
             "browser_download_url": "https://github.com/dgamermohammad09/friday-night-at-funkin-mono-engine/releases/download/alpha-2.3/FNF_MonoEngine-Alpha2.3-linux-x64.tar.gz",
             "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dguillot-gh-phantom-tracks",
+      "name": "Phantom Tracks",
+      "aliases": [],
+      "console": "ds",
+      "developer": "dguillot-gh",
+      "description": "Native PC and Android port of The Legend of Zelda: Phantom Hourglass by static recompilation. Bring your own ROM: no game data included.",
+      "provider": "github",
+      "repository": "dguillot-gh/phantom-tracks",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "The Legend of Zelda: Phantom Hourglass and Spirit Tracks",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "Controller",
+        "Save States",
+        "Keyboard & Mouse"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [
+        "Phantom Hourglass and Spirit Tracks from one launcher, each optional",
+        "Each game's ARM9 code statically recompiled to C; the rest of the DS from melonDS",
+        "Windows, Linux and Android",
+        "Keyboard, mouse and gamepad controls",
+        "Per-game saves and save states",
+        "Bring your own ROM: the downloads contain only the program"
+      ],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows",
+        "linux",
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "PhantomTracks*.exe"
+          ],
+          "linux": [
+            "PhantomTracks*.AppImage"
+          ],
+          "android": [
+            "PhantomTracks*.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T15:58:53.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Suite release (suite-v0.1.1) is the current one; the standalone per-game releases (ph-v0.5.3, st-v0.6.3) are retired. README calls the Linux build a test build. No recomplauncher.json manifest in the repo.",
+      "release": {
+        "tag_name": "suite-v0.1.1",
+        "name": "Phantom Tracks v0.1.1",
+        "published_at": "2026-12-18T15:34:07.000Z",
+        "assets": [
+          {
+            "name": "PhantomTracks.exe",
+            "size": 173084672,
+            "digest": "sha256:ed466bbb101d638ef68f455e652001c0c71f71e43eb4da561f87e04d52c57f7f",
+            "browser_download_url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/suite-v0.1.1/PhantomTracks.exe",
+            "platform": "windows"
+          },
+          {
+            "name": "PhantomTracks-x86_64.AppImage",
+            "size": 13998584,
+            "digest": "sha256:3bccef0268bd5f5c59e8f04768f98d63395fe418830e18a4ade1df53e3009580",
+            "browser_download_url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/suite-v0.1.1/PhantomTracks-x86_64.AppImage",
+            "platform": "linux"
+          },
+          {
+            "name": "PhantomTracks.apk",
+            "size": 83722821,
+            "digest": "sha256:6c06449588f7697299affaa13eb385ea73a26217dd0727c4a16d57ed0ee203ff",
+            "browser_download_url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/suite-v0.1.1/PhantomTracks.apk",
+            "platform": "android"
           }
         ]
       }
@@ -107761,6 +109056,70 @@
       }
     },
     {
+      "id": "elkiro1311-ffpr-recompiled",
+      "name": "FFPR Recomp",
+      "aliases": [],
+      "console": "pc",
+      "developer": "ElKiro1311",
+      "description": "FFPR Recomp: an unofficial Android port of the six Final Fantasy Pixel Remasters (PC), recompiled on the device from your own copies. No game files included.",
+      "provider": "github",
+      "repository": "ElKiro1311/ffpr-recompiled",
+      "homepage": null,
+      "license": "MIT",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Final Fantasy Pixel Remasters",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "rpg"
+      ],
+      "tags": [
+        "android",
+        "cranelift",
+        "dxvk",
+        "game-port",
+        "recompilation",
+        "vulkan"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "FFPR-Recomp-*.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T13:21:14.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Alpha: the 4 MB APK recompiles each game to ARM64 on the device from your own PC (Steam) copy of each Final Fantasy Pixel Remaster; Direct3D 11 on Vulkan, no Wine, no Box64. All six games work per README.",
+      "release": {
+        "tag_name": "0.4.0-alpha",
+        "name": "FFPR Recomp 0.4.0-alpha",
+        "published_at": "2026-12-18T13:21:15.000Z",
+        "assets": [
+          {
+            "name": "FFPR-Recomp-0.4.0-alpha.apk",
+            "size": 4912870,
+            "digest": "sha256:3def4de4e3ef42eea92f19eb961d27b86cbd4e4936f50eb5fe329d0a1772cdfc",
+            "browser_download_url": "https://github.com/ElKiro1311/ffpr-recompiled/releases/download/0.4.0-alpha/FFPR-Recomp-0.4.0-alpha.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
       "id": "elkiro1311-smrpg-recompiled",
       "name": "SMRPG Recomp",
       "aliases": [],
@@ -118482,6 +119841,85 @@
       }
     },
     {
+      "id": "faligame-parasite-eve-2-hd-remaster",
+      "name": "Parasite Eve II HD Remaster",
+      "aliases": [],
+      "console": "ps1",
+      "developer": "faligame",
+      "description": "A native PC version of Parasite Eve II, rebuilt from the original PlayStation game and remastered in high definition: sharper 3D, stable geometry, high-resolution pre-rendered backgrounds and a fully remastered texture pack. Not an emulator.",
+      "provider": "github",
+      "repository": "faligame/Parasite-Eve-2-HD-Remaster",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Parasite Eve II",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "rpg"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-17",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "ParasiteEve2HD-*-win64.zip"
+          ],
+          "linux": [
+            "ParasiteEve2HD-*-linux-x86_64.AppImage"
+          ],
+          "macos": [
+            "ParasiteEve2HD-*-macos-universal.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T10:22:35.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "No license file in the repository (licenseInfo null) — recorded as null per the maintainer's amendment. Uses .recomp.json (recomp.fyi schema: psxrecomp toolchain, targets Windows/Linux/Steam Deck/macOS), not recomplauncher.json. Linux builds also target Steam Deck.",
+      "release": {
+        "tag_name": "v0.1.0",
+        "name": "Parasite Eve II HD Remaster 0.1.0 (beta)",
+        "published_at": "2026-12-17T19:28:45.000Z",
+        "assets": [
+          {
+            "name": "ParasiteEve2HD-0.1.0-win64.zip",
+            "size": 23027913,
+            "digest": "sha256:30de6fa46efeea853f6ac5bc27a48a03089e8fe8339e276de73b03dddd43ec62",
+            "browser_download_url": "https://github.com/faligame/Parasite-Eve-2-HD-Remaster/releases/download/v0.1.0/ParasiteEve2HD-0.1.0-win64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "ParasiteEve2HD-0.1.0-linux-x86_64.AppImage",
+            "size": 24529400,
+            "digest": "sha256:2c30337a4fe648a432160ffad9e42235c4773101c38ea8dfb40b963c6d2bf8fa",
+            "browser_download_url": "https://github.com/faligame/Parasite-Eve-2-HD-Remaster/releases/download/v0.1.0/ParasiteEve2HD-0.1.0-linux-x86_64.AppImage",
+            "platform": "linux"
+          },
+          {
+            "name": "ParasiteEve2HD-0.1.0-macos-universal.zip",
+            "size": 36095721,
+            "digest": "sha256:45a60add148e378360a379a4f37a3d72099ab2f8e7e2d098f03c1dcc4db640a3",
+            "browser_download_url": "https://github.com/faligame/Parasite-Eve-2-HD-Remaster/releases/download/v0.1.0/ParasiteEve2HD-0.1.0-macos-universal.zip",
+            "platform": "macos"
+          }
+        ]
+      }
+    },
+    {
       "id": "faligame-parasite-eve-hd-remaster",
       "name": "Parasite Eve HD Remaster",
       "aliases": [],
@@ -119658,6 +121096,84 @@
             "digest": "sha256:139610bcf04e962631eb970f2caef5be2e79eb2a6dcdc3f15e6bb077c773f43c",
             "browser_download_url": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/download/v0.5.0/ForzaHorizon1-ReImagined-linux-x86_64.tar.gz",
             "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "finalpantasy-ffxii-recomp",
+      "name": "FFXII Recomp",
+      "aliases": [],
+      "console": "ps4",
+      "developer": "finalpantasy",
+      "description": "Final Fantasy XII: The Zodiac Age statically recompiled to native PC code. No emulator, 120+ fps at normal speed, and open modding with Luau, WebAssembly and C mods.",
+      "provider": "github",
+      "repository": "finalpantasy/ffxii-recomp",
+      "homepage": "https://finalpantasy.github.io/ffxii-recomp/",
+      "license": "MIT",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Final Fantasy XII: The Zodiac Age",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "rpg"
+      ],
+      "tags": [
+        "binary-translation",
+        "cpp",
+        "decompilation",
+        "ffxii",
+        "final-fantasy",
+        "final-fantasy-xii",
+        "game-modding",
+        "game-preservation",
+        "high-fps",
+        "luau",
+        "modding",
+        "pc-port",
+        "recomp",
+        "recompilation",
+        "reverse-engineering",
+        "static-recompilation",
+        "vulkan",
+        "webassembly",
+        "x86-64",
+        "zodiac-age"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "ffxii-recomp-v*-win-x64.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T15:15:53.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Developer preview: the resolver takes the latest stable release (v0.4.0-dev.1; v0.5.0-dev.1 is prerelease). Mods via Luau, WASM and C ABI; Classic mode reproduces the original PS2 rules and look.",
+      "release": {
+        "tag_name": "v0.4.0-dev.1",
+        "name": "FFXII Recomp — Developer Preview 4: double-click and play",
+        "published_at": "2026-12-17T20:16:49.000Z",
+        "assets": [
+          {
+            "name": "ffxii-recomp-v0.4.0-dev.1-win-x64.zip",
+            "size": 82087776,
+            "digest": "sha256:a0f2532c70150609fc7724824ba5095cf299da068e246350be6a6d30dcfd634d",
+            "browser_download_url": "https://github.com/finalpantasy/ffxii-recomp/releases/download/v0.4.0-dev.1/ffxii-recomp-v0.4.0-dev.1-win-x64.zip",
+            "platform": "windows"
           }
         ]
       }
@@ -126601,6 +128117,75 @@
       }
     },
     {
+      "id": "fzgx-project-project-zero",
+      "name": "Project Zero",
+      "aliases": [],
+      "console": "gc",
+      "developer": "FZGX-Project",
+      "description": "Project Zero. An F-Zero GX PC Port (Functional Decompilation).",
+      "provider": "github",
+      "repository": "FZGX-Project/Project-Zero",
+      "homepage": null,
+      "license": "GPL-2.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "F-Zero GX",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "decompilation",
+        "f-zero",
+        "f-zero-gx",
+        "gamecube",
+        "linux",
+        "macos",
+        "native-port",
+        "opengl",
+        "reverse-engineering",
+        "vulkan",
+        "windows"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-16",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "ProjectZero-*-windows-x64.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T15:09:12.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Per-platform releases: /releases/latest resolves the Windows build (tag v1.0.0, matched here); the Linux build ships as tag v1.0.0-linux (ProjectZero-*-linux-x86_64.tar.gz). Functional decompilation rebuilt as a native PC game; macOS support is coming later per README.",
+      "release": {
+        "tag_name": "v1.0.0",
+        "name": "Project Zero 1.0.0",
+        "published_at": "2026-12-16T17:56:09.000Z",
+        "assets": [
+          {
+            "name": "ProjectZero-1.0.0-windows-x64.zip",
+            "size": 5882037,
+            "digest": "sha256:88a87bc42d2f54f0dd88dc503de69045f4b3d13c33faf4ceef1b6625ba54a7b3",
+            "browser_download_url": "https://github.com/FZGX-Project/Project-Zero/releases/download/v1.0.0/ProjectZero-1.0.0-windows-x64.zip",
+            "platform": "windows"
+          }
+        ]
+      }
+    },
+    {
       "id": "g30vamv-mh3u-nativepc",
       "name": "MH3U Native PC",
       "aliases": [],
@@ -126836,6 +128421,63 @@
             "digest": "sha256:fd0cf8a3deab0f9b5dc968a4ddb279d5da750e4bb39f6ca0de6910d8fea13406",
             "browser_download_url": "https://github.com/gabbycat4/DD2Recomp/releases/download/v1.1.0/DD2Recomp-x86_64.AppImage",
             "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gabrick75-fh2-recompiled",
+      "name": "FH2 Recompiled",
+      "aliases": [],
+      "console": "x360",
+      "developer": "Gabrick75",
+      "description": "An unofficial static recompilation of Forza Horizon 2 (Xbox 360) for Android",
+      "provider": "github",
+      "repository": "Gabrick75/fh2-recompiled",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Forza Horizon 2",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "racing"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-11-15",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "FH2-Recompiled-*.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-11-15T22:21:18.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "All releases are marked prerelease (no stable /releases/latest). Unofficial static recompilation of Forza Horizon 2 (Xbox 360) for Android and Linux; the APKs contain no game data and do nothing without files extracted from your own legally obtained copy.",
+      "release": {
+        "tag_name": "v0.4.5.1",
+        "name": "FH2 Recompiled 0.4.5.1",
+        "published_at": "2026-11-15T22:21:18.000Z",
+        "assets": [
+          {
+            "name": "FH2-Recompiled-0.4.5.1.apk",
+            "size": 109511512,
+            "digest": "sha256:cddfb912cf540127e936a424599672aa31bd9b777253e10cf895bd86288f2272",
+            "browser_download_url": "https://github.com/Gabrick75/fh2-recompiled/releases/download/v0.4.5.1/FH2-Recompiled-0.4.5.1.apk",
+            "platform": "android"
           }
         ]
       }
@@ -127091,6 +128733,103 @@
             "digest": "sha256:e143db061cce22f7cf78c1c47e4f29f484457cf83c7f0458188f4021dc859ae3",
             "browser_download_url": "https://github.com/GABRIELNNK/Bigodao/releases/download/1.8.0/Bigodao-1.8-release.apk",
             "platform": "android"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gaetanvigner-splitsecondrewrite",
+      "name": "Split/Second Rewrite",
+      "aliases": [],
+      "console": "x360",
+      "developer": "GaetanVigner",
+      "description": "Split/Second (Xbox 360, 2010), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+      "provider": "github",
+      "repository": "GaetanVigner/SplitSecondRewrite",
+      "homepage": "https://github.com/GaetanVigner/Any360",
+      "license": "AGPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Split/Second",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "any360",
+        "native-port",
+        "pc-port",
+        "racing-game",
+        "recomp",
+        "recompilation",
+        "reverse-engineering",
+        "split-second",
+        "splitsecond",
+        "static-recompilation",
+        "steam-deck",
+        "vulkan",
+        "xbox-360",
+        "xbox360"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "SplitSecondRewrite-v*-windows-x64*.zip"
+          ],
+          "linux": [
+            "SplitSecondRewrite-v*-linux-x64*.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T07:33:44.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Both the plain and -standalone release zips are matched per platform (standalone bundles the runtime).",
+      "release": {
+        "tag_name": "v0.1.873.1",
+        "name": "Split/Second v0.1.873.1",
+        "published_at": "2026-12-18T07:33:44.000Z",
+        "assets": [
+          {
+            "name": "SplitSecondRewrite-v0.1.873.1-windows-x64-standalone.zip",
+            "size": 38368105,
+            "digest": "sha256:94ee58fdf9fe50f679384ac14af6abf257fac00338c37d52a6595aec7f9f99fa",
+            "browser_download_url": "https://github.com/GaetanVigner/SplitSecondRewrite/releases/download/v0.1.873.1/SplitSecondRewrite-v0.1.873.1-windows-x64-standalone.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "SplitSecondRewrite-v0.1.873.1-windows-x64.zip",
+            "size": 32877618,
+            "digest": "sha256:2bd8db79fae97ac9e522e3acea23d7d411ef9d513cf618c0f88b68be67368974",
+            "browser_download_url": "https://github.com/GaetanVigner/SplitSecondRewrite/releases/download/v0.1.873.1/SplitSecondRewrite-v0.1.873.1-windows-x64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "SplitSecondRewrite-v0.1.873.1-linux-x64-standalone.zip",
+            "size": 68121597,
+            "digest": "sha256:67acea4ac19a97337fed02cf40f11abf498c5dcfab4ac34f1a39378f652c749d",
+            "browser_download_url": "https://github.com/GaetanVigner/SplitSecondRewrite/releases/download/v0.1.873.1/SplitSecondRewrite-v0.1.873.1-linux-x64-standalone.zip",
+            "platform": "linux"
+          },
+          {
+            "name": "SplitSecondRewrite-v0.1.873.1-linux-x64.zip",
+            "size": 62716060,
+            "digest": "sha256:f2f01d96625481958effbb3339ede36833956714502ef2580a6505c7056cec4d",
+            "browser_download_url": "https://github.com/GaetanVigner/SplitSecondRewrite/releases/download/v0.1.873.1/SplitSecondRewrite-v0.1.873.1-linux-x64.zip",
+            "platform": "linux"
           }
         ]
       }
@@ -131591,6 +133330,95 @@
             "size": 6358831,
             "digest": "sha256:70203181f34563c3790b1b616155d4a6e590c153eefb1a99a19bd3f4b93bfc92",
             "browser_download_url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.9/3dnewland-0.1.9-android-arm64.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gminustwo-albs",
+      "name": "A Link Between Screens",
+      "aliases": [],
+      "console": "3ds",
+      "developer": "gminustwo",
+      "description": "A Link Between Screens: A Link Between Worlds as a native single-screen PC port. Bring your own copy of the game.",
+      "provider": "github",
+      "repository": "gminustwo/albs",
+      "homepage": null,
+      "license": "GPL-2.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "The Legend of Zelda: A Link Between Worlds",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "adventure"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-17",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "alinkbetweenscreens-*-windows-x64.zip"
+          ],
+          "linux": [
+            "alinkbetweenscreens-*-x86_64.AppImage"
+          ],
+          "macos": [
+            "alinkbetweenscreens-*-macos-arm64.zip"
+          ],
+          "android": [
+            "alinkbetweenscreens-*-android-arm64.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-17T06:52:15.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.0.7",
+        "name": "A Link Between Screens 0.0.7",
+        "published_at": "2026-12-17T06:52:16.000Z",
+        "assets": [
+          {
+            "name": "alinkbetweenscreens-0.0.7-windows-x64.zip",
+            "size": 10279365,
+            "digest": "sha256:e27751b26ca975830ca387100deb33fd33dbaaf960b4bb75e2e38c283670bf6c",
+            "browser_download_url": "https://github.com/gminustwo/albs/releases/download/v0.0.7/alinkbetweenscreens-0.0.7-windows-x64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "alinkbetweenscreens-0.0.7-x86_64.AppImage",
+            "size": 5126648,
+            "digest": "sha256:6ef677fb19b780fa8f68735cf60535b8979cbcd230df334766226aa04a09f1c1",
+            "browser_download_url": "https://github.com/gminustwo/albs/releases/download/v0.0.7/alinkbetweenscreens-0.0.7-x86_64.AppImage",
+            "platform": "linux"
+          },
+          {
+            "name": "alinkbetweenscreens-0.0.7-macos-arm64.zip",
+            "size": 6754676,
+            "digest": "sha256:c25a3651fd6caa77a5b4f629911a1cb9d77957c83655f2dac3c9f3fedac437b3",
+            "browser_download_url": "https://github.com/gminustwo/albs/releases/download/v0.0.7/alinkbetweenscreens-0.0.7-macos-arm64.zip",
+            "platform": "macos"
+          },
+          {
+            "name": "alinkbetweenscreens-0.0.7-android-arm64.apk",
+            "size": 6455421,
+            "digest": "sha256:5cf51707adb5f5068f840231de7b72ca468d08642ccca817851e05b43726c9fb",
+            "browser_download_url": "https://github.com/gminustwo/albs/releases/download/v0.0.7/alinkbetweenscreens-0.0.7-android-arm64.apk",
             "platform": "android"
           }
         ]
@@ -152106,6 +153934,248 @@
       }
     },
     {
+      "id": "hab3x-crash-tag-team-racing-mac",
+      "name": "Crash Tag Team Racing (macOS)",
+      "aliases": [],
+      "console": "ps2",
+      "developer": "HAB3X",
+      "description": "Crash Tag Team Racing running natively on Apple Silicon Macs. Recompiled from the PS2 game, not emulated. Bring your own copy of the game.",
+      "provider": "github",
+      "repository": "HAB3X/Crash-Tag-Team-Racing-Mac",
+      "homepage": "https://github.com/HAB3X/Crash-Tag-Team-Racing-Mac/releases/latest",
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Crash Tag Team Racing",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "apple-silicon",
+        "crash-bandicoot",
+        "crash-tag-team-racing",
+        "ctr",
+        "mac-port",
+        "macos",
+        "native-port",
+        "pc-port",
+        "playstation2",
+        "ps2",
+        "racing-game",
+        "recompilation",
+        "static-recompilation"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-10-20",
+      "platforms": [
+        "macos"
+      ],
+      "release_policy": {
+        "match": {
+          "macos": [
+            "Crash-Tag-Team-Racing-*.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-17T23:31:27.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.1.0",
+        "name": "Crash Tag Team Racing for Mac 0.1.0",
+        "published_at": "2026-10-20T11:57:04.000Z",
+        "assets": [
+          {
+            "name": "Crash-Tag-Team-Racing-macOS.zip",
+            "size": 13974655,
+            "digest": "sha256:a84daca6cd97d190230815df75819cf71ae71d9552a5c253281b93bb8da17a63",
+            "browser_download_url": "https://github.com/HAB3X/Crash-Tag-Team-Racing-Mac/releases/download/v0.1.0/Crash-Tag-Team-Racing-macOS.zip",
+            "platform": "macos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hab3x-crash-wrath-of-cortex-mac",
+      "name": "Crash Bandicoot: The Wrath of Cortex (macOS)",
+      "aliases": [],
+      "console": "ps2",
+      "developer": "HAB3X",
+      "description": "Crash Bandicoot: The Wrath of Cortex running natively on Apple Silicon Macs. Recompiled from the PS2 game, not emulated. Bring your own copy of the game.",
+      "provider": "github",
+      "repository": "HAB3X/Crash-Wrath-of-Cortex-Mac",
+      "homepage": "https://github.com/HAB3X/Crash-Wrath-of-Cortex-Mac/releases/latest",
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Crash Bandicoot: The Wrath of Cortex",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "platformer"
+      ],
+      "tags": [
+        "apple-silicon",
+        "crash-bandicoot",
+        "game-preservation",
+        "mac-port",
+        "macos",
+        "native-port",
+        "pc-port",
+        "playstation2",
+        "ps2",
+        "recompilation",
+        "static-recompilation",
+        "wrath-of-cortex"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-10-15",
+      "platforms": [
+        "macos"
+      ],
+      "release_policy": {
+        "match": {
+          "macos": [
+            "Crash-Wrath-of-Cortex-*.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-17T23:31:25.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.1.4",
+        "name": "Crash Bandicoot The Wrath of Cortex for Mac 0.1.4",
+        "published_at": "2026-10-15T04:07:26.000Z",
+        "assets": [
+          {
+            "name": "Crash-Wrath-of-Cortex-macOS.zip",
+            "size": 7521281,
+            "digest": "sha256:d668efd2646a7015c7688379f6658a27b6220de00f06dcc4850d72537bd04a23",
+            "browser_download_url": "https://github.com/HAB3X/Crash-Wrath-of-Cortex-Mac/releases/download/v0.1.4/Crash-Wrath-of-Cortex-macOS.zip",
+            "platform": "macos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hab3x-openoutbreak",
+      "name": "OpenOutbreak",
+      "aliases": [],
+      "console": "ps2",
+      "developer": "HAB3X",
+      "description": "Resident Evil Outbreak File 1 & File 2 (Biohazard Outbreak) native PC port for Windows, macOS (Apple Silicon and Intel) and Linux. Recompiled from PS2, not emulated, English, online play.",
+      "provider": "github",
+      "repository": "HAB3X/OpenOutbreak",
+      "homepage": "https://github.com/HAB3X/Biohazard-Outbreak-PC/releases/latest",
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Resident Evil Outbreak File 1 & File 2",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "apple-silicon",
+        "biohazard-outbreak",
+        "capcom",
+        "game-preservation",
+        "linux",
+        "macos",
+        "native-port",
+        "online-multiplayer",
+        "pc-port",
+        "playstation2",
+        "ps2",
+        "recompilation",
+        "resident-evil",
+        "resident-evil-outbreak",
+        "static-recompilation",
+        "windows"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-01",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "OpenOutbreak-*-Windows-x64.zip"
+          ],
+          "linux": [
+            "OpenOutbreak-*-Linux-*.tar.gz"
+          ],
+          "macos": [
+            "OpenOutbreak-*-macOS.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-17T23:30:32.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Assets are 0.3.0-test1 under tag v0.2.0 (test build). README: the Windows build was only tested under Wine; macOS needs macOS 26 or later. Both games play online on obsrv.org.",
+      "release": {
+        "tag_name": "v0.2.0",
+        "name": "OpenOutbreak 0.3.0 test build 1 (replaces the 0.2.0 downloads)",
+        "published_at": "2026-12-01T02:10:55.000Z",
+        "assets": [
+          {
+            "name": "OpenOutbreak-0.3.0-test1-Windows-x64.zip",
+            "size": 77497564,
+            "digest": "sha256:4eed38608d05dd94e6dd0b7f9848a277edc360b469d3833e29977670e01d7713",
+            "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.2.0/OpenOutbreak-0.3.0-test1-Windows-x64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "OpenOutbreak-0.3.0-test1-Linux-arm64.tar.gz",
+            "size": 27266678,
+            "digest": "sha256:7eadd736801327db806cb95d5d92500915339effb4b9522ff97fc700a2739f33",
+            "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.2.0/OpenOutbreak-0.3.0-test1-Linux-arm64.tar.gz",
+            "platform": "linux"
+          },
+          {
+            "name": "OpenOutbreak-0.3.0-test1-Linux-x86_64.tar.gz",
+            "size": 28010731,
+            "digest": "sha256:e17765954895f8bc93aad2709b2eb4ddd42752d29943891783ce0178a51cae8e",
+            "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.2.0/OpenOutbreak-0.3.0-test1-Linux-x86_64.tar.gz",
+            "platform": "linux"
+          },
+          {
+            "name": "OpenOutbreak-0.3.0-test1-macOS.zip",
+            "size": 116676417,
+            "digest": "sha256:00da19643111c8c210688f2554ac656f6d5fc4c54f6020beae9c12723a2f6885",
+            "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.2.0/OpenOutbreak-0.3.0-test1-macOS.zip",
+            "platform": "macos"
+          }
+        ]
+      }
+    },
+    {
       "id": "hachi23-unicorn-overlord-pc",
       "name": "Unicorn Overlord PC",
       "aliases": [],
@@ -167611,6 +169681,63 @@
       }
     },
     {
+      "id": "isaaki87-tekken5nativerecomp",
+      "name": "Tekken 5 Native Recomp",
+      "aliases": [],
+      "console": "ps2",
+      "developer": "Isaaki87",
+      "description": "Tekken 5 (PS2, PAL) statically recompiled to native x86-64 for Windows. Bring your own disc: the game is generated locally.",
+      "provider": "github",
+      "repository": "Isaaki87/Tekken5NativeRecomp",
+      "homepage": null,
+      "license": "Apache-2.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Tekken 5",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "fighting"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-17",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "Tekken5NativeRecomp-v*-win64.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-17T23:52:23.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Tekken 5 (PS2, PAL) recompiled to native x86-64; bring your own disc. Release carries release.json + signature alongside the zip.",
+      "release": {
+        "tag_name": "v0.0.1",
+        "name": "Tekken 5 Native Recomp v0.0.1 — Technical Preview",
+        "published_at": "2026-12-17T23:52:27.000Z",
+        "assets": [
+          {
+            "name": "Tekken5NativeRecomp-v0.0.1-win64.zip",
+            "size": 9851369,
+            "digest": "sha256:70805dc90b3ee66dfcf9cc666594ef4adea06e1db71b84c06cd456619909667f",
+            "browser_download_url": "https://github.com/Isaaki87/Tekken5NativeRecomp/releases/download/v0.0.1/Tekken5NativeRecomp-v0.0.1-win64.zip",
+            "platform": "windows"
+          }
+        ]
+      }
+    },
+    {
       "id": "isaaki87-tekkentagnativerecomp",
       "name": "Tekken Tag Native Recomp",
       "aliases": [],
@@ -168610,6 +170737,89 @@
             "digest": "sha256:087d4679ad0f813cf36f837f1140b713da0eff471344fec7c936d70916e6386c",
             "browser_download_url": "https://github.com/itskenny0/titanic-godot/releases/download/v0.8.1/titanic-android-arm64-release.apk",
             "platform": "android"
+          }
+        ]
+      }
+    },
+    {
+      "id": "itsnotrexed-hookshot",
+      "name": "Hookshot",
+      "aliases": [],
+      "console": "switch2",
+      "developer": "ItsNotRexed",
+      "description": "The Legend of Zelda: Ocarina of Time (Nintendo Switch 2) running natively on Windows and Linux, with no emulator — a static recompilation built on your PC from your own copy of the game.",
+      "provider": "github",
+      "repository": "ItsNotRexed/Hookshot",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "The Legend of Zelda: Ocarina of Time",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "Upscaling",
+        "High FPS",
+        "Widescreen",
+        "Ultrawide",
+        "Mods",
+        "Controller"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [
+        "Ocarina of Time (Switch 2), built from your own copy — no emulator",
+        "Windows (Hookshot Builder) and Linux/Steam Deck (one AppImage)",
+        "Frame rates from 30 to uncapped (60, 90, 120, 144, 165, 240), kept at real-time speed",
+        "NVIDIA DLSS and DLAA, AMD FSR 4 and FSR 3.1, Intel XeSS upscaling",
+        "DLSS Frame Generation and FSR 3.1 frame generation, up to 8x",
+        "Ultrawide, 16:10 and 4:3 aspect ratios, with the HUD at the screen edges or in the middle",
+        "In-game menu, mods, save editor and an optional handheld profile"
+      ],
+      "credits": null,
+      "released": "2026-11-21",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "Hookshot-v*-Windows-x64.zip"
+          ],
+          "linux": [
+            "Hookshot-v*-x86_64.AppImage"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-11-27T23:45:35.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Windows release asset is the Hookshot Builder bootstrapper (~124 KB: builder exe + recomplauncher.json); the builder downloads its parts from git.notrexed.dev. The Linux AppImage (~236 MB) is self-contained. Manifest present at repo root.",
+      "release": {
+        "tag_name": "v3.0.2",
+        "name": "v3.0.2",
+        "published_at": "2026-11-21T17:24:06.000Z",
+        "assets": [
+          {
+            "name": "Hookshot-v3.0.2-Windows-x64.zip",
+            "size": 124217,
+            "digest": "sha256:b185035608d6a8118d6234244dd1afcc5a5c42737c7628e213405e9110b82b98",
+            "browser_download_url": "https://github.com/ItsNotRexed/Hookshot/releases/download/v3.0.2/Hookshot-v3.0.2-Windows-x64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "Hookshot-v3.0.2-x86_64.AppImage",
+            "size": 247810552,
+            "digest": "sha256:5d4cd9ab1a6f07049d8b8857710eb954a6f047a6c06794b549f4cec1a4e8eea8",
+            "browser_download_url": "https://github.com/ItsNotRexed/Hookshot/releases/download/v3.0.2/Hookshot-v3.0.2-x86_64.AppImage",
+            "platform": "linux"
           }
         ]
       }
@@ -180514,6 +182724,65 @@
             "digest": "sha256:bb5846d2f3faf9ba8d6659bd0716984ec50ec4b149ee50313b22c58ff1befeb0",
             "browser_download_url": "https://github.com/jmars125/xcx-recomp/releases/download/v0.2.0/XCX-Setup-0.2.0-linux.AppImage",
             "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jmokikearns-png-dancing-stage-fusion-pc",
+      "name": "Dancing Stage Fusion PC",
+      "aliases": [],
+      "console": "ps1",
+      "developer": "jmokikearns-png",
+      "description": "Dancing Stage Fusion (PS1, PAL) on modern Windows PCs: the original game recompiled to native code and running inside a modified StepMania 3.95, with HD rendering, dance-pad support, timing tools and extra songs. Includes a builder for an enhanced PS1 disc. Bring your own disc: no game data included.",
+      "provider": "github",
+      "repository": "jmokikearns-png/Dancing-Stage-Fusion-PC",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Dancing Stage Fusion",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "other"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-11-07",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "DancingStageFusionPC-*.zip"
+          ]
+        },
+        "exclude": [
+          "DancingStageFusionPC-Updater.zip"
+        ]
+      },
+      "last_checked_at": "2026-11-13T20:05:38.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Dancing Stage Fusion (PlayStation, Europe, SLES-04163) recompiled to run inside a modified StepMania 3.95; needs your own disc image. The Updater.zip asset is excluded. Also ships a Deluxe builder for PS2 disc images (DuckStation/real hardware).",
+      "release": {
+        "tag_name": "v1.0.1",
+        "name": "Dancing Stage Fusion PC v1.0.1 - HOTFIX",
+        "published_at": "2026-11-07T02:24:33.000Z",
+        "assets": [
+          {
+            "name": "DancingStageFusionPC-1.0.1.zip",
+            "size": 156700890,
+            "digest": "sha256:73aedee5c576c7619c7464411ef2b87dc00959b6c92d23c37adf080673195d3e",
+            "browser_download_url": "https://github.com/jmokikearns-png/Dancing-Stage-Fusion-PC/releases/download/v1.0.1/DancingStageFusionPC-1.0.1.zip",
+            "platform": "windows"
           }
         ]
       }
@@ -199204,6 +201473,95 @@
       }
     },
     {
+      "id": "lapothecary-bloodborne-pc-vulkan",
+      "name": "Bloodborne PC Vulkan",
+      "aliases": [],
+      "console": "ps4",
+      "developer": "lapothecary",
+      "description": "Heavily optimized Bloodborne (v1.09) for Windows & Linux: runs on 2 GB+ VRAM, ~1.3s respawns, near-zero stutter & unlocked FPS. Custom C++20 Vulkan 1.3 renderer with 152 native shaders, Seamless Co-op, Offline Chalice Glyphs, DLAA/DLSS/FSR/XeSS, HDR10, PCSS/SSGI, Enhanced XPBD cloth, live PC menus & God Menu. Bring your own dump.",
+      "provider": "github",
+      "repository": "lapothecary/bloodborne-pc-vulkan",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Bloodborne",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "bbport",
+        "bloodborne",
+        "bloodborne-pc",
+        "co-op",
+        "coop",
+        "cooperative",
+        "decompilation",
+        "disassembly",
+        "dlss",
+        "fromsoftware",
+        "linux",
+        "linux-gaming",
+        "optimization",
+        "pc-gaming",
+        "pc-port",
+        "ps4",
+        "recompilation",
+        "shadps4",
+        "vulkan",
+        "windows-gaming"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-17",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "bloodborne-pc-vulkan-windows-x86_64-prebuilt.zip"
+          ],
+          "linux": [
+            "bloodborne-pc-vulkan-linux-x86_64-prebuilt.tar.gz"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T14:52:25.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Optimization-focused PC port of Bloodborne (CUSA03173/CUSA00900 v1.09) built on bbport and shadPS4: Dantelion2 pipeline, Havok cloth and hot engine paths refactored to native C++20/Vulkan. Zero game assets shipped — you provide your own legally dumped v1.09 folder. Runs on 2 GB+ VRAM.",
+      "release": {
+        "tag_name": "v1.3.2",
+        "name": "Bloodborne PC Vulkan v1.3.2",
+        "published_at": "2026-12-17T09:19:58.000Z",
+        "assets": [
+          {
+            "name": "bloodborne-pc-vulkan-windows-x86_64-prebuilt.zip",
+            "size": 155868043,
+            "digest": "sha256:2abcf52d4138f01ca001fc0bacb5c4c1fb52944e41cf74ef5bd3afbac3cdaf98",
+            "browser_download_url": "https://github.com/lapothecary/bloodborne-pc-vulkan/releases/download/v1.3.2/bloodborne-pc-vulkan-windows-x86_64-prebuilt.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "bloodborne-pc-vulkan-linux-x86_64-prebuilt.tar.gz",
+            "size": 152911789,
+            "digest": "sha256:818b2ff744c95dca85eb4829e466e16cc881b259462bb76a6da6e46a46014225",
+            "browser_download_url": "https://github.com/lapothecary/bloodborne-pc-vulkan/releases/download/v1.3.2/bloodborne-pc-vulkan-linux-x86_64-prebuilt.tar.gz",
+            "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
       "id": "larpcity-larp",
       "name": "larp (Community Enhanced Fork)",
       "aliases": [],
@@ -200913,6 +203271,63 @@
       }
     },
     {
+      "id": "lewis-allen-2001-saints-row-recomp",
+      "name": "Saints Row Recomp",
+      "aliases": [],
+      "console": "x360",
+      "developer": "Lewis-Allen-2001",
+      "description": "A native Windows version of Saints Row (Xbox 360), statically recompiled with the ReXGlue SDK (v0.10.0) plus our own game fixes, keyboard / mouse layer and SDK patches.",
+      "provider": "github",
+      "repository": "Lewis-Allen-2001/Saints-Row-Recomp",
+      "homepage": null,
+      "license": null,
+      "status": "experimental",
+      "requires_original_game": true,
+      "original_game": "Saints Row",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "action"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-17",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "SaintsRowPC-test-*.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-17T21:28:51.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Work in progress: all releases are prerelease test builds (tag Test4) shared with a small tester group per README; expect bugs. Xbox 360 code recompiled to x64 with the ReXGlue SDK; bring your own copy.",
+      "release": {
+        "tag_name": "Test4",
+        "name": "Test 4",
+        "published_at": "2026-12-17T14:02:09.000Z",
+        "assets": [
+          {
+            "name": "SaintsRowPC-test-20261217-7524748.zip",
+            "size": 18562767,
+            "digest": "sha256:e4773a507e8090699d50e51628febcb7088007bff9cbbff0810b521bd9587525",
+            "browser_download_url": "https://github.com/Lewis-Allen-2001/Saints-Row-Recomp/releases/download/Test4/SaintsRowPC-test-20261217-7524748.zip",
+            "platform": "windows"
+          }
+        ]
+      }
+    },
+    {
       "id": "lfarroco-ogre-battle-64-recomp",
       "name": "Ogre Battle 64: Recomp",
       "aliases": [],
@@ -202160,6 +204575,74 @@
             "size": 69747544,
             "digest": "sha256:098acd5680fdbddbbe850291fbd07e4b1c41a734f8cf18821c58973a5a097f2c",
             "browser_download_url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.3.3/DoubleTroubleRecomp-v0.3.3-Linux-x64.tar.xz",
+            "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "linkssy2-condemned-2-bloodshot-bloodier-edition",
+      "name": "Condemned 2 Bloodshot: Bloodier Edition",
+      "aliases": [],
+      "console": "x360",
+      "developer": "linkssy2",
+      "description": "Condemned 2 Bloodshot: Bloodier Edition — native PC recompilation, version 0.4.3. Windows and experimental Linux.",
+      "provider": "github",
+      "repository": "linkssy2/Condemned-2-Bloodshot-Bloodier-Edition",
+      "homepage": null,
+      "license": "MIT",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Condemned 2: Bloodshot",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "shooter"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-16",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "Condemned2-BloodierEdition-*-Windows.zip"
+          ],
+          "linux": [
+            "Condemned2-BloodierEdition-*-Linux-experimental.tar.gz"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-17T17:20:50.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "The Linux build is marked experimental in the asset name; the Source.zip asset is excluded by the resolver's default source exclusion.",
+      "release": {
+        "tag_name": "v0.4.3",
+        "name": "Condemned 2 Bloodshot: Bloodier Edition 0.4.3",
+        "published_at": "2026-12-16T14:44:42.000Z",
+        "assets": [
+          {
+            "name": "Condemned2-BloodierEdition-0.4.3-Windows.zip",
+            "size": 137580399,
+            "digest": "sha256:ec215d4d4df88a55a3936f87e351faff2ff805a9cf256bfd5ca6000bbd20bd5f",
+            "browser_download_url": "https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/releases/download/v0.4.3/Condemned2-BloodierEdition-0.4.3-Windows.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "Condemned2-BloodierEdition-0.4.3-Linux-experimental.tar.gz",
+            "size": 168685987,
+            "digest": "sha256:17e2f867ee3b6c0f14a116a966aeb81287dac046321df137ee8096daf5b118e3",
+            "browser_download_url": "https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/releases/download/v0.4.3/Condemned2-BloodierEdition-0.4.3-Linux-experimental.tar.gz",
             "platform": "linux"
           }
         ]
@@ -207441,6 +209924,96 @@
       }
     },
     {
+      "id": "lorransouzaaguiar-digimon-world-4-recomp",
+      "name": "Digimon World 4 Recomp",
+      "aliases": [],
+      "console": "xbox",
+      "developer": "lorransouzaaguiar",
+      "description": "Digimon World 4 PC port — static recompilation of the original Xbox game into a native Linux and Windows program (Vulkan / OpenGL). Playable; macOS planned. Bring your own game dump.",
+      "provider": "github",
+      "repository": "lorransouzaaguiar/Digimon-World-4-Recomp",
+      "homepage": null,
+      "license": "MIT",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Digimon World 4",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "rpg"
+      ],
+      "tags": [
+        "digimon",
+        "digimon-world-4",
+        "game-port",
+        "game-preservation",
+        "linux",
+        "native-port",
+        "opengl",
+        "pc-port",
+        "recompilation",
+        "reverse-engineering",
+        "static-recompilation",
+        "vulkan",
+        "windows",
+        "xbox"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-15",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "DigimonWorld4-Recomp-v*-windows-x86_64.zip"
+          ],
+          "linux": [
+            "DigimonWorld4-Recomp-v*-linux-x86_64.tar.gz",
+            "DigimonWorld4-Recomp-v*-x86_64.AppImage"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T13:33:23.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v1.2.0",
+        "name": "v1.2.0",
+        "published_at": "2026-12-15T14:31:24.000Z",
+        "assets": [
+          {
+            "name": "DigimonWorld4-Recomp-v1.2.0-windows-x86_64.zip",
+            "size": 54772679,
+            "digest": "sha256:f37304cd865dc3292bd511c700915266d10e974775133317b1aba56c5e5f62e2",
+            "browser_download_url": "https://github.com/lorransouzaaguiar/Digimon-World-4-Recomp/releases/download/v1.2.0/DigimonWorld4-Recomp-v1.2.0-windows-x86_64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "DigimonWorld4-Recomp-v1.2.0-linux-x86_64.tar.gz",
+            "size": 79316522,
+            "digest": "sha256:654be5da7e28582276b89584531a52be8e6c1832a8bbadc291889b14223f7e83",
+            "browser_download_url": "https://github.com/lorransouzaaguiar/Digimon-World-4-Recomp/releases/download/v1.2.0/DigimonWorld4-Recomp-v1.2.0-linux-x86_64.tar.gz",
+            "platform": "linux"
+          },
+          {
+            "name": "DigimonWorld4-Recomp-v1.2.0-x86_64.AppImage",
+            "size": 72157688,
+            "digest": "sha256:14f86dfcb12530c1b6d2c90653c531212a3a9d7a1155de80beb2d3b490904813",
+            "browser_download_url": "https://github.com/lorransouzaaguiar/Digimon-World-4-Recomp/releases/download/v1.2.0/DigimonWorld4-Recomp-v1.2.0-x86_64.AppImage",
+            "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
       "id": "lostartefacts-trx",
       "name": "TRX",
       "aliases": [],
@@ -210711,6 +213284,63 @@
       }
     },
     {
+      "id": "mac-andreas-app",
+      "name": "MacAndreas",
+      "aliases": [],
+      "console": "pc",
+      "developer": "Mac-Andreas",
+      "description": "Your own copy of SA, recompiled into a native Apple silicon app on your Mac.",
+      "provider": "github",
+      "repository": "Mac-Andreas/app",
+      "homepage": "https://mac-andreas.github.io/#analytics",
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Grand Theft Auto: San Andreas",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "action"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "macos"
+      ],
+      "release_policy": {
+        "match": {
+          "macos": [
+            "MacAndreas-*.dmg"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T14:08:11.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "One of two catalog entries named MacAndreas (see also chocoguy-macandreas): different repository and implementation. Translates your GTA SA (PC) from Intel x86 to C++ on your Mac via SwARc/x86recomp; Direct3D 9/DirectInput/DirectSound reimplemented for macOS, Metal output.",
+      "release": {
+        "tag_name": "latest",
+        "name": "MacAndreas 1.27.9",
+        "published_at": "2026-12-18T14:08:11.000Z",
+        "assets": [
+          {
+            "name": "MacAndreas-1.27.9.dmg",
+            "size": 19801979,
+            "digest": "sha256:f808acf5b65ed7b549a9830e22416c5166f25404a59b0af035095d6bbca2ab6b",
+            "browser_download_url": "https://github.com/Mac-Andreas/app/releases/download/latest/MacAndreas-1.27.9.dmg",
+            "platform": "macos"
+          }
+        ]
+      }
+    },
+    {
       "id": "machinaaeon-respect",
       "name": "RESPeCt",
       "aliases": [],
@@ -210839,6 +213469,73 @@
             "size": 58984315,
             "digest": "sha256:963949eee99ef899d6054e15c964e89c2ab35791d70bc3c17f02f082e6d20594",
             "browser_download_url": "https://github.com/machinebreak/mk9-lauta/releases/download/v1.4.8/mk9-lauta-v1.4.8-linux-x64.tar.gz",
+            "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "machinegun3-topgear3000-recompiled",
+      "name": "Top Gear 3000 Recompiled",
+      "aliases": [],
+      "console": "snes",
+      "developer": "MaChInEgUn3",
+      "description": "Native PC port (Linux and Windows) of the SNES game Top Gear 3000, built on the verified readable C of tg3000-decomp. No emulator. Bring your own ROM.",
+      "provider": "github",
+      "repository": "MaChInEgUn3/TopGear3000-Recompiled",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Top Gear 3000",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "racing"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "tg3000-v*-windows-x86_64.zip"
+          ],
+          "linux": [
+            "tg3000-v*-linux-x86_64.tar.gz"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T12:35:51.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.3.0",
+        "name": "v0.3.0: Very Hard, and RetroArch CRT filters",
+        "published_at": "2026-12-18T13:05:44.000Z",
+        "assets": [
+          {
+            "name": "tg3000-v0.3.0-windows-x86_64.zip",
+            "size": 7026414,
+            "digest": "sha256:9670d60fc0e45e3693af787d9c1b9ff0c781c7e3a1f2da62820b48f63d9f9e20",
+            "browser_download_url": "https://github.com/MaChInEgUn3/TopGear3000-Recompiled/releases/download/v0.3.0/tg3000-v0.3.0-windows-x86_64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "tg3000-v0.3.0-linux-x86_64.tar.gz",
+            "size": 8239197,
+            "digest": "sha256:a3634b91daa48253825c2d9ee484e04e2269c4c9f86c999638fea2e5347379d5",
+            "browser_download_url": "https://github.com/MaChInEgUn3/TopGear3000-Recompiled/releases/download/v0.3.0/tg3000-v0.3.0-linux-x86_64.tar.gz",
             "platform": "linux"
           }
         ]
@@ -216710,6 +219407,78 @@
             "size": 103925151,
             "digest": "sha256:c25835bfce94097c11dd1b72bd6eb3f2921d39e7189db688ff5c64b60dc8ef55",
             "browser_download_url": "https://github.com/mathewdouglas/Tourline-Prologue/releases/download/v0.2.5/tourline-prologue-v0.2.5-windows-x64-1696885a93e6285ef3eafa3caf7c34f209b17e4c.zip",
+            "platform": "windows"
+          }
+        ]
+      }
+    },
+    {
+      "id": "matiasseb-syphon-filtered-recomp",
+      "name": "Syphon Filter Recomp",
+      "aliases": [],
+      "console": "ps1",
+      "developer": "MatiasSeb",
+      "description": "Syphon Filter 1, 2 y 3 (PS1) recompilados a nativo para Windows, con launcher, mouse aim 1:1, pantalla ancha y 4× resolución. Necesitas tus propios discos. / Native Windows recompilation of Syphon Filter 1-3 with mouse aim and widescreen. Bring your own discs.",
+      "provider": "github",
+      "repository": "MatiasSeb/Syphon-Filtered-Recomp",
+      "homepage": "https://github.com/MatiasSeb/Syphon-Filtered-Recomp/releases",
+      "license": null,
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Syphon Filter 1, 2 and 3",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "mouse-aim",
+        "pc-port",
+        "playstation",
+        "ps1",
+        "psx",
+        "psxrecomp",
+        "recomp",
+        "recompilation",
+        "retro-gaming",
+        "static-recompilation",
+        "syphon-filter",
+        "syphon-filter-2",
+        "syphon-filter-3",
+        "widescreen",
+        "windows"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "SyphonFilterRecomped-v*-windows-x64.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T14:20:31.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.4.1",
+        "name": "Syphon Filter Recomped v0.4.1",
+        "published_at": "2026-12-18T14:26:36.000Z",
+        "assets": [
+          {
+            "name": "SyphonFilterRecomped-v0.4.1-windows-x64.zip",
+            "size": 36402101,
+            "digest": "sha256:716a865845fdbc8b74136c3c05716bfeec17f641f9e4e6a41996098246468704",
+            "browser_download_url": "https://github.com/MatiasSeb/Syphon-Filtered-Recomp/releases/download/v0.4.1/SyphonFilterRecomped-v0.4.1-windows-x64.zip",
             "platform": "windows"
           }
         ]
@@ -232274,6 +235043,186 @@
       }
     },
     {
+      "id": "moattic-dutyfree2000",
+      "name": "DutyFree2000",
+      "aliases": [],
+      "console": "ps2",
+      "developer": "moattic",
+      "description": "[UNSTABLE] TimeSplitters (2000) for the PlayStation 2, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+      "provider": "github",
+      "repository": "moattic/DutyFree2000",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "experimental",
+      "requires_original_game": true,
+      "original_game": "TimeSplitters",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "shooter"
+      ],
+      "tags": [
+        "c",
+        "game-preservation",
+        "native-port",
+        "playstation-2",
+        "ps2",
+        "recompilation",
+        "sdl3",
+        "static-recompilation",
+        "timesplitters",
+        "vulkan"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows",
+        "linux",
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "DutyFree2000Installer-*-windows-x86_64.exe"
+          ],
+          "linux": [
+            "DutyFree2000Installer-*-linux-x86_64.run"
+          ],
+          "android": [
+            "DutyFree2000Installer-*-android-arm64.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T02:06:49.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "README: Early Testing (Unstable), expect bugs, incomplete features and breaking changes. Game preservation/modernization of TimeSplitters (PS2), restored from the MoAttic/TimeSplittersDecomp effort; supply your own disc copy.",
+      "release": {
+        "tag_name": "v0.1.0-unstable.1",
+        "name": "DutyFree2000 0.1.0-unstable.1",
+        "published_at": "2026-12-18T02:06:50.000Z",
+        "assets": [
+          {
+            "name": "DutyFree2000Installer-0.1.0-unstable.1-windows-x86_64.exe",
+            "size": 13329408,
+            "digest": "sha256:811e22b600bf4f415c41fd25ca616ef23831d8543c52a396d708020ead2c7077",
+            "browser_download_url": "https://github.com/MoAttic/DutyFree2000/releases/download/v0.1.0-unstable.1/DutyFree2000Installer-0.1.0-unstable.1-windows-x86_64.exe",
+            "platform": "windows"
+          },
+          {
+            "name": "DutyFree2000Installer-0.1.0-unstable.1-linux-x86_64.run",
+            "size": 13285327,
+            "digest": "sha256:d91b4cbb80acd8e5a5ce11444f3b50274493c6bd208339a117c7d35bd8d21194",
+            "browser_download_url": "https://github.com/MoAttic/DutyFree2000/releases/download/v0.1.0-unstable.1/DutyFree2000Installer-0.1.0-unstable.1-linux-x86_64.run",
+            "platform": "linux"
+          },
+          {
+            "name": "DutyFree2000Installer-0.1.0-unstable.1-android-arm64.apk",
+            "size": 33579996,
+            "digest": "sha256:3f8ca5d27d29023b695d0068ec50059dc41aec3f75e7ed4199d07b9d7cf89366",
+            "browser_download_url": "https://github.com/MoAttic/DutyFree2000/releases/download/v0.1.0-unstable.1/DutyFree2000Installer-0.1.0-unstable.1-android-arm64.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
+      "id": "moattic-monkeywars",
+      "name": "MonkeyWars",
+      "aliases": [],
+      "console": "n64",
+      "developer": "moattic",
+      "description": "Turok: Rage Wars (1999) for the Nintendo 64, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+      "provider": "github",
+      "repository": "moattic/MonkeyWars",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Turok: Rage Wars",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "shooter"
+      ],
+      "tags": [
+        "c",
+        "game-preservation",
+        "n64",
+        "native-port",
+        "nintendo-64",
+        "recompilation",
+        "sdl3",
+        "turok",
+        "turok-rage-wars",
+        "vulkan"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows",
+        "linux",
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "MonkeyWars-*-windows-x64.zip"
+          ],
+          "linux": [
+            "MonkeyWars-*-linux-x86_64.AppImage"
+          ],
+          "android": [
+            "MonkeyWars-*-android-universal.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T16:45:25.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Turok: Rage Wars (N64) restored, modernized and upscaled. The release also ships a .run installer and a windows .exe; the zip/AppImage/apk are matched here.",
+      "release": {
+        "tag_name": "v1.0.22",
+        "name": "MonkeyWars 1.0.22",
+        "published_at": "2026-12-18T16:45:26.000Z",
+        "assets": [
+          {
+            "name": "MonkeyWars-1.0.22-windows-x64.zip",
+            "size": 37842783,
+            "digest": "sha256:e4886126d816328e0ca67d8a814ed748857a307a58d2f486f77577c1033c6ca4",
+            "browser_download_url": "https://github.com/MoAttic/MonkeyWars/releases/download/v1.0.22/MonkeyWars-1.0.22-windows-x64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "MonkeyWars-1.0.22-linux-x86_64.AppImage",
+            "size": 8878584,
+            "digest": "sha256:45b4fb769d1b3a27b34e585ac437c9223bfe4b41e770e3ac55ebcb20bd0a06d8",
+            "browser_download_url": "https://github.com/MoAttic/MonkeyWars/releases/download/v1.0.22/MonkeyWars-1.0.22-linux-x86_64.AppImage",
+            "platform": "linux"
+          },
+          {
+            "name": "MonkeyWars-1.0.22-android-universal.apk",
+            "size": 27850367,
+            "digest": "sha256:44e5b9ae5674608e636c36f7217e9ad0802b47f72b90665bc197b49c9d5ef393",
+            "browser_download_url": "https://github.com/MoAttic/MonkeyWars/releases/download/v1.0.22/MonkeyWars-1.0.22-android-universal.apk",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
       "id": "moesuito-gt4-staticrecomp",
       "name": "GT4 Recomp",
       "aliases": [],
@@ -232853,6 +235802,62 @@
             "size": 7346712,
             "digest": "sha256:69716f02eb37774feea9b02dc1eae7170441ece229802676543bdaa86ead5321",
             "browser_download_url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/download/v0.1.256/GT5-Recomp-v0.1.256-Windows-x64.zip",
+            "platform": "windows"
+          }
+        ]
+      }
+    },
+    {
+      "id": "morpheuscode117-xc1de-ns2-recomp",
+      "name": "XC1DE Recomp",
+      "aliases": [],
+      "console": "switch2",
+      "developer": "MorpheusCode117",
+      "description": "Static recompilation of Xenoblade Chronicles 1 DE (Nintendo Switch 2 Edition) to Windows + Vulkan. GPL-3.0, no game data included.",
+      "provider": "github",
+      "repository": "MorpheusCode117/xc1de-ns2-recomp",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Xenoblade Chronicles: Definitive Edition",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "rpg"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-12",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "XC1DE-package-dist-*.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T14:57:31.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "0.0.3",
+        "name": "v0.0.3",
+        "published_at": "2026-12-12T12:31:35.000Z",
+        "assets": [
+          {
+            "name": "XC1DE-package-dist-0.0.3.zip",
+            "size": 240401012,
+            "digest": "sha256:888de9494369f2385898fffb37536ea6984ccc0c87d4aff180f50455bc0fa170",
+            "browser_download_url": "https://github.com/MorpheusCode117/xc1de-ns2-recomp/releases/download/0.0.3/XC1DE-package-dist-0.0.3.zip",
             "platform": "windows"
           }
         ]
@@ -256273,6 +259278,71 @@
       }
     },
     {
+      "id": "neck0l-warriors-recomp",
+      "name": "The Warriors Recomp",
+      "aliases": [],
+      "console": "xbox",
+      "developer": "neck0l",
+      "description": "Native Windows recompilation of The Warriors (original Xbox, EUR) with keyboard + mouse controls and on-screen PC prompts. Bring your own disc.",
+      "provider": "github",
+      "repository": "neck0l/warriors-recomp",
+      "homepage": null,
+      "license": "MIT",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "The Warriors",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "cpp",
+        "d3d12",
+        "original-xbox",
+        "pc-port",
+        "static-recompilation",
+        "the-warriors",
+        "xbox-recomp"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "Warriors-v*-host.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T15:38:02.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "The Warriors (original Xbox, European disc): native Windows recompilation with a keyboard + mouse layer and on-screen PC prompts; the release zip is the host, built from source. Bring your own legally obtained EUR copy.",
+      "release": {
+        "tag_name": "v0.1.1",
+        "name": "v0.1.1 — PC controls, overlay, and from-source host",
+        "published_at": "2026-12-18T15:31:15.000Z",
+        "assets": [
+          {
+            "name": "Warriors-v0.1.1-host.zip",
+            "size": 70403128,
+            "digest": "sha256:2267584d5a703d8230d52fabe50abd5489c48fe6c3d56a3acc847ce6f6c60c19",
+            "browser_download_url": "https://github.com/neck0l/warriors-recomp/releases/download/v0.1.1/Warriors-v0.1.1-host.zip",
+            "platform": "windows"
+          }
+        ]
+      }
+    },
+    {
       "id": "nefariousjosiah-wwe-svr2007-recomp",
       "name": "SVR2007 Recomp",
       "aliases": [],
@@ -276925,6 +279995,63 @@
       }
     },
     {
+      "id": "onlyusemefeet-alien-front-ngaged",
+      "name": "Alien Front N-Gage",
+      "aliases": [],
+      "console": "mobile",
+      "developer": "ONLYUSEmeFEET",
+      "description": "Native Windows 11 x64 static recompilation, 1v1 multiplayer restoration, and Arcade Mode for canceled Alien Front (Nokia N-Gage Beta v0.5)",
+      "provider": "github",
+      "repository": "ONLYUSEmeFEET/alien-front-ngaged",
+      "homepage": null,
+      "license": null,
+      "status": "available",
+      "requires_original_game": false,
+      "original_game": "Alien Front",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "shooter"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "AlienFront-NGage-Win64.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T15:09:28.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Restoration of the canceled Nokia N-Gage prototype Alien Front (beta v0.5): native Windows x64 static recompilation, restored 1v1 multiplayer, cut content and Arcade Mode; an optional .bps patcher serves original N-Gage files. README discloses AI-assisted development.",
+      "release": {
+        "tag_name": "v1.1.0",
+        "name": "Alien Front (Nokia N-Gage) Restoration v1.1.0",
+        "published_at": "2026-12-18T15:09:31.000Z",
+        "assets": [
+          {
+            "name": "AlienFront-NGage-Win64.zip",
+            "size": 2841099,
+            "digest": "sha256:3d6459d88cf82d892cbe0868a40222f3d0267caeac0e20f55202886ed1c25214",
+            "browser_download_url": "https://github.com/ONLYUSEmeFEET/alien-front-ngaged/releases/download/v1.1.0/AlienFront-NGage-Win64.zip",
+            "platform": "windows"
+          }
+        ]
+      }
+    },
+    {
       "id": "onlyusemefeet-beast-wars-recomp",
       "name": "Beast Wars Transformers Recomp",
       "aliases": [],
@@ -282847,6 +285974,71 @@
             "digest": null,
             "browser_download_url": "https://github.com/osslugaru/lugaru/releases/download/1.2/Lugaru-1.2-Linux64.zip",
             "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "otakinho-radiscal-nacho-recomp",
+      "name": "Nacho Recomp",
+      "aliases": [],
+      "console": "x360",
+      "developer": "Otakinho-Radiscal",
+      "description": "Native PC port of Doritos Crash Course (Xbox 360 XBLA) via static recompilation with ReXGlue, with working Xbox 360 avatars. Bring your own game files.",
+      "provider": "github",
+      "repository": "Otakinho-Radiscal/Nacho-recomp",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Doritos Crash Course",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "platformer"
+      ],
+      "tags": [
+        "pcport",
+        "port",
+        "recomp",
+        "recompilation",
+        "recompiled",
+        "recompiled-games",
+        "xbox-360",
+        "xbox360"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-14",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "nacho-recomp-*-windows-x64.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-14T17:45:09.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.1.4",
+        "name": "v0.1.4",
+        "published_at": "2026-12-14T17:56:02.000Z",
+        "assets": [
+          {
+            "name": "nacho-recomp-0.1.4-windows-x64.zip",
+            "size": 23719067,
+            "digest": "sha256:d9be79fb491bf9975827f3fb8bb4a1c193b51f0219e717991cf5f0276c4d65c2",
+            "browser_download_url": "https://github.com/Otakinho-Radiscal/Nacho-recomp/releases/download/v0.1.4/nacho-recomp-0.1.4-windows-x64.zip",
+            "platform": "windows"
           }
         ]
       }
@@ -293438,6 +296630,63 @@
       }
     },
     {
+      "id": "pixl27-projectrelink",
+      "name": "Project ReLink",
+      "aliases": [],
+      "console": "switch2",
+      "developer": "pixl27",
+      "description": "Project ReLink - Zelda OOT Remake Recomp. An unofficial native PC recompilation of Ocarina of Time (the Switch 2 remake), built on your PC from your own copy.",
+      "provider": "github",
+      "repository": "pixl27/ProjectReLink",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "The Legend of Zelda: Ocarina of Time",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "adventure"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-07",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "ProjectReLink-v*-Windows-x64.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-07T13:13:47.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Windows-only by design: the manifest starts game/bin/relink-game.exe and the README requires Windows 10/11 with AVX2. The 478 MB zip is the self-contained RecompLauncher build; ReLink-Setup.exe is a small installer.",
+      "release": {
+        "tag_name": "v0.7.9.5",
+        "name": "v0.7.9.5",
+        "published_at": "2026-12-07T13:33:39.000Z",
+        "assets": [
+          {
+            "name": "ProjectReLink-v0.7.9.5-Windows-x64.zip",
+            "size": 502031882,
+            "digest": "sha256:cc58b25da1576489212b37a74348550a1ce053d61ce8e25ec6efb0d21fef8082",
+            "browser_download_url": "https://github.com/pixl27/ProjectReLink/releases/download/v0.7.9.5/ProjectReLink-v0.7.9.5-Windows-x64.zip",
+            "platform": "windows"
+          }
+        ]
+      }
+    },
+    {
       "id": "plaguedrriess-salsburysteaks",
       "name": "Metroid Prime 4 Recomp",
       "aliases": [],
@@ -301937,6 +305186,69 @@
             "digest": "sha256:78963e05e34c7112b87c00ccebdea57e17a820289860c2240031c5d18154889d",
             "browser_download_url": "https://github.com/qnfn/GRport/releases/download/v0.5.3/GRport-x86_64.AppImage",
             "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qret-zeldawwhd-android",
+      "name": "ZeldaWWHD Android",
+      "aliases": [],
+      "console": "wiiu",
+      "developer": "qret",
+      "description": "Native ARM64 Android static recompilation port of The Legend of Zelda: The Wind Waker HD (Vulkan, 4:3/Auto aspect, controller-first, Zelda64Rus v1.03)",
+      "provider": "github",
+      "repository": "qret/ZeldaWWHD-Android",
+      "homepage": null,
+      "license": "MPL-2.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "The Legend of Zelda: The Wind Waker HD",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "android",
+        "arm64",
+        "recompilation",
+        "vulkan",
+        "wind-waker-hd",
+        "zelda"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "ZeldaWWHD-Android*.apk"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T14:19:54.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v1.0.3",
+        "name": "ZeldaWWHD-Android v1.0.3",
+        "published_at": "2026-12-18T14:20:05.000Z",
+        "assets": [
+          {
+            "name": "ZeldaWWHD-Android.apk",
+            "size": 79898005,
+            "digest": "sha256:905e903d513055e278aebf1c40fead73d9139b3c821be684b30c7cfcf85286ab",
+            "browser_download_url": "https://github.com/qret/ZeldaWWHD-Android/releases/download/v1.0.3/ZeldaWWHD-Android.apk",
+            "platform": "android"
           }
         ]
       }
@@ -338541,6 +341853,92 @@
             "size": 31279424,
             "digest": "sha256:a09706f5f832aae91ff27ce984284189507639646888db3ae7c4329a70c805d8",
             "browser_download_url": "https://github.com/saulob/ssf2t-hd-remix-recompiled/releases/download/v0.4.0/SSF2THDRemix-v0.4.0-x86_64.AppImage",
+            "platform": "linux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "saulob-stonekeep-recomp",
+      "name": "Stonekeep Recompiled",
+      "aliases": [],
+      "console": "pc",
+      "developer": "saulob",
+      "description": "Stonekeep (1995) native PC recompilation for Windows, Linux and Steam Deck, with enhanced graphics, waypoints, objective tracking, minimap, controller support, cheats and Save Editor",
+      "provider": "github",
+      "repository": "saulob/stonekeep-recomp",
+      "homepage": null,
+      "license": "MIT",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Stonekeep",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "rpg"
+      ],
+      "tags": [
+        "appimage",
+        "controller-support",
+        "dos",
+        "dos-games",
+        "dungeon-crawler",
+        "interplay",
+        "linux",
+        "native-port",
+        "pc-port",
+        "recomp",
+        "recompilation",
+        "retrogaming",
+        "rpg",
+        "static-recompilation",
+        "steam-deck",
+        "stonekeep-setup",
+        "stonekeep-windows",
+        "windows"
+      ],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-17",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "Stonekeep-Recompiled-v*-windows-x64.zip"
+          ],
+          "linux": [
+            "Stonekeep-Recompiled-v*-x86_64.AppImage"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-17T22:29:17.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "release": {
+        "tag_name": "v0.1.1",
+        "name": "Stonekeep Recompiled v0.1.1",
+        "published_at": "2026-12-17T22:29:24.000Z",
+        "assets": [
+          {
+            "name": "Stonekeep-Recompiled-v0.1.1-windows-x64.zip",
+            "size": 44597248,
+            "digest": "sha256:829b2ca421e4fc6f21d82bada83d60b97e69105ddb734d70a4605cfcad2837ca",
+            "browser_download_url": "https://github.com/saulob/stonekeep-recomp/releases/download/v0.1.1/Stonekeep-Recompiled-v0.1.1-windows-x64.zip",
+            "platform": "windows"
+          },
+          {
+            "name": "Stonekeep-Recompiled-v0.1.1-x86_64.AppImage",
+            "size": 46405952,
+            "digest": "sha256:1a091919dd6c24db329cd5d82fc42b59fea195514563dbe03aa8fc2bb9062c7d",
+            "browser_download_url": "https://github.com/saulob/stonekeep-recomp/releases/download/v0.1.1/Stonekeep-Recompiled-v0.1.1-x86_64.AppImage",
             "platform": "linux"
           }
         ]
@@ -404707,6 +408105,63 @@
       }
     },
     {
+      "id": "udarmolota-me1recomp",
+      "name": "ME1Recomp",
+      "aliases": [],
+      "console": "x360",
+      "developer": "udarmolota",
+      "description": "Static recompilation runtime for Mass Effect (Xbox 360) on Android (XDroid360) and PC. No game code or data: the player's own copy is recompiled.",
+      "provider": "github",
+      "repository": "udarmolota/ME1Recomp",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Mass Effect",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "rpg"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-12-18",
+      "platforms": [
+        "android"
+      ],
+      "release_policy": {
+        "match": {
+          "android": [
+            "xdroid360-profile-*.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-12-18T12:22:38.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Mass Effect (Xbox 360, title 4D5307E8) recompiled with XenonRecomp; the release asset is a 12 MB XDroid360 launcher profile + recipe (plus the 57 runtime-shader files no disc holds). The game is recompiled on the player's machine from their own disc; needs the XDroid360 launcher (Android ARM64).",
+      "release": {
+        "tag_name": "profile-me1-13",
+        "name": "profile-me1-13",
+        "published_at": "2026-12-18T12:30:14.000Z",
+        "assets": [
+          {
+            "name": "xdroid360-profile-me1-13.zip",
+            "size": 13189657,
+            "digest": "sha256:f71c77a953889b10b143a13758b386fab2d28da14a62afa35264138830d0fd33",
+            "browser_download_url": "https://github.com/udarmolota/ME1Recomp/releases/download/profile-me1-13/xdroid360-profile-me1-13.zip",
+            "platform": "android"
+          }
+        ]
+      }
+    },
+    {
       "id": "ufodriverr-jade-cocoon-bevy-public-v1",
       "name": "Jade Cocoon on Bevy",
       "aliases": [],
@@ -453239,6 +456694,63 @@
             "size": 3333988,
             "digest": "sha256:45c9c50d98fa4771c6d7330e8fa2353c9db1e8b65e3b37ef14174fb4b57e1793",
             "browser_download_url": "https://github.com/ZuanCrisp/NX2Navi-Zelda-OOT-Port/releases/download/v0.12.0/NX2navi-app-0.12.0.zip",
+            "platform": "windows"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zuancrisp-pokopia-recomp-port",
+      "name": "Pokopia Recomp",
+      "aliases": [],
+      "console": "switch2",
+      "developer": "ZuanCrisp",
+      "description": "Static recompilation of Pokémon Pokopia to native Windows x86-64, with a Vulkan renderer. (This project is discontinue feel free to fork/clone it as well.)",
+      "provider": "github",
+      "repository": "ZuanCrisp/Pokopia-Recomp-Port",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "status": "available",
+      "requires_original_game": true,
+      "original_game": "Pokémon Pokopia",
+      "cover": null,
+      "hero": null,
+      "media": [],
+      "icon": null,
+      "genres": [
+        "other"
+      ],
+      "tags": [],
+      "players": 0,
+      "downloads": 0,
+      "features": [],
+      "credits": null,
+      "released": "2026-11-08",
+      "platforms": [
+        "windows"
+      ],
+      "release_policy": {
+        "match": {
+          "windows": [
+            "PokopiaRecomp-*-win64.zip"
+          ]
+        },
+        "exclude": []
+      },
+      "last_checked_at": "2026-11-08T07:43:17.000Z",
+      "source_refs": {},
+      "launcher": null,
+      "manual_notes": "Pokémon Pokopia (Switch 2, v2.0.1a) recompiled to run natively on Windows x64 with Vulkan; the build compiles the game on your PC (~7 min) then builds the shader cache (1-2 h, pausable). README's download link points to drakolordx7/pokopia-recomp; this repo carries its own v0.2.0 release (possible upstream/mirror relationship, unverified).",
+      "release": {
+        "tag_name": "v0.2.0",
+        "name": "v0.2.0",
+        "published_at": "2026-11-08T07:43:25.000Z",
+        "assets": [
+          {
+            "name": "PokopiaRecomp-0.2.0-win64.zip",
+            "size": 171179854,
+            "digest": "sha256:fd2630b439917a874676ed8bea53d6aff95ece443ab999568633a1acc716572a",
+            "browser_download_url": "https://github.com/ZuanCrisp/Pokopia-Recomp-Port/releases/download/v0.2.0/PokopiaRecomp-0.2.0-win64.zip",
             "platform": "windows"
           }
         ]

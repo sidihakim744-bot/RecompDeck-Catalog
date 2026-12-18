@@ -1,0 +1,54 @@
+{
+  "repository": "saulob/stonekeep-recomp",
+  "etag": "W/\"9ef01e05454057cd4923d422393bd1b7e0ab726edde046f722c41e0eac799c1f\"",
+  "fetched_at": "2026-12-18T16:57:44.291Z",
+  "tag_name": "v0.1.1",
+  "name": "Stonekeep Recompiled v0.1.1",
+  "published_at": "2026-12-17T22:29:24.000Z",
+  "assets": [
+    {
+      "name": "Stonekeep-Recompiled-v0.1.1-windows-x64.zip",
+      "size": 44597248,
+      "digest": "sha256:829b2ca421e4fc6f21d82bada83d60b97e69105ddb734d70a4605cfcad2837ca",
+      "browser_download_url": "https://github.com/saulob/stonekeep-recomp/releases/download/v0.1.1/Stonekeep-Recompiled-v0.1.1-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "Stonekeep-Recompiled-v0.1.1-x86_64.AppImage",
+      "size": 46405952,
+      "digest": "sha256:1a091919dd6c24db329cd5d82fc42b59fea195514563dbe03aa8fc2bb9062c7d",
+      "browser_download_url": "https://github.com/saulob/stonekeep-recomp/releases/download/v0.1.1/Stonekeep-Recompiled-v0.1.1-x86_64.AppImage",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5c2e8c139bbdfffb53db4f5ce9a85babb0434d248fdc4b07d34ef6bea5f434f0\"",
+    "fetched_at": "2026-12-18T16:57:44.291Z",
+    "description": "Stonekeep (1995) native PC recompilation for Windows, Linux and Steam Deck, with enhanced graphics, waypoints, objective tracking, minimap, controller support, cheats and Save Editor",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "appimage",
+      "controller-support",
+      "dos",
+      "dos-games",
+      "dungeon-crawler",
+      "interplay",
+      "linux",
+      "native-port",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "retrogaming",
+      "rpg",
+      "static-recompilation",
+      "steam-deck",
+      "stonekeep-setup",
+      "stonekeep-windows",
+      "windows"
+    ],
+    "pushed_at": "2026-12-17T22:29:17.000Z",
+    "archived": false
+  }
+}

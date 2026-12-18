@@ -1,0 +1,39 @@
+{
+  "repository": "baiconhair/kirby-adventure-recomp",
+  "etag": null,
+  "fetched_at": "2026-12-18T16:56:53.075Z",
+  "tag_name": "v0.2.4",
+  "name": "v0.2.4",
+  "published_at": "2026-12-18T16:27:49.000Z",
+  "assets": [
+    {
+      "name": "KirbyAdventureRecomp-v0.2.4-Windows-x64.zip",
+      "size": 2310636,
+      "digest": "sha256:dfa4f74d51db8d3466f0a11a9c39e671a58600559a3bce2fbddea37d938445a2",
+      "browser_download_url": "https://github.com/baiconhair/kirby-adventure-recomp/releases/download/v0.2.4/KirbyAdventureRecomp-v0.2.4-Windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "KirbyAdventureRecomp-v0.2.4-Linux-x64.tar.xz",
+      "size": 946964,
+      "digest": "sha256:2efafc28492481bfff8e0ec4706e28e1f68e7dba684f5421c4de6e8905deb271",
+      "browser_download_url": "https://github.com/baiconhair/kirby-adventure-recomp/releases/download/v0.2.4/KirbyAdventureRecomp-v0.2.4-Linux-x64.tar.xz",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"aeec77ebd40ace0d74178853e0252c0fe2fc335b4837e536fe1dbd45f7e165d7\"",
+    "fetched_at": "2026-12-18T16:56:53.075Z",
+    "description": "Experimental native static recompilation of Kirby's Adventure (USA) for Linux, Windows and Android using NESRecomp (no ROMs or copyrighted assets included).",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "kirby",
+      "recomp",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-18T16:31:09.000Z",
+    "archived": false
+  }
+}

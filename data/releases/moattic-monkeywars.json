@@ -1,0 +1,53 @@
+{
+  "repository": "moattic/MonkeyWars",
+  "etag": "W/\"e1d66aa792d29f9a66be84e84c99f9f481b50d49f6685a8d53a54dfdbd8c1ade\"",
+  "fetched_at": "2026-12-18T16:57:35.365Z",
+  "tag_name": "v1.0.22",
+  "name": "MonkeyWars 1.0.22",
+  "published_at": "2026-12-18T16:45:26.000Z",
+  "assets": [
+    {
+      "name": "MonkeyWars-1.0.22-windows-x64.zip",
+      "size": 37842783,
+      "digest": "sha256:e4886126d816328e0ca67d8a814ed748857a307a58d2f486f77577c1033c6ca4",
+      "browser_download_url": "https://github.com/MoAttic/MonkeyWars/releases/download/v1.0.22/MonkeyWars-1.0.22-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "MonkeyWars-1.0.22-linux-x86_64.AppImage",
+      "size": 8878584,
+      "digest": "sha256:45b4fb769d1b3a27b34e585ac437c9223bfe4b41e770e3ac55ebcb20bd0a06d8",
+      "browser_download_url": "https://github.com/MoAttic/MonkeyWars/releases/download/v1.0.22/MonkeyWars-1.0.22-linux-x86_64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "MonkeyWars-1.0.22-android-universal.apk",
+      "size": 27850367,
+      "digest": "sha256:44e5b9ae5674608e636c36f7217e9ad0802b47f72b90665bc197b49c9d5ef393",
+      "browser_download_url": "https://github.com/MoAttic/MonkeyWars/releases/download/v1.0.22/MonkeyWars-1.0.22-android-universal.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"02bb2de86cb789426aadf4ecc6d05e26c60773d185abcea2d2bda911348594db\"",
+    "fetched_at": "2026-12-18T16:57:35.365Z",
+    "description": "Turok: Rage Wars (1999) for the Nintendo 64, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+    "homepage": null,
+    "license": "GPL-3.0",
+    "topics": [
+      "c",
+      "game-preservation",
+      "n64",
+      "native-port",
+      "nintendo-64",
+      "recompilation",
+      "sdl3",
+      "turok",
+      "turok-rage-wars",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-18T16:45:25.000Z",
+    "archived": false
+  }
+}

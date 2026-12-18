@@ -1,0 +1,64 @@
+{
+  "repository": "GaetanVigner/SplitSecondRewrite",
+  "etag": "W/\"9b0fc4035f20448dbec5b805461672905e4484a0b49fa8d596bab1c9b4f0268a\"",
+  "fetched_at": "2026-12-18T16:57:18.675Z",
+  "tag_name": "v0.1.873.1",
+  "name": "Split/Second v0.1.873.1",
+  "published_at": "2026-12-18T07:33:44.000Z",
+  "assets": [
+    {
+      "name": "SplitSecondRewrite-v0.1.873.1-windows-x64-standalone.zip",
+      "size": 38368105,
+      "digest": "sha256:94ee58fdf9fe50f679384ac14af6abf257fac00338c37d52a6595aec7f9f99fa",
+      "browser_download_url": "https://github.com/GaetanVigner/SplitSecondRewrite/releases/download/v0.1.873.1/SplitSecondRewrite-v0.1.873.1-windows-x64-standalone.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "SplitSecondRewrite-v0.1.873.1-windows-x64.zip",
+      "size": 32877618,
+      "digest": "sha256:2bd8db79fae97ac9e522e3acea23d7d411ef9d513cf618c0f88b68be67368974",
+      "browser_download_url": "https://github.com/GaetanVigner/SplitSecondRewrite/releases/download/v0.1.873.1/SplitSecondRewrite-v0.1.873.1-windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "SplitSecondRewrite-v0.1.873.1-linux-x64-standalone.zip",
+      "size": 68121597,
+      "digest": "sha256:67acea4ac19a97337fed02cf40f11abf498c5dcfab4ac34f1a39378f652c749d",
+      "browser_download_url": "https://github.com/GaetanVigner/SplitSecondRewrite/releases/download/v0.1.873.1/SplitSecondRewrite-v0.1.873.1-linux-x64-standalone.zip",
+      "platform": "linux"
+    },
+    {
+      "name": "SplitSecondRewrite-v0.1.873.1-linux-x64.zip",
+      "size": 62716060,
+      "digest": "sha256:f2f01d96625481958effbb3339ede36833956714502ef2580a6505c7056cec4d",
+      "browser_download_url": "https://github.com/GaetanVigner/SplitSecondRewrite/releases/download/v0.1.873.1/SplitSecondRewrite-v0.1.873.1-linux-x64.zip",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"1cd4c952a171a2cd1eefa42ff00df98b5e9ac38f8779e939bc291aa32dbfd455\"",
+    "fetched_at": "2026-12-18T16:57:18.675Z",
+    "description": "Split/Second (Xbox 360, 2010), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+    "homepage": "https://github.com/GaetanVigner/Any360",
+    "license": "AGPL-3.0",
+    "topics": [
+      "any360",
+      "native-port",
+      "pc-port",
+      "racing-game",
+      "recomp",
+      "recompilation",
+      "reverse-engineering",
+      "split-second",
+      "splitsecond",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan",
+      "xbox-360",
+      "xbox360"
+    ],
+    "pushed_at": "2026-12-18T07:33:44.000Z",
+    "archived": false
+  }
+}

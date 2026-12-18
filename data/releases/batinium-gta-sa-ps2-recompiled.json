@@ -1,0 +1,62 @@
+{
+  "repository": "batinium/gta-sa-ps2-recompiled",
+  "etag": "W/\"a8e0c7d28019b7d1ad1c301b09d00b054ce3435af3584732fcf5a0d0f6e86a5c\"",
+  "fetched_at": "2026-12-18T16:14:44.018Z",
+  "tag_name": "v0.1.2",
+  "name": "GTA San Andreas Recompiled 0.1.2",
+  "published_at": "2026-12-17T22:25:53.000Z",
+  "assets": [
+    {
+      "name": "GTA-SA-PS2-Recompiled-0.1.2-Windows-x64.zip",
+      "size": 13275637,
+      "digest": "sha256:dea2c547d2e3a262b996187b659d3a41041786d0c31fb47459f60b2bdbdb2cf3",
+      "browser_download_url": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/download/v0.1.2/GTA-SA-PS2-Recompiled-0.1.2-Windows-x64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "GTA-SA-PS2-Recompiled-0.1.2-Linux-arm64.AppImage",
+      "size": 167393800,
+      "digest": "sha256:57e032785283187b4b6509210553272475ab8c06dd8dff8eebd5fbc5dfaee575",
+      "browser_download_url": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/download/v0.1.2/GTA-SA-PS2-Recompiled-0.1.2-Linux-arm64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "GTA-SA-PS2-Recompiled-0.1.2-Linux-x64.AppImage",
+      "size": 176204280,
+      "digest": "sha256:c37692d0c087a0d7122fa0f0b9e771ed917855232bf88b538e166d4989b1c982",
+      "browser_download_url": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/download/v0.1.2/GTA-SA-PS2-Recompiled-0.1.2-Linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "GTA-SA-PS2-Recompiled-0.1.2-macOS.zip",
+      "size": 42664678,
+      "digest": "sha256:0c3c95e99de912de7e10c7905c065e6a511e72c28ca1453b327ae41608ce417b",
+      "browser_download_url": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/download/v0.1.2/GTA-SA-PS2-Recompiled-0.1.2-macOS.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "GTA-SA-PS2-Recompiled-0.1.2-Android-arm64.apk",
+      "size": 73641912,
+      "digest": "sha256:7530b5b0ad6fc8b1d49893c0b0d0e169330f1c09d5502940d06f91203245f55f",
+      "browser_download_url": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/download/v0.1.2/GTA-SA-PS2-Recompiled-0.1.2-Android-arm64.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"ca4306a20a8cbaaca9e30f0b71e129e4eedd7c99166ce6c51be6fbeb788773bf\"",
+    "fetched_at": "2026-12-18T16:14:44.018Z",
+    "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
+    "homepage": "https://batinium.github.io/gta-sa-ps2-recompiled/",
+    "license": "GPL-3.0",
+    "topics": [
+      "gta-san-andreas",
+      "modding",
+      "ps2",
+      "recompa",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-18T15:30:28.000Z",
+    "archived": false
+  }
+}

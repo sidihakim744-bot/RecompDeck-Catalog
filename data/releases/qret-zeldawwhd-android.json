@@ -1,0 +1,35 @@
+{
+  "repository": "qret/ZeldaWWHD-Android",
+  "etag": "W/\"44dd2db84b35fd696d0301a04cada95fa2e4b99a23d428f849ca8eba1f61909b\"",
+  "fetched_at": "2026-12-18T16:57:41.920Z",
+  "tag_name": "v1.0.3",
+  "name": "ZeldaWWHD-Android v1.0.3",
+  "published_at": "2026-12-18T14:20:05.000Z",
+  "assets": [
+    {
+      "name": "ZeldaWWHD-Android.apk",
+      "size": 79898005,
+      "digest": "sha256:905e903d513055e278aebf1c40fead73d9139b3c821be684b30c7cfcf85286ab",
+      "browser_download_url": "https://github.com/qret/ZeldaWWHD-Android/releases/download/v1.0.3/ZeldaWWHD-Android.apk",
+      "platform": "android"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"74f6e3133862906e5e90b306f2bb88652efbde22e8e65e6f3f2e5fc3eba2872b\"",
+    "fetched_at": "2026-12-18T16:57:41.920Z",
+    "description": "Native ARM64 Android static recompilation port of The Legend of Zelda: The Wind Waker HD (Vulkan, 4:3/Auto aspect, controller-first, Zelda64Rus v1.03)",
+    "homepage": null,
+    "license": "MPL-2.0",
+    "topics": [
+      "android",
+      "arm64",
+      "recompilation",
+      "vulkan",
+      "wind-waker-hd",
+      "zelda"
+    ],
+    "pushed_at": "2026-12-18T14:19:54.000Z",
+    "archived": false
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "repository": "lapothecary/bloodborne-pc-vulkan",
+  "etag": "W/\"fcd1e6df3498f7e90c401d7cf138391b7dda37ef9070da555be80324e6c4002b\"",
+  "fetched_at": "2026-12-18T16:57:26.447Z",
+  "tag_name": "v1.3.2",
+  "name": "Bloodborne PC Vulkan v1.3.2",
+  "published_at": "2026-12-17T09:19:58.000Z",
+  "assets": [
+    {
+      "name": "bloodborne-pc-vulkan-windows-x86_64-prebuilt.zip",
+      "size": 155868043,
+      "digest": "sha256:2abcf52d4138f01ca001fc0bacb5c4c1fb52944e41cf74ef5bd3afbac3cdaf98",
+      "browser_download_url": "https://github.com/lapothecary/bloodborne-pc-vulkan/releases/download/v1.3.2/bloodborne-pc-vulkan-windows-x86_64-prebuilt.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "bloodborne-pc-vulkan-linux-x86_64-prebuilt.tar.gz",
+      "size": 152911789,
+      "digest": "sha256:818b2ff744c95dca85eb4829e466e16cc881b259462bb76a6da6e46a46014225",
+      "browser_download_url": "https://github.com/lapothecary/bloodborne-pc-vulkan/releases/download/v1.3.2/bloodborne-pc-vulkan-linux-x86_64-prebuilt.tar.gz",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"2a21932027d45d6ee9d6ffa0c35ff347c3ab70414f0fe0afec7fe6cfba288bb6\"",
+    "fetched_at": "2026-12-18T16:57:26.447Z",
+    "description": "Heavily optimized Bloodborne (v1.09) for Windows & Linux: runs on 2 GB+ VRAM, ~1.3s respawns, near-zero stutter & unlocked FPS. Custom C++20 Vulkan 1.3 renderer with 152 native shaders, Seamless Co-op, Offline Chalice Glyphs, DLAA/DLSS/FSR/XeSS, HDR10, PCSS/SSGI, Enhanced XPBD cloth, live PC menus & God Menu. Bring your own dump.",
+    "homepage": null,
+    "license": null,
+    "topics": [
+      "bbport",
+      "bloodborne",
+      "bloodborne-pc",
+      "co-op",
+      "coop",
+      "cooperative",
+      "decompilation",
+      "disassembly",
+      "dlss",
+      "fromsoftware",
+      "linux",
+      "linux-gaming",
+      "optimization",
+      "pc-gaming",
+      "pc-port",
+      "ps4",
+      "recompilation",
+      "shadps4",
+      "vulkan",
+      "windows-gaming"
+    ],
+    "pushed_at": "2026-12-18T14:52:25.000Z",
+    "archived": false
+  }
+}

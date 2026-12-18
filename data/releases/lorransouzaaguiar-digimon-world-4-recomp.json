@@ -1,0 +1,57 @@
+{
+  "repository": "lorransouzaaguiar/Digimon-World-4-Recomp",
+  "etag": "W/\"dc49670f789142645926a3e647a9a24ca4f6c9058153a70f1cb2caabab914317\"",
+  "fetched_at": "2026-12-18T16:57:30.419Z",
+  "tag_name": "v1.2.0",
+  "name": "v1.2.0",
+  "published_at": "2026-12-15T14:31:24.000Z",
+  "assets": [
+    {
+      "name": "DigimonWorld4-Recomp-v1.2.0-windows-x86_64.zip",
+      "size": 54772679,
+      "digest": "sha256:f37304cd865dc3292bd511c700915266d10e974775133317b1aba56c5e5f62e2",
+      "browser_download_url": "https://github.com/lorransouzaaguiar/Digimon-World-4-Recomp/releases/download/v1.2.0/DigimonWorld4-Recomp-v1.2.0-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "DigimonWorld4-Recomp-v1.2.0-linux-x86_64.tar.gz",
+      "size": 79316522,
+      "digest": "sha256:654be5da7e28582276b89584531a52be8e6c1832a8bbadc291889b14223f7e83",
+      "browser_download_url": "https://github.com/lorransouzaaguiar/Digimon-World-4-Recomp/releases/download/v1.2.0/DigimonWorld4-Recomp-v1.2.0-linux-x86_64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "DigimonWorld4-Recomp-v1.2.0-x86_64.AppImage",
+      "size": 72157688,
+      "digest": "sha256:14f86dfcb12530c1b6d2c90653c531212a3a9d7a1155de80beb2d3b490904813",
+      "browser_download_url": "https://github.com/lorransouzaaguiar/Digimon-World-4-Recomp/releases/download/v1.2.0/DigimonWorld4-Recomp-v1.2.0-x86_64.AppImage",
+      "platform": "linux"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"5fd150921503cdc91f5bd21e5fa4b6e49b2afbaf3b7d442f39dddfa0bff576a8\"",
+    "fetched_at": "2026-12-18T16:57:30.419Z",
+    "description": "Digimon World 4 PC port — static recompilation of the original Xbox game into a native Linux and Windows program (Vulkan / OpenGL). Playable; macOS planned. Bring your own game dump.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "digimon",
+      "digimon-world-4",
+      "game-port",
+      "game-preservation",
+      "linux",
+      "native-port",
+      "opengl",
+      "pc-port",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2026-12-18T13:33:23.000Z",
+    "archived": false
+  }
+}

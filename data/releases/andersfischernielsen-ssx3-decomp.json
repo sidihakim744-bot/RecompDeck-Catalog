@@ -1,0 +1,42 @@
+{
+  "repository": "andersfischernielsen/ssx3-decomp",
+  "etag": "W/\"4dc89527f39a2829917902ae1b1d49c4bcb37aae4d65b4cde8d091cd644d581e\"",
+  "fetched_at": "2026-12-18T16:56:47.488Z",
+  "tag_name": "v0.1.168",
+  "name": "v0.1.168",
+  "published_at": "2026-12-18T07:54:58.000Z",
+  "assets": [
+    {
+      "name": "SSX3-Launcher-windows-x64.exe",
+      "size": 44740608,
+      "digest": "sha256:0604a372f358a5c76fbbef6dee2613b032e862d6266cce3ec17d1b625cb5733f",
+      "browser_download_url": "https://github.com/andersfischernielsen/ssx3-decomp/releases/download/v0.1.168/SSX3-Launcher-windows-x64.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "SSX3-Launcher-linux-x64.tar.gz",
+      "size": 20984877,
+      "digest": "sha256:ee4b29c0a91ef12470842db0a71b30ef7b45a2525d632200e99da65792fbc12f",
+      "browser_download_url": "https://github.com/andersfischernielsen/ssx3-decomp/releases/download/v0.1.168/SSX3-Launcher-linux-x64.tar.gz",
+      "platform": "linux"
+    },
+    {
+      "name": "SSX3-Launcher-macos-arm64.zip",
+      "size": 18361977,
+      "digest": "sha256:402456abdebab6663779e462f33b8428171a8045eee5ab436d3b89e4bd1d7bed",
+      "browser_download_url": "https://github.com/andersfischernielsen/ssx3-decomp/releases/download/v0.1.168/SSX3-Launcher-macos-arm64.zip",
+      "platform": "macos"
+    }
+  ],
+  "source": "github-api",
+  "repository_meta": {
+    "etag": "W/\"cfdb0bceb4ac2780ea781772a694adb64406c2b7d8aa23c78fc4398093b2c2ba\"",
+    "fetched_at": "2026-12-18T16:56:47.488Z",
+    "description": "A decompilation/port of SSX 3 in Rust.",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-12-18T07:54:57.000Z",
+    "archived": false
+  }
+}
