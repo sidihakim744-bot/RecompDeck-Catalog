@@ -1,9 +1,10 @@
 name: Update catalog
 
-# Publishes through GitHub Pages, branch `main`, root folder
-# (Settings -> Pages -> Deploy from a branch -> main / (root)).
-# There is intentionally NO deploy job here: committing refreshed data to
-# main is what redeploys Pages. Do not add a Pages build step.
+# Publishes data/catalog.json on GitHub Pages (actions-based deploy, see
+# pages.yml). The deploy steps live in THIS job, right after the commit:
+# pushes made with GITHUB_TOKEN never trigger other workflows, so a plain
+# commit to main would never redeploy Pages and every launcher would keep
+# reading a frozen catalog. Do not remove them.
 
 on:
   schedule:
@@ -27,6 +28,8 @@ jobs:
     permissions:
       contents: write
       issues: write
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -78,6 +81,7 @@ jobs:
       # so a plain staged diff is exactly "something changed" — no special
       # normalisation needed before deciding to commit.
       - name: Commit updated catalog data
+        id: commit
         if: steps.validate.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
@@ -88,7 +92,21 @@ jobs:
             exit 0
           fi
           git commit -m "Catalog: resolve latest releases and rebuild catalog.json"
+          echo "committed=true" >> "$GITHUB_OUTPUT"
           git push
+      # Same-workflow Pages deploy (see the header note): a bot push to main
+      # does not trigger pages.yml, so this job publishes the catalog itself.
+      - name: Set up Pages
+        if: steps.commit.outputs.committed == 'true'
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        if: steps.commit.outputs.committed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+      - name: Deploy to GitHub Pages
+        if: steps.commit.outputs.committed == 'true'
+        uses: actions/deploy-pages@v4
       # Re-fail the run after alerting: a red validation must stay red
       # (and, per the commit step's condition above, never gets committed).
       - name: Fail when validation failed
