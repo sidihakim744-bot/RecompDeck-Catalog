@@ -5,6 +5,7 @@
 
 import { PLATFORMS, type ManualOverrides, type Project, type Release, type ReleaseCache } from "./types.js";
 import { compareStrings, isHttpsUrl, normalizeTimestamp } from "./repository.js";
+import { wildcardMatch } from "./glob.js";
 
 export const EPOCH_GENERATED_AT = "1970-01-01T00:00:00.000Z";
 
@@ -315,7 +316,16 @@ export function orderProject(project: Project, release: Release | null, includeR
     features: [...(project.features ?? [])],
     credits: project.credits ?? null,
     released: project.released ?? null,
-    platforms: PLATFORMS.filter((platform) => project.platforms.includes(platform)),
+    // Android is dropped when the resolved release carries no Android asset:
+    // the phone gates its whole catalog on that tag, so a stale tag (the
+    // project declares Android but today's release ships no APK) shows a
+    // game that cannot install instead of hiding one that currently can't.
+    // A later release with an APK brings the tag back on the next rebuild.
+    platforms: PLATFORMS.filter(
+      (platform) =>
+        project.platforms.includes(platform) &&
+        (platform !== "android" || releaseHasAndroidAsset(project, release)),
+    ),
     release_policy: {
       match: orderedMatch(project),
       exclude: [...project.release_policy.exclude],
@@ -331,6 +341,20 @@ export function orderProject(project: Project, release: Release | null, includeR
     ordered.release = release;
   }
   return ordered;
+}
+
+/** Whether the resolved release carries an Android asset the launcher can install: one tagged
+ *  `android`, or one the project's Android match patterns name. Mirrors the launcher's own
+ *  reading (catalog_entry_from_project: platform field first, then the match patterns). */
+function releaseHasAndroidAsset(project: Project, release: Release | null): boolean {
+  if (release === null) {
+    return false;
+  }
+  if (release.assets.some((asset) => asset.platform === "android")) {
+    return true;
+  }
+  const patterns = project.release_policy.match.android ?? [];
+  return patterns.some((pattern) => release.assets.some((asset) => wildcardMatch(pattern, asset.name)));
 }
 
 function orderedMatch(project: Project): Project["release_policy"]["match"] {

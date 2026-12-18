@@ -8,10 +8,10 @@ name: Update catalog
 
 on:
   schedule:
-    # Every 3 days (06:00 UTC, days 1/4/7/...): ETags make steady-state
-    # resolve nearly free (most checks are conditional 304s), and the
-    # catalog stays fresh without an app release. Manual dispatch anytime.
-    - cron: "0 6 */3 * *"
+    # Every day (06:00 UTC): ETags make steady-state resolve nearly free
+    # (most checks are conditional 304s), and a release published upstream
+    # reaches phones within a day instead of three. Manual dispatch anytime.
+    - cron: "0 6 * * *"
   workflow_dispatch:
 
 concurrency:
