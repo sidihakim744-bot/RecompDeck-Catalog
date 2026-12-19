@@ -1,42 +1,42 @@
 {
   "repository": "OTPR26/ReMasked",
-  "etag": "W/\"5ffd9f1c71d847796ef8de26a962763d68a8aeef503f7dcc58ef89a7c762f5cc\"",
-  "fetched_at": "2026-12-18T06:48:00.047Z",
-  "tag_name": "v0.4.7",
-  "name": "Majora ReMasked 0.4.7 — Android, iPhone, iPad, and Apple TV",
-  "published_at": "2026-11-29T17:04:44.000Z",
+  "etag": "W/\"a8746eaefa2478c495ce67b96f7a0e33393bfca50b56a359b60260366dd3fd72\"",
+  "fetched_at": "2026-12-19T06:48:36.517Z",
+  "tag_name": "v0.4.8",
+  "name": "Majora ReMasked 0.4.8 — 120 FPS , Switch Release, and Performance Updates",
+  "published_at": "2026-12-18T19:28:24.000Z",
   "assets": [
     {
-      "name": "Majora-ReMasked-0.4.6-Windows-x64-Hotfix.zip",
-      "size": 102664686,
-      "digest": "sha256:75c92014059c32cd3175c3f50c3ebadebae0da3a2b89ab18638638996b21e714",
-      "browser_download_url": "https://github.com/OTPR26/ReMasked/releases/download/v0.4.7/Majora-ReMasked-0.4.6-Windows-x64-Hotfix.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "Majora-ReMasked-0.4.6-Linux-x86_64.tar.gz",
-      "size": 152560081,
-      "digest": "sha256:69b868d948d205d3d944e1839db6d1b6eeebe1b1a8b3902d021a6dab71145f91",
-      "browser_download_url": "https://github.com/OTPR26/ReMasked/releases/download/v0.4.7/Majora-ReMasked-0.4.6-Linux-x86_64.tar.gz",
+      "name": "Majora-ReMasked-0.4.8-Linux-x86_64.tar.gz",
+      "size": 152588103,
+      "digest": "sha256:a30d1da99b760d7c153b06d9e9038444dd69e3310177bae36555f1cc193e1ae7",
+      "browser_download_url": "https://github.com/OTPR26/ReMasked/releases/download/v0.4.8/Majora-ReMasked-0.4.8-Linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "Majora-ReMasked-0.4.7-Android-arm64.apk",
-      "size": 60784819,
-      "digest": "sha256:075802544792925513fa9e32d059a0a3a4103547bc24e320a6896add7dc5e0b2",
-      "browser_download_url": "https://github.com/OTPR26/ReMasked/releases/download/v0.4.7/Majora-ReMasked-0.4.7-Android-arm64.apk",
+      "name": "Majora-ReMasked-0.4.8-macOS-arm64.zip",
+      "size": 101879135,
+      "digest": "sha256:67e4f59b34006fe256c82e5f2a2ef176e4eccb6181c95968c3bb5b475d207ce8",
+      "browser_download_url": "https://github.com/OTPR26/ReMasked/releases/download/v0.4.8/Majora-ReMasked-0.4.8-macOS-arm64.zip",
+      "platform": "macos"
+    },
+    {
+      "name": "Majora-ReMasked-0.4.8-Android-arm64.apk",
+      "size": 90753874,
+      "digest": "sha256:0417cdc1cc15715f0a92b1abec68582b1fda3e9317aa1b53623600a001426257",
+      "browser_download_url": "https://github.com/OTPR26/ReMasked/releases/download/v0.4.8/Majora-ReMasked-0.4.8-Android-arm64.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"42598ba6bb2699f579f966877fe4f6f7cc12e35175fc81b470c584dda81c82f1\"",
-    "fetched_at": "2026-12-11T07:37:14.647Z",
-    "description": "Majora ReMasked. Single-screen Majora’s Mask 3D for Android, Windows, Linux and macOS, with optional player model mods.",
+    "etag": "W/\"7bf2f340e8b3dfa0fb21569f2ea643314d335a775e0c477868ff0d5db59aaa6a\"",
+    "fetched_at": "2026-12-19T06:48:36.517Z",
+    "description": "Majora ReMasked — Single-screen Majora’s Mask 3D for Android, iPhone, iPad, Apple TV, macOS, Windows, and Linux, with optional player model mods.",
     "homepage": null,
     "license": "GPL-2.0",
     "topics": [],
-    "pushed_at": "2026-12-11T00:45:59.000Z",
+    "pushed_at": "2026-12-18T22:14:01.000Z",
     "archived": false
   }
 }

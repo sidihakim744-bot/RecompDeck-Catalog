@@ -1,35 +1,35 @@
 {
   "repository": "codepdbh/nfsu2-recompiled",
-  "etag": "W/\"e608e2f233ef85a5dca69adec7b5fd9fcbcec79f139561929e53ab728c45d343\"",
-  "fetched_at": "2026-12-18T06:43:22.257Z",
-  "tag_name": "v0.14.19",
-  "name": "Need for Speed Underground 2 Android Evolved v0.14.19",
-  "published_at": "2026-12-07T16:34:00.000Z",
+  "etag": "W/\"cb9e525e6a44034573909890d58f05be6eb977096efc89de63f79d7af22e8927\"",
+  "fetched_at": "2026-12-19T06:38:00.815Z",
+  "tag_name": "v0.14.21",
+  "name": "Need for Speed Underground 2 Android Evolved v0.14.21",
+  "published_at": "2026-12-18T15:03:17.000Z",
   "assets": [
     {
-      "name": "NFSU2-AndroidEvolved-v0.14.19-arm64.apk",
-      "size": 70500831,
-      "digest": "sha256:70b17d3afbe742b1d21bfad8466bd042e521c83fcc00b89fcc79d6e1ca6e990c",
-      "browser_download_url": "https://github.com/codepdbh/nfsu2-recompiled/releases/download/v0.14.19/NFSU2-AndroidEvolved-v0.14.19-arm64.apk",
+      "name": "NFSU2-AndroidEvolved-v0.14.21-arm64.apk",
+      "size": 70426555,
+      "digest": "sha256:2186f97ddb2587e4c7d4304d0e2b32c77036c74137452bcb1d86166518ab361d",
+      "browser_download_url": "https://github.com/codepdbh/nfsu2-recompiled/releases/download/v0.14.21/NFSU2-AndroidEvolved-v0.14.21-arm64.apk",
       "platform": "android"
     },
     {
-      "name": "NFSU2-AndroidEvolved-v0.14.19-armeabi-v7a.apk",
-      "size": 80880169,
-      "digest": "sha256:15ac485d126ab00043958e3dcf96dd85462bc7862493ca4289d4d2c68a156a63",
-      "browser_download_url": "https://github.com/codepdbh/nfsu2-recompiled/releases/download/v0.14.19/NFSU2-AndroidEvolved-v0.14.19-armeabi-v7a.apk",
+      "name": "NFSU2-AndroidEvolved-v0.14.21-armeabi-v7a.apk",
+      "size": 80903073,
+      "digest": "sha256:dca25d6e2a1c87d67539ddba6f5fa74e1b8ec5408e552af16c338b33692a5735",
+      "browser_download_url": "https://github.com/codepdbh/nfsu2-recompiled/releases/download/v0.14.21/NFSU2-AndroidEvolved-v0.14.21-armeabi-v7a.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"cd89292dc0fc64dabaa25c803df432dfc812e1e142c281756d11a6c6a6d18370\"",
-    "fetched_at": "2026-12-11T13:16:01.814Z",
+    "etag": "W/\"fa8c07314fa78029dee05c08537a3d1ec392f3045645cd086f5c47b7f179db13\"",
+    "fetched_at": "2026-12-19T06:38:00.815Z",
     "description": "Static recompilation of Need for Speed Underground 2 (SPEED2.EXE x86-32 -> C) with pcrecomp. Bring your own game; no game code or data included.",
     "homepage": null,
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-07T16:33:59.000Z",
+    "pushed_at": "2026-12-18T15:03:17.000Z",
     "archived": false
   }
 }

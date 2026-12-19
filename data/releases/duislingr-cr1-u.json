@@ -1,42 +1,42 @@
 {
   "repository": "DuIslingr/CR1-U",
-  "etag": "W/\"fa88104004fcd478702337bf4ba36df827d7439a37e36f1ef8ff3c090fdce03f\"",
-  "fetched_at": "2026-12-18T06:44:06.589Z",
-  "tag_name": "v0.7.5",
-  "name": "CR1-U v0.7.5",
-  "published_at": "2026-12-13T08:58:43.000Z",
+  "etag": "W/\"40961bbef02089084497cb56ee48a351fcba3391e677932ba04e71d8a5bb36d7\"",
+  "fetched_at": "2026-12-19T06:39:39.482Z",
+  "tag_name": "v0.8.0",
+  "name": "CR1-U v0.8.0",
+  "published_at": "2026-12-19T02:14:26.000Z",
   "assets": [
     {
       "name": "CR1-U-windows-x64.zip",
-      "size": 15098201,
-      "digest": "sha256:77a7c5053c9edadec56c32fc65a6d3f5c29a931f9888fa6cc82a2ac222cb6fbc",
-      "browser_download_url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.5/CR1-U-windows-x64.zip",
+      "size": 16915128,
+      "digest": "sha256:3b9063ef428c473a24b5ead1a848b1e8b251071f06e5fb9d7b32df6be7f93b40",
+      "browser_download_url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.0/CR1-U-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "CR1-U-x86_64.AppImage",
-      "size": 4729336,
-      "digest": "sha256:01ff1bed8c91fb0d0872b286ae5570ed3f5dd89d61d87127353f9005ba30300e",
-      "browser_download_url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.5/CR1-U-x86_64.AppImage",
+      "size": 4856312,
+      "digest": "sha256:ab6c301950d26015b22c7603317494557dd784af5f221e61b6750404564287d8",
+      "browser_download_url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.0/CR1-U-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "CR1-U-android.apk",
-      "size": 15508213,
-      "digest": "sha256:86712332c172891768e6f1956d41830775463a9f960afd881e5028e476d227b4",
-      "browser_download_url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.5/CR1-U-android.apk",
+      "size": 16090869,
+      "digest": "sha256:2fdee7b5505e910217d7b06a3dcc31d907abb9a091664f8492cb95ecb00715af",
+      "browser_download_url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.0/CR1-U-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"46c7dbb721b96ba09c82d3bc6bb8f870d53a02bb2f232a7ddc0c8526dfad27a1\"",
-    "fetched_at": "2026-12-11T07:28:28.554Z",
+    "etag": "W/\"09d4307f0b0d797393dac4ae0993796d45e33e3df91a456c60bdf49253130f3f\"",
+    "fetched_at": "2026-12-19T06:39:39.482Z",
     "description": "CR1:U - a from-scratch reimplementation of Chaos Rings (iPad HD 1.0.1, iPhone 2.2.0, PS Vita). Bring your own copy; no game data included.",
     "homepage": null,
     "license": "GPL-2.0",
     "topics": [],
-    "pushed_at": "2026-11-27T02:41:53.000Z",
+    "pushed_at": "2026-12-19T02:21:50.000Z",
     "archived": false
   }
 }

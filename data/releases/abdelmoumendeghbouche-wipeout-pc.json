@@ -1,30 +1,30 @@
 {
   "repository": "AbdelmoumenDeghbouche/wipeout_pc",
-  "etag": "W/\"59a561a0bbe519e7f5ccaeeaec9ed841354c20a0a06d9366070f99c431c343b0\"",
-  "fetched_at": "2026-12-18T06:41:57.099Z",
-  "tag_name": "windows-v0.2.81",
-  "name": "v0.2.81 - Smoother race starts",
-  "published_at": "2026-12-07T15:07:29.000Z",
+  "etag": "W/\"8bdc8c823586313e6fceb9bf15e332f29a4f38409d65609de5b718a11156266e\"",
+  "fetched_at": "2026-12-19T06:34:48.148Z",
+  "tag_name": "windows-v0.2.82",
+  "name": "v0.2.82: Launcher updates",
+  "published_at": "2026-12-19T01:01:10.000Z",
   "assets": [
     {
       "name": "wipeout-windows.zip",
-      "size": 79067176,
-      "digest": "sha256:a42882eb64a622374a40b0cdfa9dced90c47d051f661cc78c2b2ebcace1f5c57",
-      "browser_download_url": "https://github.com/AbdelmoumenDeghbouche/wipeout_pc/releases/download/windows-v0.2.81/wipeout-windows.zip",
+      "size": 77360872,
+      "digest": "sha256:627e100cc7de9fe58162ac7b8e1efb94dbaf6b5edf1124259a5bbea9a2a821f2",
+      "browser_download_url": "https://github.com/AbdelmoumenDeghbouche/wipeout_pc/releases/download/windows-v0.2.82/wipeout-windows.zip",
       "platform": "windows"
     },
     {
       "name": "wipeout-x86_64.AppImage",
-      "size": 109861368,
-      "digest": "sha256:6290dc3623cf0858f49ae4f39e8bd4a6a74736d855dafe136939904a8ff1e1b9",
-      "browser_download_url": "https://github.com/AbdelmoumenDeghbouche/wipeout_pc/releases/download/windows-v0.2.81/wipeout-x86_64.AppImage",
+      "size": 109865464,
+      "digest": "sha256:9a8294847de9ae34287fe058beff7040377e63513bf82f330f855c13969323c7",
+      "browser_download_url": "https://github.com/AbdelmoumenDeghbouche/wipeout_pc/releases/download/windows-v0.2.82/wipeout-x86_64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"a164c095968b56053ce208d4d2bb521e9033be026ab468fe6a0d8ed0714a4920\"",
-    "fetched_at": "2026-12-11T07:23:56.377Z",
+    "etag": "W/\"d8568cd52eff3acb0a0bfad054cca27d6145a63e55b7bc19fe538f2b0fe717d3\"",
+    "fetched_at": "2026-12-19T06:34:48.148Z",
     "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
     "homepage": "https://github.com/AbdelmoumenDeghbouche/wipeout_pc/releases/latest",
     "license": "GPL-2.0",
@@ -36,7 +36,7 @@
       "vulkan",
       "wipeout"
     ],
-    "pushed_at": "2026-12-07T15:07:28.000Z",
+    "pushed_at": "2026-12-19T01:01:09.000Z",
     "archived": false
   }
 }

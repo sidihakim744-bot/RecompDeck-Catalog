@@ -1,7 +1,7 @@
 {
   "repository": "springah/daytona_recomp",
-  "etag": "W/\"58d61c51a374c8c02eb4892f3d427587ad8a54fc39f6c736c076d82153e94406\"",
-  "fetched_at": "2026-12-18T06:49:29.115Z",
+  "etag": "W/\"fd061736fc5c34f381ceb3e0e3d8493cf08e1f75a0ab8d577d9ef269361cd2fb\"",
+  "fetched_at": "2026-12-19T06:52:20.651Z",
   "tag_name": "v1.2.14",
   "name": "v1.2.14: no crackle on a Steam Deck, a race pauses behind the settings",
   "published_at": "2026-12-18T01:03:00.000Z",
@@ -16,14 +16,13 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"2213d88fbe5fab7fdb1eca18bb3eeb5a9f5c6d877ca576a4d2fb7801f70d20bf\"",
-    "fetched_at": "2026-12-11T07:40:39.727Z",
-    "description": "Daytona USA (Xbox 360/XBLA) static recompilation for PC, Steam Deck & macOS -- native D3D12/Vulkan renderer, no emulation at runtime",
+    "etag": "W/\"4bf7a3bd4c5de1b714577eec0a7d94271e5ea2591d2d43f7ff556fd46304ebc1\"",
+    "fetched_at": "2026-12-19T06:52:20.651Z",
+    "description": "Daytona USA (Xbox 360/XBLA) static recompilation for PC and Steam Deck / Linux -- native D3D12/Vulkan renderer, no emulation at runtime",
     "homepage": "https://github.com/springah/daytona_recomp/releases/latest",
     "license": "BSD-3-Clause",
     "topics": [
       "daytona-usa",
-      "macos",
       "recomp",
       "rexglue",
       "sega",
@@ -33,7 +32,7 @@
       "windows",
       "xbox-360"
     ],
-    "pushed_at": "2026-12-10T05:15:46.000Z",
+    "pushed_at": "2026-12-18T04:10:15.000Z",
     "archived": false
   }
 }

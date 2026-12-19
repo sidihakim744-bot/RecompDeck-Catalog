@@ -1,7 +1,7 @@
 {
   "repository": "Mauryln/Bakugan-Battle-Brawlers-PS3-recomp",
-  "etag": "W/\"89decaeec0f2fe99e800b1fe8eba85a739ee6c16c250d87fd53f0c4f3fa3fc65\"",
-  "fetched_at": "2026-12-18T06:46:51.328Z",
+  "etag": "W/\"8d1e476d776e8e7bab319b46e3af19cc416249c6191570bd4c40bf12ce9900f5\"",
+  "fetched_at": "2026-12-19T06:45:42.437Z",
   "tag_name": "v1.5.2.9",
   "name": "v1.5.2.9",
   "published_at": "2026-12-17T18:52:27.000Z",
@@ -23,9 +23,9 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"8b37739c63f5f9e13dc15061a43b2e6d87b0df8f614b6224137ec6aabf15bda2\"",
-    "fetched_at": "2026-12-11T07:34:22.833Z",
-    "description": "Native Windows x64 & Linux (AppImage/Proton) port of Bakugan: Battle Brawlers (PS3, BLES00758 PAL + BLUS30356 NTSC-U) built by static PPU+SPU recompilation — no emulator. Fully playable campaign, local multiplayer, FSR 3.1, SMAA, optional HD texture pack, keyboard/mouse, Sixaxis and per-device controller profiles.",
+    "etag": "W/\"1aa748ac6209f8e02d6dcd12700865355c4f03def039aa88b38c2cf815b02850\"",
+    "fetched_at": "2026-12-19T06:45:42.437Z",
+    "description": "Native Windows x64, Linux (AppImage/Proton) and iOS (iOS/iPadOS 17+, ARM64 + Metal) port of Bakugan: Battle Brawlers (PS3), built by static PPU+SPU recompilation — no emulator. Full campaign, local multiplayer, HD textures and Sixaxis. iOS details in the iOS repository.",
     "homepage": null,
     "license": "MIT",
     "topics": [
@@ -42,7 +42,7 @@
       "static-recompilation",
       "windows"
     ],
-    "pushed_at": "2026-12-07T19:55:53.000Z",
+    "pushed_at": "2026-12-17T18:51:38.000Z",
     "archived": false
   }
 }

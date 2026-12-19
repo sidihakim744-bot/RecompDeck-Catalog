@@ -1,7 +1,7 @@
 {
   "repository": "GTTeancum/SotE-Recomp",
-  "etag": "W/\"6dc6722b57e742cb7a180eff6956931c77ad7f63d3ba63202f0085f35f8a0a30\"",
-  "fetched_at": "2026-12-18T06:44:57.543Z",
+  "etag": "W/\"1c8664794936b0dccc8484e308e433efb01887c1e73add49d1129bb5cac2b1c1\"",
+  "fetched_at": "2026-12-19T06:41:31.138Z",
   "tag_name": "0.9.10",
   "name": "Shadows of the Empire Recompiled 0.9.10",
   "published_at": "2026-12-16T14:46:57.000Z",
@@ -11,6 +11,13 @@
       "size": 84715716,
       "digest": "sha256:8bf56f2b461c2b3a2525016dd12eb918244d902138634113efb91fc766554829",
       "browser_download_url": "https://github.com/GTTeancum/SotE-Recomp/releases/download/0.9.10/SotE-Recomp-0.9.10-original-xbox.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "SotE-Recomp-0.9.10-Xbox-Artwork-Revised.zip",
+      "size": 102959701,
+      "digest": "sha256:058abac81c3cafe79c7f8bdc23e6217f0440b12c6e4c51b4b5c0d0a3c3d360aa",
+      "browser_download_url": "https://github.com/GTTeancum/SotE-Recomp/releases/download/0.9.10/SotE-Recomp-0.9.10-Xbox-Artwork-Revised.zip",
       "platform": "windows"
     },
     {
@@ -30,13 +37,13 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"07207179c94b1edcb7dca21c4279b536528829bdf546f8f3fa7de932b74b4a43\"",
-    "fetched_at": "2026-12-11T07:30:16.996Z",
+    "etag": "W/\"aced75e6f3220f277462c316057a55017a53fccea80cce60e5ebbba35ebccae0\"",
+    "fetched_at": "2026-12-19T06:41:31.138Z",
     "description": "Playable static recompilation of Star Wars: Shadows of the Empire for Nintendo 64",
     "homepage": null,
     "license": "MIT",
     "topics": [],
-    "pushed_at": "2026-12-11T01:07:50.000Z",
+    "pushed_at": "2026-12-18T14:10:00.000Z",
     "archived": false
   }
 }

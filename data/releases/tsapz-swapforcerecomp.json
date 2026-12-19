@@ -1,30 +1,30 @@
 {
   "repository": "tsapZ/SwapForceRecomp",
   "etag": null,
-  "fetched_at": "2026-12-18T06:50:18.320Z",
-  "tag_name": "v0.10.0-beta.7",
-  "name": "Swap Force Recompiled 0.10.0-beta.7",
-  "published_at": "2026-12-18T03:06:20.000Z",
+  "fetched_at": "2026-12-19T06:54:21.063Z",
+  "tag_name": "v0.10.0-beta.8",
+  "name": "Swap Force Recompiled 0.10.0-beta.8",
+  "published_at": "2026-12-18T15:09:40.000Z",
   "assets": [
     {
-      "name": "SwapForceRecompSetup-0.10.0-beta.7.exe",
-      "size": 25258743,
-      "digest": "sha256:0311babb849271b4752bbf973ca61b2385fb8426fbf1b703f42f271e241792f7",
-      "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.10.0-beta.7/SwapForceRecompSetup-0.10.0-beta.7.exe",
+      "name": "SwapForceRecompSetup-0.10.0-beta.8.exe",
+      "size": 25275522,
+      "digest": "sha256:63933a8d8738eb194305475a4233cb27f1285f2816fb34d2c8443bb19df07324",
+      "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.10.0-beta.8/SwapForceRecompSetup-0.10.0-beta.8.exe",
       "platform": "windows"
     },
     {
       "name": "SwapForceRecomp-linux-amd64.tar.gz",
-      "size": 54475660,
-      "digest": "sha256:3e333c88281f918efa9e14c2bb7a947ed5c23902407ede92592cb6acbf7ac25e",
-      "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.10.0-beta.7/SwapForceRecomp-linux-amd64.tar.gz",
+      "size": 54486776,
+      "digest": "sha256:efac0d184edf94e4ce3cc0d004cebb553bc757718c15355d3304f0741726b3f3",
+      "browser_download_url": "https://github.com/tsapZ/SwapForceRecomp/releases/download/v0.10.0-beta.8/SwapForceRecomp-linux-amd64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"2690a8f36ae6fde81b553f59abd6a02cde6f9580776bfc5b65ef06cad722a146\"",
-    "fetched_at": "2026-12-11T07:42:38.703Z",
+    "etag": "W/\"8d0ebb2bef42ab7dbb8e9664283cc48894e0b7276ab6a526a082cbbc015d5344\"",
+    "fetched_at": "2026-12-19T06:54:21.063Z",
     "description": "Unofficial native Windows port of Skylanders: Swap Force (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
     "homepage": null,
     "license": "MIT",
@@ -38,7 +38,7 @@
       "windows",
       "xbox-360"
     ],
-    "pushed_at": "2026-12-10T09:02:49.000Z",
+    "pushed_at": "2026-12-18T15:09:39.000Z",
     "archived": false
   }
 }

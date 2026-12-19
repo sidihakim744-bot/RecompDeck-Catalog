@@ -1,7 +1,7 @@
 {
   "repository": "theweathervane/a3mx",
   "etag": null,
-  "fetched_at": "2026-12-18T06:50:04.161Z",
+  "fetched_at": "2026-12-19T06:53:49.789Z",
   "tag_name": "nightly",
   "name": "A3MX nightly 0.343.3-nightly.20261217+9d3add68",
   "published_at": "2026-12-17T07:25:13.000Z",
@@ -38,5 +38,10 @@
     "topics": [],
     "pushed_at": "2026-12-11T06:59:27.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2026-12-19T06:53:49.789Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }

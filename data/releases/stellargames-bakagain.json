@@ -1,37 +1,37 @@
 {
   "repository": "stellargames/bakagain",
   "etag": null,
-  "fetched_at": "2026-12-18T06:49:32.714Z",
-  "tag_name": "v0.11.1-beta",
-  "name": "v0.11.1-beta",
-  "published_at": "2026-12-17T07:18:21.000Z",
+  "fetched_at": "2026-12-19T06:52:28.770Z",
+  "tag_name": "v0.11.2-beta",
+  "name": "v0.11.2-beta",
+  "published_at": "2026-12-18T07:58:03.000Z",
   "assets": [
     {
-      "name": "BaK-Again-v0.11.1-beta-windows-x64.zip",
-      "size": 81261310,
-      "digest": "sha256:54b61daf09407383ce4339e6fbb28df84dad65200ce75577bc59d45e0fb94b55",
-      "browser_download_url": "https://github.com/stellargames/bakagain/releases/download/v0.11.1-beta/BaK-Again-v0.11.1-beta-windows-x64.zip",
+      "name": "BaK-Again-v0.11.2-beta-windows-x64.zip",
+      "size": 81263017,
+      "digest": "sha256:c118e5466d810371cdd552aae4cc551b2f8b0ae8eb029a9ee0cda44ca94283ae",
+      "browser_download_url": "https://github.com/stellargames/bakagain/releases/download/v0.11.2-beta/BaK-Again-v0.11.2-beta-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "BaK-Again-v0.11.1-beta-linux-x64.zip",
-      "size": 83629111,
-      "digest": "sha256:c78adb72821d3da0c0f9331c8355b45119436370f2d2ea930a0bff3ef894e322",
-      "browser_download_url": "https://github.com/stellargames/bakagain/releases/download/v0.11.1-beta/BaK-Again-v0.11.1-beta-linux-x64.zip",
+      "name": "BaK-Again-v0.11.2-beta-linux-x64.zip",
+      "size": 83631029,
+      "digest": "sha256:617de1f87590ab23c71b00a4ab992fbd71cc4478f008f04236d75cc3d701dac7",
+      "browser_download_url": "https://github.com/stellargames/bakagain/releases/download/v0.11.2-beta/BaK-Again-v0.11.2-beta-linux-x64.zip",
       "platform": "linux"
     },
     {
-      "name": "BaK-Again-v0.11.1-beta.apk",
-      "size": 78370404,
-      "digest": "sha256:3d222b4cb26750822d1d88ff266a91cfb64dd9c12095a5ea10c050d44587a18c",
-      "browser_download_url": "https://github.com/stellargames/bakagain/releases/download/v0.11.1-beta/BaK-Again-v0.11.1-beta.apk",
+      "name": "BaK-Again-v0.11.2-beta.apk",
+      "size": 78367108,
+      "digest": "sha256:b5a4ce581751510b453c05a1c34b18ccf411b8d1952ca8816ebe659f24d14bbb",
+      "browser_download_url": "https://github.com/stellargames/bakagain/releases/download/v0.11.2-beta/BaK-Again-v0.11.2-beta.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"dc0416de1c1c4d743f15438b5c70f12ff15bec7e1bd26beb4d10705edd5ef052\"",
-    "fetched_at": "2026-12-11T07:40:47.334Z",
+    "etag": "W/\"ec579a478e2c813d4841020e3294f8286576c938e715250b0a9dc70265a2ac38\"",
+    "fetched_at": "2026-12-19T06:52:28.770Z",
     "description": "A modern, moddable remake of the 1993 role-playing game Betrayal at Krondor, built in Unity. It runs the original game's story, world, rules and art from your own copy of the game, and plays on Windows, Linux and Android.",
     "homepage": "https://bakagain.org",
     "license": "MIT",
@@ -41,7 +41,7 @@
       "modding",
       "open-source"
     ],
-    "pushed_at": "2026-12-11T07:30:56.000Z",
+    "pushed_at": "2026-12-18T19:49:07.000Z",
     "archived": false
   }
 }

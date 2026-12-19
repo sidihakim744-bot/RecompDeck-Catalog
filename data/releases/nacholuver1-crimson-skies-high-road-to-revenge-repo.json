@@ -1,23 +1,23 @@
 {
   "repository": "nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo",
-  "etag": "W/\"8ad621daca96e1592c8bec22b540e57861651ad01c15db3ade3885d6cf3f228e\"",
-  "fetched_at": "2026-12-18T06:47:22.210Z",
-  "tag_name": "v1.24.0",
-  "name": "1.24.0: VR headset support (experimental)",
-  "published_at": "2026-12-17T23:55:21.000Z",
+  "etag": "W/\"a440a9b79bbbe30d04bd9e427c750cca02c15143671d1a594dbba430c36df410\"",
+  "fetched_at": "2026-12-19T06:47:02.481Z",
+  "tag_name": "v1.24.1",
+  "name": "1.24.1: VR head-turn stutter and reticle fixes",
+  "published_at": "2026-12-19T01:05:48.000Z",
   "assets": [
     {
-      "name": "CrimsonSkiesRecomp-1.24.0-win64.zip",
-      "size": 63717087,
-      "digest": "sha256:1bc0b6a2fcbdbdec9b19ad072fabd72aa9f8e889a0ee9f06fee94e925b475c12",
-      "browser_download_url": "https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo/releases/download/v1.24.0/CrimsonSkiesRecomp-1.24.0-win64.zip",
+      "name": "CrimsonSkiesRecomp-1.24.1-win64.zip",
+      "size": 77318000,
+      "digest": "sha256:eab58d30c9d45e040664a190f28374a6e2486deffeac8a63fca93326d1aec40b",
+      "browser_download_url": "https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo/releases/download/v1.24.1/CrimsonSkiesRecomp-1.24.1-win64.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"31c9823967f2683aad77c5cff413677204ce6b127c8155f13d4b5556f60fb4ae\"",
-    "fetched_at": "2026-12-11T07:35:42.758Z",
+    "etag": "W/\"cc5b02e896cbeff55c09e9e1b8f3b1756644b8bf3821352199e94259ae1ac1b7\"",
+    "fetched_at": "2026-12-19T06:47:02.481Z",
     "description": "Native Windows port of Crimson Skies: High Road to Revenge (original Xbox) via static recompilation with Xbox XBE Recomp. 30-240 fps, launcher, FXAA. No emulator, no game data: bring your own disc.",
     "homepage": "https://recomplauncher.com/game/crimson-skies-high-road-to-revenge-repo",
     "license": "MIT",
@@ -30,7 +30,7 @@
       "static-recompilation",
       "xbox"
     ],
-    "pushed_at": "2026-12-07T22:06:03.000Z",
+    "pushed_at": "2026-12-19T01:04:10.000Z",
     "archived": false
   }
 }

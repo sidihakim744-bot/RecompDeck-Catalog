@@ -1,49 +1,49 @@
 {
   "repository": "tmcleroy/soulcalibur2-recomp",
-  "etag": "W/\"a20f706f056d26303b7517171c0e9689d5313b48d40ee2986f9c14c985af5ee3\"",
-  "fetched_at": "2026-12-18T06:50:11.041Z",
-  "tag_name": "v1.4.0",
-  "name": "v1.4.0",
-  "published_at": "2026-12-16T20:01:11.000Z",
+  "etag": "W/\"50751e259adff85fb6ecff7cebd44ffe3d70751dbd9508e1bff6ab404ba13aa2\"",
+  "fetched_at": "2026-12-19T06:54:05.429Z",
+  "tag_name": "v1.4.1",
+  "name": "v1.4.1",
+  "published_at": "2026-12-18T21:51:56.000Z",
   "assets": [
     {
       "name": "Soulcalibur2Recomp-windows-x64.zip",
-      "size": 28172310,
-      "digest": "sha256:9603efe0fb3e4ee354e13e0dc7e5f4dcfdd57565188b8800d51f5e736390e9ae",
-      "browser_download_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.0/Soulcalibur2Recomp-windows-x64.zip",
+      "size": 28334244,
+      "digest": "sha256:930fa906bcc3584d0bf4f3891ab4fad75bf0792f4c0b3f482172c1aee2160c98",
+      "browser_download_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.1/Soulcalibur2Recomp-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Soulcalibur2Recomp-linux-x86_64.tar.gz",
-      "size": 35275253,
-      "digest": "sha256:8560ca31dc863824befe8d773589c4268dfe7014b4e70a3a0c04f5f688c84e58",
-      "browser_download_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.0/Soulcalibur2Recomp-linux-x86_64.tar.gz",
+      "size": 35435692,
+      "digest": "sha256:20d98df6b25fa49d49f121daffe41a1274a036b82be79b1896848c0a63b2ee4e",
+      "browser_download_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.1/Soulcalibur2Recomp-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "Soulcalibur2Recomp-macOS.zip",
-      "size": 24826775,
-      "digest": "sha256:dfddbf828965e8017e7859572f7a4903fb7f587468c7f2614ac49834d02c7585",
-      "browser_download_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.0/Soulcalibur2Recomp-macOS.zip",
+      "size": 24944332,
+      "digest": "sha256:849f6840638c028c46058746e9ad202454028121efed83357e1e108b421854a5",
+      "browser_download_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.1/Soulcalibur2Recomp-macOS.zip",
       "platform": "macos"
     },
     {
       "name": "Soulcalibur2Recomp-android.apk",
-      "size": 24355342,
-      "digest": "sha256:1b206a11163f9bf25754a7a14442580be7c0b7a6dd68286b473f97b5aeefe88b",
-      "browser_download_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.0/Soulcalibur2Recomp-android.apk",
+      "size": 24478706,
+      "digest": "sha256:83286335127b50ab68f96eb65e854a754e61bd0a13a1161e2e60f434e1edab02",
+      "browser_download_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.1/Soulcalibur2Recomp-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"3332c32936ea06976e3e5f19e46f5a8ac79412814b05055795d87e76325c2cfc\"",
-    "fetched_at": "2026-12-11T07:42:23.298Z",
+    "etag": "W/\"8deeb6d4b22541ac3d07a63d364152cffcf0ba449ce3587b535d1a3f80e4b341\"",
+    "fetched_at": "2026-12-19T06:54:05.429Z",
     "description": "Soulcalibur II (Xbox) as a native port for macOS, Linux/Steam Deck and Windows, with Link and Heihachi from your own discs",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-10T07:40:28.000Z",
+    "pushed_at": "2026-12-19T03:06:58.000Z",
     "archived": false
   }
 }

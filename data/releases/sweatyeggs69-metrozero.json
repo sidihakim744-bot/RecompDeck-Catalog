@@ -1,20 +1,42 @@
 {
   "repository": "sweatyeggs69/MetroZero",
-  "etag": "W/\"3dda9aa7296e24c5573cc7aad1bb332002ed8de0cf9882a57604738f4bdc084f\"",
-  "fetched_at": "2026-12-18T06:49:40.174Z",
+  "etag": "W/\"faf0602eb9eb4bffe0a3aa3b2b2c197b60ad1c50321cf49201c973903a73425e\"",
+  "fetched_at": "2026-12-19T06:52:46.736Z",
   "tag_name": "v1.8.0",
   "name": "v1.8.0",
   "published_at": "2026-12-16T20:06:55.000Z",
-  "assets": [],
+  "assets": [
+    {
+      "name": "MetroZero-1.8.0-Windows-x64.exe",
+      "size": 5525504,
+      "digest": "sha256:64bc7f63d2049f90c62b77c2efc547c3e9e79f6ff5e21acc05c55d91b7242b1c",
+      "browser_download_url": "https://github.com/sweatyeggs69/MetroZero/releases/download/v1.8.0/MetroZero-1.8.0-Windows-x64.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "MetroZero-1.8.0-Linux-x64.AppImage",
+      "size": 4184568,
+      "digest": "sha256:13a4a6aac238945f0f01f6c9bf955fed1e3564582c53f81b650e974b57331605",
+      "browser_download_url": "https://github.com/sweatyeggs69/MetroZero/releases/download/v1.8.0/MetroZero-1.8.0-Linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "MetroZero-1.8.0-macOS.dmg",
+      "size": 5898629,
+      "digest": "sha256:05e1435e1707d5ea5d136927fb3aaf322d7fd428b281e9bac87ed9ac791ce3c9",
+      "browser_download_url": "https://github.com/sweatyeggs69/MetroZero/releases/download/v1.8.0/MetroZero-1.8.0-macOS.dmg",
+      "platform": "macos"
+    }
+  ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"f82e230ae7e6075394f6306941ede281406fdca8d9fb7b5a56b2ca7490038619\"",
-    "fetched_at": "2026-12-11T07:41:04.896Z",
+    "etag": "W/\"10052c7cc819f45a81b3eb09d10c0f692226a75e8200c861ebb21ccb6df9c70d\"",
+    "fetched_at": "2026-12-19T06:52:46.736Z",
     "description": "Play Metroid Zero Mission natively on Windows, macOS and Linux",
     "homepage": null,
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-07T21:29:02.000Z",
+    "pushed_at": "2026-12-16T20:06:54.000Z",
     "archived": false
   }
 }

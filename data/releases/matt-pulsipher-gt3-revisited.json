@@ -1,49 +1,49 @@
 {
   "repository": "matt-pulsipher/GT3-revisited",
-  "etag": "W/\"e50b9397833ad18b66caaabc3d463fe1f5239e2b15abc4e3f268912edc59ef6c\"",
-  "fetched_at": "2026-12-18T06:46:48.540Z",
-  "tag_name": "v0.9.6",
-  "name": "GT3 Revisited v0.9.6",
-  "published_at": "2026-12-12T23:36:25.000Z",
+  "etag": "W/\"70da88440e2e9fdbc6e3bd73ec7e4ba9c7cc9d4640d7fcc5fb11ae3817a5f796\"",
+  "fetched_at": "2026-12-19T06:45:35.452Z",
+  "tag_name": "v0.9.7",
+  "name": "GT3 Revisited v0.9.7",
+  "published_at": "2026-12-19T04:14:10.000Z",
   "assets": [
     {
       "name": "gt3r-windows-x64.zip",
-      "size": 10988380,
-      "digest": "sha256:54d0a931d3bb988c3c8739fb3b5a00895b8bee5070dbdf0525867e59ba371294",
-      "browser_download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.6/gt3r-windows-x64.zip",
+      "size": 11627701,
+      "digest": "sha256:b2c57ddf3dcd4b70457686ae858e409b488286eeb68c5d9aedf699ee0cdd8bb0",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.7/gt3r-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "gt3r-linux-x86_64.tar.gz",
-      "size": 14755556,
-      "digest": "sha256:1d6502c524bc8fcc3b0c50be922d9f6eb0b93c44f1c0d0240af68c101b7e4c96",
-      "browser_download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.6/gt3r-linux-x86_64.tar.gz",
+      "size": 16124501,
+      "digest": "sha256:7e11ab9a1d8845823fd2f5755fe704465924da3a1b55912721e0c8edcdbcea97",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.7/gt3r-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "gt3r-macos-arm64.zip",
-      "size": 11092352,
-      "digest": "sha256:5a3470ddaa63482f377d1c391a746e0e948506cec68d7950dfc5335f6dc2133f",
-      "browser_download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.6/gt3r-macos-arm64.zip",
+      "size": 12325714,
+      "digest": "sha256:066f9890ab072476560b667339d6e30362cf48a5752f91efe01256c70f907368",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.7/gt3r-macos-arm64.zip",
       "platform": "macos"
     },
     {
       "name": "gt3r-android.apk",
-      "size": 32813453,
-      "digest": "sha256:eebc4fc1a4d5b56a134a5e7045cb4c25742a8fe9be8ac038e827bd49bb8c9299",
-      "browser_download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.6/gt3r-android.apk",
+      "size": 36888605,
+      "digest": "sha256:94f7a7a290eaca8e62c43ac3bbba81a037cc6c16c14865b61deb4f4f6ea30b9b",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.7/gt3r-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"881552aed755f27d783e9129c52a0818b86ccd40c127d96531a7d52c560be2c6\"",
-    "fetched_at": "2026-12-11T07:34:15.988Z",
+    "etag": "W/\"f9b16a4757ac5d1af6ac6f9579bb69e940abd1add142d97476f1466f431f694a\"",
+    "fetched_at": "2026-12-19T06:45:35.452Z",
     "description": "Gran Turismo 3 A-Spec engine reimplementation for modern platforms (bring your own disc)",
     "homepage": null,
     "license": "MIT",
     "topics": [],
-    "pushed_at": "2026-12-11T07:10:33.000Z",
+    "pushed_at": "2026-12-19T05:37:54.000Z",
     "archived": false
   }
 }

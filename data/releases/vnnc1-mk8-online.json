@@ -1,30 +1,30 @@
 {
   "repository": "Vnnc1/MK8-online",
-  "etag": "W/\"40e9a379ccb548ce5966073f9ceb84d0b5eb06d7a936821f5b9216a2e2aeacdd\"",
-  "fetched_at": "2026-12-18T06:50:34.269Z",
-  "tag_name": "v0.8.0",
-  "name": "MK8-online 0.8.0 — Infinity online enters testing, steadier graphics and FPS on older PCs, Rustendo on the horizon",
-  "published_at": "2026-12-16T17:19:29.000Z",
+  "etag": "W/\"ebcc2c6afb1d3dcccdca618fac66fc91b7a4dd228d0d4f3c78c9584fa3836582\"",
+  "fetched_at": "2026-12-19T06:55:00.729Z",
+  "tag_name": "v0.8.1",
+  "name": "MK8-online 0.8.1 — Two online servers, graphics presets for weaker PCs and a native F1 menu",
+  "published_at": "2026-12-18T22:26:19.000Z",
   "assets": [
     {
-      "name": "MK8-online-0.8.0-windows-x64-portable.zip",
-      "size": 54238726,
-      "digest": "sha256:cff4b345739f786de7471d9e30a45808b5f46ac1893eccc6286494c2ccf7958a",
-      "browser_download_url": "https://github.com/Vnnc1/MK8-online/releases/download/v0.8.0/MK8-online-0.8.0-windows-x64-portable.zip",
+      "name": "MK8-online-0.8.1-windows-x64-portable.zip",
+      "size": 54467390,
+      "digest": "sha256:3fbf08bf6bd9b8d7b0d18a8af95b2cb0477390260ecaa067f69be12bf46266e4",
+      "browser_download_url": "https://github.com/Vnnc1/MK8-online/releases/download/v0.8.1/MK8-online-0.8.1-windows-x64-portable.zip",
       "platform": "windows"
     },
     {
-      "name": "MK8-online-0.8.0-linux-x86_64.AppImage",
-      "size": 49637880,
-      "digest": "sha256:ab5d4828e63cc7ead2bd4fd0087439dd1b83c2a02ccf4759ad21fb75b16b11bb",
-      "browser_download_url": "https://github.com/Vnnc1/MK8-online/releases/download/v0.8.0/MK8-online-0.8.0-linux-x86_64.AppImage",
+      "name": "MK8-online-0.8.1-linux-x86_64.AppImage",
+      "size": 49814008,
+      "digest": "sha256:9009a7009f6203af41a49f37ae703f811b750825478f9fa2fedb44d4de37b9d0",
+      "browser_download_url": "https://github.com/Vnnc1/MK8-online/releases/download/v0.8.1/MK8-online-0.8.1-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"a8af63135fe3d9fc3ce825011ae9727781bf741622a1d3633961e7b47205836d\"",
-    "fetched_at": "2026-12-11T07:43:17.129Z",
+    "etag": "W/\"c8f645f2e61083390e42462c6636b91a61d96340fd2004f8a579df731d606f70\"",
+    "fetched_at": "2026-12-19T06:55:00.729Z",
     "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "homepage": null,
     "license": "GPL-3.0",
@@ -38,7 +38,7 @@
       "static-recompilation",
       "windows"
     ],
-    "pushed_at": "2026-12-08T00:30:43.000Z",
+    "pushed_at": "2026-12-19T00:50:15.000Z",
     "archived": false
   }
 }

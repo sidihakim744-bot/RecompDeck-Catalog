@@ -1,30 +1,30 @@
 {
   "repository": "tsapZ/TrapTeamRecomp",
   "etag": null,
-  "fetched_at": "2026-12-18T06:50:18.907Z",
-  "tag_name": "v0.11.0-beta.1",
-  "name": "Trap Team Recompiled 0.11.0-beta.1",
-  "published_at": "2026-12-18T03:06:28.000Z",
+  "fetched_at": "2026-12-19T06:54:21.901Z",
+  "tag_name": "v0.11.0-beta.2",
+  "name": "Trap Team Recompiled 0.11.0-beta.2",
+  "published_at": "2026-12-18T15:09:49.000Z",
   "assets": [
     {
-      "name": "TrapTeamRecompSetup-0.11.0-beta.1.exe",
-      "size": 27660444,
-      "digest": "sha256:e7c139cba0ed94dba41814d0025582080d7e58a8ab1389c6a7b69ba78cd1d64c",
-      "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.11.0-beta.1/TrapTeamRecompSetup-0.11.0-beta.1.exe",
+      "name": "TrapTeamRecompSetup-0.11.0-beta.2.exe",
+      "size": 27689943,
+      "digest": "sha256:13523106c390b2f3689690b97efccf7e94df485f962bd563ab1e5466dfcd8b9d",
+      "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.11.0-beta.2/TrapTeamRecompSetup-0.11.0-beta.2.exe",
       "platform": "windows"
     },
     {
       "name": "TrapTeamRecomp-linux-amd64.tar.gz",
-      "size": 60229879,
-      "digest": "sha256:8aa2c99049da0f69cadaf86bbcbb0cd27da85a880b14cf6cba2e01c4a3966baa",
-      "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.11.0-beta.1/TrapTeamRecomp-linux-amd64.tar.gz",
+      "size": 60245662,
+      "digest": "sha256:eb661080f5867fb96b59fd68925db2964ea8faeae5250418a0028436db28b992",
+      "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.11.0-beta.2/TrapTeamRecomp-linux-amd64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"91ededee01650727494490d28632e3267a0e3c0aa5e42bb532c55dacea27cdf3\"",
-    "fetched_at": "2026-12-11T07:42:39.588Z",
+    "etag": "W/\"4375ac5e6baed9dcd512f8ae09fd52aa993da1cf50e3a0a843180f26132908db\"",
+    "fetched_at": "2026-12-19T06:54:21.901Z",
     "description": "Unofficial native Windows port of Skylanders: Trap Team (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
     "homepage": null,
     "license": "MIT",
@@ -38,7 +38,7 @@
       "windows",
       "xbox-360"
     ],
-    "pushed_at": "2026-12-10T09:02:56.000Z",
+    "pushed_at": "2026-12-18T15:09:49.000Z",
     "archived": false
   }
 }

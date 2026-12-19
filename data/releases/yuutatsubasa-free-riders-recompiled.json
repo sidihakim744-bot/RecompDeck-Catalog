@@ -1,44 +1,44 @@
 {
   "repository": "YuutaTsubasa/Free-Riders-Recompiled",
-  "etag": "W/\"d29a72290e107e851323dfa18ad0d840cae86895fe5d86aea23a17940855ee56\"",
-  "fetched_at": "2026-12-18T06:50:56.331Z",
-  "tag_name": "v0.10.81",
-  "name": "v0.10.81 — Grand Prix fixes",
-  "published_at": "2026-12-17T23:21:13.000Z",
+  "etag": "W/\"da9a3d440ee874ed5f5d5d2b9481db75009a2bea4a0fdc2a33bce72b2c37a182\"",
+  "fetched_at": "2026-12-19T06:55:56.625Z",
+  "tag_name": "v0.10.82",
+  "name": "v0.10.82 — Bike tricks on a pad",
+  "published_at": "2026-12-18T18:42:35.000Z",
   "assets": [
     {
-      "name": "FreeRidersRecompiled-0.10.81-windows-x64.zip",
-      "size": 69206733,
-      "digest": "sha256:0a130c7f978cb83c01100f3beeea099da7194478acecdc937c31d685bc3fa8f2",
-      "browser_download_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-windows-x64.zip",
+      "name": "FreeRidersRecompiled-0.10.82-windows-x64.zip",
+      "size": 69210050,
+      "digest": "sha256:caf6b35b6e5e07f963c713a4a4c5ed6552f41a72a515bd533b432f51ce2540d5",
+      "browser_download_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "FreeRidersRecompiled-0.10.81-linux-x64.tar.gz",
-      "size": 61925541,
-      "digest": "sha256:2752d4a4595514c5cb27bcfd27dac355d113b5e8f56a0aade5d2000f47e48777",
-      "browser_download_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-linux-x64.tar.gz",
+      "name": "FreeRidersRecompiled-0.10.82-linux-x64.tar.gz",
+      "size": 61930802,
+      "digest": "sha256:7a89ae175497075da6c999630796af6438ad10659fc193844510007ef0232654",
+      "browser_download_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "FreeRidersRecompiled-0.10.81-macos-arm64.zip",
-      "size": 47589935,
-      "digest": "sha256:c7382ddf782499d1ee338e205cbaa07fe1dc7083d6fb122303915f6b35c03117",
-      "browser_download_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-macos-arm64.zip",
+      "name": "FreeRidersRecompiled-0.10.82-macos-arm64.zip",
+      "size": 47594185,
+      "digest": "sha256:5d8b212dfb38c6d2ed0de53d26a55779616054c67bbc69a40f438a1390c446e8",
+      "browser_download_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-macos-arm64.zip",
       "platform": "macos"
     },
     {
-      "name": "FreeRidersRecompiled-0.10.81-android10-arm64.apk",
+      "name": "FreeRidersRecompiled-0.10.82-android10-arm64.apk",
       "size": 104605092,
-      "digest": "sha256:453c147ea2f17392ad7bd094bdf6bb919d30668e58552b1b778c5419515fafd4",
-      "browser_download_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-android10-arm64.apk",
+      "digest": "sha256:1eb64d57341992e03a8736787665a36aaca85363ac07ae22c76eb850154b990a",
+      "browser_download_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-android10-arm64.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"d2cc7a75a2948fc8857afa89035e9cebc7e702fa78f38d111edf2c6863b7979e\"",
-    "fetched_at": "2026-12-11T13:15:54.278Z",
+    "etag": "W/\"ca41baff0a34c5a2ebe706346a76add9895f4cfc29ac39adb4fc023248864df9\"",
+    "fetched_at": "2026-12-19T06:55:56.625Z",
     "description": "Unofficial static recompilation of Sonic Free Riders for Windows, Linux and Android, with controller/keyboard support, custom VRM avatars, and Kinect v1, Kinect v2 (experimental) and webcam motion controls on Windows.",
     "homepage": null,
     "license": "GPL-3.0",
@@ -52,7 +52,7 @@
       "vulkan",
       "xbox360"
     ],
-    "pushed_at": "2026-12-10T08:32:59.000Z",
+    "pushed_at": "2026-12-18T18:56:43.000Z",
     "archived": false
   }
 }

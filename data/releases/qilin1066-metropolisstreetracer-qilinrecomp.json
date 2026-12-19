@@ -1,37 +1,44 @@
 {
   "repository": "Qilin1066/MetropolisStreetRacer--QilinRecomp",
-  "etag": "W/\"05277b3214955648ae956c939e48d01c9bed1d0c2770e595db6da79d827684d7\"",
-  "fetched_at": "2026-12-18T06:48:23.653Z",
-  "tag_name": "v0.14.0",
-  "name": "Metropolis Street Racer QilinRecomp 0.14.0",
-  "published_at": "2026-12-17T20:52:28.000Z",
+  "etag": "W/\"8ff873670989aebc3a374843d03d8097f32873483988b63ce56ed94973bc88e3\"",
+  "fetched_at": "2026-12-19T06:49:34.916Z",
+  "tag_name": "v0.14.3",
+  "name": "Metropolis Street Racer QilinRecomp 0.14.3",
+  "published_at": "2026-12-18T19:51:48.000Z",
   "assets": [
     {
-      "name": "MetropolisStreetRacer--QilinRecomp-0.14.0-windows-x64.zip",
-      "size": 84969503,
-      "digest": "sha256:39684e7e25f4076f65ddf90242927f9a77a10da85ceef138fad060875c5dc5c6",
-      "browser_download_url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/download/v0.14.0/MetropolisStreetRacer--QilinRecomp-0.14.0-windows-x64.zip",
+      "name": "MetropolisStreetRacer--QilinRecomp-0.14.3-windows-x64.zip",
+      "size": 85143341,
+      "digest": "sha256:177edc3b9c464d446f1c32bc13743194a2ee1cf736bacb103732b4cc6945b5ee",
+      "browser_download_url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/download/v0.14.3/MetropolisStreetRacer--QilinRecomp-0.14.3-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "MetropolisStreetRacer--QilinRecomp-0.14.0-linux-arm64.tar.gz",
-      "size": 102388967,
-      "digest": "sha256:279acdba6e4218284257f9b0da7002bc2491fed7efa6f6cea1b3f2c1b13086bc",
-      "browser_download_url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/download/v0.14.0/MetropolisStreetRacer--QilinRecomp-0.14.0-linux-arm64.tar.gz",
+      "name": "MetropolisStreetRacer--QilinRecomp-0.14.3-linux-arm64.tar.gz",
+      "size": 102622149,
+      "digest": "sha256:1f59fa2004f3baf0f397524738ad1ad07ba25d100e5f8ef9cd59567227fa1ef2",
+      "browser_download_url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/download/v0.14.3/MetropolisStreetRacer--QilinRecomp-0.14.3-linux-arm64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "MetropolisStreetRacer--QilinRecomp-0.14.0-linux-x86_64.tar.gz",
-      "size": 106080118,
-      "digest": "sha256:ee9eb0ccde5aab0d76bde7cb7a70db9b8e018a6f1816e24d7ff0215c2f7e073c",
-      "browser_download_url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/download/v0.14.0/MetropolisStreetRacer--QilinRecomp-0.14.0-linux-x86_64.tar.gz",
+      "name": "MetropolisStreetRacer--QilinRecomp-0.14.3-linux-x86_64.tar.gz",
+      "size": 106317558,
+      "digest": "sha256:a41f20e7e0ca6a18c7edfd6c3f690313b9b0a92fe6294a9a39369b58e85d365a",
+      "browser_download_url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/download/v0.14.3/MetropolisStreetRacer--QilinRecomp-0.14.3-linux-x86_64.tar.gz",
       "platform": "linux"
+    },
+    {
+      "name": "MetropolisStreetRacer--QilinRecomp-0.14.3-macos.dmg",
+      "size": 23948037,
+      "digest": "sha256:39d1a92d3159042cdb367a5e29ba6c07976e263be96f0a853624bd91f8faf8d9",
+      "browser_download_url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/download/v0.14.3/MetropolisStreetRacer--QilinRecomp-0.14.3-macos.dmg",
+      "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"dced13ff5ca5a1659f74d920cd70ee76695bb30d84b3c740725b23695438b91f\"",
-    "fetched_at": "2026-12-11T13:16:16.868Z",
+    "etag": "W/\"79355f304b85e5835255f9ea742d46fa09e604dc2b6800b73985c25068af1b52\"",
+    "fetched_at": "2026-12-19T06:49:34.916Z",
     "description": "Native PC, Mac, Linux and iPad/iPhone port of Metropolis Street Racer (Dreamcast) by static recompilation: races at 60 fps and beyond, up to 8x resolution, MSAA, SMAA, FSR 1.",
     "homepage": null,
     "license": null,
@@ -45,7 +52,7 @@
       "static-recompilation",
       "vulkan"
     ],
-    "pushed_at": "2026-12-11T11:12:20.000Z",
+    "pushed_at": "2026-12-18T17:54:58.000Z",
     "archived": false
   }
 }

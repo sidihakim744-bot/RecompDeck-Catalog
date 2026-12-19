@@ -1,49 +1,20 @@
 {
   "repository": "Arkana-Mechanika-Studios/wizards-and-warriors-enhanced",
-  "etag": "W/\"91417380b539ec4def43e6ced55779e5c297c2a92c80cac3399e0f5c240603fd\"",
-  "fetched_at": "2026-12-18T06:42:33.562Z",
-  "tag_name": "v1.1.2",
-  "name": "Wizards & Warriors Enhanced 1.1.2",
-  "published_at": "2026-12-12T20:45:43.000Z",
-  "assets": [
-    {
-      "name": "WizardsAndWarriorsEnhanced-1.1.2-win-x64.zip",
-      "size": 39457012,
-      "digest": "sha256:3d0f6d8599e15ab02ff9e8111928e5a205d7c422ea98915000cf50af5efdefea",
-      "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/wizards-and-warriors-enhanced/releases/download/v1.1.2/WizardsAndWarriorsEnhanced-1.1.2-win-x64.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "WizardsAndWarriorsEnhanced-Workshop-1.1.2-win-x64.zip",
-      "size": 49847221,
-      "digest": "sha256:2b6d66339583af8fe229f5204bf78fefb21148fb64a23fee2ec5c176b8981158",
-      "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/wizards-and-warriors-enhanced/releases/download/v1.1.2/WizardsAndWarriorsEnhanced-Workshop-1.1.2-win-x64.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "WizardsAndWarriorsEnhanced-1.1.2-linux-x64.tar.gz",
-      "size": 39294768,
-      "digest": "sha256:d9986379201bd103827e385471b9c738e2d0bb661b04e6caf12664ed1b97b4fc",
-      "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/wizards-and-warriors-enhanced/releases/download/v1.1.2/WizardsAndWarriorsEnhanced-1.1.2-linux-x64.tar.gz",
-      "platform": "linux"
-    },
-    {
-      "name": "WizardsAndWarriorsEnhanced-Workshop-1.1.2-linux-x64.tar.gz",
-      "size": 47670695,
-      "digest": "sha256:273980579502b13bbd5750f9ec17925c0a1452d440f86ac184886ba7e4231a0f",
-      "browser_download_url": "https://github.com/Arkana-Mechanika-Studios/wizards-and-warriors-enhanced/releases/download/v1.1.2/WizardsAndWarriorsEnhanced-Workshop-1.1.2-linux-x64.tar.gz",
-      "platform": "linux"
-    }
-  ],
+  "etag": "W/\"0bbfd840108c18d87fc7a5bc8e824577f51a1299b2d63778f23314931baf4ca7\"",
+  "fetched_at": "2026-12-19T06:36:10.575Z",
+  "tag_name": "v1.2.0",
+  "name": "Deep7 1.2.0",
+  "published_at": "2026-12-18T19:12:24.000Z",
+  "assets": [],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"c67cef241d777ef1e5e0973925ae32a2566566e74684945466c39010539a2fec\"",
-    "fetched_at": "2026-12-11T07:25:14.219Z",
-    "description": "An enhanced rewrite of Wizards & Warriors (2000) in C# — needs your own copy of the game",
+    "etag": "W/\"fdf220ad236aaaa80001524fd613c9f09846b909ea3040a992cd25536f67a72a\"",
+    "fetched_at": "2026-12-19T06:36:10.575Z",
+    "description": "Deep7 is an enhanced C# rewrite of Wizards & Warriors (2000). Play solo or try experimental LAN co-op for 2–6 players with shared campaigns. Requires your own copy of the game.",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-10T17:30:14.000Z",
+    "pushed_at": "2026-12-18T19:12:23.000Z",
     "archived": false
   }
 }

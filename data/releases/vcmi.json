@@ -1,7 +1,7 @@
 {
   "repository": "vcmi/vcmi",
-  "etag": "W/\"9cb41a51369928471a895383a6c728faa8ae5dcbcd560ea48534e31ca9c51b05\"",
-  "fetched_at": "2026-12-18T06:50:27.328Z",
+  "etag": "W/\"c1b82592973f501bb84921b9da5b970493768fd19e42758fa7a2d40714237fd6\"",
+  "fetched_at": "2026-12-19T06:54:43.158Z",
   "tag_name": "1.7.5",
   "name": "VCMI 1.7.5",
   "published_at": "2026-08-15T12:02:44.000Z",
@@ -37,8 +37,8 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"fd826bcb9b1accaee88728cf8d63ed0c2b592c63913ecd0cb716ade75fb17e15\"",
-    "fetched_at": "2026-12-11T07:42:59.384Z",
+    "etag": "W/\"10a46617e035743ac49bb47e248a3aec759443507e3aa5d160894e9c021ff1f9\"",
+    "fetched_at": "2026-12-19T06:54:43.158Z",
     "description": "Open-source engine for Heroes of Might and Magic III",
     "homepage": "https://vcmi.eu/",
     "license": "GPL-2.0",
@@ -52,9 +52,10 @@
       "linux",
       "macos",
       "sdl2",
+      "sdl3",
       "windows"
     ],
-    "pushed_at": "2026-12-11T07:19:53.000Z",
+    "pushed_at": "2026-12-18T13:25:30.000Z",
     "archived": false
   }
 }

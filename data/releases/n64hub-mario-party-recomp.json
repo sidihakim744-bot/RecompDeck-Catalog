@@ -1,35 +1,35 @@
 {
   "repository": "n64hub/mario-party-recomp",
-  "etag": "W/\"588da656664b6c2c1c09d9db35883de1c9b7251b9a7343d87b5a1a3b83d86816\"",
-  "fetched_at": "2026-12-18T06:47:19.885Z",
-  "tag_name": "v0.2.98",
-  "name": "Mario Party: Recompiled v0.2.98",
-  "published_at": "2026-12-18T06:11:02.000Z",
+  "etag": "W/\"a8cab7fc2dbf197b5d6d5e93ef3a25409f0cc443c72978c3017de51ddd0e7822\"",
+  "fetched_at": "2026-12-19T06:46:56.460Z",
+  "tag_name": "v0.2.100",
+  "name": "Mario Party: Recompiled v0.2.100",
+  "published_at": "2026-12-19T05:21:07.000Z",
   "assets": [
     {
-      "name": "MarioPartyRecompiled-v0.2.98-windows-x64.zip",
-      "size": 25012361,
-      "digest": "sha256:af6173cbcf38c67576e9afd094b6d04bbf7d4fd761d060d29f68529cc2e435ba",
-      "browser_download_url": "https://github.com/n64hub/mario-party-recomp/releases/download/v0.2.98/MarioPartyRecompiled-v0.2.98-windows-x64.zip",
+      "name": "MarioPartyRecompiled-v0.2.100-windows-x64.zip",
+      "size": 25292578,
+      "digest": "sha256:f289001286c31b6d9f2ba9d294fd81edb8a9464d3f837981d53046bfffe9b4db",
+      "browser_download_url": "https://github.com/n64hub/mario-party-recomp/releases/download/v0.2.100/MarioPartyRecompiled-v0.2.100-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "MarioPartyRecompiled-v0.2.98-linux-x64.tar.gz",
-      "size": 16634054,
-      "digest": "sha256:6972fb0e88150908ce6f273fd2488e4c332af926ac786c9198b310165eddfc96",
-      "browser_download_url": "https://github.com/n64hub/mario-party-recomp/releases/download/v0.2.98/MarioPartyRecompiled-v0.2.98-linux-x64.tar.gz",
+      "name": "MarioPartyRecompiled-v0.2.100-linux-x64.tar.gz",
+      "size": 16929780,
+      "digest": "sha256:e23cc7518fe872d4678ce753e9121f3a37030583064183da8fbd1eadd8cc8e41",
+      "browser_download_url": "https://github.com/n64hub/mario-party-recomp/releases/download/v0.2.100/MarioPartyRecompiled-v0.2.100-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"46cdee95e93e35e13525e1ea47dd9b8c31c7b6deca788ede43148b96518539ca\"",
-    "fetched_at": "2026-12-11T07:35:36.913Z",
+    "etag": "W/\"4ec95b447e59b7e4d064f5985ecaedb6c580f6553c8a2d33e88798041c9e5112\"",
+    "fetched_at": "2026-12-19T06:46:56.460Z",
     "description": "AI-written static recompilation of Mario Party (N64, USA) for PC and the web. Bring your own ROM.",
     "homepage": "https://n64hub.com/mario-party/",
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-10T19:32:16.000Z",
+    "pushed_at": "2026-12-19T05:21:07.000Z",
     "archived": false
   }
 }

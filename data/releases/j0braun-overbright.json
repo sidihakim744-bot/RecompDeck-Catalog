@@ -1,30 +1,30 @@
 {
   "repository": "j0braun/overbright",
-  "etag": "W/\"073e2c0c76b1da4f560318c4f27d88d6a763d0b25c162facd44f41e3150b932a\"",
-  "fetched_at": "2026-12-18T06:45:31.106Z",
-  "tag_name": "v0.12.0",
-  "name": "Overbright 0.12.0",
-  "published_at": "2026-12-18T03:10:55.000Z",
+  "etag": "W/\"0937ba72f83e8e3e69cba41e253da71a7a106cb4692c8e8bce0f19f9ff0f7df9\"",
+  "fetched_at": "2026-12-19T06:42:41.680Z",
+  "tag_name": "v0.13.0",
+  "name": "Overbright 0.13.0",
+  "published_at": "2026-12-19T04:02:11.000Z",
   "assets": [
     {
-      "name": "overbright-0.12.0-windows-x86_64.zip",
-      "size": 50583287,
-      "digest": "sha256:1940d4514dc94f1f6040c95b4731a9f244d913f981889327cd43edd014463f79",
-      "browser_download_url": "https://github.com/j0braun/overbright/releases/download/v0.12.0/overbright-0.12.0-windows-x86_64.zip",
+      "name": "overbright-0.13.0-windows-x86_64.zip",
+      "size": 50804335,
+      "digest": "sha256:7952af23a0558fa502ca451a0789a48d6054bc8c4667f561b30d52497142fbbe",
+      "browser_download_url": "https://github.com/j0braun/overbright/releases/download/v0.13.0/overbright-0.13.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "overbright-0.12.0-linux-x86_64.tar.gz",
-      "size": 58584272,
-      "digest": "sha256:d20982919adf81953e65d92c17e916e9400033f6a858c855481aacf351f8c60f",
-      "browser_download_url": "https://github.com/j0braun/overbright/releases/download/v0.12.0/overbright-0.12.0-linux-x86_64.tar.gz",
+      "name": "overbright-0.13.0-linux-x86_64.tar.gz",
+      "size": 59002512,
+      "digest": "sha256:1bd4b27cc632ae5507147d556996cde7f7fe1b9326de9adc9d71d69342b2c1ae",
+      "browser_download_url": "https://github.com/j0braun/overbright/releases/download/v0.13.0/overbright-0.13.0-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"d2597df5fafee0d4daf0199257fdc3a687b53845df981762d5ba51eb53809bda\"",
-    "fetched_at": "2026-12-11T07:31:27.980Z",
+    "etag": "W/\"9d98dc36793c38c3d09e4134073f5cb8e0a228811f1571c77c33ad8fd148f5eb\"",
+    "fetched_at": "2026-12-19T06:42:41.680Z",
     "description": "Reimplementation of Need for Speed: Underground 2 (2004) in Rust and wgpu.",
     "homepage": null,
     "license": "GPL-3.0",
@@ -39,7 +39,7 @@
       "vulkan",
       "wgpu"
     ],
-    "pushed_at": "2026-12-11T02:44:03.000Z",
+    "pushed_at": "2026-12-19T04:01:31.000Z",
     "archived": false
   }
 }

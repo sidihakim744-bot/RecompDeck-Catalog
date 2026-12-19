@@ -1,35 +1,35 @@
 {
   "repository": "OpenSmash-Ultimate/OpenSmash-Ultimate",
-  "etag": "W/\"3b5954236cd8183aae566844bbbfd002e7ea077e642a24135b6f4eed342bb93f\"",
-  "fetched_at": "2026-12-18T06:47:55.210Z",
-  "tag_name": "v0.6.2",
-  "name": "OpenSmash-Ultimate v0.6.2",
-  "published_at": "2026-12-15T15:13:57.000Z",
+  "etag": "W/\"37e3f2e19e62cc1e71027b11be06b8e0eb146246827b51624cb2312e33c4783f\"",
+  "fetched_at": "2026-12-19T06:48:26.337Z",
+  "tag_name": "v0.6.3",
+  "name": "OpenSmash-Ultimate v0.6.3",
+  "published_at": "2026-12-18T10:30:44.000Z",
   "assets": [
     {
       "name": "OpenSmash.exe",
-      "size": 72782430,
-      "digest": "sha256:839208892e981a58152a92edd50093329a3c157aaff934699c6ebdd8dcc5e8d1",
-      "browser_download_url": "https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate/releases/download/v0.6.2/OpenSmash.exe",
+      "size": 72782527,
+      "digest": "sha256:5bf16e9473818401f396dafe7d449939312e8fdb1bdc0430301fe95d0d83bbf9",
+      "browser_download_url": "https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate/releases/download/v0.6.3/OpenSmash.exe",
       "platform": "windows"
     },
     {
       "name": "OpenSmash-macos-x64.tar.gz",
-      "size": 47673695,
-      "digest": "sha256:74f8ed9462770a814f67fe69156ce70d50ab58ccce7b58fb47a69a61d19172e7",
-      "browser_download_url": "https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate/releases/download/v0.6.2/OpenSmash-macos-x64.tar.gz",
+      "size": 47676421,
+      "digest": "sha256:edbafd40afed66244c75f0581949f72b4b0d131e3ab2f9c245ed808ca336ecc3",
+      "browser_download_url": "https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate/releases/download/v0.6.3/OpenSmash-macos-x64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"d6409d9f4e3bd009d25e6bf8122bd43a46617025c2ee36f663a651e58227e9fe\"",
-    "fetched_at": "2026-12-11T07:37:04.337Z",
+    "etag": "W/\"5ee56c5f54c9d40182ead2367096caa289b09a28d6f7136269b46fa37621858c\"",
+    "fetched_at": "2026-12-19T06:48:26.337Z",
     "description": "Super Smash Bros. Ultimate as a native PC program by static recompilation: WindowSmash and ssbu-recomp merged. Bring your own dump. Discord: discord.gg/pkgyYGf3YB",
     "homepage": "https://denkishi.github.io/opensmash-site/",
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-09T17:01:04.000Z",
+    "pushed_at": "2026-12-18T10:25:51.000Z",
     "archived": false
   }
 }

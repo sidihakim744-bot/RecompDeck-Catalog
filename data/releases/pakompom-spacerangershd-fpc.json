@@ -1,41 +1,42 @@
 {
   "repository": "pakompom/SpaceRangersHD_FPC",
-  "etag": "W/\"91029b7830f98d742486fc8a8819baeacd4d7dcb2a53ae693f1fc7758bd75c69\"",
-  "fetched_at": "2026-12-18T06:48:03.381Z",
-  "tag_name": "build-20261218-051019-5365253f3c8c",
-  "name": "Build 2026-12-18 05:10:19 UTC · 5365253f3c8c",
-  "published_at": "2026-12-18T05:21:11.000Z",
+  "etag": "W/\"48672137ddb23522ff67f8bf8739104e234f7184a3a150544d9d632155abaabf\"",
+  "fetched_at": "2026-12-19T06:48:44.171Z",
+  "tag_name": "build-20261219-002454-63c41056f1fd",
+  "name": "Build 2026-12-19 00:24:54 UTC · 63c41056f1fd",
+  "published_at": "2026-12-19T00:31:20.000Z",
   "assets": [
     {
       "name": "SpaceRangersHD-Windows-x86_64.zip",
-      "size": 13613363,
-      "digest": "sha256:35f5d73cfe95b9314e86b296a855a990c3e978ce51be237b491aa60c5cb1c615",
-      "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-051019-5365253f3c8c/SpaceRangersHD-Windows-x86_64.zip",
+      "size": 13072861,
+      "digest": "sha256:c273131b27cf9c158c603b193ecf81fda6cd0e09649e96544b9f96674abea752",
+      "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261219-002454-63c41056f1fd/SpaceRangersHD-Windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
-      "size": 10913766,
-      "digest": "sha256:9a5b6fe00e94c2c2ecd8622d159c88fabb906f86f761d24fac5f8718d1bd8043",
-      "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-051019-5365253f3c8c/SpaceRangersHD-Linux-x86_64.tar.gz",
+      "size": 10776828,
+      "digest": "sha256:2b8196454360c5aad98ca3d5d749df9c077aa6072d8a473fc2462c7ffa778ae2",
+      "browser_download_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261219-002454-63c41056f1fd/SpaceRangersHD-Linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"8e40645331f733e5684b11492c9994fa6e2f80698daeb0e7af7912fb0e1f9fdb\"",
-    "fetched_at": "2026-12-11T07:37:21.347Z",
-    "description": "A cross-platform port of Space Rangers HD: A War Apart based on the decompilation.",
+    "etag": "W/\"1c80474b55fd2cd3e18388ff057f63e1b77cd78591966c861c92897113018114\"",
+    "fetched_at": "2026-12-19T06:48:44.171Z",
+    "description": "A modern cross-platform port of Space Rangers HD: A War Apart for Windows, macOS, Linux, Android, iOS, and more.",
     "homepage": null,
     "license": null,
     "topics": [
+      "android",
       "fpc",
       "game",
       "space-rangers",
       "space-rangers-2",
       "space-rangers-hd"
     ],
-    "pushed_at": "2026-10-15T16:44:21.000Z",
+    "pushed_at": "2026-12-19T00:31:20.000Z",
     "archived": false
   }
 }

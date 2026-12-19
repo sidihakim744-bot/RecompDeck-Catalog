@@ -1,42 +1,42 @@
 {
   "repository": "DabDavis/eqoa-rust-client-vanilla",
   "etag": null,
-  "fetched_at": "2026-12-18T06:43:33.487Z",
+  "fetched_at": "2026-12-19T06:38:24.733Z",
   "tag_name": "dev",
   "name": "Dev build",
   "published_at": "2026-10-22T04:26:39.000Z",
   "assets": [
     {
       "name": "eqoa-vanilla-windows-x86_64.exe",
-      "size": 35088384,
-      "digest": "sha256:074e54a68be7c3909983873dd373fa6b26ab8e62067d2322e54452319db70acf",
+      "size": 35273216,
+      "digest": "sha256:f7c33ceebc582184953d2095a53b22341bfdbd6c97561e0a2e3b51e625a2d2e3",
       "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-windows-x86_64.exe",
       "platform": "windows"
     },
     {
       "name": "eqoa-vanilla-linux-x86_64.tar.gz",
-      "size": 14830771,
-      "digest": "sha256:be01bafd353d58bb8a1e35c6fa1f4a1c0d2bdd4db57555e6ee0239fd0e2bf843",
+      "size": 14892292,
+      "digest": "sha256:4d9424ece0b1f1c085fc7d8190870acee62bc511aff627f86e46a37feb7f0e27",
       "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "eqoa-vanilla-android.apk",
-      "size": 76162116,
-      "digest": "sha256:70f185cee0956fe48cf87550b00a0b66d76b69ebae85c42328f1967fcbd533a8",
+      "size": 76149828,
+      "digest": "sha256:fe54a589a760f3cb2435b22a9f275c529cafc3f25ccd5b9e468d4d595f441223",
       "browser_download_url": "https://github.com/DabDavis/eqoa-rust-client-vanilla/releases/download/dev/eqoa-vanilla-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"fd935746bcd5f13130cfe20d5164dbdb20ddd3746e64959ed24cee0d27c7aea4\"",
-    "fetched_at": "2026-12-11T07:27:18.002Z",
+    "etag": "W/\"30d3066102c059d2b92501a61122cf07337232a52b9783910653d50d8f4a5dec\"",
+    "fetched_at": "2026-12-19T06:38:24.733Z",
     "description": "EverQuest Online Adventures: Frontiers client in Rust, ported from the matching decomp, without mods. No game data included.",
     "homepage": null,
     "license": "AGPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-11T04:43:08.000Z",
+    "pushed_at": "2026-12-19T05:59:39.000Z",
     "archived": false
   }
 }

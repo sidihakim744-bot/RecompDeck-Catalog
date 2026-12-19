@@ -1,49 +1,49 @@
 {
   "repository": "blitzrecomp/newblitz",
-  "etag": "W/\"1ab73aafde02ce32fa9e12112cbb5e10a7d387b1ae3d8d22df8abde11e69cd8b\"",
-  "fetched_at": "2026-12-18T06:42:53.676Z",
-  "tag_name": "v1.1.0",
-  "name": "New Blitz 1.1.0",
-  "published_at": "2026-12-12T18:09:01.000Z",
+  "etag": "W/\"38e08620a4deebe6802d35c5336edf87e2a3d5c0cc83dcf9b3026b27fd75ac72\"",
+  "fetched_at": "2026-12-19T06:36:56.068Z",
+  "tag_name": "v1.1.1",
+  "name": "New Blitz 1.1.1",
+  "published_at": "2026-12-18T23:18:25.000Z",
   "assets": [
     {
-      "name": "NewBlitz-v1.1.0-Windows-x64.zip",
-      "size": 80493059,
-      "digest": "sha256:4fc6b5f2fbfeb4d08f3f5eae44c6b3a6a703a457da5482bb073ea20146d4a2dc",
-      "browser_download_url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.0/NewBlitz-v1.1.0-Windows-x64.zip",
+      "name": "NewBlitz-v1.1.1-Windows-x64.zip",
+      "size": 80493052,
+      "digest": "sha256:a3f16b2526557feb5dddcc8fb7c5a98a2a2ca08db249f7a6b39ac7cdb8562240",
+      "browser_download_url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.1/NewBlitz-v1.1.1-Windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "NewBlitz-v1.1.0-Linux-x64.tar.gz",
-      "size": 68921983,
-      "digest": "sha256:1e4ab946b49da97aa7bb0be623aa6c291e43396543fbbb22395c6a68f82c29b7",
-      "browser_download_url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.0/NewBlitz-v1.1.0-Linux-x64.tar.gz",
+      "name": "NewBlitz-v1.1.1-Linux-x64.tar.gz",
+      "size": 68924064,
+      "digest": "sha256:76bdf9bb07e87fc4cd34786c10b61e4dc39ec7661145dacf8e84085582f78747",
+      "browser_download_url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.1/NewBlitz-v1.1.1-Linux-x64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "NewBlitz-v1.1.0-macOS-arm64.zip",
-      "size": 70618899,
-      "digest": "sha256:945b39fb0a165be7fcfb8b8c6797cda21e8215fd50a6be0f1bf3146481b19c5b",
-      "browser_download_url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.0/NewBlitz-v1.1.0-macOS-arm64.zip",
+      "name": "NewBlitz-v1.1.1-macOS-arm64.zip",
+      "size": 70619150,
+      "digest": "sha256:f33cad437f418a2096159beba485ec8488f0d1d160c20aab66e9151a95d83e8e",
+      "browser_download_url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.1/NewBlitz-v1.1.1-macOS-arm64.zip",
       "platform": "macos"
     },
     {
       "name": "NewBlitz-Android.apk",
       "size": 48031178,
-      "digest": "sha256:50d5807dbb32d2a1de6afb39025350fb38b66140a797e87baa4f45f606304d29",
-      "browser_download_url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.0/NewBlitz-Android.apk",
+      "digest": "sha256:a3e66c94ca4b227f0c45a7163328b27d28ddd3540fa19ad91ccc5be451d916cc",
+      "browser_download_url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.1/NewBlitz-Android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"ff027515c6379fc625868982e8700f18a6c869c9171a0b36076cb8b152157936\"",
-    "fetched_at": "2026-12-11T07:25:56.177Z",
+    "etag": "W/\"60b7610f4cf164d4e5999850417b080623c5e8116eb000bf939549658408fad6\"",
+    "fetched_at": "2026-12-19T06:36:56.068Z",
     "description": "New Blitz 2027: NFL Blitz 2000 rebuilt to run natively (N64Recomp). Bring your own cartridge.",
     "homepage": "https://newblitz.com",
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-10T19:27:12.000Z",
+    "pushed_at": "2026-12-18T23:18:25.000Z",
     "archived": false
   }
 }

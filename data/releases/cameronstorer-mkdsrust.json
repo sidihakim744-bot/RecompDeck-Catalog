@@ -1,7 +1,7 @@
 {
   "repository": "CameronStorer/MKDSrust",
-  "etag": "W/\"e73fbd5de63daeaa27dcef7f7797ded7c38c2408aa0ec0870a40d9620b9e698f\"",
-  "fetched_at": "2026-12-18T06:43:07.149Z",
+  "etag": "W/\"bcd79eb58557d4297d3c99757dc970e7bfb0589ce918a35a065b27e27ea15ea3\"",
+  "fetched_at": "2026-12-19T06:37:28.317Z",
   "tag_name": "v2.6.10",
   "name": "MKDSrust v2.6.10",
   "published_at": "2026-12-18T01:07:21.000Z",
@@ -23,8 +23,8 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"cc1593ecb6e7be01e4171deebb6f7f58ff8cc25ca2b21e6258bfc40a89e80b17\"",
-    "fetched_at": "2026-12-11T07:26:26.880Z",
+    "etag": "W/\"a26e80c0fe66ec5b6bd386324edc93c0152d54e59d0b617a8b3a77621afa3a69\"",
+    "fetched_at": "2026-12-19T06:37:28.317Z",
     "description": "Mario Kart DS native PC and Android port: a static recompilation and decompilation in Rust, with widescreen and mods. Bring your own ROM.",
     "homepage": "https://mkdsrust.com",
     "license": "GPL-3.0",
@@ -33,10 +33,11 @@
       "mario-kart-ds",
       "pc-port",
       "rust",
+      "splitscreen",
       "static-recompilation",
       "widescreen"
     ],
-    "pushed_at": "2026-12-10T21:37:52.000Z",
+    "pushed_at": "2026-12-18T00:54:10.000Z",
     "archived": false
   }
 }

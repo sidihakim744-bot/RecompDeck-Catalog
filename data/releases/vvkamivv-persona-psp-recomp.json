@@ -1,37 +1,37 @@
 {
   "repository": "vVKamiVv/persona-psp-recomp",
-  "etag": "W/\"1bfa898f879b67a22527573a9a1ace152b80350f1a8a52cf7544e81f4d8fb831\"",
-  "fetched_at": "2026-12-18T06:50:37.073Z",
-  "tag_name": "v0.3.3",
-  "name": "v0.3.3",
-  "published_at": "2026-12-16T05:20:41.000Z",
+  "etag": "W/\"0f757ec1bf82eed25085da6ee23d84132792ee214d99441b51bde8e915af9ff6\"",
+  "fetched_at": "2026-12-19T06:55:08.510Z",
+  "tag_name": "v0.3.5",
+  "name": "v0.3.5",
+  "published_at": "2026-12-19T02:18:31.000Z",
   "assets": [
     {
-      "name": "Persona-0.3.3-windows-x64.zip",
-      "size": 89078471,
-      "digest": "sha256:ef2685841a77c15bd37967375f07929b8b3411746b4c2b0631b61c4a2d68c157",
-      "browser_download_url": "https://github.com/vVKamiVv/persona-psp-recomp/releases/download/v0.3.3/Persona-0.3.3-windows-x64.zip",
+      "name": "Persona-0.3.5-windows-x64.zip",
+      "size": 89214956,
+      "digest": "sha256:c58c50384f51c490512494a0453612c4895d44a2f9fce253fd9d0a63069f393d",
+      "browser_download_url": "https://github.com/vVKamiVv/persona-psp-recomp/releases/download/v0.3.5/Persona-0.3.5-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "Persona-0.3.3-linux-x86_64.tar.gz",
-      "size": 175571901,
-      "digest": "sha256:1741dc338e4a567093cdc2171f078c8dfb3faf466e3f6cc74c3904354f4c884f",
-      "browser_download_url": "https://github.com/vVKamiVv/persona-psp-recomp/releases/download/v0.3.3/Persona-0.3.3-linux-x86_64.tar.gz",
+      "name": "Persona-0.3.5-linux-x86_64.tar.gz",
+      "size": 175700915,
+      "digest": "sha256:02071b571b9e18dfd6067ad52430dc7c1d88545712371ab0183647e1f10d7eb5",
+      "browser_download_url": "https://github.com/vVKamiVv/persona-psp-recomp/releases/download/v0.3.5/Persona-0.3.5-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "Persona-0.3.3-macos-arm64.zip",
-      "size": 77598075,
-      "digest": "sha256:e2d2f2ce9006ab06c4fb616d453d5a9acdc3d70572b62f000d20379666f2e643",
-      "browser_download_url": "https://github.com/vVKamiVv/persona-psp-recomp/releases/download/v0.3.3/Persona-0.3.3-macos-arm64.zip",
+      "name": "Persona-0.3.5-macos-arm64.zip",
+      "size": 77738989,
+      "digest": "sha256:7d47e524e3379e4ff32dbbb437486cc8661ba6ee9fc502c46a22a5da12b22616",
+      "browser_download_url": "https://github.com/vVKamiVv/persona-psp-recomp/releases/download/v0.3.5/Persona-0.3.5-macos-arm64.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"a90e26edc402d2ad8c8d4951086ee5a11032c0da36e1856b835dcd9463b71ddf\"",
-    "fetched_at": "2026-12-11T07:43:23.281Z",
+    "etag": "W/\"d279f7c842c3aac0af418fabb973e85b6c046c0a6720105d97c94eb5f03a50c5\"",
+    "fetched_at": "2026-12-19T06:55:08.510Z",
     "description": "Static recompilation of Shin Megami Tensei: Persona (PSP) to native Windows. No game data included.",
     "homepage": "https://vvkamivv.github.io/persona-psp-recomp/",
     "license": "MIT",
@@ -50,7 +50,7 @@
       "static-recompilation",
       "windows"
     ],
-    "pushed_at": "2026-12-11T00:09:20.000Z",
+    "pushed_at": "2026-12-19T02:18:31.000Z",
     "archived": false
   }
 }

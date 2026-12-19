@@ -1,35 +1,35 @@
 {
   "repository": "OpenCommunityEdition/OpenCE",
-  "etag": "W/\"e70ef31eb2d6632cc408c5d61eb1aea3f2d88e7a9d4be20ada590a314e9d8737\"",
-  "fetched_at": "2026-12-18T06:47:49.286Z",
-  "tag_name": "build-616",
-  "name": "OpenCE 1.1.0",
-  "published_at": "2026-12-17T20:34:30.000Z",
+  "etag": "W/\"b862d013e6b1efe89e84dc1b7d1424f5bce98aa5a674b5bfd27cbd5d1d9cbe34\"",
+  "fetched_at": "2026-12-19T06:48:11.515Z",
+  "tag_name": "build-622",
+  "name": "OpenCE 1.1.0a",
+  "published_at": "2026-12-18T22:43:55.000Z",
   "assets": [
     {
       "name": "halo-windows-release.zip",
-      "size": 20633962,
-      "digest": "sha256:02c0f9e92a62f799c165cc96a33ae72175b2797ad12e96bed8a01de245302f81",
-      "browser_download_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/download/build-616/halo-windows-release.zip",
+      "size": 20708357,
+      "digest": "sha256:8d0376101550285e5f762cd3546fa33d8d96baa38ee304fb6f1a99c1e28f25f0",
+      "browser_download_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/download/build-622/halo-windows-release.zip",
       "platform": "windows"
     },
     {
       "name": "halo-linux-release.zip",
-      "size": 31402038,
-      "digest": "sha256:255be2afce3015790729252ad7ab676d7b41422b72d3aa1199433de96d519d7a",
-      "browser_download_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/download/build-616/halo-linux-release.zip",
+      "size": 31505455,
+      "digest": "sha256:0352a87ec9ab6902e52286a95ffb839acb7fc59c8f2b4bd8af01af409b087ee8",
+      "browser_download_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/download/build-622/halo-linux-release.zip",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"7f88e8d912f4c971dbf8d910a9751208925c0da8dc46477c2ec398991b5386e9\"",
-    "fetched_at": "2026-12-11T07:36:49.600Z",
+    "etag": "W/\"02f1cf13651bf37459c8569b886c16cafcf319bab0d33b22f405fa11b7dc6bf1\"",
+    "fetched_at": "2026-12-19T06:48:11.515Z",
     "description": "Halo: Combat Evolved (for original Xbox) ported to Windows, Linux and Android",
     "homepage": "https://halocombatevolved.com/",
     "license": "AGPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-11T06:20:18.000Z",
+    "pushed_at": "2026-12-18T22:51:24.000Z",
     "archived": false
   }
 }

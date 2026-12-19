@@ -1,35 +1,35 @@
 {
   "repository": "jackpoison-prog/RingOut",
-  "etag": "W/\"ac7ca85b8c01f8ae63bd7be241c15dbb2c99aed5cc348eb9428ba8c46b4a234a\"",
-  "fetched_at": "2026-12-18T06:45:32.168Z",
-  "tag_name": "v2.0.3",
-  "name": "RingOut 2.0.3",
-  "published_at": "2026-12-07T19:03:53.000Z",
+  "etag": "W/\"f61c17e18315a23d0a1ad084b403c18434d45da2fb9a9e6534271da951541f34\"",
+  "fetched_at": "2026-12-19T06:42:44.529Z",
+  "tag_name": "v2.1",
+  "name": "RingOut 2.1",
+  "published_at": "2026-12-19T02:03:49.000Z",
   "assets": [
     {
-      "name": "RingOut-2.0.3-windows-x64.zip",
-      "size": 246457508,
-      "digest": "sha256:f0017d4a6ce1ff65f5cb3466d0d54cd427bb185d9e52a28db7764a3d7d447924",
-      "browser_download_url": "https://github.com/jackpoison-prog/RingOut/releases/download/v2.0.3/RingOut-2.0.3-windows-x64.zip",
+      "name": "RingOut-2.1-windows-x64.zip",
+      "size": 246245533,
+      "digest": "sha256:1fb8a0da86735f61fbca58a9ca305313d5cc1ae95fa648e939717d387cc8cf37",
+      "browser_download_url": "https://github.com/jackpoison-prog/RingOut/releases/download/v2.1/RingOut-2.1-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "RingOut-2.0.3-linux-x86_64.zip",
-      "size": 70681091,
-      "digest": "sha256:c42f42da659cd6f6cea6fd494ce44d0d8872834910d55a94b28a0dfb2b8e4005",
-      "browser_download_url": "https://github.com/jackpoison-prog/RingOut/releases/download/v2.0.3/RingOut-2.0.3-linux-x86_64.zip",
+      "name": "RingOut-2.1-linux-x86_64.zip",
+      "size": 70773514,
+      "digest": "sha256:7dd113d183cd4517ef9232407c227cb09a49c01c7c5557f46285182d70374835",
+      "browser_download_url": "https://github.com/jackpoison-prog/RingOut/releases/download/v2.1/RingOut-2.1-linux-x86_64.zip",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"27021f513e8f8feadc11d2c7aa3bbb605f41cc1169a05e1608db272a449ce4ef\"",
-    "fetched_at": "2026-12-11T07:31:30.875Z",
+    "etag": "W/\"5609e88bba88e61a3d7936ef01475dd79fcaaecf9d7c206c184ced043f2f012d\"",
+    "fetched_at": "2026-12-19T06:42:44.529Z",
     "description": "Native PC port of a GameCube fighting game via static recompilation - PowerPC translated to C, run as native x86-64 on a Dolphin-derived runtime",
     "homepage": null,
     "license": "GPL-2.0",
     "topics": [],
-    "pushed_at": "2026-12-09T01:57:37.000Z",
+    "pushed_at": "2026-12-19T02:03:49.000Z",
     "archived": false
   }
 }

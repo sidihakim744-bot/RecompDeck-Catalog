@@ -1,37 +1,15 @@
 {
   "repository": "griches/EternalDarknessRecomp",
-  "etag": "W/\"8a9a924def2f3fd721b6902856b94cde312de14ce59d66345727503dc0270e85\"",
-  "fetched_at": "2026-12-18T06:44:55.721Z",
-  "tag_name": "v0.9.6",
-  "name": "Eternal Darkness Recomp 0.9.6",
-  "published_at": "2026-10-24T20:35:29.000Z",
-  "assets": [
-    {
-      "name": "EternalDarkness-windows-x64-202610200024-1cb3fe6.zip",
-      "size": 46900147,
-      "digest": "sha256:010020309969752c50da8affb323d0e5e55fd1ba85bc738074423de092d7e331",
-      "browser_download_url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.9.6/EternalDarkness-windows-x64-202610200024-1cb3fe6.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "EternalDarkness-linux-x86_64-202610242126-e9ff8d6.tar.gz",
-      "size": 110838232,
-      "digest": "sha256:553b9ab78a65d56f00b702438fc7f1c925d5e9c0dbe9baf86dbc91c4ee482b48",
-      "browser_download_url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.9.6/EternalDarkness-linux-x86_64-202610242126-e9ff8d6.tar.gz",
-      "platform": "linux"
-    },
-    {
-      "name": "EternalDarkness-mac-202610200024-1cb3fe6.zip",
-      "size": 80444470,
-      "digest": "sha256:09b96848c33f7475b8055562d5f77454bdff7ad87ee5b130aaf8fdf7f8ae632c",
-      "browser_download_url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.9.6/EternalDarkness-mac-202610200024-1cb3fe6.zip",
-      "platform": "macos"
-    }
-  ],
+  "etag": "W/\"d642bd5bb268904748f98cd17243721ccd9e37e7f0f5b1f8eeb03a341c9ab151\"",
+  "fetched_at": "2026-12-19T06:41:26.706Z",
+  "tag_name": "v0.10.0",
+  "name": "Eternal Darkness Recomp 0.10.0",
+  "published_at": "2026-12-18T21:41:39.000Z",
+  "assets": [],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"1debcf7d00018ea81112de9ac5b6584c51633e6b34a58969c0d3d77975f3f160\"",
-    "fetched_at": "2026-12-11T07:30:12.249Z",
+    "etag": "W/\"1550cb3f16c994859fcaee250b752c4d8387fbcbd93f1b8e36b4526a42386525\"",
+    "fetched_at": "2026-12-19T06:41:26.706Z",
     "description": "Eternal Darkness: Sanity's Requiem static recompilation (DolRecomp + GXRuntime) for Mac, Windows and Linux / Steam Deck. Bring your own disc.",
     "homepage": null,
     "license": "GPL-3.0",
@@ -48,7 +26,7 @@
       "webgpu",
       "windows"
     ],
-    "pushed_at": "2026-11-06T21:34:15.000Z",
+    "pushed_at": "2026-12-18T21:40:33.000Z",
     "archived": false
   }
 }

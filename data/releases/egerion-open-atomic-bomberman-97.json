@@ -1,7 +1,7 @@
 {
   "repository": "Egerion/open-atomic-bomberman-97",
-  "etag": "W/\"9e3f75cbedfef8fd97541df75dab19e5effa6fffe4da13928c1f08952528b65d\"",
-  "fetched_at": "2026-12-18T06:44:11.689Z",
+  "etag": "W/\"08163f4ee31952ddadd0820fffb874e649dec0fa7050bf2d3e610ee459d0bc45\"",
+  "fetched_at": "2026-12-19T06:39:50.772Z",
   "tag_name": "v1.0.0",
   "name": "Open Bomberman v1.0.0",
   "published_at": "2026-08-01T20:24:25.000Z",
@@ -16,8 +16,8 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"f73d3be26e4b611e11ae1d79c6e01d1b9fd42064446f953d21879486ba604a9e\"",
-    "fetched_at": "2026-12-11T07:28:39.484Z",
+    "etag": "W/\"9d479dddd4b344efb12f2f886d04e141f188b89d86c0ea91bc12eda952510797\"",
+    "fetched_at": "2026-12-19T06:39:50.772Z",
     "description": "A clean-room reimplementation of Interplay's Atomic Bomberman (1997) in modern C++20. Loads the original game assets at runtime and reproduces the gameplay faithfully from reverse-engineering the 1997 binary, with a deterministic lockstep simulation core (integer-only, fully hashable state) cleanly separated from an SDL3 presentation layer.",
     "homepage": null,
     "license": null,

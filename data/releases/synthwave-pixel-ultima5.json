@@ -1,44 +1,44 @@
 {
   "repository": "synthwave-pixel/ultima5",
-  "etag": "W/\"1377a643a5be968d0179bbdfa781bbdcd68f813484a9db270e13414ffac51fd2\"",
-  "fetched_at": "2026-12-18T06:49:41.322Z",
-  "tag_name": "v1.1.260",
-  "name": "v1.1.260",
-  "published_at": "2026-12-11T17:37:55.000Z",
+  "etag": "W/\"622aa4ba939f71834f014e3be24fdb749ef15e98fd6df2611c9575567a0bbc33\"",
+  "fetched_at": "2026-12-19T06:52:50.071Z",
+  "tag_name": "v1.1.261",
+  "name": "v1.1.261",
+  "published_at": "2026-12-18T20:26:22.000Z",
   "assets": [
     {
-      "name": "Ultima-V-1.1.260-win-x64-portable.exe",
-      "size": 195407528,
-      "digest": "sha256:17dc6dc01b60bbb59a9452340501083623bb23638233f8c48a9842380e26153e",
-      "browser_download_url": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.260/Ultima-V-1.1.260-win-x64-portable.exe",
+      "name": "Ultima-V-1.1.261-win-x64-portable.exe",
+      "size": 195409808,
+      "digest": "sha256:7e10d8b9cc0e26c6577f2d4a7f16ceb39a2080e661dfc36316341b6cf05a0d00",
+      "browser_download_url": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.261/Ultima-V-1.1.261-win-x64-portable.exe",
       "platform": "windows"
     },
     {
-      "name": "Ultima-V-1.1.260-linux-x86_64.flatpak",
-      "size": 165454824,
-      "digest": "sha256:3505c78e939c0a4024b1fc97ea2ad0b2e8b6e4fe3be47ebaabbe59e818c3e8a6",
-      "browser_download_url": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.260/Ultima-V-1.1.260-linux-x86_64.flatpak",
+      "name": "Ultima-V-1.1.261-linux-x86_64.flatpak",
+      "size": 165353272,
+      "digest": "sha256:7f36b77075f42800afaabf631efc604bdb2ac4ed198a9ee5f718217876749dc7",
+      "browser_download_url": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.261/Ultima-V-1.1.261-linux-x86_64.flatpak",
       "platform": "linux"
     },
     {
-      "name": "Ultima-V-1.1.260-mac-arm64.dmg",
-      "size": 206603663,
-      "digest": "sha256:69bf533c6984674b75ab77b4021a59b2b3cd16d26419e63dda82c900fb3e2473",
-      "browser_download_url": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.260/Ultima-V-1.1.260-mac-arm64.dmg",
+      "name": "Ultima-V-1.1.261-mac-arm64.dmg",
+      "size": 206600261,
+      "digest": "sha256:e5a16f3bc78166bb0006fe6163d061240eca2139145be889460948558b96cf11",
+      "browser_download_url": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.261/Ultima-V-1.1.261-mac-arm64.dmg",
       "platform": "macos"
     },
     {
-      "name": "Ultima-V-1.1.260-android.apk",
-      "size": 73300260,
-      "digest": "sha256:4e2cc4ceae462cb632e48211ccb5346449683cb52b772710f72a82f012d0b0a4",
-      "browser_download_url": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.260/Ultima-V-1.1.260-android.apk",
+      "name": "Ultima-V-1.1.261-android.apk",
+      "size": 73302023,
+      "digest": "sha256:c485038990b285f18a575f8707b38979d8a1aa546b12c8eebb16d58a81bafd13",
+      "browser_download_url": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.261/Ultima-V-1.1.261-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"a442677cf5d5c1a464232c2b16b68eb6ff2f889443ed220d81c52d80bd3606c5\"",
-    "fetched_at": "2026-12-11T07:41:08.328Z",
+    "etag": "W/\"ce556faddd18ddd2cccdfde6d14cca61a602df3625565b9d3e5fd71a735d8241\"",
+    "fetched_at": "2026-12-19T06:52:50.071Z",
     "description": "Modernized engine for Ultima V",
     "homepage": "https://synthwave-pixel.github.io/ultima5/",
     "license": null,
@@ -46,7 +46,7 @@
       "retrogaming",
       "ultima"
     ],
-    "pushed_at": "2026-12-11T01:00:15.000Z",
+    "pushed_at": "2026-12-18T20:26:22.000Z",
     "archived": false
   }
 }

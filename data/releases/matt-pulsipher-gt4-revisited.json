@@ -1,49 +1,49 @@
 {
   "repository": "matt-pulsipher/GT4-revisited",
-  "etag": "W/\"17baa3a87b39233b9351866cb53898a285433115ec199580fd597f3884358caa\"",
-  "fetched_at": "2026-12-18T06:46:48.735Z",
-  "tag_name": "v0.2.1",
-  "name": "GT4 Revisited v0.2.1",
-  "published_at": "2026-12-12T23:36:11.000Z",
+  "etag": "W/\"9d0568d03320403d6fbcbfdfa1d0e885fc65d277a4820ecba00e0a41fb308218\"",
+  "fetched_at": "2026-12-19T06:45:35.904Z",
+  "tag_name": "v0.2.2",
+  "name": "GT4 Revisited v0.2.2",
+  "published_at": "2026-12-19T06:06:49.000Z",
   "assets": [
     {
       "name": "gt4r-windows-x64-vr.zip",
-      "size": 15321756,
-      "digest": "sha256:c38c6b64e31f56dcb1ebcbe1c6492a5113c69014ad54a10c45097ab751f55ad4",
-      "browser_download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.1/gt4r-windows-x64-vr.zip",
+      "size": 16130678,
+      "digest": "sha256:19bc6cea0d093490b268a3471acf36c215ffb3deed80f3043773da31e6f21a4e",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-windows-x64-vr.zip",
       "platform": "windows"
     },
     {
       "name": "gt4r-linux-x86_64.tar.gz",
-      "size": 24757593,
-      "digest": "sha256:dfe16c61d80757c2a80667fe85bdc13a76577c06231cb4653ccd2ebd0c8f8463",
-      "browser_download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.1/gt4r-linux-x86_64.tar.gz",
+      "size": 26470046,
+      "digest": "sha256:6d1004d0635d36d482f68c70380ed8dc5622fba6fb91d2dbf7e69b39c88bcf75",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "gt4r-macos-arm64.zip",
-      "size": 18029674,
-      "digest": "sha256:ae5f33a7b29f1a8f403359f1838845d95e6b11cfad79d7fda6de996c8ec174f1",
-      "browser_download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.1/gt4r-macos-arm64.zip",
+      "size": 19479834,
+      "digest": "sha256:3c2b761ce2767f21f73177e339ef926bfefc60d3f1015559b1fc0feecc360433",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-macos-arm64.zip",
       "platform": "macos"
     },
     {
       "name": "gt4r-android.apk",
-      "size": 50811817,
-      "digest": "sha256:22b704ced24947cf14b709b6b236a6e554fd295f8216c371acb17a239d1782ce",
-      "browser_download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.1/gt4r-android.apk",
+      "size": 55416129,
+      "digest": "sha256:61b4a040e5fbf67fa5139011377b5480faf4addd84858d5bccc941e7b4e308f6",
+      "browser_download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"21d20363dbbe2e8f5b6f90449eebc074cf7ba620e39d1baee7fe1a365d847d77\"",
-    "fetched_at": "2026-12-11T07:34:16.507Z",
+    "etag": "W/\"1b28501b64b10c9eabf5fa5515910a1da7a8488d40cb840ecf842f4eb698a1a3\"",
+    "fetched_at": "2026-12-19T06:45:35.904Z",
     "description": "Gran Turismo 4 engine reimplementation on GT3 Revisited's engine (bring your own disc)",
     "homepage": null,
     "license": "MIT",
     "topics": [],
-    "pushed_at": "2026-12-11T07:24:10.000Z",
+    "pushed_at": "2026-12-19T05:41:48.000Z",
     "archived": false
   }
 }

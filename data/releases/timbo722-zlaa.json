@@ -1,37 +1,37 @@
 {
   "repository": "timbo722/ZLAA",
-  "etag": "W/\"1dc8e345455e6b71a128c953c3c6b657e7302d943fa4a5bbab60131ccc33559c\"",
-  "fetched_at": "2026-12-18T06:50:08.708Z",
-  "tag_name": "v0.5.0",
-  "name": "ZLAA 0.5.0",
-  "published_at": "2026-12-12T18:36:36.000Z",
+  "etag": "W/\"7efb8e8081f022e1c3212fb68e5ac3f6946485379d7056dfe83c4b7b46d8603f\"",
+  "fetched_at": "2026-12-19T06:54:00.129Z",
+  "tag_name": "v0.6.0",
+  "name": "ZLAA 0.6.0",
+  "published_at": "2026-12-19T02:22:41.000Z",
   "assets": [
     {
-      "name": "ZLAA-Builder-0.5.0-windows.zip",
-      "size": 74350266,
-      "digest": "sha256:56f0a923823f3ac866a3d59b242ef86e2555042261332397a4af2f2b02119fbc",
-      "browser_download_url": "https://github.com/timbo722/ZLAA/releases/download/v0.5.0/ZLAA-Builder-0.5.0-windows.zip",
+      "name": "ZLAA-Builder-0.6.0-windows.zip",
+      "size": 74492881,
+      "digest": "sha256:17840786bddd83673e7b0ecc7d899c998d0f9036ec8f2968c7ee58c89eb0eac2",
+      "browser_download_url": "https://github.com/timbo722/ZLAA/releases/download/v0.6.0/ZLAA-Builder-0.6.0-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "ZLAA-Builder-0.5.0-linux.tar.gz",
-      "size": 60383082,
-      "digest": "sha256:17dd63a0cc3f7fe9a6d08320b01b1f2eaa87f9613fa9629dbb2be64c8cf8dad5",
-      "browser_download_url": "https://github.com/timbo722/ZLAA/releases/download/v0.5.0/ZLAA-Builder-0.5.0-linux.tar.gz",
+      "name": "ZLAA-Builder-0.6.0-linux.tar.gz",
+      "size": 60524297,
+      "digest": "sha256:8523eba6f759c42f42fcd56f4c708dbd5ba605e09ccf10adba95f21ce20429d2",
+      "browser_download_url": "https://github.com/timbo722/ZLAA/releases/download/v0.6.0/ZLAA-Builder-0.6.0-linux.tar.gz",
       "platform": "linux"
     },
     {
       "name": "ZLAA.apk",
-      "size": 75632483,
-      "digest": "sha256:12d769f18712e5015343ef7be5254013ad0e073d5c5f39d9bbe935348b45a059",
-      "browser_download_url": "https://github.com/timbo722/ZLAA/releases/download/v0.5.0/ZLAA.apk",
+      "size": 75800587,
+      "digest": "sha256:24d40bdb1a32ce94c87655dd03885f84fdd9ffec2e640122d69fb947089b9009",
+      "browser_download_url": "https://github.com/timbo722/ZLAA/releases/download/v0.6.0/ZLAA.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"3ad67d150caac5c652ca314824a1d33debfa5dcc50291367e6a182378e903fff\"",
-    "fetched_at": "2026-12-11T07:42:17.892Z",
+    "etag": "W/\"119536bbb56b01a77c6994076b4dff4356c37a16b776be58e030e837c44bd6ff\"",
+    "fetched_at": "2026-12-19T06:54:00.129Z",
     "description": "The Legend of Zelda: Link's Awakening (Switch) recompiled to run natively on Android",
     "homepage": null,
     "license": "MIT",
@@ -55,7 +55,7 @@
       "zelda",
       "zelda-links-awakening"
     ],
-    "pushed_at": "2026-12-04T23:44:00.000Z",
+    "pushed_at": "2026-12-19T02:22:40.000Z",
     "archived": false
   }
 }

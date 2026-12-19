@@ -1,44 +1,44 @@
 {
   "repository": "crspytopgn/opensgolf",
-  "etag": "W/\"c5d63fc21ca08ce2574c66a21a7b726d02f250cd61c773903dc88b29b62a6d47\"",
-  "fetched_at": "2026-12-18T06:43:31.142Z",
-  "tag_name": "v0.9.20",
-  "name": "OpenSGolf v0.9.20",
-  "published_at": "2026-12-14T20:10:08.000Z",
+  "etag": "W/\"a6add37b9ea389579227a810b4f9e07c97ecffb05a930fb0325903222e4a4471\"",
+  "fetched_at": "2026-12-19T06:38:19.217Z",
+  "tag_name": "v0.9.22",
+  "name": "OpenSGolf v0.9.22",
+  "published_at": "2026-12-18T13:08:53.000Z",
   "assets": [
     {
       "name": "opensgolf-windows-arm64.zip",
-      "size": 36020939,
-      "digest": "sha256:d420e88aa10d4205a6edeee19665c20013482a1a4b65a4b5c62faf3b9e2469cb",
-      "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.20/opensgolf-windows-arm64.zip",
+      "size": 36137950,
+      "digest": "sha256:9bdbedd4f5ced0cca5b062710b74548157200f3c22145ef48e58d0244c1d563d",
+      "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.22/opensgolf-windows-arm64.zip",
       "platform": "windows"
     },
     {
       "name": "opensgolf-linux-x86_64.AppImage",
-      "size": 37382648,
-      "digest": "sha256:e52567597cb11288e52664328148560346751cb31b0cdc8283536fbcadc34733",
-      "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.20/opensgolf-linux-x86_64.AppImage",
+      "size": 37530104,
+      "digest": "sha256:3104c9acde301414c9770eb0a97b6c3207050be71e49b3075b55045a70ac397c",
+      "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.22/opensgolf-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "opensgolf-macos.zip",
-      "size": 73607871,
-      "digest": "sha256:b15f2c6ca97e6d524b296aa8b1ca529f85861a8523a1f4d633b4e98ff824f2e0",
-      "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.20/opensgolf-macos.zip",
+      "size": 73857727,
+      "digest": "sha256:3eb16056b2452c54df5ca5939c310188b040b72717a5c6949a3d9b435800b6c3",
+      "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.22/opensgolf-macos.zip",
       "platform": "macos"
     },
     {
       "name": "opensgolf-android.apk",
-      "size": 66438218,
-      "digest": "sha256:7eec3246451bbde8804b4d87b18d2041f3f9a28d30f67c1909c1a139bc3ecc0d",
-      "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.20/opensgolf-android.apk",
+      "size": 66802762,
+      "digest": "sha256:20bb54036e067da0e196bfc85444cd5c6bed3e8006eddbdb82ea50fabbb2969c",
+      "browser_download_url": "https://github.com/crspytopgn/opensgolf/releases/download/v0.9.22/opensgolf-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"437d4319fae36846693dce8b6e6b28994e549994eb15e530929262e07beb3769\"",
-    "fetched_at": "2026-12-11T07:27:12.846Z",
+    "etag": "W/\"e9044ce5433f54dd956c6e5ea5d43362421b3c5d99b7f78dec043f8667bd8275\"",
+    "fetched_at": "2026-12-19T06:38:19.217Z",
     "description": "An open source game engine that plays Sid Meier's SimGolf (2002), now with multiplayer. Windows, macOS, Linux, Android and the browser.",
     "homepage": "https://crspytopgn.github.io/opensgolf/",
     "license": "GPL-2.0",
@@ -52,7 +52,7 @@
       "simgolf",
       "simulation-game"
     ],
-    "pushed_at": "2026-12-10T07:53:33.000Z",
+    "pushed_at": "2026-12-18T23:31:42.000Z",
     "archived": false
   }
 }

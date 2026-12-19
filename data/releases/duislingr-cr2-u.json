@@ -1,42 +1,42 @@
 {
   "repository": "DuIslingr/CR2-U",
-  "etag": "W/\"f500ff08e95afc05b18fc3f1686b26caefdf123243898081eb10dfddddea3f38\"",
-  "fetched_at": "2026-12-18T06:44:06.804Z",
-  "tag_name": "v0.7.5",
-  "name": "CR2-U v0.7.5",
-  "published_at": "2026-12-13T09:52:21.000Z",
+  "etag": "W/\"71f86ba93a8d197e13e620b1b3a14e9b4399fc7665edc1b578f6718441d6e269\"",
+  "fetched_at": "2026-12-19T06:39:40.006Z",
+  "tag_name": "v0.8.0",
+  "name": "CR2-U v0.8.0",
+  "published_at": "2026-12-19T01:57:20.000Z",
   "assets": [
     {
       "name": "CR2-U-windows-x64.zip",
-      "size": 14986122,
-      "digest": "sha256:a7077ca6f4ec83f05b11a1dcd54a45246904e43df7ae115b9ce7d750258a6ead",
-      "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.7.5/CR2-U-windows-x64.zip",
+      "size": 16482832,
+      "digest": "sha256:1bf6471fa838e9caace4540ca909d3efac63a65e8d3f2c53d2f10c07530af0e2",
+      "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.8.0/CR2-U-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "CR2-U-x86_64.AppImage",
-      "size": 4889080,
-      "digest": "sha256:a8c87545bcd48225de3b1f498a7ee221f8fb354b1352468c566c9af7d0ea9c9a",
-      "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.7.5/CR2-U-x86_64.AppImage",
+      "size": 4950520,
+      "digest": "sha256:ee7ea4b702cea0d63df69cb93a399c9da8f013e2e4425bfa4138e938b5cfe08b",
+      "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.8.0/CR2-U-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "CR2-U-android.apk",
-      "size": 17687381,
-      "digest": "sha256:8fe61b1a872c9e0127cea7c9a136d24ca0d9ff64bc2b000396371d5e3b62faee",
-      "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.7.5/CR2-U-android.apk",
+      "size": 18006217,
+      "digest": "sha256:a963ad8eee34943bb6e368c7ff6024856b5aa8d1e82b6f68a809fa64629678be",
+      "browser_download_url": "https://github.com/DuIslingr/CR2-U/releases/download/v0.8.0/CR2-U-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"23c929679abec79ad6255f89970d69ddda4fa3349d3704075369b8e466bc055f\"",
-    "fetched_at": "2026-12-11T07:28:29.066Z",
+    "etag": "W/\"257bb90008230e1630350840ca182a968a1f0aa9414964626f5338427c6c3ae7\"",
+    "fetched_at": "2026-12-19T06:39:40.006Z",
     "description": "CR2-U - a from-scratch reimplementation of Chaos Rings II (iPad 2.1.0, Android 2.1.2, PS Vita). Bring your own copy; no game data included.",
     "homepage": null,
     "license": "GPL-2.0",
     "topics": [],
-    "pushed_at": "2026-11-27T02:42:27.000Z",
+    "pushed_at": "2026-12-19T01:57:38.000Z",
     "archived": false
   }
 }

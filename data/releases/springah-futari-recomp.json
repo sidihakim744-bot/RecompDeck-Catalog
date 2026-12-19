@@ -1,7 +1,7 @@
 {
   "repository": "springah/futari_recomp",
-  "etag": "W/\"fb8fe20548f73027c8a12faf15cdeae3c368c6bc0badc44dcc7251f1cf370ea4\"",
-  "fetched_at": "2026-12-18T06:49:29.267Z",
+  "etag": "W/\"03e18a29e067dac524460bed037c474dd5d5fcac85a878cbd671b70a869a2050\"",
+  "fetched_at": "2026-12-19T06:52:21.193Z",
   "tag_name": "v1.5.15",
   "name": "v1.5.15 — Windows update download, restart count fix; Windows + macOS",
   "published_at": "2026-12-16T20:10:07.000Z",
@@ -23,8 +23,8 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"e3ed2b7c5013b72bff080549990441599ae0569ab0fac4550d7860a9dc9c1cb1\"",
-    "fetched_at": "2026-12-11T07:40:40.251Z",
+    "etag": "W/\"e62a25cce957dc27d3c4f5e1267e467f520cd51c3f4d70f359b97d9461bb1978\"",
+    "fetched_at": "2026-12-19T06:52:21.193Z",
     "description": "Mushihimesama Futari (Xbox 360) recompiled to native Windows and macOS on the ReXGlue SDK, with an opt-in Vulkan renderer (Renut). No game data included: build it from a copy you own.",
     "homepage": "https://github.com/springah/futari_recomp/releases/latest",
     "license": "BSD-3-Clause",
@@ -41,7 +41,7 @@
       "xbox-360",
       "xbox360"
     ],
-    "pushed_at": "2026-12-09T22:14:03.000Z",
+    "pushed_at": "2026-12-16T20:09:47.000Z",
     "archived": false
   }
 }

@@ -1,7 +1,7 @@
 {
   "repository": "rages4calm/FinalFantasyMysticQuestSNESRecomp",
-  "etag": "W/\"9528addf451819d09b92579578524b6e3c76c851aca9183693860de00695aa5c\"",
-  "fetched_at": "2026-12-18T06:48:30.116Z",
+  "etag": "W/\"237f9191392d9507dac773af3df39f971bc8052872d5437de083437a1e6e5c36\"",
+  "fetched_at": "2026-12-19T06:49:52.422Z",
   "tag_name": "v0.5.4",
   "name": "0.5.4 — music player",
   "published_at": "2026-12-15T15:16:51.000Z",
@@ -16,16 +16,18 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"5dcb07ee223fd03d1d492f35a3e6d217a2044683a4b55eefef24acc3898ff60f\"",
-    "fetched_at": "2026-12-11T07:38:27.470Z",
-    "description": "Native PC port of Final Fantasy Mystic Quest (SNES): widescreen up to 32:9 with zoom out, run-ahead, in-game settings menu, optional bug fixes and cheats, MSU-1 music, RetroAchievements. Bring your own ROM. Public test builds: widescreen edges may still have glitches in some areas.",
+    "etag": "W/\"e50c01996b5402387d44b50a627b94e75bf0a37e522d75269f2e6bb2e5532bff\"",
+    "fetched_at": "2026-12-19T06:49:52.422Z",
+    "description": "Native PC port of Final Fantasy Mystic Quest (SNES) with the official FFMQ Randomizer built in: widescreen up to 32:9 with zoom out, run-ahead, shaders, smarter allies, optional fixes and cheats, MSU-1 music, RetroAchievements. Bring your own ROM. Public test builds.",
     "homepage": "https://www.youtube.com/watch?v=UUE-tU-_1zA",
     "license": null,
     "topics": [
+      "ffmq-randomizer",
       "final-fantasy",
       "final-fantasy-mystic-quest",
       "msu-1",
       "pc-port",
+      "randomizer",
       "recompilation",
       "retroachievements",
       "snes",
@@ -33,7 +35,7 @@
       "static-recompilation",
       "widescreen"
     ],
-    "pushed_at": "2026-12-09T20:09:56.000Z",
+    "pushed_at": "2026-12-15T15:16:51.000Z",
     "archived": false
   }
 }

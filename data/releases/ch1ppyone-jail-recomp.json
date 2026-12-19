@@ -1,7 +1,7 @@
 {
   "repository": "ch1ppyone/jail-recomp",
-  "etag": "W/\"dd70cc26fce3dfaaf757977b4d095fd5884e23bfd894e279b63049be35094f64\"",
-  "fetched_at": "2026-12-18T06:43:12.594Z",
+  "etag": "W/\"855e933b386786dd481f2553fcdc57c116e3cf6e46ca4708db42c47826124c3f\"",
+  "fetched_at": "2026-12-19T06:37:40.136Z",
   "tag_name": "v0.1.4",
   "name": "JAIL Recompiled v0.1.4 · Hybrid HD and Linux Experimental",
   "published_at": "2026-12-15T22:35:19.000Z",
@@ -23,24 +23,26 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"f99225714e58775d08e511568541132a35ce74eac8cdcaf4405129f1a87181e5\"",
-    "fetched_at": "2026-12-11T07:26:37.905Z",
-    "description": "Tokyo Ghoul: JAIL (PS Vita) recompiled for macOS Apple Silicon and Windows x86-64, with an Android arm64 port. Linux planned.",
+    "etag": "W/\"52cea341f7d5bd6568d0339d82bf8d595722766212a6648116c9e29086f1fb4c\"",
+    "fetched_at": "2026-12-19T06:37:40.136Z",
+    "description": "Tokyo Ghoul: JAIL (PS Vita) recompiled for macOS Apple Silicon, Windows x64, Android arm64 and experimental Linux x86-64. Optional Hybrid HD 4× textures on all platforms.",
     "homepage": null,
     "license": "GPL-2.0",
     "topics": [
       "android",
       "game-preservation",
+      "linux",
       "macos",
       "psvita",
       "pyqt6",
       "reverse-engineering",
       "sdl3",
       "static-recompilation",
+      "texture-pack",
       "vita",
       "windows"
     ],
-    "pushed_at": "2026-11-23T12:33:55.000Z",
+    "pushed_at": "2026-12-16T18:10:31.000Z",
     "archived": false
   }
 }

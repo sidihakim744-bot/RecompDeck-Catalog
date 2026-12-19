@@ -1,37 +1,37 @@
 {
   "repository": "Bithack/principia",
-  "etag": "W/\"ffcf01c5d82771cab73dcdaea9d1bf592b9b403c58d44e92c496f3a264c79c03\"",
-  "fetched_at": "2026-12-18T06:42:52.449Z",
-  "tag_name": "2026.10.22",
-  "name": "2026.10.22",
-  "published_at": "2026-10-22T15:11:16.000Z",
+  "etag": "W/\"b6f3f80c0d93f22d3cd8ca97570ea23be4f0d71e108feea23429b13c98792d63\"",
+  "fetched_at": "2026-12-19T06:36:53.280Z",
+  "tag_name": "2026.12.18",
+  "name": "2026.12.18",
+  "published_at": "2026-12-18T18:26:53.000Z",
   "assets": [
     {
-      "name": "principia_2026.10.22_win64.7z",
-      "size": 16764136,
-      "digest": "sha256:4e54d04e5447a9a95e319096d568490c9731ba26d44bab6b5ea12285e63336d6",
-      "browser_download_url": "https://github.com/Bithack/principia/releases/download/2026.10.22/principia_2026.10.22_win64.7z",
+      "name": "principia_2026.12.18_win64.7z",
+      "size": 16787494,
+      "digest": "sha256:ebc84473b299bcdf4fff5a0aa87f201aa50938be73a4fe947582ce71f33c7b2f",
+      "browser_download_url": "https://github.com/Bithack/principia/releases/download/2026.12.18/principia_2026.12.18_win64.7z",
       "platform": "windows"
     },
     {
-      "name": "principia_2026.10.22_x86_64.AppImage",
+      "name": "principia_2026.12.18_x86_64.AppImage",
       "size": 19565048,
-      "digest": "sha256:e9e79efaeeb75ab943d15e5b64a6437352a463f47b8436e7d00c49ded92fb813",
-      "browser_download_url": "https://github.com/Bithack/principia/releases/download/2026.10.22/principia_2026.10.22_x86_64.AppImage",
+      "digest": "sha256:cf1dce207b9512d72d885d93da2108f550ac4e0d105bba351197b823ca6880ac",
+      "browser_download_url": "https://github.com/Bithack/principia/releases/download/2026.12.18/principia_2026.12.18_x86_64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "principia_2026.10.22.apk",
-      "size": 30141842,
-      "digest": "sha256:5056a1f4ed2f5354468b69117fcf5af64f49f33e48e99a80c517e733704f9ca3",
-      "browser_download_url": "https://github.com/Bithack/principia/releases/download/2026.10.22/principia_2026.10.22.apk",
+      "name": "principia_2026.12.18.apk",
+      "size": 28986200,
+      "digest": "sha256:82227a89e3cc9b9e60f5b18e8a6a72390c816dcd49f2f29b4803b36a244f7066",
+      "browser_download_url": "https://github.com/Bithack/principia/releases/download/2026.12.18/principia_2026.12.18.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"e8e54406d5f0ca9c165ff18021ba97d1ed97ce39c274f35c2d1219b3b844f769\"",
-    "fetched_at": "2026-12-11T07:25:53.366Z",
+    "etag": "W/\"7f5302c15c99691b415866c4bf5de91dd3cee69c0583e905f0f1a4cc3d066d50\"",
+    "fetched_at": "2026-12-19T06:36:53.280Z",
     "description": "Open source physics-based sandbox game with electronic circuitry, mechanics, robots, puzzles, Lua scripting and more.",
     "homepage": "https://principia-web.se",
     "license": null,
@@ -47,7 +47,7 @@
       "simulation",
       "windows"
     ],
-    "pushed_at": "2026-12-07T22:20:10.000Z",
+    "pushed_at": "2026-12-18T18:26:53.000Z",
     "archived": false
   }
 }

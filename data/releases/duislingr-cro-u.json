@@ -1,42 +1,42 @@
 {
   "repository": "DuIslingr/CRO-U",
-  "etag": "W/\"5ff9b5ef0ef64bf35028c07a6a83167f4f1100660e2b217590a81571a886d3c3\"",
-  "fetched_at": "2026-12-18T06:44:07.146Z",
-  "tag_name": "v0.7.5",
-  "name": "CRO-U v0.7.5",
-  "published_at": "2026-12-13T08:53:03.000Z",
+  "etag": "W/\"68446427beed248a247a20f5a779006428f0b4619f1ee066ce631be27ca1dc37\"",
+  "fetched_at": "2026-12-19T06:39:41.051Z",
+  "tag_name": "v0.8.0",
+  "name": "CRO-U v0.8.0",
+  "published_at": "2026-12-19T01:47:03.000Z",
   "assets": [
     {
       "name": "CRO-U-windows-x64.zip",
-      "size": 15091589,
-      "digest": "sha256:4d87b12a77650145cccbabed11b97adea7777b02b1b00bbbf7bfbb8445c91b1d",
-      "browser_download_url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.5/CRO-U-windows-x64.zip",
+      "size": 17135917,
+      "digest": "sha256:18b744ee40727eec810293ad164f38d58a8c7acf65b79dd57506285bfb4a3bbb",
+      "browser_download_url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.8.0/CRO-U-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "CRO-U-x86_64.AppImage",
-      "size": 4717048,
-      "digest": "sha256:ac45885b97d0cad091cf0c5e85b1a519496f2c073bdc647a3764bdcd83db72e5",
-      "browser_download_url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.5/CRO-U-x86_64.AppImage",
+      "size": 4839928,
+      "digest": "sha256:4addea72d44092b67fb82a3a0265a96810b43a588e11bca53ca91f69725dd2a1",
+      "browser_download_url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.8.0/CRO-U-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "CRO-U-android.apk",
-      "size": 15491325,
-      "digest": "sha256:918b79963bcd007ff8752eceee0950f9c57b94f45f6878b624af618c3a85fc60",
-      "browser_download_url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.5/CRO-U-android.apk",
+      "size": 15937533,
+      "digest": "sha256:c9db4d6824b589cdee3365d04417a7f485e0cb3fe6b34ddf81743ff4be6d57bd",
+      "browser_download_url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.8.0/CRO-U-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"40063f86fa3d1c011ded787cbed611f34ccb918dcfaa4f0a0a33395ad911b60b\"",
-    "fetched_at": "2026-12-11T07:28:29.928Z",
+    "etag": "W/\"71ab7833f1b7d7b6548831de4b8130f9a6f075607ae8a38f1a3004a6a18acfcd\"",
+    "fetched_at": "2026-12-19T06:39:41.051Z",
     "description": "CRO-U - a from-scratch reimplementation of Chaos Rings Omega (iPad HD 1.0.0, PS Vita), begun from CR1:U. Bring your own copy; no game data included.",
     "homepage": null,
     "license": "GPL-2.0",
     "topics": [],
-    "pushed_at": "2026-12-03T00:35:18.000Z",
+    "pushed_at": "2026-12-19T01:49:16.000Z",
     "archived": false
   }
 }

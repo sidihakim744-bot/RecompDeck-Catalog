@@ -1,24 +1,24 @@
 {
   "repository": "MormonFTP-hub/gt5-recomp",
-  "etag": "W/\"f48c35a97fdba4a3e35a8198206ab76d73ac1d5f64d00b678cda5d590b56d5a5\"",
-  "fetched_at": "2026-12-18T06:47:02.866Z",
-  "tag_name": "v0.1.256",
-  "name": "v0.1.256: A car's colour (test), and a second round of fixes for the wheel window, race maker and Linux settings",
-  "published_at": "2026-12-18T06:29:44.000Z",
+  "etag": "W/\"8a845133a933d16408a0dba584fdb82e6f1da7a4a055ac03f2741281893acaa7\"",
+  "fetched_at": "2026-12-19T06:46:12.854Z",
+  "tag_name": "v0.1.263",
+  "name": "v0.1.263: Black walls and trackside boards fixed: shader operands are read through their clamp (#157, gaznik80, JohnnyGusta)",
+  "published_at": "2026-12-19T02:24:18.000Z",
   "assets": [
     {
-      "name": "GT5-Recomp-v0.1.256-Windows-x64.zip",
-      "size": 7346712,
-      "digest": "sha256:69716f02eb37774feea9b02dc1eae7170441ece229802676543bdaa86ead5321",
-      "browser_download_url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/download/v0.1.256/GT5-Recomp-v0.1.256-Windows-x64.zip",
+      "name": "GT5-Recomp-v0.1.263-Windows-x64.zip",
+      "size": 7393729,
+      "digest": "sha256:f222fcaddd7542fca2d587aae80c0c600cd4ed0f638f20d565fee6390e50c5d0",
+      "browser_download_url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/download/v0.1.263/GT5-Recomp-v0.1.263-Windows-x64.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"6debcb592aced2ff4961c26319c6f512716887ef1404c9eaadc61c193bc80656\"",
-    "fetched_at": "2026-12-11T07:34:53.539Z",
-    "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
+    "etag": "W/\"d3d5fde23613a0c190967d628161c873a10543ab5f67084e32f2fa0e0ad5b93c\"",
+    "fetched_at": "2026-12-19T06:46:12.854Z",
+    "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
     "homepage": null,
     "license": "MIT",
     "topics": [
@@ -33,7 +33,7 @@
       "reverse-engineering",
       "static-recompilation"
     ],
-    "pushed_at": "2026-12-11T05:47:59.000Z",
+    "pushed_at": "2026-12-19T02:24:05.000Z",
     "archived": false
   }
 }

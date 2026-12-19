@@ -1,30 +1,23 @@
 {
   "repository": "yanm1103/War_of_the_Monsters_recomp",
-  "etag": "W/\"54758bc8fbc8b6d6b31d36ed0059a8f3c835d849b5c589722a32fa6756e22306\"",
-  "fetched_at": "2026-12-18T06:50:53.218Z",
-  "tag_name": "v0.3.0",
-  "name": "v0.3.0",
-  "published_at": "2026-11-17T01:13:34.000Z",
+  "etag": "W/\"694561b43ff3ca94f0cdd6d26fe51f95e5cc364fb07dfaceb9080cc2a05e4778\"",
+  "fetched_at": "2026-12-19T06:55:48.295Z",
+  "tag_name": "v0.4.0",
+  "name": "v0.4.0",
+  "published_at": "2026-12-18T22:24:34.000Z",
   "assets": [
     {
-      "name": "WotM-v0.3.0-win64.zip",
-      "size": 92277366,
-      "digest": "sha256:6560e519668b9e729ed843d9c12cb1028630a91d4995e60e5e166fcd334a80dc",
-      "browser_download_url": "https://github.com/yanm1103/War_of_the_Monsters_recomp/releases/download/v0.3.0/WotM-v0.3.0-win64.zip",
+      "name": "WotM-v0.4.0-win64.zip",
+      "size": 126907687,
+      "digest": "sha256:b3abe2260b981d121512760e81e9e2d318be0c0a6397323e031d209b1f6d52e3",
+      "browser_download_url": "https://github.com/yanm1103/War_of_the_Monsters_recomp/releases/download/v0.4.0/WotM-v0.4.0-win64.zip",
       "platform": "windows"
-    },
-    {
-      "name": "WotM-v0.3.0-x86_64.AppImage",
-      "size": 16058872,
-      "digest": "sha256:3bd19fbc289f3f66c9c5fe6a5849ec283045417faab7a494771d0c73090a78c3",
-      "browser_download_url": "https://github.com/yanm1103/War_of_the_Monsters_recomp/releases/download/v0.3.0/WotM-v0.3.0-x86_64.AppImage",
-      "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"2363cbd37f072b97f40beb973957b697cbb14e4ee07e3c8025f99d1caaf9463b\"",
-    "fetched_at": "2026-12-11T13:15:42.862Z",
+    "etag": "W/\"e90c391756abc5aeac4ad1a399adafd66ffd6cddd54b01b4aee87c5ce5db1e94\"",
+    "fetched_at": "2026-12-19T06:55:48.295Z",
     "description": "PC port of War of the Monsters focused on QoL and new features",
     "homepage": null,
     "license": "GPL-3.0",
@@ -36,7 +29,7 @@
       "recomp",
       "recompilation"
     ],
-    "pushed_at": "2026-12-05T01:50:22.000Z",
+    "pushed_at": "2026-12-18T22:06:14.000Z",
     "archived": false
   }
 }

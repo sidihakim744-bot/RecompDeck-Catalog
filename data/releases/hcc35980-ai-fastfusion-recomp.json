@@ -1,38 +1,49 @@
 {
   "repository": "hcc35980-ai/FASTFusion-Recomp",
-  "etag": "W/\"ecce08fc540a29d62f80c9287bf815ba0f92408ff9842e914c32384e07ce6674\"",
-  "fetched_at": "2026-12-18T06:45:06.631Z",
-  "tag_name": "v1.0.2",
-  "name": "FAST Fusion Recomp 1.0.2 · Build for Android from Windows | Android & Linux-Experimental",
-  "published_at": "2026-12-15T20:26:10.000Z",
+  "etag": "W/\"9668a6e4f31c34a1bac1adc53eeec677d4807be41672f581c0f82697335f6a0d\"",
+  "fetched_at": "2026-12-19T06:41:50.402Z",
+  "tag_name": "v1.1.0",
+  "name": "FAST Fusion Recomp 1.1.0 · Windows, Android & Linux-Experimental",
+  "published_at": "2026-12-18T21:25:22.000Z",
   "assets": [
     {
-      "name": "FASTFusion-v1.0.2-Windows-x64.zip",
-      "size": 90439211,
-      "digest": "sha256:993427077d57e04d6aadf3bccf1c6179fba3659a39e6b6874a83405712b03347",
-      "browser_download_url": "https://github.com/hcc35980-ai/FASTFusion-Recomp/releases/download/v1.0.2/FASTFusion-v1.0.2-Windows-x64.zip",
+      "name": "FASTFusion-v1.1.0-Windows-x64.zip",
+      "size": 90439024,
+      "digest": "sha256:a5a8e5bece3c7acaed57c62e721a3a34f80dbeab6435f3c1b4615cc5ef96798d",
+      "browser_download_url": "https://github.com/hcc35980-ai/FASTFusion-Recomp/releases/download/v1.1.0/FASTFusion-v1.1.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"b2555c2ce71d0b21be0cb09d90833c4bf6e4e7c2c07789dbf956e65cc1b499a2\"",
-    "fetched_at": "2026-12-11T07:30:36.732Z",
-    "description": "FAST Fusion (Nintendo Switch 2) as a native Windows program: a static recompilation with AMD FSR 4, 60 fps and up to 4K. Built on LAS Recomp. Bring your own copy.",
+    "etag": "W/\"bf995e7c0385c9805e8e3ddccd112c31f83ee3b5d329622530018a50e94b695e\"",
+    "fetched_at": "2026-12-19T06:41:50.402Z",
+    "description": "FAST Fusion Recomp for Windows and Android, with Linux (Experimental). Build your Android pack in the Windows launcher. Touch zones, gyro controls, ultrawide and FSR.",
     "homepage": null,
     "license": null,
     "topics": [
+      "android",
+      "appimage",
+      "arm64",
+      "cachyos",
       "fast-fusion",
       "fsr",
+      "linux",
       "nintendo-switch-2",
       "pc-port",
       "recomp",
       "recompilation",
+      "snapdragon",
       "static-recompilation",
+      "steam-deck",
+      "steamos",
+      "touch-controls",
+      "ultrawide",
       "vulkan",
+      "widescreen",
       "windows"
     ],
-    "pushed_at": "2026-12-10T11:29:46.000Z",
+    "pushed_at": "2026-12-18T21:25:24.000Z",
     "archived": false
   }
 }

@@ -1,7 +1,7 @@
 {
   "repository": "victor-takai/rogue-galaxy-recomp",
   "etag": null,
-  "fetched_at": "2026-12-18T06:50:30.281Z",
+  "fetched_at": "2026-12-19T06:54:50.146Z",
   "tag_name": "v0.4.1",
   "name": "Rogue Galaxy Recompiled 0.4.1",
   "published_at": "2026-12-14T22:02:27.000Z",
@@ -16,20 +16,23 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"581e07c9b331257d0f7d86e071dddff74c38283a092469d4cb038cc0419f667a\"",
-    "fetched_at": "2026-12-11T07:43:06.701Z",
-    "description": "Rogue Galaxy (PS2) as a native Windows game: a static recompilation on PS2Recomp, built from your own disc.",
+    "etag": "W/\"e10f8cc089613aecdfe819d78cdefba7e6b424be39ce091675f54d61e05fd568\"",
+    "fetched_at": "2026-12-19T06:54:50.146Z",
+    "description": "Rogue Galaxy (PS2) as a native game for Windows, Linux and Steam Deck: a static recompilation on PS2Recomp, built from your own disc.",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [
+      "linux",
       "pc-port",
       "playstation2",
       "ps2",
       "recompilation",
       "rogue-galaxy",
-      "static-recompilation"
+      "static-recompilation",
+      "steam-deck",
+      "windows"
     ],
-    "pushed_at": "2026-12-11T00:43:18.000Z",
+    "pushed_at": "2026-12-18T18:57:55.000Z",
     "archived": false
   }
 }

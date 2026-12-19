@@ -1,7 +1,7 @@
 {
   "repository": "dalves408/halo2-recomp",
-  "etag": "W/\"b2e45bfc529baa417244c6c88394c796d0fb98605b3875fb9f96cdf331dcf4ae\"",
-  "fetched_at": "2026-12-18T06:43:35.203Z",
+  "etag": "W/\"f8a671cfa5dcccc60c3e95334c2a3252cebb2f47540234cee8fe438c4c9c9a4a\"",
+  "fetched_at": "2026-12-19T06:38:28.695Z",
   "tag_name": "v1.2.3",
   "name": "Halo 2 Recomp 1.2.3",
   "published_at": "2026-12-17T03:08:04.000Z",
@@ -16,19 +16,23 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"859a5096b3877b570922a79a1e9207aaa687fa6ee623d74954cb2e42d3e23139\"",
-    "fetched_at": "2026-12-11T07:27:21.984Z",
-    "description": "Original Xbox Halo 2 (TU 1.5) statically recompiled to native Windows x64. D3D11, smooth 60 fps, SMAA, true widescreen, mouse and keyboard, learning multiplayer bots, dedicated System Link server (Windows + Linux) with web panel, System Link co-op, Xbox Live via Insignia, XLink Kai, hi-res textures. Bring your own disc.",
+    "etag": "W/\"c2a145e3aca4c7fd55c4f1cf3d88c03bb6a58c42b7c8047baaf0f5bc932ef278\"",
+    "fetched_at": "2026-12-19T06:38:28.695Z",
+    "description": "Original Xbox Halo 2 (TU 1.5) statically recompiled to native Windows, Linux, Steam Deck and Android. 60 fps, true widescreen, mouse and keyboard, learning multiplayer bots, dedicated System Link server (Windows, Linux, Raspberry Pi, Docker) with web panel, System Link co-op, Xbox Live via Insignia, XLink Kai, hi-res textures. Bring your own disc.",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [
+      "android",
       "halo2",
       "insignia",
+      "linux",
+      "raspberry-pi",
       "recompilation",
       "static-recompilation",
+      "steam-deck",
       "xbox"
     ],
-    "pushed_at": "2026-12-11T01:36:02.000Z",
+    "pushed_at": "2026-12-19T05:16:48.000Z",
     "archived": false
   }
 }

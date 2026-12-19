@@ -1,30 +1,30 @@
 {
   "repository": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
-  "etag": "W/\"c7a7e3c4eb73b13119bbfb56bafdf97827f476908764ecbff88af9b6b369ea32\"",
-  "fetched_at": "2026-12-18T06:42:20.865Z",
-  "tag_name": "v1.3.5",
-  "name": "v1.3.5",
-  "published_at": "2026-12-08T19:03:04.000Z",
+  "etag": "W/\"0b4e0f5244f281dabe30807d44e061fdb8ffc3a092ee9ab6ebe12d9a095c8120\"",
+  "fetched_at": "2026-12-19T06:35:43.174Z",
+  "tag_name": "v1.4.0",
+  "name": "v1.4.0",
+  "published_at": "2026-12-18T17:33:34.000Z",
   "assets": [
     {
       "name": "GTA2-windows-x86_64.zip",
-      "size": 102308042,
-      "digest": "sha256:a13fcc540aae8c3babee6dd1d5a96b3963d46c70d9fa8e1a2789fdf62217f8a1",
-      "browser_download_url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled/releases/download/v1.3.5/GTA2-windows-x86_64.zip",
+      "size": 102357366,
+      "digest": "sha256:e61d85e3a877ab27330aee101f736430d7825309a7c4a5295b7be5c91679b0db",
+      "browser_download_url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled/releases/download/v1.4.0/GTA2-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "GTA2-linux-x86_64.tar.gz",
-      "size": 135138353,
-      "digest": "sha256:6a8403ab7ffeef7b995b387815749d61cff2a1bc8a1b0f8208fe1d53fd459b26",
-      "browser_download_url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled/releases/download/v1.3.5/GTA2-linux-x86_64.tar.gz",
+      "size": 135195163,
+      "digest": "sha256:52df2738c88ab6ae28e727dd08e6cae35a92ec12f66e3e97022d0c6779aaf9e5",
+      "browser_download_url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled/releases/download/v1.4.0/GTA2-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"37d1fed1633310b59295c5e03505127880f01e5685f723bb4f974458445ee6c9\"",
-    "fetched_at": "2026-12-11T07:24:48.436Z",
+    "etag": "W/\"db9543ff752dcef7998ae51619cb8df185c32b75d7defc558612d0f86e963b47\"",
+    "fetched_at": "2026-12-19T06:35:43.174Z",
     "description": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
     "homepage": null,
     "license": "MIT",
@@ -42,7 +42,7 @@
       "vulkan",
       "windows"
     ],
-    "pushed_at": "2026-12-08T23:56:47.000Z",
+    "pushed_at": "2026-12-18T17:38:24.000Z",
     "archived": false
   }
 }

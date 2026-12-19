@@ -1,49 +1,49 @@
 {
   "repository": "peiikai/LASRecomp",
-  "etag": "W/\"7823b616dbbac62635c499da6e4227a5da7ae0ff9b8b3fa13881a4aaf5d03ea2\"",
-  "fetched_at": "2026-12-18T06:48:08.549Z",
-  "tag_name": "v0.6.3",
-  "name": "Beta 6.3",
-  "published_at": "2026-12-12T01:59:49.000Z",
+  "etag": "W/\"b60f01a6a83addb7a314e1aa340952b04b82f20de00c82c491e5fafd0d1c3d5a\"",
+  "fetched_at": "2026-12-19T06:48:56.912Z",
+  "tag_name": "v0.6.4",
+  "name": "Beta 6.4",
+  "published_at": "2026-12-18T23:15:32.000Z",
   "assets": [
     {
-      "name": "LAS.Recomp-v0.6.3-windows.zip",
-      "size": 101103000,
-      "digest": "sha256:fbc29802142566ce3f9a51eef54c2d1a4ce19955e98ab904bb807a654e3852c8",
-      "browser_download_url": "https://github.com/peiikai/LASRecomp/releases/download/v0.6.3/LAS.Recomp-v0.6.3-windows.zip",
+      "name": "LAS.Recomp-v0.6.4-windows.zip",
+      "size": 101107652,
+      "digest": "sha256:0c068101ba04e2ac24c83525e4175901d4e2a360cfc231ce7f0d54656e15fecd",
+      "browser_download_url": "https://github.com/peiikai/LASRecomp/releases/download/v0.6.4/LAS.Recomp-v0.6.4-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "LAS.Recomp-v0.6.3-linux-x86_64.AppImage",
-      "size": 113633784,
-      "digest": "sha256:e7898aadc56cecc3cb8c82c197885d0086e001828681fd796fce3c21e6795e85",
-      "browser_download_url": "https://github.com/peiikai/LASRecomp/releases/download/v0.6.3/LAS.Recomp-v0.6.3-linux-x86_64.AppImage",
+      "name": "LAS.Recomp-v0.6.4-linux-x86_64.AppImage",
+      "size": 113646072,
+      "digest": "sha256:d847c2cbcf173fb09604bebe150f2bfa1a14c967488144a81e6bf236e2fd2c8f",
+      "browser_download_url": "https://github.com/peiikai/LASRecomp/releases/download/v0.6.4/LAS.Recomp-v0.6.4-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "LAS.Recomp-v0.6.3-macOS.dmg",
-      "size": 107306751,
-      "digest": "sha256:02d449467cd99e3df4eb389855694d4056b1d7f8bc45fdb12fc566a22f58fa8c",
-      "browser_download_url": "https://github.com/peiikai/LASRecomp/releases/download/v0.6.3/LAS.Recomp-v0.6.3-macOS.dmg",
+      "name": "LAS.Recomp-v0.6.4-macOS.dmg",
+      "size": 107313602,
+      "digest": "sha256:21de2d0d90d83ed20b8b2b297c53bd8b4ebd38776074bd161c925b206846d334",
+      "browser_download_url": "https://github.com/peiikai/LASRecomp/releases/download/v0.6.4/LAS.Recomp-v0.6.4-macOS.dmg",
       "platform": "macos"
     },
     {
-      "name": "LAS.Recomp-v0.6.3-android.apk",
-      "size": 90790421,
-      "digest": "sha256:5b8de8dd399d3d3973e4191ed9d00b085cf48df0fafccfc2aba47189a06a484b",
-      "browser_download_url": "https://github.com/peiikai/LASRecomp/releases/download/v0.6.3/LAS.Recomp-v0.6.3-android.apk",
+      "name": "LAS.Recomp-v0.6.4-android.apk",
+      "size": 90794797,
+      "digest": "sha256:9bd852b8256266d9eef5d6ba82aee7f2ca94a0459f5a4717e454ad6961f4396f",
+      "browser_download_url": "https://github.com/peiikai/LASRecomp/releases/download/v0.6.4/LAS.Recomp-v0.6.4-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"9acc152d4b959322d48a0b0ffb94c4c5e481227b58f31eae64ce8dad0a9592a4\"",
-    "fetched_at": "2026-12-11T07:37:34.113Z",
+    "etag": "W/\"5e5b7ddd8bd962cece519681f0616963ce81e1fea4ecc5bb86e4aa491f970de0\"",
+    "fetched_at": "2026-12-19T06:48:56.912Z",
     "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
     "homepage": null,
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-11T04:57:37.000Z",
+    "pushed_at": "2026-12-18T23:57:48.000Z",
     "archived": false
   }
 }

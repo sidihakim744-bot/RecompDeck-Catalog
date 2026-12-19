@@ -1,46 +1,50 @@
 {
   "repository": "teclilla18/sonic-riders-recomp",
-  "etag": "W/\"c6473e0c2024148925a41eaff4b01195a0ab7cf6747b6daa78ee6ff1dd28c874\"",
-  "fetched_at": "2026-12-18T06:49:47.376Z",
-  "tag_name": "v0.14.4",
-  "name": "v0.14.4 · Look Around (fix)",
-  "published_at": "2026-12-12T07:03:02.000Z",
+  "etag": "W/\"377d09def6660b7c5650c701cccf6fbdeffe1c03a902f36bc3d0610d990919cc\"",
+  "fetched_at": "2026-12-19T06:53:06.475Z",
+  "tag_name": "v0.15.1",
+  "name": "v0.15.1 · Extra details",
+  "published_at": "2026-12-19T05:00:02.000Z",
   "assets": [
     {
-      "name": "SonicRiders-PC-Setup-v0.14.4.zip",
-      "size": 17927363,
-      "digest": "sha256:dec57d516700890793143f4b5ae6b72cbb9393225fd408a8826f19927490e6e1",
-      "browser_download_url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.14.4/SonicRiders-PC-Setup-v0.14.4.zip",
+      "name": "SonicRiders-PC-Setup-v0.15.1.zip",
+      "size": 23120184,
+      "digest": "sha256:2d3968241f4b7f5361614e00ff81890470e6b318a4dd808957c0a7f31dca4896",
+      "browser_download_url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.15.1/SonicRiders-PC-Setup-v0.15.1.zip",
       "platform": "windows"
     },
     {
-      "name": "SonicRiders-Linux-Setup-v0.14.4.zip",
-      "size": 16900096,
-      "digest": "sha256:d1754aa42afd798fe4c268e786de64e542f706ac46cc81b795748c562dc67369",
-      "browser_download_url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.14.4/SonicRiders-Linux-Setup-v0.14.4.zip",
+      "name": "SonicRiders-Linux-Setup-v0.15.1.zip",
+      "size": 22106525,
+      "digest": "sha256:9f6f800722519fd76cc39aaf326c717e1078de443006916430a54030afbed43d",
+      "browser_download_url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.15.1/SonicRiders-Linux-Setup-v0.15.1.zip",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"793a05af42e1d4040bb16031be5eb25a388497f74ca4dceb9b40db21f864ef8a\"",
-    "fetched_at": "2026-12-11T07:41:24.454Z",
-    "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
-    "homepage": null,
+    "etag": "W/\"a84f3b30fd1efb9911919c82f0fed887cc30347c7bf38acaa95a98681c7d31ec\"",
+    "fetched_at": "2026-12-19T06:53:06.475Z",
+    "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Mac, Android, iPhone / iPad, Nintendo Switch and Switch 2 (experimental). Up to eight players online (beta). Built from your own disc image; no game data included.",
+    "homepage": "https://teclilla18.github.io/sonic-riders-recomp/",
     "license": "MPL-2.0",
     "topics": [
       "android",
       "gamecube",
       "homebrew",
       "ios",
+      "linux",
+      "macos",
       "nintendo-switch",
+      "online-multiplayer",
       "pc-port",
       "recomp",
       "recompilation",
       "sonic-riders",
-      "static-recompilation"
+      "static-recompilation",
+      "steam-deck"
     ],
-    "pushed_at": "2026-12-11T07:35:32.000Z",
+    "pushed_at": "2026-12-19T05:09:43.000Z",
     "archived": false
   }
 }

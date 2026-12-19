@@ -1,20 +1,42 @@
 {
   "repository": "sweatyeggs69/MinCap",
-  "etag": "W/\"693cda48869cee2ca17366d85a7183a68c2bef80f01e6b7dbf53daebd1231e7f\"",
-  "fetched_at": "2026-12-18T06:49:40.334Z",
+  "etag": "W/\"127ab60fe9c941502886cba8dc7d37db494511ad5fde790b30d9b6d11255fd87\"",
+  "fetched_at": "2026-12-19T06:52:47.232Z",
   "tag_name": "v1.6.0",
   "name": "v1.6.0",
   "published_at": "2026-12-16T20:06:57.000Z",
-  "assets": [],
+  "assets": [
+    {
+      "name": "MinCap-1.6.0-Windows-x64.exe",
+      "size": 4964864,
+      "digest": "sha256:a14b7fd2115f0f384d76c223d4fe3293adba35e4f2a7af4e679312381fe8baba",
+      "browser_download_url": "https://github.com/sweatyeggs69/MinCap/releases/download/v1.6.0/MinCap-1.6.0-Windows-x64.exe",
+      "platform": "windows"
+    },
+    {
+      "name": "MinCap-1.6.0-Linux-x64.AppImage",
+      "size": 4114936,
+      "digest": "sha256:d00e1f9b33521786abf38ed1352c3499ba06f29561be3bd8c683258f06a66140",
+      "browser_download_url": "https://github.com/sweatyeggs69/MinCap/releases/download/v1.6.0/MinCap-1.6.0-Linux-x64.AppImage",
+      "platform": "linux"
+    },
+    {
+      "name": "MinCap-1.6.0-macOS.dmg",
+      "size": 5785067,
+      "digest": "sha256:ab5d3b2e78e8774ba6eb5a10e4abdad9fe30cf7cd374ddba22efd755c78db4bd",
+      "browser_download_url": "https://github.com/sweatyeggs69/MinCap/releases/download/v1.6.0/MinCap-1.6.0-macOS.dmg",
+      "platform": "macos"
+    }
+  ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"1ad47aaf46360388149d262dff48c061d2f96613b6b406b55bc8857972a6794f\"",
-    "fetched_at": "2026-12-11T07:41:05.341Z",
+    "etag": "W/\"90c5a53490ba65b35fa94069666e507561dd1f6d6e3c409270bde503acdf8ab0\"",
+    "fetched_at": "2026-12-19T06:52:47.232Z",
     "description": "Play The Legend of Zelda: The Minish Cap natively on Windows, macOS and Linux",
     "homepage": null,
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-07T21:28:52.000Z",
+    "pushed_at": "2026-12-16T20:06:56.000Z",
     "archived": false
   }
 }

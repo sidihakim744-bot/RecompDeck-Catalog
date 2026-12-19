@@ -1,7 +1,7 @@
 {
   "repository": "Lucas-blip-png/dkb-pc-recomp",
-  "etag": "W/\"1c82b54e38a5abc8e0fc47ad9c58b04c97074712820a68f361e0f72fd5c49ead\"",
-  "fetched_at": "2026-12-18T06:46:34.905Z",
+  "etag": "W/\"67fd2f69b81394f8396e8061f25e09fdfe52b0984a979bf900a45b32547ecf99\"",
+  "fetched_at": "2026-12-19T06:45:02.621Z",
   "tag_name": "v0.7.1",
   "name": "DKB Recomp v0.7.1",
   "published_at": "2026-12-17T15:27:34.000Z",
@@ -30,9 +30,9 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"b9f6b730decfe5814df706f3dea81eac509316844b379fda83b18a21dad860eb\"",
-    "fetched_at": "2026-12-11T07:33:44.961Z",
-    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.6.0 out: handheld profiles (Steam Deck, ROG Ally, Legion Go, MSI Claw), a mod manager with code patches, one-click bug reports, macOS on MoltenVK. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
+    "etag": "W/\"76a199a81b2594c2e167ff48d492b6905a85c17c88fe7b0561abdc5dc3f4d10a\"",
+    "fetched_at": "2026-12-19T06:45:02.621Z",
+    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "homepage": "https://ko-fi.com/lucasblippng",
     "license": "GPL-3.0",
     "topics": [
@@ -47,7 +47,7 @@
       "static-recompilation",
       "vulkan"
     ],
-    "pushed_at": "2026-12-11T06:13:31.000Z",
+    "pushed_at": "2026-12-17T21:19:23.000Z",
     "archived": false
   }
 }

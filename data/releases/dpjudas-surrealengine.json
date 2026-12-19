@@ -1,42 +1,42 @@
 {
   "repository": "dpjudas/SurrealEngine",
-  "etag": "W/\"b7de595d874c27f8d10cc7ab65408155c19274e862d844b6745b5336208af3cd\"",
-  "fetched_at": "2026-12-18T06:43:58.937Z",
+  "etag": "W/\"1038a91c039e3e455afa53b9e07c36f528b7290c1bb8209e9ec0e0cb660a7eb9\"",
+  "fetched_at": "2026-12-19T06:39:24.247Z",
   "tag_name": "nightly",
   "name": "Latest successful build",
   "published_at": "2025-08-14T21:37:03.000Z",
   "assets": [
     {
       "name": "SurrealEngine-windows-prerelease.zip",
-      "size": 24249514,
-      "digest": "sha256:1a94a25f24659bb123e2d01f8f6127ba066f69e416ca38c6be1d5e6b272a8c9e",
+      "size": 24261716,
+      "digest": "sha256:6b3e471eb6c8dade36f877348724a7265fec84147c195409594a84ab64558782",
       "browser_download_url": "https://github.com/dpjudas/SurrealEngine/releases/download/nightly/SurrealEngine-windows-prerelease.zip",
       "platform": "windows"
     },
     {
       "name": "SurrealEngine-linux-prerelease.zip",
-      "size": 16045653,
-      "digest": "sha256:18dea25cd72ea40fd0a3f580d190dc7904f80ae6861bafd2ed0986b9841cc91d",
+      "size": 16052475,
+      "digest": "sha256:1bd54eb6736e82aa1d8db956af1514838f269f6d65d3d7f1512ff7e2039d47f9",
       "browser_download_url": "https://github.com/dpjudas/SurrealEngine/releases/download/nightly/SurrealEngine-linux-prerelease.zip",
       "platform": "linux"
     },
     {
       "name": "SurrealEngine-macos-prerelease.zip",
-      "size": 9493794,
-      "digest": "sha256:7e56dbb8ef0b3d615aa6cc6690194079d1835e2c2a6a650f75bfd71b81dddc7a",
+      "size": 9493660,
+      "digest": "sha256:eaf689d9a613699c54764e997135a6db223d0d2c826daa785d3702dbda04d244",
       "browser_download_url": "https://github.com/dpjudas/SurrealEngine/releases/download/nightly/SurrealEngine-macos-prerelease.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"650e9cd9c8d506ed44ade356e5a5f653a2f30de612d86da108c8cfc1a924426c\"",
-    "fetched_at": "2026-12-11T07:28:14.130Z",
+    "etag": "W/\"584927d969c915596966032ad93d5f8ff98724a55a20bf5bdb4f0482d4bb4910\"",
+    "fetched_at": "2026-12-19T06:39:24.247Z",
     "description": "Unreal Engine 1 Reimplementation",
     "homepage": null,
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-08T04:57:33.000Z",
+    "pushed_at": "2026-12-18T21:38:16.000Z",
     "archived": false
   }
 }

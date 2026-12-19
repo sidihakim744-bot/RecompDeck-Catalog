@@ -1,42 +1,42 @@
 {
   "repository": "morerokk/MHGURecomp",
-  "etag": "W/\"6fd2242c4e0b23bd739e5b297b46bb03f5184fced586450afc0157d6e6442619\"",
-  "fetched_at": "2026-12-18T06:47:02.692Z",
-  "tag_name": "0.22.4",
-  "name": "0.22.4 - Bugfixes",
-  "published_at": "2026-12-14T18:03:34.000Z",
+  "etag": "W/\"fccb3039db0a9e4bdf2fe6fe8ef63eb56ad227355a5ecfdbc5997cef56b1627e\"",
+  "fetched_at": "2026-12-19T06:46:12.375Z",
+  "tag_name": "0.23.1",
+  "name": "0.23.1 - Networking, Bugfixes",
+  "published_at": "2026-12-18T17:18:04.000Z",
   "assets": [
     {
-      "name": "Windows-MHGURecomp.0.22.4.zip",
-      "size": 49961976,
-      "digest": "sha256:dbb41e5839a7fe7c5675fc661c79fe0f4f0efc095cbd2f1faa768c45eb99fab7",
-      "browser_download_url": "https://github.com/morerokk/MHGURecomp/releases/download/0.22.4/Windows-MHGURecomp.0.22.4.zip",
+      "name": "Windows-MHGURecomp.0.23.1.zip",
+      "size": 50019669,
+      "digest": "sha256:8e37d149637e9ce42c6c5d8c7aa21470050090e62d881f070540a7012076e36d",
+      "browser_download_url": "https://github.com/morerokk/MHGURecomp/releases/download/0.23.1/Windows-MHGURecomp.0.23.1.zip",
       "platform": "windows"
     },
     {
-      "name": "Linux-MHGURecomp.0.22.4.tar.gz",
-      "size": 50576365,
-      "digest": "sha256:82354299ec9558bc3e2a01f28a8917ae2e24484cb6daaad2896e4a4fbdb880ce",
-      "browser_download_url": "https://github.com/morerokk/MHGURecomp/releases/download/0.22.4/Linux-MHGURecomp.0.22.4.tar.gz",
+      "name": "Linux-MHGURecomp.0.23.1.tar.gz",
+      "size": 50622451,
+      "digest": "sha256:f8f8693cadcf3b3bcb17219ca6f4dd33743925f31a7c170145574ac614a10717",
+      "browser_download_url": "https://github.com/morerokk/MHGURecomp/releases/download/0.23.1/Linux-MHGURecomp.0.23.1.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "Android-MHGURecomp.0.22.4.apk",
-      "size": 148174524,
-      "digest": "sha256:c64d85901e26bba1c5c411d13be937fc611a9f38ef4fa61e3d023404debd6847",
-      "browser_download_url": "https://github.com/morerokk/MHGURecomp/releases/download/0.22.4/Android-MHGURecomp.0.22.4.apk",
+      "name": "Android-MHGURecomp.0.23.1.apk",
+      "size": 148207292,
+      "digest": "sha256:a50b48005dca5479e8e448b4561a36224737533dd466a2fa04746d473cf5d9ff",
+      "browser_download_url": "https://github.com/morerokk/MHGURecomp/releases/download/0.23.1/Android-MHGURecomp.0.23.1.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"6ca5803a37001f1c700bec1f55285737c48aa25681429d6163ece24e79c47917\"",
-    "fetched_at": "2026-12-11T07:34:53.104Z",
+    "etag": "W/\"fd88b667e3b4b45414d037be84863e53433ab4256a2f36c9431a15c3c4a568de\"",
+    "fetched_at": "2026-12-19T06:46:12.375Z",
     "description": "A native PC port of Monster Hunter Generations Ultimate. Requires the game's files to play or build.",
     "homepage": null,
     "license": "MIT",
     "topics": [],
-    "pushed_at": "2026-12-10T19:07:05.000Z",
+    "pushed_at": "2026-12-18T17:18:03.000Z",
     "archived": false
   }
 }
