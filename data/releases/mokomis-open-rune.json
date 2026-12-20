@@ -1,44 +1,44 @@
 {
   "repository": "Mokomis/open-rune",
-  "etag": "W/\"f06fc8a478d5a34f611b2f51dd7cb9f9e1e5b085e54227bc95ee82b042496fdb\"",
-  "fetched_at": "2026-12-19T06:46:10.735Z",
-  "tag_name": "v1.2.22",
-  "name": "Open Rune v1.2.22 (Build 69)",
-  "published_at": "2026-12-18T00:43:16.000Z",
+  "etag": "W/\"40e2c01a2a2da220d36b4801c1a86fc26ea22ecd815e71e9f16d396e5d875dee\"",
+  "fetched_at": "2026-12-20T06:42:09.139Z",
+  "tag_name": "v1.2.23",
+  "name": "Open Rune v1.2.23 (Build 70)",
+  "published_at": "2026-12-20T03:17:08.000Z",
   "assets": [
     {
-      "name": "open-rune-1.2.22-windows-x64-client.zip",
-      "size": 55245991,
-      "digest": "sha256:0635609ff3493f688f8c157d086ece6d254886d510abdb10b5e01068ed4e0114",
-      "browser_download_url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.22/open-rune-1.2.22-windows-x64-client.zip",
+      "name": "open-rune-1.2.23-windows-x64-client.zip",
+      "size": 55288109,
+      "digest": "sha256:7f257d2ff4552a85ab5246b0077932feb659f1d5d1f3e415e4c949ef601e6992",
+      "browser_download_url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.23/open-rune-1.2.23-windows-x64-client.zip",
       "platform": "windows"
     },
     {
-      "name": "open-rune-1.2.22-linux-x64-client.tar.gz",
-      "size": 55987324,
-      "digest": "sha256:fa75ff9095f22d1e453a715bb2f6ec8890536dffae9b5ee10c64ad5fe8983273",
-      "browser_download_url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.22/open-rune-1.2.22-linux-x64-client.tar.gz",
+      "name": "open-rune-1.2.23-linux-x64-client.tar.gz",
+      "size": 55985885,
+      "digest": "sha256:16c5f40b4f061040400ef690226f4adec7fbb3132d3a2efd632f68e9034d66f3",
+      "browser_download_url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.23/open-rune-1.2.23-linux-x64-client.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "open-rune-1.2.22-macos-arm64.zip",
-      "size": 61834987,
-      "digest": "sha256:b59f050a21e45667bb62e3a06dbc88831fe2631a0204688344a4cf7a213645be",
-      "browser_download_url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.22/open-rune-1.2.22-macos-arm64.zip",
+      "name": "open-rune-1.2.23-macos-arm64.zip",
+      "size": 61836016,
+      "digest": "sha256:00ce00dbf305735e4311a619aa77fbd8031092c3510a676496dbf917ef417dc4",
+      "browser_download_url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.23/open-rune-1.2.23-macos-arm64.zip",
       "platform": "macos"
     },
     {
-      "name": "open-rune-1.2.22-android-arm64.apk",
+      "name": "open-rune-1.2.23-android-arm64.apk",
       "size": 126977789,
-      "digest": "sha256:704272f17751627bca4da43209b63d33294d7921ed367e9775e2f494e64cde1f",
-      "browser_download_url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.22/open-rune-1.2.22-android-arm64.apk",
+      "digest": "sha256:e84a8dea63204bc5d6db85fd03182426108d8d92f9854a66364c74bc2324afa2",
+      "browser_download_url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.23/open-rune-1.2.23-android-arm64.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"2020a3360a09af6f9e25407cf0cbc59427402b6d5f8a46d36d44d582c2af4755\"",
-    "fetched_at": "2026-12-12T23:16:57.093Z",
+    "etag": "W/\"2322e78a195803e1b4071a86e7556fa4d6f02c96473d3811ca2561e52312d4e6\"",
+    "fetched_at": "2026-12-20T06:42:09.139Z",
     "description": "Open Rune: native 64-bit Vulkan source port and remaster of Rune Classic for macOS, Windows, Linux, Steam Deck, and Android, with Jolt physics, Crest water, and cross-platform multiplayer. Original game data required.",
     "homepage": null,
     "license": null,
@@ -59,7 +59,7 @@
       "vulkan",
       "windows"
     ],
-    "pushed_at": "2026-12-10T21:19:38.000Z",
+    "pushed_at": "2026-12-20T03:16:29.000Z",
     "archived": false
   }
 }

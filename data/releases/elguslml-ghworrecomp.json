@@ -1,11 +1,19 @@
 {
   "repository": "ElGuslml/GHWoRRecomp",
-  "etag": "W/\"476494aea75d776a09edc422cbd2ef4ee76d6d8054a70f9c1e114d11b64b6efb\"",
-  "fetched_at": "2026-12-19T06:39:54.724Z",
+  "etag": "W/\"7618674a2f390e22c462fb5dec774482c07b0f16c8aaded8cd4cbbd4a912a466\"",
+  "fetched_at": "2026-12-20T06:39:43.785Z",
   "tag_name": "v2.0.0",
   "name": "GHWoR: Ultimate Edition v2.0.0",
   "published_at": "2026-12-18T21:31:13.000Z",
-  "assets": [],
+  "assets": [
+    {
+      "name": "GHWoRRecomp-v2.0.0-win64.zip",
+      "size": 107496670,
+      "digest": "sha256:a7d7d57d59d029b0197f1e9c3d0ac8c59a56ed259e3e2185c6d3ff5426b09b03",
+      "browser_download_url": "https://github.com/ElGuslml/GHWoR-Ultimate-Edition/releases/download/v2.0.0/GHWoRRecomp-v2.0.0-win64.zip",
+      "platform": "windows"
+    }
+  ],
   "source": "github-api",
   "repository_meta": {
     "etag": "W/\"2835616b0784839cdc6c73e42300b6104cbb189b25a0119125652434812eebec\"",

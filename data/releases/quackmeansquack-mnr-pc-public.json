@@ -1,17 +1,24 @@
 {
   "repository": "quackmeansquack/mnr-pc-public",
-  "etag": "W/\"347d99018fca4bfa92f0333b9e27aab89b73b3b903bf4102057bceebb33063b2\"",
-  "fetched_at": "2026-12-19T06:49:36.534Z",
-  "tag_name": "v2026.12.18.2344",
-  "name": "v2026.12.18.2344",
-  "published_at": "2026-12-19T04:44:36.000Z",
+  "etag": "W/\"d8c6eca526d6d4a402b42ee9c970c08c538f9e77c371229aae7459b9a34c3ada\"",
+  "fetched_at": "2026-12-20T06:43:27.743Z",
+  "tag_name": "v2026.12.20.0505",
+  "name": "v2026.12.20.0505",
+  "published_at": "2026-12-20T05:11:28.000Z",
   "assets": [
     {
       "name": "runtime.zip",
-      "size": 2621946,
-      "digest": "sha256:a2d88a5de9e3f608b9a493271fe40b1e3c6dcdf67ae087a977ff79dd90ecc657",
-      "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2026.12.18.2344/runtime.zip",
+      "size": 2654952,
+      "digest": "sha256:7f1ec57111c8b93792f41d6fc5b867c8986ff9a4d783911eb67a0d25bf0fc7a2",
+      "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2026.12.20.0505/runtime.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MNRLauncher-linux-x64.tar.gz",
+      "size": 41435473,
+      "digest": "sha256:f00b2cde0befeb5c7e83aae4f0097844e3e09a683050d32de7177a999963ff7e",
+      "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2026.12.20.0505/MNRLauncher-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
   "source": "github-api",

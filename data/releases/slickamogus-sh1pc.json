@@ -1,40 +1,11 @@
 {
   "repository": "SlickAmogus/sh1pc",
-  "etag": "W/\"3875573859336ff1f657b6084f527a407d2a0e7164d263e33f345cf020389748\"",
-  "fetched_at": "2026-12-19T06:51:39.621Z",
-  "tag_name": "crossplatform-beta",
-  "name": "Cross-platform Beta Release (PC/Mac/Linux/Android/iOS/Xbox)",
-  "published_at": "2026-09-04T08:39:34.000Z",
-  "assets": [
-    {
-      "name": "SHPC_beta-2026.10.12.1.zip",
-      "size": 83061493,
-      "digest": "sha256:b22a1c93e5a9537bfa9c676071a2d7f1c8df6069fc44f7419fb73379d8cec81d",
-      "browser_download_url": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHPC_beta-2026.10.12.1.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "SHPC-linux-x64_2026.09.27.1.tar.gz",
-      "size": 18268647,
-      "digest": "sha256:e2b8521c49341691e36800ebfdae0cf7f126498dc3b14efb7c0c8ab05387a974",
-      "browser_download_url": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHPC-linux-x64_2026.09.27.1.tar.gz",
-      "platform": "linux"
-    },
-    {
-      "name": "SHPC-macos-arm64_2026.09.27.1.zip",
-      "size": 15942205,
-      "digest": "sha256:f0741ae6c49997964d3c6c14c6e07b196e4de6b5951b5787358e84cda6305298",
-      "browser_download_url": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHPC-macos-arm64_2026.09.27.1.zip",
-      "platform": "macos"
-    },
-    {
-      "name": "SHAndroid_100926_OLD.apk",
-      "size": 13884195,
-      "digest": "sha256:11cc462b001b0a1236a89020d3cb7380d28fc6b6c9b0de347f77264ec34bc0ef",
-      "browser_download_url": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHAndroid_100926_OLD.apk",
-      "platform": "android"
-    }
-  ],
+  "etag": "W/\"a0b44fc7d9aad39c7c38630712f474450a2288661be1f726bfde66210628703b\"",
+  "fetched_at": "2026-12-20T06:44:14.720Z",
+  "tag_name": "final-beta",
+  "name": "0.95 Final Beta Release - PC, Mac, Linux, UWP (Xbox One/S/X + Windows), Android, iOS, and Original Xbox",
+  "published_at": "2026-12-19T14:04:54.000Z",
+  "assets": [],
   "source": "github-api",
   "repository_meta": {
     "etag": "W/\"c941cd013abfa8573359d888ff4723b8bbfa81a74d55bd697ea67ec7038ff42f\"",
