@@ -1,5 +1,960 @@
 {
   "schema_version": 1,
-  "generated_at": "1970-01-01T00:00:00.000Z",
-  "candidates": []
+  "generated_at": "2026-12-21T07:10:48.306Z",
+  "candidates": [
+    {
+      "repository": "4lwayz/portwatch-vi",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 9247).",
+      "status": "candidate"
+    },
+    {
+      "repository": "adriadam10/mkw-recomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 2274).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"recompilation\" (stars 1281). topics: awesome, awesome-list, game-preservation, grand-theft-auto-vi, gta-6.",
+      "status": "candidate"
+    },
+    {
+      "repository": "AIshihzong/awesome-reverse-engineer-anything",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"topic:decompilation\" (stars 1376). topics: ai-agents, ai-reverse-engineering, awesome, awesome-list, case-studies.",
+      "status": "candidate"
+    },
+    {
+      "repository": "alexgaoth/awesome-reverse-engineered",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"topic:decompilation\" (stars 1937). topics: agent-skills, ai-agents, awesome, awesome-list, claude-code.",
+      "status": "candidate"
+    },
+    {
+      "repository": "andrewrk/jamulator",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 633).",
+      "status": "candidate"
+    },
+    {
+      "repository": "arcanite24/gb-recompiled",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 469). topics: recompiler.",
+      "status": "candidate"
+    },
+    {
+      "repository": "arcanite24/pinyon-shift",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 1134). topics: forza-horizon, rexglue, static-recompilation, windows, xbox-360.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "Awis13/liberty-pro-max",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 415). topics: apple-silicon, grand-theft-auto, gta-iv, ipad, ipados.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "BanjoRecomp/BanjoRecomp",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 2172).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "batinium/gta-sa-ps2-recompiled",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"recompiled\" (stars 380). topics: gta-san-andreas, modding, ps2, recompa, recompilation.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "BlackLabelHQ/RecompOne",
+      "provider": "github",
+      "query": "topic:recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"topic:recompilation\" (stars 649). topics: mipsr3000a, ps1, recompilation.",
+      "status": "candidate"
+    },
+    {
+      "repository": "BlackLabelHQ/SymphonyRecomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 1259).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "bryanjclark/SwiftTweaks",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 1442). topics: animation, animation-timings, design, ios, magic-numbers.",
+      "status": "candidate"
+    },
+    {
+      "repository": "CharlotteCross1998/awesome-game-decompilations",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.95,
+      "reason": "GitHub search \"recompilation\" (stars 891). topics: awesome, awesome-list, awesome-lists, curated-list, decompilation.",
+      "status": "candidate"
+    },
+    {
+      "repository": "chrissotraidis/bluewake",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 741). topics: android, game-port, gamecube, ios, ipad.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "coccofresco/TriAevum",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 798).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "codepdbh/nfsu2-recompiled",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 477).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "core-lib/xjar",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"topic:decompilation\" (stars 1809). topics: aes, classloader, decompilation, decryption, encryption.",
+      "status": "candidate"
+    },
+    {
+      "repository": "decompme/decomp.me",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 671). topics: assembly, compilers, decompilation, reverse-engineering.",
+      "status": "candidate"
+    },
+    {
+      "repository": "Dittobyte/Recompia",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"recompilation\" (stars 1344). topics: linux, macos, native, recomp, recompia.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "Dryxio/reagent",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"topic:decompilation\" (stars 2499). topics: ai-agent, autonomous-agent, binary-analysis, c-plus-plus, claude.",
+      "status": "candidate"
+    },
+    {
+      "repository": "elripalda/RecompStore",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"recompiled\" (stars 445). topics: app-store, homebrew, homebrew-store, jailbreak, playstation-5.",
+      "status": "candidate"
+    },
+    {
+      "repository": "encounter/objdiff",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 634). topics: asm, assembly, codewarrior, decompilation, disassembler.",
+      "status": "candidate"
+    },
+    {
+      "repository": "EstebanPdN/zelda-tmc-3ds",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"topic:decompilation\" (stars 874). topics: decompilation, game-port, homebrew, minish-cap, native-port.",
+      "status": "candidate"
+    },
+    {
+      "repository": "florinp93/hells-gate-recomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 1045).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "freefrank/LostOdysseyRecomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 1117).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "gamboozino/ng2recomp",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"recompiled\" (stars 436). topics: linux, ninja-gaiden, pc-port, recompilation, static-recompilation.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "gamboozino/ngbrecomp",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"recompiled\" (stars 461). topics: android, linux, ninja-gaiden, pc-port, recompilation.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "GensokyoClub/th06",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 643). topics: anime, decompilation, msvc, reverse-engineering, touhou.",
+      "status": "candidate"
+    },
+    {
+      "repository": "goliathret/EdgeOfTimeRecomp",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 556). topics: edge-of-time, gamedevelopment, graphics-programming, recomp, recompilation.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "gothamor/gta-vcs-recomp",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 876).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "Hax4us/Apkmod",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.75,
+      "reason": "GitHub search \"recompiled\" (stars 850). topics: aapt2, apk, apkmod, apktool, bind.",
+      "status": "candidate"
+    },
+    {
+      "repository": "hedge-dev/UnleashedRecomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 5502).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "hedge-dev/XenonRecomp",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 6821).",
+      "status": "candidate"
+    },
+    {
+      "repository": "i12bp8/decomp.wtf",
+      "provider": "github",
+      "query": "topic:recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:recompilation\" (stars 560). topics: ai-agents, claude-code, decomp, decompilation, decompiler.",
+      "status": "candidate"
+    },
+    {
+      "repository": "ItsNotRexed/Hookshot",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 938).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "K0NL/B2recomp",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 681).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "kuraeow/ultratears",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 1004). topics: arm64, arm64-x86, game-port, native-port, proton.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "LittleBitUA/DownpourRecomp",
+      "provider": "github",
+      "query": "topic:recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"topic:recompilation\" (stars 384). topics: d3d12, downpour, konami, native-port, pc-port.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "Lucas-blip-png/dkb-pc-recomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"recompilation\" (stars 1797). topics: arm64, donkey-kong, game-port, nintendo-switch-2, nvn.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "M-HT/SR",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 451).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "mamcjr/BOTWRecompAndroid",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 1434).",
+      "status": "candidate"
+    },
+    {
+      "repository": "mchughalex/skate3recomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 1888).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "metrist38/fefw-recomp",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 736).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "MG1937/ASC",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 2760). topics: agent, agentic-ai, android, decompilation, decompile.",
+      "status": "candidate"
+    },
+    {
+      "repository": "mikage-emu/mikage-dev",
+      "provider": "github",
+      "query": "topic:recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"topic:recompilation\" (stars 423). topics: 3ds, 3ds-emulator, cpp, emulation, emulator.",
+      "status": "candidate"
+    },
+    {
+      "repository": "N64Recomp/N64Recomp",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 8486).",
+      "status": "candidate"
+    },
+    {
+      "repository": "nathanialf/ico-pc",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 653). topics: android, decompilation, ios, linux, macos.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "ndbroadbent/turbo-sprockets-rails3",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 970).",
+      "status": "candidate"
+    },
+    {
+      "repository": "nmlgc/ReC98",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"topic:decompilation\" (stars 893). topics: anime, borland, decompilation, dos, pc-98.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "Noelo-Lab/kuna",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 1316). topics: autonomous-refinement, binary-analysis, decompilation.",
+      "status": "candidate"
+    },
+    {
+      "repository": "Nycolazs/ProjectDodo",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 534).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "OpenDriver2/REDRIVER2",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"topic:decompilation\" (stars 1486). topics: decompilation, decompile, disassemble, driver2, game.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "OpenSmash-Ultimate/OpenSmash-Ultimate",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 578).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "OpenSmash-Ultimate/ssbu-recomp",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 657).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "peiikai/LASRecomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 2746).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "pmret/papermario",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 1638). topics: decompilation, n64, nintendo, paper-mario, reverse-engineering.",
+      "status": "candidate"
+    },
+    {
+      "repository": "pret/pokeemerald",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 3776). topics: c, decompilation, gameboy-advance, pokemon, reverse-engineering.",
+      "status": "candidate"
+    },
+    {
+      "repository": "pret/pokefirered",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 1754). topics: c, decompilation, gameboy-advance, pokemon, reverse-engineering.",
+      "status": "candidate"
+    },
+    {
+      "repository": "pret/pokeheartgold",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 785). topics: c, decompilation, nintendo-ds, pokemon, reverse-engineering.",
+      "status": "candidate"
+    },
+    {
+      "repository": "pret/pokeplatinum",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 635). topics: c, decompilation, nintendo-ds, pokemon, reverse-engineering.",
+      "status": "candidate"
+    },
+    {
+      "repository": "pret/pokeruby",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 1027). topics: c, decompilation, gameboy-advance, pokemon, reverse-engineering.",
+      "status": "candidate"
+    },
+    {
+      "repository": "Rainchus/Donkey-Kong-64-Recompiled",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 615).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "RanggaCasper/MostWanted-Android",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 530).",
+      "status": "candidate"
+    },
+    {
+      "repository": "reacher-z/Awesome-REA",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"topic:decompilation\" (stars 4208). topics: agent-skills, ai-agents, android-reverse-engineering, awesome, awesome-list.",
+      "status": "candidate"
+    },
+    {
+      "repository": "Revivedx/SavageWindRecomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 6136).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "rexglue/rexglue-sdk",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 1432).",
+      "status": "candidate"
+    },
+    {
+      "repository": "rob646464/luigis-mansion-recompiled",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 415).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "rustyio/sync",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 762).",
+      "status": "candidate"
+    },
+    {
+      "repository": "ryderclanky/BotW-Native",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"recompiled\" (stars 414). topics: breath-of-the-wild, cpp, game-preservation, powerpc, recompilation.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "SamiEnazi/infamous2-port",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"recompiled\" (stars 427). topics: infamous-2, linux, ps3, recompilation, static-recompilation.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "samuelit0davila/fifa-street-pc-port",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"recompiled\" (stars 556). topics: fifa, fifa-street, game-preservation, launcher, online-multiplayer.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "SAT-R/sa2",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 715). topics: c, decompilation, gba, reverse-engineering, sonic-the-hedgehog.",
+      "status": "candidate"
+    },
+    {
+      "repository": "Sebastrion/awesome-unofficial-pc-ports",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"recompilation\" (stars 1060). topics: awesome, awesome-list, awesome-lists, decompilation, n64.",
+      "status": "candidate"
+    },
+    {
+      "repository": "SerenityG4K/SpaceAnimalsRecomp",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 410).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "shdecompilations/silent-hill-decomp",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 989). topics: decompilation, konami, silent-hill.",
+      "status": "candidate"
+    },
+    {
+      "repository": "Simon3Sarkis/super-odyssey-pc-recomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 981). topics: recomp.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "SlickAmogus/sh1pc",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 980). topics: android, c, decompilation, game-port, ios.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "snuri00/ps2-web-recomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 1519).",
+      "status": "candidate"
+    },
+    {
+      "repository": "snuri00/psp-web-recomp",
+      "provider": "github",
+      "query": "topic:recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"topic:recompilation\" (stars 445). topics: emscripten, god-of-war, psp, recompilation, static-recompilation.",
+      "status": "candidate"
+    },
+    {
+      "repository": "sonicnext-dev/MarathonRecomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"recompilation\" (stars 1066). topics: 06, pc, recomp, recompilation, sonic.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "sp00nznet/ps3recomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 796).",
+      "status": "candidate"
+    },
+    {
+      "repository": "sp00nznet/xboxrecomp",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 479).",
+      "status": "candidate"
+    },
+    {
+      "repository": "SpeedBreakerProject/speedbreaker",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 779). topics: apple-silicon, game-port, linux, macos, moltenvk.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "SubmitGame/awesome-decomp-games",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.95,
+      "reason": "GitHub search \"recompilation\" (stars 3401). topics: awesome, awesome-list, decompilation, game-preservation, recompilation.",
+      "status": "candidate"
+    },
+    {
+      "repository": "TalhaMudo/NFSU2Recomp",
+      "provider": "github",
+      "query": "topic:recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"topic:recompilation\" (stars 397). topics: apple-silicon, arm64, binary-translation, direct3d9, game-port.",
+      "status": "candidate"
+    },
+    {
+      "repository": "TanookiStudios/decomp-buddy",
+      "provider": "github",
+      "query": "topic:recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"topic:recompilation\" (stars 380). topics: decomp, decompilation, electron, emulation, game-installer.",
+      "status": "candidate"
+    },
+    {
+      "repository": "TeamGDB/Yakumo",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 663). topics: allegrex, cpp20, mips, playstation-portable, psp.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "TGP482/BLACK-XBERecomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"recompilation\" (stars 1074). topics: original-xbox, recompilation.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "TGP482/SCDA-XBERecomp",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 558). topics: original-xbox, recompilation.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "tmcleroy/cps2recomp",
+      "provider": "github",
+      "query": "topic:recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"topic:recompilation\" (stars 375). topics: arcade, cpp20, cps2, darkstalkers, decompilation.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "ttom795/Skyrim_Android",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 606).",
+      "status": "candidate"
+    },
+    {
+      "repository": "valentderah/totk-pc-recomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"recompilation\" (stars 9328). topics: game, linux, port, recompilation, windows.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "Vector35/binaryninja-api",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"topic:decompilation\" (stars 1357). topics: binary-analysis, binaryninja, decompilation, intermediate-representation, reverse-engineering.",
+      "status": "candidate"
+    },
+    {
+      "repository": "wheremyfoodat/Panda3DS",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.7,
+      "reason": "GitHub search \"recompilation\" (stars 1422). topics: 3ds, android, arm, c-plus-plus, emulation.",
+      "status": "candidate"
+    },
+    {
+      "repository": "whovian64/pocket-native",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 460). topics: gaming, handheld-devices, linux, r36s, r36s-clone.",
+      "status": "candidate"
+    },
+    {
+      "repository": "willpowell8/LocalizationKit_iOS",
+      "provider": "github",
+      "query": "recompiled",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompiled\" (stars 1204). topics: cocoapods, language, localization, localization-kit, realtime.",
+      "status": "candidate"
+    },
+    {
+      "repository": "Xeeynamo/sotn-decomp",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 1270). topics: decompilation, game.",
+      "status": "candidate"
+    },
+    {
+      "repository": "xenophobentx/takedawn",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 721).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "yozander2009-stack/Metroid-Dread-Recomp",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.9,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 549). topics: metroid-dread, nintendo-switch, opengl, pc-port, recompilation.",
+      "status": "already-listed"
+    },
+    {
+      "repository": "Zelda64Recomp/Zelda64Recomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 7832).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "zeldaret/botw",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 2535). topics: breath-of-the-wild, clang, cpp, decompilation, nintendo-switch.",
+      "status": "candidate"
+    },
+    {
+      "repository": "zeldaret/mm",
+      "provider": "github",
+      "query": "topic:decompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.85,
+      "reason": "GitHub search \"topic:decompilation\" (stars 1815). topics: decompilation.",
+      "status": "candidate"
+    },
+    {
+      "repository": "Zexyen/Witch-Time",
+      "provider": "github",
+      "query": "\"static recompilation\"",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"\"static recompilation\"\" (stars 556).",
+      "status": "already-listed"
+    },
+    {
+      "repository": "zolaware/reblue",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-21T07:10:48.306Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 970).",
+      "status": "already-listed"
+    }
+  ]
 }
