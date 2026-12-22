@@ -1,17 +1,24 @@
 {
   "repository": "mstan/SuperMetroidRecomp",
-  "etag": "W/\"2cffb5376485562653b8afb6ecf27863df25ed3d3d25096742f36465aed4dee5\"",
-  "fetched_at": "2026-12-20T06:42:22.212Z",
-  "tag_name": "v0.4.20",
-  "name": "Super Metroid v0.4.20",
-  "published_at": "2026-12-19T04:30:22.000Z",
+  "etag": "W/\"bc1bd867cd81c1a8705b8827bd5a97e568d60d8556444074a816c8f30bafa539\"",
+  "fetched_at": "2026-12-22T06:54:18.757Z",
+  "tag_name": "v0.4.21",
+  "name": "Super Metroid v0.4.21",
+  "published_at": "2026-12-21T22:14:09.000Z",
   "assets": [
     {
-      "name": "supermetroid-0.4.20-windows-x64.zip",
-      "size": 20177947,
-      "digest": "sha256:e6df9fbe3f717efa4090a8f001239a0e9a3e6021825973eb46547935779645ef",
-      "browser_download_url": "https://github.com/mstan/SuperMetroidRecomp/releases/download/v0.4.20/supermetroid-0.4.20-windows-x64.zip",
+      "name": "supermetroid-0.4.21-windows-x64.zip",
+      "size": 20178319,
+      "digest": "sha256:a1a84a09e5112cce449b2fa0ac4e8a3cc47269c35ff4fb57ad1424764132b80f",
+      "browser_download_url": "https://github.com/mstan/SuperMetroidRecomp/releases/download/v0.4.21/supermetroid-0.4.21-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "supermetroid-0.4.21-linux-x64.tar.gz",
+      "size": 25391473,
+      "digest": "sha256:967c16a1a644d951c98cbc9ca32642c9f6da63b1efd9302df624390fadd6b119",
+      "browser_download_url": "https://github.com/mstan/SuperMetroidRecomp/releases/download/v0.4.21/supermetroid-0.4.21-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
   "source": "github-api",

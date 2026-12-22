@@ -1,86 +1,72 @@
 {
   "repository": "dubrovskiy-yevhen-stakelogic/gt-2-pc",
-  "etag": "W/\"65bde8c9198c94950fe4d24078649d0d58234dc8148d35eb3bfa90abd44db12b\"",
-  "fetched_at": "2026-12-20T06:39:36.009Z",
-  "tag_name": "v1.2.0",
-  "name": "GT2 1.2.0",
-  "published_at": "2026-12-16T08:19:36.000Z",
+  "etag": "W/\"588bea17a13e7bb8bc4b0c1a0d0a5c1330826b0514edfb6dd527068f7f39deb3\"",
+  "fetched_at": "2026-12-22T06:51:08.102Z",
+  "tag_name": "v1.3.0",
+  "name": "GT2 1.3.0",
+  "published_at": "2026-12-20T17:28:38.000Z",
   "assets": [
     {
-      "name": "GT2-1.2.0-GT4-import-recovery-windows-x64.zip",
-      "size": 742725,
-      "digest": "sha256:f58a8d4a2a41a7272cc763d1a6f1d38f5626a5614f2c4f63c0f6262a3b9d2711",
-      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.2.0/GT2-1.2.0-GT4-import-recovery-windows-x64.zip",
+      "name": "GT2-1.3.0-linux-arm64.zip",
+      "size": 7848259,
+      "digest": "sha256:0e1145409c244aa6f3237d277e4862debd4fca8f6d870ed153e4df4ec8b6458d",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.3.0/GT2-1.3.0-linux-arm64.zip",
       "platform": "windows"
     },
     {
-      "name": "GT2-1.2.0-GT4-track-fix-windows-x64.zip",
-      "size": 8788118,
-      "digest": "sha256:57aefb9d123770275ad4a04568b61434e4c7a5f157438b9bea728cde0c10947c",
-      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.2.0/GT2-1.2.0-GT4-track-fix-windows-x64.zip",
+      "name": "GT2-1.3.0-linux-x86_64.zip",
+      "size": 8709852,
+      "digest": "sha256:9e825912aa0a5d66663b83cb8f6989a73c0b752b6b5365ac86b086f86197dcfe",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.3.0/GT2-1.3.0-linux-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "GT2-1.2.0-linux-arm64.zip",
-      "size": 7720436,
-      "digest": "sha256:d8bb54c170e4b7206384347c072d65381235952195a259a3b360131552e2d97b",
-      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.2.0/GT2-1.2.0-linux-arm64.zip",
+      "name": "GT2-1.3.0-macos-arm64.zip",
+      "size": 8427573,
+      "digest": "sha256:a8cecfb59621bf6a91c50367348cce9676773ebc7caf53f41d8dd0ed3a7d48c5",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.3.0/GT2-1.3.0-macos-arm64.zip",
       "platform": "windows"
     },
     {
-      "name": "GT2-1.2.0-linux-x86_64.zip",
-      "size": 8570672,
-      "digest": "sha256:9924548724822df2814b28aa425c1a8e424920af70a79c04f8e716850a8f80b8",
-      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.2.0/GT2-1.2.0-linux-x86_64.zip",
+      "name": "GT2-1.3.0-macos-x86_64.zip",
+      "size": 9099424,
+      "digest": "sha256:6fb8bf9438a72af56779061bbce3cdb7fee4417909a492c6331aa35b9b849bfe",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.3.0/GT2-1.3.0-macos-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "GT2-1.2.0-macos-arm64.zip",
-      "size": 8321843,
-      "digest": "sha256:f3084f72d1715b3ce88d621c0cfbc5f0ad54c3718371b0c716101623edd41ad8",
-      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.2.0/GT2-1.2.0-macos-arm64.zip",
+      "name": "GT2-1.3.0-windows-x64.zip",
+      "size": 133673063,
+      "digest": "sha256:10e79143eee548bb11542996c4ef2d389e121451aaa82d4e620610fcc40c542e",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.3.0/GT2-1.3.0-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "GT2-1.2.0-macos-x86_64.zip",
-      "size": 8988554,
-      "digest": "sha256:318a9dabaf9a70612279c9cb3887f7843993127cddaf2c066c2731bfa727954a",
-      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.2.0/GT2-1.2.0-macos-x86_64.zip",
+      "name": "GT2-VR-1.3.0.zip",
+      "size": 143352952,
+      "digest": "sha256:c7994f6137321315fa767f33c498f8c82e4d02504e883603b452289c2c38fa3f",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.3.0/GT2-VR-1.3.0.zip",
       "platform": "windows"
     },
     {
-      "name": "GT2-1.2.0-windows-x64.zip",
-      "size": 118851626,
-      "digest": "sha256:abae752ddb082072c8b2f63c53459849112bf021d457ebb7f978fdce150f38e5",
-      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.2.0/GT2-1.2.0-windows-x64.zip",
+      "name": "GT2-Web-1.3.0.zip",
+      "size": 4012364,
+      "digest": "sha256:06f64bca17d3415787c9fcec4fd7e1b1c3d652fd3fb0ad6eded5bdd6b9ac264a",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.3.0/GT2-Web-1.3.0.zip",
       "platform": "windows"
     },
     {
-      "name": "GT2-VR-1.2.0.zip",
-      "size": 128419940,
-      "digest": "sha256:249d76a5f5adce13cf261c0468b8a70b10289149746eac1ec6d0c53f16763450",
-      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.2.0/GT2-VR-1.2.0.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "GT2-Web-1.2.0.zip",
-      "size": 3963942,
-      "digest": "sha256:54e1971367c6c871ce557278f072fcf6d72878afe2123e58c11ed75bd0414534",
-      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.2.0/GT2-Web-1.2.0.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "GT2-1.2.0-linux-x86_64.flatpak",
-      "size": 5760888,
-      "digest": "sha256:72c71fd3621090ffd9f906b0d43f09cd6223a281adea1e5b82c10e0a5b99112e",
-      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.2.0/GT2-1.2.0-linux-x86_64.flatpak",
+      "name": "GT2-1.3.0-linux-x86_64.flatpak",
+      "size": 5844008,
+      "digest": "sha256:ebb77b4e07e82e86d41f7632f620d5bf75a7c958047735319c97c17820638131",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.3.0/GT2-1.3.0-linux-x86_64.flatpak",
       "platform": "linux"
     },
     {
-      "name": "GT2-1.2.0-macos-arm64.dmg",
-      "size": 9153110,
-      "digest": "sha256:cd5627e5e9b6c051a483b1caadec9ce252bd62740aa38ec320e74c2b6360759c",
-      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.2.0/GT2-1.2.0-macos-arm64.dmg",
+      "name": "GT2-1.3.0-macos-arm64.dmg",
+      "size": 9263434,
+      "digest": "sha256:3da948d2c3a97bf9fd5f23df4581a47d38a03e2300d4087089805c4649b47316",
+      "browser_download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/download/v1.3.0/GT2-1.3.0-macos-arm64.dmg",
       "platform": "macos"
     }
   ],

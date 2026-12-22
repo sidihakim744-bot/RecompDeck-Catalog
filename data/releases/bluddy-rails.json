@@ -1,24 +1,31 @@
 {
   "repository": "bluddy/rails",
-  "etag": "W/\"8ebb226b52760daa0b06904c495d1c01626e1d409f4a6954d92a09003ea73ad6\"",
-  "fetched_at": "2026-12-20T06:38:36.978Z",
-  "tag_name": "v0.1.7",
-  "name": "Release v0.1.7",
-  "published_at": "2026-11-28T16:53:19.000Z",
+  "etag": "W/\"adba99f265632e59825474c7bd85012e955ceb9768ebded6f86cd5ba7945a3ec\"",
+  "fetched_at": "2026-12-22T06:49:58.030Z",
+  "tag_name": "v0.1.11",
+  "name": "Release v0.1.11",
+  "published_at": "2026-12-22T05:33:59.000Z",
   "assets": [
     {
-      "name": "rails-0.1.7-windows-x86_64.zip",
-      "size": 10587395,
-      "digest": "sha256:dd7adbddd19fa718d8046411e7e2c4654bd85381d5b5fd950482c86b8cea10a1",
-      "browser_download_url": "https://github.com/bluddy/rails/releases/download/v0.1.7/rails-0.1.7-windows-x86_64.zip",
+      "name": "rails-0.1.11-windows-x86_64.zip",
+      "size": 14521194,
+      "digest": "sha256:b1e8742c698d71f2eaa599027165ef450795c3d395b3074d230ed53b633e6670",
+      "browser_download_url": "https://github.com/bluddy/rails/releases/download/v0.1.11/rails-0.1.11-windows-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "rails-0.1.7-linux-x86_64.AppImage",
-      "size": 14166520,
-      "digest": "sha256:d2e3a5b978b9b6fc7dcaa0fa489ff734f2638e81de10bc9161302e0885c05c22",
-      "browser_download_url": "https://github.com/bluddy/rails/releases/download/v0.1.7/rails-0.1.7-linux-x86_64.AppImage",
+      "name": "rails-0.1.11-linux-x86_64.AppImage",
+      "size": 16136696,
+      "digest": "sha256:178dfcca7bf55501385dcbfc4171faabba71bb82fa798b8ade80025e49c14c9f",
+      "browser_download_url": "https://github.com/bluddy/rails/releases/download/v0.1.11/rails-0.1.11-linux-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "rails-0.1.11-macos-arm64.zip",
+      "size": 8339006,
+      "digest": "sha256:ebe78f235184404e04d6ed8a9390cac58fd1e24cc7bff6911669a1d103f8ec8e",
+      "browser_download_url": "https://github.com/bluddy/rails/releases/download/v0.1.11/rails-0.1.11-macos-arm64.zip",
+      "platform": "macos"
     }
   ],
   "source": "github-api",

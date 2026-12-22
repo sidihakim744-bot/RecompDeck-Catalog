@@ -1,29 +1,29 @@
 {
   "repository": "ec-/Quake3e",
-  "etag": "W/\"43d2b27c30f76cbef399782905424ddfccdf4b8ba88145d9ff13dfb213dbc439\"",
-  "fetched_at": "2026-12-20T06:39:41.202Z",
+  "etag": "W/\"0ad73cdfeb65d63d09c07b21f11e900f4c8fbcb9c78f90761b0410f28ab4e100\"",
+  "fetched_at": "2026-12-22T06:51:13.896Z",
   "tag_name": "latest",
   "name": "Latest Build",
-  "published_at": "2026-12-13T12:11:19.000Z",
+  "published_at": "2026-12-22T06:39:05.000Z",
   "assets": [
     {
       "name": "quake3e-windows-mingw-x86.zip",
-      "size": 2359236,
-      "digest": "sha256:3e32ababb4a99611124e135673b3808a9f2bf01102209252935a79f6e4b0b475",
+      "size": 2360446,
+      "digest": "sha256:f2d78b60624c12fcf9312d10c23e7ca3ad004df08842d1b21c665b30d1a4caaf",
       "browser_download_url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-windows-mingw-x86.zip",
       "platform": "windows"
     },
     {
       "name": "quake3e-linux-arm64.zip",
-      "size": 2131533,
-      "digest": "sha256:186024855a4b8f17de95a048bb7160458a4e32762190f7690844b242e6dd9baf",
+      "size": 2132208,
+      "digest": "sha256:e482fb22c661571a31dc5ed294d4b70db7856788bbeb78cf3317730eb58e4e71",
       "browser_download_url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-linux-arm64.zip",
       "platform": "linux"
     },
     {
       "name": "quake3e-macos-aarch64.zip",
-      "size": 3223314,
-      "digest": "sha256:8b0509a3daad517154d1c567558d7044a5bf1d0696747fb3ea322f234a6a4cd8",
+      "size": 3223766,
+      "digest": "sha256:7e217caf6b95cc8bbdd79a59dd25151247062ee8dd0635c738a36541564db183",
       "browser_download_url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-macos-aarch64.zip",
       "platform": "macos"
     }
