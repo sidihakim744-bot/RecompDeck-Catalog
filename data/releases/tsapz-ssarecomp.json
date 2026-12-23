@@ -1,17 +1,24 @@
 {
   "repository": "tsapZ/SSARecomp",
   "etag": null,
-  "fetched_at": "2026-12-22T06:58:15.537Z",
-  "tag_name": "v0.11.0-beta.8",
-  "name": "Spyro's Adventure Recompiled 0.11.0-beta.8",
-  "published_at": "2026-12-22T06:09:30.000Z",
+  "fetched_at": "2026-12-23T06:55:46.896Z",
+  "tag_name": "v0.11.0-beta.9",
+  "name": "Spyro's Adventure Recompiled 0.11.0-beta.9",
+  "published_at": "2026-12-22T18:11:55.000Z",
   "assets": [
     {
-      "name": "SSARecompSetup-0.11.0-beta.8.exe",
-      "size": 20933271,
-      "digest": "sha256:546ad7aa7d50299237c93f1e18f213aebd00b4afafd086833c2802da0ca9b991",
-      "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.11.0-beta.8/SSARecompSetup-0.11.0-beta.8.exe",
+      "name": "SSARecompSetup-0.11.0-beta.9.exe",
+      "size": 21208326,
+      "digest": "sha256:3b9113b84eba67a476d727ebcecdf5a5fad45ac8d99f462ed37272e67bcfd55a",
+      "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.11.0-beta.9/SSARecompSetup-0.11.0-beta.9.exe",
       "platform": "windows"
+    },
+    {
+      "name": "SSARecomp-linux-amd64.tar.gz",
+      "size": 42738491,
+      "digest": "sha256:636cf6f44961fffcdfa532391b312a5461c3977d398fbdce24475d7dd821224e",
+      "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.11.0-beta.9/SSARecomp-linux-amd64.tar.gz",
+      "platform": "linux"
     }
   ],
   "source": "github-api",

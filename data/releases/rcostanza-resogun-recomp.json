@@ -1,7 +1,7 @@
 {
   "repository": "rcostanza/resogun-recomp",
   "etag": "W/\"dbf2fed883fc85b277d3f0999d61640a300dbf0e992928f4dda3292854671d9e\"",
-  "fetched_at": "2026-12-22T06:56:06.193Z",
+  "fetched_at": "2026-12-23T06:54:07.228Z",
   "tag_name": "v0.17",
   "name": "v0.17",
   "published_at": "2026-12-17T21:59:06.000Z",
@@ -16,5 +16,10 @@
     "topics": [],
     "pushed_at": "2026-12-17T21:48:01.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2026-12-23T06:54:07.228Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }

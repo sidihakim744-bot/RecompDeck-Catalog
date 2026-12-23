@@ -1,11 +1,26 @@
 {
   "repository": "klaussilveira/neortcw",
-  "etag": "W/\"0cf60a8806430dd0d02d61a0f92857352a866a72a5087652ea362f85d3c31f77\"",
-  "fetched_at": "2026-12-22T06:53:12.108Z",
+  "etag": "W/\"36fa2e0aab07b87ce9f3172e403df866266c44d9da3ee9e18e2ce7959db113c6\"",
+  "fetched_at": "2026-12-23T06:51:51.711Z",
   "tag_name": "1.1.0",
   "name": "1.1.0",
   "published_at": "2026-12-22T01:18:22.000Z",
-  "assets": [],
+  "assets": [
+    {
+      "name": "iortcw-1.1.0-windows-x86_64.zip",
+      "size": 9725962,
+      "digest": "sha256:da8fe905b8c3a9d022d20507df4144759a8572c80bfc2cec960b80561b2c779c",
+      "browser_download_url": "https://github.com/klaussilveira/neortcw/releases/download/1.1.0/iortcw-1.1.0-windows-x86_64.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "iortcw-1.1.0-x86_64.AppImage",
+      "size": 13036024,
+      "digest": "sha256:c9f75d31ddb4e38aa41815fd0e229f40695a8c4b7cc7ff3ebc0c195e6df118a9",
+      "browser_download_url": "https://github.com/klaussilveira/neortcw/releases/download/1.1.0/iortcw-1.1.0-x86_64.AppImage",
+      "platform": "linux"
+    }
+  ],
   "source": "github-api",
   "repository_meta": {
     "etag": "W/\"7f2fe1130a8273ea2cbc45de065f42a5d61719a9b42fb457b0a6cd1a61493595\"",

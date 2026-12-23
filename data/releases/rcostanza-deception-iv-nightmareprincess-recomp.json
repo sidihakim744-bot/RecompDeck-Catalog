@@ -1,7 +1,7 @@
 {
   "repository": "rcostanza/Deception-IV-NightmarePrincess-recomp",
   "etag": "W/\"6f68b4a4cec11212ec7d43c95a08bc073414b85a02019936904f59e084efa582\"",
-  "fetched_at": "2026-12-22T06:56:06.002Z",
+  "fetched_at": "2026-12-23T06:54:07.039Z",
   "tag_name": "v0.1",
   "name": "v0.1",
   "published_at": "2026-11-09T18:48:36.000Z",
@@ -31,5 +31,10 @@
     "topics": [],
     "pushed_at": "2026-11-20T23:35:34.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2026-12-23T06:54:07.039Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }
