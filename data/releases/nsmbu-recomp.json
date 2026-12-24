@@ -1,7 +1,7 @@
 {
   "repository": "nsmbu-recomp/nsmbu-recomp",
-  "etag": "W/\"31997ff9889bced7aa90952f9592dfb6a90d12b73ecc7251a7cd3a70a0301728\"",
-  "fetched_at": "2026-12-23T06:53:10.441Z",
+  "etag": "W/\"d3d0666c06c5202032dc867a9e37cabc6bef72c6a5f5021365a7cf7edbf69ae7\"",
+  "fetched_at": "2026-12-24T06:55:06.320Z",
   "tag_name": "v0.17.0",
   "name": "v0.17.0",
   "published_at": "2026-12-23T04:48:27.000Z",
@@ -19,6 +19,13 @@
       "digest": "sha256:0f0fa0b5c26a5eb9d4992a2c6678de1b65a48684b114329f06d835e396aacbb4",
       "browser_download_url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.17.0/NSMBU-v0.17.0-linux-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "NSMBU-v0.17.0-macos-arm64.zip",
+      "size": 5892121,
+      "digest": "sha256:6086718920b29082a7be8274e6c415be60d8c9e229ed5a8196784c033e02ee45",
+      "browser_download_url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.17.0/NSMBU-v0.17.0-macos-arm64.zip",
+      "platform": "macos"
     },
     {
       "name": "NSMBU-v0.17.0-android-arm64.apk",

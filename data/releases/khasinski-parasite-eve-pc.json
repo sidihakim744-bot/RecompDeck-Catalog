@@ -1,58 +1,58 @@
 {
   "repository": "khasinski/parasite-eve-pc",
-  "etag": "W/\"b80950fcaba93add262a3139fc00f3161804d9916dbb93181befbd4641f0d068\"",
-  "fetched_at": "2026-12-23T06:51:47.214Z",
-  "tag_name": "0.17.3",
-  "name": "Parasite Eve 0.17.3-beta",
-  "published_at": "2026-12-16T01:16:03.000Z",
+  "etag": "W/\"0cacb18f5714d34bd3fe57bb3c02a998dc519e847739292363a56df1f8eaaaa9\"",
+  "fetched_at": "2026-12-24T06:53:39.861Z",
+  "tag_name": "0.18",
+  "name": "Parasite Eve 0.18-beta",
+  "published_at": "2026-12-24T02:07:21.000Z",
   "assets": [
     {
-      "name": "Parasite-Eve-0.17.3-windows-x86_64-experimental.zip",
-      "size": 20721072,
-      "digest": "sha256:d68ce03a59e41ee3228cec7e3aa4e5a775b87e3fd8ca7f55a66d030c7547729a",
-      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.3/Parasite-Eve-0.17.3-windows-x86_64-experimental.zip",
+      "name": "Parasite-Eve-0.18-windows-x86_64-experimental.zip",
+      "size": 22750113,
+      "digest": "sha256:2b3716c216c3c507c087f782f2fdb6886f8ff204b9f583880d0992a44249eb82",
+      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-windows-x86_64-experimental.zip",
       "platform": "windows"
     },
     {
-      "name": "Parasite-Eve-0.17.3-linux-x86_64.tar.gz",
-      "size": 17499519,
-      "digest": "sha256:746395973b95bfc16b84f14388f67309b7beca7a2b6571bed569639e97506901",
-      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.3/Parasite-Eve-0.17.3-linux-x86_64.tar.gz",
+      "name": "Parasite-Eve-0.18-linux-x86_64.tar.gz",
+      "size": 19169859,
+      "digest": "sha256:17dbe2bc2966ad6c9676a22ccdccb3f3c91eae5b3f553a7db95d75d13a79c46f",
+      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "Parasite-Eve-Save-Editor-0.17.3-linux-x86_64.tar.gz",
-      "size": 7740218,
-      "digest": "sha256:4c5afa62ecd5773ca097db429443b27c11221e450dd4849d06f4de10249892cb",
-      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.3/Parasite-Eve-Save-Editor-0.17.3-linux-x86_64.tar.gz",
+      "name": "Parasite-Eve-Save-Editor-0.18-linux-x86_64.tar.gz",
+      "size": 7740038,
+      "digest": "sha256:e8168f20acae663609d47b7ac879288f747ea225c810c47d5bed6598c7f7aa7f",
+      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-Save-Editor-0.18-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "Parasite-Eve-Translator-0.17.3-linux-x86_64.tar.gz",
-      "size": 38395538,
-      "digest": "sha256:3d837f8c7ac8b3deb5709bcfff0be5b1daff70df48c77b968d556a518a4ca93d",
-      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.3/Parasite-Eve-Translator-0.17.3-linux-x86_64.tar.gz",
+      "name": "Parasite-Eve-Translator-0.18-linux-x86_64.tar.gz",
+      "size": 38396904,
+      "digest": "sha256:75937366425f744e9d88bae7b04245bdfed62b9ad9a499a5e507bdd1dad4155f",
+      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-Translator-0.18-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "Parasite-Eve-0.17.3-macos-arm64.zip",
-      "size": 21875347,
-      "digest": "sha256:e4cdde8da7b9e14c97933dd610944f99c02a184de00c6f507007bbe121c7fb75",
-      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.3/Parasite-Eve-0.17.3-macos-arm64.zip",
+      "name": "Parasite-Eve-0.18-macos-arm64.zip",
+      "size": 18279201,
+      "digest": "sha256:5d74b9e56b9ad9b868b46ffbc911702448b74c927a3f0eee4bfeb807ea4bd090",
+      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-macos-arm64.zip",
       "platform": "macos"
     },
     {
-      "name": "Parasite-Eve-Translator-0.17.3-macos-arm64.zip",
-      "size": 18833323,
-      "digest": "sha256:70aabe212a6a344908a646fa311a9d5d4e82982369c296dd2ad92fa35fea1e8d",
-      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.3/Parasite-Eve-Translator-0.17.3-macos-arm64.zip",
+      "name": "Parasite-Eve-Translator-0.18-macos-arm64.zip",
+      "size": 18695072,
+      "digest": "sha256:82bf1a43fc46d36167600a47159e635825c22e267445150fa945ac3de5597e11",
+      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-Translator-0.18-macos-arm64.zip",
       "platform": "macos"
     },
     {
-      "name": "Parasite-Eve-0.17.3-android-arm64-experimental.apk",
-      "size": 9748501,
-      "digest": "sha256:b1175652712d317a0f508c3d32775e841a34c088962ec014f6dda8a592b5d917",
-      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.3/Parasite-Eve-0.17.3-android-arm64-experimental.apk",
+      "name": "Parasite-Eve-0.18-android-arm64-experimental.apk",
+      "size": 10623269,
+      "digest": "sha256:977407caaf460e259c2e2187987e72d7851ac9f369c4e731c0b7f6d0e3e2e599",
+      "browser_download_url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-android-arm64-experimental.apk",
       "platform": "android"
     }
   ],
