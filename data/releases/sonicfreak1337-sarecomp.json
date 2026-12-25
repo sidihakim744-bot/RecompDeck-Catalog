@@ -1,7 +1,7 @@
 {
   "repository": "sonicfreak1337/SARecomp",
   "etag": "W/\"75b042bd9a2ade149ee047c86b84ac59a9e1aa34371c6c2b16fb614c96efc527\"",
-  "fetched_at": "2026-12-24T06:56:51.722Z",
+  "fetched_at": "2026-12-25T06:58:48.894Z",
   "tag_name": "v0.52.1",
   "name": "Sonic Adventure Recompiled 0.52.1 — Linux / Steam Deck hotfix",
   "published_at": "2026-10-18T20:12:45.000Z",
@@ -31,5 +31,10 @@
     ],
     "pushed_at": "2026-10-18T20:12:44.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2026-12-25T06:58:48.894Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }
