@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/rogue-squadron-recomp",
   "etag": null,
-  "fetched_at": "2026-12-25T06:58:54.271Z",
+  "fetched_at": "2026-12-26T06:53:41.449Z",
   "tag_name": "v0.1.0-alpha.1",
   "name": "v0.1.0-alpha.1",
   "published_at": "2026-10-20T02:41:05.000Z",
@@ -30,18 +30,20 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"4ecfeaee3a5f2a72e0f4e64baa24066197f5c125bccf6af7bb993823e7a15178\"",
-    "fetched_at": "2026-12-19T06:52:03.361Z",
-    "description": "Star Wars: Rogue Squadron 3D (1998 PC), statically recompiled with pcrecomp: windowed, no mode changes, F10 cheat menu",
+    "etag": "W/\"a2e3af8c0494368c931c078a3d3e86b1d0ed667a2078c3529fe671d51bcf5f55\"",
+    "fetched_at": "2026-12-26T06:53:41.449Z",
+    "description": "Star Wars: Rogue Squadron 3D (Factor 5, 1998) statically recompiled to native C with pcrecomp: the first mission flies. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
-      "decompilation",
+      "flight-combat",
       "game-preservation",
       "pcrecomp",
+      "recompilation",
       "rogue-squadron",
       "star-wars",
-      "static-recompilation"
+      "static-recompilation",
+      "win32"
     ],
     "pushed_at": "2026-10-20T09:47:25.000Z",
     "archived": false

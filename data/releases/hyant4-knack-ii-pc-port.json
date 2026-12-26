@@ -1,23 +1,30 @@
 {
   "repository": "Hyant4/Knack-II-pc-port",
-  "etag": "W/\"d46f8773a0b8039201f7c7170c969a25defdac90fbbf5cda517f083549433a1d\"",
-  "fetched_at": "2026-12-25T06:55:00.920Z",
-  "tag_name": "knack2-Version-0.18.9",
-  "name": "Knack II PC 0.18.9",
-  "published_at": "2026-12-25T02:52:12.000Z",
+  "etag": "W/\"8590f1fc8ae8c53259ee44ba00dcc5e9a147fcfe1cd1d9a272c2a7b34e7c50ba\"",
+  "fetched_at": "2026-12-26T06:44:46.779Z",
+  "tag_name": "knack2-Version-0.21.0",
+  "name": "Knack II PC 0.21.0",
+  "published_at": "2026-12-26T01:28:59.000Z",
   "assets": [
     {
-      "name": "Knack-II-Windows-x64-V0.18.9.zip",
-      "size": 304917438,
-      "digest": "sha256:e0013ed6094805e67a7fda22828f57a389b6854f4b62b8de22bf467fa93646be",
-      "browser_download_url": "https://github.com/Hyant4/Knack-II-pc-port/releases/download/knack2-Version-0.18.9/Knack-II-Windows-x64-V0.18.9.zip",
+      "name": "Knack-II-Windows-x64-V0.21.0.zip",
+      "size": 308102790,
+      "digest": "sha256:af9d7464c1d2ff73629b2370111f679cfa87b44ed589927cff90731c2fe72da7",
+      "browser_download_url": "https://github.com/Hyant4/Knack-II-pc-port/releases/download/knack2-Version-0.21.0/Knack-II-Windows-x64-V0.21.0.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Knack-II-x86_64-0.21.0.AppImage",
+      "size": 277555704,
+      "digest": "sha256:70e956f9f8ac38540992211a39fc72532460a46febafa0f52afd600010897bf4",
+      "browser_download_url": "https://github.com/Hyant4/Knack-II-pc-port/releases/download/knack2-Version-0.21.0/Knack-II-x86_64-0.21.0.AppImage",
+      "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"10d869ff4978ad668ccf9f3df9f8219bd0c5b7a2e3dd008179eb7d02d42dde5f\"",
-    "fetched_at": "2026-12-19T06:42:10.754Z",
+    "etag": "W/\"03b2b132f6adb97e28d82ad1339a360e9a9a6e7d7b09a89399ae43f2a4f87e36\"",
+    "fetched_at": "2026-12-26T06:44:46.779Z",
     "description": "Unofficial Knack II (Knack 2) PC port for Windows. Experimental Vulkan alpha, launcher and local co-op; requires your own PS4 game dump.",
     "homepage": "https://hyant4.github.io/Knack-II-pc-port/",
     "license": null,
@@ -35,7 +42,7 @@
       "vulkan",
       "windows"
     ],
-    "pushed_at": "2026-11-24T08:36:28.000Z",
+    "pushed_at": "2026-12-26T01:28:58.000Z",
     "archived": false
   }
 }

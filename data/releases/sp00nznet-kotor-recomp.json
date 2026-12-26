@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/kotor-recomp",
-  "etag": "W/\"3492f7c5a2656f7db86531b27eb4d4fd0b165dff22d97f1b18c3bdae44f09175\"",
-  "fetched_at": "2026-12-25T06:58:53.153Z",
+  "etag": "W/\"c9801525e6b622950a2132c962425af84fa9e1e73c61990ead64a4ecdc4185c3\"",
+  "fetched_at": "2026-12-26T06:53:39.093Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-10-24T09:04:05.000Z",
@@ -16,16 +16,19 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"5906e1da0d51866741be42fdfb422ed8310a166a76afa7b74261d2bf9dda009a\"",
-    "fetched_at": "2026-12-19T06:52:00.736Z",
-    "description": "Static recompilation of Star Wars: Knights of the Old Republic (PC) to native C, on pcrecomp - fixing the engine's modern-PC problems in its own code",
+    "etag": "W/\"8e1db9e818f32523dfe56e50266f68ba7464449006a13d7b437c3d8561136850\"",
+    "fetched_at": "2026-12-26T06:53:39.093Z",
+    "description": "Star Wars: Knights of the Old Republic (BioWare, 2003) statically recompiled to native C with pcrecomp: plays into the Endar Spire. Bring your own copy.",
     "homepage": null,
     "license": null,
     "topics": [
+      "bioware",
+      "game-preservation",
       "kotor",
       "pcrecomp",
       "recompilation",
-      "reverse-engineering",
+      "rpg",
+      "star-wars",
       "static-recompilation",
       "win32"
     ],

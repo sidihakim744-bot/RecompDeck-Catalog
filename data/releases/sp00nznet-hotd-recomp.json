@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/hotd-recomp",
-  "etag": "W/\"92316f6b27ac4d85835f8413735d2b930859d12322620c216436da442e4d2875\"",
-  "fetched_at": "2026-12-25T06:58:52.386Z",
+  "etag": "W/\"2c03448cedddceb2ae95aa0fad5c0823833444c8e2758e0bd86e56b4d82c284f\"",
+  "fetched_at": "2026-12-26T06:53:37.596Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-10-25T10:28:24.000Z",
@@ -16,15 +16,20 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"d66840b633bb333569275975f0b2c33dc0fb7b485bb0244996e43ace732bef56\"",
-    "fetched_at": "2026-12-19T06:51:58.821Z",
-    "description": "Static recompilation of SEGA's The House of the Dead (1998, Windows) to native C, on pcrecomp",
+    "etag": "W/\"71954af3a2701b9be355df42b78e71e54fd4eed73ab54f82594def8ced6478cc\"",
+    "fetched_at": "2026-12-26T06:53:37.596Z",
+    "description": "The House of the Dead (Sega, 1998) statically recompiled to native C with pcrecomp: chapter 1 plays, two players online. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
+      "game-preservation",
       "house-of-the-dead",
+      "light-gun",
       "pcrecomp",
-      "static-recompilation"
+      "recompilation",
+      "sega",
+      "static-recompilation",
+      "win32"
     ],
     "pushed_at": "2026-10-25T11:23:36.000Z",
     "archived": false

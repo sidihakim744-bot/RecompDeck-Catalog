@@ -1,19 +1,20 @@
 {
   "repository": "kirklandsig/halo2-decompiled",
   "etag": null,
-  "fetched_at": "2026-12-25T06:55:51.984Z",
-  "tag_name": "port-test-windows-2026-12-25b",
-  "name": "Windows test build 13 (2026-12-25): more gamepads, a window that answers",
-  "published_at": "2026-12-25T04:45:24.000Z",
+  "fetched_at": "2026-12-26T06:46:42.021Z",
+  "tag_name": "port-test-windows-2026-12-26",
+  "name": "Windows test build 19 (2026-12-26): invisibility no longer slows the game, smoother split screen, packs with several maps",
+  "published_at": "2026-12-26T03:32:42.000Z",
   "assets": [],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"98b1ffce7c8f7e270db7e194b2f77c5bb5504533ee8441598be220f74fc5efca\"",
-    "fetched_at": "2026-12-19T06:44:18.707Z",
-    "description": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
-    "homepage": null,
+    "etag": "W/\"61bb6ad2876f4123ced217ca9926f27865e8389f87eddce020c6115c6db1f437\"",
+    "fetched_at": "2026-12-26T06:46:42.021Z",
+    "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
+    "homepage": "https://kirklandsig.github.io/halo2-decompiled/",
     "license": "GPL-3.0",
     "topics": [
+      "android",
       "bungie",
       "cpp",
       "decomp",
@@ -25,13 +26,16 @@
       "halo2",
       "matching-decompilation",
       "msvc",
+      "native-port",
       "original-xbox",
+      "pc-port",
       "reverse-engineering",
       "source-port",
+      "vulkan",
       "xbox",
       "xbox-decompilation"
     ],
-    "pushed_at": "2026-12-19T04:11:42.000Z",
+    "pushed_at": "2026-12-26T06:40:36.000Z",
     "archived": false
   }
 }

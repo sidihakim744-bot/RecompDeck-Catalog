@@ -1,31 +1,31 @@
 {
   "repository": "Mango77x/MHForever",
-  "etag": "W/\"b78b81cdecdd38ad6b3d10722e2303ea3d4c3597473c8c71efb56dc7064e49d7\"",
-  "fetched_at": "2026-12-25T06:56:17.847Z",
-  "tag_name": "v0.21.0",
-  "name": "MHForever 0.21.0: advanced controls in every game, and Portable 3rd HD Ver.",
-  "published_at": "2026-12-24T15:14:53.000Z",
+  "etag": "W/\"ca51e81d4c9ec588f99ab9e71a894d1c3503261717c20efc1962c7abd9ced971\"",
+  "fetched_at": "2026-12-26T06:47:41.275Z",
+  "tag_name": "v0.23.0",
+  "name": "MHForever 0.23.0: Freedom Unite's extras in every PSP game, mouse aiming, and your game on Discord",
+  "published_at": "2026-12-26T01:09:52.000Z",
   "assets": [
     {
-      "name": "MHForever-0.21.0-windows-x64.zip",
-      "size": 803009550,
-      "digest": "sha256:730dcf24c81e46d696fb69b60e471a4ef3b28f506324111e880f6bb845d0a33a",
-      "browser_download_url": "https://github.com/Mango77x/MHForever/releases/download/v0.21.0/MHForever-0.21.0-windows-x64.zip",
+      "name": "MHForever-0.23.0-windows-x64.zip",
+      "size": 774307139,
+      "digest": "sha256:90b6cefd1990144a78291d1e3fd47de0c0ebe1d0d88bb2002e9f87ee57e05137",
+      "browser_download_url": "https://github.com/Mango77x/MHForever/releases/download/v0.23.0/MHForever-0.23.0-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "MHForever-0.21.0-linux-x64.tar.gz",
-      "size": 787726321,
-      "digest": "sha256:46f69ad5f10b84f9a817a5e83e567cbcd05e2c1f61d5e320b90645574a072e0a",
-      "browser_download_url": "https://github.com/Mango77x/MHForever/releases/download/v0.21.0/MHForever-0.21.0-linux-x64.tar.gz",
+      "name": "MHForever-0.23.0-linux-x64.tar.gz",
+      "size": 788945076,
+      "digest": "sha256:21e7c0ca723424c5da358d0a8a3a1e7d998696b4383ec6651ae46badf67e87b5",
+      "browser_download_url": "https://github.com/Mango77x/MHForever/releases/download/v0.23.0/MHForever-0.23.0-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"0e1c3c53a7bea45cff316d274da29084bd49a8f4402dcfa76ea10c25e4ccafc8\"",
-    "fetched_at": "2026-12-19T06:45:22.154Z",
-    "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), plus 4 Ultimate and 4G (3DS) in preview. No emulator. Bring your own copy.",
+    "etag": "W/\"afebebbe294cf03f5ff8987205aad3028dc502f7f249d5ede912cb442e4eedd4\"",
+    "fetched_at": "2026-12-26T06:47:41.275Z",
+    "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), Dos (PS2), 4 Ultimate and 4G (3DS). No emulator. Bring your own copy.",
     "homepage": "https://mango77x.github.io/MHForever-site/",
     "license": "GPL-3.0",
     "topics": [
@@ -44,7 +44,7 @@
       "static-recompilation",
       "windows"
     ],
-    "pushed_at": "2026-12-18T08:51:54.000Z",
+    "pushed_at": "2026-12-26T01:09:51.000Z",
     "archived": false
   }
 }

@@ -1,30 +1,30 @@
 {
   "repository": "djultra64/Blocksphere",
-  "etag": "W/\"64b129ca62cc5b317dd464e3b2d7fa7ef9ceddb57e4b64dbea729d4ab2fb3bc5\"",
-  "fetched_at": "2026-12-25T06:53:52.142Z",
-  "tag_name": "v1.2.3",
-  "name": "Blocksphere 1.2.3",
-  "published_at": "2026-12-23T19:56:04.000Z",
+  "etag": "W/\"9d4854b0b69d18166e56848161acbbd124f50eb1612a4dd46f21ba13948c9d51\"",
+  "fetched_at": "2026-12-26T06:42:05.223Z",
+  "tag_name": "v1.3.1",
+  "name": "Blocksphere 1.3.1",
+  "published_at": "2026-12-26T05:27:09.000Z",
   "assets": [
     {
-      "name": "Blocksphere-v1.2.3-Windows-x64.zip",
-      "size": 13929534,
-      "digest": "sha256:80f3e832a9526f310060d86c34a9944382671ec4929d2ca99322be3e78615873",
-      "browser_download_url": "https://github.com/djultra64/Blocksphere/releases/download/v1.2.3/Blocksphere-v1.2.3-Windows-x64.zip",
+      "name": "Blocksphere-v1.3.1-Windows-x64.zip",
+      "size": 14042950,
+      "digest": "sha256:4cc21b1503f63df203ca73f75609bcf4814aab305653a6222f5fe99a0fe2ff3a",
+      "browser_download_url": "https://github.com/djultra64/Blocksphere/releases/download/v1.3.1/Blocksphere-v1.3.1-Windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "Blocksphere-v1.2.3-Linux-x64.AppImage",
-      "size": 6781432,
-      "digest": "sha256:31fd6ffd479da1c2721643a2b8a49bc51404a1f69d47ab17214ef92ce0c66e4b",
-      "browser_download_url": "https://github.com/djultra64/Blocksphere/releases/download/v1.2.3/Blocksphere-v1.2.3-Linux-x64.AppImage",
+      "name": "Blocksphere-v1.3.1-Linux-x64.AppImage",
+      "size": 6961656,
+      "digest": "sha256:47845ca8eb8e02bc2525cb76b08389fd65abea7f6a6d9965f403c4c7bcdf4902",
+      "browser_download_url": "https://github.com/djultra64/Blocksphere/releases/download/v1.3.1/Blocksphere-v1.3.1-Linux-x64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"af3e5b6925244357dfceaf380764cd04213d56b3b17ef1d48874aaec0ebd7c47\"",
-    "fetched_at": "2026-12-19T06:39:12.053Z",
+    "etag": "W/\"4d12fe86d2bc86919a724118ac636fc6ae0e6770eea9eeaf943958dff0b0755b\"",
+    "fetched_at": "2026-12-26T06:42:05.223Z",
     "description": "A community Tetrisphere PC port for Linux and Windows through static recompilation.",
     "homepage": null,
     "license": "GPL-3.0",
@@ -37,7 +37,7 @@
       "tetrisgame",
       "tetrisphere"
     ],
-    "pushed_at": "2026-12-10T18:06:43.000Z",
+    "pushed_at": "2026-12-26T05:26:46.000Z",
     "archived": false
   }
 }

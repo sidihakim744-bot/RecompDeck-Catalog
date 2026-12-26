@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/epicpinball",
   "etag": null,
-  "fetched_at": "2026-12-25T06:58:51.460Z",
+  "fetched_at": "2026-12-26T06:53:35.749Z",
   "tag_name": "v0.2.0-alpha.2",
   "name": "v0.2.0-alpha.2",
   "published_at": "2026-10-22T08:05:03.000Z",
@@ -23,9 +23,9 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"cb02202739a7880caca66de7580176db5ca31830f00d5f8daf842e7b6ef2f76e\"",
-    "fetched_at": "2026-12-19T06:51:56.710Z",
-    "description": "Static recompilation of Epic Pinball (DOS, 1993) with pcrecomp",
+    "etag": "W/\"a48d51b212e18db7f3239ea894756579fd24595a424cc2f673e3baa7303b2262\"",
+    "fetched_at": "2026-12-26T06:53:35.749Z",
+    "description": "Epic Pinball (Epic MegaGames, 1993) statically recompiled to native C with pcrecomp: all 13 tables play on Windows and Linux. Bring your own copy.",
     "homepage": null,
     "license": null,
     "topics": [
@@ -34,7 +34,7 @@
       "game-preservation",
       "pcrecomp",
       "pinball",
-      "recomp",
+      "recompilation",
       "remaster",
       "reverse-engineering",
       "static-recompilation"

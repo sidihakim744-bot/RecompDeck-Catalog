@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/afterlife-recomp",
-  "etag": "W/\"cd80c0c7bb2895ed86b19b0c8f7b7d7781599d94388dfbb7fb11f077d96b29e2\"",
-  "fetched_at": "2026-12-25T06:58:50.379Z",
+  "etag": "W/\"91d61eecd8461b2f2928b419d5a7a0edc1f450409ecca71d0e351c218b83e417\"",
+  "fetched_at": "2026-12-26T06:53:33.176Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-11-21T02:57:59.000Z",
@@ -16,9 +16,9 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"21dae935d814410a494d996956f6502f7bfa88cfe3308586215d55ba25a8fc1d\"",
-    "fetched_at": "2026-12-19T06:51:53.928Z",
-    "description": "Static recompilation of Afterlife (LucasArts, 1996), the CD's Windows 95 build, to native C on pcrecomp native32. Bring your own CD; no game files or generated code included.",
+    "etag": "W/\"1b3e01ce1f75b4634f84c17c38d06ae4892094976595b948aff5067212adc1af\"",
+    "fetched_at": "2026-12-26T06:53:33.176Z",
+    "description": "Afterlife (LucasArts, 1996) statically recompiled to native C with pcrecomp: new planets, zoning, roads and scenarios work. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
@@ -29,6 +29,7 @@
       "pcrecomp",
       "recompilation",
       "static-recompilation",
+      "win32",
       "windows"
     ],
     "pushed_at": "2026-11-30T00:30:35.000Z",

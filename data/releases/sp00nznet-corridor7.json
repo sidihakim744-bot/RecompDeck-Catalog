@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/corridor7",
-  "etag": "W/\"d50098c421f1896f8ec0d97044df1d8fd9c8930ab2d0b4129eeab7a7cc3d25f3\"",
-  "fetched_at": "2026-12-25T06:58:51.108Z",
+  "etag": "W/\"91cb0f8ab43e22ed697a65711ea9c5e3a70500415d6266ce1a9175361f552979\"",
+  "fetched_at": "2026-12-26T06:53:34.868Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-11-21T02:57:29.000Z",
@@ -16,22 +16,23 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"2fa40bc656ff2567a53b8e099538e9a1fb3f1693dd94bb403b220f0530a86303\"",
-    "fetched_at": "2026-12-19T06:51:55.785Z",
-    "description": "Static recompilation of Corridor 7: Alien Invasion (DOS CD, 1994) to native C for Windows: no DOSBox, no emulator. Built on pcrecomp.",
+    "etag": "W/\"58d1ff816250eea4520d4ece29534b9a5e5fe6a02ec55e498e8bf1f833b0d4b8\"",
+    "fetched_at": "2026-12-26T06:53:34.868Z",
+    "description": "Corridor 7: Alien Invasion (Capstone, 1994) statically recompiled to native C with pcrecomp: the first floor plays, with sound. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
       "corridor-7",
       "dos",
+      "fps",
+      "game-preservation",
       "pcrecomp",
-      "recomp",
-      "retro-gaming",
+      "recompilation",
       "reverse-engineering",
       "static-recompilation",
       "wolfenstein-engine"
     ],
-    "pushed_at": "2026-11-30T08:20:11.000Z",
+    "pushed_at": "2026-12-25T21:37:33.000Z",
     "archived": false
   }
 }

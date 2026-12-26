@@ -1,23 +1,23 @@
 {
   "repository": "rages4calm/deja-vu-reimagined",
-  "etag": "W/\"87ec85f22e75b1956429740bc975d02d13b152209c0ada88a0dcd49f56037b14\"",
-  "fetched_at": "2026-12-25T06:58:02.231Z",
-  "tag_name": "v0.1.1",
-  "name": "Deja Vu: Reimagined 0.1.1",
-  "published_at": "2026-12-01T13:59:59.000Z",
+  "etag": "W/\"59cc91f0763cdcf945b1c2bbff0741b5a5b44b78a449d8207b081deab4d5d5a8\"",
+  "fetched_at": "2026-12-26T06:51:45.449Z",
+  "tag_name": "v0.1.2",
+  "name": "Deja Vu: Reimagined 0.1.2",
+  "published_at": "2026-12-25T07:00:42.000Z",
   "assets": [
     {
-      "name": "DejaVu-Reimagined-0.1.1-Windows-program-only.zip",
-      "size": 6232541,
-      "digest": "sha256:d2c4900853961a53b88b9b369d723513c5f232e0d76859c2fe8c467c9601c948",
-      "browser_download_url": "https://github.com/rages4calm/deja-vu-reimagined/releases/download/v0.1.1/DejaVu-Reimagined-0.1.1-Windows-program-only.zip",
+      "name": "DejaVu-Reimagined-0.1.2-Windows-program-only.zip",
+      "size": 6232422,
+      "digest": "sha256:26301c6b26fb55cf9b68d176ba91a8d10bef6926ef3576a8e646304761fb7187",
+      "browser_download_url": "https://github.com/rages4calm/deja-vu-reimagined/releases/download/v0.1.2/DejaVu-Reimagined-0.1.2-Windows-program-only.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"e2c2acc03d1485a81506f3ca2e770701d105fcf336a5ac1d15d728c73757d92a\"",
-    "fetched_at": "2026-12-19T06:49:51.464Z",
+    "etag": "W/\"1cad891824ebc3fb26cdea735f1b0e77467a6cc79b9b7323b92b43fd79618892\"",
+    "fetched_at": "2026-12-26T06:51:45.449Z",
     "description": "Deja Vu (NES) reimagined: painted widescreen rooms, a detective's-desk interface and mouse play over the original game, unchanged underneath. Built on geno55/deja-vu.",
     "homepage": null,
     "license": "MIT",
@@ -31,7 +31,7 @@
       "rust",
       "wgpu"
     ],
-    "pushed_at": "2026-12-01T13:59:59.000Z",
+    "pushed_at": "2026-12-25T15:35:01.000Z",
     "archived": false
   }
 }

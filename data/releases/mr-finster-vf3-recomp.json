@@ -1,37 +1,37 @@
 {
   "repository": "mr-finster/vf3-recomp",
-  "etag": "W/\"576f94857f6f4bf3fa027798fa3e5a02db9d90ab6cb022b366ec233af710a8fe\"",
-  "fetched_at": "2026-12-25T06:56:42.517Z",
-  "tag_name": "v1.0.2",
-  "name": "Virtua Fighter 3 Recomp v1.0.2 – Practice fixes",
-  "published_at": "2026-12-24T06:07:01.000Z",
+  "etag": "W/\"dfcd8cdc1d35e4eab09903e5e3dd373c960cdb5be9f3d516206d0970b7a95c10\"",
+  "fetched_at": "2026-12-26T06:48:37.859Z",
+  "tag_name": "v1.0.3",
+  "name": "Virtua Fighter 3 Recomp v1.0.3 – Faster on Windows again",
+  "published_at": "2026-12-25T23:15:02.000Z",
   "assets": [
     {
       "name": "VirtuaFighter3Recomp-windows.zip",
-      "size": 8883106,
-      "digest": "sha256:15c50ecdf8e5bc483b00e3f4a32bb168cfe4f232efae7ddeba28ef5962b0f941",
-      "browser_download_url": "https://github.com/mr-finster/vf3-recomp/releases/download/v1.0.2/VirtuaFighter3Recomp-windows.zip",
+      "size": 8883461,
+      "digest": "sha256:1f5978bf10a6288dea4383043c9533270f6fa1e9b457cf5737283fa9a663d9c2",
+      "browser_download_url": "https://github.com/mr-finster/vf3-recomp/releases/download/v1.0.3/VirtuaFighter3Recomp-windows.zip",
       "platform": "windows"
     },
     {
       "name": "VirtuaFighter3Recomp-deck.tar.gz",
-      "size": 8770936,
-      "digest": "sha256:f37405a9850d3e1507cc78bb91c3b6e70e33bd479fb234e4fe9a950dd661ccea",
-      "browser_download_url": "https://github.com/mr-finster/vf3-recomp/releases/download/v1.0.2/VirtuaFighter3Recomp-deck.tar.gz",
+      "size": 8770278,
+      "digest": "sha256:4c2905cb7c57cfa6a1b6dc8b1f10036399c1e9942b0e60248a0226c03700413c",
+      "browser_download_url": "https://github.com/mr-finster/vf3-recomp/releases/download/v1.0.3/VirtuaFighter3Recomp-deck.tar.gz",
       "platform": "linux"
     },
     {
       "name": "VirtuaFighter3Recomp-mac.zip",
-      "size": 12126879,
-      "digest": "sha256:61d352c8a84ecb2e25951ffae050d3bf860baf52530e29ce4e9d6bbb518c5f8e",
-      "browser_download_url": "https://github.com/mr-finster/vf3-recomp/releases/download/v1.0.2/VirtuaFighter3Recomp-mac.zip",
+      "size": 12126032,
+      "digest": "sha256:7f03c53d92db677e1bc05acce7ec49edfcb8051248d34ac58ebc91da32246d12",
+      "browser_download_url": "https://github.com/mr-finster/vf3-recomp/releases/download/v1.0.3/VirtuaFighter3Recomp-mac.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"0d894aaa43d568ec22d24b11f3ac11ac2cc1f9182ceffd2651c31431ac15ed06\"",
-    "fetched_at": "2026-12-19T06:46:24.820Z",
+    "etag": "W/\"66af0fad0ca4cc654750801ca747bef378341b96876ee95b733ae6479e6fd223\"",
+    "fetched_at": "2026-12-26T06:48:37.859Z",
     "description": "Virtua Fighter 3 (Sega Model 3, 1996) for Mac, Windows and Steam Deck: the arcade's PowerPC program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf3.zip.",
     "homepage": "https://vf3-recomp.pages.dev",
     "license": null,
@@ -43,7 +43,7 @@
       "sega-model-3",
       "virtua-fighter"
     ],
-    "pushed_at": "2026-12-12T22:17:11.000Z",
+    "pushed_at": "2026-12-26T05:13:03.000Z",
     "archived": false
   }
 }

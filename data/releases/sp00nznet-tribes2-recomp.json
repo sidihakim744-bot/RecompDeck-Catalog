@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/tribes2-recomp",
-  "etag": "W/\"7d9edbd989731c1146cca3928d1888aba7d227ced978eab73baa51cc7cd15d12\"",
-  "fetched_at": "2026-12-25T06:58:55.796Z",
+  "etag": "W/\"c8a7682438f501021497b0c1b3e412b4e0fdb46f65d479381665cdb2a543b1ec\"",
+  "fetched_at": "2026-12-26T06:53:44.368Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-11-21T02:57:03.000Z",
@@ -30,17 +30,21 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"b3310b96ceefc8efc4463d663fb10c4c19cd6dde88006b44fa7f44e748a9e3ab\"",
-    "fetched_at": "2026-12-19T06:52:06.733Z",
-    "description": "Static recompilation of Tribes 2 (2001, Torque engine) to native C on pcrecomp",
+    "etag": "W/\"ccefc13338a7ce84600e63e50a23623871efcabc784d9534cf0a606d63818ddb\"",
+    "fetched_at": "2026-12-26T06:53:44.368Z",
+    "description": "Tribes 2 (Dynamix, 2001) statically recompiled to native C with pcrecomp: the first training mission runs to its end. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
+      "dynamix",
+      "fps",
+      "game-preservation",
       "pcrecomp",
-      "recomp",
+      "recompilation",
       "static-recompilation",
       "torque",
-      "tribes2"
+      "tribes2",
+      "win32"
     ],
     "pushed_at": "2026-11-30T04:46:48.000Z",
     "archived": false

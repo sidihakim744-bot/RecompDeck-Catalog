@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/redalert2-recomp",
-  "etag": "W/\"f52e1cc6f30e8e80d57ca05911262a8fc1b3b3fee22537131bbf98a12c9f03b3\"",
-  "fetched_at": "2026-12-25T06:58:54.039Z",
+  "etag": "W/\"3a0e449d4db9376a181ef6d3b628816d21fcce168a9c53d74389eec759324d89\"",
+  "fetched_at": "2026-12-26T06:53:41.024Z",
   "tag_name": "v0.1.4",
   "name": "v0.1.4",
   "published_at": "2026-11-21T21:24:48.000Z",
@@ -30,18 +30,21 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"4d94dbe257ad060e5734c5e47c1bf3aae9083a5bfc506f625f81024eb8533312\"",
-    "fetched_at": "2026-12-19T06:52:02.864Z",
-    "description": "Static recompilation of Command & Conquer: Red Alert 2 / Yuri's Revenge (Westwood, 2000-01) to native C, with the remaster the engine never got: a D3D11 presenter, 720p to 4K, HD voxel units. Built on pcrecomp.",
+    "etag": "W/\"4a11f46fde4e2e222f90fdee55d8f166188c5ed6650dcb49a86f2c2fcd969dd2\"",
+    "fetched_at": "2026-12-26T06:53:41.024Z",
+    "description": "C&C: Red Alert 2 and Yuri's Revenge (Westwood, 2000) statically recompiled to native C with pcrecomp: playable up to 4K. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
       "command-and-conquer",
       "directx11",
+      "game-preservation",
+      "pcrecomp",
+      "recompilation",
       "red-alert-2",
-      "remaster",
-      "reverse-engineering",
-      "static-recompilation"
+      "rts",
+      "static-recompilation",
+      "win32"
     ],
     "pushed_at": "2026-11-21T21:23:34.000Z",
     "archived": false

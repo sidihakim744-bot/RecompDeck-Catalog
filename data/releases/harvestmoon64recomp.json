@@ -1,7 +1,7 @@
 {
   "repository": "HarvestMoon64Recomp/HarvestMoon64Recomp",
-  "etag": "W/\"3e0e7d720986b682f21e11163b85b9871fc4f5dc8814bddf1b99e49ee95e1724\"",
-  "fetched_at": "2026-12-25T06:54:52.652Z",
+  "etag": "W/\"991f1b73dfd97c80f7e6806094b4e00d171e17422738add25b76347a57fb7627\"",
+  "fetched_at": "2026-12-26T06:44:26.603Z",
   "tag_name": "v1.2.3",
   "name": "v1.2.3",
   "published_at": "2026-12-24T07:00:38.000Z",
@@ -19,17 +19,24 @@
       "digest": "sha256:e57235f6d235e24fdeeecf733d4476656714decbdcc1583c78f2cdb56f15902a",
       "browser_download_url": "https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp/releases/download/v1.2.3/HarvestMoon64Recompiled-v1.2.3-Linux-X64.zip",
       "platform": "linux"
+    },
+    {
+      "name": "HarvestMoon64Recompiled-v1.2.3-macOS.zip",
+      "size": 16105299,
+      "digest": "sha256:a473728eebe68ab7cbd49c8f391bbfe9b34e912ccb435e88b6b6fd24daacd988",
+      "browser_download_url": "https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp/releases/download/v1.2.3/HarvestMoon64Recompiled-v1.2.3-macOS.zip",
+      "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"4e68b1c67a9238c6a2772a93c4bfa6de5ca968fc64f4c98c8e5ad229af7cf770\"",
-    "fetched_at": "2026-12-19T06:41:47.954Z",
+    "etag": "W/\"c8956f32b4c5e6d0fd126962cfffa3c6a8b18bfe833ef8b06470705a25189aa8\"",
+    "fetched_at": "2026-12-26T06:44:26.603Z",
     "description": "PC Port of Harvest Moon 64 made using N64: Recompiled (Windows/Linux/Mac)",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-11-09T03:54:06.000Z",
+    "pushed_at": "2026-12-26T01:33:52.000Z",
     "archived": false
   }
 }

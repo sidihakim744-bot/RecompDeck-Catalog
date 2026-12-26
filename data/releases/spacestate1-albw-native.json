@@ -1,35 +1,28 @@
 {
   "repository": "spacestate1/albw-native",
-  "etag": "W/\"f83ac6ed658a7b4bc519a3bd24c37a6e5e1836d77a3326064988e42d24e5d96d\"",
-  "fetched_at": "2026-12-25T06:58:58.435Z",
-  "tag_name": "v0.7.0",
-  "name": "v0.7.0",
-  "published_at": "2026-12-19T20:36:57.000Z",
+  "etag": "W/\"7e3eb4117817cda43ae6bcfb11dcd75c66cad086ce2f65ed235d1a29b873ff68\"",
+  "fetched_at": "2026-12-26T06:53:50.952Z",
+  "tag_name": "v0.8.0",
+  "name": "v0.8.0",
+  "published_at": "2026-12-25T21:08:25.000Z",
   "assets": [
     {
-      "name": "ALBW-native-v0.7.0-x86_64.AppImage",
-      "size": 18504184,
-      "digest": "sha256:5fb2646326ae99b62780436b011ae7c9a4e3ef198da8f1dde2542862c7bbfbc1",
-      "browser_download_url": "https://github.com/spacestate1/albw-native/releases/download/v0.7.0/ALBW-native-v0.7.0-x86_64.AppImage",
+      "name": "ALBW-native-v0.8.0-x86_64.AppImage",
+      "size": 19061240,
+      "digest": "sha256:5c2fddac5593a864c72effff7a3277b6c1ef7637252776dfaa38c588a3231e90",
+      "browser_download_url": "https://github.com/spacestate1/albw-native/releases/download/v0.8.0/ALBW-native-v0.8.0-x86_64.AppImage",
       "platform": "linux"
-    },
-    {
-      "name": "ALBW-native-v0.7.0-armeabi-v7a.apk",
-      "size": 31541267,
-      "digest": "sha256:52e3d19d109412e1e91147a024abb347fe0e25c4c69f0100357b774a17fe1f36",
-      "browser_download_url": "https://github.com/spacestate1/albw-native/releases/download/v0.7.0/ALBW-native-v0.7.0-armeabi-v7a.apk",
-      "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"e99ada96cb9ade6465fc1c48ac9522add8a24b557baece625b295b2a17549b83\"",
-    "fetched_at": "2026-12-19T06:52:14.643Z",
+    "etag": "W/\"3c25c1a630f595770145ad2ef9d9380ae1df1e1c1d8b0b5f94b1b53029b5745b\"",
+    "fetched_at": "2026-12-26T06:53:50.952Z",
     "description": "Native Linux port of A Link Between Worlds built from decompiled code (bring your own ROM; no game data included)",
     "homepage": null,
     "license": "GPL-2.0",
     "topics": [],
-    "pushed_at": "2026-12-19T03:08:05.000Z",
+    "pushed_at": "2026-12-25T21:08:23.000Z",
     "archived": false
   }
 }

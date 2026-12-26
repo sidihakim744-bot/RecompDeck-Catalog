@@ -1,44 +1,44 @@
 {
   "repository": "LLCOOLT/paper-cut",
-  "etag": "W/\"48068ab2da0fd3cae73f4c98d2ee52dac02d76b4d73fefbaf5f9c030cf4a3897\"",
-  "fetched_at": "2026-12-25T06:56:06.261Z",
-  "tag_name": "v0.7.0",
-  "name": "Paper Cut 0.7.0",
-  "published_at": "2026-12-14T12:50:42.000Z",
+  "etag": "W/\"bdd9569f1900321e0cf9ac0b17dbd72a6213d37d65da2947cd84c62ccec55a22\"",
+  "fetched_at": "2026-12-26T06:47:13.568Z",
+  "tag_name": "v0.7.1",
+  "name": "Paper Cut 0.7.1",
+  "published_at": "2026-12-25T22:32:33.000Z",
   "assets": [
     {
-      "name": "papercut-0.7.0-windows-x64.zip",
-      "size": 107946856,
-      "digest": "sha256:6026f182690bca53a2cd620279f1d9c982165fcd78eb05f8a24e89eb2ecebffa",
-      "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-windows-x64.zip",
+      "name": "papercut-0.7.1-windows-x64.zip",
+      "size": 114377085,
+      "digest": "sha256:46736f239b3399c195c1fd946323c7214a149601bbc105ffb309f10a9f1de203",
+      "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.1/papercut-0.7.1-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "papercut-0.7.0-linux-x64.AppImage",
-      "size": 123013624,
-      "digest": "sha256:216f7d3fa22e7f397e91449e87e1d116caa53d867fec31b813cd4ff1ddce0f58",
-      "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-linux-x64.AppImage",
+      "name": "papercut-0.7.1-linux-x64.AppImage",
+      "size": 129808888,
+      "digest": "sha256:faf3c0fb085b59f33e60f1e7fe04582e6b673251908746ab6ab7de6408dd56d8",
+      "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.1/papercut-0.7.1-linux-x64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "papercut-0.7.0-macos-arm64.zip",
-      "size": 192978882,
-      "digest": "sha256:b8752297407d2e37cbe27da57f3dd4f2d8f96241e1b0fe3f7532c727a331ce1a",
-      "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-macos-arm64.zip",
+      "name": "papercut-0.7.1-macos-arm64.zip",
+      "size": 205496768,
+      "digest": "sha256:4249474438573eb98c864024094a528c33e5dece2fbe1dfe11c2016bcfbc6079",
+      "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.1/papercut-0.7.1-macos-arm64.zip",
       "platform": "macos"
     },
     {
-      "name": "papercut-0.7.0-us-android-arm64.apk",
-      "size": 132519141,
-      "digest": "sha256:b6fc8365ac05ac1145b87ca4103d49987eba68064374782a810cb5709cd7c157",
-      "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-us-android-arm64.apk",
+      "name": "papercut-0.7.1-us-android-arm64.apk",
+      "size": 138844233,
+      "digest": "sha256:08994d60dca998b1538321445968095bd4e2f73bc4b35ff4111d45f60ad81f0c",
+      "browser_download_url": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.1/papercut-0.7.1-us-android-arm64.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"06265195ce985d3ddc93936476d8bd625b3138cc1bbb114e0895eff69b118deb\"",
-    "fetched_at": "2026-12-19T06:44:52.346Z",
+    "etag": "W/\"d412fd39aac9bf834383db0bf64246a8ba373819e2dfe29fb21e3fdd858eae94\"",
+    "fetched_at": "2026-12-26T06:47:13.568Z",
     "description": "Paper Cut brings a paper adventure to PC and mobile platforms with a variety of fixes and improvements (AI-assisted)",
     "homepage": null,
     "license": "MIT",
@@ -58,7 +58,7 @@
       "webgpu",
       "windows"
     ],
-    "pushed_at": "2026-12-14T12:52:16.000Z",
+    "pushed_at": "2026-12-25T22:39:35.000Z",
     "archived": false
   }
 }

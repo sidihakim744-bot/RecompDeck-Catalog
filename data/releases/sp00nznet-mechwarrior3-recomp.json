@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/mechwarrior3-recomp",
-  "etag": "W/\"46057bc170a930f64b94a63e386b5828236d5cac8ff60ba195ff8faed6fe891e\"",
-  "fetched_at": "2026-12-25T06:58:53.323Z",
+  "etag": "W/\"2d92ff61920eb3ac9fdc1cd9b263297a19d13f59f6a426e2b40c560ce6b4d4a2\"",
+  "fetched_at": "2026-12-26T06:53:39.515Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-12-08T07:05:32.000Z",
@@ -16,14 +16,15 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"bb2d7ef7122b8feab57958dbb0d0260d725a1609f4f8a11cd641d97c2f872ac6\"",
-    "fetched_at": "2026-12-19T06:52:01.247Z",
-    "description": "Static recompilation of MechWarrior 3 (1999) to native C on pcrecomp. Bring your own disc; no game files or generated code included.",
+    "etag": "W/\"5d72df6fbdd1c2b003c0a13deaa4bbd0ced118b362a83a74a5c777983a4b86f0\"",
+    "fetched_at": "2026-12-26T06:53:39.515Z",
+    "description": "MechWarrior 3 (Zipper Interactive, 1999) statically recompiled to native C with pcrecomp: Instant Action runs under a test script. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
       "directx",
       "game-preservation",
+      "mech",
       "mechwarrior",
       "mechwarrior-3",
       "pcrecomp",
@@ -31,7 +32,7 @@
       "static-recompilation",
       "win32"
     ],
-    "pushed_at": "2026-12-13T08:08:43.000Z",
+    "pushed_at": "2026-12-25T23:10:12.000Z",
     "archived": false
   }
 }

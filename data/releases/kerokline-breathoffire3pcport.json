@@ -1,37 +1,37 @@
 {
   "repository": "kerokline/BreathOfFire3PCPort",
   "etag": null,
-  "fetched_at": "2026-12-25T06:55:46.354Z",
-  "tag_name": "v0.6.3-beta.6",
-  "name": "Breath of Fire III - bof3x v0.6.3-beta.6",
-  "published_at": "2026-12-25T02:07:44.000Z",
+  "fetched_at": "2026-12-26T06:46:29.003Z",
+  "tag_name": "v0.6.4-beta.6",
+  "name": "Breath of Fire III - bof3x v0.6.4-beta.6",
+  "published_at": "2026-12-25T14:31:59.000Z",
   "assets": [
     {
-      "name": "bof3x-v0.6.3-beta.6-win-x64.zip",
-      "size": 44667410,
-      "digest": "sha256:acfaa8dc6caf003a448abb5ae121c08a2a8700a2cd57ba300ef2f6013e25210d",
-      "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.6.3-beta.6/bof3x-v0.6.3-beta.6-win-x64.zip",
+      "name": "bof3x-v0.6.4-beta.6-win-x64.zip",
+      "size": 44667408,
+      "digest": "sha256:81ac7f99f176b41b31ba89b2604848d245365d98c0c50bcfbf5468816e3677a2",
+      "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.6.4-beta.6/bof3x-v0.6.4-beta.6-win-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "bof3x-v0.6.3-beta.6-linux-x86_64.tar.gz",
-      "size": 15389835,
-      "digest": "sha256:00109b15c0cbdbd16a5a1d4ecd6883101085658d21c47a85aa81583812141db9",
-      "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.6.3-beta.6/bof3x-v0.6.3-beta.6-linux-x86_64.tar.gz",
+      "name": "bof3x-v0.6.4-beta.6-linux-x86_64.tar.gz",
+      "size": 15389843,
+      "digest": "sha256:c12b368480e6e41b87fcc2d3115912809baf8c86667ffe60a30619249c151dbc",
+      "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.6.4-beta.6/bof3x-v0.6.4-beta.6-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "bof3x-v0.6.3-beta.6-android.apk",
+      "name": "bof3x-v0.6.4-beta.6-android.apk",
       "size": 49123324,
-      "digest": "sha256:96fe27d2e57479292a3568b8cc980a420dad986ae3c2c3c12ca3198c00ffba8b",
-      "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.6.3-beta.6/bof3x-v0.6.3-beta.6-android.apk",
+      "digest": "sha256:0c656e1c7c162888404552956e4c23caec00f2ff4b68166038ed4b960d203f97",
+      "browser_download_url": "https://github.com/kerokline/BreathOfFire3PCPort/releases/download/v0.6.4-beta.6/bof3x-v0.6.4-beta.6-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"f711b4b303faeb76768f2c778abf221cdf491457d6449778c318b815b00ac1d6\"",
-    "fetched_at": "2026-12-19T06:44:03.787Z",
+    "etag": "W/\"d067796032129d8e4a7f7eb443be22834fd0f83f3217978e431ef923b268fcb5\"",
+    "fetched_at": "2026-12-26T06:46:29.003Z",
     "description": "A renovation of the 2001 Chinese PC port of Breath of Fire III.",
     "homepage": "https://www.youtube.com/playlist?list=PLRBLYnUHFNoM",
     "license": null,
@@ -43,7 +43,7 @@
       "reverse-engineering",
       "x86"
     ],
-    "pushed_at": "2026-12-18T23:01:19.000Z",
+    "pushed_at": "2026-12-26T06:20:05.000Z",
     "archived": false
   }
 }

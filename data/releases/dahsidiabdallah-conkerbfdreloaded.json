@@ -1,41 +1,45 @@
 {
   "repository": "DahSidiAbdallah/ConkerBFDReloaded",
-  "etag": "W/\"8dd20214b35a78bd0107ec62c298007d0b6e1442f04b88e7206ada7b2361d2f1\"",
-  "fetched_at": "2026-12-25T06:53:34.775Z",
-  "tag_name": "v1.4.10",
-  "name": "Conker's Bad Fur Day: Reloaded 1.4.10",
-  "published_at": "2026-12-24T01:58:03.000Z",
+  "etag": "W/\"4b8b66096eb8808ef45f1e66996412d9a5806dbd4497e26b47ad8ce351c95d28\"",
+  "fetched_at": "2026-12-26T06:41:24.321Z",
+  "tag_name": "v1.4.11",
+  "name": "Conker's Bad Fur Day: Reloaded 1.4.11",
+  "published_at": "2026-12-25T13:20:46.000Z",
   "assets": [
     {
-      "name": "ConkerBFDReloaded-v1.4.10-Windows.zip",
-      "size": 43749556,
-      "digest": "sha256:f85803fec0626923605eb7e632a838d7318d1b581a71b873ad544ad4d7ca1301",
-      "browser_download_url": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/download/v1.4.10/ConkerBFDReloaded-v1.4.10-Windows.zip",
+      "name": "ConkerBFDReloaded-v1.4.11-Windows.zip",
+      "size": 43764767,
+      "digest": "sha256:117ecba7380bc79d1ca86c17e549199b25851c305c71841d097e5121f6ac83ab",
+      "browser_download_url": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/download/v1.4.11/ConkerBFDReloaded-v1.4.11-Windows.zip",
       "platform": "windows"
     },
     {
-      "name": "ConkerBFDReloaded-v1.4.10-Linux.tar.gz",
-      "size": 46125319,
-      "digest": "sha256:b420188cfe1375834e2d9ffe4ce2454ccbebf97aeccc3a489f3c6d888bc7ff0e",
-      "browser_download_url": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/download/v1.4.10/ConkerBFDReloaded-v1.4.10-Linux.tar.gz",
+      "name": "ConkerBFDReloaded-v1.4.11-Linux.tar.gz",
+      "size": 46144958,
+      "digest": "sha256:7e93e56525a1008470f2521ddd5aa32d03d913cf9c55f3dee9115880b6480f1b",
+      "browser_download_url": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded/releases/download/v1.4.11/ConkerBFDReloaded-v1.4.11-Linux.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"c575f9afeddc66e2a474d39b10e51c91df5d157d18824c53ffc04435ff40a950\"",
-    "fetched_at": "2026-12-19T06:38:26.371Z",
-    "description": "Conker's Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode (widescreen, smooth frame rate, free camera).",
+    "etag": "W/\"e648da9481166fddee687eb1c790f07d19b8f6d216cdf87c0f3956d98422dfae\"",
+    "fetched_at": "2026-12-26T06:41:24.321Z",
+    "description": "Unofficial PC port of Conker's Bad Fur Day (N64). Bring your own ROM.",
     "homepage": null,
     "license": "MIT",
     "topics": [
       "conker",
+      "conkers-bad-fur-day",
       "n64",
       "n64recomp",
+      "nintendo-64",
+      "pc-port",
       "recompilation",
-      "rt64"
+      "rt64",
+      "static-recompilation"
     ],
-    "pushed_at": "2026-12-03T10:44:04.000Z",
+    "pushed_at": "2026-12-25T13:20:05.000Z",
     "archived": false
   }
 }

@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/blakestone",
-  "etag": "W/\"e45789be41fda6d2498f4842f2044d36d610ba45bc3a19236bff0ab91f827047\"",
-  "fetched_at": "2026-12-25T06:58:50.572Z",
+  "etag": "W/\"fab9c25b19c52b8a4aacfc717e296a2fb7fb48f193aca36c705ab7fbaa9e468f\"",
+  "fetched_at": "2026-12-26T06:53:33.582Z",
   "tag_name": "v0.2.0",
   "name": "v0.2.0 — Linux and macOS",
   "published_at": "2026-10-22T09:30:23.000Z",
@@ -30,22 +30,23 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"8c60def9947c4d90f029f3c5263537fd02a8530ef1930238d600ef6c215bce13\"",
-    "fetched_at": "2026-12-19T06:51:54.340Z",
-    "description": "Blake Stone: Aliens of Gold + Planet Strike, statically recompiled from the DOS executables to native Windows (pcrecomp). Bring your own game files.",
+    "etag": "W/\"ace4d7c4f85db9874de1ce58193fb7a1d87a76bdd707ad5108041ee58921a1cf\"",
+    "fetched_at": "2026-12-26T06:53:33.582Z",
+    "description": "Blake Stone: Aliens of Gold and Planet Strike (JAM, 1993-94) statically recompiled to native C with pcrecomp: both play. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
+      "apogee",
       "blake-stone",
       "dos",
+      "fps",
       "game-preservation",
       "pcrecomp",
-      "recomp",
-      "reverse-engineering",
+      "recompilation",
       "static-recompilation",
       "wolfenstein-engine"
     ],
-    "pushed_at": "2026-11-03T17:38:38.000Z",
+    "pushed_at": "2026-12-25T23:09:55.000Z",
     "archived": false
   }
 }

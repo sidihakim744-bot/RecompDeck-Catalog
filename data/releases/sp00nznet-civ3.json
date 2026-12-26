@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/civ3",
-  "etag": "W/\"d412f061cbc5f6d2bf0cd37d7d47bf527a794ce040d89918a41fad2d2b6bcaae\"",
-  "fetched_at": "2026-12-25T06:58:50.926Z",
+  "etag": "W/\"f05fb2377af884722ea2cd6647b31e32e0be5f9bccba2f945a5d21d4a9f7fde6\"",
+  "fetched_at": "2026-12-26T06:53:34.476Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-11-03T17:33:15.000Z",
@@ -23,21 +23,23 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"b886f690072ae70f47156cf23264fda3545bb59e85cc63dc393f5530f3342eac\"",
-    "fetched_at": "2026-12-19T06:51:55.312Z",
-    "description": "Static recompilation of Sid Meier's Civilization III: Conquests (Steam) into native C. Boots and plays. No emulation.",
+    "etag": "W/\"24cbcd86658330cb16829412a60682d8a69a9472fd545eae0b7bd67686478f86\"",
+    "fetched_at": "2026-12-26T06:53:34.476Z",
+    "description": "Civilization III: Conquests (Firaxis, 2003) statically recompiled to native C with pcrecomp: plays on Windows and Linux. Bring your own copy.",
     "homepage": null,
     "license": null,
     "topics": [
       "civilization",
+      "firaxis",
+      "game-preservation",
       "pcrecomp",
       "preservation",
       "recompilation",
-      "reverse-engineering",
       "static-recompilation",
+      "strategy",
       "win32"
     ],
-    "pushed_at": "2026-11-03T17:31:13.000Z",
+    "pushed_at": "2026-12-25T23:09:57.000Z",
     "archived": false
   }
 }

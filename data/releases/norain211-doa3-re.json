@@ -1,30 +1,30 @@
 {
   "repository": "NoRain211/doa3-re",
-  "etag": "W/\"9a6b632667f72568e0b45b97ea43fec4c3076c28e784825e0e8afedae2965abe\"",
-  "fetched_at": "2026-12-25T06:57:08.512Z",
-  "tag_name": "v0.8.7",
-  "name": "0.8.7",
-  "published_at": "2026-12-24T19:04:17.000Z",
+  "etag": "W/\"68e394be7f00de7114ed19c03d26d91d7649bf2f6c4a5fc74a6430f8bd1a9827\"",
+  "fetched_at": "2026-12-26T06:49:39.025Z",
+  "tag_name": "v0.9.0",
+  "name": "0.9.0",
+  "published_at": "2026-12-25T12:10:01.000Z",
   "assets": [
     {
-      "name": "DOA3-0.8.7.zip",
-      "size": 25514971,
-      "digest": "sha256:e47d7b3b3781dd800e5498e6c9e81cce6bdf6e5ce56da54a079c0a0c69f9de42",
-      "browser_download_url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.7/DOA3-0.8.7.zip",
+      "name": "DOA3-0.9.0.zip",
+      "size": 25665746,
+      "digest": "sha256:ed38e5368b1784269718c116ee6da39dbb2bf66d254657e17029a90a5dccf0b3",
+      "browser_download_url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.9.0/DOA3-0.9.0.zip",
       "platform": "windows"
     },
     {
-      "name": "DOA3-0.8.7-Linux.tar.gz",
-      "size": 13282986,
-      "digest": "sha256:1cbdeab8a52d87bc9d01f36164c9c93b498ba7a1c8fd69657a74169aa5ea3ca3",
-      "browser_download_url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.7/DOA3-0.8.7-Linux.tar.gz",
+      "name": "DOA3-0.9.0-Linux.tar.gz",
+      "size": 13881822,
+      "digest": "sha256:bf3384e68e9856e0f7341dc2173a6b01042e0727e7ee99974ec5e4cc73383100",
+      "browser_download_url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.9.0/DOA3-0.9.0-Linux.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"9799a7c31ef2db56e65f4b46a2ca9e82427847bcb3ac295d2bc913f527c47d2a\"",
-    "fetched_at": "2026-12-19T06:47:32.106Z",
+    "etag": "W/\"d24f81eb15cdff737657acbfc616659d9a2887ca3534a769c1724bab771317ea\"",
+    "fetched_at": "2026-12-26T06:49:39.025Z",
     "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
     "homepage": "https://github.com/NoRain211/Shizzo3/releases/latest",
     "license": "GPL-3.0",
@@ -38,7 +38,7 @@
       "windows",
       "xbox"
     ],
-    "pushed_at": "2026-12-14T15:01:21.000Z",
+    "pushed_at": "2026-12-26T05:19:31.000Z",
     "archived": false
   }
 }

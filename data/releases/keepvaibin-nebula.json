@@ -1,42 +1,20 @@
 {
   "repository": "keepvaibin/nebula",
-  "etag": "W/\"b4bfe1cd89f76716142d685fa1e39aa3583a8e3b54a03a4c4f330e0acc1a9beb\"",
-  "fetched_at": "2026-12-25T06:55:44.709Z",
-  "tag_name": "v2.0.0-beta.1",
-  "name": "Nebula 2.0.0-beta.1",
-  "published_at": "2026-11-23T23:15:40.000Z",
-  "assets": [
-    {
-      "name": "Nebula-Beta-Setup.exe",
-      "size": 189339648,
-      "digest": "sha256:7df9db8a0e18726e4a9d6533b5685eae37e4e29bda9e7fc0ee05b62081afab13",
-      "browser_download_url": "https://github.com/keepvaibin/nebula/releases/download/v2.0.0-beta.1/Nebula-Beta-Setup.exe",
-      "platform": "windows"
-    },
-    {
-      "name": "Nebula-Beta-Linux-x64.tar.gz",
-      "size": 69559105,
-      "digest": "sha256:fd114facddd1725a3bb923050895ddef43482e8613a978a47d78c749ea72b364",
-      "browser_download_url": "https://github.com/keepvaibin/nebula/releases/download/v2.0.0-beta.1/Nebula-Beta-Linux-x64.tar.gz",
-      "platform": "linux"
-    },
-    {
-      "name": "Nebula-Beta-Android.apk",
-      "size": 129272377,
-      "digest": "sha256:a7ec7b6fd73229536af57be867c3ca2ad43062ef24d25f6370b3ffaa7ba14f4a",
-      "browser_download_url": "https://github.com/keepvaibin/nebula/releases/download/v2.0.0-beta.1/Nebula-Beta-Android.apk",
-      "platform": "android"
-    }
-  ],
+  "etag": "W/\"79b821e9fea06a44bd70961cbea931171966429a67e7c3c421f52f835666e9bc\"",
+  "fetched_at": "2026-12-26T06:46:26.033Z",
+  "tag_name": "v2.0.0",
+  "name": "Nebula 2.0.0",
+  "published_at": "2026-12-26T06:01:46.000Z",
+  "assets": [],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"fec5873a56d20e2328b9f79420e6ff57ab6bfabf78d6fbc371ed8cf1e37195c8\"",
-    "fetched_at": "2026-12-19T06:43:59.841Z",
+    "etag": "W/\"2e0beddbff9364f0eeb7d9a17f35d2aa2354b76d8f319576ed86b92fc8a7f097\"",
+    "fetched_at": "2026-12-26T06:46:26.033Z",
     "description": "A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-19T04:47:29.000Z",
+    "pushed_at": "2026-12-26T06:14:06.000Z",
     "archived": false
   }
 }

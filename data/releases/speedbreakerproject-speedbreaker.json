@@ -1,34 +1,35 @@
 {
   "repository": "SpeedBreakerProject/speedbreaker",
-  "etag": "W/\"ea348143b4bc23055ee56e6a06d517305513c47ef9638c50a10b9fe5357cb2e1\"",
-  "fetched_at": "2026-12-25T06:58:59.135Z",
-  "tag_name": "v0.2.8",
-  "name": "SpeedBreaker v0.2.8",
-  "published_at": "2026-12-04T20:50:23.000Z",
+  "etag": "W/\"7a29ff71d5a12f6f577b364d6255582b42cb4d07873a681668d12c3f62ceaa0f\"",
+  "fetched_at": "2026-12-26T06:53:52.546Z",
+  "tag_name": "v0.2.9",
+  "name": "SpeedBreaker v0.2.9",
+  "published_at": "2026-12-26T03:54:03.000Z",
   "assets": [
     {
       "name": "SpeedBreaker-steamos-x86_64.tar.xz",
-      "size": 20026232,
-      "digest": "sha256:9c34ac8ac58416ffdcef7725539aff7a9a52f40e656b600b6b36e7be2ea5803c",
-      "browser_download_url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-steamos-x86_64.tar.xz",
+      "size": 20069716,
+      "digest": "sha256:d37b9ce11ca46e01d8b25b55230a65b83bfa48a82e840feb10ae8ced47ddc803",
+      "browser_download_url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-steamos-x86_64.tar.xz",
       "platform": "linux"
     },
     {
       "name": "SpeedBreaker-macos.dmg",
-      "size": 32587671,
-      "digest": "sha256:5de946a57ababd962798242011b52ecd4123cd64eeb2fc256293b869ad80c6a3",
-      "browser_download_url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-macos.dmg",
+      "size": 32616403,
+      "digest": "sha256:650cca57fb1feb5d2bedbbe579172c9d48bd4812f7a4d3438ac1211be5d8afb1",
+      "browser_download_url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-macos.dmg",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"a1e36c6ad4d6852061acafccfc72fc40996b7092588848aecc55e3d28cc38899\"",
-    "fetched_at": "2026-12-19T06:52:16.732Z",
-    "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
+    "etag": "W/\"5efc2e23dbf5df2b643c104456471ad3e71a330265ecead17c0abd1cf7964f04\"",
+    "fetched_at": "2026-12-26T06:53:52.546Z",
+    "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac, plus Windows and Android betas (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
     "homepage": "https://projectugarte.com/speedbreaker/",
     "license": "GPL-3.0",
     "topics": [
+      "android",
       "apple-silicon",
       "game-port",
       "linux",
@@ -45,10 +46,11 @@
       "steam-machine",
       "steamos",
       "vulkan",
+      "windows",
       "xbox-360",
       "xenonrecomp"
     ],
-    "pushed_at": "2026-12-04T20:51:54.000Z",
+    "pushed_at": "2026-12-26T03:54:21.000Z",
     "archived": false
   }
 }

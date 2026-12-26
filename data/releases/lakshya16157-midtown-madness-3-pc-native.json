@@ -1,34 +1,35 @@
 {
   "repository": "lakshya16157/midtown-madness-3-PC-Native",
-  "etag": "W/\"dcfff5058dd916d0752c0b19f8f93883664c9564346bc8494b1dbc91ed60be1a\"",
-  "fetched_at": "2026-12-25T06:55:57.642Z",
-  "tag_name": "v2.8.11",
-  "name": "Midtown Madness 3 PC 2.8.11",
-  "published_at": "2026-12-21T16:08:34.000Z",
+  "etag": "W/\"71096367b25b430d24df555eadb7ce42b7686b79bc86f064731dfc8f44cb17b3\"",
+  "fetched_at": "2026-12-26T06:46:55.206Z",
+  "tag_name": "v2.9.1",
+  "name": "Midtown Madness 3 2.9.1",
+  "published_at": "2026-12-25T21:12:47.000Z",
   "assets": [
     {
       "name": "MM3-Setup.exe",
-      "size": 92070964,
-      "digest": "sha256:728a84c0c73b798811a8e80d862c20791de8cf314cd21da16524cd487887e168",
-      "browser_download_url": "https://github.com/lakshya16157/midtown-madness-3-PC-Native/releases/download/v2.8.11/MM3-Setup.exe",
+      "size": 86768753,
+      "digest": "sha256:cc6d57a3f23515e4c8040d90ff396fa74e0ea438feffde066354e1fbd2d0d6e6",
+      "browser_download_url": "https://github.com/lakshya16157/midtown-madness-3-PC-Native/releases/download/v2.9.1/MM3-Setup.exe",
       "platform": "windows"
     },
     {
       "name": "MM3-Linux-x86_64.tar.gz",
-      "size": 41387184,
-      "digest": "sha256:edfd3fff7732fadd176c77d7fb683c31fdef0c78839fac14099fdfd243f0674e",
-      "browser_download_url": "https://github.com/lakshya16157/midtown-madness-3-PC-Native/releases/download/v2.8.11/MM3-Linux-x86_64.tar.gz",
+      "size": 41242899,
+      "digest": "sha256:860306464af9a1ff1acc1442a5a19178095840ae20a1b0fad45324664080b130",
+      "browser_download_url": "https://github.com/lakshya16157/midtown-madness-3-PC-Native/releases/download/v2.9.1/MM3-Linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"13aa949acf0f4bb5d1ef0df8b5889715deffb094536f04daf1a24f119b80ec43\"",
-    "fetched_at": "2026-12-19T06:44:32.828Z",
-    "description": "Play Midtown Madness 3 natively on Windows 10/11 and Linux: your resolution, widescreen, up to 120 fps, controller or keyboard, and optional mods. Get the installer from Releases; you need your own copy of the Xbox game.",
+    "etag": "W/\"248c408dc69dbb4f9f574a3144c11744a5cc73afdd4e69254c16937e13f94546\"",
+    "fetched_at": "2026-12-26T06:46:55.206Z",
+    "description": "Play Midtown Madness 3 natively on Windows 10/11, Linux and Android: your resolution, widescreen, up to 120 fps, controller, keyboard or touch, and optional mods. Get it from Releases; you need your own copy of the Xbox game.",
     "homepage": "https://github.com/lakshya16157/midtown-madness-3-PC-Native/releases/latest",
     "license": "GPL-3.0",
     "topics": [
+      "android",
       "arcade-racing",
       "custom-cars",
       "direct3d11",
@@ -41,7 +42,6 @@
       "mm3-recomp",
       "modding",
       "native-pc-port",
-      "pc-gaming",
       "performance",
       "static-recompilation",
       "steam-deck",
@@ -50,7 +50,7 @@
       "windows",
       "xbox"
     ],
-    "pushed_at": "2026-12-08T17:35:37.000Z",
+    "pushed_at": "2026-12-25T21:12:46.000Z",
     "archived": false
   }
 }

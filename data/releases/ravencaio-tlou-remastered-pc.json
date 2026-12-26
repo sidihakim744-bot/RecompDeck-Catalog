@@ -1,30 +1,30 @@
 {
   "repository": "ravencaio/tlou-remastered-pc",
-  "etag": "W/\"33ca8f6917d48e44c33bb13d12897be7e42beab14a6b84f8aee75de038382704\"",
-  "fetched_at": "2026-12-25T06:58:06.363Z",
-  "tag_name": "v0.6.6",
-  "name": "Release v0.6.6",
-  "published_at": "2026-12-10T21:13:34.000Z",
+  "etag": "W/\"9e4cedadb153886f1fe51931080e498e3038bd7d5e2b5a4e4af53948bbbefa04\"",
+  "fetched_at": "2026-12-26T06:51:54.865Z",
+  "tag_name": "v0.7.0",
+  "name": "Release v0.7.0",
+  "published_at": "2026-12-25T15:44:23.000Z",
   "assets": [
     {
       "name": "TLOU-Remastered-windows.zip",
-      "size": 173915964,
-      "digest": "sha256:4fde7ec0e61a268e34aac37c099a0b307710c336cbe9f829568eedeee7479e44",
-      "browser_download_url": "https://github.com/ravencaio/tlou-remastered-pc/releases/download/v0.6.6/TLOU-Remastered-windows.zip",
+      "size": 174911931,
+      "digest": "sha256:1de64152af91d85d8c4120695a1c1964d725606f3434ff14830e3ccaa04c54ac",
+      "browser_download_url": "https://github.com/ravencaio/tlou-remastered-pc/releases/download/v0.7.0/TLOU-Remastered-windows.zip",
       "platform": "windows"
     },
     {
       "name": "TLOU-Remastered-linux.zip",
-      "size": 54478408,
-      "digest": "sha256:a26d69f93dabcfbe550d6acc06da5383f57569b812cd7a9a38e5bc6bb3c46a01",
-      "browser_download_url": "https://github.com/ravencaio/tlou-remastered-pc/releases/download/v0.6.6/TLOU-Remastered-linux.zip",
+      "size": 55561504,
+      "digest": "sha256:8edb86260860cd5c049ffae4b343c697cc02dea805758d83cd45e4713343999d",
+      "browser_download_url": "https://github.com/ravencaio/tlou-remastered-pc/releases/download/v0.7.0/TLOU-Remastered-linux.zip",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"8ef239821f05069266363798777eb143d94dffbeda558051ae12ae612526291b\"",
-    "fetched_at": "2026-12-19T06:50:02.196Z",
+    "etag": "W/\"6776023692fe11c84fc677df7742cb05067c05062e56164c79026f41ec2404a2\"",
+    "fetched_at": "2026-12-26T06:51:54.865Z",
     "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
     "homepage": null,
     "license": "GPL-2.0",
@@ -37,7 +37,7 @@
       "vulkan",
       "windows"
     ],
-    "pushed_at": "2026-12-10T21:13:58.000Z",
+    "pushed_at": "2026-12-25T15:46:28.000Z",
     "archived": false
   }
 }

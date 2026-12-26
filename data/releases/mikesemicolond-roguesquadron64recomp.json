@@ -1,44 +1,44 @@
 {
   "repository": "MikeSemicolonD/RogueSquadron64Recomp",
-  "etag": "W/\"34a78950f0b9ca09c6fb15a5dd0be4a7d6f8f5ef472aa55774a51985e0d24e7a\"",
-  "fetched_at": "2026-12-25T06:56:33.324Z",
-  "tag_name": "v1.0.5",
-  "name": "v1.0.5",
-  "published_at": "2026-12-19T13:25:42.000Z",
+  "etag": "W/\"aa11c15b5f9237678685dc9d5726a37ff08524832f56c35df8859b11b8abf6eb\"",
+  "fetched_at": "2026-12-26T06:48:16.545Z",
+  "tag_name": "v1.0.6",
+  "name": "v1.0.6",
+  "published_at": "2026-12-25T15:56:37.000Z",
   "assets": [
     {
-      "name": "RogueSquadron64Recomp-windows-x64-v1.0.5.zip",
-      "size": 26813519,
-      "digest": "sha256:94cac3efd3df245714d2051cd1cc7137ea8b49581953bf2e146275a7249ad1ac",
-      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-windows-x64-v1.0.5.zip",
+      "name": "RogueSquadron64Recomp-windows-x64-v1.0.6.zip",
+      "size": 26818047,
+      "digest": "sha256:4b4b5d81c5f70c6842143bf592d476ea4c028d520213679e58b2afd0172bfca1",
+      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-windows-x64-v1.0.6.zip",
       "platform": "windows"
     },
     {
-      "name": "RogueSquadron64Recomp-v1.0.5-x86_64.AppImage",
-      "size": 13249016,
-      "digest": "sha256:a2c93e28a1f45fd9758b0d147397a93d5bcc68729992482f687cc29abdf59913",
-      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-v1.0.5-x86_64.AppImage",
+      "name": "RogueSquadron64Recomp-v1.0.6-x86_64.AppImage",
+      "size": 13244920,
+      "digest": "sha256:100d6b031e38035803ce2df8ae84f602c6a981145b3122c4c97b471e161701bd",
+      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-v1.0.6-x86_64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "RogueSquadron64Recomp-macos-v1.0.5.zip",
-      "size": 21338249,
-      "digest": "sha256:be6e296d3edc61f2e1b7d53f75ea7bd5a8c398ac9eddf2788bca02545f083d17",
-      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-macos-v1.0.5.zip",
+      "name": "RogueSquadron64Recomp-macos-v1.0.6.zip",
+      "size": 21346985,
+      "digest": "sha256:4e471df51763d5e946df3f71a2e8095208fe5392734b91a46c63754ebe096b28",
+      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-macos-v1.0.6.zip",
       "platform": "macos"
     },
     {
-      "name": "RogueSquadron64Recomp-android-arm64-v1.0.5.apk",
-      "size": 18740315,
-      "digest": "sha256:0db7f1441bc50c06a5be26202c8d757362a61dec9ea8bb5e6a287cdde5f2dbd2",
-      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-android-arm64-v1.0.5.apk",
+      "name": "RogueSquadron64Recomp-android-arm64-v1.0.6.apk",
+      "size": 18749367,
+      "digest": "sha256:99a90cff2d45e3dd72563043ece6494b66bc7d47b180ef52c9690d1e0b727330",
+      "browser_download_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-android-arm64-v1.0.6.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"06abfc5aaff06115a8829f44cd7c4737522478833226d6ea4c0139460248d0c5\"",
-    "fetched_at": "2026-12-19T06:46:01.874Z",
+    "etag": "W/\"8bde3a7d6853c1c47600fd07e08f6ee332cb6e78f9d04a4e871271932a6d4120\"",
+    "fetched_at": "2026-12-26T06:48:16.545Z",
     "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
     "homepage": "https://mikesemicolond.github.io/RogueSquadron64Recomp/",
     "license": "GPL-3.0",
@@ -60,7 +60,7 @@
       "x86",
       "x86-64"
     ],
-    "pushed_at": "2026-12-19T04:14:50.000Z",
+    "pushed_at": "2026-12-25T18:01:50.000Z",
     "archived": false
   }
 }

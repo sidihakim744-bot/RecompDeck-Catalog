@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/shogo-recomp",
-  "etag": "W/\"09de534d434ca737e5f0153fd226fe344a718d9705f83d74c1eea507dbd0d7f3\"",
-  "fetched_at": "2026-12-25T06:58:55.270Z",
+  "etag": "W/\"1ceb3885de2dbbe401faeaf797dda1f308306f6f03b81e922b352dcbc2bdffe7\"",
+  "fetched_at": "2026-12-26T06:53:43.039Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-11-21T02:57:23.000Z",
@@ -16,12 +16,14 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"18a3145106ecb2c5584191773ceb30df6a7d7997f9713ed0fa0885085305d105\"",
-    "fetched_at": "2026-12-19T06:52:05.414Z",
-    "description": "Shogo: Mobile Armor Division 2.2 (LithTech 1.0) statically recompiled to native Win32 with pcrecomp (pcrecomp-lithtech branch). Plays into the first mission.",
+    "etag": "W/\"702e68552df68486dd7792f690561d4118cc83ce0ee9669ced0dc3c50ea32e31\"",
+    "fetched_at": "2026-12-26T06:53:43.039Z",
+    "description": "Shogo: Mobile Armor Division (Monolith, 1998) statically recompiled to native C with pcrecomp: loads into the first mission. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
+      "fps",
+      "game-preservation",
       "lithtech",
       "pcrecomp",
       "recompilation",
@@ -30,7 +32,7 @@
       "static-recompilation",
       "win32"
     ],
-    "pushed_at": "2026-12-13T08:08:47.000Z",
+    "pushed_at": "2026-12-25T23:10:21.000Z",
     "archived": false
   }
 }

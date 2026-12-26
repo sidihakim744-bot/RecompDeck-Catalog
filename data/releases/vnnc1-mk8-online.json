@@ -1,7 +1,7 @@
 {
   "repository": "Vnnc1/MK8-online",
-  "etag": "W/\"8c35c1c34cd44f6165b3fd38cfd4dc4cfc5e19cc768e16d59774c4c41e887768\"",
-  "fetched_at": "2026-12-25T07:00:04.319Z",
+  "etag": "W/\"384d914078dab5b43a512d0e1072ea1a4ba0b354732a2bb12d9925eae73e40ca\"",
+  "fetched_at": "2026-12-26T06:56:19.839Z",
   "tag_name": "v0.9.2",
   "name": "MK8-online 0.9.2 — Controller assignment, launcher fixes and Vulkan stability",
   "published_at": "2026-12-25T05:51:20.000Z",
@@ -23,9 +23,9 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"c8f645f2e61083390e42462c6636b91a61d96340fd2004f8a579df731d606f70\"",
-    "fetched_at": "2026-12-19T06:55:00.729Z",
-    "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
+    "etag": "W/\"6fee9c39cbd403799c3fb80abead840321684243265c9cabc3e1a2d8eafd82b7\"",
+    "fetched_at": "2026-12-26T06:56:19.839Z",
+    "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [
@@ -38,7 +38,7 @@
       "static-recompilation",
       "windows"
     ],
-    "pushed_at": "2026-12-19T00:50:15.000Z",
+    "pushed_at": "2026-12-25T05:36:43.000Z",
     "archived": false
   }
 }

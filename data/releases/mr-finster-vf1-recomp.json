@@ -1,37 +1,37 @@
 {
   "repository": "mr-finster/vf1-recomp",
-  "etag": "W/\"e8456a40af975fb67ebd1775b5e5da63b815503dd56662b797e3011409623358\"",
-  "fetched_at": "2026-12-25T06:56:42.164Z",
+  "etag": "W/\"49079f14488843a451d3d0f76375a96a563dcc4a9c6e9c61267e08c2d23f7af6\"",
+  "fetched_at": "2026-12-26T06:48:37.060Z",
   "tag_name": "v1.10.2",
   "name": "Virtua Fighter Recomp v1.10.2 – smoother pounces and Practice fixes",
   "published_at": "2026-12-24T06:07:51.000Z",
   "assets": [
     {
       "name": "VirtuaFighterRecomp-windows.zip",
-      "size": 8664937,
-      "digest": "sha256:66af44ec7960f293e9b9775628c67a37f1abcf6c3a73cc49afb32b5a051ddd6e",
+      "size": 8663174,
+      "digest": "sha256:62a5d8d101ff9aa2185ce699b345d567347550413c141fc277aab8dce910ae40",
       "browser_download_url": "https://github.com/mr-finster/vf1-recomp/releases/download/v1.10.2/VirtuaFighterRecomp-windows.zip",
       "platform": "windows"
     },
     {
       "name": "VirtuaFighterRecomp-deck.tar.gz",
-      "size": 8532778,
-      "digest": "sha256:dca6c71f5dbe752ba9d0e88f6e7bfa4ccfbe42c0d9635e059d1be64beb51fb5e",
+      "size": 8502618,
+      "digest": "sha256:bb9e84d3901775fdbd528eda1c31313fe057fa0bc78ec442e6df87f271147825",
       "browser_download_url": "https://github.com/mr-finster/vf1-recomp/releases/download/v1.10.2/VirtuaFighterRecomp-deck.tar.gz",
       "platform": "linux"
     },
     {
       "name": "VirtuaFighterRecomp-mac.zip",
-      "size": 12172178,
-      "digest": "sha256:ef5836795c84642972daffe43fa02f039afdcc65a2fd20cecbd487677eb5f9c0",
+      "size": 12172183,
+      "digest": "sha256:414ed6496b6309379b209256d73cdbdda72e3d5201b8a3eadea576698119daf0",
       "browser_download_url": "https://github.com/mr-finster/vf1-recomp/releases/download/v1.10.2/VirtuaFighterRecomp-mac.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"708f80d6436e310e3568b0be27c42f39efd56d98bbe537f3f243ff9e3f8b375d\"",
-    "fetched_at": "2026-12-19T06:46:23.838Z",
+    "etag": "W/\"2aaa002651b3c906dd5e42f4da420ea1f9f58e099e89d1dad1856f09be45d148\"",
+    "fetched_at": "2026-12-26T06:48:37.060Z",
     "description": "Virtua Fighter (Sega Model 1, 1993) statically recompiled for Mac, Windows and Steam Deck: up to 6x, widescreen, smooth 120 fps. Bring your own vf.zip.",
     "homepage": "https://vf1-recomp.pages.dev",
     "license": null,
@@ -47,7 +47,7 @@
       "virtua-fighter",
       "widescreen"
     ],
-    "pushed_at": "2026-12-11T07:05:51.000Z",
+    "pushed_at": "2026-12-26T05:12:33.000Z",
     "archived": false
   }
 }

@@ -1,44 +1,44 @@
 {
   "repository": "nathanialf/ico-pc",
-  "etag": "W/\"b5edbff400adeda27405152a57983765d9a3cb5f3876a9de8d60360ca9ad9d32\"",
-  "fetched_at": "2026-12-25T06:56:57.164Z",
-  "tag_name": "v0.12.7",
-  "name": "v0.12.7",
-  "published_at": "2026-12-23T00:36:13.000Z",
+  "etag": "W/\"2335845daf96e4b906445406d0408c4290c30d5c56929b204db65f383edd93cd\"",
+  "fetched_at": "2026-12-26T06:49:13.925Z",
+  "tag_name": "v0.12.8",
+  "name": "v0.12.8",
+  "published_at": "2026-12-26T01:47:34.000Z",
   "assets": [
     {
-      "name": "ico-pc-v0.12.7-win-portable.zip",
-      "size": 45699340,
-      "digest": "sha256:ccaa2d0d7679b2768a1ff6c552a517fc80ffdc15e5af59c6257908ac33348be5",
-      "browser_download_url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.7/ico-pc-v0.12.7-win-portable.zip",
+      "name": "ico-pc-v0.12.8-win-portable.zip",
+      "size": 46292634,
+      "digest": "sha256:42d6a2bc2afc31216bc80008047249ce76207518c0794c509be6957fb0553764",
+      "browser_download_url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-win-portable.zip",
       "platform": "windows"
     },
     {
-      "name": "ico-pc-v0.12.7-linux-portable.tar.gz",
-      "size": 39332655,
-      "digest": "sha256:292f03cc0c7fd52b6b8454ad55cd1bd461f55bb8c35ebfe0818f033354292560",
-      "browser_download_url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.7/ico-pc-v0.12.7-linux-portable.tar.gz",
+      "name": "ico-pc-v0.12.8-linux-portable.tar.gz",
+      "size": 39934216,
+      "digest": "sha256:c3d7ddedef62815b6f0ac02ee67af46088e66fdd75edf7043dcfb8862be534a8",
+      "browser_download_url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-linux-portable.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "ico-pc-v0.12.7-macos-arm64.zip",
-      "size": 12182326,
-      "digest": "sha256:515fd4cb47cbbb6753427f959a1ec3e08505a09ba4957d314358ea815fc612a0",
-      "browser_download_url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.7/ico-pc-v0.12.7-macos-arm64.zip",
+      "name": "ico-pc-v0.12.8-macos-arm64.zip",
+      "size": 12277674,
+      "digest": "sha256:cbf476cd3b230ffe7b07d36b684fc946f0cd676dba8896b92cc010a3d4abdc35",
+      "browser_download_url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-macos-arm64.zip",
       "platform": "macos"
     },
     {
-      "name": "ico-pc-v0.12.7-android.apk",
-      "size": 21862249,
-      "digest": "sha256:5002027b7307d10a4265fba4128e2d6f651d9e964b8fb52e91b11659ba54919a",
-      "browser_download_url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.7/ico-pc-v0.12.7-android.apk",
+      "name": "ico-pc-v0.12.8-android.apk",
+      "size": 22293057,
+      "digest": "sha256:814b5b97f8e67c4eb717d639a130acfbb9d8f7947f1f6e5de2c14746980f3271",
+      "browser_download_url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"0a7f4fba78725b0f16870ae0a9a10c3a4d9cd0c4214af5afdf4467fc7384ce09\"",
-    "fetched_at": "2026-12-19T06:47:04.693Z",
+    "etag": "W/\"04f4d2db01b94217e5d9c74c8982a1db727d2bcc89ce7b713ef72e6629d2f6be\"",
+    "fetched_at": "2026-12-26T06:49:13.925Z",
     "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
     "homepage": null,
     "license": null,
@@ -53,7 +53,7 @@
       "steam-deck",
       "windows"
     ],
-    "pushed_at": "2026-12-19T03:03:34.000Z",
+    "pushed_at": "2026-12-26T01:50:35.000Z",
     "archived": false
   }
 }

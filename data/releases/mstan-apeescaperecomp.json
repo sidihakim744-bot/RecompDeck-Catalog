@@ -1,49 +1,35 @@
 {
   "repository": "mstan/ApeEscapeRecomp",
-  "etag": "W/\"fc9c603f5d4ed26f27da56ae77b85e8435a4bfc8f179342365c86d14ab9ee2d7\"",
-  "fetched_at": "2026-12-25T06:56:44.186Z",
-  "tag_name": "v0.5.11",
-  "name": "Ape Escape v0.5.11",
-  "published_at": "2026-11-22T02:49:20.000Z",
+  "etag": "W/\"b55981e125d6b725ef11b4f6e5e200cb678b687997f28231e37c1275e91b0d57\"",
+  "fetched_at": "2026-12-26T06:48:42.195Z",
+  "tag_name": "v0.6.0",
+  "name": "Ape Escape v0.6.0",
+  "published_at": "2026-12-26T03:49:26.000Z",
   "assets": [
     {
-      "name": "ApeEscapeRecomp-v0.5.11-playtest-windows-x64.zip",
-      "size": 63515298,
-      "digest": "sha256:241463711c8a01d88284e799c1a5029d499a9024bdbe92d994e2e2a5cce1bff2",
-      "browser_download_url": "https://github.com/mstan/ApeEscapeRecomp/releases/download/v0.5.11/ApeEscapeRecomp-v0.5.11-playtest-windows-x64.zip",
+      "name": "ApeEscapeRecomp-v0.6.0-windows-x64.zip",
+      "size": 49172565,
+      "digest": "sha256:17c7cbde9196fa68777e44893306b73070e3cda11a84c6c6826c4eff66c3aade",
+      "browser_download_url": "https://github.com/mstan/ApeEscapeRecomp/releases/download/v0.6.0/ApeEscapeRecomp-v0.6.0-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "ApeEscapeRecomp-v0.5.11-windows-x64.zip",
-      "size": 63515298,
-      "digest": "sha256:f5218fad0e2ba0b29b2c16bebc5df8be3e3f9ce957f8eebd0b39976efcd5ba9d",
-      "browser_download_url": "https://github.com/mstan/ApeEscapeRecomp/releases/download/v0.5.11/ApeEscapeRecomp-v0.5.11-windows-x64.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "ApeEscapeRecomp-v0.5.11-linux-x86_64.AppImage",
-      "size": 61700600,
-      "digest": "sha256:21a56d2e276f7c66f524cebd77e872e3eb804f668b5e7fc49c69c7f881c34d8e",
-      "browser_download_url": "https://github.com/mstan/ApeEscapeRecomp/releases/download/v0.5.11/ApeEscapeRecomp-v0.5.11-linux-x86_64.AppImage",
-      "platform": "linux"
-    },
-    {
-      "name": "ApeEscapeRecomp-v0.5.11-playtest-linux-x86_64.AppImage",
-      "size": 61700600,
-      "digest": "sha256:61dbce3287767c6f2900846cade599ff4c74d0e8502b8dd3d53ba4a9b5a07baa",
-      "browser_download_url": "https://github.com/mstan/ApeEscapeRecomp/releases/download/v0.5.11/ApeEscapeRecomp-v0.5.11-playtest-linux-x86_64.AppImage",
+      "name": "ApeEscapeRecomp-v0.6.0-linux-x86_64.AppImage",
+      "size": 40966648,
+      "digest": "sha256:fb6ba582f0033583182d7cb361f4c35265ef54ad3a4cc83c67643e1f2732e335",
+      "browser_download_url": "https://github.com/mstan/ApeEscapeRecomp/releases/download/v0.6.0/ApeEscapeRecomp-v0.6.0-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"630c47572c926612ea803eb3b551a6cfeedda15ef34b5cd01888cf575f72b99e\"",
-    "fetched_at": "2026-12-19T06:46:29.657Z",
+    "etag": "W/\"c58b865ea487e5a881facd0f549ea79aaf4380e6133a06a9682c4c629b0028e9\"",
+    "fetched_at": "2026-12-26T06:48:42.195Z",
     "description": "Ape Escape (USA) recompiled for the Sony PlayStation using psxrecomp · Part of the R.A.I.D. community",
     "homepage": "https://discord.gg/Ad9BwSzctP",
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-09T00:23:24.000Z",
+    "pushed_at": "2026-12-26T03:49:26.000Z",
     "archived": false
   }
 }

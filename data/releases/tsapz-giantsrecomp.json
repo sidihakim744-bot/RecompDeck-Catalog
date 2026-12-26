@@ -1,30 +1,30 @@
 {
   "repository": "tsapZ/GiantsRecomp",
   "etag": null,
-  "fetched_at": "2026-12-25T06:59:44.298Z",
-  "tag_name": "v0.11.0-beta.4",
-  "name": "Giants Recompiled 0.11.0-beta.4",
-  "published_at": "2026-12-24T10:21:17.000Z",
+  "fetched_at": "2026-12-26T06:55:40.071Z",
+  "tag_name": "v0.11.0-beta.5",
+  "name": "Giants Recompiled 0.11.0-beta.5",
+  "published_at": "2026-12-25T08:14:14.000Z",
   "assets": [
     {
-      "name": "GiantsRecompSetup-0.11.0-beta.4.exe",
-      "size": 16759876,
-      "digest": "sha256:f766c09d042c93e3a787e0834abc970a4ca1239ad35011ce811b07b946717388",
-      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.11.0-beta.4/GiantsRecompSetup-0.11.0-beta.4.exe",
+      "name": "GiantsRecompSetup-0.11.0-beta.5.exe",
+      "size": 16778761,
+      "digest": "sha256:4e0e7baebc19ce4e78478bc9c2c68d9080f8e6a24df9d7a0743346130e738602",
+      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.11.0-beta.5/GiantsRecompSetup-0.11.0-beta.5.exe",
       "platform": "windows"
     },
     {
       "name": "GiantsRecomp-linux-amd64.tar.gz",
-      "size": 29208865,
-      "digest": "sha256:5563eed524ce54f304f9a73178eaf5fb4aca692e975ade51f95ce3f96023ec15",
-      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.11.0-beta.4/GiantsRecomp-linux-amd64.tar.gz",
+      "size": 29229126,
+      "digest": "sha256:999674fb6420fa7858bb822b2e3ce3dfef326602241b67957f98dda2c67abff6",
+      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.11.0-beta.5/GiantsRecomp-linux-amd64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"1598b5ab4b848acabd9c8c818a418e4691ef812d8b43279f0ccfa252ed89f60d\"",
-    "fetched_at": "2026-12-19T06:54:16.133Z",
+    "etag": "W/\"0d44490c8ba845e37d7d45086208e67297c90e64146200b2d9046687e36556b7\"",
+    "fetched_at": "2026-12-26T06:55:40.071Z",
     "description": "Unofficial native Windows port of Skylanders: Giants (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
     "homepage": null,
     "license": "MIT",
@@ -38,7 +38,7 @@
       "windows",
       "xbox-360"
     ],
-    "pushed_at": "2026-12-18T15:09:29.000Z",
+    "pushed_at": "2026-12-25T08:14:14.000Z",
     "archived": false
   }
 }

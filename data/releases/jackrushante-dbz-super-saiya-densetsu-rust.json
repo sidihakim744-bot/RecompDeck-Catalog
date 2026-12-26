@@ -1,30 +1,30 @@
 {
   "repository": "JackRushante/DBZ-Super-Saiya-Densetsu-Rust",
   "etag": null,
-  "fetched_at": "2026-12-25T06:55:14.716Z",
-  "tag_name": "v0.7.3",
-  "name": "v0.7.3",
-  "published_at": "2026-12-24T12:11:49.000Z",
+  "fetched_at": "2026-12-26T06:45:18.065Z",
+  "tag_name": "v0.7.4",
+  "name": "v0.7.4",
+  "published_at": "2026-12-25T16:53:24.000Z",
   "assets": [
     {
       "name": "dbz-ssd-recompiled-windows.zip",
-      "size": 12033876,
-      "digest": "sha256:60c0cc559490651d528a627ff6b910b2ccf241df7a38163de57f52508cd22d94",
-      "browser_download_url": "https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust/releases/download/v0.7.3/dbz-ssd-recompiled-windows.zip",
+      "size": 12072759,
+      "digest": "sha256:af7d162238303282b66c499a2ebca6ec6f3a79031faa51bea8cdc1738b15fdab",
+      "browser_download_url": "https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust/releases/download/v0.7.4/dbz-ssd-recompiled-windows.zip",
       "platform": "windows"
     },
     {
       "name": "dbz-ssd-recompiled-android.apk",
-      "size": 25970148,
-      "digest": "sha256:4d0475859e704daa39e0ab82e0c932c85d471f58da5df50905a08224a37b9fde",
-      "browser_download_url": "https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust/releases/download/v0.7.3/dbz-ssd-recompiled-android.apk",
+      "size": 26056164,
+      "digest": "sha256:f893065d203a97e196a0a8cae5146bd5133308d2deb6305c67ec1ae34568b4c1",
+      "browser_download_url": "https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust/releases/download/v0.7.4/dbz-ssd-recompiled-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"a4c87f09d59e7c6e31f3cb6167e8b4b3e93b794dd0cea33e31161f96e6d22fab\"",
-    "fetched_at": "2026-12-19T06:42:45.010Z",
+    "etag": "W/\"44daeb42daf7e56bbd1d8d6fcd901da42a0326c2466dd80b4ca4baa792380739\"",
+    "fetched_at": "2026-12-26T06:45:18.065Z",
     "description": "Dragon Ball Z: Super Saiya Densetsu (SNES) — Classic, Recompiled and HD Remastered, rewritten in Rust. Bring your own ROM.",
     "homepage": null,
     "license": "GPL-3.0",
@@ -37,7 +37,7 @@
       "rust",
       "snes"
     ],
-    "pushed_at": "2026-12-14T17:50:32.000Z",
+    "pushed_at": "2026-12-25T16:53:23.000Z",
     "archived": false
   }
 }

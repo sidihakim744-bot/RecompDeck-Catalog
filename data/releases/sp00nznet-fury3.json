@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/fury3",
-  "etag": "W/\"d22af12726b3e983f14e13b4e0bf7fab09da644a786b5c9cc7ef44315d5b3e5b\"",
-  "fetched_at": "2026-12-25T06:58:51.882Z",
+  "etag": "W/\"e988ad57490e7cc60c06ee5c6ad67db26a4c0842ec6c761879fd3c75f5e35d83\"",
+  "fetched_at": "2026-12-26T06:53:36.394Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-12-06T09:55:25.000Z",
@@ -23,12 +23,20 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"2995f038c5a9670a49a35eaef1dd376b84339d64759435e1649d60372fe0ed49\"",
-    "fetched_at": "2026-12-19T06:51:57.377Z",
-    "description": "Static recompilation of Fury3 (1995), Microsoft's Win95 voxel flight shooter, into native C. Part of the pcrecomp family.",
+    "etag": "W/\"cea63c32f1e0a21be69b005934d98c322f52229324948b8ddaf78187176614c5\"",
+    "fetched_at": "2026-12-26T06:53:36.394Z",
+    "description": "Fury3 (Terminal Reality/Microsoft, 1995) statically recompiled to native C with pcrecomp: flies mission 1 on Windows and Linux. Bring your own copy.",
     "homepage": null,
     "license": null,
-    "topics": [],
+    "topics": [
+      "flight-combat",
+      "game-preservation",
+      "pcrecomp",
+      "recompilation",
+      "static-recompilation",
+      "terminal-reality",
+      "win32"
+    ],
     "pushed_at": "2026-12-06T09:54:17.000Z",
     "archived": false
   }

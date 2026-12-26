@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/hover",
   "etag": null,
-  "fetched_at": "2026-12-25T06:58:52.557Z",
+  "fetched_at": "2026-12-26T06:53:38.020Z",
   "tag_name": "v0.1.0-alpha.2",
   "name": "v0.1.0-alpha.2",
   "published_at": "2026-10-21T05:15:23.000Z",
@@ -23,20 +23,22 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"8f78bafc44f63016846a020f57d09f06bbaca9a15aa0dd8559367813157fe5b5\"",
-    "fetched_at": "2026-12-19T06:51:59.383Z",
-    "description": "Static recompilation of Microsoft Hover! (1995) to native C, on the pcrecomp toolkit. Bring your own copy; no game files or generated source in the repo.",
+    "etag": "W/\"53027c64f47671030d931b572423d3f5f913345bdc9918dfb26ddea1d94ec59b\"",
+    "fetched_at": "2026-12-26T06:53:38.020Z",
+    "description": "Hover! (Microsoft, 1995) statically recompiled to native C with pcrecomp: level 1 plays to its end, plus split screen and online. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
       "game-preservation",
+      "microsoft",
       "pcrecomp",
       "recompilation",
       "reverse-engineering",
       "static-recompilation",
+      "win32",
       "windows-95"
     ],
-    "pushed_at": "2026-10-21T21:34:41.000Z",
+    "pushed_at": "2026-12-25T23:10:07.000Z",
     "archived": false
   }
 }

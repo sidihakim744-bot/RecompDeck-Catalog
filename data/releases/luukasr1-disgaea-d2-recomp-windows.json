@@ -1,35 +1,35 @@
 {
   "repository": "LUUKASR1/disgaea-d2-recomp-windows",
-  "etag": "W/\"6dbd4d0b2452532562f12630913af0959da00ffef4b5d6a67241b6f1addd7e50\"",
-  "fetched_at": "2026-12-25T06:56:12.085Z",
-  "tag_name": "v1.0.58",
-  "name": "Disgaea D2 Recomp 1.0.58 — Windows + Android",
-  "published_at": "2026-12-24T21:52:27.000Z",
+  "etag": "W/\"3e43a8a19558476b99268c62db76bd40da611eb82f0362db25feec6fea69338d\"",
+  "fetched_at": "2026-12-26T06:47:27.023Z",
+  "tag_name": "v1.0.60",
+  "name": "Disgaea D2 Recomp 1.0.60 — Windows + Android",
+  "published_at": "2026-12-26T01:55:34.000Z",
   "assets": [
     {
-      "name": "DisgaeaD2Launcher-1.0.58-Windows-x64.zip",
-      "size": 65053975,
-      "digest": "sha256:f02779d5a9641aae93fdb842b717c37d6fa2344f6b591936681d44c7b1bf20fc",
-      "browser_download_url": "https://github.com/LUUKASR1/disgaea-d2-recomp-windows/releases/download/v1.0.58/DisgaeaD2Launcher-1.0.58-Windows-x64.zip",
+      "name": "DisgaeaD2Launcher-1.0.60-Windows-x64.zip",
+      "size": 65061628,
+      "digest": "sha256:a86033b3e496210dfc14055934206702c9b7b779273e5202bc21e77d9a444b18",
+      "browser_download_url": "https://github.com/LUUKASR1/disgaea-d2-recomp-windows/releases/download/v1.0.60/DisgaeaD2Launcher-1.0.60-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Disgaea.D2-Android-0.10.1.apk",
       "size": 760589,
-      "digest": "sha256:ca7daca58c6231133a80908ba97356eb20bba1c75ff721a17b561b4e2c0cba37",
-      "browser_download_url": "https://github.com/LUUKASR1/disgaea-d2-recomp-windows/releases/download/v1.0.58/Disgaea.D2-Android-0.10.1.apk",
+      "digest": "sha256:200aedf5ba0867de6490d9e8f3e74a434be05138b1ee4cef3825ab197d59fbf6",
+      "browser_download_url": "https://github.com/LUUKASR1/disgaea-d2-recomp-windows/releases/download/v1.0.60/Disgaea.D2-Android-0.10.1.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"9f90a6ed67e598d294541f13e67ec54f17e5b98fd88872650ce8b7d2437deb94\"",
-    "fetched_at": "2026-12-19T06:45:07.475Z",
+    "etag": "W/\"a385ad9eb6268c79aa18be853eba460a616a7b0664bda9ade9e0c7c305de694f\"",
+    "fetched_at": "2026-12-26T06:47:27.023Z",
     "description": "Experimental Windows x64 adaptation of Disgaea D2 static recompilation (US 1.40, Direct3D 12), based on Sean13128/disgaea-d2-recomp and ps3recomp. Includes a launcher for local preparation from your own game files. No game data included. Android planned.",
     "homepage": null,
     "license": "MIT",
     "topics": [],
-    "pushed_at": "2026-12-15T13:48:23.000Z",
+    "pushed_at": "2026-12-26T04:37:54.000Z",
     "archived": false
   }
 }

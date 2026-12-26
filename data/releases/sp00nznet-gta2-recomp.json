@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/gta2-recomp",
-  "etag": "W/\"df36eaa6c04491b2bbf2baa0413f891d1437e070496c3c106e753144e7e25eb8\"",
-  "fetched_at": "2026-12-25T06:58:52.230Z",
+  "etag": "W/\"cb3c001e2c54175ebe832b852f1f8889b2895b777b2063f2fa0b4bd8a56d534e\"",
+  "fetched_at": "2026-12-26T06:53:37.192Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-12-05T08:17:44.000Z",
@@ -16,19 +16,21 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"a256d7a7d56e41e4918efb403abe99070b64e3112771daba09cee871a46ed56f\"",
-    "fetched_at": "2026-12-19T06:51:58.320Z",
-    "description": "Static recompilation of Grand Theft Auto 2 (DMA Design, 1999) to native C with pcrecomp. Bring your own copy.",
+    "etag": "W/\"2a43820ae37995dff1826d3d1ff51879840427528b6094b3a42447ac6ed7a68a\"",
+    "fetched_at": "2026-12-26T06:53:37.192Z",
+    "description": "Grand Theft Auto 2 (DMA Design, 1999) statically recompiled to native C with pcrecomp: a playable start, with GPU 3D and a pad. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
+      "dma-design",
       "game-preservation",
       "grand-theft-auto",
       "gta2",
       "pcrecomp",
       "recompilation",
       "reverse-engineering",
-      "static-recompilation"
+      "static-recompilation",
+      "win32"
     ],
     "pushed_at": "2026-12-05T08:16:23.000Z",
     "archived": false

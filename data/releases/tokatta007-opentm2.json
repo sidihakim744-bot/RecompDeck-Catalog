@@ -1,37 +1,37 @@
 {
   "repository": "Tokatta007/OpenTM2",
-  "etag": "W/\"9f3bcad184e997a94d870ee3a2c2db260935668b89092edcdda3834c7a2318da\"",
-  "fetched_at": "2026-12-25T06:59:40.570Z",
-  "tag_name": "v1.1.31",
-  "name": "v1.1.31",
-  "published_at": "2026-12-22T00:20:53.000Z",
+  "etag": "W/\"d7960fc569cb491fa3d35d5b50d2b6c39f67d557961c463e7ea814039d0d1260\"",
+  "fetched_at": "2026-12-26T06:55:30.954Z",
+  "tag_name": "v1.1.32",
+  "name": "v1.1.32",
+  "published_at": "2026-12-26T02:33:54.000Z",
   "assets": [
     {
-      "name": "OpenTM2-v1.1.31-Windows-x64.zip",
-      "size": 19372844,
-      "digest": "sha256:2f8bc8f1a18f7c3364976346d78ac0aaae509ec210e71edc33f7ebbd63efe4a0",
-      "browser_download_url": "https://github.com/Tokatta007/OpenTM2/releases/download/v1.1.31/OpenTM2-v1.1.31-Windows-x64.zip",
+      "name": "OpenTM2-v1.1.32-Windows-x64.zip",
+      "size": 20264426,
+      "digest": "sha256:0369a5e4b3fad391d0d919736e505052869a6c09d5a103c591e8525665c9e8d6",
+      "browser_download_url": "https://github.com/Tokatta007/OpenTM2/releases/download/v1.1.32/OpenTM2-v1.1.32-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "OpenTM2-Linux-x86_64.AppImage",
-      "size": 5679608,
-      "digest": "sha256:ff4e5c73fda62a2ef40fe41bfcd1faccec0907521c18749b81d194d4b49a87de",
-      "browser_download_url": "https://github.com/Tokatta007/OpenTM2/releases/download/v1.1.31/OpenTM2-Linux-x86_64.AppImage",
+      "size": 5933560,
+      "digest": "sha256:de7db6d2c5c3bf1fc5ed91002c8aac9f67437af93888e5fa5302a2e1c782cf9b",
+      "browser_download_url": "https://github.com/Tokatta007/OpenTM2/releases/download/v1.1.32/OpenTM2-Linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "OpenTM2-v1.1.31-macOS.dmg",
-      "size": 12851638,
-      "digest": "sha256:89db955280ead026189f6cb285b24a55ef174a49512e20c7fcd49ebbd96f40ba",
-      "browser_download_url": "https://github.com/Tokatta007/OpenTM2/releases/download/v1.1.31/OpenTM2-v1.1.31-macOS.dmg",
+      "name": "OpenTM2-v1.1.32-macOS.dmg",
+      "size": 13471413,
+      "digest": "sha256:bbd6afc1155a1f763bb380f48851fde58f28414e7d00bcf8a1e75f8dcff2bada",
+      "browser_download_url": "https://github.com/Tokatta007/OpenTM2/releases/download/v1.1.32/OpenTM2-v1.1.32-macOS.dmg",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"9f736e2176977d8bb0f1643c8e125f0cdd6b6606ccec6e4c29cb331a7e71b3b0\"",
-    "fetched_at": "2026-12-19T06:54:05.959Z",
+    "etag": "W/\"94bf9dfc4d26671504864585e99dc87d5d25d0d6c451cb98a039526c9f384b42\"",
+    "fetched_at": "2026-12-26T06:55:30.954Z",
     "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
     "homepage": "https://opentm2.pages.dev",
     "license": null,
@@ -43,7 +43,7 @@
       "twisted-metal",
       "twisted-metal-2"
     ],
-    "pushed_at": "2026-12-19T01:40:28.000Z",
+    "pushed_at": "2026-12-26T02:33:53.000Z",
     "archived": false
   }
 }

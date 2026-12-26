@@ -1,30 +1,32 @@
 {
   "repository": "GiZcesi/OpenTricky",
-  "etag": "W/\"073a319e924d4f784c03465e0fa6799da59936c6326040a6fd2254e1ce790b2e\"",
-  "fetched_at": "2026-12-25T06:54:36.015Z",
-  "tag_name": "v0.1.12",
-  "name": "OpenTricky 0.1.12: The Race Goes On",
-  "published_at": "2026-12-24T09:42:35.000Z",
+  "etag": "W/\"c3e22fb3693840abbdab5f8a5e47277ef594a6d49471cd6503740744b9003929\"",
+  "fetched_at": "2026-12-26T06:43:48.166Z",
+  "tag_name": "v0.1.13",
+  "name": "OpenTricky 0.1.13: Every Rider Counts",
+  "published_at": "2026-12-25T23:07:13.000Z",
   "assets": [
     {
-      "name": "OpenTricky-0.1.12-win64.zip",
-      "size": 42665560,
-      "digest": "sha256:9f0fab61e5f84bcc74439dfd37f0d86c5af6b4e537a622c275de334cda811eec",
-      "browser_download_url": "https://github.com/GiZcesi/OpenTricky/releases/download/v0.1.12/OpenTricky-0.1.12-win64.zip",
+      "name": "OpenTricky-0.1.13-win64.zip",
+      "size": 42767276,
+      "digest": "sha256:6f6699494e961899d940bcc1774074832fc91ebabeab0b511c6e90e604d6ad30",
+      "browser_download_url": "https://github.com/GiZcesi/OpenTricky/releases/download/v0.1.13/OpenTricky-0.1.13-win64.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"133bcbdbbfbece50ba3bdad9487bb72e603a0960944273046e4903eaace907cb\"",
-    "fetched_at": "2026-12-19T06:41:06.218Z",
-    "description": "OpenTricky is an unofficial PC port of SSX Tricky, made by static recompilation. Bring your own disc.",
+    "etag": "W/\"9fcb988dbea75cd79a80106e680b759f258237bf909c0d795cc8cb1beb541195\"",
+    "fetched_at": "2026-12-26T06:43:48.166Z",
+    "description": "SSX Tricky on PC, now with online play for up to 6 riders. An unofficial PC port. Bring your own disc.",
     "homepage": "https://opentricky.com",
     "license": "GPL-3.0",
     "topics": [
       "direct3d11",
       "linux",
       "modding",
+      "multiplayer",
+      "online",
       "pc-port",
       "snowboarding",
       "ssx",
@@ -34,7 +36,7 @@
       "vulkan",
       "xbox"
     ],
-    "pushed_at": "2026-12-17T13:37:38.000Z",
+    "pushed_at": "2026-12-25T23:08:35.000Z",
     "archived": false
   }
 }

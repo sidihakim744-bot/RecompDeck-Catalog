@@ -1,30 +1,23 @@
 {
   "repository": "catsandsoup/eod-recomp",
-  "etag": "W/\"65707c2b7465cd6d335c8487c46b362b3893fcc9e8815e1586b943df810e2fab\"",
-  "fetched_at": "2026-12-25T06:53:13.982Z",
-  "tag_name": "1.1.2_Review_Release",
-  "name": "Eve of Destruction Remaster 1.1.2 pre-release",
-  "published_at": "2026-12-18T01:36:41.000Z",
+  "etag": "W/\"437094c395009afa2f0b76a246d917677567815d57e96476cca4e16b596118c1\"",
+  "fetched_at": "2026-12-26T06:40:36.915Z",
+  "tag_name": "v1.2",
+  "name": "Eve of Destruction Remaster 1.2",
+  "published_at": "2026-12-26T02:43:38.000Z",
   "assets": [
     {
       "name": "Eve-of-Destruction-Windows-x64.zip",
-      "size": 15624938,
-      "digest": "sha256:b70f5bbb8b16f7c098e0f85b487f8967b755ea47e62409dc14b353d440e0bf07",
-      "browser_download_url": "https://github.com/catsandsoup/eod-recomp/releases/download/1.1.2_Review_Release/Eve-of-Destruction-Windows-x64.zip",
+      "size": 27686096,
+      "digest": "sha256:a0635a8a2cb907d907f76623c650cfc7600b601bb3945bedf5d0f00f939d8020",
+      "browser_download_url": "https://github.com/catsandsoup/eod-recomp/releases/download/v1.2/Eve-of-Destruction-Windows-x64.zip",
       "platform": "windows"
-    },
-    {
-      "name": "Eve-of-Destruction-macOS-arm64.zip",
-      "size": 18839966,
-      "digest": "sha256:0c61e53e0074a6779348dfbf25f2bb4e270f5e4bcff4c366c581a6b6121eb515",
-      "browser_download_url": "https://github.com/catsandsoup/eod-recomp/releases/download/1.1.2_Review_Release/Eve-of-Destruction-macOS-arm64.zip",
-      "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"03d12f31cb945fff313a226c8b3982df32a439811932e408f121592aa5fe4606\"",
-    "fetched_at": "2026-12-19T06:37:35.432Z",
+    "etag": "W/\"a5ac24f914f0e340f3afd6b809f7084a09248e1ba863f13f87f7c4fe098abc46\"",
+    "fetched_at": "2026-12-26T06:40:36.915Z",
     "description": "Test Drive: Eve of Destruction remastered for Windows PC & Mac — online multiplayer, 128-car demolition derbies, Battle Royale, split-screen, mods and a World Editor. Free fan remaster, bring your own game",
     "homepage": null,
     "license": null,
@@ -40,7 +33,7 @@
       "remaster",
       "vulkan"
     ],
-    "pushed_at": "2026-12-18T01:36:40.000Z",
+    "pushed_at": "2026-12-26T03:35:46.000Z",
     "archived": false
   }
 }

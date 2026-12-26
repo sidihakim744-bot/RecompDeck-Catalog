@@ -1,44 +1,44 @@
 {
   "repository": "Dittobyte/Recompia",
-  "etag": "W/\"e191b855ea3f89f9da0c17fb4cd8b2a0049e3d47bcb4d2a9817d30559efdf1dc\"",
-  "fetched_at": "2026-12-25T06:53:51.071Z",
-  "tag_name": "v0.26.3",
-  "name": "Recompia 0.26.3 (build D: Djinn Hotfix a3)",
-  "published_at": "2026-12-25T03:16:50.000Z",
+  "etag": "W/\"1ef67e1b65f1388d269129a9e6888d2abb8d78e7df678b5dcae1ff7fff4877a2\"",
+  "fetched_at": "2026-12-26T06:42:02.658Z",
+  "tag_name": "v0.27.0",
+  "name": "Recompia 0.27.0 (build E: Echidna Hotfix)",
+  "published_at": "2026-12-26T04:20:40.000Z",
   "assets": [
     {
-      "name": "Recompia-0.26.3-windows-x64.zip",
-      "size": 222025181,
-      "digest": "sha256:1f45ef4aa25f11170eb2c0db0d128393d9ce3f198d0a497a2035b1774334c6e8",
-      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.26.3/Recompia-0.26.3-windows-x64.zip",
+      "name": "Recompia-0.27.0-windows-x64.zip",
+      "size": 221757007,
+      "digest": "sha256:9985c8bfc19be8e7f4b0bfc633871c2132d84b15060ff91d6960715935329554",
+      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.27.0/Recompia-0.27.0-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "Recompia-0.26.3-linux-x86_64.tar.gz",
-      "size": 177399709,
-      "digest": "sha256:7db17234ad68cf17411e656d8c240e4f1f2986ecc34a634b9cf439d8af6103b1",
-      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.26.3/Recompia-0.26.3-linux-x86_64.tar.gz",
+      "name": "Recompia-0.27.0-linux-x86_64.tar.gz",
+      "size": 177024782,
+      "digest": "sha256:624e5b118ee3e19b3bc4c722b5f549e731336436f4c7b827cf67afc526cd929e",
+      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.27.0/Recompia-0.27.0-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "Recompia-0.26.3-macos-aarch64.zip",
-      "size": 84389491,
-      "digest": "sha256:38343341956f4838dd4dbf79ec6e15df67ccc437943039ffd5aeccab978802ed",
-      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.26.3/Recompia-0.26.3-macos-aarch64.zip",
+      "name": "Recompia-0.27.0-macos-aarch64.zip",
+      "size": 83918164,
+      "digest": "sha256:decc4d6c3adb142f7a688d4eed1be182448c10a5bc2f962eaf50b7894757f39e",
+      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.27.0/Recompia-0.27.0-macos-aarch64.zip",
       "platform": "macos"
     },
     {
-      "name": "Recompia-0.26.3-android-arm64.apk",
-      "size": 82653941,
-      "digest": "sha256:9eff75eb6cc1c46adbc83dddc217df39f4fe81766b7ba1e16a750c759f5b310b",
-      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.26.3/Recompia-0.26.3-android-arm64.apk",
+      "name": "Recompia-0.27.0-android-arm64.apk",
+      "size": 83044417,
+      "digest": "sha256:aab9cec7ab6e95c90bc42a5c1eaacc27e3fd9ce54171bd67f6a2469b5958c7f0",
+      "browser_download_url": "https://github.com/Dittobyte/Recompia/releases/download/v0.27.0/Recompia-0.27.0-android-arm64.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"06df3bb364fd7c33a111499b87a444d401cc5f0481dab6300e3ee243ad78877f\"",
-    "fetched_at": "2026-12-19T06:39:09.233Z",
+    "etag": "W/\"9fc58c48159ec03a5d319845cca44c2acda61bf4a691c7d4ce49ade684872208\"",
+    "fetched_at": "2026-12-26T06:42:02.658Z",
     "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
     "homepage": "https://discord.gg/VyRcUUQNKH",
     "license": "GPL-3.0",
@@ -52,7 +52,7 @@
       "static-recompilation",
       "windows"
     ],
-    "pushed_at": "2026-12-19T05:12:19.000Z",
+    "pushed_at": "2026-12-26T05:52:52.000Z",
     "archived": false
   }
 }

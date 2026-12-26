@@ -1,30 +1,30 @@
 {
   "repository": "Feerdus95/dw3-native-port",
-  "etag": "W/\"32b3e7cb5d5e948fe0aa8d2f0ea7166bacafc5cd8dacdf87d153b800eaa98bb9\"",
-  "fetched_at": "2026-12-25T06:54:21.283Z",
-  "tag_name": "v2.2.0",
-  "name": "v2.2.0",
-  "published_at": "2026-12-25T06:31:18.000Z",
+  "etag": "W/\"e272f84a552c8fd2d43241d293506ac0f40a5a87116ae706b8ac755a6699e714\"",
+  "fetched_at": "2026-12-26T06:43:12.873Z",
+  "tag_name": "v2.3.1",
+  "name": "v2.3.1",
+  "published_at": "2026-12-26T00:50:42.000Z",
   "assets": [
     {
-      "name": "dw2003-native-v2.2.0.zip",
-      "size": 5676446,
-      "digest": "sha256:6b0b3541902d5b3e20c7bfa9f590db760cfe69497d3e7ec74823c99eff57b109",
-      "browser_download_url": "https://github.com/Feerdus95/dw3-native-port/releases/download/v2.2.0/dw2003-native-v2.2.0.zip",
+      "name": "dw2003-native-v2.3.1.zip",
+      "size": 5785498,
+      "digest": "sha256:9edbc0180f4e234244344d5126ded173ff76f27929c14e60966e7b1b9d5a81eb",
+      "browser_download_url": "https://github.com/Feerdus95/dw3-native-port/releases/download/v2.3.1/dw2003-native-v2.3.1.zip",
       "platform": "windows"
     },
     {
-      "name": "dw2003-native-x64-v2.2.0.zip",
-      "size": 6053554,
-      "digest": "sha256:dff96cfcb636e047e3afa462ae7e0df9d930ef11cf44e0337c3fae2bb1903ea1",
-      "browser_download_url": "https://github.com/Feerdus95/dw3-native-port/releases/download/v2.2.0/dw2003-native-x64-v2.2.0.zip",
+      "name": "dw2003-native-x64-v2.3.1.zip",
+      "size": 6160842,
+      "digest": "sha256:5ed703b72757d4e67586abb5fc64c6f06f0cef413f4428d980f6633049e3aa48",
+      "browser_download_url": "https://github.com/Feerdus95/dw3-native-port/releases/download/v2.3.1/dw2003-native-x64-v2.3.1.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"ae96ac368ff206611c9150248c0dd7743e821c0406c43f3921550dc02f3f7de7\"",
-    "fetched_at": "2026-12-19T06:40:27.944Z",
+    "etag": "W/\"c623142047c43a6be1b7a7c4d2359264b27c4f9c812c81600dd95dc54191e4e3\"",
+    "fetched_at": "2026-12-26T06:43:12.873Z",
     "description": "Native PC port of Digimon World 2003 (PS1, Europe) built from the dw3_decomp C code. Not an emulator, not a recompilation. Bring your own disc.",
     "homepage": null,
     "license": "MIT",
@@ -41,7 +41,7 @@
       "psx",
       "sdl3"
     ],
-    "pushed_at": "2026-12-09T19:09:33.000Z",
+    "pushed_at": "2026-12-26T01:20:10.000Z",
     "archived": false
   }
 }

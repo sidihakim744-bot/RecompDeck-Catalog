@@ -1,30 +1,30 @@
 {
   "repository": "veritr1x/reincomp",
-  "etag": "W/\"036b8e25119befead9d45d514dc8b80e838b9fc1f57d53c2ae67ae39181bf885\"",
-  "fetched_at": "2026-12-25T06:59:58.085Z",
-  "tag_name": "v1.10.0",
-  "name": "re[in]comp 1.10.0",
-  "published_at": "2026-12-24T22:27:41.000Z",
+  "etag": "W/\"24c43962d8b9faf68a9a249db21fa3c4b53110f8cd3f2f6092053eda690d538b\"",
+  "fetched_at": "2026-12-26T06:56:06.853Z",
+  "tag_name": "v1.11.0",
+  "name": "re[in]comp 1.11.0",
+  "published_at": "2026-12-25T14:54:31.000Z",
   "assets": [
     {
-      "name": "reincomp-toolchain-1.10.0-windows-x86_64.zip",
-      "size": 5159347,
-      "digest": "sha256:3553b022e88f7d6c8a845910bc32a24febfe8933c63a5b8ab06073544182b1af",
-      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.10.0/reincomp-toolchain-1.10.0-windows-x86_64.zip",
+      "name": "reincomp-toolchain-1.11.0-windows-x86_64.zip",
+      "size": 5159193,
+      "digest": "sha256:bff8b92c1ac91d3dde406966fb9c0f5caab2cd8a7e0504b88ca12890c0f0f6e9",
+      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.11.0/reincomp-toolchain-1.11.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "reincomp-1.10.0-linux-x64.tar.gz",
-      "size": 701280935,
-      "digest": "sha256:8b95a72203b21d661414be26d36dd64d1b17e9e57a354c22dbb3c134e2ce702a",
-      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.10.0/reincomp-1.10.0-linux-x64.tar.gz",
+      "name": "reincomp-1.11.0-linux-x64.tar.gz",
+      "size": 702761353,
+      "digest": "sha256:48940eecb645625872403f4f2f7b8a333651a7695f16f1a9ff7bc151ddafd4ec",
+      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.11.0/reincomp-1.11.0-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"a090a996be4e001597089a7b43da04f303e0ccf8a0a6370d4fd97cc706701118\"",
-    "fetched_at": "2026-12-19T06:54:46.221Z",
+    "etag": "W/\"4be9d5ed259018b35c11913e1feae116699287696174ef16456a6cec1680af5f\"",
+    "fetched_at": "2026-12-26T06:56:06.853Z",
     "description": "NieR Reincarnation as a native Windows/Linux program, by static recompilation",
     "homepage": "https://veritr1x.github.io/bunker/",
     "license": "MIT",
@@ -32,7 +32,7 @@
       "nier-reincarnation",
       "static-recompilation"
     ],
-    "pushed_at": "2026-12-19T03:12:37.000Z",
+    "pushed_at": "2026-12-25T14:52:23.000Z",
     "archived": false
   }
 }

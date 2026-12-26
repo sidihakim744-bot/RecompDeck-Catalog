@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/wingcommander-recomp",
-  "etag": "W/\"0aeb845046e2d8a5341beae8b0fb4cceaea23e367d6f4d52857b13f47ef87ea3\"",
-  "fetched_at": "2026-12-25T06:58:56.294Z",
+  "etag": "W/\"9d2d1ce75468874c8147e79c44f7346db8f6a8829d6fa4b49b45d7c4590d63f7\"",
+  "fetched_at": "2026-12-26T06:53:45.591Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-11-21T02:57:09.000Z",
@@ -16,20 +16,23 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"d602ec2f5d2659467e01836a4ee707f66c40532d11c3cda0139ca959eefd694b\"",
-    "fetched_at": "2026-12-19T06:52:08.284Z",
-    "description": "Static recompilation of Wing Commander (Origin, 1990; DOS) to native Windows C, on pcrecomp: VROOMM overlays resident, run-time-unpacked drivers lifted. Bring your own game.",
+    "etag": "W/\"9ffa45362499deb799ac6d6b8fc00a396675a1ad0d67342ade39a1eb769d8df8\"",
+    "fetched_at": "2026-12-26T06:53:45.591Z",
+    "description": "Wing Commander (Origin, 1990) statically recompiled to native C with pcrecomp: the first mission flies up to the landing. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
       "dos",
+      "game-preservation",
+      "origin-systems",
       "pcrecomp",
+      "recompilation",
       "reverse-engineering",
       "space-sim",
       "static-recompilation",
       "wing-commander"
     ],
-    "pushed_at": "2026-11-30T08:47:05.000Z",
+    "pushed_at": "2026-12-25T05:19:36.000Z",
     "archived": false
   }
 }

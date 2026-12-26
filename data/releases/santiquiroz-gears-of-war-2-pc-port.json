@@ -1,37 +1,37 @@
 {
   "repository": "santiquiroz/gears-of-war-2-pc-port",
-  "etag": "W/\"286ce87e555e4b788d091ecbf36bab6bf71a30b3e8704549474473534ecc74ea\"",
-  "fetched_at": "2026-12-25T06:58:25.784Z",
-  "tag_name": "v0.4.22",
-  "name": "Gears of War 2 PC Port v0.4.22",
-  "published_at": "2026-12-25T02:46:43.000Z",
+  "etag": "W/\"d7e99c3030fd644b801c6cc9ec1b4befa7774729ae53885b14793dd51d3da09e\"",
+  "fetched_at": "2026-12-26T06:52:37.329Z",
+  "tag_name": "v0.4.23",
+  "name": "Gears of War 2 PC Port v0.4.23",
+  "published_at": "2026-12-25T22:02:49.000Z",
   "assets": [
     {
-      "name": "gow2-recomp-0.4.22-win64.zip",
-      "size": 125057225,
-      "digest": "sha256:b9b6626f306ab53f8c8a4ccebe8351ab113950c81517b6899601c8d93301f3e2",
-      "browser_download_url": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/download/v0.4.22/gow2-recomp-0.4.22-win64.zip",
+      "name": "gow2-recomp-0.4.23-win64.zip",
+      "size": 125080372,
+      "digest": "sha256:cfa1259f766f8721f52a717f6aa360c68083cc07a60cf4b4a2bc06ce220fb163",
+      "browser_download_url": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/download/v0.4.23/gow2-recomp-0.4.23-win64.zip",
       "platform": "windows"
     },
     {
-      "name": "gow2-recomp-0.4.22-linux-x86_64.tar.gz",
-      "size": 46621733,
-      "digest": "sha256:12047e68d6781e0a959d1d4a55bc3f8addcea7e0a9c42f19ab020e376b947257",
-      "browser_download_url": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/download/v0.4.22/gow2-recomp-0.4.22-linux-x86_64.tar.gz",
+      "name": "gow2-recomp-0.4.23-linux-x86_64.tar.gz",
+      "size": 46624498,
+      "digest": "sha256:88b0133eabba85fa1bfc736401d702b406900ddadb5987e3c234d0cf6b8deb5c",
+      "browser_download_url": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/download/v0.4.23/gow2-recomp-0.4.23-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "gow2-recomp-0.4.22-android-arm64.apk",
-      "size": 62076543,
-      "digest": "sha256:75f724394bcc8389bbc5d1b9bedf170bacc5c7a01561ca3a584e3dc8351f7ecc",
-      "browser_download_url": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/download/v0.4.22/gow2-recomp-0.4.22-android-arm64.apk",
+      "name": "gow2-recomp-0.4.23-android-arm64.apk",
+      "size": 62130784,
+      "digest": "sha256:c2a069b6b5ea8e74232f49cb59749ecc567c0f0462e1ec228ffa9ac4cef61a88",
+      "browser_download_url": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/download/v0.4.23/gow2-recomp-0.4.23-android-arm64.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"71e625db0a7e54b5e04a2397af96bd7be79883b01a9f54af4217bf7ab6815090\"",
-    "fetched_at": "2026-12-19T06:50:51.773Z",
+    "etag": "W/\"5deec0988e569078ceb485e17a6616722e102cbf4bbdc9a971969e54d379b8b9\"",
+    "fetched_at": "2026-12-26T06:52:37.329Z",
     "description": "Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (not an emulator). 1440p/4K, FSR, 4K texture packs, keyboard & mouse, Android in progress. Bring your own copy.",
     "homepage": "https://santiquiroz.github.io/gears-of-war-2-pc-port/",
     "license": "BSD-3-Clause",
@@ -57,7 +57,7 @@
       "xbox360",
       "xenia"
     ],
-    "pushed_at": "2026-12-16T05:40:24.000Z",
+    "pushed_at": "2026-12-26T02:12:27.000Z",
     "archived": false
   }
 }

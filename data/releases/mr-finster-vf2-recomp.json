@@ -1,37 +1,37 @@
 {
   "repository": "mr-finster/vf2-recomp",
-  "etag": "W/\"29bc49069fe8d3c253ce785cc0853f9b943ef6391f8b61109953ba7e809b62d2\"",
-  "fetched_at": "2026-12-25T06:56:42.357Z",
+  "etag": "W/\"5fd5e2d652e5fbee743c21453860384b481daf6bd546de11d8be24e31896f543\"",
+  "fetched_at": "2026-12-26T06:48:37.458Z",
   "tag_name": "v1.0.2",
   "name": "Virtua Fighter 2 Recomp v1.0.2 – Practice fixes",
   "published_at": "2026-12-24T06:07:28.000Z",
   "assets": [
     {
       "name": "VirtuaFighter2Recomp-windows.zip",
-      "size": 10807512,
-      "digest": "sha256:61239e18e762f39fbe3f9de6e5e9b11d08a1e917c1990373a51bf142e20e8cb7",
+      "size": 10797899,
+      "digest": "sha256:9b9d0779c972fb4a64c5d8817f9d1bcbbbe7eb58906a40535ac2f8f9e9b4752b",
       "browser_download_url": "https://github.com/mr-finster/vf2-recomp/releases/download/v1.0.2/VirtuaFighter2Recomp-windows.zip",
       "platform": "windows"
     },
     {
       "name": "VirtuaFighter2Recomp-deck.tar.gz",
-      "size": 10753079,
-      "digest": "sha256:2493f0870362a3f44a089752e11a768b8f66caab68135612d255ac804665b364",
+      "size": 10697805,
+      "digest": "sha256:3444fc96e7a647a6eb6590666c2f02ca2e6e7be9225eb835d25c489fc3476afd",
       "browser_download_url": "https://github.com/mr-finster/vf2-recomp/releases/download/v1.0.2/VirtuaFighter2Recomp-deck.tar.gz",
       "platform": "linux"
     },
     {
       "name": "VirtuaFighter2Recomp-mac.zip",
-      "size": 15315699,
-      "digest": "sha256:97941982bb179f9292e875607c1f867611d97346733e76950f26e4a2db501336",
+      "size": 15315703,
+      "digest": "sha256:485f17c7debbfa84edfffc3383ec1a9136cb2275bdba4d7ff970296179573d3d",
       "browser_download_url": "https://github.com/mr-finster/vf2-recomp/releases/download/v1.0.2/VirtuaFighter2Recomp-mac.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"1dce211da048d73a9bc33403488a71f9a551435b93a3a35540f6877a96b15d31\"",
-    "fetched_at": "2026-12-19T06:46:24.305Z",
+    "etag": "W/\"73b6a42887430bd5bc4b218c44b64632ae3f5fd49b2d825154bc5633b80c93a0\"",
+    "fetched_at": "2026-12-26T06:48:37.458Z",
     "description": "Virtua Fighter 2 (Sega Model 2, 1994) for Mac, Windows and Steam Deck: the arcade's i960 program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf2.zip.",
     "homepage": "https://vf2-recomp.pages.dev",
     "license": null,
@@ -47,7 +47,7 @@
       "virtua-fighter-2",
       "widescreen"
     ],
-    "pushed_at": "2026-12-07T23:43:22.000Z",
+    "pushed_at": "2026-12-26T05:12:49.000Z",
     "archived": false
   }
 }

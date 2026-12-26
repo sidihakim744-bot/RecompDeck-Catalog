@@ -1,7 +1,7 @@
 {
   "repository": "themuffinator/openQ4",
-  "etag": "W/\"9fd0ee8985973fc150eb56f6b932afdd2c031adb7cc107325774df1a77ca447b\"",
-  "fetched_at": "2026-12-25T06:59:32.143Z",
+  "etag": "W/\"f6329e4633c06a831fd5c04a87e3053427d92015c7df3fcff405d9a5768cba9a\"",
+  "fetched_at": "2026-12-26T06:55:11.272Z",
   "tag_name": "v0.16.0",
   "name": "openQ4 0.16.0",
   "published_at": "2026-12-25T00:10:37.000Z",
@@ -30,12 +30,13 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"fb6e1b15425cdb438c9113e147eec49e80adc8941bffb4627b3042acd3b44a19\"",
-    "fetched_at": "2026-12-19T06:53:44.116Z",
+    "etag": "W/\"5eb8684dd2804f2e91ab2f287dec49ef9fcb89a108b288932197eeb59bc935ff\"",
+    "fetched_at": "2026-12-26T06:55:11.272Z",
     "description": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS.",
     "homepage": "https://www.darkmatter-quake.com",
     "license": "GPL-3.0",
     "topics": [
+      "android-gaming",
       "doom3",
       "first-person-shooter",
       "fps",
@@ -52,12 +53,11 @@
       "quake-game",
       "quake4",
       "retro-gaming",
-      "sdl3",
       "source-port",
       "steam-deck",
       "vulkan"
     ],
-    "pushed_at": "2026-12-15T23:41:32.000Z",
+    "pushed_at": "2026-12-25T23:48:57.000Z",
     "archived": false
   }
 }

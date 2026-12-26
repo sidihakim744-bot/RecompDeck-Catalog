@@ -1,42 +1,42 @@
 {
   "repository": "VlcekM/MeitouClient",
-  "etag": "W/\"2406a5a3a0382bcddf674194f3ad8e132273459305f98912b5a1d2f79601333a\"",
-  "fetched_at": "2026-12-25T07:00:03.917Z",
-  "tag_name": "launcher-v1.31.0",
-  "name": "Meitou Launcher 1.31.0",
-  "published_at": "2026-12-25T00:47:44.000Z",
+  "etag": "W/\"870ed4393865e8eab4b74b53c243742ae3df3229f104c3d6b04214f3bc27615b\"",
+  "fetched_at": "2026-12-26T06:56:19.032Z",
+  "tag_name": "launcher-v1.32.0",
+  "name": "Meitou Launcher 1.32.0",
+  "published_at": "2026-12-26T03:22:59.000Z",
   "assets": [
     {
       "name": "MeitouLauncher-win-x64-Portable.zip",
-      "size": 27648029,
-      "digest": "sha256:c62825dd12cfd9644e42c40d625b7306700a4df6ca6e08f4b684c278de090e79",
-      "browser_download_url": "https://github.com/VlcekM/MeitouClient/releases/download/launcher-v1.31.0/MeitouLauncher-win-x64-Portable.zip",
+      "size": 27732999,
+      "digest": "sha256:6be7d2202f910e3aba476785f37144a870bed28919c63353bcdb7e06b32957a2",
+      "browser_download_url": "https://github.com/VlcekM/MeitouClient/releases/download/launcher-v1.32.0/MeitouLauncher-win-x64-Portable.zip",
       "platform": "windows"
     },
     {
       "name": "MeitouLauncher-linux-x64.AppImage",
-      "size": 29284856,
-      "digest": "sha256:02399e0d04be1aa7094daaffd24c06917d1009e5019f3ade3c92fc97a59c284b",
-      "browser_download_url": "https://github.com/VlcekM/MeitouClient/releases/download/launcher-v1.31.0/MeitouLauncher-linux-x64.AppImage",
+      "size": 29358584,
+      "digest": "sha256:13a93e11b3dcbcc7d84a981dfb493a2ce4f616c1bf1441e57b8468a278ad0e51",
+      "browser_download_url": "https://github.com/VlcekM/MeitouClient/releases/download/launcher-v1.32.0/MeitouLauncher-linux-x64.AppImage",
       "platform": "linux"
     },
     {
       "name": "MeitouLauncher-osx-arm64-Portable.zip",
-      "size": 26190817,
-      "digest": "sha256:11452dc460289f055f666239b7335aff87687124d2f8b8168504da75cb873a41",
-      "browser_download_url": "https://github.com/VlcekM/MeitouClient/releases/download/launcher-v1.31.0/MeitouLauncher-osx-arm64-Portable.zip",
+      "size": 26268788,
+      "digest": "sha256:d73906d68ed1a032ea0202d8442d0752316fffb315c3f048344af65ab473a0ea",
+      "browser_download_url": "https://github.com/VlcekM/MeitouClient/releases/download/launcher-v1.32.0/MeitouLauncher-osx-arm64-Portable.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"b11e6ce5470036794a261fe134950f542e12f2f37e208d2ea703c228522ec8d5\"",
-    "fetched_at": "2026-12-19T06:54:59.763Z",
+    "etag": "W/\"29c4149e76490a472fb71c00126f10ac2c2050b5b4ede49125d1a74856e73d0f\"",
+    "fetched_at": "2026-12-26T06:56:19.032Z",
     "description": "Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.",
-    "homepage": "https://meitou.kenshi.wiki/",
+    "homepage": "https://meitou.martinvlcek.sk/",
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-19T04:11:25.000Z",
+    "pushed_at": "2026-12-26T06:54:36.000Z",
     "archived": false
   }
 }

@@ -1,42 +1,42 @@
 {
   "repository": "vahokif/I26",
-  "etag": "W/\"b81f73e9a5850e77bf0e9d09cfb3c220c66d37122b35727d7a8010a8b0f9f55d\"",
-  "fetched_at": "2026-12-25T06:59:55.298Z",
-  "tag_name": "v0.13.0",
-  "name": "v0.13.0",
-  "published_at": "2026-11-21T01:47:56.000Z",
+  "etag": "W/\"7a7b7e8efc28512e5928950256d99cc829bbf57867acb99e8fc4f07796ef190e\"",
+  "fetched_at": "2026-12-26T06:56:01.090Z",
+  "tag_name": "v0.14.0",
+  "name": "v0.14.0",
+  "published_at": "2026-12-25T21:20:02.000Z",
   "assets": [
     {
-      "name": "i26-0.13.0-windows.zip",
-      "size": 117482192,
-      "digest": "sha256:173c186cc7c3503167c1c17abc734a2d137bd750f57776e4af3c6ec06179d622",
-      "browser_download_url": "https://github.com/vahokif/I26/releases/download/v0.13.0/i26-0.13.0-windows.zip",
+      "name": "i26-0.14.0-windows.zip",
+      "size": 118009087,
+      "digest": "sha256:8206b0efb259e97bdbeb42a97a396a09458994123610cb47fa8a3d7b26d7ebcc",
+      "browser_download_url": "https://github.com/vahokif/I26/releases/download/v0.14.0/i26-0.14.0-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "i26-0.13.0-linux.zip",
-      "size": 107205345,
-      "digest": "sha256:5d6480a991c8ae3dca15785e325289966316f9874b09e7fb59c9364207bab1a2",
-      "browser_download_url": "https://github.com/vahokif/I26/releases/download/v0.13.0/i26-0.13.0-linux.zip",
+      "name": "i26-0.14.0-linux.zip",
+      "size": 119284961,
+      "digest": "sha256:2a16d6b1d0558412458ea23c0ab956989c43fa5d1c8fbbecd7420bd04c04149f",
+      "browser_download_url": "https://github.com/vahokif/I26/releases/download/v0.14.0/i26-0.14.0-linux.zip",
       "platform": "linux"
     },
     {
-      "name": "i26-0.13.0-macos.zip",
-      "size": 173184663,
-      "digest": "sha256:0601137ea9da1b9444ff8830f4b4a7a061968e114ef6cef5df2c4120b49fecca",
-      "browser_download_url": "https://github.com/vahokif/I26/releases/download/v0.13.0/i26-0.13.0-macos.zip",
+      "name": "i26-0.14.0-macos.zip",
+      "size": 196113241,
+      "digest": "sha256:7292b16213ab0f0557d1923f9139cf16d2c386c3c3b05fdea2b0a37af76a5f2d",
+      "browser_download_url": "https://github.com/vahokif/I26/releases/download/v0.14.0/i26-0.14.0-macos.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"64a37ab432cd2586ec747660758ca5c5db83deeb73357a42dfca95fe4d56c4e5\"",
-    "fetched_at": "2026-12-19T06:54:39.617Z",
+    "etag": "W/\"be7ff68502e1afa94a91db46cef5722eb769f89db566c2b8b101e416ff907a4b\"",
+    "fetched_at": "2026-12-26T06:56:01.090Z",
     "description": "Godot engine reimplementation of Interstate '76",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-12T14:46:04.000Z",
+    "pushed_at": "2026-12-25T21:10:32.000Z",
     "archived": false
   }
 }

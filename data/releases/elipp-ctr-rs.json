@@ -1,45 +1,45 @@
 {
   "repository": "elipp/ctr-rs",
-  "etag": "W/\"86acf2ea7f6ceaa522e861442674492715a7c5ac42ea1a28dd0a9f80aa57e243\"",
-  "fetched_at": "2026-12-25T06:54:10.196Z",
-  "tag_name": "v0.3.13",
-  "name": "v0.3.13",
-  "published_at": "2026-12-18T16:05:42.000Z",
+  "etag": "W/\"78c37c88e18b1f874bd1b1cfe9cd935d935f61e0acdb696985a5ba22e5eb75af\"",
+  "fetched_at": "2026-12-26T06:42:46.316Z",
+  "tag_name": "v0.3.14",
+  "name": "v0.3.14 - Android & split screen bugfixes",
+  "published_at": "2026-12-25T07:54:58.000Z",
   "assets": [
     {
       "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
-      "size": 35356348,
-      "digest": "sha256:856c69f1c0d5d507b3f246feb0b7de97c9aca6503961c95139394a921e78306f",
-      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.13/ctr-rs-x86_64-pc-windows-msvc.zip",
+      "size": 35304655,
+      "digest": "sha256:1be49881499381340935a264a4581cbc5de63355edfc3f81bc2a5a927a8d4d59",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.14/ctr-rs-x86_64-pc-windows-msvc.zip",
       "platform": "windows"
     },
     {
       "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
-      "size": 37386744,
-      "digest": "sha256:3c82cb4bf2b4ae3de28663342bafbfade998640c240c81a55cb10a6cc955b154",
-      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.13/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+      "size": 37140984,
+      "digest": "sha256:df478b2b91102525a066b23fec2f155772ca4c6734adc9f56051dbdf67c7d948",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.14/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
       "platform": "linux"
     },
     {
       "name": "ctr-rs-aarch64-apple-darwin.zip",
-      "size": 34913642,
-      "digest": "sha256:b23f8dc61afea7996a099d53bf4b468a91fe16a829f2a04e98548cfc60601c68",
-      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.13/ctr-rs-aarch64-apple-darwin.zip",
+      "size": 35337999,
+      "digest": "sha256:306ead2a31f5fb44916ed1f3bff951ecbfeaa3eaba2734930fb72d9e4c7f27d3",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.14/ctr-rs-aarch64-apple-darwin.zip",
       "platform": "macos"
     },
     {
       "name": "ctr-rs-android-beta.apk",
-      "size": 38997849,
-      "digest": "sha256:c1ec71e27449845a860be3c7e09dac37f66cc90a5f419e64fb2b3111b441031a",
-      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.13/ctr-rs-android-beta.apk",
+      "size": 39010333,
+      "digest": "sha256:a03f1ccf57636b8049c57e48a39fde12b9df95eb06e20585a220495fda3eb7ec",
+      "browser_download_url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.14/ctr-rs-android-beta.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"1747cc804b0c910f3ba158d4d8290cb17c25d60ac70a34e45f1a13abb5f0a703\"",
-    "fetched_at": "2026-12-19T06:39:58.162Z",
-    "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
+    "etag": "W/\"c43b272c41745c5c1ddc5c946b500180ab38ee402a38a59ce66f04d27969108a\"",
+    "fetched_at": "2026-12-26T06:42:46.316Z",
+    "description": "An online-focused Rust reimplementation of the CTR Native project (PS1, 1999), for Windows, Linux, macOS and Android.",
     "homepage": "https://elipp.github.io/ctr-rs/",
     "license": "GPL-3.0",
     "topics": [
@@ -55,7 +55,7 @@
       "rust",
       "wasm"
     ],
-    "pushed_at": "2026-12-18T16:05:42.000Z",
+    "pushed_at": "2026-12-25T22:00:34.000Z",
     "archived": false
   }
 }

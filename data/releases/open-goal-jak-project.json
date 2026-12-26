@@ -1,30 +1,30 @@
 {
   "repository": "open-goal/jak-project",
-  "etag": "W/\"05847a85972f026c5349025efa0476d2ebfaaff89b77590b44637f02f559cf6e\"",
-  "fetched_at": "2026-12-25T06:57:23.300Z",
-  "tag_name": "v0.3.9",
-  "name": "v0.3.9",
-  "published_at": "2026-10-15T23:15:46.000Z",
+  "etag": "W/\"a54d61882800f1c69912d8aeae93f97919bf1fd6dca2d3a658f43ad60725e650\"",
+  "fetched_at": "2026-12-26T06:50:13.893Z",
+  "tag_name": "v0.4.2",
+  "name": "v0.4.2",
+  "published_at": "2026-12-26T04:09:44.000Z",
   "assets": [
     {
-      "name": "opengoal-windows-v0.3.9.zip",
-      "size": 42598650,
-      "digest": "sha256:d2000d4d934313541ac38cb1a801838dac1447b623b4fae58638fd319864a162",
-      "browser_download_url": "https://github.com/open-goal/jak-project/releases/download/v0.3.9/opengoal-windows-v0.3.9.zip",
+      "name": "opengoal-windows-v0.4.2.zip",
+      "size": 46559598,
+      "digest": "sha256:97a4e347ce0d31cfff5fc32fa14c8fdfc8583eb288ac937040e10b5df777036c",
+      "browser_download_url": "https://github.com/open-goal/jak-project/releases/download/v0.4.2/opengoal-windows-v0.4.2.zip",
       "platform": "windows"
     },
     {
-      "name": "opengoal-linux-v0.3.9.tar.gz",
-      "size": 43512280,
-      "digest": "sha256:acacd03896e09902503fee2ac98e8cb72228cfd221d8ff96b3e88a98ada04ee1",
-      "browser_download_url": "https://github.com/open-goal/jak-project/releases/download/v0.3.9/opengoal-linux-v0.3.9.tar.gz",
+      "name": "opengoal-linux-v0.4.2.tar.gz",
+      "size": 47472544,
+      "digest": "sha256:f4e5152795a7ef30c686a57dc4b48a115295c30e899bfee4c6d339455f55600e",
+      "browser_download_url": "https://github.com/open-goal/jak-project/releases/download/v0.4.2/opengoal-linux-v0.4.2.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"63b9c89140f88891d4e2dce9c9bbae4498a35274ddd584c0edd1818f672bab1b\"",
-    "fetched_at": "2026-12-19T06:48:10.525Z",
+    "etag": "W/\"e5af68945d7944b7cc831c0fd95e1351abd8cf428d746000bcab48abfd7d4d7a\"",
+    "fetched_at": "2026-12-26T06:50:13.893Z",
     "description": "Reviving the language that brought us the Jak & Daxter Series",
     "homepage": "https://opengoal.dev",
     "license": "ISC",
@@ -36,7 +36,7 @@
       "reverse-engineering",
       "scheme"
     ],
-    "pushed_at": "2026-12-18T22:16:17.000Z",
+    "pushed_at": "2026-12-26T05:50:37.000Z",
     "archived": false
   }
 }

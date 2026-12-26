@@ -1,30 +1,30 @@
 {
   "repository": "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless",
-  "etag": "W/\"f7b1e19942ad35622bb2f9338fa66e1ec421e60830b526910a1e049241bc6f9c\"",
-  "fetched_at": "2026-12-25T06:58:27.016Z",
-  "tag_name": "v0.29.2",
-  "name": "Cyberworld Endless v0.29.2 (beta)",
-  "published_at": "2026-12-22T00:32:02.000Z",
+  "etag": "W/\"a6f5795bfb378b9cafbae58120019af8dadf3d7514da6a434e81b12d4bc0e28b\"",
+  "fetched_at": "2026-12-26T06:52:40.107Z",
+  "tag_name": "v0.30.1",
+  "name": "Cyberworld Endless v0.30.1 (beta)",
+  "published_at": "2026-12-26T02:14:40.000Z",
   "assets": [
     {
       "name": "cyberworld-endless-linux-x86_64.tar.gz",
-      "size": 13031274,
-      "digest": "sha256:2ba6e7f9f94aa89655da747dc37912158ebfd2ead78aec806ddeee9a1e368a9c",
-      "browser_download_url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.2/cyberworld-endless-linux-x86_64.tar.gz",
+      "size": 15717578,
+      "digest": "sha256:4d295b63ce724be9ccdb8017df547768a582bd58b62fcdce675b6cdb67083d87",
+      "browser_download_url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.1/cyberworld-endless-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "cyberworld-endless.apk",
-      "size": 13689362,
-      "digest": "sha256:4222921d68133ecc17db74a803040bd9d74d0a5914d2346d5d4c94e895ffddd6",
-      "browser_download_url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.2/cyberworld-endless.apk",
+      "size": 15743200,
+      "digest": "sha256:c12501995e5092ed2333dea4bb153152aaac9e2522c4ba94d50bc0aa102ca705",
+      "browser_download_url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.1/cyberworld-endless.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"3de33a3db5936f375773bd32d7106cbebfe5bf064d6ba137b1922051fa155518\"",
-    "fetched_at": "2026-12-19T06:50:54.838Z",
+    "etag": "W/\"45c97d9e8e320c28ddf777b6bea0928a8cfcaf98145103d39a0b7e8017892c8f\"",
+    "fetched_at": "2026-12-26T06:52:40.107Z",
     "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
     "homepage": "https://saschb2b.github.io/Mega-Man-Battle-Network-Cyberworld-Endless/",
     "license": "MIT",
@@ -39,6 +39,7 @@
       "mgba",
       "portmaster",
       "procedural-generation",
+      "recompa",
       "retro-gaming",
       "rockman",
       "rockman-exe",
@@ -46,7 +47,7 @@
       "roguelike",
       "sdl2"
     ],
-    "pushed_at": "2026-12-18T01:23:09.000Z",
+    "pushed_at": "2026-12-26T02:24:29.000Z",
     "archived": false
   }
 }

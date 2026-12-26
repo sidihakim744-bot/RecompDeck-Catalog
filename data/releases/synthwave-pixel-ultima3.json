@@ -1,49 +1,49 @@
 {
   "repository": "synthwave-pixel/ultima3",
-  "etag": "W/\"8779411aff1fbd7676ab91bd1a1399f8093d16924ab5c4591a3191dfd702bbd4\"",
-  "fetched_at": "2026-12-25T06:59:11.858Z",
-  "tag_name": "v1.0.95",
-  "name": "v1.0.95",
-  "published_at": "2026-12-20T04:21:42.000Z",
+  "etag": "W/\"f4828f13385cd308c02d4367581e9914a6acfbccc76ff8315fc3467b08041763\"",
+  "fetched_at": "2026-12-26T06:54:22.689Z",
+  "tag_name": "v1.0.96",
+  "name": "v1.0.96",
+  "published_at": "2026-12-25T19:43:15.000Z",
   "assets": [
     {
-      "name": "Ultima-III-1.0.95-win-x64-portable.exe",
-      "size": 131562004,
-      "digest": "sha256:a79f72fc1bc23cad905017445eb6c2ccdde865474cba8e603877359907bef250",
-      "browser_download_url": "https://github.com/synthwave-pixel/ultima3/releases/download/v1.0.95/Ultima-III-1.0.95-win-x64-portable.exe",
+      "name": "Ultima-III-1.0.96-win-x64-portable.exe",
+      "size": 131564843,
+      "digest": "sha256:397d7cb4f53a93f7a840c1c9ac2618ed37170ee95fc64f44239477ff94f839e6",
+      "browser_download_url": "https://github.com/synthwave-pixel/ultima3/releases/download/v1.0.96/Ultima-III-1.0.96-win-x64-portable.exe",
       "platform": "windows"
     },
     {
-      "name": "Ultima-III-1.0.95-linux-x86_64.flatpak",
-      "size": 103051056,
-      "digest": "sha256:6f8643cc2a52472fb412bf3a731793715e7244c43464fd12302a839b1a348702",
-      "browser_download_url": "https://github.com/synthwave-pixel/ultima3/releases/download/v1.0.95/Ultima-III-1.0.95-linux-x86_64.flatpak",
+      "name": "Ultima-III-1.0.96-linux-x86_64.flatpak",
+      "size": 103056568,
+      "digest": "sha256:f6e50c34fd6e28ec8e9b14c3e6acf0929a4d8e9240058d34523e52d04c6f3481",
+      "browser_download_url": "https://github.com/synthwave-pixel/ultima3/releases/download/v1.0.96/Ultima-III-1.0.96-linux-x86_64.flatpak",
       "platform": "linux"
     },
     {
-      "name": "Ultima-III-1.0.95-mac-arm64.dmg",
-      "size": 141456354,
-      "digest": "sha256:cafa624916ef76144e60aaaa3052c280c1aad02c3f47f712533fa422494b7b8c",
-      "browser_download_url": "https://github.com/synthwave-pixel/ultima3/releases/download/v1.0.95/Ultima-III-1.0.95-mac-arm64.dmg",
+      "name": "Ultima-III-1.0.96-mac-arm64.dmg",
+      "size": 141462967,
+      "digest": "sha256:f289e312c748252293e34f83e07292ca1470eacfab834bb364baa1b816ecf012",
+      "browser_download_url": "https://github.com/synthwave-pixel/ultima3/releases/download/v1.0.96/Ultima-III-1.0.96-mac-arm64.dmg",
       "platform": "macos"
     },
     {
-      "name": "Ultima-III-1.0.95-android.apk",
-      "size": 9991352,
-      "digest": "sha256:dfceb2087861a1cd265cd7787755e36a0920a47f0a5e94e3cfc588b714b204cc",
-      "browser_download_url": "https://github.com/synthwave-pixel/ultima3/releases/download/v1.0.95/Ultima-III-1.0.95-android.apk",
+      "name": "Ultima-III-1.0.96-android.apk",
+      "size": 9995434,
+      "digest": "sha256:5a43fdd2255a88ca5a8cf7e2208f4a1a324ce90fbd15ddf39ea6a05d799fff77",
+      "browser_download_url": "https://github.com/synthwave-pixel/ultima3/releases/download/v1.0.96/Ultima-III-1.0.96-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"ba50da88032282798398b37a0559a95e5d1e49f12879ec65c746f9ef72b20001\"",
-    "fetched_at": "2026-12-19T06:52:49.523Z",
+    "etag": "W/\"d08b50e4327da3c7fa5531411c867303e5bc1d73b3ab96e88689f56fb208f8ed\"",
+    "fetched_at": "2026-12-26T06:54:22.689Z",
     "description": "Modernized Version of LairWare's Ultima III",
     "homepage": "https://synthwave-pixel.github.io/ultima3",
     "license": "MIT",
     "topics": [],
-    "pushed_at": "2026-12-19T00:59:58.000Z",
+    "pushed_at": "2026-12-25T19:43:14.000Z",
     "archived": false
   }
 }

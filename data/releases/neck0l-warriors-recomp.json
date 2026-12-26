@@ -1,7 +1,7 @@
 {
   "repository": "neck0l/warriors-recomp",
-  "etag": "W/\"826d0f37bb73eb76e4935feed9f94f4c99a3eb9e5b9e6a3ae4fb3b8b6e66a43c\"",
-  "fetched_at": "2026-12-25T06:56:58.569Z",
+  "etag": "W/\"f9837f67062877450c976ac968198be4f72145b6701c08235cf46cdfb25f0aa9\"",
+  "fetched_at": "2026-12-26T06:49:17.291Z",
   "tag_name": "v0.4.1",
   "name": "v0.4.1 — Alpha / Experimental: experimental Linux Wine/Proton launch layer",
   "published_at": "2026-12-22T18:38:46.000Z",
@@ -16,21 +16,27 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"ce6dda913ec97f84693501a0546a0142b59ccd99a4d1b9f842ae7d4fa8705e04\"",
-    "fetched_at": "2026-12-18T16:57:37.468Z",
-    "description": "Native Windows recompilation of The Warriors (original Xbox, EUR) with keyboard + mouse controls and on-screen PC prompts. Bring your own disc.",
-    "homepage": null,
+    "etag": "W/\"147b8a63698f5df9206ae34f95b1450ca42a580c195b7d08e103622aff724cfb\"",
+    "fetched_at": "2026-12-26T06:49:17.291Z",
+    "description": "Native Windows recompilation of The Warriors (original Xbox, EUR + USA dumps) with keyboard/mouse controls, PC prompts, F5/F6 savestates, FSR present chain, and an experimental Linux Wine/Proton launch layer. Bring your own disc.",
+    "homepage": "https://nekiklokan.github.io/warriors-recomp/",
     "license": "MIT",
     "topics": [
-      "cpp",
       "d3d12",
+      "game-recompilation",
+      "linux",
       "original-xbox",
       "pc-port",
+      "proton",
+      "reverse-engineering",
       "static-recompilation",
+      "steam-deck",
       "the-warriors",
+      "wine",
+      "xbox",
       "xbox-recomp"
     ],
-    "pushed_at": "2026-12-18T15:38:02.000Z",
+    "pushed_at": "2026-12-23T08:12:06.000Z",
     "archived": false
   }
 }

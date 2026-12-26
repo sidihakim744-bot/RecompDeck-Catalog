@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/wackywheels-recomp",
-  "etag": "W/\"d75814975693bc032a1f89b308a6c0c4c9ed92719228f0a5edbaf89367cd4665\"",
-  "fetched_at": "2026-12-25T06:58:56.120Z",
+  "etag": "W/\"7fe1501f3782322664623f9e4b648849669dc6b01445d3d0c25a68ea34f766ba\"",
+  "fetched_at": "2026-12-26T06:53:45.137Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-11-21T02:57:20.000Z",
@@ -16,17 +16,18 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"48ef8038bab42ff8989a3a43d8e2b0bfa7704f7b38d643f983fa3df96df96dfb\"",
-    "fetched_at": "2026-12-19T06:52:07.711Z",
-    "description": "Static recompilation of Wacky Wheels (Beavis Soft / Apogee, DOS, 1994) to native code: the DOS/4G kart racer lifted to C with pcrecomp. It races.",
+    "etag": "W/\"ac0f8ac0c7b64b4a0e2dac968a78de9fac9b5e114d71bd12b7747d57f5343b6c\"",
+    "fetched_at": "2026-12-26T06:53:45.137Z",
+    "description": "Wacky Wheels (Beavis Soft/Apogee, 1994) statically recompiled to native C with pcrecomp: a Bronze race plays, no sound. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
       "apogee",
       "dos",
+      "game-preservation",
       "kart-racing",
       "pcrecomp",
-      "recomp",
+      "recompilation",
       "reverse-engineering",
       "static-recompilation"
     ],

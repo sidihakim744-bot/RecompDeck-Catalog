@@ -1,42 +1,42 @@
 {
   "repository": "TemplarServant/BelthasarProject",
   "etag": null,
-  "fetched_at": "2026-12-25T06:59:21.389Z",
-  "tag_name": "v0.38.0-preview",
-  "name": "Belthasar 0.38.0 preview (Windows, Linux, Android)",
-  "published_at": "2026-12-24T09:22:04.000Z",
+  "fetched_at": "2026-12-26T06:54:46.123Z",
+  "tag_name": "v0.39.1-preview",
+  "name": "Belthasar 0.39.1 preview (Windows, Linux, Android)",
+  "published_at": "2026-12-26T02:29:18.000Z",
   "assets": [
     {
-      "name": "Belthasar-v0.38.0-preview-windows-x64.zip",
-      "size": 57832767,
-      "digest": "sha256:befba5316687f2b36cbf1e78be283c77e507a5659cdfa653ad4c3294ff13c073",
-      "browser_download_url": "https://github.com/TemplarServant/BelthasarProject/releases/download/v0.38.0-preview/Belthasar-v0.38.0-preview-windows-x64.zip",
+      "name": "Belthasar-v0.39.1-preview-windows-x64.zip",
+      "size": 58335202,
+      "digest": "sha256:a1403bdf89bf75c5ad5d1d99d006d78b80324f6f8313617bf076a33b60a394da",
+      "browser_download_url": "https://github.com/TemplarServant/BelthasarProject/releases/download/v0.39.1-preview/Belthasar-v0.39.1-preview-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "Belthasar-v0.38.0-preview-linux-x64.tar.gz",
-      "size": 26328887,
-      "digest": "sha256:057718cb953b110e99a6a3a49f502224ac6f6c9c2045840c3cba62a7a8a8b8d9",
-      "browser_download_url": "https://github.com/TemplarServant/BelthasarProject/releases/download/v0.38.0-preview/Belthasar-v0.38.0-preview-linux-x64.tar.gz",
+      "name": "Belthasar-v0.39.1-preview-linux-x64.tar.gz",
+      "size": 27084142,
+      "digest": "sha256:377e41d8b7dca9486362d8a819d3f1af9076a215a6ad4c554201bd60f8f2fc7f",
+      "browser_download_url": "https://github.com/TemplarServant/BelthasarProject/releases/download/v0.39.1-preview/Belthasar-v0.39.1-preview-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "Belthasar-v0.38.0-preview-android.apk",
-      "size": 5386304,
-      "digest": "sha256:98bc02ee37cb4855f57102e71303781a9ae0c186324b65fd64f4ddb70286ede1",
-      "browser_download_url": "https://github.com/TemplarServant/BelthasarProject/releases/download/v0.38.0-preview/Belthasar-v0.38.0-preview-android.apk",
+      "name": "Belthasar-v0.39.1-preview-android.apk",
+      "size": 5519197,
+      "digest": "sha256:823c491f52730fbde5e6ee4e1208b16fa6cd969d9c9bbf6dfc8668cf4b02d5a0",
+      "browser_download_url": "https://github.com/TemplarServant/BelthasarProject/releases/download/v0.39.1-preview/Belthasar-v0.39.1-preview-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"c0c4f3ac11e80f8dab224bc31ed04a6da0d35facb6ee20d594725cff5f478555\"",
-    "fetched_at": "2026-12-19T06:53:16.340Z",
+    "etag": "W/\"276b22fe4e3e72a80eac15649576a8d15ac309ddd434e4f614b6a56f10e3d3bd\"",
+    "fetched_at": "2026-12-26T06:54:46.123Z",
     "description": "Chrono Trigger (SNES) reimplemented as a native PC game in C, with optional widescreen and 60+ fps. Requires your own copy of the original ROM; no game data is included. Not affiliated with Square Enix.",
     "homepage": null,
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-19T06:38:09.000Z",
+    "pushed_at": "2026-12-26T06:53:46.000Z",
     "archived": false
   }
 }

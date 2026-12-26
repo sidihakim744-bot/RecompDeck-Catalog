@@ -1,31 +1,31 @@
 {
   "repository": "godofknife/TMSRecomp",
-  "etag": "W/\"8a33c2088c8fa05e0a27883948211e95e27c4be3818d2f2f3619d3b9a43621c0\"",
-  "fetched_at": "2026-12-25T06:54:40.101Z",
-  "tag_name": "v1.0.0",
-  "name": "TMSRecomp v1.0.0",
-  "published_at": "2026-12-24T22:35:20.000Z",
+  "etag": "W/\"0d960ee0ddae1e073a42bc60fdc54ee94332c49f1290ba24d583bb7c45811826\"",
+  "fetched_at": "2026-12-26T06:43:58.126Z",
+  "tag_name": "v1.0.1",
+  "name": "TMSRecomp v1.0.1",
+  "published_at": "2026-12-25T19:25:09.000Z",
   "assets": [
     {
-      "name": "TMSRecomp-v1.0.0.zip",
-      "size": 158954454,
-      "digest": "sha256:277668b6e5c98f3e62d8983d891e4b89bb4978d8d2af18c791324cf04d43a3a1",
-      "browser_download_url": "https://github.com/godofknife/TMSRecomp/releases/download/v1.0.0/TMSRecomp-v1.0.0.zip",
+      "name": "TMSRecomp-v1.0.1.zip",
+      "size": 158959565,
+      "digest": "sha256:03bc80a85171f23aa1863373cc8aa592cbeea899d1b56688a320adec5e50133b",
+      "browser_download_url": "https://github.com/godofknife/TMSRecomp/releases/download/v1.0.1/TMSRecomp-v1.0.1.zip",
       "platform": "windows"
     },
     {
-      "name": "TMSRecomp-v1.0.0-linux-x64.tar.gz",
-      "size": 271106176,
-      "digest": "sha256:b0732fb062a3fe9342d36b02f6edfaf7fadee4f24ebd7c593114699987e6f963",
-      "browser_download_url": "https://github.com/godofknife/TMSRecomp/releases/download/v1.0.0/TMSRecomp-v1.0.0-linux-x64.tar.gz",
+      "name": "TMSRecomp-v1.0.1-linux-x64.tar.gz",
+      "size": 271066306,
+      "digest": "sha256:e9508adc185b23aee4f2383520c062b92ee8bfc7ae7e549746342b8909d2e6dd",
+      "browser_download_url": "https://github.com/godofknife/TMSRecomp/releases/download/v1.0.1/TMSRecomp-v1.0.1-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"9b6c83e5ac66f380feb1483bd5219bd0d0908ee806ffbf8bbf9b1a8a94efb24d\"",
-    "fetched_at": "2026-12-19T06:41:17.235Z",
-    "description": "Tokyo Mirage Sessions #FE Encore, recompiled to run natively on Windows and Linux / Steam Deck (experimental) (static recompilation, Vulkan, no emulator). Bring your own game.",
+    "etag": "W/\"d867a2ecccd941b41ab2df16b1df76423631bac54849870dcaf890c8680c27a5\"",
+    "fetched_at": "2026-12-26T06:43:58.126Z",
+    "description": "Tokyo Mirage Sessions #FE Encore, recompiled to run natively on Windows and Linux / Steam Deck (experimental) (static recompilation, Vulkan, no emulator). Played until end-game by the creator. Bring your own game.",
     "homepage": null,
     "license": "GPL-2.0",
     "topics": [
@@ -38,7 +38,7 @@
       "tokyo-mirage-sessions",
       "vulkan"
     ],
-    "pushed_at": "2026-12-14T19:41:18.000Z",
+    "pushed_at": "2026-12-25T19:25:08.000Z",
     "archived": false
   }
 }

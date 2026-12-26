@@ -1,7 +1,7 @@
 {
   "repository": "StevenH34/rascal-recomp",
-  "etag": "W/\"01237249980cc0799b10730efcd9a4b29009b68d02f95697becc3934c066ce1e\"",
-  "fetched_at": "2026-12-25T06:59:04.669Z",
+  "etag": "W/\"053e8262142facfdcfb045f044811271191b669d1fc7a6a4845f48981887bb50\"",
+  "fetched_at": "2026-12-26T06:54:04.484Z",
   "tag_name": "v0.2.0",
   "name": "v0.2.0",
   "published_at": "2026-12-21T20:55:38.000Z",
@@ -16,13 +16,18 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"f193bdce663cf158c2c00c8083e07fb22e11948520f9bb8e3b747331f91ec97d\"",
-    "fetched_at": "2026-12-19T06:52:30.214Z",
-    "description": "Static recompilation of Rascal (PS1, USA) using psxrecomp",
+    "etag": "W/\"317cc66ad9542212996a6ca60f06f53f7af7c8a3e41f6d9e7c3acacd20387a27\"",
+    "fetched_at": "2026-12-26T06:54:04.484Z",
+    "description": "Static recompilation of Rascal (PS1, USA) using psxrecomp with analog controls",
     "homepage": null,
     "license": null,
-    "topics": [],
-    "pushed_at": "2026-10-29T00:33:28.000Z",
+    "topics": [
+      "playstation",
+      "psx",
+      "psxrecomp",
+      "recompilation"
+    ],
+    "pushed_at": "2026-12-24T04:28:22.000Z",
     "archived": false
   }
 }

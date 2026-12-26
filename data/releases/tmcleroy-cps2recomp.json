@@ -1,44 +1,44 @@
 {
   "repository": "tmcleroy/cps2recomp",
-  "etag": "W/\"f70d9bd73f4a523a34338b2d27b2d1ef677524f80b14ffd10006547faeb73220\"",
-  "fetched_at": "2026-12-25T06:59:39.470Z",
-  "tag_name": "v2.7.0",
-  "name": "v2.7.0",
-  "published_at": "2026-12-18T00:22:22.000Z",
+  "etag": "W/\"d66c775de1b4cca62e9a3ce28aa19e4bff6622e2255cbc050dda271bcc1940b3\"",
+  "fetched_at": "2026-12-26T06:55:28.671Z",
+  "tag_name": "v2.8.0",
+  "name": "v2.8.0",
+  "published_at": "2026-12-26T05:51:17.000Z",
   "assets": [
     {
       "name": "CPS2Recomp-windows-x64.zip",
-      "size": 375256559,
-      "digest": "sha256:4c0b8c8aa57795e624695fccfae27936b6d7aa6d85100b62919e4d7243223cad",
-      "browser_download_url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-windows-x64.zip",
+      "size": 570236710,
+      "digest": "sha256:09622a298e048ffd39c24c39e814c5a361ddaad149dba425f5c97e5ae8fc8609",
+      "browser_download_url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/CPS2Recomp-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "CPS2Recomp-linux-x86_64.tar.gz",
-      "size": 482470575,
-      "digest": "sha256:353579d6b80053008c202850c19cd745647cdbdb9223dc79b34f3e7c7f427547",
-      "browser_download_url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-linux-x86_64.tar.gz",
+      "size": 703879416,
+      "digest": "sha256:533830852795652743ac5d49a6b8c38805105698a58aeada38f839f91fff067c",
+      "browser_download_url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/CPS2Recomp-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "CPS2Recomp-macOS.zip",
-      "size": 823458857,
-      "digest": "sha256:d1731d90b1b0a473cce062a76a3513544e7cc15d994deea7d4dea145832d7974",
-      "browser_download_url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-macOS.zip",
+      "size": 1191151183,
+      "digest": "sha256:5efc66072fb3535ca7fcc5babd9438f7d0fbbf9e08a349a9fd250a2176a7c4be",
+      "browser_download_url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/CPS2Recomp-macOS.zip",
       "platform": "macos"
     },
     {
       "name": "CPS2Recomp-android.apk",
-      "size": 363040974,
-      "digest": "sha256:36ef20710a33535b78d7174413c2ac787cbd816f5319f0709dcc509a3b54175b",
-      "browser_download_url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-android.apk",
+      "size": 534766731,
+      "digest": "sha256:8eb1843d16c72827bb957ebc9703f8e12d328fc4e89069f30be2d3166be668b1",
+      "browser_download_url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/CPS2Recomp-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"8dbdd922a115253df95913348c342ada84823c1cc36b0b45078b4524d0e5fa7e\"",
-    "fetched_at": "2026-12-19T06:54:03.294Z",
+    "etag": "W/\"431965cb673c30b00aeefbc0e8ed08d664a23fb5314e5ebfff8589cde0860528\"",
+    "fetched_at": "2026-12-26T06:55:28.671Z",
     "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
     "homepage": null,
     "license": "GPL-3.0",
@@ -61,7 +61,7 @@
       "street-fighter",
       "training-mode"
     ],
-    "pushed_at": "2026-12-19T03:06:43.000Z",
+    "pushed_at": "2026-12-26T06:27:19.000Z",
     "archived": false
   }
 }

@@ -1,42 +1,42 @@
 {
   "repository": "dguillot-gh/phantom-tracks",
-  "etag": "W/\"3e9f6c5427ba3746295c5af393f69592cd4ebd55f5375fd6437a532900a2b197\"",
-  "fetched_at": "2026-12-25T06:53:48.798Z",
-  "tag_name": "suite-v0.1.2",
-  "name": "Phantom Tracks v0.1.2",
-  "published_at": "2026-12-19T21:31:58.000Z",
+  "etag": "W/\"f49940093ed44baa22ec5a5ed11a3527b2b0cdfc0fa6f20569daa78822a543ff\"",
+  "fetched_at": "2026-12-26T06:41:56.941Z",
+  "tag_name": "suite-v0.2.0",
+  "name": "Phantom Tracks v0.2.0",
+  "published_at": "2026-12-25T23:01:51.000Z",
   "assets": [
     {
       "name": "PhantomTracks.exe",
-      "size": 178527232,
-      "digest": "sha256:1ec3c1d05131718bd54d6fce403af8a45866c99329ae96872649886879583c45",
-      "browser_download_url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/suite-v0.1.2/PhantomTracks.exe",
+      "size": 180600832,
+      "digest": "sha256:1288302328882e930901f67a377c22439cdadb47fc0e3ffb346a63ff2b7810a6",
+      "browser_download_url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/suite-v0.2.0/PhantomTracks.exe",
       "platform": "windows"
     },
     {
       "name": "PhantomTracks-x86_64.AppImage",
-      "size": 17156600,
-      "digest": "sha256:b75aba2fbd75037ffaabe4ace8f84186145592f81c9e52c672a2c25525f69d11",
-      "browser_download_url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/suite-v0.1.2/PhantomTracks-x86_64.AppImage",
+      "size": 17988088,
+      "digest": "sha256:54e3fc0ea0a73f5852858cfc64b80e8308f0c3145564e23d0be1038c09a78b68",
+      "browser_download_url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/suite-v0.2.0/PhantomTracks-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "PhantomTracks.apk",
-      "size": 87227845,
-      "digest": "sha256:c57484257729a601121bde4e5a1abcd0c33347f9d7a9d7de3f7d2ba376db244c",
-      "browser_download_url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/suite-v0.1.2/PhantomTracks.apk",
+      "size": 88013028,
+      "digest": "sha256:51791b92c13c955fdc451692e7c9e7a069b582dc19013aec1258af978f781ac0",
+      "browser_download_url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/suite-v0.2.0/PhantomTracks.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"d1cab4e9d5e3b3e6741d83546124507d3ddabf5c9c4a016720984b40e6e27c24\"",
-    "fetched_at": "2026-12-18T16:14:45.747Z",
+    "etag": "W/\"99c3f1268a358f645ecac8db6732a3fa76a101d1a3b6d5638bc42a695eb52206\"",
+    "fetched_at": "2026-12-26T06:41:56.941Z",
     "description": "Native PC and Android port of The Legend of Zelda: Phantom Hourglass by static recompilation. Bring your own ROM: no game data included.",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-18T15:58:53.000Z",
+    "pushed_at": "2026-12-26T06:20:47.000Z",
     "archived": false
   }
 }

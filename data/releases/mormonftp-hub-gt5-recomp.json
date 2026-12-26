@@ -1,23 +1,23 @@
 {
   "repository": "MormonFTP-hub/gt5-recomp",
-  "etag": "W/\"c92773fe3b90614525cc39eb1dbf194431edd423e4ef5965c87cc705c324ab3c\"",
-  "fetched_at": "2026-12-25T06:56:37.683Z",
-  "tag_name": "v1.1.1",
-  "name": "v1.1.1: Races at Madrid no longer freeze",
-  "published_at": "2026-12-25T05:41:34.000Z",
+  "etag": "W/\"515d9f6b1b9548a7ebe8fce3afbe6943f7d7f183315e1d40d08e4efeb6d247e4\"",
+  "fetched_at": "2026-12-26T06:48:26.749Z",
+  "tag_name": "v1.3.0",
+  "name": "v1.3.0: Steering wheels in standard cars, faster races with many cars",
+  "published_at": "2026-12-25T20:03:37.000Z",
   "assets": [
     {
-      "name": "GT5-Recomp-v1.1.1-Windows-x64.zip",
-      "size": 8273572,
-      "digest": "sha256:fbf5f328c4486c9a5fbd073299a5b63f421ca11883d40202070a8ef10227c18e",
-      "browser_download_url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/download/v1.1.1/GT5-Recomp-v1.1.1-Windows-x64.zip",
+      "name": "GT5-Recomp-v1.3.0-Windows-x64.zip",
+      "size": 8459968,
+      "digest": "sha256:1d0d4083add4779f68b1fbb628c4b1019a0ae472d90d4e0bbb320e21519d5c80",
+      "browser_download_url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/download/v1.3.0/GT5-Recomp-v1.3.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"d3d5fde23613a0c190967d628161c873a10543ab5f67084e32f2fa0e0ad5b93c\"",
-    "fetched_at": "2026-12-19T06:46:12.854Z",
+    "etag": "W/\"27e65ff0d50168fc230f1f04bc0d5c33d176d14a4d14eba14d62aa01a74b6d81\"",
+    "fetched_at": "2026-12-26T06:48:26.749Z",
     "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
     "homepage": null,
     "license": "MIT",
@@ -33,7 +33,7 @@
       "reverse-engineering",
       "static-recompilation"
     ],
-    "pushed_at": "2026-12-19T02:24:05.000Z",
+    "pushed_at": "2026-12-26T03:46:10.000Z",
     "archived": false
   }
 }

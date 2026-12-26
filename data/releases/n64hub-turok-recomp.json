@@ -1,35 +1,35 @@
 {
   "repository": "n64hub/turok-recomp",
-  "etag": "W/\"22ddf0220407945a602d609625f9ed0fe3a4484675b45a681bb564385f73cfce\"",
-  "fetched_at": "2026-12-25T06:56:55.642Z",
-  "tag_name": "v0.2.21",
-  "name": "Turok: Recompiled v0.2.21",
-  "published_at": "2026-12-23T16:26:19.000Z",
+  "etag": "W/\"90e0312f35deea946540deafa6d407ad5afb7b03a9bc56ae9059692546465c7f\"",
+  "fetched_at": "2026-12-26T06:49:10.089Z",
+  "tag_name": "v0.2.23",
+  "name": "Turok: Recompiled v0.2.23",
+  "published_at": "2026-12-25T22:24:28.000Z",
   "assets": [
     {
-      "name": "TurokRecompiled-v0.2.21-windows-x64.zip",
-      "size": 22491212,
-      "digest": "sha256:6acdf11e887089e1ea30cd5d6e6d601f449629b642d46d0dcd0d524739d0ab75",
-      "browser_download_url": "https://github.com/n64hub/turok-recomp/releases/download/v0.2.21/TurokRecompiled-v0.2.21-windows-x64.zip",
+      "name": "TurokRecompiled-v0.2.23-windows-x64.zip",
+      "size": 22494171,
+      "digest": "sha256:87b8db66b6073bb2e6ceb5da5efd04885971097a8a333a7719beb38276542862",
+      "browser_download_url": "https://github.com/n64hub/turok-recomp/releases/download/v0.2.23/TurokRecompiled-v0.2.23-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "TurokRecompiled-v0.2.21-linux-x64.tar.gz",
-      "size": 13903122,
-      "digest": "sha256:77517f1f0e7ee76107bc35812869aede5b2697d44733e1383eda84d2bad3265c",
-      "browser_download_url": "https://github.com/n64hub/turok-recomp/releases/download/v0.2.21/TurokRecompiled-v0.2.21-linux-x64.tar.gz",
+      "name": "TurokRecompiled-v0.2.23-linux-x64.tar.gz",
+      "size": 13905146,
+      "digest": "sha256:74e384235e60174d935d150ea7719eca2192c7228d224a5e3023246c40b17712",
+      "browser_download_url": "https://github.com/n64hub/turok-recomp/releases/download/v0.2.23/TurokRecompiled-v0.2.23-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"b5a21cc33ae3ca47b6baa05a5961967964a64623495da04aae96db04a9c99961\"",
-    "fetched_at": "2026-12-19T06:47:00.553Z",
+    "etag": "W/\"77e5a163daaa42620ae1cbccafb833960197bce82e8ea4fcb9e509e347315b61\"",
+    "fetched_at": "2026-12-26T06:49:10.089Z",
     "description": "AI-written static recompilation of Turok: Dinosaur Hunter (N64) for PC and the web. Bring your own ROM.",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-11T23:05:20.000Z",
+    "pushed_at": "2026-12-25T22:24:28.000Z",
     "archived": false
   }
 }

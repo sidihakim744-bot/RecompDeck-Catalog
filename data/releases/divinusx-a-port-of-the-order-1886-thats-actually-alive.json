@@ -1,7 +1,7 @@
 {
   "repository": "DivinusX/a-port-of-the-order-1886-thats-actually-alive",
-  "etag": "W/\"d8ace2d07d735cf5ed3897c59689884d38b13040c2a6bec4669ec1526e57e567\"",
-  "fetched_at": "2026-12-25T06:53:51.425Z",
+  "etag": "W/\"2d1d698afe0317712136f709dca044b4683a58b92695d7defb3e39b09d6e23d9\"",
+  "fetched_at": "2026-12-26T06:42:03.512Z",
   "tag_name": "v0.2.84",
   "name": "v0.2.84 — Shader Cache Safety Hotfix",
   "published_at": "2026-12-22T06:55:44.000Z",
@@ -23,13 +23,24 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"489d240123b8f761a70a88baa2692bf7dafe412c58eb2ff5d20e23ca89fc7e81\"",
-    "fetched_at": "2026-12-19T06:39:10.171Z",
-    "description": "The Order: 1886 PC port — Windows & Linux, Vulkan, actually alive",
-    "homepage": null,
+    "etag": "W/\"b2f157761a3f01d61cf974e4a49be6e6c0f3cbf2bba9bfbaabcc6dc501f08297\"",
+    "fetched_at": "2026-12-26T06:42:03.512Z",
+    "description": "Unofficial native PC port of The Order: 1886 for Windows and Linux. Vulkan, native mouse, DLSS/FSR, adaptive memory and smoother warm-cache gameplay. Own game copy required.",
+    "homepage": "https://divinusx.github.io/a-port-of-the-order-1886-thats-actually-alive/",
     "license": "GPL-2.0",
-    "topics": [],
-    "pushed_at": "2026-12-18T13:40:47.000Z",
+    "topics": [
+      "game-preservation",
+      "linux",
+      "native-mouse",
+      "native-port",
+      "pc-port",
+      "shadps4",
+      "the-order-1886",
+      "the-order-1886-pc",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-22T07:11:59.000Z",
     "archived": false
   }
 }

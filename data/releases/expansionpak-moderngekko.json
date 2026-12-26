@@ -1,7 +1,7 @@
 {
   "repository": "ExpansionPak/ModernGekko",
   "etag": "W/\"3c44040c3562ef870c960d9c7d24e8885781f97473a34de1707e155218343115\"",
-  "fetched_at": "2026-12-25T06:54:17.781Z",
+  "fetched_at": "2026-12-26T06:43:05.494Z",
   "tag_name": "kirby",
   "name": "KirbyWii recomp",
   "published_at": "2026-07-22T13:03:43.000Z",
@@ -23,13 +23,18 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"1a6f3abf39b3766f2ee125b8361d24336e71cc3b23ef7e39f35bd950783b7510\"",
-    "fetched_at": "2026-12-19T06:40:19.724Z",
+    "etag": "W/\"f2c50973eb46f8dda376ae6fa0e1dbed50e770edd0d41431ce660d076ecdbe54\"",
+    "fetched_at": "2026-12-26T06:43:05.494Z",
     "description": "Runtime for recompilations of GameCube games",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-09-17T02:30:47.000Z",
-    "archived": false
+    "pushed_at": "2026-12-25T13:48:49.000Z",
+    "archived": true
+  },
+  "error": {
+    "at": "2026-12-26T06:43:05.494Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }

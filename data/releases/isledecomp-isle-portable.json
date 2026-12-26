@@ -1,49 +1,49 @@
 {
   "repository": "isledecomp/isle-portable",
-  "etag": "W/\"afc4ed4641c075136e7a8f8b93573ea37de0c522d2e163439ffdb8702d86a105\"",
-  "fetched_at": "2026-12-25T06:55:10.957Z",
+  "etag": "W/\"9c759b8ea49845aa153178631488bb1e2cb8164c352ffd705d41f2bb3d96e1f9\"",
+  "fetched_at": "2026-12-26T06:45:08.340Z",
   "tag_name": "continuous",
   "name": "Continuous build",
-  "published_at": "2026-12-25T05:29:40.000Z",
+  "published_at": "2026-12-25T23:32:56.000Z",
   "assets": [
     {
       "name": "isle-0.1-Windows-arm64.zip",
-      "size": 2282631,
-      "digest": "sha256:8acca18221ca71e3bc58422a355c6885af6df4e1fa38f66f1577eb1a784e77bd",
+      "size": 2283152,
+      "digest": "sha256:3982dfa3f7bc762e2e4345f3538b2fc8c2e14eec48001f8e0c7ab8d0d4d9a8f6",
       "browser_download_url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
       "platform": "windows"
     },
     {
       "name": "isle-0.1-DOS-x86.tar.gz",
-      "size": 2464543,
-      "digest": "sha256:c0dba086f5e9cef29a29227a6ff35cf83f132431a2422268f2418ab2d6b45196",
+      "size": 2464892,
+      "digest": "sha256:97fdd1ecc448a8f23df776e20c3ba486229079221b19d3314929acb4e06cf67a",
       "browser_download_url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
       "platform": "linux"
     },
     {
       "name": "isle-0.1-Darwin-arm64.dmg",
-      "size": 23720553,
-      "digest": "sha256:81cecc241e2710f1a7eced13807d49a48db3fb3c98083e576a1e81d58138c16a",
+      "size": 23720626,
+      "digest": "sha256:8f9519332c9d6d3db224dab71b839ad1097249980b2515533f919d325a70bb19",
       "browser_download_url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
       "platform": "macos"
     },
     {
       "name": "app-release.apk",
-      "size": 12912737,
-      "digest": "sha256:9ba337d4b385f611287bbb1c8cc67ad1e74cfbad64468b05c87f7c70516ece7f",
+      "size": 12914567,
+      "digest": "sha256:cafbb9fab9dce68db094b80beac6c35b3bc6af831b16846781bc57c181f1d58f",
       "browser_download_url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"3e3cb323ac1cbd2fb64668b83ec3b05189a42d426c7e9192fb291a608e789d5b\"",
-    "fetched_at": "2026-12-19T06:42:34.808Z",
+    "etag": "W/\"f79fa6ee1aff77ed62b79ed35fbf7cc03a9babcfe37315be5ded3e9b4ebec974\"",
+    "fetched_at": "2026-12-26T06:45:08.340Z",
     "description": "A portable version of LEGO Island (1997)",
     "homepage": null,
     "license": "LGPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-19T05:44:35.000Z",
+    "pushed_at": "2026-12-25T23:32:55.000Z",
     "archived": false
   }
 }

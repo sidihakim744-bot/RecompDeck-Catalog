@@ -1,7 +1,7 @@
 {
   "repository": "gabbycat4/DD2Recomp",
-  "etag": "W/\"42ec0e634deeaf36857f13f806c465909d696320f7871705ad4b08167ccd48b4\"",
-  "fetched_at": "2026-12-25T06:54:30.663Z",
+  "etag": "W/\"e89e8b829d7a1c7f467edef5bccb354b7bdeb7c8e27e8f438c89ed67726257e0\"",
+  "fetched_at": "2026-12-26T06:43:35.154Z",
   "tag_name": "v1.2.0",
   "name": "Double Dragon II Recompiled v1.2.0: easy on the eyes",
   "published_at": "2026-12-20T09:06:31.000Z",
@@ -16,13 +16,22 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"31d32338cd7e235214c4a64d3ab1884017d2963562d96ea468e3ea1b954a5ab4\"",
-    "fetched_at": "2026-12-19T06:40:52.438Z",
-    "description": "Double Dragon II (NES) recompiled for PC: smooth scrolling, character glide, 180/240 Hz, no flicker",
+    "etag": "W/\"c7e12bb0b0c47b5f8466eb41d359cbcf2e7451da6bc552acc9398e544e20d105\"",
+    "fetched_at": "2026-12-26T06:43:35.154Z",
+    "description": "Double Dragon II (NES) recompiled for Linux: 240 pictures a second, still softening for LED/LCD monitors, soft camera, gliding characters, no sprite flicker. Easy on the eyes. AppImage. Bring your own ROM.",
     "homepage": null,
     "license": null,
-    "topics": [],
-    "pushed_at": "2026-12-03T12:03:51.000Z",
+    "topics": [
+      "accessibility",
+      "appimage",
+      "double-dragon",
+      "high-refresh-rate",
+      "linux",
+      "nes",
+      "recompilation",
+      "static-recompilation"
+    ],
+    "pushed_at": "2026-12-20T09:06:31.000Z",
     "archived": false
   }
 }

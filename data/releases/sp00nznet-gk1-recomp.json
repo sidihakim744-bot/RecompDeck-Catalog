@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/gk1-recomp",
-  "etag": "W/\"53137449c91797c3dc4f8fe7da21966dc6b4f0e151b25c0a82a9b6c9b49b9b75\"",
-  "fetched_at": "2026-12-25T06:58:52.069Z",
+  "etag": "W/\"e534b971c926cea64a1bb8716b78323a82c70ee4a68c6a48ccee26e1d7beb7c2\"",
+  "fetched_at": "2026-12-26T06:53:36.768Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-11-21T02:56:54.000Z",
@@ -16,14 +16,15 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"9fdcbc69282e76e6e944af7222a20117b16bd933008a3722e96658ab774b6bf4\"",
-    "fetched_at": "2026-12-19T06:51:57.825Z",
-    "description": "Static recompilation of Gabriel Knight: Sins of the Fathers (DOS CD, 1993): Sierra's SCI interpreter lifted to native code with pcrecomp",
+    "etag": "W/\"df44c147462004289350a1bba0710eafdc849db8868b0811d14d01a7cf961613\"",
+    "fetched_at": "2026-12-26T06:53:36.768Z",
+    "description": "Gabriel Knight: Sins of the Fathers (Sierra, 1993) statically recompiled to native C with pcrecomp: the bookshop on day 1 works. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
       "adventure-game",
       "dos",
+      "game-preservation",
       "pcrecomp",
       "recompilation",
       "reverse-engineering",
@@ -31,7 +32,7 @@
       "sierra",
       "static-recompilation"
     ],
-    "pushed_at": "2026-11-28T20:20:40.000Z",
+    "pushed_at": "2026-12-25T23:10:06.000Z",
     "archived": false
   }
 }

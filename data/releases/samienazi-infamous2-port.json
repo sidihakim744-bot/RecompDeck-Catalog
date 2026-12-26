@@ -1,30 +1,30 @@
 {
   "repository": "SamiEnazi/infamous2-port",
-  "etag": "W/\"aefdf31a610560f75a2edc9992c4c9a96411f7c0b5088685d1603b71cdd4dd8b\"",
-  "fetched_at": "2026-12-25T06:58:23.879Z",
-  "tag_name": "v0.7.2",
-  "name": "v0.7.2: a game folder unpacked for mods installs again",
-  "published_at": "2026-12-24T01:34:35.000Z",
+  "etag": "W/\"64ac16caf1b0487db8efff0d4a4a17f389ba1302b69089bc7e03f148955affc2\"",
+  "fetched_at": "2026-12-26T06:52:33.142Z",
+  "tag_name": "v0.7.5",
+  "name": "v0.7.5: three more guns, a rifle, a ray gun and a sniper",
+  "published_at": "2026-12-26T03:48:28.000Z",
   "assets": [
     {
-      "name": "inFAMOUS2-port-v0.7.2-Windows-x64.zip",
-      "size": 45755421,
-      "digest": "sha256:ddd085696067275652707da7f5490a5c4ae9d442b231545977b77716ef90b39c",
-      "browser_download_url": "https://github.com/SamiEnazi/infamous2-port/releases/download/v0.7.2/inFAMOUS2-port-v0.7.2-Windows-x64.zip",
+      "name": "inFAMOUS2-port-v0.7.5-Windows-x64.zip",
+      "size": 50301991,
+      "digest": "sha256:fc5241dfb2d21288516a89c143662c8cf8760adf384016555b507a8147437d25",
+      "browser_download_url": "https://github.com/SamiEnazi/infamous2-port/releases/download/v0.7.5/inFAMOUS2-port-v0.7.5-Windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "inFAMOUS2-port-v0.7.2-Linux-x64.zip",
-      "size": 45758443,
-      "digest": "sha256:8e071743c344aaa5aa35a372bb18ed99669ffb3c47d0d7c34f674937390fa5d1",
-      "browser_download_url": "https://github.com/SamiEnazi/infamous2-port/releases/download/v0.7.2/inFAMOUS2-port-v0.7.2-Linux-x64.zip",
+      "name": "inFAMOUS2-port-v0.7.5-Linux-x64.zip",
+      "size": 50305015,
+      "digest": "sha256:f7dd83603d55bc2b5fdd958f077358abb4219ed51dcf12214dd3c52458e0b894",
+      "browser_download_url": "https://github.com/SamiEnazi/infamous2-port/releases/download/v0.7.5/inFAMOUS2-port-v0.7.5-Linux-x64.zip",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"bb63fecb88d56fe96759a8e7e5b03a6bc8c28c4aa2343ea77426f6b7da050aea\"",
-    "fetched_at": "2026-12-19T06:50:46.728Z",
+    "etag": "W/\"c6260f7e7aae215f815109e902e050b1bb030eccfc5c6b0fb52e1990fcb60cba\"",
+    "fetched_at": "2026-12-26T06:52:33.142Z",
     "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
     "homepage": null,
     "license": "MIT",
@@ -37,7 +37,7 @@
       "vulkan",
       "windows"
     ],
-    "pushed_at": "2026-12-16T17:54:49.000Z",
+    "pushed_at": "2026-12-26T03:55:07.000Z",
     "archived": false
   }
 }

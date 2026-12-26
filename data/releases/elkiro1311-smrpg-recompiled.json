@@ -1,30 +1,30 @@
 {
   "repository": "ElKiro1311/smrpg-recompiled",
-  "etag": "W/\"71e7cbcd57e1e09e786d9599ae0993daf5069a4a04678e13354c45570f1abc8c\"",
-  "fetched_at": "2026-12-25T06:54:10.911Z",
-  "tag_name": "0.70.0-beta",
-  "name": "0.70.0-beta: stereoscopic 3D, jump with the talk button, and shorter stops while loading",
-  "published_at": "2026-12-22T09:20:16.000Z",
+  "etag": "W/\"7a6b8f0044e0dc667e360ef65a89a45eec91888db17fe863bf6a4cbe331e5459\"",
+  "fetched_at": "2026-12-26T06:42:48.144Z",
+  "tag_name": "0.71.1-beta",
+  "name": "0.71.1-beta: the log says who holds the graphics memory",
+  "published_at": "2026-12-26T05:31:16.000Z",
   "assets": [
     {
-      "name": "SMRPG-Recomp-0.70.0-beta-Windows-x64.zip",
-      "size": 178506715,
-      "digest": "sha256:6ad31d3e3058d466453a7f4632fe0150988b19e42703af6fdf5df6eb18a285a4",
-      "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.70.0-beta/SMRPG-Recomp-0.70.0-beta-Windows-x64.zip",
+      "name": "SMRPG-Recomp-0.71.1-beta-Windows-x64.zip",
+      "size": 178562369,
+      "digest": "sha256:dace1e6478d9ea290c307b1e4cb1f989722559cccee575847a4fc89fc1f0676f",
+      "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.71.1-beta/SMRPG-Recomp-0.71.1-beta-Windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "SMRPG-Recomp-0.70.0-beta-Linux-x64.AppImage",
-      "size": 118094328,
-      "digest": "sha256:5f59bb8f4714a623a16c388a68421eb00416d6fb483292525beeb3e6ddbfd117",
-      "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.70.0-beta/SMRPG-Recomp-0.70.0-beta-Linux-x64.AppImage",
+      "name": "SMRPG-Recomp-0.71.1-beta-Linux-x64.AppImage",
+      "size": 118123000,
+      "digest": "sha256:700466bbfab2a4d53dc7ef538171564ec646300232f74fed461f17288a55029a",
+      "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.71.1-beta/SMRPG-Recomp-0.71.1-beta-Linux-x64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"ad8bead6c184feffac57c8ed7e8045018edbce503236a2389a22d0bd7adceeab\"",
-    "fetched_at": "2026-12-19T06:39:59.786Z",
+    "etag": "W/\"df5ab7d4487dd1aa162e8c9c03882076f58d89d6cf338ca797fd69d9f6bad4fd\"",
+    "fetched_at": "2026-12-26T06:42:48.144Z",
     "description": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
     "homepage": null,
     "license": "MIT",
@@ -35,7 +35,7 @@
       "vulkan",
       "windows"
     ],
-    "pushed_at": "2026-12-18T22:17:25.000Z",
+    "pushed_at": "2026-12-26T05:28:40.000Z",
     "archived": false
   }
 }

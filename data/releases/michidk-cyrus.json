@@ -1,30 +1,30 @@
 {
   "repository": "michidk/cyrus",
-  "etag": "W/\"2931c408defbce2c9d44155c2431cb57c16d96933654df54e18c265248bd28da\"",
-  "fetched_at": "2026-12-25T06:56:32.059Z",
-  "tag_name": "v1.14.0",
-  "name": "1.14.0",
-  "published_at": "2026-12-22T12:01:07.000Z",
+  "etag": "W/\"e3160fd35db4b44c8fc9b92f77e509b5f1d2e877e31a82771b96b3b79b7ec15f\"",
+  "fetched_at": "2026-12-26T06:48:13.126Z",
+  "tag_name": "v1.14.3",
+  "name": "1.14.3",
+  "published_at": "2026-12-26T00:00:17.000Z",
   "assets": [
     {
       "name": "cyrus-raytracing-x86_64-pc-windows-msvc.zip",
-      "size": 64296747,
-      "digest": "sha256:7235709d1e2d632e8dedde405e2a0a89452b0fa77bc734e4464286aeaf546f86",
-      "browser_download_url": "https://github.com/michidk/cyrus/releases/download/v1.14.0/cyrus-raytracing-x86_64-pc-windows-msvc.zip",
+      "size": 64371621,
+      "digest": "sha256:0a9747379ee2914c81d6c35f19a844df420b3cf426694eb8245cdb7751efb7db",
+      "browser_download_url": "https://github.com/michidk/cyrus/releases/download/v1.14.3/cyrus-raytracing-x86_64-pc-windows-msvc.zip",
       "platform": "windows"
     },
     {
       "name": "cyrus-raytracing-x86_64-unknown-linux-gnu.tar.gz",
-      "size": 85643925,
-      "digest": "sha256:fa8876c037b9fa9222363d12aef7cfa67173aa823f69dff79b173229dd7f991f",
-      "browser_download_url": "https://github.com/michidk/cyrus/releases/download/v1.14.0/cyrus-raytracing-x86_64-unknown-linux-gnu.tar.gz",
+      "size": 85581941,
+      "digest": "sha256:921a5236b1eaef60377258822ab9797553eadebb81d0ef80b3b747b124831429",
+      "browser_download_url": "https://github.com/michidk/cyrus/releases/download/v1.14.3/cyrus-raytracing-x86_64-unknown-linux-gnu.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"6feed91fa27d296034622f52d26315d7162c3526633312b3b000ab934988ac86\"",
-    "fetched_at": "2026-12-19T06:45:57.903Z",
+    "etag": "W/\"435c5e94fc5bafd4fe14eed7343b5210cc3370f94be7f099913b3e262468aac8\"",
+    "fetched_at": "2026-12-26T06:48:13.126Z",
     "description": "The Elder Scrolls Adventures: Redguard (1998), rebuilt in Rust and Bevy.",
     "homepage": "https://michidk.github.io/cyrus/",
     "license": "MIT",
@@ -38,7 +38,7 @@
       "rust",
       "the-elder-scrolls"
     ],
-    "pushed_at": "2026-12-19T04:27:51.000Z",
+    "pushed_at": "2026-12-25T21:05:31.000Z",
     "archived": false
   }
 }

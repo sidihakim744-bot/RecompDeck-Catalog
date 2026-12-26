@@ -1,28 +1,36 @@
 {
   "repository": "artem03r/spawn-demon-recomp",
-  "etag": "W/\"dc6c9e0da2b45f1a69f24e899225bd066013b26a8917b3d2651334d549d1884d\"",
-  "fetched_at": "2026-12-25T06:52:44.175Z",
-  "tag_name": "v0.1.2",
-  "name": "v0.1.2 — Per-Pixel OIT Skyboxes, VS Portrait Fix, Camera Zoom & Unlock All",
-  "published_at": "2026-12-20T14:00:22.000Z",
+  "etag": "W/\"7e9f8d664f0837c74e80ee6dde283257685e8a89f1670c641bacf04591583268\"",
+  "fetched_at": "2026-12-26T06:39:24.087Z",
+  "tag_name": "v0.1.3",
+  "name": "v0.1.3 — OIT Pool Expansion (Issue #7), Resize Fix & 100% Static Table Coverage",
+  "published_at": "2026-12-25T19:32:16.000Z",
   "assets": [
     {
-      "name": "spawn-recomp-v0.1.2-win64.zip",
-      "size": 17348850,
-      "digest": "sha256:e5b66e6de6f482a12e0a10b30e0a5d3c94d6387f8f6d3bca2ac955b3430bc1b0",
-      "browser_download_url": "https://github.com/artem03r/spawn-demon-recomp/releases/download/v0.1.2/spawn-recomp-v0.1.2-win64.zip",
+      "name": "spawn-recomp-v0.1.3-win64.zip",
+      "size": 17409619,
+      "digest": "sha256:a41c7005a89a9af4e12555c1b4c3a715e109557717d102e29129833afb4fc3d8",
+      "browser_download_url": "https://github.com/artem03r/spawn-demon-recomp/releases/download/v0.1.3/spawn-recomp-v0.1.3-win64.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"808216f64a01a8cb413df8e64632be58873cc9eeb9dd6423a1127a5055326e74\"",
-    "fetched_at": "2026-12-18T16:56:52.007Z",
-    "description": "Clean-room static recompilation of Spawn: In the Demon's Hand (Dreamcast) for Windows x64, built on dreamcomp.",
+    "etag": "W/\"e29dff910f698a0947d7fecbb05ef2a872df8b07591cc005a5b7bcaaca3eecdd\"",
+    "fetched_at": "2026-12-26T06:39:24.087Z",
+    "description": "Native PC port of Spawn: In the Demon's Hand (Dreamcast, USA T1216N) — widescreen, HD Vulkan rendering, twin-stick & mouse aim, 60 FPS.",
     "homepage": null,
     "license": "GPL-2.0",
-    "topics": [],
-    "pushed_at": "2026-12-18T14:31:00.000Z",
+    "topics": [
+      "dreamcast",
+      "dreamcomp",
+      "pc-port",
+      "recomplauncher",
+      "spawn",
+      "static-recompilation",
+      "vulkan"
+    ],
+    "pushed_at": "2026-12-25T20:35:56.000Z",
     "archived": false
   }
 }

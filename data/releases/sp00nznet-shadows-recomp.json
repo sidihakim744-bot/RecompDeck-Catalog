@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/shadows-recomp",
   "etag": null,
-  "fetched_at": "2026-12-25T06:58:54.812Z",
+  "fetched_at": "2026-12-26T06:53:42.428Z",
   "tag_name": "v0.1.0-alpha.1",
   "name": "v0.1.0-alpha.1",
   "published_at": "2026-10-19T21:50:37.000Z",
@@ -30,13 +30,22 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"8527c54b046632be93b377e19b8b74b027bf3ce9fb52c91079b4dfc0f2924b62\"",
-    "fetched_at": "2026-12-19T06:52:04.639Z",
-    "description": "Star Wars: Shadows of the Empire (1997 PC), statically recompiled with pcrecomp: modern controls, F10 menu, widescreen",
+    "etag": "W/\"284e2e659a6df12b8e1ea171e9bdfe114cd7f758c33bd884f1af145cd6cb6fff\"",
+    "fetched_at": "2026-12-26T06:53:42.428Z",
+    "description": "Star Wars: Shadows of the Empire (LucasArts, 1997) statically recompiled to native C with pcrecomp: Hoth plays, with a pad. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
-    "topics": [],
-    "pushed_at": "2026-10-28T06:40:06.000Z",
+    "topics": [
+      "action-game",
+      "game-preservation",
+      "lucasarts",
+      "pcrecomp",
+      "recompilation",
+      "star-wars",
+      "static-recompilation",
+      "win32"
+    ],
+    "pushed_at": "2026-12-25T23:10:21.000Z",
     "archived": false
   }
 }

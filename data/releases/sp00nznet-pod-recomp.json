@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/pod-recomp",
-  "etag": "W/\"761ee206a5f250fc538204a1c48a4f657054ca943e0810cabdc5b0161571f51d\"",
-  "fetched_at": "2026-12-25T06:58:53.502Z",
+  "etag": "W/\"941cebb91e1ee9668f444b57b75184eb4a28684440f31a8d4c3e20a312d7761a\"",
+  "fetched_at": "2026-12-26T06:53:39.949Z",
   "tag_name": "v0.1.0",
   "name": "POD Gold recomp v0.1.0",
   "published_at": "2026-11-03T06:49:29.000Z",
@@ -16,19 +16,21 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"ef41dd0e2ebf4dc8daedde58b6bd1aec9a7fcf39d7e537a4995bdc46f3684da8\"",
-    "fetched_at": "2026-12-19T06:52:01.718Z",
-    "description": "Static recompilation of POD Gold (Ubi Soft, 1997): the MMX build, PODMMX.EXE, lifted to C with pcrecomp and running on a current PC. Bring your own disc.",
+    "etag": "W/\"6da4974f374cca3c1ca31cf7b0f2f31c773b7c0c2a4c645429b8017b444e7bf3\"",
+    "fetched_at": "2026-12-26T06:53:39.949Z",
+    "description": "POD Gold (Ubi Soft, 1997) statically recompiled to native C with pcrecomp: plays through to a race of your own, no CD music. Bring your own copy.",
     "homepage": null,
     "license": "MIT",
     "topics": [
-      "decompilation",
       "game-preservation",
       "mmx",
       "pcrecomp",
       "pod",
+      "racing",
+      "recompilation",
       "static-recompilation",
-      "ubisoft"
+      "ubisoft",
+      "win32"
     ],
     "pushed_at": "2026-11-03T06:47:52.000Z",
     "archived": false

@@ -1,35 +1,35 @@
 {
   "repository": "Hero88go/melee-unlocked",
-  "etag": "W/\"38fd1cefabe00b5f807158b04c434e973604048633a8f6a7f75a3d071932a100\"",
-  "fetched_at": "2026-12-25T06:54:54.970Z",
-  "tag_name": "v1.1.11",
-  "name": "Melee Unlocked 1.1.11",
-  "published_at": "2026-12-23T19:37:40.000Z",
+  "etag": "W/\"6961003c98abe7ac7d8ead8a9fab955ca3022b3ad702b469979cfaf05f1880c4\"",
+  "fetched_at": "2026-12-26T06:44:32.050Z",
+  "tag_name": "v1.1.14",
+  "name": "Melee Unlocked 1.1.14",
+  "published_at": "2026-12-25T23:47:04.000Z",
   "assets": [
     {
-      "name": "MeleeUnlocked-1.1.11-win64.zip",
-      "size": 184633980,
-      "digest": "sha256:af3b64ea3431d13d60af486262d916b2e81073b5be850d6bfc45bec88a3aaf2c",
-      "browser_download_url": "https://github.com/Hero88go/melee-unlocked/releases/download/v1.1.11/MeleeUnlocked-1.1.11-win64.zip",
+      "name": "MeleeUnlocked-1.1.14-win64.zip",
+      "size": 184754025,
+      "digest": "sha256:24bd40695913719a2b6d2bab82eda6d840348e8181c27086214faa9aac8a7963",
+      "browser_download_url": "https://github.com/Hero88go/melee-unlocked/releases/download/v1.1.14/MeleeUnlocked-1.1.14-win64.zip",
       "platform": "windows"
     },
     {
-      "name": "MeleeUnlocked-1.1.11-linux-x86_64.tar.gz",
-      "size": 151053105,
-      "digest": "sha256:45e60446b42687ff8a6028b99e187c1e24094bbe2e25416c8a45ce45b1512779",
-      "browser_download_url": "https://github.com/Hero88go/melee-unlocked/releases/download/v1.1.11/MeleeUnlocked-1.1.11-linux-x86_64.tar.gz",
+      "name": "MeleeUnlocked-1.1.14-linux-x86_64.tar.gz",
+      "size": 151220257,
+      "digest": "sha256:4e9147f1a49a5d08a2d420be92f8c7afe5036b9b20a06aed67bd26d1d038c101",
+      "browser_download_url": "https://github.com/Hero88go/melee-unlocked/releases/download/v1.1.14/MeleeUnlocked-1.1.14-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"a5272f01877726b2b33be7e76fc4c1a65625021b20781bb428cff38e47ed4c4c\"",
-    "fetched_at": "2026-12-19T06:41:54.739Z",
-    "description": "Super Smash Bros. Melee as a true Source Port for Windows and Linux: compiled natively from its decompiled C source, no emulation, unlocked FPS, Slippi and YouGame rollback online (Ranked, Unranked, Friends, Doubles, Squad Strike). A Static Recomp engine is included. Version 1.0. Bring your own NTSC 1.02 ISO.",
+    "etag": "W/\"4e02279267072382664f307b6cdd2d098c0ba65aec3a45e6120e436b8311dc19\"",
+    "fetched_at": "2026-12-26T06:44:32.050Z",
+    "description": "Super Smash Bros. Melee as a true Source Port for Windows, Mac and Linux: compiled natively from its decompiled C source, no emulation, unlocked FPS, Slippi and YouGame rollback online (Ranked, Unranked, Friends, Doubles, Squad Strike). A Static Recomp engine is included. Version 1.1. Bring your own NTSC 1.02 ISO.",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-19T04:11:52.000Z",
+    "pushed_at": "2026-12-25T23:47:04.000Z",
     "archived": false
   }
 }

@@ -1,7 +1,7 @@
 {
   "repository": "sp00nznet/ut99-recomp",
-  "etag": "W/\"ef74145bc0626621a01bf452170be906bf0045a323da9cc8482911b069f6a217\"",
-  "fetched_at": "2026-12-25T06:58:55.958Z",
+  "etag": "W/\"45e3062718ddf4ceb9834363c4786ecae77d5cff2ab05b48508550fe074fbaf6\"",
+  "fetched_at": "2026-12-26T06:53:44.776Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-10-22T10:28:59.000Z",
@@ -16,17 +16,21 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"7cbeedf7f21872e6c257a43b37611ecf0d79ce54b434698df951a685d7ce0d15\"",
-    "fetched_at": "2026-12-19T06:52:07.203Z",
-    "description": "Static recompilation of Unreal Tournament (Epic, 1999; Steam v436) to native C, headed for a modern makeover: its own presenter, widescreen, a modern render device. Built on pcrecomp.",
+    "etag": "W/\"dc32c6de899a01b9d01cedde3cab11d1e50da4c845a0d066c2aaf9715ebd992d\"",
+    "fetched_at": "2026-12-26T06:53:44.776Z",
+    "description": "Unreal Tournament (Epic Games, 1999) statically recompiled to native C with pcrecomp: playable in widescreen, server included. Bring your own copy.",
     "homepage": null,
     "license": null,
     "topics": [
+      "fps",
+      "game-preservation",
+      "pcrecomp",
+      "recompilation",
       "remaster",
-      "reverse-engineering",
       "static-recompilation",
       "unreal-engine",
-      "unreal-tournament"
+      "unreal-tournament",
+      "win32"
     ],
     "pushed_at": "2026-11-03T17:39:44.000Z",
     "archived": false

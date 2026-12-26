@@ -1,30 +1,30 @@
 {
   "repository": "againrom/againrom-engine",
-  "etag": "W/\"e099bb179118f0ac88c047b5ceefe46e57e042fd3522fd78590026ddc3273036\"",
-  "fetched_at": "2026-12-25T06:52:13.909Z",
-  "tag_name": "v0.179.0",
-  "name": "Againrom 0.179.0",
-  "published_at": "2026-12-24T16:18:20.000Z",
+  "etag": "W/\"8c751493c40a52f5229e2c9271c9749d5d2f62e30f980ddb51cefb94b4752a53\"",
+  "fetched_at": "2026-12-26T06:38:13.561Z",
+  "tag_name": "v0.180.0",
+  "name": "Againrom 0.180.0",
+  "published_at": "2026-12-25T18:09:55.000Z",
   "assets": [
     {
-      "name": "againrom-0.179.0-windows-amd64.zip",
-      "size": 57570490,
-      "digest": "sha256:a949fc6a9cffbb5f104467ffbbc0f7a2211b3cd179cda2ef09142b6281f76fc6",
-      "browser_download_url": "https://github.com/againrom/againrom-engine/releases/download/v0.179.0/againrom-0.179.0-windows-amd64.zip",
+      "name": "againrom-0.180.0-windows-amd64.zip",
+      "size": 34698186,
+      "digest": "sha256:86cf799624e2ab1a315491407a0d37829f0cd6904bb911a064b862b5cf75fbd1",
+      "browser_download_url": "https://github.com/againrom/againrom-engine/releases/download/v0.180.0/againrom-0.180.0-windows-amd64.zip",
       "platform": "windows"
     },
     {
-      "name": "againrom-0.179.0-linux-x86_64.tar.gz",
-      "size": 54867863,
-      "digest": "sha256:9e1c77edc19305d64ee500bf2ff4191805f0ab24e12dc91db93982a45ec2d461",
-      "browser_download_url": "https://github.com/againrom/againrom-engine/releases/download/v0.179.0/againrom-0.179.0-linux-x86_64.tar.gz",
+      "name": "againrom-0.180.0-linux-x86_64.tar.gz",
+      "size": 32884006,
+      "digest": "sha256:3a4d24ebd33b07e3e3358bf16e3b10222e19b6f2b93cdb9868f9a95da9e1ecbb",
+      "browser_download_url": "https://github.com/againrom/againrom-engine/releases/download/v0.180.0/againrom-0.180.0-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"f5b80d366c0711f40646ff720b32d37d30b9f472f9f43874b6108aa1ba196fe8\"",
-    "fetched_at": "2026-12-19T06:34:58.226Z",
+    "etag": "W/\"cc3830f16ce511cb69beaeda226fe0995cb8b8cf87caa09f1b031919c0ab47ef\"",
+    "fetched_at": "2026-12-26T06:38:13.561Z",
     "description": "Open source Rage of Mages engine implementation",
     "homepage": "https://againrom.com/",
     "license": "GPL-3.0",
@@ -44,7 +44,7 @@
       "reverse-engineering",
       "rpg"
     ],
-    "pushed_at": "2026-12-19T05:47:41.000Z",
+    "pushed_at": "2026-12-25T21:46:52.000Z",
     "archived": false
   }
 }

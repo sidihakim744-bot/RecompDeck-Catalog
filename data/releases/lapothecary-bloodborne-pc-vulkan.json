@@ -1,30 +1,30 @@
 {
   "repository": "lapothecary/bloodborne-pc-vulkan",
-  "etag": "W/\"2ac486bc6b0f6c1976d6264ec9f4a9bca10ed988bb63964e776fb49859cea1c6\"",
-  "fetched_at": "2026-12-25T06:55:57.985Z",
+  "etag": "W/\"2435a6539082ebc9a296d12e1cfb05134ea0b208287da575a7b92f910c4a814e\"",
+  "fetched_at": "2026-12-26T06:46:56.133Z",
   "tag_name": "v1.3.7",
   "name": "Bloodborne PC Vulkan v1.3.7",
   "published_at": "2026-12-23T17:48:27.000Z",
   "assets": [
     {
       "name": "bloodborne-pc-vulkan-windows-x86_64-prebuilt.zip",
-      "size": 159950598,
-      "digest": "sha256:c587677fa3db67a0cffd1a153316a3f936c104a20bdfd0920bf838d4e5990f49",
+      "size": 159981209,
+      "digest": "sha256:59225c2887f3b5ebb7b34611963ed749ecaf328c7e4f45bc980f3f62784161b4",
       "browser_download_url": "https://github.com/lapothecary/bloodborne-pc-vulkan/releases/download/v1.3.7/bloodborne-pc-vulkan-windows-x86_64-prebuilt.zip",
       "platform": "windows"
     },
     {
       "name": "bloodborne-pc-vulkan-linux-x86_64-prebuilt.tar.gz",
-      "size": 152297212,
-      "digest": "sha256:f4c3582fdc207acece4376c9bda6c0c9f36a49039447c5c6dc8ca8d4bdd6fe14",
+      "size": 152343822,
+      "digest": "sha256:a2fa61bc4025b033ec7e75096de868ef760a919e2fadbd228b7a0c702632853c",
       "browser_download_url": "https://github.com/lapothecary/bloodborne-pc-vulkan/releases/download/v1.3.7/bloodborne-pc-vulkan-linux-x86_64-prebuilt.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"2a21932027d45d6ee9d6ffa0c35ff347c3ab70414f0fe0afec7fe6cfba288bb6\"",
-    "fetched_at": "2026-12-18T16:57:26.447Z",
+    "etag": "W/\"b85ddbe7019cc8dbd849e033a72003a2aa92605c9d33e1e3d5b92735a114de0a\"",
+    "fetched_at": "2026-12-26T06:46:56.133Z",
     "description": "Heavily optimized Bloodborne (v1.09) for Windows & Linux: runs on 2 GB+ VRAM, ~1.3s respawns, near-zero stutter & unlocked FPS. Custom C++20 Vulkan 1.3 renderer with 152 native shaders, Seamless Co-op, Offline Chalice Glyphs, DLAA/DLSS/FSR/XeSS, HDR10, PCSS/SSGI, Enhanced XPBD cloth, live PC menus & God Menu. Bring your own dump.",
     "homepage": null,
     "license": null,
@@ -50,7 +50,7 @@
       "vulkan",
       "windows-gaming"
     ],
-    "pushed_at": "2026-12-18T14:52:25.000Z",
+    "pushed_at": "2026-12-26T05:08:59.000Z",
     "archived": false
   }
 }

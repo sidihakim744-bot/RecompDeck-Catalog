@@ -1,30 +1,30 @@
 {
   "repository": "yozander2009-stack/Metroid-Dread-Recomp",
-  "etag": "W/\"7c20c6e48a4a49f64fd63893c8275b27d77fa8c26fa14e92d439dc653ff7962b\"",
-  "fetched_at": "2026-12-25T07:00:26.657Z",
-  "tag_name": "v0.7.0",
-  "name": "v0.7.0",
-  "published_at": "2026-12-13T16:22:45.000Z",
+  "etag": "W/\"1958452b988ea73766d17818382c7d24928189a0e2766d651ceff4914aa066cf\"",
+  "fetched_at": "2026-12-26T06:57:07.453Z",
+  "tag_name": "v0.8.0",
+  "name": "v0.8.0",
+  "published_at": "2026-12-25T23:32:54.000Z",
   "assets": [
     {
-      "name": "MetroidDread-PC-v0.7.0-Windows-x64.zip",
-      "size": 152711885,
-      "digest": "sha256:9c73075fb7b8022209e43f76f4dc7759137cf39480fa3c51814b5e6a0dfb434d",
-      "browser_download_url": "https://github.com/yozander2009-stack/Metroid-Dread-Recomp/releases/download/v0.7.0/MetroidDread-PC-v0.7.0-Windows-x64.zip",
+      "name": "MetroidDread-PC-v0.8.0-Windows-x64.zip",
+      "size": 155294467,
+      "digest": "sha256:3c00c861966bd0d0084eff7099709fd150cb798cbc0bc5bb45b3e773739ba91f",
+      "browser_download_url": "https://github.com/yozander2009-stack/Metroid-Dread-Recomp/releases/download/v0.8.0/MetroidDread-PC-v0.8.0-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Metroid_Dread-x86_64.AppImage",
-      "size": 155703800,
-      "digest": "sha256:bcc72fdf033d4479235e3abc0182145639685a3aa186d4102c187a0f11ab01aa",
-      "browser_download_url": "https://github.com/yozander2009-stack/Metroid-Dread-Recomp/releases/download/v0.7.0/Metroid_Dread-x86_64.AppImage",
+      "size": 158104056,
+      "digest": "sha256:cff9ea341dc2c45fcf9a81841b2fef47221dbf324627d1a14ac3a72614486036",
+      "browser_download_url": "https://github.com/yozander2009-stack/Metroid-Dread-Recomp/releases/download/v0.8.0/Metroid_Dread-x86_64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"56db6551ccc8ea98f9c92414c02b41d257a433ff75ee9bc2e10fb090240e2655\"",
-    "fetched_at": "2026-12-19T06:55:53.016Z",
+    "etag": "W/\"6546b28b97466c0ba9b977e63825811e0be8d5099d1e182c50aaab89e16eb8dc\"",
+    "fetched_at": "2026-12-26T06:57:07.453Z",
     "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
     "homepage": null,
     "license": "Apache-2.0",
@@ -38,7 +38,7 @@
       "steam-deck",
       "vulkan"
     ],
-    "pushed_at": "2026-12-19T03:06:42.000Z",
+    "pushed_at": "2026-12-26T01:13:57.000Z",
     "archived": false
   }
 }

@@ -1,35 +1,35 @@
 {
   "repository": "ThemeParkWorldDecomp/tpw-port",
-  "etag": "W/\"002f7a893df92180f1d99577c00e89f3f488199c7a28af5a6f3317df93ece06f\"",
-  "fetched_at": "2026-12-25T06:59:31.143Z",
-  "tag_name": "v0.6.5",
-  "name": "STP/TPW Launcher 0.6.5",
-  "published_at": "2026-11-29T00:53:55.000Z",
+  "etag": "W/\"29fcc39f0baa238b616a01ef27eacf2413c71bbd9f9f81cc6a08e991932dc468\"",
+  "fetched_at": "2026-12-26T06:55:09.517Z",
+  "tag_name": "v0.6.6",
+  "name": "STP/TPW Launcher 0.6.6",
+  "published_at": "2026-12-25T21:15:28.000Z",
   "assets": [
     {
-      "name": "STP-TPW-Launcher-0.6.5-windows-x64.zip",
-      "size": 8127452,
-      "digest": "sha256:6d9e98b8f8aafe3987e4913da57a08f06fb3a81a37ca6e4d327a018ffcb1fcb0",
-      "browser_download_url": "https://github.com/ThemeParkWorldDecomp/tpw-port/releases/download/v0.6.5/STP-TPW-Launcher-0.6.5-windows-x64.zip",
+      "name": "STP-TPW-Launcher-0.6.6-windows-x64.zip",
+      "size": 8127448,
+      "digest": "sha256:a9f4d69af4333519c36bcdc598cbfc5b70bda6df1948cd427ce57b17d8b21230",
+      "browser_download_url": "https://github.com/ThemeParkWorldDecomp/tpw-port/releases/download/v0.6.6/STP-TPW-Launcher-0.6.6-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "STP-TPW-Launcher-0.6.5-x86_64.AppImage",
+      "name": "STP-TPW-Launcher-0.6.6-x86_64.AppImage",
       "size": 9165304,
-      "digest": "sha256:4a4f82130dea592ec0f58c6574b9480697f8f15217d2970a38136f741623d027",
-      "browser_download_url": "https://github.com/ThemeParkWorldDecomp/tpw-port/releases/download/v0.6.5/STP-TPW-Launcher-0.6.5-x86_64.AppImage",
+      "digest": "sha256:f2632faea700f079756c1029c07855b6c8f428c8f68b66119c24ebe93ecde47a",
+      "browser_download_url": "https://github.com/ThemeParkWorldDecomp/tpw-port/releases/download/v0.6.6/STP-TPW-Launcher-0.6.6-x86_64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"d47031237e89804c5ce1ce368ca1ac4a0bceeb0332a1c82132c44104ddf2cff7\"",
-    "fetched_at": "2026-12-19T06:53:42.180Z",
+    "etag": "W/\"3e6b2688b8f6bc1d3581e2d83a7e0b4d4a7e97a99088bd1f6a222f7d15c1ec57\"",
+    "fetched_at": "2026-12-26T06:55:09.517Z",
     "description": "Sim Theme Park (AKA Theme Park World, 1999) playable port for Apple Silicon Macs and 64-bit Windows: host platform layer, launcher and the port's fixes over the tpw-decomp submodule (100% of functions translated).",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-11-29T03:24:40.000Z",
+    "pushed_at": "2026-12-26T06:28:30.000Z",
     "archived": false
   }
 }

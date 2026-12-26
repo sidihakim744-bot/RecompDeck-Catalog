@@ -1,37 +1,37 @@
 {
   "repository": "PauloUbirajara/asuras-wrath-recomp",
-  "etag": "W/\"f55ed488fd5ea2a65361ae5de474783f5669e34b06593952f936a1f80a699d63\"",
-  "fetched_at": "2026-12-25T06:57:40.907Z",
-  "tag_name": "v0.5.0",
-  "name": "v0.5.0　🎅",
-  "published_at": "2026-12-25T01:00:38.000Z",
+  "etag": "W/\"eadaa1b8cb469ac210a5461cb3d0d0499fff1ac2be220f573d60869aa890ddf5\"",
+  "fetched_at": "2026-12-26T06:50:52.758Z",
+  "tag_name": "v0.5.1",
+  "name": "v0.5.1　🎅",
+  "published_at": "2026-12-25T19:44:52.000Z",
   "assets": [
     {
-      "name": "asuras-wrath-recomp-dd84614-windows-x86_64.zip",
-      "size": 55698736,
-      "digest": "sha256:b97a40bb3e787b4ea2a8f5c5f677055b9f72f5f800b5f29bd0ae90558ae08069",
-      "browser_download_url": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/download/v0.5.0/asuras-wrath-recomp-dd84614-windows-x86_64.zip",
+      "name": "asuras-wrath-recomp-36d3c11-windows-x86_64.zip",
+      "size": 55704276,
+      "digest": "sha256:55fa0493eb87070ef125c40844a080f715877b963f342f2ac7c55fc2393840ea",
+      "browser_download_url": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/download/v0.5.1/asuras-wrath-recomp-36d3c11-windows-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "asuras-wrath-recomp-dd84614-linux-x86_64.tar.gz",
-      "size": 58773090,
-      "digest": "sha256:01b3772efc5d0fe65d690b06a7d51d93dc5a1aeaa605122292b18771c027eacf",
-      "browser_download_url": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/download/v0.5.0/asuras-wrath-recomp-dd84614-linux-x86_64.tar.gz",
+      "name": "asuras-wrath-recomp-36d3c11-linux-x86_64.tar.gz",
+      "size": 58782475,
+      "digest": "sha256:f03acc6558a2f2e1ee12efff4d81d4e62f7d53ac55f31c0cc55914cc23433d81",
+      "browser_download_url": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/download/v0.5.1/asuras-wrath-recomp-36d3c11-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "asuras-wrath-recomp-dd84614-android-x86_64.apk",
-      "size": 72170085,
-      "digest": "sha256:5507438b4386dd98704d212abd1f7de1efbe2f21153da41099aa7bd2a768442f",
-      "browser_download_url": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/download/v0.5.0/asuras-wrath-recomp-dd84614-android-x86_64.apk",
+      "name": "asuras-wrath-recomp-36d3c11-android-x86_64.apk",
+      "size": 72210125,
+      "digest": "sha256:ba597d6302955236da7a916aca843d1d1609e6827a4fef2d46bc55b5f2a863e3",
+      "browser_download_url": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/download/v0.5.1/asuras-wrath-recomp-36d3c11-android-x86_64.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"d3cc66f891adbe1fa4e480af0a7821a1e9d7a3235419da804166995294ed23d6\"",
-    "fetched_at": "2026-12-19T06:48:53.971Z",
+    "etag": "W/\"36f57328393d3e522175742a06f79b44536fde8dc809420d9750d746adb7e12d\"",
+    "fetched_at": "2026-12-26T06:50:52.758Z",
     "description": "Recomp of Asura's Wrath using RexGlue for PC. Supported on Windows, Linux and Android (dlc support, wip)",
     "homepage": null,
     "license": "MIT",
@@ -42,7 +42,7 @@
       "rexglue-recomp",
       "xbox360"
     ],
-    "pushed_at": "2026-12-17T23:45:13.000Z",
+    "pushed_at": "2026-12-25T19:44:52.000Z",
     "archived": false
   }
 }

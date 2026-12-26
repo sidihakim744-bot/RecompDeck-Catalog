@@ -1,37 +1,37 @@
 {
   "repository": "neuromancer/wc2-re",
-  "etag": "W/\"dad39121fc201bdaa3e429238d478a6b1634ae2c53efa82aae24fb0a42fc0c8e\"",
-  "fetched_at": "2026-12-25T06:57:02.004Z",
-  "tag_name": "v1.0.0-rc6",
-  "name": "v1.0.0-rc6",
-  "published_at": "2026-12-22T14:12:18.000Z",
+  "etag": "W/\"299373657ca254b5d1a961fd62a9caa18531d0716afa1334baa5b0546de6a8c5\"",
+  "fetched_at": "2026-12-26T06:49:24.412Z",
+  "tag_name": "v1.0.0-rc7",
+  "name": "v1.0.0-rc7",
+  "published_at": "2026-12-25T08:10:20.000Z",
   "assets": [
     {
-      "name": "wc2-re-v1.0.0-rc6-windows-x86_64-sdl2.zip",
-      "size": 12766523,
-      "digest": "sha256:88d9477c802be8e02b557ecd06f184772d2c3802c47fa837cf6446b6b392c053",
-      "browser_download_url": "https://github.com/neuromancer/wc2-re/releases/download/v1.0.0-rc6/wc2-re-v1.0.0-rc6-windows-x86_64-sdl2.zip",
+      "name": "wc2-re-v1.0.0-rc7-windows-x86_64-sdl2.zip",
+      "size": 12770957,
+      "digest": "sha256:0c0a28908a27d6ee0b7d4b127045cdc405e94c36be20552df2bf84367b23f65c",
+      "browser_download_url": "https://github.com/neuromancer/wc2-re/releases/download/v1.0.0-rc7/wc2-re-v1.0.0-rc7-windows-x86_64-sdl2.zip",
       "platform": "windows"
     },
     {
-      "name": "wc2-re-v1.0.0-rc6-linux-x86_64-sdl2.zip",
-      "size": 17242479,
-      "digest": "sha256:75ddc9df0d4903ef076c1ea1954d7df1911002cb3409deeae01b294476c767c2",
-      "browser_download_url": "https://github.com/neuromancer/wc2-re/releases/download/v1.0.0-rc6/wc2-re-v1.0.0-rc6-linux-x86_64-sdl2.zip",
+      "name": "wc2-re-v1.0.0-rc7-linux-x86_64-sdl2.zip",
+      "size": 17244914,
+      "digest": "sha256:62992c141849c09f41ae8ba87c0fe0d79f03a44e91947ca835819aba56e788c5",
+      "browser_download_url": "https://github.com/neuromancer/wc2-re/releases/download/v1.0.0-rc7/wc2-re-v1.0.0-rc7-linux-x86_64-sdl2.zip",
       "platform": "linux"
     },
     {
-      "name": "wc2-re-v1.0.0-rc6-macos-arm64-sdl2.zip",
-      "size": 10909613,
-      "digest": "sha256:05add61f3409a2aa461aa921e5bc1855d5d7cd30e145888b8bb3ed04d6fddaaa",
-      "browser_download_url": "https://github.com/neuromancer/wc2-re/releases/download/v1.0.0-rc6/wc2-re-v1.0.0-rc6-macos-arm64-sdl2.zip",
+      "name": "wc2-re-v1.0.0-rc7-macos-arm64-sdl2.zip",
+      "size": 10909757,
+      "digest": "sha256:dfdcb46e2bb3b792e6f44193ddbca27c2f4cd25a52fce4ecd8ea3f79ea8e4884",
+      "browser_download_url": "https://github.com/neuromancer/wc2-re/releases/download/v1.0.0-rc7/wc2-re-v1.0.0-rc7-macos-arm64-sdl2.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"db5db0d3973ec9b5d6b7956f5de3bd24a6ea786be4a9ade1079aaf3e2cb2abd9\"",
-    "fetched_at": "2026-12-19T06:47:15.727Z",
+    "etag": "W/\"18ab7a4f1aaeaa6495a800f871cde2710f537320d20d207e60c240c394cabc37\"",
+    "fetched_at": "2026-12-26T06:49:24.412Z",
     "description": "Wing Commander 2 source reconstruction and SDL2 port",
     "homepage": null,
     "license": "GPL-3.0",
@@ -41,7 +41,7 @@
       "source-code-recovery",
       "wing-commander"
     ],
-    "pushed_at": "2026-12-08T11:52:11.000Z",
+    "pushed_at": "2026-12-25T07:43:54.000Z",
     "archived": false
   }
 }

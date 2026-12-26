@@ -1,24 +1,24 @@
 {
   "repository": "ablindingnight/nice-crash",
-  "etag": "W/\"f3db3b301497bea903b436eec62f03506e1bd1095f4a977f45675d6d44c5c18c\"",
-  "fetched_at": "2026-12-25T06:52:11.227Z",
-  "tag_name": "v0.6.0",
-  "name": "Nice Crash v0.6.0",
-  "published_at": "2026-12-24T17:17:03.000Z",
+  "etag": "W/\"d5f0aa96f393a7faec999b7dbcd081bd956f1b0a70e9be7fccd833304144a741\"",
+  "fetched_at": "2026-12-26T06:38:07.744Z",
+  "tag_name": "v0.6.2",
+  "name": "Nice Crash v0.6.2",
+  "published_at": "2026-12-25T18:57:31.000Z",
   "assets": [
     {
-      "name": "NiceCrash-v0.6.0-windows-x64.zip",
-      "size": 47035967,
-      "digest": "sha256:4599b285870762a506adb60c7759912b839c1fb34206409d48d32ac6dbba6a3e",
-      "browser_download_url": "https://github.com/ablindingnight/nice-crash/releases/download/v0.6.0/NiceCrash-v0.6.0-windows-x64.zip",
+      "name": "NiceCrash-v0.6.2-windows-x64.zip",
+      "size": 47112953,
+      "digest": "sha256:a1f7c4de5300ff6ee207f136431b9abab701ac9f29c40812e6e754d26e73fe37",
+      "browser_download_url": "https://github.com/ablindingnight/nice-crash/releases/download/v0.6.2/NiceCrash-v0.6.2-windows-x64.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"f5798f7157fbc9ec5fc0f56536cd7bf01ba032930f5c93e24232dcf94d947bae\"",
-    "fetched_at": "2026-12-18T16:56:45.492Z",
-    "description": "Unofficial native PC port of Excite Truck (Wii), built from the matching decompilation. Bring your own disc: no game files included.",
+    "etag": "W/\"dd63bc06f369f7d4e6f4f927cd666839c43064560aaf04aa0107608152c137d8\"",
+    "fetched_at": "2026-12-26T06:38:07.744Z",
+    "description": "Unofficial native source port of Excite Truck (Wii), built from a full matching decompilation: the game's own code, rebuilt for PC. Bring your own disc: no game files included.",
     "homepage": "https://github.com/ablindingnight/nice-crash/releases",
     "license": "CC0-1.0",
     "topics": [
@@ -28,9 +28,10 @@
       "native-port",
       "pc-port",
       "port",
+      "source-port",
       "wii"
     ],
-    "pushed_at": "2026-12-18T04:41:45.000Z",
+    "pushed_at": "2026-12-25T19:11:57.000Z",
     "archived": false
   }
 }

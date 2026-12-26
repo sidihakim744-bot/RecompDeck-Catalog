@@ -1,44 +1,44 @@
 {
   "repository": "HAB3X/OpenOutbreak",
-  "etag": "W/\"6efe004b81901a50a8e1f822333c8ec273d43429aef71595ac030af89b74e6ba\"",
-  "fetched_at": "2026-12-25T06:54:50.842Z",
-  "tag_name": "v0.2.0",
-  "name": "OpenOutbreak 0.3.0 test build 1 (replaces the 0.2.0 downloads)",
-  "published_at": "2026-12-01T02:10:55.000Z",
+  "etag": "W/\"9fde455c0179cfcef3efc1db5e4d0db0420e8cc8b6f446ceda754aa87313b279\"",
+  "fetched_at": "2026-12-26T06:44:21.849Z",
+  "tag_name": "v0.01-beta",
+  "name": "OpenOutbreak 0.01 beta edition",
+  "published_at": "2026-12-26T03:05:00.000Z",
   "assets": [
     {
-      "name": "OpenOutbreak-0.3.0-test1-Windows-x64.zip",
-      "size": 77497564,
-      "digest": "sha256:4eed38608d05dd94e6dd0b7f9848a277edc360b469d3833e29977670e01d7713",
-      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.2.0/OpenOutbreak-0.3.0-test1-Windows-x64.zip",
+      "name": "OpenOutbreak-0.01-beta-Windows-x64.zip",
+      "size": 78398905,
+      "digest": "sha256:fee74d18693c7efbc699e6173dea8eb9d542eacd44fc28d379ad1e3d76e28344",
+      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.01-beta/OpenOutbreak-0.01-beta-Windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "OpenOutbreak-0.3.0-test1-Linux-arm64.tar.gz",
-      "size": 27266678,
-      "digest": "sha256:7eadd736801327db806cb95d5d92500915339effb4b9522ff97fc700a2739f33",
-      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.2.0/OpenOutbreak-0.3.0-test1-Linux-arm64.tar.gz",
+      "name": "OpenOutbreak-0.01-beta-Linux-arm64.tar.gz",
+      "size": 28177184,
+      "digest": "sha256:c6292a91580bd794349b71f69db25d2647a436d5d18da17505137e0176bfbe02",
+      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.01-beta/OpenOutbreak-0.01-beta-Linux-arm64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "OpenOutbreak-0.3.0-test1-Linux-x86_64.tar.gz",
-      "size": 28010731,
-      "digest": "sha256:e17765954895f8bc93aad2709b2eb4ddd42752d29943891783ce0178a51cae8e",
-      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.2.0/OpenOutbreak-0.3.0-test1-Linux-x86_64.tar.gz",
+      "name": "OpenOutbreak-0.01-beta-Linux-x86_64.tar.gz",
+      "size": 28832019,
+      "digest": "sha256:9f5f05e91898c4399eb71e9107e33fcf4077afc89021d93295ac38ec8ba647a7",
+      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.01-beta/OpenOutbreak-0.01-beta-Linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "OpenOutbreak-0.3.0-test1-macOS.zip",
-      "size": 116676417,
-      "digest": "sha256:00da19643111c8c210688f2554ac656f6d5fc4c54f6020beae9c12723a2f6885",
-      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.2.0/OpenOutbreak-0.3.0-test1-macOS.zip",
+      "name": "OpenOutbreak-0.01-beta-macOS.zip",
+      "size": 117269444,
+      "digest": "sha256:87ab5381774e0c3055be0a79778b6ee690737c01bb0f3582da47c76e78dc092e",
+      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.01-beta/OpenOutbreak-0.01-beta-macOS.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"1fc556d222a0663e1c56ffed66923971be37ef1feab0d49b792fbc52bdeb4520\"",
-    "fetched_at": "2026-12-18T16:57:23.283Z",
+    "etag": "W/\"3d3ae65b366d375eb57d3d2afccc4b3644443b21c445ac5886c25f053ad7c941\"",
+    "fetched_at": "2026-12-26T06:44:21.849Z",
     "description": "Resident Evil Outbreak File 1 & File 2 (Biohazard Outbreak) native PC port for Windows, macOS (Apple Silicon and Intel) and Linux. Recompiled from PS2, not emulated, English, online play.",
     "homepage": "https://github.com/HAB3X/Biohazard-Outbreak-PC/releases/latest",
     "license": null,
@@ -60,7 +60,7 @@
       "static-recompilation",
       "windows"
     ],
-    "pushed_at": "2026-12-17T23:30:32.000Z",
+    "pushed_at": "2026-12-26T03:04:59.000Z",
     "archived": false
   }
 }

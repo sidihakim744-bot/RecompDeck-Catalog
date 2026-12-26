@@ -1,30 +1,30 @@
 {
   "repository": "denzi-gh/crashwoc-nuworld",
-  "etag": "W/\"ca9298697102be544ace2f46343678647c3f82ba7aa1afe63f4afbda0777ef01\"",
-  "fetched_at": "2026-12-25T06:53:46.579Z",
-  "tag_name": "v0.11.3",
-  "name": "CrashWOC: NuWorld v0.11.3 BETA",
-  "published_at": "2026-12-11T07:09:18.000Z",
+  "etag": "W/\"53aaf1cf48b22de80da405f9d4140d92ea6ae046684ca52f2a3710ab7dbea6df\"",
+  "fetched_at": "2026-12-26T06:41:51.365Z",
+  "tag_name": "v0.12.0",
+  "name": "CrashWOC: NuWorld v0.12.0 BETA",
+  "published_at": "2026-12-25T22:55:49.000Z",
   "assets": [
     {
-      "name": "CrashWOC-NuWorld-v0.11.3-windows-x64.zip",
-      "size": 6384255,
-      "digest": "sha256:041fec58f9c8fe1f6926cd4f3591f0b7325cf99541cf54b77d85f55bfe81ec00",
-      "browser_download_url": "https://github.com/denzi-gh/crashwoc-nuworld/releases/download/v0.11.3/CrashWOC-NuWorld-v0.11.3-windows-x64.zip",
+      "name": "CrashWOC-NuWorld-v0.12.0-windows-x64.zip",
+      "size": 5889529,
+      "digest": "sha256:d370e0b7b8205d056a69d608fcc2c9dbc4010bfaf5a86999d6bb3c81b3fa6fc2",
+      "browser_download_url": "https://github.com/denzi-gh/crashwoc-nuworld/releases/download/v0.12.0/CrashWOC-NuWorld-v0.12.0-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "CrashWOC-NuWorld-v0.11.3-linux-x86_64.tar.gz",
-      "size": 7340747,
-      "digest": "sha256:486e66da3605bd2ed2f1f7f18da10e65e9fd836e0744dbc88f08bb006b6ba11c",
-      "browser_download_url": "https://github.com/denzi-gh/crashwoc-nuworld/releases/download/v0.11.3/CrashWOC-NuWorld-v0.11.3-linux-x86_64.tar.gz",
+      "name": "CrashWOC-NuWorld-v0.12.0-linux-x86_64.tar.gz",
+      "size": 6859261,
+      "digest": "sha256:1229ff8a5691fdd7f0a46440683d51339be8fd1d19d11dabfff51b9b23943aab",
+      "browser_download_url": "https://github.com/denzi-gh/crashwoc-nuworld/releases/download/v0.12.0/CrashWOC-NuWorld-v0.12.0-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"5136bcb9146a4f5ff96351909fe1b62548b4bbddc2111011e9ae209a477e757c\"",
-    "fetched_at": "2026-12-19T06:38:56.417Z",
+    "etag": "W/\"b7cd1b2a73e0c8d57bb8d3c8d50d2aa96672e694f379dae8da05bfdb997beb8c\"",
+    "fetched_at": "2026-12-26T06:41:51.365Z",
     "description": "Native PC port of Crash Bandicoot: The Wrath of Cortex, built on its decompilation",
     "homepage": "https://discord.gg/kmCPpW4KvJ",
     "license": "GPL-3.0",
@@ -36,10 +36,11 @@
       "pc-port",
       "ps2",
       "sdl3",
+      "source-port",
       "windows",
       "wrath-of-cortex"
     ],
-    "pushed_at": "2026-12-15T16:58:07.000Z",
+    "pushed_at": "2026-12-25T22:29:43.000Z",
     "archived": false
   }
 }

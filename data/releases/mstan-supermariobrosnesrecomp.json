@@ -1,35 +1,35 @@
 {
   "repository": "mstan/SuperMarioBrosNESRecomp",
-  "etag": "W/\"de24aa040b1c98e61e6baa999b38cbc37444cf1f7cc3a218f5127e6b6ffd6aff\"",
-  "fetched_at": "2026-12-25T06:56:49.215Z",
-  "tag_name": "v1.12.15",
-  "name": "Super Mario Bros. Recomp v1.12.15",
-  "published_at": "2026-12-02T21:24:42.000Z",
+  "etag": "W/\"9ef94b6dfc7225ff8f1202086f1c3f9e3f8f7884fffc6b06193612253ab4e3c8\"",
+  "fetched_at": "2026-12-26T06:48:54.408Z",
+  "tag_name": "v1.12.16",
+  "name": "Super Mario Bros. Recomp v1.12.16",
+  "published_at": "2026-12-25T17:45:57.000Z",
   "assets": [
     {
       "name": "SuperMarioBrosRecomp-windows-x64.zip",
-      "size": 34479366,
-      "digest": "sha256:71ea26e1154f722d85d4718a6b84c118a9a9b925a1c6421da8d86eb2bfd99805",
-      "browser_download_url": "https://github.com/mstan/SuperMarioBrosNESRecomp/releases/download/v1.12.15/SuperMarioBrosRecomp-windows-x64.zip",
+      "size": 34930009,
+      "digest": "sha256:463010e39c51a510a5e0bd660787692cbd9f317173fab07749955fa9592104f5",
+      "browser_download_url": "https://github.com/mstan/SuperMarioBrosNESRecomp/releases/download/v1.12.16/SuperMarioBrosRecomp-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "SuperMarioBrosRecomp-linux-1.12.15-x86_64.AppImage",
-      "size": 34761208,
-      "digest": "sha256:619128a56b4d3657be495884dc9b09e3be2ccf311e937c376900015dc62f9a0e",
-      "browser_download_url": "https://github.com/mstan/SuperMarioBrosNESRecomp/releases/download/v1.12.15/SuperMarioBrosRecomp-linux-1.12.15-x86_64.AppImage",
+      "name": "SuperMarioBrosRecomp-linux-1.12.16-x86_64.AppImage",
+      "size": 38951416,
+      "digest": "sha256:121d0bb172af3e05e20a205a4d0683edcac8468e09e5281cbe1defe27bcbe0a8",
+      "browser_download_url": "https://github.com/mstan/SuperMarioBrosNESRecomp/releases/download/v1.12.16/SuperMarioBrosRecomp-linux-1.12.16-x86_64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"b6210626dacca0ed12aa6e08cf1b99d27bb8b211916e6e30bd3557fe88201d5b\"",
-    "fetched_at": "2026-12-19T06:46:43.110Z",
+    "etag": "W/\"6bce17281cd0af9c2c99fa06f2b47b2fab6c171d587e886ef52dbc3215da207f\"",
+    "fetched_at": "2026-12-26T06:48:54.408Z",
     "description": "Super Mario Bros. recompiled for the NES using nesrecomp · Part of the R.A.I.D. community",
     "homepage": "https://discord.gg/Ad9BwSzctP",
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-17T15:21:33.000Z",
+    "pushed_at": "2026-12-25T17:45:57.000Z",
     "archived": false
   }
 }
