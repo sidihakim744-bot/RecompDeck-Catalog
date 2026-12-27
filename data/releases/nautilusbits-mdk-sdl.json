@@ -1,37 +1,30 @@
 {
   "repository": "nautilusbits/mdk-sdl",
-  "etag": "W/\"2cfccce199076859141609481c14fb1062011f5f3fd7fe34d8c1e7f7ec4af4b8\"",
-  "fetched_at": "2026-12-26T06:49:14.737Z",
-  "tag_name": "v2.0.0",
-  "name": "v2.0.0",
-  "published_at": "2026-11-21T18:53:27.000Z",
+  "etag": "W/\"fc8af02a1dbc70ef33364519b08a3dedbaf49027f6b9ac59625d4a2b4cb2668c\"",
+  "fetched_at": "2026-12-27T06:43:31.726Z",
+  "tag_name": "v2.1.0",
+  "name": "MDK 2.1.0",
+  "published_at": "2026-12-27T01:33:34.000Z",
   "assets": [
     {
       "name": "mdk-win-x64.zip",
-      "size": 3242037,
-      "digest": "sha256:2d0d776ab2ee53164f15367b359413d0a66a28a9c57490429812999562703c83",
-      "browser_download_url": "https://github.com/nautilusbits/mdk-sdl/releases/download/v2.0.0/mdk-win-x64.zip",
+      "size": 4619058,
+      "digest": "sha256:8d9c76b214468507b2bc901bb7b28aec5bfb8e4e70758140d02073a9c8c4c5b6",
+      "browser_download_url": "https://github.com/nautilusbits/mdk-sdl/releases/download/v2.1.0/mdk-win-x64.zip",
       "platform": "windows"
     },
     {
       "name": "mdk-linux-x64.tar.gz",
-      "size": 3136397,
-      "digest": "sha256:45bb02cebb833de8f408d718a9c9d2f4c0d329f4be62f89cc613d6930ec1cc67",
-      "browser_download_url": "https://github.com/nautilusbits/mdk-sdl/releases/download/v2.0.0/mdk-linux-x64.tar.gz",
+      "size": 4212880,
+      "digest": "sha256:2df007155e50283e83901b20326e68af82f1fc0dde277c59597fbda56e8fd445",
+      "browser_download_url": "https://github.com/nautilusbits/mdk-sdl/releases/download/v2.1.0/mdk-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "mdk-osx-arm64.zip",
-      "size": 2714968,
-      "digest": "sha256:858a5db8d11b786485634656e2219300ac38eccc10ceb0980f7bf3cef959b59e",
-      "browser_download_url": "https://github.com/nautilusbits/mdk-sdl/releases/download/v2.0.0/mdk-osx-arm64.zip",
-      "platform": "macos"
-    },
-    {
       "name": "mdk-android.apk",
-      "size": 15634881,
-      "digest": "sha256:99fc6dc2448efd2bd3df37470129523af99e7943e8238c6f78687e57a484d54c",
-      "browser_download_url": "https://github.com/nautilusbits/mdk-sdl/releases/download/v2.0.0/mdk-android.apk",
+      "size": 11310105,
+      "digest": "sha256:7639c1aedbae4265af8db6a50d9412206376a23709289014a165bff0037c72e4",
+      "browser_download_url": "https://github.com/nautilusbits/mdk-sdl/releases/download/v2.1.0/mdk-android.apk",
       "platform": "android"
     }
   ],

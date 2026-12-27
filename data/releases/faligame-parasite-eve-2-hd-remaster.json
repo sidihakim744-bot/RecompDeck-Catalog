@@ -1,24 +1,31 @@
 {
   "repository": "faligame/Parasite-Eve-2-HD-Remaster",
-  "etag": "W/\"f26d2eb43afc4734976e8621d65cc1237d2f80b8230813da20f18fc25575d19f\"",
-  "fetched_at": "2026-12-26T06:43:10.281Z",
-  "tag_name": "v0.1.1",
-  "name": "Parasite Eve II HD Remaster 0.1.1 (beta)",
-  "published_at": "2026-12-20T19:57:57.000Z",
+  "etag": "W/\"b10cf32f1e70a740ee4db4177dc632acfb59c842017dd734252421aa9f0e5cfe\"",
+  "fetched_at": "2026-12-27T06:41:11.407Z",
+  "tag_name": "v0.3.6",
+  "name": "Parasite Eve II HD Remaster 0.3.6 (beta)",
+  "published_at": "2026-12-26T21:30:25.000Z",
   "assets": [
     {
-      "name": "ParasiteEve2HD-0.1.1-win64.zip",
-      "size": 23230787,
-      "digest": "sha256:042b61f6af618a93df32f1722f682eddbba0bfabdbe5f1e71d180ab7ba202fcf",
-      "browser_download_url": "https://github.com/faligame/Parasite-Eve-2-HD-Remaster/releases/download/v0.1.1/ParasiteEve2HD-0.1.1-win64.zip",
+      "name": "ParasiteEve2HD-0.3.6-win64.zip",
+      "size": 52325185,
+      "digest": "sha256:6f8aed4126e2795bf88885c91d55e96b0f8a94b987e38a565da89d6ee4a5dd11",
+      "browser_download_url": "https://github.com/faligame/Parasite-Eve-2-HD-Remaster/releases/download/v0.3.6/ParasiteEve2HD-0.3.6-win64.zip",
       "platform": "windows"
     },
     {
-      "name": "ParasiteEve2HD-0.1.1-linux-x86_64.AppImage",
-      "size": 24730104,
-      "digest": "sha256:c63c03fa68ee529ffa5d0c7781bf22b3f70a608b1cfcba9f9b6366b26fd8acc6",
-      "browser_download_url": "https://github.com/faligame/Parasite-Eve-2-HD-Remaster/releases/download/v0.1.1/ParasiteEve2HD-0.1.1-linux-x86_64.AppImage",
+      "name": "ParasiteEve2HD-0.3.6-linux-x86_64.AppImage",
+      "size": 61729272,
+      "digest": "sha256:95c513314178940e97fdb3c4edf66f75c3900bb1770b387dea1c52607f62d2e2",
+      "browser_download_url": "https://github.com/faligame/Parasite-Eve-2-HD-Remaster/releases/download/v0.3.6/ParasiteEve2HD-0.3.6-linux-x86_64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "ParasiteEve2HD-0.3.6-macos-universal.zip",
+      "size": 93761896,
+      "digest": "sha256:b75b731c41ce19ec90a398374bb8e3d2036fe2100121f6729accc8f042844a8f",
+      "browser_download_url": "https://github.com/faligame/Parasite-Eve-2-HD-Remaster/releases/download/v0.3.6/ParasiteEve2HD-0.3.6-macos-universal.zip",
+      "platform": "macos"
     }
   ],
   "source": "github-api",

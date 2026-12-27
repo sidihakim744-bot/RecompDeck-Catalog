@@ -1,44 +1,44 @@
 {
   "repository": "sawtoothcurtis/OpenXIII",
-  "etag": "W/\"71ba0fb3acad706f2bd8ff26acd26ab9f19a336beab6fbdb61cbe4df444e4c84\"",
-  "fetched_at": "2026-12-26T06:52:47.974Z",
-  "tag_name": "v0.1.12",
-  "name": "OpenXIII 0.1.12",
-  "published_at": "2026-12-17T21:10:21.000Z",
+  "etag": "W/\"2babdb78ffc152b2e3627d4a64353515297eae542d91e387025fc18c1dc7f4d3\"",
+  "fetched_at": "2026-12-27T06:44:54.244Z",
+  "tag_name": "v0.1.13",
+  "name": "OpenXIII 0.1.13",
+  "published_at": "2026-12-26T20:21:15.000Z",
   "assets": [
     {
       "name": "OpenXIII-Classic-windows.zip",
-      "size": 9384087,
-      "digest": "sha256:2ff890569a30cc0d7218c0a7b661cb234e6d007bd973bf7e9f2bd2e5f39f0f6f",
-      "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.12/OpenXIII-Classic-windows.zip",
+      "size": 9387890,
+      "digest": "sha256:a90965c6f3d48b1eabcb81f5dd92850e62ccca44c200be68903c714be2ac144f",
+      "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.13/OpenXIII-Classic-windows.zip",
       "platform": "windows"
     },
     {
       "name": "OpenXIII-Enhanced-windows.zip",
-      "size": 13134946,
-      "digest": "sha256:d1dd6c717e5b5d339fe1c6ebc5b9765cdb2520a99296be7364353958bebd5242",
-      "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.12/OpenXIII-Enhanced-windows.zip",
+      "size": 13142785,
+      "digest": "sha256:f94e65063c96ebba9900f16cbb250fc2faa87140c4602fb1c80f4229ed879bb1",
+      "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.13/OpenXIII-Enhanced-windows.zip",
       "platform": "windows"
     },
     {
       "name": "OpenXIII-Classic-android.apk",
-      "size": 32655858,
-      "digest": "sha256:6fa2264ca148c8c50775a4e00c2dad129c4e98e492b6697342deb9c4a6ce8653",
-      "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.12/OpenXIII-Classic-android.apk",
+      "size": 32685166,
+      "digest": "sha256:67a66b6d0263742968991bc23b4e3a12eadab17660ee54506ca57402ce33da8a",
+      "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.13/OpenXIII-Classic-android.apk",
       "platform": "android"
     },
     {
       "name": "OpenXIII-Enhanced-android.apk",
-      "size": 45424944,
-      "digest": "sha256:3f828ded15997afcdc271d5721c3c0325aac69100bee0586c80c2673742fc451",
-      "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.12/OpenXIII-Enhanced-android.apk",
+      "size": 45432408,
+      "digest": "sha256:d6dec5c2c572593542ecc3204cbed53519054b944ab17fb9f4d684dd40201ddc",
+      "browser_download_url": "https://github.com/sawtoothcurtis/OpenXIII/releases/download/v0.1.13/OpenXIII-Enhanced-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"4c3069644ec797dd6a15dee83e1cf6795ff17e5b070c3c2b895e0329c9c9811a\"",
-    "fetched_at": "2026-12-20T06:44:00.227Z",
+    "etag": "W/\"e79d55d0546d6a94ecb0a0e08cc98891cf0833ea3c8f5ee6fc1e4f3ce75b4f66\"",
+    "fetched_at": "2026-12-27T06:44:54.244Z",
     "description": "Open-source reimplementation of XIII (2003), reverse-engineered from the original PC game. Windows and Android. Requires the original game.",
     "homepage": null,
     "license": "GPL-3.0",
@@ -54,7 +54,7 @@
       "xiii-android",
       "xiii-game"
     ],
-    "pushed_at": "2026-12-17T21:11:17.000Z",
+    "pushed_at": "2026-12-26T20:22:49.000Z",
     "archived": false
   }
 }

@@ -1,7 +1,7 @@
 {
   "repository": "Wyrelade/DW2-PC",
   "etag": "W/\"a55fa52ea51c5eeed1e1e9f69754d06e764d3e091a26c5c1b5d58525fb16a205\"",
-  "fetched_at": "2026-12-26T06:56:52.229Z",
+  "fetched_at": "2026-12-27T06:46:31.744Z",
   "tag_name": "v1.0.0-beta",
   "name": "DW2-PC v1.0.0-beta",
   "published_at": "2026-10-15T20:47:23.000Z",
@@ -31,5 +31,10 @@
     "topics": [],
     "pushed_at": "2026-10-15T20:47:15.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2026-12-27T06:46:31.744Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }

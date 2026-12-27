@@ -1,17 +1,24 @@
 {
   "repository": "mstan/MetroidPrimeHuntersRecomp",
-  "etag": "W/\"015397006485551679202af40b23d9b0c1570e693269e7fae8a4b8ad294479fb\"",
-  "fetched_at": "2026-12-26T06:48:50.113Z",
-  "tag_name": "v0.8.4",
-  "name": "Metroid Prime Hunters v0.8.4",
-  "published_at": "2026-12-25T06:32:11.000Z",
+  "etag": "W/\"17c929137359b5911146b17e4d8f1db1f05d9382107e73c9a1b4345de8014bf0\"",
+  "fetched_at": "2026-12-27T06:43:22.765Z",
+  "tag_name": "v0.8.7",
+  "name": "Metroid Prime Hunters v0.8.7",
+  "published_at": "2026-12-26T21:04:48.000Z",
   "assets": [
     {
-      "name": "MetroidPrimeHuntersRecomp-windows-x64-v0.8.4.zip",
-      "size": 100878179,
-      "digest": "sha256:dad9f6babee637358e5ec9780e04de0590aebca56a837d2c4b79612a6bc24801",
-      "browser_download_url": "https://github.com/mstan/MetroidPrimeHuntersRecomp/releases/download/v0.8.4/MetroidPrimeHuntersRecomp-windows-x64-v0.8.4.zip",
+      "name": "MetroidPrimeHuntersRecomp-windows-x64-v0.8.7.zip",
+      "size": 101148989,
+      "digest": "sha256:0ab44e381b66061bb55359df8e4d6ed5a0ac2c754c58c80abb1240572d752f05",
+      "browser_download_url": "https://github.com/mstan/MetroidPrimeHuntersRecomp/releases/download/v0.8.7/MetroidPrimeHuntersRecomp-windows-x64-v0.8.7.zip",
       "platform": "windows"
+    },
+    {
+      "name": "MetroidPrimeHuntersRecomp-linux-v0.8.7-x86_64.AppImage",
+      "size": 92166648,
+      "digest": "sha256:11d7c42978a1e3ffe1f32bc755841db4a46dc452920ab22e11d5b75574f40d35",
+      "browser_download_url": "https://github.com/mstan/MetroidPrimeHuntersRecomp/releases/download/v0.8.7/MetroidPrimeHuntersRecomp-linux-v0.8.7-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
   "source": "github-api",
