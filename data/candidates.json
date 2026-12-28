@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T07:10:48.306Z",
+  "generated_at": "2026-12-28T07:12:54.668Z",
   "candidates": [
     {
       "repository": "4lwayz/portwatch-vi",
@@ -423,6 +423,15 @@
       "discovered_at": "2026-12-21T07:10:48.306Z",
       "confidence": 0.7,
       "reason": "GitHub search \"topic:recompilation\" (stars 423). topics: 3ds, 3ds-emulator, cpp, emulation, emulator.",
+      "status": "candidate"
+    },
+    {
+      "repository": "mzzvxm/LARecomp",
+      "provider": "github",
+      "query": "recompilation",
+      "discovered_at": "2026-12-28T07:12:54.668Z",
+      "confidence": 0.6,
+      "reason": "GitHub search \"recompilation\" (stars 1007).",
       "status": "candidate"
     },
     {
