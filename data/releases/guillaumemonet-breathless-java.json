@@ -1,50 +1,37 @@
 {
   "repository": "guillaumemonet/breathless-java",
-  "etag": "W/\"c8fdbe8d1f3020182dcf75f01894131ec60ba0e8295f7a940a23c84421324548\"",
-  "fetched_at": "2026-12-23T06:50:46.735Z",
-  "tag_name": "v0.2.2",
-  "name": "v0.2.2 — Android",
-  "published_at": "2026-11-22T14:05:10.000Z",
+  "etag": "W/\"c013fcf5f7808fdfd0e6d35f69be37844cefe82d470299d6fb52b3cbe23970b2\"",
+  "fetched_at": "2026-12-29T07:08:23.691Z",
+  "tag_name": "v0.4.0",
+  "name": "Breathless 0.4.0 — from the original disks",
+  "published_at": "2026-12-27T14:03:35.000Z",
   "assets": [
     {
-      "name": "breathless-0.2.2-windows-x64.zip",
-      "size": 32426957,
-      "digest": "sha256:35493ef426aff8bc2a9e8bb13b64c8ba11e3caf19c712713c35a6eb1bedcdff4",
-      "browser_download_url": "https://github.com/guillaumemonet/breathless-java/releases/download/v0.2.2/breathless-0.2.2-windows-x64.zip",
-      "platform": "windows"
-    },
-    {
-      "name": "breathless-0.2.2-android.apk",
-      "size": 12464546,
-      "digest": "sha256:48b24138718698fc36a0cf64f621092912c6de803234863cab7d4d3f4033199b",
-      "browser_download_url": "https://github.com/guillaumemonet/breathless-java/releases/download/v0.2.2/breathless-0.2.2-android.apk",
+      "name": "breathless-java-0.4.0-android.apk",
+      "size": 2705444,
+      "digest": "sha256:d6f98dc5d094a1e4488e208b7b5fd8f3988a9e11e353646f657fdb197bdd197a",
+      "browser_download_url": "https://github.com/guillaumemonet/breathless-java/releases/download/v0.4.0/breathless-java-0.4.0-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"9174ad3817d7ed1c104aea4e42f14fc5119d8f88b5b2e12c8e38e7f0e11e0cf0\"",
-    "fetched_at": "2026-12-19T06:41:34.889Z",
-    "description": "Portage en Java / jMonkeyEngine de Breathless (Fields of Vision, 1995), FPS Amiga AGA : raycaster, IA, effets, son et menus reecrits depuis l'assembleur 68k, et verifies contre les donnees d'origine.",
-    "homepage": null,
+    "etag": "W/\"c19650b941228cd3bcf8916b6fabc987cf82d315c5a610b1aad776976c40a523\"",
+    "fetched_at": "2026-12-29T07:08:23.691Z",
+    "description": "Breathless (Fields of Vision, 1995-1996), FPS Amiga AGA, en Java pour PC et Android, à partir des disquettes d'origine (non fournies). Portage de fans non commercial.",
+    "homepage": "https://studio.eloane.fr/en/ports/breathless/",
     "license": null,
     "topics": [
       "amiga",
-      "breathless",
+      "android",
       "fps",
       "game-port",
       "java",
-      "jmonkeyengine",
-      "m68k",
+      "lwjgl",
       "raycaster",
       "retro-gaming"
     ],
-    "pushed_at": "2026-11-24T16:06:31.000Z",
+    "pushed_at": "2026-12-27T14:03:58.000Z",
     "archived": false
-  },
-  "error": {
-    "at": "2026-12-23T06:50:46.735Z",
-    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
-    "status": 404
   }
 }

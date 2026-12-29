@@ -1,7 +1,7 @@
 {
   "repository": "captainj-sparrow/astral-chain-pc-recomp",
   "etag": "W/\"9cacfbe841da3e36b08b2182109ba59cfc34146a66f33931f74748785ade271f\"",
-  "fetched_at": "2026-12-27T06:40:12.191Z",
+  "fetched_at": "2026-12-29T07:06:29.176Z",
   "tag_name": "1.25.1",
   "name": "v1.25.1 - Bugfix update",
   "published_at": "2026-12-02T07:50:16.000Z",
@@ -31,5 +31,10 @@
     "topics": [],
     "pushed_at": "2026-12-04T16:47:31.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2026-12-29T07:06:29.176Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }

@@ -1,22 +1,22 @@
 {
   "repository": "opensoldat/opensoldat",
-  "etag": "W/\"4adc21b7cdaaa2826a619371062bce7ceed464ea315a39a5fcf1a4e0f354e008\"",
-  "fetched_at": "2026-12-27T06:44:00.802Z",
+  "etag": "W/\"2dc4b2124455f1d9b5a820074a4aa5d88529cfd0fb9aeeb84accaf7d91a014fb\"",
+  "fetched_at": "2026-12-29T07:11:42.522Z",
   "tag_name": "continuous",
   "name": "OpenSoldat 1.8 alpha dev build",
-  "published_at": "2024-04-21T15:49:38.000Z",
+  "published_at": "2026-12-28T02:14:41.000Z",
   "assets": [
     {
       "name": "OpenSoldat-win32-x64-1.8.0.zip",
-      "size": 215646650,
-      "digest": null,
+      "size": 266166644,
+      "digest": "sha256:4adc585c496d1600b24a8cf6efd3c76757e86281bbcb66b5a950f7be658c03c3",
       "browser_download_url": "https://github.com/opensoldat/opensoldat/releases/download/continuous/OpenSoldat-win32-x64-1.8.0.zip",
       "platform": "windows"
     },
     {
       "name": "OpenSoldat-linux-x64-1.8.0.zip",
-      "size": 212436540,
-      "digest": null,
+      "size": 246965424,
+      "digest": "sha256:80e71105ea0072946d274f9a291e8c0c456c754136e0f91d36e44f3ab4ffa6b1",
       "browser_download_url": "https://github.com/opensoldat/opensoldat/releases/download/continuous/OpenSoldat-linux-x64-1.8.0.zip",
       "platform": "linux"
     }
