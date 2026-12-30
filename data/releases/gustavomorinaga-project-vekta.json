@@ -1,11 +1,26 @@
 {
   "repository": "gustavomorinaga/project-vekta",
-  "etag": null,
-  "fetched_at": "2026-12-29T07:08:25.628Z",
-  "tag_name": "deps-ffmpeg-9.0.3-vekta1",
-  "name": "deps-ffmpeg-9.0.3-vekta1",
-  "published_at": "2026-12-16T14:42:11.000Z",
-  "assets": [],
+  "etag": "W/\"d69e47293e39103bf75a3debfb5553a0e8d8df749912de1c6c233353a8214c51\"",
+  "fetched_at": "2026-12-30T06:54:53.363Z",
+  "tag_name": "v0.9.0",
+  "name": "v0.9.0",
+  "published_at": "2026-12-29T18:38:33.000Z",
+  "assets": [
+    {
+      "name": "project-vekta-0.9.0-windows.zip",
+      "size": 165536778,
+      "digest": "sha256:fabd8578ae32a0d51c39a3b4c16ae5596820c308ef427db7f593cdb4d638efa4",
+      "browser_download_url": "https://github.com/gustavomorinaga/project-vekta/releases/download/v0.9.0/project-vekta-0.9.0-windows.zip",
+      "platform": "windows"
+    },
+    {
+      "name": "project-vekta-0.9.0-linux.tar.xz",
+      "size": 67252676,
+      "digest": "sha256:ffed70fa62fe1467360916a09db0474e6aeaac52dd032a585d1426731467907b",
+      "browser_download_url": "https://github.com/gustavomorinaga/project-vekta/releases/download/v0.9.0/project-vekta-0.9.0-linux.tar.xz",
+      "platform": "linux"
+    }
+  ],
   "source": "github-api",
   "repository_meta": {
     "etag": "W/\"4623a39b886981238c6f47167e405f9c1f2e8ad8afdb4b7d91d888295d301a4e\"",

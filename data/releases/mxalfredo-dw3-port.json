@@ -1,7 +1,7 @@
 {
   "repository": "MxAlfredo/dw3_port",
   "etag": "W/\"396d2c31f4a7fafb94dbebdd1064591bfc0302bb023e69273aeb23d55ea26fcb\"",
-  "fetched_at": "2026-12-29T07:10:57.145Z",
+  "fetched_at": "2026-12-30T06:56:47.303Z",
   "tag_name": "v2.2.1",
   "name": "DW3 Port 2.2.1",
   "published_at": "2026-12-01T23:42:41.000Z",
@@ -38,5 +38,10 @@
     "topics": [],
     "pushed_at": "2026-12-01T23:42:13.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2026-12-30T06:56:47.303Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }
