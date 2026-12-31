@@ -1,24 +1,31 @@
 {
   "repository": "Indie-Modding-Games/dw-engine",
-  "etag": "W/\"e62eba6c2f3dd44435a1ea7a26fe1b4609b7e05c30d1292255c0b6fc708e3ec5\"",
-  "fetched_at": "2026-12-30T06:55:11.187Z",
-  "tag_name": "v0.9.0-preview.1233",
-  "name": "v0.9.0-preview.1233",
-  "published_at": "2026-12-30T06:37:50.000Z",
+  "etag": "W/\"6e025db293d3bc5a667a4255927a449e21d93f5d9d3efcd8c226680972c57e3a\"",
+  "fetched_at": "2026-12-31T06:56:22.586Z",
+  "tag_name": "v0.9.0-preview.1239",
+  "name": "v0.9.0-preview.1239",
+  "published_at": "2026-12-31T05:48:07.000Z",
   "assets": [
     {
       "name": "dwe-launcher_0.1.35_x64-setup.exe",
       "size": 7452571,
       "digest": "sha256:0214bc9858fded21941a1a3162b2cce7109ae2c8508cc1e550a4d940d35e4d84",
-      "browser_download_url": "https://github.com/Indie-Modding-Games/dw-engine/releases/download/v0.9.0-preview.1233/dwe-launcher_0.1.35_x64-setup.exe",
+      "browser_download_url": "https://github.com/Indie-Modding-Games/dw-engine/releases/download/v0.9.0-preview.1239/dwe-launcher_0.1.35_x64-setup.exe",
       "platform": "windows"
     },
     {
       "name": "dwe-launcher_0.1.35_amd64.AppImage",
       "size": 85400056,
       "digest": "sha256:f53f9a45e5c5579406a3d3aafd28f61444a8413f1ac90913f0a6ba2e300ab284",
-      "browser_download_url": "https://github.com/Indie-Modding-Games/dw-engine/releases/download/v0.9.0-preview.1233/dwe-launcher_0.1.35_amd64.AppImage",
+      "browser_download_url": "https://github.com/Indie-Modding-Games/dw-engine/releases/download/v0.9.0-preview.1239/dwe-launcher_0.1.35_amd64.AppImage",
       "platform": "linux"
+    },
+    {
+      "name": "dwe-launcher_0.1.35_universal.dmg",
+      "size": 12503844,
+      "digest": "sha256:028239ba37fc35fc24d21d2774321a37d027b2de9005151d82afb368d3993a10",
+      "browser_download_url": "https://github.com/Indie-Modding-Games/dw-engine/releases/download/v0.9.0-preview.1239/dwe-launcher_0.1.35_universal.dmg",
+      "platform": "macos"
     }
   ],
   "source": "github-api",

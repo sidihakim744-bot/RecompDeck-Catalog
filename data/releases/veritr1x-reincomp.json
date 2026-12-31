@@ -1,17 +1,24 @@
 {
   "repository": "veritr1x/reincomp",
-  "etag": "W/\"774fbef595d36bfd7de0c15ef8035fb48fbe5c0005edfcf5d0179f9a13c4071d\"",
-  "fetched_at": "2026-12-30T06:59:34.479Z",
-  "tag_name": "v1.16.2",
-  "name": "re[in]comp 1.16.2",
-  "published_at": "2026-12-30T06:57:35.000Z",
+  "etag": "W/\"44c56787bedae1059fa0602c34f81039d4aa94fe38d900698c0435ed759165c1\"",
+  "fetched_at": "2026-12-31T07:00:43.757Z",
+  "tag_name": "v1.16.3",
+  "name": "re[in]comp 1.16.3",
+  "published_at": "2026-12-30T14:42:28.000Z",
   "assets": [
     {
-      "name": "reincomp-toolchain-1.16.2-windows-x86_64.zip",
-      "size": 5159405,
-      "digest": "sha256:d473bf093be167bbb2e5b2666fd65cdea813f700b18266f13b1a6167dd5bf185",
-      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.16.2/reincomp-toolchain-1.16.2-windows-x86_64.zip",
+      "name": "reincomp-toolchain-1.16.3-windows-x86_64.zip",
+      "size": 5159451,
+      "digest": "sha256:c902a7b5193008915c46a1a098375466b9a6e79fc82d0ebef0c8234779a11f38",
+      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.16.3/reincomp-toolchain-1.16.3-windows-x86_64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "reincomp-1.16.3-linux-x64.tar.gz",
+      "size": 969041172,
+      "digest": "sha256:8023b20426674fef12fef40565dfcc71fe7bc54d9f5dbd3561ebf63d489ab61a",
+      "browser_download_url": "https://github.com/veritr1x/reincomp/releases/download/v1.16.3/reincomp-1.16.3-linux-x64.tar.gz",
+      "platform": "linux"
     }
   ],
   "source": "github-api",

@@ -1,7 +1,7 @@
 {
   "repository": "bassobr/Far-Cry-Instincts-Evolution-Recomp",
   "etag": "W/\"d536a360345d582c80b5c28b249c902cd3b7e7b7b319bd98970e8107a99e165d\"",
-  "fetched_at": "2026-12-30T06:53:06.737Z",
+  "fetched_at": "2026-12-31T06:54:21.415Z",
   "tag_name": "v0.1.0",
   "name": "v0.1.0",
   "published_at": "2026-11-16T10:16:53.000Z",
@@ -35,5 +35,10 @@
     ],
     "pushed_at": "2026-11-16T12:21:22.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2026-12-31T06:54:21.415Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }
