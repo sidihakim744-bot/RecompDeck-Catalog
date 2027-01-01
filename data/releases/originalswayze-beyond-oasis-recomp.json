@@ -1,7 +1,7 @@
 {
   "repository": "OriginalSwayze/beyond-oasis-recomp",
   "etag": "W/\"93f55e8da631d9aab896dad2f37e03c7f7944d3d7ade4f202ddfbf56c9f54d49\"",
-  "fetched_at": "2026-12-31T06:58:30.745Z",
+  "fetched_at": "2027-01-01T07:02:47.811Z",
   "tag_name": "v1.10",
   "name": "v1.10",
   "published_at": "2026-12-28T22:21:02.000Z",
@@ -24,5 +24,10 @@
     "topics": [],
     "pushed_at": "2026-12-14T01:42:11.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2027-01-01T07:02:47.811Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }

@@ -1,17 +1,31 @@
 {
   "repository": "tsapZ/ImaginatorsRecomp",
   "etag": null,
-  "fetched_at": "2026-12-31T07:00:31.814Z",
+  "fetched_at": "2027-01-01T07:05:03.501Z",
   "tag_name": "v0.12.0-beta.7",
   "name": "Imaginators Recompiled 0.12.0-beta.7",
   "published_at": "2026-12-30T12:42:27.000Z",
   "assets": [
+    {
+      "name": "ImaginatorsRecompSetup-0.12.0-beta.7.exe",
+      "size": 56834565,
+      "digest": "sha256:35bb2098437339421798066a83ec685279701f6df75a95754af76cb7076729ac",
+      "browser_download_url": "https://github.com/tsapZ/ImaginatorsRecomp/releases/download/v0.12.0-beta.7/ImaginatorsRecompSetup-0.12.0-beta.7.exe",
+      "platform": "windows"
+    },
     {
       "name": "ImaginatorsRecompSetup-test-0.12.0-beta.7.exe",
       "size": 56834565,
       "digest": "sha256:35bb2098437339421798066a83ec685279701f6df75a95754af76cb7076729ac",
       "browser_download_url": "https://github.com/tsapZ/ImaginatorsRecomp/releases/download/v0.12.0-beta.7/ImaginatorsRecompSetup-test-0.12.0-beta.7.exe",
       "platform": "windows"
+    },
+    {
+      "name": "ImaginatorsRecomp-linux-amd64.tar.gz",
+      "size": 143870137,
+      "digest": "sha256:48f372538814d0c116cc2cda2eb8f9bddbeb5c61cd52577f351b2b6b7c301f1e",
+      "browser_download_url": "https://github.com/tsapZ/ImaginatorsRecomp/releases/download/v0.12.0-beta.7/ImaginatorsRecomp-linux-amd64.tar.gz",
+      "platform": "linux"
     }
   ],
   "source": "github-api",

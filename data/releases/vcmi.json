@@ -1,37 +1,37 @@
 {
   "repository": "vcmi/vcmi",
-  "etag": "W/\"43520d867967ab1973bfa07aa2c671bc700f327f24e44f642228708fd9d0d36f\"",
-  "fetched_at": "2026-12-31T07:00:42.524Z",
-  "tag_name": "1.8.0",
-  "name": "VCMI 1.8.0",
-  "published_at": "2026-12-24T19:37:40.000Z",
+  "etag": "W/\"97a85de91369fcf82e1d47d215271b9d3f045f2a4c18758de247b58fe686663b\"",
+  "fetched_at": "2027-01-01T07:05:15.128Z",
+  "tag_name": "1.8.1",
+  "name": "VCMI 1.8.1",
+  "published_at": "2026-12-31T18:07:15.000Z",
   "assets": [
     {
       "name": "VCMI-Windows-arm64.exe",
-      "size": 31257143,
-      "digest": "sha256:e76ea5c99409f36b1814e0a68b0f0e9683d03641ed340eef4384531b1c28dd2d",
-      "browser_download_url": "https://github.com/vcmi/vcmi/releases/download/1.8.0/VCMI-Windows-arm64.exe",
+      "size": 31369134,
+      "digest": "sha256:17f141d6c72e80a6d425c0fb2d22751759d89292237cccbaa076f8d37d1038a0",
+      "browser_download_url": "https://github.com/vcmi/vcmi/releases/download/1.8.1/VCMI-Windows-arm64.exe",
       "platform": "windows"
     },
     {
       "name": "VCMI-Linux-arm64.AppImage",
-      "size": 43719176,
-      "digest": "sha256:1367fdd03dff81ed112b463ab5c25bb437265714614977ccbe785b7a392c1e65",
-      "browser_download_url": "https://github.com/vcmi/vcmi/releases/download/1.8.0/VCMI-Linux-arm64.AppImage",
+      "size": 43866632,
+      "digest": "sha256:cf539fd17fdcda36c1a14eb811c213a7277c96f9e1f7dc38b7e541a16404ab5f",
+      "browser_download_url": "https://github.com/vcmi/vcmi/releases/download/1.8.1/VCMI-Linux-arm64.AppImage",
       "platform": "linux"
     },
     {
       "name": "VCMI-macOS-arm.dmg",
-      "size": 37042613,
-      "digest": "sha256:48013b310a6c20d92fb7f0880ec793db8b0eb85faf60998758ac34c4090d4f46",
-      "browser_download_url": "https://github.com/vcmi/vcmi/releases/download/1.8.0/VCMI-macOS-arm.dmg",
+      "size": 37180829,
+      "digest": "sha256:0b8282d9f30898da68d402008ea5cfafd4d8c29c59e8e306022d51d6813d06d1",
+      "browser_download_url": "https://github.com/vcmi/vcmi/releases/download/1.8.1/VCMI-macOS-arm.dmg",
       "platform": "macos"
     },
     {
       "name": "VCMI-Android-arm64-v8a.apk",
-      "size": 104925603,
-      "digest": "sha256:a6567d79e66b647aabd32c317f22ce1f748f2f414fe6332d1eb4fd89a1f24f49",
-      "browser_download_url": "https://github.com/vcmi/vcmi/releases/download/1.8.0/VCMI-Android-arm64-v8a.apk",
+      "size": 105095159,
+      "digest": "sha256:4a8219b7828f37187da89bd2461bca024be3148d5f04c72daedc374dad005a4e",
+      "browser_download_url": "https://github.com/vcmi/vcmi/releases/download/1.8.1/VCMI-Android-arm64-v8a.apk",
       "platform": "android"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "repository": "shad0w77-code/MC_LA_Recompiled",
   "etag": "W/\"eee675c29eca6015ac1f4405ef0adadb7f1e9d26fdfdae55a85cc56e54bbcad5\"",
-  "fetched_at": "2026-12-31T06:59:28.147Z",
+  "fetched_at": "2027-01-01T07:03:53.760Z",
   "tag_name": "v1.0.0",
   "name": "Midnight Club L.A. Recompiled v1.0.0",
   "published_at": "2026-11-24T15:53:58.000Z",
@@ -32,5 +32,10 @@
     ],
     "pushed_at": "2026-11-24T16:12:41.000Z",
     "archived": false
+  },
+  "error": {
+    "at": "2027-01-01T07:03:53.760Z",
+    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
+    "status": 404
   }
 }

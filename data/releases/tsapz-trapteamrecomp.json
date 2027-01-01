@@ -1,17 +1,31 @@
 {
   "repository": "tsapZ/TrapTeamRecomp",
   "etag": null,
-  "fetched_at": "2026-12-31T07:00:34.952Z",
+  "fetched_at": "2027-01-01T07:05:06.886Z",
   "tag_name": "v0.12.0-beta.6",
   "name": "Trap Team Recompiled 0.12.0-beta.6",
   "published_at": "2026-12-30T12:40:00.000Z",
   "assets": [
+    {
+      "name": "TrapTeamRecompSetup-0.12.0-beta.6.exe",
+      "size": 30798492,
+      "digest": "sha256:40305063809d8cd59ac5c6f2f9119fe9400ebdc2ef517e39e7cc1c9ce45e477b",
+      "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.12.0-beta.6/TrapTeamRecompSetup-0.12.0-beta.6.exe",
+      "platform": "windows"
+    },
     {
       "name": "TrapTeamRecompSetup-test-0.12.0-beta.6.exe",
       "size": 30798492,
       "digest": "sha256:40305063809d8cd59ac5c6f2f9119fe9400ebdc2ef517e39e7cc1c9ce45e477b",
       "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.12.0-beta.6/TrapTeamRecompSetup-test-0.12.0-beta.6.exe",
       "platform": "windows"
+    },
+    {
+      "name": "TrapTeamRecomp-linux-amd64.tar.gz",
+      "size": 62960126,
+      "digest": "sha256:f05f8eab71978e2dd8926ae04f1991f9b0ae1c880de94b4dcca7690779a2bca2",
+      "browser_download_url": "https://github.com/tsapZ/TrapTeamRecomp/releases/download/v0.12.0-beta.6/TrapTeamRecomp-linux-amd64.tar.gz",
+      "platform": "linux"
     }
   ],
   "source": "github-api",

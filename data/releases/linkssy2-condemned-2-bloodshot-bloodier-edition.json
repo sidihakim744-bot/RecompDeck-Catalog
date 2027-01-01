@@ -1,24 +1,17 @@
 {
   "repository": "linkssy2/Condemned-2-Bloodshot-Bloodier-Edition",
-  "etag": "W/\"e2f93ba8959ba2bf8cad987cfa4cfa5aecfeb8abdc469df31e2a87d5fff059f3\"",
-  "fetched_at": "2026-12-29T07:09:57.913Z",
-  "tag_name": "v0.4.9",
-  "name": "Condemned 2 Bloodshot: Bloodier Edition 0.4.9",
-  "published_at": "2026-12-26T17:34:43.000Z",
+  "etag": "W/\"d54f29ca339a55636c17f4dd5ae3c3ccf1ea24fd68980e8e5966cb00ad09b86f\"",
+  "fetched_at": "2027-01-01T07:01:12.357Z",
+  "tag_name": "v0.5.1",
+  "name": "Condemned 2 Bloodshot: Bloodier Edition 0.5.1",
+  "published_at": "2026-12-29T00:44:18.000Z",
   "assets": [
     {
-      "name": "Condemned2-BloodierEdition-0.4.9-Windows.zip",
-      "size": 138013192,
-      "digest": "sha256:b6f2c3f27a8bd7e0709ca41e33f59f294f174efc4963101c8a27f03eca4da9d8",
-      "browser_download_url": "https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/releases/download/v0.4.9/Condemned2-BloodierEdition-0.4.9-Windows.zip",
+      "name": "Condemned2-BloodierEdition-0.5.1-Windows.zip",
+      "size": 138032953,
+      "digest": "sha256:4c3241e1dc511827723e09321492fc4ebf543cf3725f552d6fdf8dfed44c42b2",
+      "browser_download_url": "https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/releases/download/v0.5.1/Condemned2-BloodierEdition-0.5.1-Windows.zip",
       "platform": "windows"
-    },
-    {
-      "name": "Condemned2-BloodierEdition-0.4.9-Linux-experimental.tar.gz",
-      "size": 168799393,
-      "digest": "sha256:d96db6cc9ad19250347fa74352ae1a11ad33bf41f86d1f8090a1acdf00875b17",
-      "browser_download_url": "https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/releases/download/v0.4.9/Condemned2-BloodierEdition-0.4.9-Linux-experimental.tar.gz",
-      "platform": "linux"
     }
   ],
   "source": "github-api",
@@ -31,10 +24,5 @@
     "topics": [],
     "pushed_at": "2026-12-25T02:34:14.000Z",
     "archived": false
-  },
-  "error": {
-    "at": "2026-12-29T07:09:57.913Z",
-    "message": "no releases found (latest endpoint 404 and no usable release in /releases)",
-    "status": 404
   }
 }

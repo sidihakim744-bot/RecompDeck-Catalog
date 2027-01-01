@@ -1,17 +1,31 @@
 {
   "repository": "tsapZ/SuperChargersRecomp",
   "etag": null,
-  "fetched_at": "2026-12-31T07:00:33.733Z",
+  "fetched_at": "2027-01-01T07:05:05.407Z",
   "tag_name": "v0.12.0-beta.5",
   "name": "SuperChargers Recompiled 0.12.0-beta.5",
   "published_at": "2026-12-30T12:41:15.000Z",
   "assets": [
+    {
+      "name": "SuperChargersRecompSetup-0.12.0-beta.5.exe",
+      "size": 82790595,
+      "digest": "sha256:4889c7f85246a4b714e395e540edc7cfbe746aa940189b9a4ebc6732fc5dea54",
+      "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.12.0-beta.5/SuperChargersRecompSetup-0.12.0-beta.5.exe",
+      "platform": "windows"
+    },
     {
       "name": "SuperChargersRecompSetup-test-0.12.0-beta.5.exe",
       "size": 82790595,
       "digest": "sha256:4889c7f85246a4b714e395e540edc7cfbe746aa940189b9a4ebc6732fc5dea54",
       "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.12.0-beta.5/SuperChargersRecompSetup-test-0.12.0-beta.5.exe",
       "platform": "windows"
+    },
+    {
+      "name": "SuperChargersRecomp-linux-amd64.tar.gz",
+      "size": 208578600,
+      "digest": "sha256:2cb969caf0ecf041c8be74fedd425e69655cf51c06649d9e0e6acc185bfb95a2",
+      "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.12.0-beta.5/SuperChargersRecomp-linux-amd64.tar.gz",
+      "platform": "linux"
     }
   ],
   "source": "github-api",

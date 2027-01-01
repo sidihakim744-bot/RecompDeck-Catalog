@@ -1,7 +1,7 @@
 {
   "repository": "springah/daytona_recomp",
-  "etag": "W/\"429b9d04deb8912333d3a34c4476551b5cfba3290d21f5eef3f81e693e9e23ad\"",
-  "fetched_at": "2026-12-31T06:59:49.289Z",
+  "etag": "W/\"47d93d782793c1cfe1c6a98f7149afa6b38598e8ae2ea4fa97f5e50ed3c2963a\"",
+  "fetched_at": "2027-01-01T07:04:18.673Z",
   "tag_name": "v1.3.4",
   "name": "v1.3.4: a new look, damaged game files named on Steam Deck and Linux too, and safer saves",
   "published_at": "2026-12-31T06:16:01.000Z",
@@ -12,6 +12,13 @@
       "digest": "sha256:3338372d09cb21634c91e1f8f347d4748cb593e357be922277fb8521e61cda6d",
       "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.3.4/Daytona-USA-PC-v1.3.4.zip",
       "platform": "windows"
+    },
+    {
+      "name": "Daytona-USA-macOS-v1.3.4.zip",
+      "size": 14229574,
+      "digest": "sha256:7dc9b9e8342b7e88f223c9d7fa5b6ebfa7ea2b1803d3951717845b0e3f0088de",
+      "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.3.4/Daytona-USA-macOS-v1.3.4.zip",
+      "platform": "macos"
     }
   ],
   "source": "github-api",
