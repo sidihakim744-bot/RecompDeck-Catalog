@@ -1,30 +1,30 @@
 {
   "repository": "Torisutan/rayman2-pc-sdl",
-  "etag": "W/\"24c75e36925dd8a37c7fa1c618b067fafebdc181bf05b33930d22cb62d51d07e\"",
-  "fetched_at": "2027-01-01T07:05:01.393Z",
-  "tag_name": "v0.9.0",
-  "name": "v0.9.0: Modern graphics",
-  "published_at": "2026-12-31T09:10:14.000Z",
+  "etag": "W/\"8b1b8a577d1b146bdf33b60d947aa8d92a20f2a49985b3cbf2176a1c041c37e6\"",
+  "fetched_at": "2027-01-02T06:56:40.859Z",
+  "tag_name": "v0.11.0",
+  "name": "v0.11.0: Dreamcast levels, play as Ly, window mode",
+  "published_at": "2027-01-01T23:35:11.000Z",
   "assets": [
     {
-      "name": "rayman2-pc-sdl-v0.9.0-win64.zip",
-      "size": 1869295,
-      "digest": "sha256:9423272f782e0e76fb4f7ab711889b8743b1a4900a3b2054aa1c66e179926b78",
-      "browser_download_url": "https://github.com/Torisutan/rayman2-pc-sdl/releases/download/v0.9.0/rayman2-pc-sdl-v0.9.0-win64.zip",
+      "name": "rayman2-pc-sdl-v0.11.0-win64.zip",
+      "size": 2616415,
+      "digest": "sha256:d92fcf99ba7476a4e07657c3f603251ad9bd3a489b354c8f75851da6c3e1c8e7",
+      "browser_download_url": "https://github.com/Torisutan/rayman2-pc-sdl/releases/download/v0.11.0/rayman2-pc-sdl-v0.11.0-win64.zip",
       "platform": "windows"
     },
     {
-      "name": "rayman2-pc-sdl-0.9.0-x86_64.AppImage",
-      "size": 3103224,
-      "digest": "sha256:cf01f8ca3e474fdb03513b75c24e529575018db84608363e2b098c2b829949f7",
-      "browser_download_url": "https://github.com/Torisutan/rayman2-pc-sdl/releases/download/v0.9.0/rayman2-pc-sdl-0.9.0-x86_64.AppImage",
+      "name": "rayman2-pc-sdl-0.11.0-x86_64.AppImage",
+      "size": 3811832,
+      "digest": "sha256:b18f681ffc68fee7f091f13c3f4d443c665b69e2e85f527d854b5470022669a5",
+      "browser_download_url": "https://github.com/Torisutan/rayman2-pc-sdl/releases/download/v0.11.0/rayman2-pc-sdl-0.11.0-x86_64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"ad2622266285fe442a7380c9ad68c9523aef332c41308198442eb491b5dcafc2\"",
-    "fetched_at": "2026-12-26T06:55:37.349Z",
+    "etag": "W/\"7acd472a21eddf28171ac161989c9f91fb5a7e7442c5d5ecc301d7972adaf389\"",
+    "fetched_at": "2027-01-02T06:56:40.859Z",
     "description": "Portable engine fork of rayman2-pc-decomp for Windows, Linux and other systems (planned) (Rayman 2 PC decompilation)",
     "homepage": null,
     "license": null,
@@ -33,7 +33,7 @@
       "rayman-2",
       "windows"
     ],
-    "pushed_at": "2026-12-25T22:50:17.000Z",
+    "pushed_at": "2027-01-02T01:53:52.000Z",
     "archived": false
   }
 }

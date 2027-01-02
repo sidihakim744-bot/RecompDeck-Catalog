@@ -1,7 +1,7 @@
 {
   "repository": "Dimi-Sama/OrbitalsPCRecomp",
-  "etag": "W/\"eeea2fa7553213da8b4c6b60d9f40d248e62e59762e2b72f7f2994e69ce3215f\"",
-  "fetched_at": "2027-01-01T06:58:54.308Z",
+  "etag": "W/\"b5f6046e76ae0a4f77973c294a3f4f7f0329a4a70bb3515c77af171c82f07a75\"",
+  "fetched_at": "2027-01-02T06:42:44.032Z",
   "tag_name": "v0.2.3",
   "name": "Liftoff v0.2.3",
   "published_at": "2026-12-30T19:37:04.000Z",
@@ -23,13 +23,24 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"1fa5ed6c8331b30efd03d15bb2c33c8ab6940a247cb11edec25e9dbd37dfd1d8\"",
-    "fetched_at": "2026-12-26T06:42:01.467Z",
+    "etag": "W/\"a7239b133fd230704f5606d17831a8126bc9c5e3973736bc16b5b7a6f8960c75\"",
+    "fetched_at": "2027-01-02T06:42:44.032Z",
     "description": "Liftoff — an unofficial native PC port of Orbitals (Windows, Linux, Steam Deck) by static recompilation, built on SwitchRecomp by MZ Labs. Bring your own copy.",
     "homepage": null,
     "license": "AGPL-3.0",
-    "topics": [],
-    "pushed_at": "2026-12-26T04:50:35.000Z",
+    "topics": [
+      "co-op",
+      "game-preservation",
+      "linux",
+      "orbitals",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan",
+      "windows"
+    ],
+    "pushed_at": "2026-12-30T19:37:25.000Z",
     "archived": false
   }
 }

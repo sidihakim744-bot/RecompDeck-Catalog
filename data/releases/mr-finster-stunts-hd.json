@@ -1,37 +1,37 @@
 {
   "repository": "mr-finster/stunts-hd",
-  "etag": "W/\"ce54e931d6bac93160e7ae63eebea30e2bcc77a17301d290055f932905fe6916\"",
-  "fetched_at": "2027-01-01T07:01:51.627Z",
+  "etag": "W/\"a4f0da7801ad602ff7dbcde5771ce0220654917a6b5af38b9a55ef1ca1180fb9\"",
+  "fetched_at": "2027-01-02T06:49:29.619Z",
   "tag_name": "v1.6.0",
   "name": "Stunts HD v1.6.0",
   "published_at": "2026-12-31T06:54:23.000Z",
   "assets": [
     {
       "name": "Stunts-HD-win-x64.zip",
-      "size": 112050670,
-      "digest": "sha256:156ae7141498c07b6d6ea4b70fee1a47f50ebd6abb7ed6e4e7271aaadb46a5b8",
+      "size": 112051384,
+      "digest": "sha256:202f14f94428b2b4388bb270e02542d08dfec7048118773e59e502080269059c",
       "browser_download_url": "https://github.com/mr-finster/stunts-hd/releases/download/v1.6.0/Stunts-HD-win-x64.zip",
       "platform": "windows"
     },
     {
       "name": "Stunts-HD-linux-x86_64.AppImage",
-      "size": 108990526,
-      "digest": "sha256:ea1a0e4bacf4964c4298401303d4c1910bc6a3c7c0f59222cf424e30323edc13",
+      "size": 108994595,
+      "digest": "sha256:1ed75389e02c04481df788bba3c2ace973e715d05f21978279adff042b4b32eb",
       "browser_download_url": "https://github.com/mr-finster/stunts-hd/releases/download/v1.6.0/Stunts-HD-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "Stunts-HD-mac-universal.zip",
-      "size": 176726578,
-      "digest": "sha256:ff02cf470e0045df631add097057547edc5e9f0ebba90f5a0f31870f9cc289fa",
+      "size": 176727286,
+      "digest": "sha256:32dc701c7ce007e2200957dffd8000bc1d136dec4668159e232a574224bca22a",
       "browser_download_url": "https://github.com/mr-finster/stunts-hd/releases/download/v1.6.0/Stunts-HD-mac-universal.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"3401655a1b648f05e16b747375a5655641099bb4e0dbd5167e9714dfecaff0d6\"",
-    "fetched_at": "2026-12-26T06:48:36.550Z",
+    "etag": "W/\"e67f44a7ea8914a3b6b0b7170e02aab3f9488c4ebc3bdca90b83c8ccc6c87fab\"",
+    "fetched_at": "2027-01-02T06:49:29.619Z",
     "description": "Stunts / 4D Sports Driving (DOS, 1990) recompiled for your browser and desktop: HD 3D, widescreen, smooth at any refresh rate, the original's own physics. Bring your own copy.",
     "homepage": "https://stunts-recomp.pages.dev",
     "license": null,
@@ -44,7 +44,7 @@
       "stunts",
       "widescreen"
     ],
-    "pushed_at": "2026-12-26T06:20:04.000Z",
+    "pushed_at": "2027-01-02T04:22:26.000Z",
     "archived": false
   }
 }

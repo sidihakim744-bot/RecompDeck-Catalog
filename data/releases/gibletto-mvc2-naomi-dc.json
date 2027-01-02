@@ -1,35 +1,35 @@
 {
   "repository": "gibletto/mvc2-naomi-dc",
-  "etag": "W/\"67b4c5cc527398ff2767eb3bfe3b0b1e84859aa7706e2f718d26c6215e025e7f\"",
-  "fetched_at": "2027-01-01T06:59:38.511Z",
-  "tag_name": "1.2.2",
-  "name": "1.2.2",
-  "published_at": "2026-12-31T19:07:21.000Z",
+  "etag": "W/\"deaaa908766eaed0480ff2c92b36d3bfaa55a51644631ea6520ecbd87a583043\"",
+  "fetched_at": "2027-01-02T06:44:32.183Z",
+  "tag_name": "1.2.3",
+  "name": "1.2.3",
+  "published_at": "2027-01-01T10:43:43.000Z",
   "assets": [
     {
-      "name": "mvc2-windows-1.2.2.zip",
-      "size": 9151636,
-      "digest": "sha256:c209ed068449256ccbd946b170d43989cbd423ab74a83c13771fc7a219c0d92f",
-      "browser_download_url": "https://github.com/gibletto/mvc2-naomi-dc/releases/download/1.2.2/mvc2-windows-1.2.2.zip",
+      "name": "mvc2-windows-1.2.3.zip",
+      "size": 9155375,
+      "digest": "sha256:a876c80627702821d55967582074cd37d521127fe20fe2b3435243e7ee997714",
+      "browser_download_url": "https://github.com/gibletto/mvc2-naomi-dc/releases/download/1.2.3/mvc2-windows-1.2.3.zip",
       "platform": "windows"
     },
     {
-      "name": "mvc2-linux-1.2.2.tar.gz",
-      "size": 6190604,
-      "digest": "sha256:b795f0eaac7b9c86d46263316bee8e7d52f1b85ab3283eddfaccb87433491842",
-      "browser_download_url": "https://github.com/gibletto/mvc2-naomi-dc/releases/download/1.2.2/mvc2-linux-1.2.2.tar.gz",
+      "name": "mvc2-linux-1.2.3.tar.gz",
+      "size": 6191640,
+      "digest": "sha256:7a41e6777530b49b0e975a9e1abc87ac929f35c1303876759f1ed0faaf349f0b",
+      "browser_download_url": "https://github.com/gibletto/mvc2-naomi-dc/releases/download/1.2.3/mvc2-linux-1.2.3.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"79cbbbe3f4837c03316f7cdc48256eaf8c7c08b44c21e7cac30535fa74abda43\"",
-    "fetched_at": "2026-12-26T06:43:46.798Z",
+    "etag": "W/\"892b509ae79724e487a9bbc6a6c7036a49bfe349a5a721188364eda62a87a0d0\"",
+    "fetched_at": "2027-01-02T06:44:32.183Z",
     "description": "100% Byte Matching Decompilation and ports of NAOMI Game Marvel Vs. Capcom 2",
     "homepage": null,
     "license": "AGPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-25T11:30:22.000Z",
+    "pushed_at": "2027-01-01T12:33:29.000Z",
     "archived": false
   }
 }

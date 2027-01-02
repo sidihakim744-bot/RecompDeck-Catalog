@@ -1,7 +1,7 @@
 {
   "repository": "artem03r/spawn-demon-recomp",
-  "etag": "W/\"0e82fc64f81b0771683aa5dba7f1ba14242b85bc3c46ef9762425323478c875b\"",
-  "fetched_at": "2027-01-01T06:57:48.811Z",
+  "etag": "W/\"d5f4a9504a2611952652d9611ab1a1b3c7a3b33da81f4a6935ca2aaea679b3c6\"",
+  "fetched_at": "2027-01-02T06:40:00.958Z",
   "tag_name": "v0.2.0",
   "name": "Spawn: In the Demon's Hand: Recompiled v0.2.0",
   "published_at": "2026-12-27T11:58:00.000Z",
@@ -16,9 +16,9 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"e29dff910f698a0947d7fecbb05ef2a872df8b07591cc005a5b7bcaaca3eecdd\"",
-    "fetched_at": "2026-12-26T06:39:24.087Z",
-    "description": "Native PC port of Spawn: In the Demon's Hand (Dreamcast, USA T1216N) — widescreen, HD Vulkan rendering, twin-stick & mouse aim, 60 FPS.",
+    "etag": "W/\"90a3ca8753753a43ca90560f9b5e64db500c81a0c81e9ff55b921d15798eabe8\"",
+    "fetched_at": "2027-01-02T06:40:00.958Z",
+    "description": "Native Windows x64 PC port of Spawn: In the Demon's Hand (Dreamcast, USA T1216N) — widescreen up to 32:9, 8x Vulkan rendering, opt-in SMAA/SSAO/HD UI upscaling, casual RetroAchievements, and twin-stick/mouse aim.",
     "homepage": null,
     "license": "GPL-2.0",
     "topics": [
@@ -26,11 +26,12 @@
       "dreamcomp",
       "pc-port",
       "recomplauncher",
+      "retroachievements",
       "spawn",
       "static-recompilation",
       "vulkan"
     ],
-    "pushed_at": "2026-12-25T20:35:56.000Z",
+    "pushed_at": "2026-12-27T12:48:16.000Z",
     "archived": false
   }
 }

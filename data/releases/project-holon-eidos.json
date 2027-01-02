@@ -1,49 +1,59 @@
 {
   "repository": "Project-Holon/eidos",
-  "etag": "W/\"65ea0d1ff1b422130940093756cec1b6547248e63d00c306c31486b026f72a0f\"",
-  "fetched_at": "2027-01-01T07:03:08.778Z",
-  "tag_name": "v0.3.1",
-  "name": "eidos 0.3.1",
-  "published_at": "2027-01-01T01:17:04.000Z",
+  "etag": "W/\"214c10b341ebcc8a29dc9a714a435b9b3fa9ef2aafca02c60889756725b92ea7\"",
+  "fetched_at": "2027-01-02T06:52:17.800Z",
+  "tag_name": "v0.3.2",
+  "name": "eidos 0.3.2",
+  "published_at": "2027-01-02T02:20:42.000Z",
   "assets": [
     {
-      "name": "eidos-standalone-0.3.1-windows.zip",
-      "size": 45532844,
-      "digest": "sha256:8e33bd05e58301da7b5c285ca38ec30cb4dbf1257c069a4b5a447ce326ea5dbe",
-      "browser_download_url": "https://github.com/Project-Holon/eidos/releases/download/v0.3.1/eidos-standalone-0.3.1-windows.zip",
+      "name": "eidos-standalone-0.3.2-windows.zip",
+      "size": 46176865,
+      "digest": "sha256:f4e8a0ea54fcc69d2150a1d8ee29de8b68cd2f16e39e04d0f6bfa42e21455b06",
+      "browser_download_url": "https://github.com/Project-Holon/eidos/releases/download/v0.3.2/eidos-standalone-0.3.2-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "eidos-standalone-0.3.1-linux-x86_64.AppImage",
-      "size": 47880696,
-      "digest": "sha256:6e738ba3758ef3e834b4c530b1f31e9093c1edba67c396d43f5d353ae589a373",
-      "browser_download_url": "https://github.com/Project-Holon/eidos/releases/download/v0.3.1/eidos-standalone-0.3.1-linux-x86_64.AppImage",
+      "name": "eidos-standalone-0.3.2-linux-x86_64.AppImage",
+      "size": 48450040,
+      "digest": "sha256:1c4f5d3310a1ef7059e0794101453beaba921feabc9ac4963e6aee80c7a00309",
+      "browser_download_url": "https://github.com/Project-Holon/eidos/releases/download/v0.3.2/eidos-standalone-0.3.2-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "eidos-standalone-0.3.1-macos.zip",
-      "size": 41454280,
-      "digest": "sha256:2df37baf232782fffd166a718c67a68ee649d4f8d537dc06b941015cd57e1f96",
-      "browser_download_url": "https://github.com/Project-Holon/eidos/releases/download/v0.3.1/eidos-standalone-0.3.1-macos.zip",
+      "name": "eidos-standalone-0.3.2-macos.zip",
+      "size": 41922750,
+      "digest": "sha256:a238f653054deed689f33904559a34a0693612cd3952d5275bb405d0fd846326",
+      "browser_download_url": "https://github.com/Project-Holon/eidos/releases/download/v0.3.2/eidos-standalone-0.3.2-macos.zip",
       "platform": "macos"
     },
     {
       "name": "eidos-android.apk",
-      "size": 49846865,
-      "digest": "sha256:e044eeaa231c57d7ffafd7ae915911f0094cc1f40a416ce9fae78fb1d7e89186",
-      "browser_download_url": "https://github.com/Project-Holon/eidos/releases/download/v0.3.1/eidos-android.apk",
+      "size": 50369057,
+      "digest": "sha256:623a79f76750689c95a449fee1be42541c65c10d09d9e4db23994dde0989929c",
+      "browser_download_url": "https://github.com/Project-Holon/eidos/releases/download/v0.3.2/eidos-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"60a4aa3ad3184fdaef8732b930b762353c951823f21306ec57b6ae3fa3141565\"",
-    "fetched_at": "2026-12-26T06:51:21.858Z",
+    "etag": "W/\"f1705712a3f1b81cd76576a2bdaeb32792c10870df482176c611c98195c68208\"",
+    "fetched_at": "2027-01-02T06:52:17.800Z",
     "description": "Native PC port of Pokemon Black and White, built on aletheia",
     "homepage": null,
-    "license": "MIT",
-    "topics": [],
-    "pushed_at": "2026-12-26T01:36:22.000Z",
+    "license": "GPL-3.0",
+    "topics": [
+      "android",
+      "c",
+      "modding",
+      "multiplayer",
+      "native-port",
+      "nds",
+      "pc-port",
+      "pokemon",
+      "pokemon-black-white"
+    ],
+    "pushed_at": "2027-01-02T02:17:29.000Z",
     "archived": false
   }
 }

@@ -1,37 +1,37 @@
 {
   "repository": "UC-Resurrected/UCMR",
-  "etag": "W/\"664ed818513ee5ad40d381245bcaca6a898cd2364ef50e5fdc0a5e8e961ec0d6\"",
-  "fetched_at": "2027-01-01T07:05:10.258Z",
-  "tag_name": "v0.87.001",
-  "name": "UCMR 0.87.001",
-  "published_at": "2027-01-01T05:39:22.000Z",
+  "etag": "W/\"cd2de1e407c61968ec5a234df9ed1841c1d0717b6a0fde553025dab74dcf7a17\"",
+  "fetched_at": "2027-01-02T06:56:56.457Z",
+  "tag_name": "v0.87.002",
+  "name": "UCMR 0.87.002",
+  "published_at": "2027-01-01T22:50:03.000Z",
   "assets": [
     {
       "name": "UCMR_windows_x64.zip",
-      "size": 140039883,
-      "digest": "sha256:9bfb9fad06a868f1296d8e350dd8540f6e71271031f6675409c6b2739f44c5d4",
-      "browser_download_url": "https://github.com/UC-Reloaded/UCMR/releases/download/v0.87.001/UCMR_windows_x64.zip",
+      "size": 140043581,
+      "digest": "sha256:a4a7409951233e4d34df7c5195a5e27d2322953b6591f4b61f6d1b54152d475a",
+      "browser_download_url": "https://github.com/UC-Reloaded/UCMR/releases/download/v0.87.002/UCMR_windows_x64.zip",
       "platform": "windows"
     },
     {
       "name": "UCMR_linux_x64.tar.gz",
-      "size": 86353231,
-      "digest": "sha256:2348e58d45c4512f56ccdcc62e2ba58e2a93944f3ffa8a44c1a2ee317db33b9f",
-      "browser_download_url": "https://github.com/UC-Reloaded/UCMR/releases/download/v0.87.001/UCMR_linux_x64.tar.gz",
+      "size": 86365025,
+      "digest": "sha256:05f7f4d84ea4fe918968145afd360193955db52aafbe4e41133087c3c420ad2d",
+      "browser_download_url": "https://github.com/UC-Reloaded/UCMR/releases/download/v0.87.002/UCMR_linux_x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "UCMR_macos_arm64.zip",
-      "size": 69985833,
-      "digest": "sha256:24ba6fb3b44f0af17be8e3b558692012950bcb5c90eb795c1e47739a7c5fe1d9",
-      "browser_download_url": "https://github.com/UC-Reloaded/UCMR/releases/download/v0.87.001/UCMR_macos_arm64.zip",
+      "size": 69988096,
+      "digest": "sha256:a7dac68f1dfd44f2c775948ef3630f2429d4639b73bbfdac1322b88281506449",
+      "browser_download_url": "https://github.com/UC-Reloaded/UCMR/releases/download/v0.87.002/UCMR_macos_arm64.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"c1a03008aa69786f3b0396d0ea707359f13bb71ff303e7b5faa0c168fd394573\"",
-    "fetched_at": "2026-12-26T06:55:52.300Z",
+    "etag": "W/\"eab326a09770a821ca8ad6c97d3d9032c3ef9448bcba71aa1a2ba2e09739c167\"",
+    "fetched_at": "2027-01-02T06:56:56.457Z",
     "description": "UCMR - Multiplayer restoration for the Uncharted Collection",
     "homepage": null,
     "license": "GPL-2.0",
@@ -45,7 +45,7 @@
       "singleplayer",
       "uncharted"
     ],
-    "pushed_at": "2026-12-25T21:20:59.000Z",
+    "pushed_at": "2027-01-02T06:40:58.000Z",
     "archived": false
   }
 }

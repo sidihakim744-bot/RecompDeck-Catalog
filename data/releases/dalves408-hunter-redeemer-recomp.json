@@ -1,7 +1,7 @@
 {
   "repository": "dalves408/hunter-redeemer-recomp",
-  "etag": "W/\"656dc94622766e1b80994de20bd17e55e640e35d8aeec179995684f923a085de\"",
-  "fetched_at": "2027-01-01T06:58:39.622Z",
+  "etag": "W/\"056125d0e61974740c5b69bc024bb70d73d1771d06e07b408918308dcbc45607\"",
+  "fetched_at": "2027-01-02T06:42:07.235Z",
   "tag_name": "v1.0.4",
   "name": "Hunter: The Reckoning - Redeemer Recomp 1.0.4",
   "published_at": "2026-12-27T07:48:52.000Z",
@@ -16,19 +16,23 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"5a1f33e7e46ad81ff57bc4aa3526a742edd828a138f1edaa9cfa3afd1090f6c5\"",
-    "fetched_at": "2026-12-26T06:41:26.846Z",
-    "description": "Unofficial native Windows port of the Xbox game Hunter: The Reckoning - Redeemer, statically recompiled to x64. D3D11, true widescreen, up to 5x render scale, SDL3 gamepads, optional 4x hi-res texture pack. Bring your own game disc.",
+    "etag": "W/\"e50f2d284f53b53a0b355271bff64d410681c0d180de624cc7e25894580d520d\"",
+    "fetched_at": "2027-01-02T06:42:07.235Z",
+    "description": "Unofficial native port of the Xbox game Hunter: The Reckoning - Redeemer for Windows, Linux, Steam Deck and Android. Cross-play online for 4, true widescreen, up to 5x render scale, touch controls, costume packs, optional hi-res textures. Bring your own game disc.",
     "homepage": null,
     "license": null,
     "topics": [
+      "android",
       "direct3d11",
+      "linux",
       "recompilation",
       "static-recompilation",
+      "steam-deck",
+      "vulkan",
       "windows",
       "xbox"
     ],
-    "pushed_at": "2026-12-25T06:46:37.000Z",
+    "pushed_at": "2026-12-27T09:07:36.000Z",
     "archived": false
   }
 }

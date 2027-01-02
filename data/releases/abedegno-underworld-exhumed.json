@@ -1,44 +1,44 @@
 {
   "repository": "abedegno/underworld-exhumed",
-  "etag": "W/\"f0eef519eedf0d1976355558fd284485ee404c4de88a10a2ef5f7b8cb06b7b0a\"",
-  "fetched_at": "2027-01-01T06:57:15.697Z",
-  "tag_name": "uw2-v1.2.9",
-  "name": "Ultima Underworld II port 1.2.9",
-  "published_at": "2026-12-22T22:55:43.000Z",
+  "etag": "W/\"aef2815b73f818c9a2f492548d8d366462d9c5b6c078d01394633081d638ba8e\"",
+  "fetched_at": "2027-01-02T06:38:40.307Z",
+  "tag_name": "uw2-v1.2.10",
+  "name": "Ultima Underworld II port 1.2.10",
+  "published_at": "2027-01-01T12:06:13.000Z",
   "assets": [
     {
-      "name": "UW2-v1.2.9-windows-x86_64.zip",
-      "size": 3735916,
-      "digest": "sha256:61855846ac266e6ef0fed19fbe793e4b1912062d2143d3cfb9541d2e8133d3af",
-      "browser_download_url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.9/UW2-v1.2.9-windows-x86_64.zip",
+      "name": "UW2-v1.2.10-windows-x86_64.zip",
+      "size": 3736043,
+      "digest": "sha256:9aa27133747bce9b42ad1216782786c534d3fc317b14a246fce19d0abaa722eb",
+      "browser_download_url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.10/UW2-v1.2.10-windows-x86_64.zip",
       "platform": "windows"
     },
     {
-      "name": "UW2-v1.2.9-linux-x86_64.AppImage",
+      "name": "UW2-v1.2.10-linux-x86_64.AppImage",
       "size": 3267064,
-      "digest": "sha256:4ed7eaf7afd85bf77b024e2b65b85061acb11e05c224802854aab8269c1a44e4",
-      "browser_download_url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.9/UW2-v1.2.9-linux-x86_64.AppImage",
+      "digest": "sha256:38a4f447f721ecffff3bde067d8be013a73c696771b9add036464fd439e26f8e",
+      "browser_download_url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.10/UW2-v1.2.10-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "UW2-v1.2.9-linux-x86_64.tar.gz",
-      "size": 2564586,
-      "digest": "sha256:eb4b24f77f1b1507c8d41dd485f00f956d0a562dcc28c1c63bd32098421097c9",
-      "browser_download_url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.9/UW2-v1.2.9-linux-x86_64.tar.gz",
+      "name": "UW2-v1.2.10-linux-x86_64.tar.gz",
+      "size": 2565148,
+      "digest": "sha256:b5f6e964d56a38faca482087a7e1938fac70a4061dfca8fe006359d9cc6f1fff",
+      "browser_download_url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.10/UW2-v1.2.10-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "UW2-v1.2.9-macos.zip",
-      "size": 5086431,
-      "digest": "sha256:5b779653a49d9719a4201f8513720914c5cf2986736a26ccd2aea1d7d7306dc2",
-      "browser_download_url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.9/UW2-v1.2.9-macos.zip",
+      "name": "UW2-v1.2.10-macos.zip",
+      "size": 5087371,
+      "digest": "sha256:63daad2f0d3dad6432cd924fb60ffb906cc34884a96f4ddcb3474bdaafef99e4",
+      "browser_download_url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.10/UW2-v1.2.10-macos.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"9d9f8b5ea2ab2f6c8798a832ebcf1947d47273aa8cf512077a2428546dbd6e5a\"",
-    "fetched_at": "2026-12-26T06:38:05.193Z",
+    "etag": "W/\"43d071bec38a5549d4c2c157c808ffc41531a4e6831cda25073f5656370cae17\"",
+    "fetched_at": "2027-01-02T06:38:40.307Z",
     "description": "Underworld Exhumed: Ultima Underworld I and II as byte-matching source code and native ports for macOS, Windows and Linux",
     "homepage": "https://abedegno.github.io/underworld-exhumed-web/",
     "license": "MIT",
@@ -53,7 +53,7 @@
       "ultima",
       "ultima-underworld"
     ],
-    "pushed_at": "2026-12-24T14:04:22.000Z",
+    "pushed_at": "2027-01-01T12:07:10.000Z",
     "archived": false
   }
 }

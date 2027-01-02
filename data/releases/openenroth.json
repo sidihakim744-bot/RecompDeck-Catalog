@@ -1,49 +1,49 @@
 {
   "repository": "OpenEnroth/OpenEnroth",
   "etag": null,
-  "fetched_at": "2027-01-01T07:02:37.434Z",
+  "fetched_at": "2027-01-02T06:51:12.008Z",
   "tag_name": "nightly",
   "name": "nightly",
   "published_at": "2026-09-28T18:33:48.000Z",
   "assets": [
     {
       "name": "OpenEnroth_nightly_Windows_x86_RelWithDebInfo.zip",
-      "size": 35893980,
-      "digest": "sha256:8179b5b183c4fd0c54bdb44531aebcd1fe85f6708cc6131ce68bfc33059cd4c3",
+      "size": 36083720,
+      "digest": "sha256:8b89bf4f7439a21bff2ad2878e0bd847e37063e57f2a411dea9271b7cd9afd88",
       "browser_download_url": "https://github.com/OpenEnroth/OpenEnroth/releases/download/nightly/OpenEnroth_nightly_Windows_x86_RelWithDebInfo.zip",
       "platform": "windows"
     },
     {
       "name": "OpenEnroth_nightly_Linux_x86_64_RelWithDebInfo.flatpak",
-      "size": 6413528,
-      "digest": "sha256:3d2a389ec7b61fe61b69cdda5a78dff7722bd59bd94c340fd653877fc52aff47",
+      "size": 7143216,
+      "digest": "sha256:6fe70eb8d7f0c243cf7a39e2a39dd0ac0a16e5f76251108ee9e867f796cfa3b8",
       "browser_download_url": "https://github.com/OpenEnroth/OpenEnroth/releases/download/nightly/OpenEnroth_nightly_Linux_x86_64_RelWithDebInfo.flatpak",
       "platform": "linux"
     },
     {
       "name": "OpenEnroth_nightly_macOS_arm64_RelWithDebInfo.dmg",
-      "size": 8258560,
-      "digest": "sha256:ba700ed10a6c2e9aeb2ba4ce54625fa869976b4a0acb9fd4d0cda745466af985",
+      "size": 8263168,
+      "digest": "sha256:5e924b9f5f33a01f6ee22baa2da3506fcdfe46477bb01a2737f2ea1b85456ee0",
       "browser_download_url": "https://github.com/OpenEnroth/OpenEnroth/releases/download/nightly/OpenEnroth_nightly_macOS_arm64_RelWithDebInfo.dmg",
       "platform": "macos"
     },
     {
       "name": "OpenEnroth_nightly_Android_universal_RelWithDebInfo.apk",
-      "size": 46424017,
-      "digest": "sha256:108b624485268b372f4f8be0905e327f38d4daad3a300b8a46d406a73a637b35",
+      "size": 46434913,
+      "digest": "sha256:dbf7ceb139a1a0591c83ebb07f4ebd750b26e40af1b202d0e66d76138bcf7d0c",
       "browser_download_url": "https://github.com/OpenEnroth/OpenEnroth/releases/download/nightly/OpenEnroth_nightly_Android_universal_RelWithDebInfo.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"168a8b30ac050ab9f99c3a30e0df18fa1a7388d2299505550a1400862a54c188\"",
-    "fetched_at": "2026-12-26T06:50:17.346Z",
+    "etag": "W/\"997ef24a02a12e193566209ac05c108c73222dd454e6256d506cabfd46f14aaa\"",
+    "fetched_at": "2027-01-02T06:51:12.008Z",
     "description": "Open reimplementation of Might and Magic 6 7 8 game engine",
     "homepage": null,
     "license": "LGPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-25T14:19:36.000Z",
+    "pushed_at": "2027-01-01T16:11:00.000Z",
     "archived": false
   }
 }

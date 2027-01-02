@@ -1,30 +1,30 @@
 {
   "repository": "opensoldat/opensoldat",
-  "etag": "W/\"6b4e5e0ac386b6bfcd8dc88fb620fb5e7e2247faa2d9345cdfc29dc0a81fd657\"",
-  "fetched_at": "2027-01-01T07:02:44.715Z",
+  "etag": "W/\"f577293fc2c171f7d685478981b20db727fae5535f885449ba6c4445ab069aae\"",
+  "fetched_at": "2027-01-02T06:51:24.073Z",
   "tag_name": "continuous",
   "name": "OpenSoldat 1.8 alpha dev build",
-  "published_at": "2026-12-31T09:18:36.000Z",
+  "published_at": "2027-01-01T23:20:47.000Z",
   "assets": [
     {
       "name": "OpenSoldat-win32-x64-1.8.0.zip",
-      "size": 263064347,
-      "digest": "sha256:0b301c8b45ea87cf793f8cec13a61a3b2d2b2a31479c358883fc8d95a919b370",
+      "size": 263064345,
+      "digest": "sha256:2a72c3b513fa69184aab141c9eecfc0e419a960d13c1bb31b75d3ae9714de921",
       "browser_download_url": "https://github.com/opensoldat/opensoldat/releases/download/continuous/OpenSoldat-win32-x64-1.8.0.zip",
       "platform": "windows"
     },
     {
       "name": "OpenSoldat-linux-x64-1.8.0.zip",
       "size": 249111638,
-      "digest": "sha256:96930265c0e0b65170ca15aa2887ea66227cba6d0d967c1936319b3d07af17bc",
+      "digest": "sha256:d7142be5a7a485c8500b477549494cc2c05b086643bed52361b5b1fa202065a5",
       "browser_download_url": "https://github.com/opensoldat/opensoldat/releases/download/continuous/OpenSoldat-linux-x64-1.8.0.zip",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"ee8924ca1219980f9acddb64612148cdbbb7a60fd9991f607c36090e6c55ccf6\"",
-    "fetched_at": "2026-12-26T06:50:29.482Z",
+    "etag": "W/\"6ac2a41d286059241e667ec1bdc52091a7b27c78892a427cf924b2e30dcdc0be\"",
+    "fetched_at": "2027-01-02T06:51:24.073Z",
     "description": "OpenSoldat is a unique 2D (side-view) multiplayer action game",
     "homepage": null,
     "license": "MIT",
@@ -49,7 +49,7 @@
       "soldat",
       "windows"
     ],
-    "pushed_at": "2026-10-18T14:53:58.000Z",
+    "pushed_at": "2027-01-01T23:20:23.000Z",
     "archived": false
   }
 }

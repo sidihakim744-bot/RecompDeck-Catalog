@@ -1,37 +1,37 @@
 {
   "repository": "yairm210/Unciv",
-  "etag": "W/\"068cf1a4b20485dff1836ddbec63ed45233bfd372715982f8dc1b761a560e0bd\"",
-  "fetched_at": "2027-01-01T07:05:40.370Z",
-  "tag_name": "5.0.12",
+  "etag": "W/\"b0cf1571fca3ef3bf559c66179158025b62ade62f9365ab5823c1b2da32bc3e3\"",
+  "fetched_at": "2027-01-02T06:58:09.381Z",
+  "tag_name": "5.0.12-patch1",
   "name": null,
-  "published_at": "2026-12-31T15:17:30.000Z",
+  "published_at": "2027-01-01T10:34:25.000Z",
   "assets": [
     {
       "name": "Unciv-Windows64.zip",
-      "size": 105465294,
-      "digest": "sha256:44b5f292883d9ddb9fe00ef81351ec6af4ae653e2574b709b5c95abafd6ffc92",
-      "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.12/Unciv-Windows64.zip",
+      "size": 105468128,
+      "digest": "sha256:72ca2a848057eeb9d95cb562bfd042ec165fc82d6e124c6b6d3fc3d14fddfc19",
+      "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.12-patch1/Unciv-Windows64.zip",
       "platform": "windows"
     },
     {
       "name": "Unciv-Linux64.zip",
-      "size": 109352155,
-      "digest": "sha256:d30b50b3234318f1e2d4d531a2790cead1eb06c8e050885b47b986771cf14fb3",
-      "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.12/Unciv-Linux64.zip",
+      "size": 109354989,
+      "digest": "sha256:321bdea435e1d8560ac7e40700e3810d3c0d8ef7dd8e6a4b470b8ae67e7a5429",
+      "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.12-patch1/Unciv-Linux64.zip",
       "platform": "linux"
     },
     {
       "name": "Unciv-signed.apk",
       "size": 27756833,
-      "digest": "sha256:d760d3e37acb4f636e76e93cbead7a57dfba2ebe2568d478c37eaa5c64a3f4b9",
-      "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.12/Unciv-signed.apk",
+      "digest": "sha256:70e7c1069e985b13d94dba3ddc1c5b6103e10ce70a4122c4f434269ae8403ff7",
+      "browser_download_url": "https://github.com/yairm210/Unciv/releases/download/5.0.12-patch1/Unciv-signed.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"7828bb27378e0841f8ddbe013628030e8b8fcba9bb56dff43d332dec82244cba\"",
-    "fetched_at": "2026-12-26T06:57:01.776Z",
+    "etag": "W/\"dfca2ed2896768fe704fec5560dd8e8e2a7de60fb3174cea4a7ae7ff1c660b05\"",
+    "fetched_at": "2027-01-02T06:58:09.381Z",
     "description": "Open-source Android/Desktop remake of Civ V",
     "homepage": null,
     "license": "MPL-2.0",
@@ -47,7 +47,7 @@
       "libgdx",
       "strategy-game"
     ],
-    "pushed_at": "2026-12-24T15:32:31.000Z",
+    "pushed_at": "2027-01-01T10:33:27.000Z",
     "archived": false
   }
 }

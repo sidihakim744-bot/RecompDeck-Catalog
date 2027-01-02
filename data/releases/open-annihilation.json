@@ -1,37 +1,37 @@
 {
   "repository": "open-annihilation/open-annihilation",
-  "etag": "W/\"ebd7f2296301499c3ab3d7a444efb0725c89aa881112363154c7b63b70611054\"",
-  "fetched_at": "2027-01-01T07:02:35.508Z",
-  "tag_name": "v0.9.15",
-  "name": "Open Annihilation v0.9.15",
-  "published_at": "2026-12-31T23:18:17.000Z",
+  "etag": "W/\"aca495c8f3a5acac492ab6a91d5f3b12f356ab423749b0bec1c8f09ce04926ff\"",
+  "fetched_at": "2027-01-02T06:51:08.237Z",
+  "tag_name": "v0.9.16",
+  "name": "Open Annihilation v0.9.16",
+  "published_at": "2027-01-01T19:19:33.000Z",
   "assets": [
     {
-      "name": "open-annihilation-v0.9.15-windows-95-setup.exe",
-      "size": 41634793,
-      "digest": "sha256:396e7a61c515206ef75c12e02335ede9f92b394e935d29dc177a22c11d8fac6a",
-      "browser_download_url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.15/open-annihilation-v0.9.15-windows-95-setup.exe",
+      "name": "open-annihilation-v0.9.16-windows-95-setup.exe",
+      "size": 41769965,
+      "digest": "sha256:5ec99a6d8f8d95b87ee939cbca5c7e2c7ab6b7df2aa5976dbf80ef5e5ad1a915",
+      "browser_download_url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-windows-95-setup.exe",
       "platform": "windows"
     },
     {
-      "name": "open-annihilation-v0.9.15-linux-arm64.zip",
-      "size": 36779602,
-      "digest": "sha256:6af5a6a1f7ac2c4762f3bfaf24c195d197b91ea316ce2ff450ac5485f1b3a620",
-      "browser_download_url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.15/open-annihilation-v0.9.15-linux-arm64.zip",
+      "name": "open-annihilation-v0.9.16-linux-arm64.zip",
+      "size": 36907655,
+      "digest": "sha256:150779f637eaeca7a774819d297e97ec5a2de84d4f596abf91d924ec664ff335",
+      "browser_download_url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-linux-arm64.zip",
       "platform": "linux"
     },
     {
-      "name": "open-annihilation-v0.9.15-macos-universal.zip",
-      "size": 60614321,
-      "digest": "sha256:0f10bba50113a753197ab49119e7ff8838b72f5c95d658db3f979e8c5022b2d8",
-      "browser_download_url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.15/open-annihilation-v0.9.15-macos-universal.zip",
+      "name": "open-annihilation-v0.9.16-macos-universal.zip",
+      "size": 60840880,
+      "digest": "sha256:cd6a3175c6d8f5ce05491c11cfca6ca0009b64f2ef7db3837cb89280ec3764de",
+      "browser_download_url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-macos-universal.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"3b1ba7aaad8df0e7e8bb61255556cc3c0cc09d0096079756eb38d129c778446e\"",
-    "fetched_at": "2026-12-26T06:50:13.421Z",
+    "etag": "W/\"491e951dd3f0b1dc36ba7d2c2e5c5bb9ac034d869547e76d7c4c51d61d37b6a2\"",
+    "fetched_at": "2027-01-02T06:51:08.237Z",
     "description": "Free, open source engine that plays the original Total Annihilation on macOS, Windows, Linux, iPhone, iPad and Steam Deck.",
     "homepage": "https://play.coreprime.net",
     "license": "GPL-3.0",
@@ -55,7 +55,7 @@
       "total-annihilation",
       "windows"
     ],
-    "pushed_at": "2026-12-26T06:47:31.000Z",
+    "pushed_at": "2027-01-01T21:12:55.000Z",
     "archived": false
   }
 }

@@ -1,42 +1,42 @@
 {
   "repository": "cheviman/simpsons-port",
-  "etag": "W/\"9d077dbe6ddcc21dda4c8e5306078e613e8969c11b768477c8e85ca67df792c9\"",
-  "fetched_at": "2027-01-01T06:58:21.979Z",
-  "tag_name": "v1.0.6",
-  "name": "The Simpsons v1.0.6",
-  "published_at": "2026-12-12T18:37:44.000Z",
+  "etag": "W/\"a360945a6c34bf8262ccebf48efe36c10b531eaf8292f1199fb1e25a44eb33c9\"",
+  "fetched_at": "2027-01-02T06:41:25.005Z",
+  "tag_name": "v2.0.0",
+  "name": "The Simpsons v2.0.0",
+  "published_at": "2027-01-01T20:26:23.000Z",
   "assets": [
     {
       "name": "simpsons-windows-x64.zip",
-      "size": 3509096,
-      "digest": "sha256:0f90c43eefdf49b829ec6cff0c6e06cd856bae6899e2168ffb95b92904d112ed",
-      "browser_download_url": "https://github.com/cheviman/simpsons-port/releases/download/v1.0.6/simpsons-windows-x64.zip",
+      "size": 2774058,
+      "digest": "sha256:32219137ca4c4841cbe87136672650f081fde9ceb344a06f7371a2ce5efc459e",
+      "browser_download_url": "https://github.com/cheviman/simpsons-port/releases/download/v2.0.0/simpsons-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "simpsons-linux-x64.tar.gz",
-      "size": 4374772,
-      "digest": "sha256:ba398dbe431bd3280e6f8e9ae3679acc53fc5356307045b041c9b3532783b379",
-      "browser_download_url": "https://github.com/cheviman/simpsons-port/releases/download/v1.0.6/simpsons-linux-x64.tar.gz",
+      "size": 3754458,
+      "digest": "sha256:7ee668eae8faa7cd03a16ba8f0db13d59f1e067c7304f79ae7b4f326bbff1be0",
+      "browser_download_url": "https://github.com/cheviman/simpsons-port/releases/download/v2.0.0/simpsons-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "simpsons-macos-universal.zip",
-      "size": 4887035,
-      "digest": "sha256:af305e439a02b27219ad372429e997dd1da70e881ee48949c3cf3c38a5478343",
-      "browser_download_url": "https://github.com/cheviman/simpsons-port/releases/download/v1.0.6/simpsons-macos-universal.zip",
+      "size": 4388840,
+      "digest": "sha256:397743cf7dae75a7d5d1890a2ae9543da0f0e21d13d87ba26d7fb0143d2aa96a",
+      "browser_download_url": "https://github.com/cheviman/simpsons-port/releases/download/v2.0.0/simpsons-macos-universal.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"d1be0fa6e6561a41dc22283d0b09785df566e22614d079d9705d6ca4e617ca0c\"",
-    "fetched_at": "2026-12-26T06:40:44.867Z",
+    "etag": "W/\"cc7fc898f9e3336d9c0a5d67efbfec05e840ca1d07c42983c8b683255778160a\"",
+    "fetched_at": "2027-01-02T06:41:25.005Z",
     "description": "The port: both games from the player's ROM set on Windows, Linux, macOS, the Switch, Android, iOS and the Anbernic, and The Simpsons' console: the Konami presentation, the menu on the TV, the character choice, WIDE, the Konami code, STEREO and Bart's orange shirt",
     "homepage": null,
     "license": "BSD-3-Clause",
     "topics": [],
-    "pushed_at": "2026-12-22T20:57:55.000Z",
+    "pushed_at": "2027-01-01T20:18:09.000Z",
     "archived": false
   }
 }

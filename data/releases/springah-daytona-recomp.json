@@ -1,30 +1,30 @@
 {
   "repository": "springah/daytona_recomp",
-  "etag": "W/\"47d93d782793c1cfe1c6a98f7149afa6b38598e8ae2ea4fa97f5e50ed3c2963a\"",
-  "fetched_at": "2027-01-01T07:04:18.673Z",
-  "tag_name": "v1.3.4",
-  "name": "v1.3.4: a new look, damaged game files named on Steam Deck and Linux too, and safer saves",
-  "published_at": "2026-12-31T06:16:01.000Z",
+  "etag": "W/\"83170f3ffeb3e3d429a2c26588ad02df6fc1ec90e934ad85bdc09bd550d09e6f\"",
+  "fetched_at": "2027-01-02T06:54:55.896Z",
+  "tag_name": "v1.3.6",
+  "name": "v1.3.6: the set-up window the ports share, and a way back on its Updates page",
+  "published_at": "2027-01-02T04:46:14.000Z",
   "assets": [
     {
-      "name": "Daytona-USA-PC-v1.3.4.zip",
-      "size": 11770503,
-      "digest": "sha256:3338372d09cb21634c91e1f8f347d4748cb593e357be922277fb8521e61cda6d",
-      "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.3.4/Daytona-USA-PC-v1.3.4.zip",
+      "name": "Daytona-USA-PC-v1.3.6.zip",
+      "size": 11824229,
+      "digest": "sha256:a120e5d5cfc9d9410d25caedfe82a9c3db42f8c56fadd3552575454d314077cb",
+      "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.3.6/Daytona-USA-PC-v1.3.6.zip",
       "platform": "windows"
     },
     {
-      "name": "Daytona-USA-macOS-v1.3.4.zip",
-      "size": 14229574,
-      "digest": "sha256:7dc9b9e8342b7e88f223c9d7fa5b6ebfa7ea2b1803d3951717845b0e3f0088de",
-      "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.3.4/Daytona-USA-macOS-v1.3.4.zip",
+      "name": "Daytona-USA-macOS-v1.3.6.zip",
+      "size": 14279505,
+      "digest": "sha256:b1c3539bae3e8667803e2bc3de5b18be63a6438a524f2b5f5b6b48672aec162d",
+      "browser_download_url": "https://github.com/springah/daytona_recomp/releases/download/v1.3.6/Daytona-USA-macOS-v1.3.6.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"035840561ea41eca4d8df5ca50e3f49ae848310d9445670f9187eca2572479d1\"",
-    "fetched_at": "2026-12-26T06:53:56.028Z",
+    "etag": "W/\"4a9628ff673c20773f6fc0b3032614e5323f48dbc3409e6b49b564d54a6a76a2\"",
+    "fetched_at": "2027-01-02T06:54:55.896Z",
     "description": "Daytona USA (Xbox 360/XBLA) static recompilation for PC and Steam Deck / Linux -- native D3D12/Vulkan renderer, no emulation at runtime",
     "homepage": "https://github.com/springah/daytona_recomp/releases/latest",
     "license": "BSD-3-Clause",
@@ -39,7 +39,7 @@
       "windows",
       "xbox-360"
     ],
-    "pushed_at": "2026-12-26T05:24:26.000Z",
+    "pushed_at": "2027-01-02T04:46:17.000Z",
     "archived": false
   }
 }

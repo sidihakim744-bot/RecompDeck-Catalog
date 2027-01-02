@@ -1,37 +1,23 @@
 {
   "repository": "tsapZ/GiantsRecomp",
   "etag": null,
-  "fetched_at": "2027-01-01T07:05:02.872Z",
-  "tag_name": "v0.12.0-beta.3",
-  "name": "Giants Recompiled 0.12.0-beta.3",
-  "published_at": "2026-12-30T12:39:06.000Z",
+  "fetched_at": "2027-01-02T06:56:43.495Z",
+  "tag_name": "v0.12.0-beta.4",
+  "name": "Giants Recompiled 0.12.0-beta.4",
+  "published_at": "2027-01-01T09:06:50.000Z",
   "assets": [
     {
-      "name": "GiantsRecompSetup-0.12.0-beta.3.exe",
-      "size": 17908287,
-      "digest": "sha256:d8256b562a8ada3eb03c1b2458e3834ee68289501735808ab41fdf8de8cb776d",
-      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.12.0-beta.3/GiantsRecompSetup-0.12.0-beta.3.exe",
+      "name": "GiantsRecompSetup-test-0.12.0-beta.4.exe",
+      "size": 17909330,
+      "digest": "sha256:4e8c373d52711d31fe8db4d2e3f252746e1ef0f84ce9f16da7d3b7850d3d38ae",
+      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.12.0-beta.4/GiantsRecompSetup-test-0.12.0-beta.4.exe",
       "platform": "windows"
-    },
-    {
-      "name": "GiantsRecompSetup-test-0.12.0-beta.3.exe",
-      "size": 17908287,
-      "digest": "sha256:d8256b562a8ada3eb03c1b2458e3834ee68289501735808ab41fdf8de8cb776d",
-      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.12.0-beta.3/GiantsRecompSetup-test-0.12.0-beta.3.exe",
-      "platform": "windows"
-    },
-    {
-      "name": "GiantsRecomp-linux-amd64.tar.gz",
-      "size": 30376027,
-      "digest": "sha256:038a930df447c122f8f99030d77a80884217145b9b04a75ff41140de6e5fa712",
-      "browser_download_url": "https://github.com/tsapZ/GiantsRecomp/releases/download/v0.12.0-beta.3/GiantsRecomp-linux-amd64.tar.gz",
-      "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"0d44490c8ba845e37d7d45086208e67297c90e64146200b2d9046687e36556b7\"",
-    "fetched_at": "2026-12-26T06:55:40.071Z",
+    "etag": "W/\"3ada2f96d01d899e1c3bf293b5366a57134549bf39b1d8bad685014889f04c20\"",
+    "fetched_at": "2027-01-02T06:56:43.495Z",
     "description": "Unofficial native Windows port of Skylanders: Giants (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
     "homepage": null,
     "license": "MIT",
@@ -45,7 +31,7 @@
       "windows",
       "xbox-360"
     ],
-    "pushed_at": "2026-12-25T08:14:14.000Z",
+    "pushed_at": "2027-01-01T09:06:49.000Z",
     "archived": false
   }
 }

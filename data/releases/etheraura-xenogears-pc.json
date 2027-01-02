@@ -1,37 +1,37 @@
 {
   "repository": "EtherAura/xenogears-pc",
-  "etag": "W/\"b9359c867ab92026374664a4560b09901d20ab5ef333deee9a896acdecde5b5c\"",
-  "fetched_at": "2027-01-01T06:59:19.665Z",
-  "tag_name": "v2026.12.30.0",
-  "name": "xenogears-pc 2026.12.30.0",
-  "published_at": "2026-12-30T09:02:34.000Z",
+  "etag": "W/\"1e020f31c09cc5691866567e227019ef8de87d6db1cc0548a3a37543cb91253a\"",
+  "fetched_at": "2027-01-02T06:43:46.482Z",
+  "tag_name": "v2027.01.01.0",
+  "name": "xenogears-pc 2027.01.01.0",
+  "published_at": "2027-01-01T20:34:09.000Z",
   "assets": [
     {
-      "name": "xenogears-pc-2026.12.30.0-windows-x64.zip",
-      "size": 30784725,
-      "digest": "sha256:8fab924e41dd5086d76083101c4c1acb39f4d2eeb7f6539cac1a3823b154b3ed",
-      "browser_download_url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2026.12.30.0/xenogears-pc-2026.12.30.0-windows-x64.zip",
+      "name": "xenogears-pc-2027.01.01.0-windows-x64.zip",
+      "size": 31854471,
+      "digest": "sha256:217ee240995c8074c585f076e05e07717b2d4fcb78048d4709bf4bb2d8a9950d",
+      "browser_download_url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2027.01.01.0/xenogears-pc-2027.01.01.0-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "xenogears-pc-2026.12.30.0-linux-x86_64.tar.gz",
-      "size": 23183740,
-      "digest": "sha256:479fe0c92dddfc7ecdd847657a95788b482903dbf035269bdb60bf44bec6936c",
-      "browser_download_url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2026.12.30.0/xenogears-pc-2026.12.30.0-linux-x86_64.tar.gz",
+      "name": "xenogears-pc-2027.01.01.0-linux-x86_64.tar.gz",
+      "size": 23851977,
+      "digest": "sha256:f7e8e66f8c133bbf995a5ca67ccab89a3e83f5f8db523f0d36ad21fa8b429a14",
+      "browser_download_url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2027.01.01.0/xenogears-pc-2027.01.01.0-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "xenogears-pc-2026.12.30.0-android-arm64-v8a.apk",
-      "size": 37694566,
-      "digest": "sha256:e54d8b0d78bf0bd198904ad1433cb04bea976c665768861c6ed0b5ba48a5f0dc",
-      "browser_download_url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2026.12.30.0/xenogears-pc-2026.12.30.0-android-arm64-v8a.apk",
+      "name": "xenogears-pc-2027.01.01.0-android-arm64-v8a.apk",
+      "size": 38618454,
+      "digest": "sha256:12984f1d2a640ce02aadcf53dc0ff000da3c01b1cb1f46a810547a5abdf3a153",
+      "browser_download_url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2027.01.01.0/xenogears-pc-2027.01.01.0-android-arm64-v8a.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"472ddd93b42d25e7dc1ddeb32489429122c1a26cb73d73a3a6e1a50a2576dbab\"",
-    "fetched_at": "2026-12-26T06:43:02.898Z",
+    "etag": "W/\"8b0da5b951bbe198bf3bcdab56f17076289342ad631c2a3fcf6d2d8904f2e098\"",
+    "fetched_at": "2027-01-02T06:43:46.482Z",
     "description": "Native Xenogears port from matching C. Android, FreeBSD, Linux, and Windows releases.",
     "homepage": "https://exodus.agartha.digital/",
     "license": "GPL-3.0",
@@ -57,7 +57,7 @@
       "windows",
       "xenogears"
     ],
-    "pushed_at": "2026-12-26T04:26:23.000Z",
+    "pushed_at": "2027-01-01T18:55:26.000Z",
     "archived": false
   }
 }

@@ -1,35 +1,37 @@
 {
   "repository": "projectarchangelrecomped/RecompHeroes",
-  "etag": "W/\"42b6de8145bb647f612e668cf2b2145ec954e4e6a9dc8bf18966bfdecc60e9b6\"",
-  "fetched_at": "2027-01-01T07:03:08.966Z",
-  "tag_name": "v0.9.90",
-  "name": "0.9.9",
-  "published_at": "2026-12-26T19:55:32.000Z",
+  "etag": "W/\"0ae43301fc0cb043c68fcb530b763f75276aae5593cdff0fe347826d22af592e\"",
+  "fetched_at": "2027-01-02T06:52:18.320Z",
+  "tag_name": "v0.9.91",
+  "name": "0.9.91",
+  "published_at": "2027-01-01T14:48:00.000Z",
   "assets": [
     {
       "name": "SonicHeroes-PC.zip",
-      "size": 75405831,
-      "digest": "sha256:07d70ffa406cbb9fc18a5c95dfe2d5e08ac614f225d4149f00d23f2c30e27ba4",
-      "browser_download_url": "https://github.com/projectarchangelrecomped/RecompHeroes/releases/download/v0.9.90/SonicHeroes-PC.zip",
+      "size": 76064151,
+      "digest": "sha256:97d1a5a068d5d2ed1dee056db8244b5a08603192fe3648f2708aa1290e69eee3",
+      "browser_download_url": "https://github.com/projectarchangelrecomped/RecompHeroes/releases/download/v0.9.91/SonicHeroes-PC.zip",
       "platform": "windows"
     },
     {
       "name": "SonicHeroes-Linux.tar.gz",
-      "size": 67574459,
-      "digest": "sha256:177d69a276e3ca67549044db18a63a0eaeaea4fb8732815fd5d331b2f0ef5ef0",
-      "browser_download_url": "https://github.com/projectarchangelrecomped/RecompHeroes/releases/download/v0.9.90/SonicHeroes-Linux.tar.gz",
+      "size": 68233791,
+      "digest": "sha256:b30f30485c64b1d29f066fa32c26bfa73ff335f64a6af552661670fe8c28908a",
+      "browser_download_url": "https://github.com/projectarchangelrecomped/RecompHeroes/releases/download/v0.9.91/SonicHeroes-Linux.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"64b4ba154baec9a1472347d6c1b430da9806d9800974eb6fb2381b20bf2250de\"",
-    "fetched_at": "2026-12-26T06:51:22.318Z",
+    "etag": "W/\"7cf9c2ed0ad93d9564823d9bf77a003e8052cb71cc1bd6c9e59503e2fcd276f5\"",
+    "fetched_at": "2027-01-02T06:52:18.320Z",
     "description": null,
     "homepage": null,
     "license": "GPL-3.0",
-    "topics": [],
-    "pushed_at": "2026-12-26T01:54:52.000Z",
+    "topics": [
+      "sonic-heroes"
+    ],
+    "pushed_at": "2027-01-01T14:48:00.000Z",
     "archived": false
   }
 }

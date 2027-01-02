@@ -1,16 +1,16 @@
 {
   "repository": "nikolaygorb/FuseRecomp",
-  "etag": "W/\"37be0c6c1917098f8b1b5da6f62f376ac35993e600a2641aa49831ea5c46c7f7\"",
-  "fetched_at": "2027-01-01T07:02:14.456Z",
+  "etag": "W/\"ef8eec001148c530506f5046192de007d329f6fd92bf165ac6726594c6e2051c\"",
+  "fetched_at": "2027-01-02T06:50:24.420Z",
   "tag_name": "2.4",
   "name": "2.4",
   "published_at": "2026-12-30T15:02:52.000Z",
   "assets": [],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"5293f95494be3dbec06d222ca8dcc588eb83952066e05db7f591447d476d0bef\"",
-    "fetched_at": "2026-12-26T06:49:30.554Z",
-    "description": "Fuse game (2013) [Xbox360] game static recompilation project based on RexGlue-SDK",
+    "etag": "W/\"7a4635d5ae458b55df67f8212d1857ee6ea489dfaa8e4ec767989998bd24f059\"",
+    "fetched_at": "2027-01-02T06:50:24.420Z",
+    "description": "Fuse game (2013) [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
     "homepage": null,
     "license": "MIT",
     "topics": [
@@ -19,10 +19,12 @@
       "rexglue-recomp",
       "static-recomp",
       "static-recompilation",
+      "xbox",
+      "xbox-360",
       "xbox360",
       "xbox360-recomp"
     ],
-    "pushed_at": "2026-12-22T20:01:07.000Z",
+    "pushed_at": "2026-12-30T15:02:52.000Z",
     "archived": false
   }
 }

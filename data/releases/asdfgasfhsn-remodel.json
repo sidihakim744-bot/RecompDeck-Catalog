@@ -1,42 +1,54 @@
 {
   "repository": "asdfgasfhsn/reModel",
-  "etag": "W/\"b8a668447877e09e02cbf9dc67b83e0b3850bc679127c9e91d79645081a26532\"",
-  "fetched_at": "2027-01-01T06:57:49.507Z",
-  "tag_name": "v0.31.1",
-  "name": "reModel v0.31.1: crosshairs, and wheel force in Indy 500",
-  "published_at": "2027-01-01T00:20:44.000Z",
+  "etag": "W/\"0840d5802c86050a67356653d02703820e69c1a8df16be9b98ac4abcf423ebeb\"",
+  "fetched_at": "2027-01-02T06:40:02.695Z",
+  "tag_name": "v0.31.2",
+  "name": "reModel v0.31.2: wheel force in five more games",
+  "published_at": "2027-01-01T21:24:46.000Z",
   "assets": [
     {
-      "name": "remodel-0.31.1-x86_64-pc-windows-msvc.zip",
-      "size": 27621398,
-      "digest": "sha256:302e08b3cb8d449f6172a71f63982e9fa03735299a371300f201ca5105623aa4",
-      "browser_download_url": "https://github.com/asdfgasfhsn/reModel/releases/download/v0.31.1/remodel-0.31.1-x86_64-pc-windows-msvc.zip",
+      "name": "remodel-0.31.2-x86_64-pc-windows-msvc.zip",
+      "size": 27635378,
+      "digest": "sha256:64c5c560463e7d65c9b4c3fde6476992b462728abe80d512c3d91d3a427ce8fb",
+      "browser_download_url": "https://github.com/asdfgasfhsn/reModel/releases/download/v0.31.2/remodel-0.31.2-x86_64-pc-windows-msvc.zip",
       "platform": "windows"
     },
     {
-      "name": "remodel-0.31.1-linux-x86_64.AppImage",
-      "size": 28883448,
-      "digest": "sha256:4be2bdc263869826a0241ce95b05631292f9078e141ba68733953a14456dd74d",
-      "browser_download_url": "https://github.com/asdfgasfhsn/reModel/releases/download/v0.31.1/remodel-0.31.1-linux-x86_64.AppImage",
+      "name": "remodel-0.31.2-linux-x86_64.AppImage",
+      "size": 28834296,
+      "digest": "sha256:2d3772342de2096514c47ca0b49d9e8584f06eaea24aa90886e42519ef0400ba",
+      "browser_download_url": "https://github.com/asdfgasfhsn/reModel/releases/download/v0.31.2/remodel-0.31.2-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "remodel-0.31.1-macos-universal.dmg",
-      "size": 58977365,
-      "digest": "sha256:7b9141955d0e3e7a7fa638996459f646f8994c0d8788cc5465c99d0e8e48a0a6",
-      "browser_download_url": "https://github.com/asdfgasfhsn/reModel/releases/download/v0.31.1/remodel-0.31.1-macos-universal.dmg",
+      "name": "remodel-0.31.2-macos-universal.dmg",
+      "size": 58916353,
+      "digest": "sha256:7365f3dde14fc9c585631ca5821bac5722131e9efc703da9afe1e02c6769c48f",
+      "browser_download_url": "https://github.com/asdfgasfhsn/reModel/releases/download/v0.31.2/remodel-0.31.2-macos-universal.dmg",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"f095af22adacb4765f9c06f9ca3d4acfbfb880479261b840fc9b714d846a26e0\"",
-    "fetched_at": "2026-12-26T06:39:25.859Z",
-    "description": "Model 2 2026 edition",
-    "homepage": null,
+    "etag": "W/\"0673a8007959a07831308a25f832808a7e9cca9d8e70c2a88436d1499a6b7a1c\"",
+    "fetched_at": "2027-01-02T06:40:02.695Z",
+    "description": "Play Sega Model 2 and Model 3 arcade games on Linux, Windows and macOS. Open source; bring your own ROMs.",
+    "homepage": "https://asdfgasfhsn.github.io/reModel/",
     "license": "MIT",
-    "topics": [],
-    "pushed_at": "2026-12-26T06:18:01.000Z",
+    "topics": [
+      "arcade",
+      "arcade-emulator",
+      "daytona-usa",
+      "emulator",
+      "rust",
+      "scud-race",
+      "sega-model-2",
+      "sega-model-3",
+      "sega-rally",
+      "virtua-fighter",
+      "virtua-fighter-3"
+    ],
+    "pushed_at": "2027-01-02T04:57:27.000Z",
     "archived": false
   }
 }

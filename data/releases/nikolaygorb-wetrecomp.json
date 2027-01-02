@@ -1,16 +1,16 @@
 {
   "repository": "nikolaygorb/WetRecomp",
-  "etag": "W/\"9426507ab5904838ddcede5271cd7d59a436ad9967caaf86c1f3a73ef9f5bc8f\"",
-  "fetched_at": "2027-01-01T07:02:15.114Z",
+  "etag": "W/\"cd4b6dc8b08c66615c4b30e6ba29e6bbea6dd4aa7a6d31021ec84f35fbf6c665\"",
+  "fetched_at": "2027-01-02T06:50:26.239Z",
   "tag_name": "2.8",
   "name": "2.8",
   "published_at": "2026-12-30T10:44:26.000Z",
   "assets": [],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"e0adafc659beb9248d6036c2848034b3b6437075b1787dd8f1a89f6e2a3f459c\"",
-    "fetched_at": "2026-12-26T06:49:32.185Z",
-    "description": "Wet [Xbox360] game static recompilation project based on RexGlue-SDK",
+    "etag": "W/\"06157cc10624ea3dd381f3f0c6b8b9fb4e87b9f4e2ca4a21f5b1d38bb1b57c81\"",
+    "fetched_at": "2027-01-02T06:50:26.239Z",
+    "description": "Wet [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
     "homepage": null,
     "license": "MIT",
     "topics": [
@@ -18,9 +18,11 @@
       "rexglue-recomp",
       "static-recomp",
       "static-recompilation",
+      "xbox",
+      "xbox-360",
       "xbox360"
     ],
-    "pushed_at": "2026-12-22T20:01:56.000Z",
+    "pushed_at": "2026-12-30T10:44:26.000Z",
     "archived": false
   }
 }

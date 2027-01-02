@@ -1,42 +1,42 @@
 {
   "repository": "DuIslingr/CR3-U",
-  "etag": "W/\"28d2060060878e8dcb7df4a5b1f5b3c0bc5845d0261073911cab999c7cdb10f1\"",
-  "fetched_at": "2027-01-01T06:59:07.111Z",
-  "tag_name": "v0.8.6",
-  "name": "CR3-U v0.8.6",
-  "published_at": "2026-12-30T21:40:56.000Z",
+  "etag": "W/\"e1b307fb744e32bb5ce3cbe341c2f9889d06a51fae5b2821552243f98c59b98a\"",
+  "fetched_at": "2027-01-02T06:43:13.717Z",
+  "tag_name": "v0.8.7",
+  "name": "CR3-U v0.8.7",
+  "published_at": "2027-01-02T04:13:38.000Z",
   "assets": [
     {
       "name": "CR3-U-windows-x64.zip",
-      "size": 55313638,
-      "digest": "sha256:900dcfa91d7ff427cc2789b69a70aa4746ba9629be364704c8d3a7d966c5a3fa",
-      "browser_download_url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.6/CR3-U-windows-x64.zip",
+      "size": 55321697,
+      "digest": "sha256:81b79a03a3c403354a72cc392c1093a674d81f715e801368016b80426605230d",
+      "browser_download_url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.7/CR3-U-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "CR3-U-x86_64.AppImage",
       "size": 39172600,
-      "digest": "sha256:90b3b555b5f8fc4f3bbbc7933607c9df93aab05eb085c59fa6c0f8ab1efbca81",
-      "browser_download_url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.6/CR3-U-x86_64.AppImage",
+      "digest": "sha256:6c99f27f4ea83907c9cdeb561a8ef5ae271030938e9ff2a44c95cdacffaccfe7",
+      "browser_download_url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.7/CR3-U-x86_64.AppImage",
       "platform": "linux"
     },
     {
       "name": "CR3-U-android.apk",
-      "size": 27540301,
-      "digest": "sha256:bdc5ffc12c7aadc2ad1b3cc17832d52d55436755a06680ddce225ab10a0eb349",
-      "browser_download_url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.6/CR3-U-android.apk",
+      "size": 27567565,
+      "digest": "sha256:f9a6bde1f2df80cece74080974353dfcc7959b358297fbba3821e1260290fa63",
+      "browser_download_url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.7/CR3-U-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"c66eec6bc64a3e7d346e93dba6dce24719ac33412cef2b9b2bd1cba4d400601b\"",
-    "fetched_at": "2026-12-26T06:42:30.694Z",
+    "etag": "W/\"59ac7cfda8278856ae43eeaa5033fde05267785ac19c84a00403dbb9657d8e98\"",
+    "fetched_at": "2027-01-02T06:43:13.717Z",
     "description": "CR3-U - a from-scratch reimplementation of Chaos Rings III (iOS 1.2.2, Android 1.1.3, PS Vita). Bring your own copy; no game data included.",
     "homepage": null,
     "license": "GPL-2.0",
     "topics": [],
-    "pushed_at": "2026-12-24T15:04:41.000Z",
+    "pushed_at": "2027-01-02T03:19:42.000Z",
     "archived": false
   }
 }

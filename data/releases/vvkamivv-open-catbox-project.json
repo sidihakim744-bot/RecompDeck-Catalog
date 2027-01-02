@@ -1,44 +1,44 @@
 {
   "repository": "vVKamiVv/Open-Catbox-Project",
-  "etag": "W/\"37c83047f9877d3d34c355c5a8848ec7f7a2f2c330a01642faa17c9fd2736743\"",
-  "fetched_at": "2027-01-01T07:05:24.515Z",
-  "tag_name": "v1.2.10",
-  "name": "v1.2.10",
-  "published_at": "2026-12-31T15:27:45.000Z",
+  "etag": "W/\"a6aa0268b9c98ba483fe4be959077d4924258a8770748c3ab97309326f9191dc\"",
+  "fetched_at": "2027-01-02T06:57:32.480Z",
+  "tag_name": "v1.3.0",
+  "name": "v1.3.0",
+  "published_at": "2027-01-01T16:44:18.000Z",
   "assets": [
     {
-      "name": "OpenCatbox-1.2.10-windows-x64.zip",
-      "size": 22508625,
-      "digest": "sha256:9f803384237e771a0219aad0e31c1874a530d09df8d8aea49b7201b45f284317",
-      "browser_download_url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.10/OpenCatbox-1.2.10-windows-x64.zip",
+      "name": "OpenCatbox-1.3.0-windows-x64.zip",
+      "size": 23446848,
+      "digest": "sha256:257aaae662698bf202858662917eb8ada39d7de90489d53c8e8230f255ddbbd4",
+      "browser_download_url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.3.0/OpenCatbox-1.3.0-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "OpenCatbox-1.2.10-linux-x86_64.AppImage",
-      "size": 95037944,
-      "digest": "sha256:85d54d739005f91e3b811db8b5881c425e90784125c4c1b66c1b312a3c2dfa5d",
-      "browser_download_url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.10/OpenCatbox-1.2.10-linux-x86_64.AppImage",
+      "name": "OpenCatbox-1.3.0-linux-x86_64.AppImage",
+      "size": 95099384,
+      "digest": "sha256:030e00d436ad52976dc2c1f681b05f287bd883dfb0ac9d65ff4822105a0a1168",
+      "browser_download_url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.3.0/OpenCatbox-1.3.0-linux-x86_64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "OpenCatbox-1.2.10-macos-arm64.zip",
-      "size": 29495091,
-      "digest": "sha256:b8d774343be268ecae5843387b91fe1a3a7555884fdfa924a599ce66b183c5d1",
-      "browser_download_url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.10/OpenCatbox-1.2.10-macos-arm64.zip",
+      "name": "OpenCatbox-1.3.0-macos-arm64.zip",
+      "size": 29682595,
+      "digest": "sha256:850922f76e773b34d9102c1cd7f98a58effcdb721ee51cf55da3e89d3f925ec8",
+      "browser_download_url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.3.0/OpenCatbox-1.3.0-macos-arm64.zip",
       "platform": "macos"
     },
     {
       "name": "OpenCatbox.apk",
-      "size": 106557250,
-      "digest": "sha256:a38d22fbadd31cd990ce7ab54b9eaa8310884c2da46d03dcf3506e964a31f2f5",
-      "browser_download_url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.10/OpenCatbox.apk",
+      "size": 107441986,
+      "digest": "sha256:fe82cac94265b5e4ffb4ef039ecee0c025132f56fefb20e28a05b884af4989d2",
+      "browser_download_url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.3.0/OpenCatbox.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"505082528b74ed6f1618dc4ceebd9d897e2d9036c85b2e525fc10b444e154aa0\"",
-    "fetched_at": "2026-12-26T06:56:26.408Z",
+    "etag": "W/\"a22695bd0210b35da0903be28f3ef2ada428251f6f558fe94c53d5d5120da9ce\"",
+    "fetched_at": "2027-01-02T06:57:32.480Z",
     "description": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
     "homepage": "https://vvkamivv.github.io/Open-Catbox-Project/",
     "license": "MPL-2.0",
@@ -61,7 +61,7 @@
       "when-they-cry",
       "windows"
     ],
-    "pushed_at": "2026-12-25T20:24:19.000Z",
+    "pushed_at": "2027-01-01T16:44:17.000Z",
     "archived": false
   }
 }

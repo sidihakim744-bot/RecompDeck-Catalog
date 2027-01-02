@@ -1,23 +1,23 @@
 {
   "repository": "bossman-CT/sfassault-recomp",
   "etag": null,
-  "fetched_at": "2027-01-01T06:58:07.318Z",
-  "tag_name": "v0.4.0",
-  "name": "v0.4.0: online versus with a friend (beta)",
-  "published_at": "2026-12-30T02:19:09.000Z",
+  "fetched_at": "2027-01-02T06:40:47.108Z",
+  "tag_name": "v0.4.1",
+  "name": "v0.4.1: fixes for versus at 120 fps and on a widescreen",
+  "published_at": "2027-01-02T04:29:19.000Z",
   "assets": [
     {
-      "name": "sfassault-recomp-v0.4.0.zip",
-      "size": 3350884,
-      "digest": "sha256:f1a2567fd28cbd5bd5f712fb2ff03b24239ed370ce9de0d0619b6d56867f8f71",
-      "browser_download_url": "https://github.com/bossman-CT/sfassault-recomp/releases/download/v0.4.0/sfassault-recomp-v0.4.0.zip",
+      "name": "sfassault-recomp-v0.4.1.zip",
+      "size": 3366540,
+      "digest": "sha256:84fcf109cf0cc097de04d08bcf0b0fb9f2bd95e820a7a3aa75e1e492c0e5b100",
+      "browser_download_url": "https://github.com/bossman-CT/sfassault-recomp/releases/download/v0.4.1/sfassault-recomp-v0.4.1.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"2726c33b2949338507aee45dae0971d2a3fddcf01de518e69a2237b7de74ba8e\"",
-    "fetched_at": "2026-12-26T06:40:08.441Z",
+    "etag": "W/\"e2d2d1bf6d212a66ecbcd465d5e71041f244e3095e4f9cf9444d921f4fc27da2\"",
+    "fetched_at": "2027-01-02T06:40:47.108Z",
     "description": "Native PC port of Star Fox Assault (GameCube) via static recompilation with gcn-recomp. Bring your own disc; no game data included.",
     "homepage": null,
     "license": null,
@@ -28,7 +28,7 @@
       "star-fox",
       "static-recompilation"
     ],
-    "pushed_at": "2026-12-24T22:31:06.000Z",
+    "pushed_at": "2027-01-02T04:29:19.000Z",
     "archived": false
   }
 }

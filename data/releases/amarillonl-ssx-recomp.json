@@ -1,23 +1,23 @@
 {
   "repository": "AmarilloNL/ssx-recomp",
-  "etag": "W/\"8f458d26d9ed78d5128ef464625d8a1bf9f516505df0c2340a07237be42a68b4\"",
-  "fetched_at": "2027-01-01T06:57:37.409Z",
-  "tag_name": "v2.3.1",
-  "name": "SSX PC Port — 2.3.1",
-  "published_at": "2026-12-31T14:22:21.000Z",
+  "etag": "W/\"d91509fee81e15123cdd0b6558eb57e8afdece15dfece24fccc5472c803b4a68\"",
+  "fetched_at": "2027-01-02T06:39:34.399Z",
+  "tag_name": "v2.3.2",
+  "name": "SSX PC Port — 2.3.2",
+  "published_at": "2027-01-01T12:58:57.000Z",
   "assets": [
     {
-      "name": "ssx-recomp-v2.3.1-Windows-x64.zip",
-      "size": 52555,
-      "digest": "sha256:3f9b394faa3410cdeb0c5d70db9a79392288b7f8dc1ec7c732a421bfb8d8a414",
-      "browser_download_url": "https://github.com/AmarilloNL/ssx-recomp/releases/download/v2.3.1/ssx-recomp-v2.3.1-Windows-x64.zip",
+      "name": "ssx-recomp-v2.3.2-Windows-x64.zip",
+      "size": 52561,
+      "digest": "sha256:bde512f696446a8b0fb338e1d3196d5c815c339fced9d0bf05e6a1ae50ed28c6",
+      "browser_download_url": "https://github.com/AmarilloNL/ssx-recomp/releases/download/v2.3.2/ssx-recomp-v2.3.2-Windows-x64.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"72f635da1f1fb5ead64bb41414528eaa2b21d8f3bf33f4a003239349ba6cc567\"",
-    "fetched_at": "2026-12-26T06:38:57.873Z",
+    "etag": "W/\"cfa9d4001fa9d577a66413887e1b87809be8728e74aa437aa4b1a8f6e97da08b\"",
+    "fetched_at": "2027-01-02T06:39:34.399Z",
     "description": "Native PC port of SSX (2012) via Xbox 360 static recompilation. Bring your own ISO.",
     "homepage": null,
     "license": null,
@@ -29,7 +29,7 @@
       "static-recompilation",
       "xbox-360"
     ],
-    "pushed_at": "2026-12-24T17:22:39.000Z",
+    "pushed_at": "2027-01-01T12:58:37.000Z",
     "archived": false
   }
 }

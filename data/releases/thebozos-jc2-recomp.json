@@ -1,30 +1,30 @@
 {
   "repository": "TheBozos/JC2_Recomp",
-  "etag": "W/\"24448a0259090d2aa4683d958d7b7b9ee03acf7d28e4597698139d5d0e00cd18\"",
-  "fetched_at": "2027-01-01T07:04:44.614Z",
-  "tag_name": "v0.2.0",
-  "name": "JC2_Recomp 0.2.0",
-  "published_at": "2026-12-30T23:05:40.000Z",
+  "etag": "W/\"931006404831ad917eef1af39ded0fdccb9f77d6f5401af52bec7cf3909da5e1\"",
+  "fetched_at": "2027-01-02T06:55:58.435Z",
+  "tag_name": "v0.2.1",
+  "name": "JC2_Recomp 0.2.1",
+  "published_at": "2027-01-02T02:56:58.000Z",
   "assets": [
     {
-      "name": "JC2_Recomp-0.2.0-bozo.zip",
-      "size": 151696641,
-      "digest": "sha256:70b51ad4799cf4fd127bea17821488c1fd38b74efc750cb4a9df9abeba4825bb",
-      "browser_download_url": "https://github.com/TheBozos/JC2_Recomp/releases/download/v0.2.0/JC2_Recomp-0.2.0-bozo.zip",
+      "name": "JC2_Recomp-0.2.1-bozo.zip",
+      "size": 164447300,
+      "digest": "sha256:86a0fe16b218ba2eec6e3c83f8f8087e884e816c26161e032053c17deb3f3381",
+      "browser_download_url": "https://github.com/TheBozos/JC2_Recomp/releases/download/v0.2.1/JC2_Recomp-0.2.1-bozo.zip",
       "platform": "windows"
     },
     {
-      "name": "JC2_Recomp-0.2.0-linux.tar.gz",
-      "size": 25628758,
-      "digest": "sha256:eaa5d4dd4c1f2214705f183f6b49df9ba0079f66786d27253ffb982b55145342",
-      "browser_download_url": "https://github.com/TheBozos/JC2_Recomp/releases/download/v0.2.0/JC2_Recomp-0.2.0-linux.tar.gz",
+      "name": "JC2_Recomp-0.2.1-linux.tar.gz",
+      "size": 38082157,
+      "digest": "sha256:78a3ad5f73126a0b55d5c4a742c2e3e1f8e2b11b3bebc8abfaec6aa66824e5ee",
+      "browser_download_url": "https://github.com/TheBozos/JC2_Recomp/releases/download/v0.2.1/JC2_Recomp-0.2.1-linux.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"4f02293d478d2b3e84f263cfed0ec35187f0179d085163004865222a7127c08a\"",
-    "fetched_at": "2026-12-26T06:54:56.701Z",
+    "etag": "W/\"03535f9b488231cd412a5df8233aae19db96f8ef817c511fac1a6bfe6ea9c68f\"",
+    "fetched_at": "2027-01-02T06:55:58.435Z",
     "description": "Jade Cocoon 2 (NTSC-U, SLUS-20309): a native PC port by static recompilation on BozoEngine, no PS2 emulation. Code, tools and notes only (no game data)",
     "homepage": null,
     "license": null,
@@ -46,7 +46,7 @@
       "reverse-engineering",
       "static-recompilation"
     ],
-    "pushed_at": "2026-12-07T21:08:56.000Z",
+    "pushed_at": "2027-01-02T02:41:25.000Z",
     "archived": false
   }
 }

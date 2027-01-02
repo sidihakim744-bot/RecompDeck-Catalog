@@ -1,30 +1,30 @@
 {
   "repository": "ElKiro1311/smrpg-recompiled",
-  "etag": "W/\"09204f7ac4e8673d997a70275854f15df633eea0aec33b6638484433ad8860e4\"",
-  "fetched_at": "2027-01-01T06:59:14.149Z",
-  "tag_name": "0.71.6-beta",
-  "name": "0.71.6-beta: a lost graphics card no longer reads as missing game files; clearer error dialog and log",
-  "published_at": "2026-12-29T19:31:10.000Z",
+  "etag": "W/\"400c227519afc6d657d3b84bbfba771ecfd51c75c6bef818109021e292757f89\"",
+  "fetched_at": "2027-01-02T06:43:31.168Z",
+  "tag_name": "0.71.7-beta",
+  "name": "0.71.7-beta: the Linux AppImage loads mods placed next to it",
+  "published_at": "2027-01-01T07:18:11.000Z",
   "assets": [
     {
-      "name": "SMRPG-Recomp-0.71.6-beta-Windows-x64.zip",
-      "size": 178572177,
-      "digest": "sha256:b9422c251bde661a2c838abac0a310f574924c6193300c9b8fb5bb164a0abf07",
-      "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.71.6-beta/SMRPG-Recomp-0.71.6-beta-Windows-x64.zip",
+      "name": "SMRPG-Recomp-0.71.7-beta-Windows-x64.zip",
+      "size": 178572830,
+      "digest": "sha256:52972982c654fd6f46eb8fc9ce9c84ffd563856841f86c0618a6a369048b3545",
+      "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.71.7-beta/SMRPG-Recomp-0.71.7-beta-Windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "SMRPG-Recomp-0.71.6-beta-Linux-x64.AppImage",
-      "size": 118135288,
-      "digest": "sha256:9b48aeb03fd68db65758b96e21803025f5e8721aee07a2d3dba8da162dd5757e",
-      "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.71.6-beta/SMRPG-Recomp-0.71.6-beta-Linux-x64.AppImage",
+      "name": "SMRPG-Recomp-0.71.7-beta-Linux-x64.AppImage",
+      "size": 118131192,
+      "digest": "sha256:c2a6b6dadb79f22034b87e5bc0c90600d7c35833c3d38a182de392f653a52131",
+      "browser_download_url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/download/0.71.7-beta/SMRPG-Recomp-0.71.7-beta-Linux-x64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"df5ab7d4487dd1aa162e8c9c03882076f58d89d6cf338ca797fd69d9f6bad4fd\"",
-    "fetched_at": "2026-12-26T06:42:48.144Z",
+    "etag": "W/\"96728d2c2e7b90f5c70a74ec741ffd3c4c63766f148b9c4fc20778114cabbf3c\"",
+    "fetched_at": "2027-01-02T06:43:31.168Z",
     "description": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
     "homepage": null,
     "license": "MIT",
@@ -35,7 +35,7 @@
       "vulkan",
       "windows"
     ],
-    "pushed_at": "2026-12-26T05:28:40.000Z",
+    "pushed_at": "2027-01-01T07:17:38.000Z",
     "archived": false
   }
 }

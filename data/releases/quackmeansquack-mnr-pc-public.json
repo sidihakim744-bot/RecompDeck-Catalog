@@ -1,35 +1,28 @@
 {
   "repository": "quackmeansquack/mnr-pc-public",
-  "etag": "W/\"e6166494d9933bb53e4d03714e6e5c247ffab7569273cf780a241e083e6962ae\"",
-  "fetched_at": "2027-01-01T07:03:12.972Z",
-  "tag_name": "v2026.12.31.1832",
-  "name": "v2026.12.31.1832",
-  "published_at": "2026-12-31T23:37:17.000Z",
+  "etag": "W/\"4812d30dabf4417c72e9075df85ac2f3790b8f71cd20f07b79fe149ce13af710\"",
+  "fetched_at": "2027-01-02T06:52:28.196Z",
+  "tag_name": "v2027.01.01.2308",
+  "name": "v2027.01.01.2308",
+  "published_at": "2027-01-02T04:13:53.000Z",
   "assets": [
     {
-      "name": "runtime.zip",
-      "size": 2277195,
-      "digest": "sha256:652f696a1f97499eb4c35990f26706b0d057070dd5fc6ddb6b5d906308b55896",
-      "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2026.12.31.1832/runtime.zip",
-      "platform": "windows"
-    },
-    {
       "name": "MNRLauncher-linux-x64.tar.gz",
-      "size": 42290229,
-      "digest": "sha256:855ad9a0cb907f1a376cebcd84bf3feb0d57386255862c9aa3435d2de5cf3bc4",
-      "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2026.12.31.1832/MNRLauncher-linux-x64.tar.gz",
+      "size": 43596194,
+      "digest": "sha256:dd1f7c1d4ff39abbfd27f213bfd43a6228ff5b0a4d38e670e96eb7f20f49528c",
+      "browser_download_url": "https://github.com/quackmeansquack/mnr-pc-public/releases/download/v2027.01.01.2308/MNRLauncher-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"6617d6026572da7363f8e7092c1a39ca0e2f225b6190a578ca757c2c26df215e\"",
-    "fetched_at": "2026-12-26T06:51:32.265Z",
+    "etag": "W/\"6ae0d986b648c8e6b2a99b4438dfc1c269d7282cc2de2b749a29338d55c31c06\"",
+    "fetched_at": "2027-01-02T06:52:28.196Z",
     "description": "ModNation Racers (PS3) as a native PC game for Windows and Linux, built on your PC from your own copy of the game",
     "homepage": "https://mnr.quackcraft.net",
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-26T03:31:04.000Z",
+    "pushed_at": "2027-01-02T04:13:53.000Z",
     "archived": false
   }
 }

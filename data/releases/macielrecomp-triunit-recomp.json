@@ -1,28 +1,28 @@
 {
   "repository": "macielrecomp/triunit-recomp",
-  "etag": "W/\"42d0a91566c31eb599b71f397d82c9097464e364571760596ee77d9bd08ce11a\"",
-  "fetched_at": "2027-01-01T07:01:23.713Z",
-  "tag_name": "v0.51.1",
-  "name": "TriUnit Recomp v0.51.1",
-  "published_at": "2026-12-30T23:24:15.000Z",
+  "etag": "W/\"ce1f704e022c5dce697bef1985c39f21b904a2faddd8666ee4a0ebb1ea157b6c\"",
+  "fetched_at": "2027-01-02T06:48:27.820Z",
+  "tag_name": "v0.53.0",
+  "name": "TriUnit Recomp v0.53.0",
+  "published_at": "2027-01-01T15:14:49.000Z",
   "assets": [
     {
-      "name": "TriUnit-Recomp-v0.51.1-Windows-x64.zip",
-      "size": 7563154,
-      "digest": "sha256:8466a3b04c8f3f99fdb8efc1320745404fd9acb645d982f756f8b2e5dde87aa1",
-      "browser_download_url": "https://github.com/macielrecomp/triunit-recomp/releases/download/v0.51.1/TriUnit-Recomp-v0.51.1-Windows-x64.zip",
+      "name": "TriUnit-Recomp-v0.53.0-Windows-x64.zip",
+      "size": 7745247,
+      "digest": "sha256:dad49b78439fd0a7fdd9e1399abc6b25f0b77369eb1b8f9425635b5d16c586df",
+      "browser_download_url": "https://github.com/macielrecomp/triunit-recomp/releases/download/v0.53.0/TriUnit-Recomp-v0.53.0-Windows-x64.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"7a76a12613bb2df533103fdf0788f9ccb3cd78ba88da631e70774dfdca39f9ea\"",
-    "fetched_at": "2026-12-26T06:47:34.928Z",
+    "etag": "W/\"4ed7fef03570c2ae40bf77e0204d63745daf162eec364fdcac475dbb90565232\"",
+    "fetched_at": "2027-01-02T06:48:27.820Z",
     "description": "Static recompiler for TMS34010 arcade boards (T-Unit, Wolf Unit): turns the program of your own ROM into native C++ for Windows, generated and built locally. Visual setup, CRT filters, VRR. No game files included.",
     "homepage": null,
     "license": "BSD-3-Clause",
     "topics": [],
-    "pushed_at": "2026-12-25T17:56:09.000Z",
+    "pushed_at": "2027-01-01T21:23:54.000Z",
     "archived": false
   }
 }

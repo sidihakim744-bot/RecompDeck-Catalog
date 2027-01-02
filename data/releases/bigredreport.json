@@ -1,44 +1,44 @@
 {
   "repository": "BigRedReport/bigredreport",
-  "etag": "W/\"b109fe5f660b5e59757ea7e6194cea6413a2bffa2e0a8e7f5cd8c03fb0ed214c\"",
-  "fetched_at": "2027-01-01T06:58:02.165Z",
-  "tag_name": "v1.8.12",
-  "name": "Big Red Report 1.8.12",
-  "published_at": "2026-12-31T19:07:04.000Z",
+  "etag": "W/\"3d0c53ed4e7780daef764c4f15e94803993b89f459195419d57a83bc1f114a48\"",
+  "fetched_at": "2027-01-02T06:40:33.605Z",
+  "tag_name": "v1.8.14",
+  "name": "Big Red Report 1.8.14",
+  "published_at": "2027-01-01T14:37:08.000Z",
   "assets": [
     {
       "name": "BigRedReport-Windows.zip",
-      "size": 185402019,
-      "digest": "sha256:e3439b52b90530c5e12d238d83c535f7861de7599a9dd1fceefb726fc868d032",
-      "browser_download_url": "https://github.com/BigRedReport/bigredreport/releases/download/v1.8.12/BigRedReport-Windows.zip",
+      "size": 185104277,
+      "digest": "sha256:13c571134a4f256c7d753ecebcaaa4698325e9fb03db4203b772512e22201967",
+      "browser_download_url": "https://github.com/BigRedReport/bigredreport/releases/download/v1.8.14/BigRedReport-Windows.zip",
       "platform": "windows"
     },
     {
       "name": "BigRedReport-Linux.tar.gz",
-      "size": 173404718,
-      "digest": "sha256:3b0abed7db1d9e1600ede5b14649e9b7d23608d8aed096cbea7525f61b29131c",
-      "browser_download_url": "https://github.com/BigRedReport/bigredreport/releases/download/v1.8.12/BigRedReport-Linux.tar.gz",
+      "size": 173116851,
+      "digest": "sha256:49e811ecd43212ee36a58e00b06ce91d8e9f0c3e7aed9b2e3054b1c5b71930a8",
+      "browser_download_url": "https://github.com/BigRedReport/bigredreport/releases/download/v1.8.14/BigRedReport-Linux.tar.gz",
       "platform": "linux"
     },
     {
       "name": "BigRedReport-Mac.zip",
-      "size": 248308170,
-      "digest": "sha256:235c0a0246d9e78a96168369c6fc2d005794d148b286f8f7fbc97f24c37d2e8b",
-      "browser_download_url": "https://github.com/BigRedReport/bigredreport/releases/download/v1.8.12/BigRedReport-Mac.zip",
+      "size": 248022509,
+      "digest": "sha256:52262d1887eeab22c557e6426cb7b4b3044b133b97aad3be04c1c33f2c3aeb26",
+      "browser_download_url": "https://github.com/BigRedReport/bigredreport/releases/download/v1.8.14/BigRedReport-Mac.zip",
       "platform": "macos"
     },
     {
       "name": "BigRedReport-Android.apk",
-      "size": 67223175,
-      "digest": "sha256:5736865109683310af13a479ed5762a3bf23c1be42f3d1300019ebefac5c30e8",
-      "browser_download_url": "https://github.com/BigRedReport/bigredreport/releases/download/v1.8.12/BigRedReport-Android.apk",
+      "size": 66933284,
+      "digest": "sha256:2e6229793584afbc9397ba7931ad93b02e1047ea21ea35bd9d51debe14200ac8",
+      "browser_download_url": "https://github.com/BigRedReport/bigredreport/releases/download/v1.8.14/BigRedReport-Android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"2c689faa19cdc622a8dcd5f74aeea888810fff8ecf0ad2de9077181ac939b483\"",
-    "fetched_at": "2026-12-26T06:39:55.227Z",
+    "etag": "W/\"db6c6627cf6dd0046861dcf3338bb39bc4fe1a031309aa1b1810508cbe057d26\"",
+    "fetched_at": "2027-01-02T06:40:33.605Z",
     "description": "Big Red Racing PC Port",
     "homepage": "https://bigredreport.github.io/bigredreport/",
     "license": null,
@@ -63,7 +63,7 @@
       "webgame",
       "webgl"
     ],
-    "pushed_at": "2026-12-26T00:53:44.000Z",
+    "pushed_at": "2027-01-01T20:00:47.000Z",
     "archived": false
   }
 }

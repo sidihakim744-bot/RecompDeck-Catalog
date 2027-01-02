@@ -1,42 +1,42 @@
 {
   "repository": "troyedwardsjr/z2rs",
-  "etag": "W/\"0c79a5b3c65b174e322fa7569ecbcd83d0d275d525e4dc9c39ffadc989c28122\"",
-  "fetched_at": "2027-01-01T07:05:01.929Z",
-  "tag_name": "v0.6.0",
-  "name": "z2rs v0.6.0",
-  "published_at": "2026-10-22T04:42:39.000Z",
+  "etag": "W/\"0b718c026146784319a1ce40dcae690b4f6d908da91d79c881cf08486b7646fc\"",
+  "fetched_at": "2027-01-02T06:56:41.900Z",
+  "tag_name": "v0.6.1",
+  "name": "z2rs v0.6.1",
+  "published_at": "2027-01-01T11:30:03.000Z",
   "assets": [
     {
-      "name": "z2rs-0.6.0-x86_64-pc-windows-msvc.zip",
-      "size": 14858032,
-      "digest": "sha256:873a9d59e47e729c573f97dfc6428aa1020f318833e73a9908d145268def7851",
-      "browser_download_url": "https://github.com/troyedwardsjr/z2rs/releases/download/v0.6.0/z2rs-0.6.0-x86_64-pc-windows-msvc.zip",
+      "name": "z2rs-0.6.1-x86_64-pc-windows-msvc.zip",
+      "size": 14873064,
+      "digest": "sha256:9d27916d221e37b031b77fe36cbe82ccdf5fc0120d302f9a50b2f4a396f30de1",
+      "browser_download_url": "https://github.com/troyedwardsjr/z2rs/releases/download/v0.6.1/z2rs-0.6.1-x86_64-pc-windows-msvc.zip",
       "platform": "windows"
     },
     {
-      "name": "z2rs-0.6.0-x86_64-unknown-linux-gnu.tar.gz",
-      "size": 20928166,
-      "digest": "sha256:356d9624eb1795179f2457e693901577b3343f931b162d24daca53dac9b99458",
-      "browser_download_url": "https://github.com/troyedwardsjr/z2rs/releases/download/v0.6.0/z2rs-0.6.0-x86_64-unknown-linux-gnu.tar.gz",
+      "name": "z2rs-0.6.1-x86_64-unknown-linux-gnu.tar.gz",
+      "size": 20946963,
+      "digest": "sha256:1cc5ed9e05887a0407575baf25e45d8aa599104e5ae1d993e95d49697bdf9cc4",
+      "browser_download_url": "https://github.com/troyedwardsjr/z2rs/releases/download/v0.6.1/z2rs-0.6.1-x86_64-unknown-linux-gnu.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "z2rs-0.6.0-android.apk",
-      "size": 48328687,
-      "digest": "sha256:da9928dbce3789a3acb96a35e174af060f8e8a2570a2968ab74af8710f631202",
-      "browser_download_url": "https://github.com/troyedwardsjr/z2rs/releases/download/v0.6.0/z2rs-0.6.0-android.apk",
+      "name": "z2rs-0.6.1-android.apk",
+      "size": 48324591,
+      "digest": "sha256:48b1894318d1a06162d4f90ce836e6d014f0d9336f6ea1db4208b57789422580",
+      "browser_download_url": "https://github.com/troyedwardsjr/z2rs/releases/download/v0.6.1/z2rs-0.6.1-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"4178908896f692b0c4234415f9768a2288626157968085aa0ef2f4215535ed65\"",
-    "fetched_at": "2026-12-26T06:55:38.419Z",
-    "description": "Clean-room reconstruction of Zelda II: The Adventure of Link (NES) in Rust. Desktop and browser, bring your own ROM.",
+    "etag": "W/\"2dbf172a49c017a434b765625253803e90a25afb185481d0c274dd9a81c02797\"",
+    "fetched_at": "2027-01-02T06:56:41.900Z",
+    "description": "Zelda II: The Adventure of Link (NES) port for Windows, macOS, Linux, and Android. Official binary releases; bring your own ROM.",
     "homepage": null,
-    "license": "MIT",
+    "license": null,
     "topics": [],
-    "pushed_at": "2026-10-22T04:30:30.000Z",
+    "pushed_at": "2027-01-01T11:29:43.000Z",
     "archived": false
   }
 }

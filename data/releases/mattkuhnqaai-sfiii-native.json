@@ -1,30 +1,30 @@
 {
   "repository": "mattkuhnQAAI/sfiii-native",
-  "etag": "W/\"ff04702f5925930209dbfc7f9ce6c1fa736937e996dd7e6ff9cabea53329fb5d\"",
-  "fetched_at": "2027-01-01T07:01:32.692Z",
-  "tag_name": "v0.9.7",
-  "name": "Shining Force III Native v0.9.7 — Translation Project add-on compatibility",
-  "published_at": "2026-12-21T00:17:18.000Z",
+  "etag": "W/\"bc39199988c013bed98d0781f8607a2084734eee9d0153a03cfaf8d138489702\"",
+  "fetched_at": "2027-01-02T06:48:47.546Z",
+  "tag_name": "v1.0.0",
+  "name": "Shining Force III Native v1.0.0 — Scenarios 1–3 and Premium Disc",
+  "published_at": "2027-01-01T23:54:24.000Z",
   "assets": [
     {
-      "name": "SFIII-Native-0.9.7-win64.zip",
-      "size": 420497115,
-      "digest": "sha256:f85c81c69b9a945c39eec6b651c55bc29b57b24cb19999ad7390fd5547a608dd",
-      "browser_download_url": "https://github.com/mattkuhnQAAI/sfiii-native/releases/download/v0.9.7/SFIII-Native-0.9.7-win64.zip",
+      "name": "SFIII-Native-1.0.0-win64.zip",
+      "size": 420528353,
+      "digest": "sha256:da99a3481fa761ffa84d89a5221d9af9ed447d159edc71a0def6e3ba699e2849",
+      "browser_download_url": "https://github.com/mattkuhnQAAI/sfiii-native/releases/download/v1.0.0/SFIII-Native-1.0.0-win64.zip",
       "platform": "windows"
     },
     {
-      "name": "SFIII-Native-0.9.7-linux-x86_64.tar.gz",
-      "size": 391334206,
-      "digest": "sha256:cc5bb237016244fb5762779239e881a7dd4cb1f5f42d5788d0f698227735f1f5",
-      "browser_download_url": "https://github.com/mattkuhnQAAI/sfiii-native/releases/download/v0.9.7/SFIII-Native-0.9.7-linux-x86_64.tar.gz",
+      "name": "SFIII-Native-1.0.0-linux-x86_64.tar.gz",
+      "size": 391351642,
+      "digest": "sha256:969082cab0926f9267a26b6066d07d8caf8d143f5d3e4d32958bd31ad673d6b4",
+      "browser_download_url": "https://github.com/mattkuhnQAAI/sfiii-native/releases/download/v1.0.0/SFIII-Native-1.0.0-linux-x86_64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"8fc281b71e72e9b3cece1151c6db2df35955ea2ec85c65990a54cfa0bfaf2c9b\"",
-    "fetched_at": "2026-12-26T06:47:54.822Z",
+    "etag": "W/\"4407e114170b833c838ceb5ed8f48dae68d24d312206d2987e192350a5ff95be\"",
+    "fetched_at": "2027-01-02T06:48:47.546Z",
     "description": "Shining Force III Recomp: experimental native PC port for Sega Saturn Scenarios 1–3 and selected translations. Windows, Linux and Apple Silicon, with widescreen, controller and save support. Bring your own disc.",
     "homepage": "https://github.com/mattkuhnQAAI/sfiii-native/releases/latest",
     "license": "MIT",
@@ -43,7 +43,7 @@
       "static-recompilation",
       "tactical-rpg"
     ],
-    "pushed_at": "2026-12-21T00:17:22.000Z",
+    "pushed_at": "2027-01-02T00:09:47.000Z",
     "archived": false
   }
 }

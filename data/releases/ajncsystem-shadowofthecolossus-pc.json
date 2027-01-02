@@ -1,35 +1,35 @@
 {
   "repository": "AjncSystem/ShadowOfTheColossus-PC",
-  "etag": "W/\"623413f3cdb952ea331259abd894a73ed117f2c806b55a342f12c29cd1e938d9\"",
-  "fetched_at": "2027-01-01T06:57:22.092Z",
-  "tag_name": "v0.81.6",
-  "name": "SotC-PC v0.81.6",
-  "published_at": "2026-12-30T01:44:02.000Z",
+  "etag": "W/\"eda3130618038d0ea346db3ddc008a67698223ecde9664d2466266404c7bd2f8\"",
+  "fetched_at": "2027-01-02T06:38:55.878Z",
+  "tag_name": "v0.81.7",
+  "name": "SotC-PC v0.81.7",
+  "published_at": "2027-01-01T15:27:29.000Z",
   "assets": [
     {
       "name": "SotC-PC.zip",
-      "size": 99907805,
-      "digest": "sha256:872d3d3b7fd742ce3aae0c9a3315177898e8e139778f24ef68a16f9ebf0f6dfa",
-      "browser_download_url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/download/v0.81.6/SotC-PC.zip",
+      "size": 99915028,
+      "digest": "sha256:7f406eaf39e4a3d830c54aebabf07a2d13532399ce16d9bbd4346fd65523c4e2",
+      "browser_download_url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/download/v0.81.7/SotC-PC.zip",
       "platform": "windows"
     },
     {
       "name": "SotC-PC-linux-x86_64.AppImage",
       "size": 33896952,
-      "digest": "sha256:6b6faa87c53c62694ce35502af686b2ff2ab0858f9588dc3b7bc25f6e16b239c",
-      "browser_download_url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/download/v0.81.6/SotC-PC-linux-x86_64.AppImage",
+      "digest": "sha256:8ba59dea5400d9f2a49894189e3519d488dfa593f7ba455bd6f23e3b195f38e0",
+      "browser_download_url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/download/v0.81.7/SotC-PC-linux-x86_64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"01968a9590bb215889a1da56f47b8e5b4fd3ff54a8562dd839c725a45ba9104e\"",
-    "fetched_at": "2026-12-26T06:38:20.105Z",
+    "etag": "W/\"b73cde5078cc36c6ad07c62937a20b1a7ec931b94603f27f79a4559341b9f139\"",
+    "fetched_at": "2027-01-02T06:38:55.878Z",
     "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
     "homepage": null,
     "license": "GPL-2.0",
     "topics": [],
-    "pushed_at": "2026-12-23T05:12:15.000Z",
+    "pushed_at": "2027-01-01T15:27:28.000Z",
     "archived": false
   }
 }

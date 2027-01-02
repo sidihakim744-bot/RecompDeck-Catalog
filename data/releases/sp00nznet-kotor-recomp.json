@@ -1,23 +1,23 @@
 {
   "repository": "sp00nznet/kotor-recomp",
-  "etag": "W/\"b6cfe8eda6de08334e357fc536203f21cb003e1cdc8697f8025e51d155408c5c\"",
-  "fetched_at": "2027-01-01T07:04:10.947Z",
-  "tag_name": "v0.1.0",
-  "name": "v0.1.0",
-  "published_at": "2026-10-24T09:04:05.000Z",
+  "etag": "W/\"c8d2bdb3ab7477c9c8b521587944682b30a1ee7aadc3ed1b3487d3750ff559f9\"",
+  "fetched_at": "2027-01-02T06:54:38.455Z",
+  "tag_name": "v0.1.1",
+  "name": "v0.1.1",
+  "published_at": "2027-01-01T10:19:08.000Z",
   "assets": [
     {
       "name": "KotOR-Recomp-Installer-windows-x64.exe",
-      "size": 19222528,
-      "digest": "sha256:16c1aa2b789649cac004e9723b0dc7b92051f92df38c64f267c645787ec31d7e",
-      "browser_download_url": "https://github.com/sp00nznet/kotor-recomp/releases/download/v0.1.0/KotOR-Recomp-Installer-windows-x64.exe",
+      "size": 19354112,
+      "digest": "sha256:02126cbcfdd0811b3d57815b06db53b45bde94a34c3a70f7514a25fe03526791",
+      "browser_download_url": "https://github.com/sp00nznet/kotor-recomp/releases/download/v0.1.1/KotOR-Recomp-Installer-windows-x64.exe",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"8e1db9e818f32523dfe56e50266f68ba7464449006a13d7b437c3d8561136850\"",
-    "fetched_at": "2026-12-26T06:53:39.093Z",
+    "etag": "W/\"aeb7cc8412b054856fab53f0dc75489be59569ed7e03027a387cb76ece8f535b\"",
+    "fetched_at": "2027-01-02T06:54:38.455Z",
     "description": "Star Wars: Knights of the Old Republic (BioWare, 2003) statically recompiled to native C with pcrecomp: plays into the Endar Spire. Bring your own copy.",
     "homepage": null,
     "license": null,
@@ -32,7 +32,7 @@
       "static-recompilation",
       "win32"
     ],
-    "pushed_at": "2026-10-24T09:02:31.000Z",
+    "pushed_at": "2027-01-02T04:01:44.000Z",
     "archived": false
   }
 }

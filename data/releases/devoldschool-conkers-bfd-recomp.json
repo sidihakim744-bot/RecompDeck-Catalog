@@ -1,37 +1,37 @@
 {
   "repository": "DevOldSchool/conkers-bfd-recomp",
-  "etag": "W/\"9466eb267e2e75dadd3975098843a9a0873a044678642170e87e603553a28b91\"",
-  "fetched_at": "2027-01-01T06:58:52.244Z",
-  "tag_name": "v0.1.5-beta.1",
-  "name": "v0.1.5-beta.1",
-  "published_at": "2026-12-27T01:01:03.000Z",
+  "etag": "W/\"224ea802e2ea3c1838ee2e160c5843829439fbe975b9d8408d381233a75bf328\"",
+  "fetched_at": "2027-01-02T06:42:38.564Z",
+  "tag_name": "v0.1.6-beta.1",
+  "name": "v0.1.6-beta.1",
+  "published_at": "2027-01-01T11:39:52.000Z",
   "assets": [
     {
-      "name": "Conkers-Bad-Fur-Day-Recompiled-v0.1.5-beta.1-windows-arm64.zip",
-      "size": 20531124,
-      "digest": "sha256:835db85628688567eae1a85752d0caefa41054caa0d73841d0f052b688a6c73c",
-      "browser_download_url": "https://github.com/DevOldSchool/conkers-bfd-recomp/releases/download/v0.1.5-beta.1/Conkers-Bad-Fur-Day-Recompiled-v0.1.5-beta.1-windows-arm64.zip",
+      "name": "Conkers-Bad-Fur-Day-Recompiled-v0.1.6-beta.1-windows-arm64.zip",
+      "size": 20532287,
+      "digest": "sha256:46a9e00628ef3e662308938794e150f73d0e1d3c174995482b5320de78857fb3",
+      "browser_download_url": "https://github.com/DevOldSchool/conkers-bfd-recomp/releases/download/v0.1.6-beta.1/Conkers-Bad-Fur-Day-Recompiled-v0.1.6-beta.1-windows-arm64.zip",
       "platform": "windows"
     },
     {
-      "name": "Conkers-Bad-Fur-Day-Recompiled-v0.1.5-beta.1-linux-amd64.tar.gz",
-      "size": 43383520,
-      "digest": "sha256:703177b0cddb2fb99110d8d99d20848b9f7f13cf531f234d949d290be2e315b9",
-      "browser_download_url": "https://github.com/DevOldSchool/conkers-bfd-recomp/releases/download/v0.1.5-beta.1/Conkers-Bad-Fur-Day-Recompiled-v0.1.5-beta.1-linux-amd64.tar.gz",
+      "name": "Conkers-Bad-Fur-Day-Recompiled-v0.1.6-beta.1-linux-amd64.tar.gz",
+      "size": 43405297,
+      "digest": "sha256:af109b00c592f5a84256d26b9239b849f61c3ace5c993e6aa931f176bbf056ce",
+      "browser_download_url": "https://github.com/DevOldSchool/conkers-bfd-recomp/releases/download/v0.1.6-beta.1/Conkers-Bad-Fur-Day-Recompiled-v0.1.6-beta.1-linux-amd64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "Conkers-Bad-Fur-Day-Recompiled-v0.1.5-beta.1-macos.zip",
-      "size": 12203557,
-      "digest": "sha256:2a3e8a2b9937b29d1ab90c6179a2c5f15615bbec0e46cc71e66af99e1c7779e4",
-      "browser_download_url": "https://github.com/DevOldSchool/conkers-bfd-recomp/releases/download/v0.1.5-beta.1/Conkers-Bad-Fur-Day-Recompiled-v0.1.5-beta.1-macos.zip",
+      "name": "Conkers-Bad-Fur-Day-Recompiled-v0.1.6-beta.1-macos.zip",
+      "size": 12208020,
+      "digest": "sha256:88f043394e63fa13956cb92080c8855455e6687530e0acf7e64327dace3365cf",
+      "browser_download_url": "https://github.com/DevOldSchool/conkers-bfd-recomp/releases/download/v0.1.6-beta.1/Conkers-Bad-Fur-Day-Recompiled-v0.1.6-beta.1-macos.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"5e681ad3add1a9373c3c193475326882e0e4737f4e8e581b7325bfe855484c96\"",
-    "fetched_at": "2026-12-26T06:41:56.105Z",
+    "etag": "W/\"6a3ac0f98558b9d0487ecadd4f7b589c0fac2f49129fbbb32c9a21914168cf35\"",
+    "fetched_at": "2027-01-02T06:42:38.564Z",
     "description": "Native recompilation of Conker’s Bad Fur Day for macOS, Linux and Windows, with widescreen, online multiplayer, mod support and more. Requires your own ROM.",
     "homepage": null,
     "license": "MIT",
@@ -48,7 +48,7 @@
       "recompilation",
       "rt64"
     ],
-    "pushed_at": "2026-12-26T03:14:39.000Z",
+    "pushed_at": "2027-01-01T10:50:49.000Z",
     "archived": false
   }
 }

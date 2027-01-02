@@ -1,42 +1,42 @@
 {
   "repository": "voodatari/Gods-Atari-Recomp",
-  "etag": "W/\"4ce3e56b7b35acc7307b8b17d7138a9cf877b3042c44485022c05e8344a82d0c\"",
-  "fetched_at": "2027-01-01T07:05:24.004Z",
-  "tag_name": "v1.0.7",
-  "name": "v1.0.7",
-  "published_at": "2026-12-10T17:24:14.000Z",
+  "etag": "W/\"457f79600d0cf3b239d69a4bad92293ae91cc7f83c5f9b6ff62a0e5afd6f4891\"",
+  "fetched_at": "2027-01-02T06:57:31.118Z",
+  "tag_name": "v1.1.0",
+  "name": "v1.1.0",
+  "published_at": "2027-01-01T21:26:36.000Z",
   "assets": [
     {
-      "name": "Gods-Atari-Recomp-v1.0.7-Windows-x64.zip",
-      "size": 45923122,
-      "digest": "sha256:009d08451f2eb8f4439b94a8b8cb37c5b9a2c8d5d634e20f77aa769ce62070f1",
-      "browser_download_url": "https://github.com/voodatari/Gods-Atari-Recomp/releases/download/v1.0.7/Gods-Atari-Recomp-v1.0.7-Windows-x64.zip",
+      "name": "Gods-Atari-Recomp-v1.1.0-Windows-x64.zip",
+      "size": 46022703,
+      "digest": "sha256:cf763f3dc11da5e3380fb10c3398c1037d71986be570e7791e75467a0499c9fb",
+      "browser_download_url": "https://github.com/voodatari/Gods-Atari-Recomp/releases/download/v1.1.0/Gods-Atari-Recomp-v1.1.0-Windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "Gods-Atari-Recomp-v1.0.7-Linux-x64.AppImage",
-      "size": 47593976,
-      "digest": "sha256:5a699443cdcdc2cef5a259a1cd51591700550b83241faca20c8173863a511d14",
-      "browser_download_url": "https://github.com/voodatari/Gods-Atari-Recomp/releases/download/v1.0.7/Gods-Atari-Recomp-v1.0.7-Linux-x64.AppImage",
+      "name": "Gods-Atari-Recomp-v1.1.0-Linux-x64.AppImage",
+      "size": 47704568,
+      "digest": "sha256:1decd334109199b2b277011ae7e2fdd4b79d7779ac952d58de28de499109e7ca",
+      "browser_download_url": "https://github.com/voodatari/Gods-Atari-Recomp/releases/download/v1.1.0/Gods-Atari-Recomp-v1.1.0-Linux-x64.AppImage",
       "platform": "linux"
     },
     {
-      "name": "Gods-Atari-Recomp-v1.0.7-macOS-arm64.zip",
-      "size": 46814003,
-      "digest": "sha256:b59c4f54cfaf19d7bb755343ad13936dbbe60d8e7b1d92d814506c176c118562",
-      "browser_download_url": "https://github.com/voodatari/Gods-Atari-Recomp/releases/download/v1.0.7/Gods-Atari-Recomp-v1.0.7-macOS-arm64.zip",
+      "name": "Gods-Atari-Recomp-v1.1.0-macOS-arm64.zip",
+      "size": 46907425,
+      "digest": "sha256:cd3fcc20776491eb8c3b30dc1a174be9d05e6752fea2342b3862f7f2ba96d92b",
+      "browser_download_url": "https://github.com/voodatari/Gods-Atari-Recomp/releases/download/v1.1.0/Gods-Atari-Recomp-v1.1.0-macOS-arm64.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"564f37b91009805e60e7dd04873e321fc2e3e90def9be47d0bde0dbd19515b23\"",
-    "fetched_at": "2026-12-26T06:56:25.047Z",
+    "etag": "W/\"20297cef7cae26b68bd50728cad364915975e8b2a20ca14f18e49efb18a48f10\"",
+    "fetched_at": "2027-01-02T06:57:31.118Z",
     "description": "Native Windows and Linux port of Gods (Atari ST), statically recompiled from 68000 to C: widened 16:9 view, smooth 60 fps, Atari ST or Amiga sound and graphics, save states, gamepad. Needs your own game disks.",
     "homepage": null,
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-10T18:05:27.000Z",
+    "pushed_at": "2027-01-01T21:15:36.000Z",
     "archived": false
   }
 }

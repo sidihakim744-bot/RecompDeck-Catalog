@@ -1,42 +1,42 @@
 {
   "repository": "jake-r-r-w/crash_bash_decomp",
-  "etag": "W/\"6ef3414a93d2c0b8ab172a8893a4699bf701458d6decf59e8577b6813ae9748f\"",
-  "fetched_at": "2027-01-01T07:00:20.984Z",
-  "tag_name": "v1.8.2",
-  "name": "Crash Bash Port 1.8.2",
-  "published_at": "2026-12-31T14:09:27.000Z",
+  "etag": "W/\"7a9970ec0f267ac4e3c92f3be006cd056f20c7dfd4baacfd3d2df1f5fa864bd0\"",
+  "fetched_at": "2027-01-02T06:46:09.465Z",
+  "tag_name": "v1.9.0",
+  "name": "Crash Bash Port 1.9.0",
+  "published_at": "2027-01-01T21:06:03.000Z",
   "assets": [
     {
-      "name": "crash-bash-port-1.8.2-windows-x64.zip",
-      "size": 6572569,
-      "digest": "sha256:37a495d2f40d1cd3fcb3b9b268cdbf5c1a47ae90a296af6b23f8d1c35a823648",
-      "browser_download_url": "https://github.com/jake-r-r-w/crash_bash_decomp/releases/download/v1.8.2/crash-bash-port-1.8.2-windows-x64.zip",
+      "name": "crash-bash-port-1.9.0-windows-x64.zip",
+      "size": 6605664,
+      "digest": "sha256:ea73221688a86aff39b60b584f5b3ae08ddfaa92e745f9d663ac397de60240b9",
+      "browser_download_url": "https://github.com/jake-r-r-w/crash_bash_decomp/releases/download/v1.9.0/crash-bash-port-1.9.0-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "crash-bash-port-1.8.2-linux-x64.tar.gz",
-      "size": 7036223,
-      "digest": "sha256:880238db2a51b06c816cd94e69b3375c21edde71893e918bd97ec6c3fe9e27ed",
-      "browser_download_url": "https://github.com/jake-r-r-w/crash_bash_decomp/releases/download/v1.8.2/crash-bash-port-1.8.2-linux-x64.tar.gz",
+      "name": "crash-bash-port-1.9.0-linux-x64.tar.gz",
+      "size": 7064047,
+      "digest": "sha256:90f3adf2fbc6d8078cc6bfc7c21862b2e30dc835652968ee3aa012fb0ccd53af",
+      "browser_download_url": "https://github.com/jake-r-r-w/crash_bash_decomp/releases/download/v1.9.0/crash-bash-port-1.9.0-linux-x64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "crash-bash-port-1.8.2-android.apk",
-      "size": 13243659,
-      "digest": "sha256:4b0749dd73006300c604e57c6a71c426e10f35b966cf86efeba7b6abb82bd3f6",
-      "browser_download_url": "https://github.com/jake-r-r-w/crash_bash_decomp/releases/download/v1.8.2/crash-bash-port-1.8.2-android.apk",
+      "name": "crash-bash-port-1.9.0-android.apk",
+      "size": 13296995,
+      "digest": "sha256:6e91043ae997a25cab6c3f7460895add3e33d4810d76e3104f1e2383a9023019",
+      "browser_download_url": "https://github.com/jake-r-r-w/crash_bash_decomp/releases/download/v1.9.0/crash-bash-port-1.9.0-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"e5fc29e9d49f86d431ff8ba1df463c5e74f95e9a561792b2f4f1013f9a508cb6\"",
-    "fetched_at": "2026-12-26T06:45:20.699Z",
-    "description": "A vibe decomp of crash bash, disk 2 disk. also Windows, Linux and Android port",
+    "etag": "W/\"980b4a9a0598103a99d865ad6d990adcf07018656feff9795e3f5abfb19d0ce2\"",
+    "fetched_at": "2027-01-02T06:46:09.465Z",
+    "description": "Native port built from decomp PS1 disk with custom hero support. Remastered graphics using nitro (BETA)",
     "homepage": null,
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-22T15:05:18.000Z",
+    "pushed_at": "2027-01-01T21:06:03.000Z",
     "archived": false
   }
 }

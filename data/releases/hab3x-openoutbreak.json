@@ -1,51 +1,52 @@
 {
   "repository": "HAB3X/OpenOutbreak",
-  "etag": "W/\"8f8c7a3d6f64fcc80036cf11034e41d45b47309a291a0b9cb1fbbfb97934cf2e\"",
-  "fetched_at": "2027-01-01T06:59:53.597Z",
-  "tag_name": "v0.5.2-beta",
-  "name": "OpenOutbreak 0.5.2 beta",
-  "published_at": "2027-01-01T05:13:42.000Z",
+  "etag": "W/\"d21b98b349621c74df1f03df7313760d56bb0f0de0fd4af5eac8cb4a6275cd9a\"",
+  "fetched_at": "2027-01-02T06:45:08.129Z",
+  "tag_name": "v0.5.3-beta",
+  "name": "OpenOutbreak 0.5.3 beta",
+  "published_at": "2027-01-01T20:58:52.000Z",
   "assets": [
     {
-      "name": "OpenOutbreak-0.5.2-beta-Windows-x64.zip",
-      "size": 26545224,
-      "digest": "sha256:c4ae272a1d2a58757492ab1a31fa039479aeb2b0d7715576eaef05ea095b92d4",
-      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.5.2-beta/OpenOutbreak-0.5.2-beta-Windows-x64.zip",
+      "name": "OpenOutbreak-0.5.3-beta-Windows-x64.zip",
+      "size": 26556956,
+      "digest": "sha256:f09eaab8a19eabc9b1a11a53993c909442cd828feb31d56cf24fdbcd654fb579",
+      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.5.3-beta/OpenOutbreak-0.5.3-beta-Windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "OpenOutbreak-0.5.2-beta-Linux-arm64.tar.gz",
-      "size": 23302484,
-      "digest": "sha256:de5ab3f675ee96d1d5a0a80faa31bac592da8b91b8f60855842cff4b106aac67",
-      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.5.2-beta/OpenOutbreak-0.5.2-beta-Linux-arm64.tar.gz",
+      "name": "OpenOutbreak-0.5.3-beta-Linux-arm64.tar.gz",
+      "size": 23314611,
+      "digest": "sha256:cc8730e6fb37b4e136c142d061da7e44a019505ea543de9d1a90bb6e2bfe4c83",
+      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.5.3-beta/OpenOutbreak-0.5.3-beta-Linux-arm64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "OpenOutbreak-0.5.2-beta-Linux-x86_64.tar.gz",
-      "size": 24089057,
-      "digest": "sha256:a4adbdcd18b5e4b98fe06027ad887c7ac95ced161a1f2a9e120062938b328633",
-      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.5.2-beta/OpenOutbreak-0.5.2-beta-Linux-x86_64.tar.gz",
+      "name": "OpenOutbreak-0.5.3-beta-Linux-x86_64.tar.gz",
+      "size": 24096993,
+      "digest": "sha256:f42d03757081eea430f96e227d6d0a9ff8ea1c9bf23e1bc8935bbee74aa961e5",
+      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.5.3-beta/OpenOutbreak-0.5.3-beta-Linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "OpenOutbreak-0.5.2-beta-macOS.zip",
-      "size": 43295019,
-      "digest": "sha256:7e9754b52050e5cdcff13d0d0f45b8fe2d5163cc72b6ce372073f090395f347b",
-      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.5.2-beta/OpenOutbreak-0.5.2-beta-macOS.zip",
+      "name": "OpenOutbreak-0.5.3-beta-macOS.zip",
+      "size": 43317264,
+      "digest": "sha256:23dca52172f75cf774a3a802e61ff7898a323daf4c8d5501b5eb482763e0695c",
+      "browser_download_url": "https://github.com/HAB3X/OpenOutbreak/releases/download/v0.5.3-beta/OpenOutbreak-0.5.3-beta-macOS.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"3d3ae65b366d375eb57d3d2afccc4b3644443b21c445ac5886c25f053ad7c941\"",
-    "fetched_at": "2026-12-26T06:44:21.849Z",
-    "description": "Resident Evil Outbreak File 1 & File 2 (Biohazard Outbreak) native PC port for Windows, macOS (Apple Silicon and Intel) and Linux. Recompiled from PS2, not emulated, English, online play.",
-    "homepage": "https://github.com/HAB3X/Biohazard-Outbreak-PC/releases/latest",
+    "etag": "W/\"e96d830c990cb726c01f39a7d47059775bd6b719b4697f773717baed5f5c60a1\"",
+    "fetched_at": "2027-01-02T06:45:08.129Z",
+    "description": "Native PC port of Biohazard Outbreak File 1 and File 2 (Resident Evil Outbreak) for Windows, macOS and Linux. Built from source, in English, with online play.",
+    "homepage": "https://github.com/HAB3X/OpenOutbreak/releases/latest",
     "license": null,
     "topics": [
       "apple-silicon",
       "biohazard-outbreak",
       "capcom",
+      "decompilation",
       "game-preservation",
       "linux",
       "macos",
@@ -54,13 +55,11 @@
       "pc-port",
       "playstation2",
       "ps2",
-      "recompilation",
       "resident-evil",
       "resident-evil-outbreak",
-      "static-recompilation",
       "windows"
     ],
-    "pushed_at": "2026-12-26T03:04:59.000Z",
+    "pushed_at": "2027-01-01T22:03:05.000Z",
     "archived": false
   }
 }

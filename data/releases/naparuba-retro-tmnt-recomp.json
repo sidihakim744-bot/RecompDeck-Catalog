@@ -1,30 +1,30 @@
 {
   "repository": "naparuba-retro/tmnt-recomp",
-  "etag": "W/\"d827ca6a1132bb2cbf4da38a712b4b02f1dafc29f3c87226207fe9dcdd688b2b\"",
-  "fetched_at": "2027-01-01T07:02:07.127Z",
-  "tag_name": "v1.8.0",
-  "name": "v1.8.0",
-  "published_at": "2026-11-25T06:05:10.000Z",
+  "etag": "W/\"e1d3a7ec2e19696241eea222f5ad769d0fedfb7e1ea416a1dfcb870ee58df7bd\"",
+  "fetched_at": "2027-01-02T06:50:06.536Z",
+  "tag_name": "v1.9.0",
+  "name": "v1.9.0",
+  "published_at": "2027-01-01T08:38:40.000Z",
   "assets": [
     {
-      "name": "tmnt-1.8.0-windows-x64.zip",
-      "size": 525529,
-      "digest": "sha256:cccb7f1bae03843872096aca914953c3d4151220f778876f8b4837ba0dfce24c",
-      "browser_download_url": "https://github.com/naparuba-retro/tmnt-recomp/releases/download/v1.8.0/tmnt-1.8.0-windows-x64.zip",
+      "name": "tmnt-1.9.0-windows-x64.zip",
+      "size": 564469,
+      "digest": "sha256:e1324959f0fb8d7c7c42373864f29a90745f6fffb9cc68ad3ba916d93ea81675",
+      "browser_download_url": "https://github.com/naparuba-retro/tmnt-recomp/releases/download/v1.9.0/tmnt-1.9.0-windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "tmnt-1.8.0-linux-x64.tar.gz",
-      "size": 428589,
-      "digest": "sha256:96f0c8e2e1073583d8f00ce4ea45601e5a2c54e549f1fb80ac8fc84ea56046d4",
-      "browser_download_url": "https://github.com/naparuba-retro/tmnt-recomp/releases/download/v1.8.0/tmnt-1.8.0-linux-x64.tar.gz",
+      "name": "tmnt-1.9.0-linux-x64.tar.gz",
+      "size": 461737,
+      "digest": "sha256:bb949ce4466bdbeb7016be9b4f1b6020282daa0cf025138342bba3cb011a0f64",
+      "browser_download_url": "https://github.com/naparuba-retro/tmnt-recomp/releases/download/v1.9.0/tmnt-1.9.0-linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"e5498dc1d5c82c014f562042a32ba165a5033cecd2b82c22a630d589a64b762f\"",
-    "fetched_at": "2026-12-26T06:49:13.054Z",
+    "etag": "W/\"eb42d636a74024955eed7d6574275159314a65bc6de30d7a2ff89ec8b4894791\"",
+    "fetched_at": "2027-01-02T06:50:06.536Z",
     "description": "Recompilation of the TMNT nes game into C",
     "homepage": null,
     "license": "MIT",
@@ -34,7 +34,7 @@
       "nes",
       "tmnt"
     ],
-    "pushed_at": "2026-11-25T06:03:37.000Z",
+    "pushed_at": "2027-01-01T08:37:13.000Z",
     "archived": false
   }
 }

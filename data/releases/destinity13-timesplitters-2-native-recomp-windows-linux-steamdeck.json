@@ -1,30 +1,30 @@
 {
   "repository": "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
-  "etag": "W/\"50b00bac92c893e907af4e14e096a289d8f5c068d580f0e235b2bdff8d4d2210\"",
-  "fetched_at": "2027-01-01T06:58:51.456Z",
-  "tag_name": "v1.6.10",
-  "name": "Crystal Cut 1.6.10: AMD on Windows, and playing together made easy",
-  "published_at": "2026-12-31T11:55:07.000Z",
+  "etag": "W/\"75371d82b32d9e75719e3e895aca410d0d58f9201bcc716697fc6ca7171eadd3\"",
+  "fetched_at": "2027-01-02T06:42:36.410Z",
+  "tag_name": "v1.7.0",
+  "name": "Crystal Cut 1.7.0: launcher clean-up, a new server page, passwords, a calm co-op start",
+  "published_at": "2027-01-01T14:41:16.000Z",
   "assets": [
     {
-      "name": "TS2-Recomp-1.6.10-windows-x86_64.zip",
-      "size": 141863084,
-      "digest": "sha256:a03b752d01489eb01e8183ab27c7cf5fcca59d8dbb96751cd9df2fca8a9565ce",
-      "browser_download_url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/download/v1.6.10/TS2-Recomp-1.6.10-windows-x86_64.zip",
+      "name": "TS2-Recomp-1.7.0-windows-x86_64.zip",
+      "size": 141867656,
+      "digest": "sha256:3abefdd54cb8423f57d42a05446c97df92cc441e31da361fe448e494c5ed6c5c",
+      "browser_download_url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/download/v1.7.0/TS2-Recomp-1.7.0-windows-x86_64.zip",
       "platform": "windows"
     },
     {
       "name": "update-linux.zip",
-      "size": 220409054,
-      "digest": "sha256:601baa14651f28ca7cfc1b43e5ce73e8b3c24d04ec6c1639e83281120ff55e0d",
-      "browser_download_url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/download/v1.6.10/update-linux.zip",
+      "size": 220441816,
+      "digest": "sha256:ef4a54adb69540e1313b635247d232ff6e50fa26084e712912f7c918bb6cbe3d",
+      "browser_download_url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/download/v1.7.0/update-linux.zip",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"502b1a026a705555ffafc3f5188b9575e175e738089e090527e4c2cf802fed5e\"",
-    "fetched_at": "2026-12-26T06:41:53.981Z",
+    "etag": "W/\"8b58e844866fb51061e33095e348949515b3f38a820b9e674ca3acd7637fc398\"",
+    "fetched_at": "2027-01-02T06:42:36.410Z",
     "description": "Crystal Cut: a native PC port of TimeSplitters 2 (PS2, USA and PAL) with cut content restored from your own disc. Windows, Linux and Steam Deck, 60 FPS, true 16:9, up to 8x resolution, online play. Statically recompiled and checked against PCSX2. No game files included.",
     "homepage": null,
     "license": "GPL-3.0",
@@ -49,7 +49,7 @@
       "widescreen",
       "windows"
     ],
-    "pushed_at": "2026-12-24T11:40:35.000Z",
+    "pushed_at": "2027-01-01T14:41:15.000Z",
     "archived": false
   }
 }

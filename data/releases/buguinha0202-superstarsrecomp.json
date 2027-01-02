@@ -1,43 +1,51 @@
 {
   "repository": "Buguinha0202/SuperstarsRecomp",
-  "etag": "W/\"7409be2b4a155d13461410937886bd4d249094127e03cbe9208844fe47e8ca06\"",
-  "fetched_at": "2027-01-01T06:58:11.495Z",
-  "tag_name": "v0.8.0",
-  "name": "SuperstarsRecomp v0.8.0",
-  "published_at": "2026-12-31T14:59:24.000Z",
+  "etag": "W/\"086fd577ac71cac394fc53c217685c1d565641177ac4471a10055923a8c2836b\"",
+  "fetched_at": "2027-01-02T06:40:57.502Z",
+  "tag_name": "v0.8.1",
+  "name": "SuperstarsRecomp v0.8.1",
+  "published_at": "2027-01-01T15:32:00.000Z",
   "assets": [
     {
-      "name": "SuperstarsRecomp-v0.8.0-Windows-x64.zip",
-      "size": 204262917,
-      "digest": "sha256:81a8de320fef56c09a63866582d893731c7d6c4ceb72e9c28a06665ee7da37d0",
-      "browser_download_url": "https://github.com/Buguinha0202/SuperstarsRecomp/releases/download/v0.8.0/SuperstarsRecomp-v0.8.0-Windows-x64.zip",
+      "name": "SuperstarsRecomp-v0.8.1-Windows-x64.zip",
+      "size": 204298890,
+      "digest": "sha256:abaab6c2532ba65634561f7d086fae0c15e95b5c40595c450b4e05980b41fe44",
+      "browser_download_url": "https://github.com/Buguinha0202/SuperstarsRecomp/releases/download/v0.8.1/SuperstarsRecomp-v0.8.1-Windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "SuperstarsRecomp-v0.8.0-Linux-x64.AppImage",
-      "size": 213780984,
-      "digest": "sha256:8b2067646b78852a818c84c3c8d79e46e862f1aed61b3ef4e6d4159eafc2c0b6",
-      "browser_download_url": "https://github.com/Buguinha0202/SuperstarsRecomp/releases/download/v0.8.0/SuperstarsRecomp-v0.8.0-Linux-x64.AppImage",
+      "name": "SuperstarsRecomp-v0.8.1-Linux-x64.AppImage",
+      "size": 213797368,
+      "digest": "sha256:a1f3a8991c14dff4d8a3c89de52b8438889cdf9211bce428ca241d03ac37703c",
+      "browser_download_url": "https://github.com/Buguinha0202/SuperstarsRecomp/releases/download/v0.8.1/SuperstarsRecomp-v0.8.1-Linux-x64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"7b012f10cd7404165ed99fbaca888e220289cb1febfc7155e6585cf45e6b0ee3\"",
-    "fetched_at": "2026-12-26T06:40:18.436Z",
-    "description": "Native Windows x86-64 static recompilation of Mario Party Superstars (Switch) with Vulkan NVN backend, HD scaling, and RecompLauncher support.",
+    "etag": "W/\"b1d4b96396b6903ae05a8aabe27de4632ba95a2aef6dd350268a9883333aee5f\"",
+    "fetched_at": "2027-01-02T06:40:57.502Z",
+    "description": "Mario Party Superstars Recomp / Recompiled (PC Port) — Native Windows, Linux, Steam Deck & macOS static recompilation with Vulkan 4K/120 FPS, Online Multiplayer & RecompLauncher support.",
     "homepage": null,
     "license": "MIT",
     "topics": [
+      "linux",
+      "macos",
+      "mario-party",
       "mario-party-superstars",
+      "mario-party-superstars-recomp",
       "nintendo-switch",
+      "online-multiplayer",
+      "pc-port",
       "recomp",
+      "recompiled",
       "recomplauncher",
       "static-recompilation",
+      "steam-deck",
       "vulkan",
       "windows"
     ],
-    "pushed_at": "2026-12-22T11:20:33.000Z",
+    "pushed_at": "2027-01-01T15:41:12.000Z",
     "archived": false
   }
 }

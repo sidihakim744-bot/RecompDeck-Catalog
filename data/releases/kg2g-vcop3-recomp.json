@@ -1,35 +1,35 @@
 {
   "repository": "KG2G/vcop3-recomp",
-  "etag": "W/\"b68d56e95f7fac85fa8546694068bf09f0d085f8745b8df5a4dbfb034765508e\"",
-  "fetched_at": "2027-01-01T07:00:53.652Z",
-  "tag_name": "v0.1.38",
-  "name": "v0.1.38",
-  "published_at": "2026-12-31T11:35:17.000Z",
+  "etag": "W/\"fac3f078558c093e0e90f556f8a005dc4c28bb9311834df466ec0d699285a5f0\"",
+  "fetched_at": "2027-01-02T06:47:22.245Z",
+  "tag_name": "v0.1.39",
+  "name": "v0.1.39",
+  "published_at": "2027-01-01T17:22:46.000Z",
   "assets": [
     {
       "name": "VirtuaCop3-recomp-windows-x64.exe",
-      "size": 39514112,
-      "digest": "sha256:cf9b67da054b4e8cbbe5cd18f2891e1c5bba3e49c12d1ea7cb75c60971fd97bb",
-      "browser_download_url": "https://github.com/KG2G/vcop3-recomp/releases/download/v0.1.38/VirtuaCop3-recomp-windows-x64.exe",
+      "size": 39514624,
+      "digest": "sha256:134c1e7ba5cc320d9ac01e016f1338c6d89dfa50cd999d34d790632de5257aa2",
+      "browser_download_url": "https://github.com/KG2G/vcop3-recomp/releases/download/v0.1.39/VirtuaCop3-recomp-windows-x64.exe",
       "platform": "windows"
     },
     {
       "name": "VirtuaCop3-recomp-x86_64.AppImage",
       "size": 12368376,
-      "digest": "sha256:133ad6f5672f4ac198f055379764c0b78a31521ede8fec59aa1f3b1129030927",
-      "browser_download_url": "https://github.com/KG2G/vcop3-recomp/releases/download/v0.1.38/VirtuaCop3-recomp-x86_64.AppImage",
+      "digest": "sha256:3c9661f1df77341192993e6b47ad1004d49e32256868e9b8ad73130b716bfec2",
+      "browser_download_url": "https://github.com/KG2G/vcop3-recomp/releases/download/v0.1.39/VirtuaCop3-recomp-x86_64.AppImage",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"5644f5bb5ee7b9f1c4b141a48613ecd19a7e8f76c5e4339f3912f3d6826b0bf3\"",
-    "fetched_at": "2026-12-26T06:46:31.351Z",
+    "etag": "W/\"2862bc4c8d88ec48f7a4955d54cade8ade09ada0558f5c9a23bf3560563aa094\"",
+    "fetched_at": "2027-01-02T06:47:22.245Z",
     "description": "Static recompilation of Virtua Cop 3 (Sega Chihiro arcade) to native Windows and Linux, including the Steam Deck. Features: widescreen · up to 8x resolution · Vulkan / OpenGL · netplay (experimental) · lightguns, Wiimotes and gamepads · recoil outputs. No game data included.",
     "homepage": null,
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-25T02:00:53.000Z",
+    "pushed_at": "2027-01-01T17:22:53.000Z",
     "archived": false
   }
 }

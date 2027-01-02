@@ -1,42 +1,42 @@
 {
   "repository": "MrJackSpade/SuperMetroidDecomp",
-  "etag": "W/\"6b63701c15cc6bb1a31bb24607d2d1083649a3c0cc1dd28469276df2c4014a56\"",
-  "fetched_at": "2027-01-01T07:01:52.732Z",
-  "tag_name": "v2.2.13",
-  "name": "v2.2.13",
-  "published_at": "2026-12-31T06:35:08.000Z",
+  "etag": "W/\"09362b25fc2111f8e899004eb26601f394da930f1b377a6f026a00cd9db77243\"",
+  "fetched_at": "2027-01-02T06:49:32.583Z",
+  "tag_name": "v2.2.16",
+  "name": "v2.2.16",
+  "published_at": "2027-01-02T01:32:27.000Z",
   "assets": [
     {
       "name": "SuperMetroid-Rebirth-windows-x64.zip",
-      "size": 183620695,
-      "digest": "sha256:bdf14ede5c0340f03fbfa60ba469ce0a4f95497427b01c30b254d90cfa1fed46",
-      "browser_download_url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/download/v2.2.13/SuperMetroid-Rebirth-windows-x64.zip",
+      "size": 183572390,
+      "digest": "sha256:6ba23e3f577e1d2cc6d5e5c52c3a3ac53ec60e8b325930a2db542b308646b37e",
+      "browser_download_url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/download/v2.2.16/SuperMetroid-Rebirth-windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "SuperMetroid-Rebirth-linux-x86_64.tar.gz",
-      "size": 168709801,
-      "digest": "sha256:915260dbbcea35fa42e32427e318d1a4cd325293300485bda05b4757e50e60c6",
-      "browser_download_url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/download/v2.2.13/SuperMetroid-Rebirth-linux-x86_64.tar.gz",
+      "size": 168499886,
+      "digest": "sha256:aec60618cd17ca8c7e9a6360f59e6e6304072ca99c58038a755a188d10c54c4f",
+      "browser_download_url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/download/v2.2.16/SuperMetroid-Rebirth-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
       "name": "SuperMetroid-Rebirth-android-arm64.apk",
-      "size": 61827592,
-      "digest": "sha256:65f7631b2bbabb17b872aef7c16ff9e0089d63d4761f86115cd0adb0ef0b1f08",
-      "browser_download_url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/download/v2.2.13/SuperMetroid-Rebirth-android-arm64.apk",
+      "size": 61835784,
+      "digest": "sha256:e407f4d9201f6d6929bc2bd288dff94f5d74268593698af4096324f1fa61a81a",
+      "browser_download_url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/download/v2.2.16/SuperMetroid-Rebirth-android-arm64.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"ea3c5c7c06c198a562d33734cd37be0ff6335f62364c500e2bc6e2ce4687d49d\"",
-    "fetched_at": "2026-12-26T06:48:39.539Z",
+    "etag": "W/\"a700a41034ce03d7970fa752b804bb5a27aea4cfd43596620a9a0a518d8a9007\"",
+    "fetched_at": "2027-01-02T06:49:32.583Z",
     "description": null,
     "homepage": null,
-    "license": null,
+    "license": "MIT",
     "topics": [],
-    "pushed_at": "2026-12-26T06:38:03.000Z",
+    "pushed_at": "2027-01-02T04:31:43.000Z",
     "archived": false
   }
 }

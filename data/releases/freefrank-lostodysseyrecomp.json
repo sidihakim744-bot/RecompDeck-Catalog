@@ -1,49 +1,49 @@
 {
   "repository": "freefrank/LostOdysseyRecomp",
-  "etag": "W/\"62f05ed01c59655dc7105874f7ddccd3963d4636970668d0750a118a5fef42c7\"",
-  "fetched_at": "2027-01-01T06:59:29.741Z",
-  "tag_name": "v1.2.3",
+  "etag": "W/\"f32a668d409684ccaee9edfca30af3f60de92f3e6c06f240a2c43bb05872163f\"",
+  "fetched_at": "2027-01-02T06:44:09.188Z",
+  "tag_name": "v1.2.8",
   "name": null,
-  "published_at": "2026-12-20T11:40:52.000Z",
+  "published_at": "2027-01-01T10:44:46.000Z",
   "assets": [
     {
-      "name": "LostOdysseyRecomp-windows-x64-v1.2.3.zip",
-      "size": 154746193,
-      "digest": "sha256:5351256cd2ec2cd5e9755d825fb48544ca2cb82f7e4ca19a7b39b33966cc9263",
-      "browser_download_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.3/LostOdysseyRecomp-windows-x64-v1.2.3.zip",
+      "name": "LostOdysseyRecomp-windows-x64-v1.2.8.zip",
+      "size": 154771209,
+      "digest": "sha256:de229733a0b072427214e176de1653553207fe54334b55f61b36485107b719f7",
+      "browser_download_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.8/LostOdysseyRecomp-windows-x64-v1.2.8.zip",
       "platform": "windows"
     },
     {
-      "name": "LostOdysseyRecomp-linux-x64-v1.2.3.AppImage",
-      "size": 89135608,
-      "digest": "sha256:7589e618207d121ca4f4c8f38c858ed4dd777771a76fadc37ee5991ae1edb759",
-      "browser_download_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.3/LostOdysseyRecomp-linux-x64-v1.2.3.AppImage",
+      "name": "LostOdysseyRecomp-linux-x64-v1.2.8.AppImage",
+      "size": 89160184,
+      "digest": "sha256:22791cfb85e7bfea1fecd91bcbf0a6c9c2140e2dca2aa63a7aa56ff70ec7bca4",
+      "browser_download_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.8/LostOdysseyRecomp-linux-x64-v1.2.8.AppImage",
       "platform": "linux"
     },
     {
-      "name": "LostOdysseyRecomp-macos-arm64-v1.2.3.dmg",
-      "size": 65711171,
-      "digest": "sha256:17eeec6bb32349068f0ac877f2745b700f1bc77e660e12a9b970829795eba1f4",
-      "browser_download_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.3/LostOdysseyRecomp-macos-arm64-v1.2.3.dmg",
+      "name": "LostOdysseyRecomp-macos-arm64-v1.2.8.dmg",
+      "size": 65752828,
+      "digest": "sha256:5adcf13989543e389feaa2792dd3396d07e4895ce45b69fd780ae22422188966",
+      "browser_download_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.8/LostOdysseyRecomp-macos-arm64-v1.2.8.dmg",
       "platform": "macos"
     },
     {
-      "name": "LostOdysseyRecomp-android-arm64-v1.2.3.apk",
-      "size": 47698043,
-      "digest": "sha256:b79fe833d00e7dd07ddbdb4f6a8479dacab1d1ffa039585eff2b6dd942da11fc",
-      "browser_download_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.3/LostOdysseyRecomp-android-arm64-v1.2.3.apk",
+      "name": "LostOdysseyRecomp-android-arm64-v1.2.8.apk",
+      "size": 47707251,
+      "digest": "sha256:e0b5b8058f141511a2cb16a28601ecb07f1a18e27a0b460bdeb792cf80fb5db1",
+      "browser_download_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.8/LostOdysseyRecomp-android-arm64-v1.2.8.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"f2f51579e866128ad26ea2ed65a757417fdf231a58c5e9b076422878e0f035ea\"",
-    "fetched_at": "2026-12-26T06:43:25.223Z",
+    "etag": "W/\"7439d202ed0d9c31c04dba34aed96ae1bc6565f4566b2f4e573cb1c62c9d246b\"",
+    "fetched_at": "2027-01-02T06:44:09.188Z",
     "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-20T11:43:59.000Z",
+    "pushed_at": "2027-01-01T14:15:49.000Z",
     "archived": false
   }
 }

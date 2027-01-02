@@ -1,35 +1,51 @@
 {
   "repository": "dalves408/nhlhitz2003recomp",
-  "etag": "W/\"b8fb37ea04d7d9e936385c834192f563d246372f3fcf9912d857362576b72a7c\"",
-  "fetched_at": "2027-01-01T06:58:40.112Z",
-  "tag_name": "v1.0.4",
-  "name": "NHL Hitz 20-03 1.0.4 — Windows and Linux",
-  "published_at": "2026-12-27T23:51:11.000Z",
+  "etag": "W/\"2f8140fba3791724b050fd241cb2ff62776fa6851eb11a0e7db696ace49af2c9\"",
+  "fetched_at": "2027-01-02T06:42:08.602Z",
+  "tag_name": "v1.0.5",
+  "name": "NHL Hitz 20-03 1.0.5 — Windows, Linux and Android",
+  "published_at": "2027-01-02T01:17:10.000Z",
   "assets": [
     {
-      "name": "NHLHitz2003-1.0.4-Windows-x64.zip",
-      "size": 16015756,
-      "digest": "sha256:ab51e4145e09db3ee3d13aec34bf185b5aadeaec8dcaf359d5b7c16933b8d7dc",
-      "browser_download_url": "https://github.com/dalves408/nhlhitz2003recomp/releases/download/v1.0.4/NHLHitz2003-1.0.4-Windows-x64.zip",
+      "name": "NHLHitz2003-1.0.5-Windows-x64.zip",
+      "size": 36362917,
+      "digest": "sha256:79bf2a5d38eb8049c25ad742db35d901fbb05a6fbb70dbc2ac84f497ca98ec6c",
+      "browser_download_url": "https://github.com/dalves408/nhlhitz2003recomp/releases/download/v1.0.5/NHLHitz2003-1.0.5-Windows-x64.zip",
       "platform": "windows"
     },
     {
-      "name": "NHLHitz2003-1.0.4-Linux-x64.tar.gz",
-      "size": 21335034,
-      "digest": "sha256:c236397397db7f04f4ef08f7dde6120e1d7c7d77d5c56a9820d145dfe172bd10",
-      "browser_download_url": "https://github.com/dalves408/nhlhitz2003recomp/releases/download/v1.0.4/NHLHitz2003-1.0.4-Linux-x64.tar.gz",
+      "name": "NHLHitz2003-1.0.5-Linux-x64.tar.gz",
+      "size": 41677708,
+      "digest": "sha256:a20ef86909c06e393627229d896487e7dddce7b30dc9fa514fba73fe81088f4c",
+      "browser_download_url": "https://github.com/dalves408/nhlhitz2003recomp/releases/download/v1.0.5/NHLHitz2003-1.0.5-Linux-x64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"354efe595c3ff14f822b7f2c8cb2160574d89530fbcbc2c2d43dd94cdcc94fd9\"",
-    "fetched_at": "2026-12-26T06:41:28.109Z",
-    "description": "NHL Hitz 2003 (Xbox) statically recompiled to native Windows x64: x86 XBE lifted to C with xboxrecomp, D3D11/XAudio2/XInput runtime. Work in progress, no game data included.",
-    "homepage": null,
+    "etag": "W/\"5861010c8d1bf0dc06525e37000dfad988698b53b838b6feb3a9f40f7d2cbe3d\"",
+    "fetched_at": "2027-01-02T06:42:08.602Z",
+    "description": "NHL Hitz 20-03 (Xbox, 2002) recompiled to run natively on Windows and Linux: up to 5x resolution, SMAA, optional hi-res textures, 4-player controllers, online play for up to 4 (Windows and Linux together) with phone chat, and one-step setup. Bring your own disc; no game content included.",
+    "homepage": "https://github.com/dalves408/nhlhitz2003recomp/releases/latest",
     "license": null,
-    "topics": [],
-    "pushed_at": "2026-12-18T10:43:44.000Z",
+    "topics": [
+      "appimage",
+      "direct3d11",
+      "game-preservation",
+      "hockey",
+      "linux",
+      "netplay",
+      "nhl",
+      "nhl-hitz",
+      "online-multiplayer",
+      "opengl",
+      "original-xbox",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "pushed_at": "2027-01-02T01:30:37.000Z",
     "archived": false
   }
 }

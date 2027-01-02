@@ -1,7 +1,7 @@
 {
   "repository": "FelipePrado0/SpartanPort",
-  "etag": "W/\"18e06438f9071fe4a276871195dd1a845fc316457e43ecbbd5a5afd169db6301\"",
-  "fetched_at": "2027-01-01T06:59:24.613Z",
+  "etag": "W/\"2d752dfd89dd59644a8ae3ef0f6185d45385239124631abfceb3c5f5bdc464c7\"",
+  "fetched_at": "2027-01-02T06:43:57.134Z",
   "tag_name": "windows-v3.4.0",
   "name": "SpartanPort 3.4.0",
   "published_at": "2026-12-28T02:32:26.000Z",
@@ -23,24 +23,27 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"c25a4e6c5322c03abe3a5c6ed12248947f65b7d69a2b92e7417cbce0ed91077b\"",
-    "fetched_at": "2026-12-26T06:43:13.251Z",
-    "description": "SpartanPort: unofficial PC port of God of War III Remastered (PS4) for Windows and Linux (AppImage). Original x86-64 code runs directly on the CPU with a custom runtime; graphics use shadPS4's Vulkan video core. Launcher, in-game menu, controller icons and up to 240 FPS. Requires your own game dump. No game files included.",
-    "homepage": "https://spartanport.com/en",
+    "etag": "W/\"bc19e55803fcb9cfd559ed031d62835f7bf412a448e02b46c85f7e9cf2cb481d\"",
+    "fetched_at": "2027-01-02T06:43:57.134Z",
+    "description": "The definitive way to play God of War III Remastered on PC. Unofficial port for Windows and Linux with its own native Vulkan renderer, unlimited FPS, 480p to 8K, ultrawide, FSR 4, 2x to 4x frame generation, Over The Shoulder camera, New Game+, mods and trophies. Requires your own PS4 game dump. No game files included.",
+    "homepage": null,
     "license": "GPL-2.0",
     "topics": [
-      "appimage",
+      "frame-generation",
+      "fsr",
       "game-preservation",
       "god-of-war",
+      "god-of-war-3",
       "linux",
       "pc-port",
       "ps4",
       "shadps4",
       "spartanport",
+      "ultrawide",
       "vulkan",
       "windows"
     ],
-    "pushed_at": "2026-12-19T22:49:33.000Z",
+    "pushed_at": "2026-12-28T05:16:49.000Z",
     "archived": false
   }
 }

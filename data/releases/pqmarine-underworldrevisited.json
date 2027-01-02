@@ -1,37 +1,37 @@
 {
   "repository": "PQMarine/UnderworldRevisited",
-  "etag": "W/\"fe4e2da2242d69cdfc8e2f0995766c25b3ef7b147445acb4fe4e5f424cf76e11\"",
-  "fetched_at": "2027-01-01T07:03:07.799Z",
-  "tag_name": "v0.33.0",
-  "name": "0.33.0 - Glowing runes",
-  "published_at": "2026-12-31T04:15:20.000Z",
+  "etag": "W/\"5498562e306d6f4afb9571bd751e592ec1b1bd4628c9dc89c79edaa8ec2f6c99\"",
+  "fetched_at": "2027-01-02T06:52:15.233Z",
+  "tag_name": "v0.34.0",
+  "name": "0.34.0 - Quest log",
+  "published_at": "2027-01-01T23:27:08.000Z",
   "assets": [
     {
-      "name": "UnderworldRevisited-0.33.0-TranslationKit-win64.zip",
-      "size": 30913309,
-      "digest": "sha256:fb4d8a9396aa997a968d4f76dc3380f333a6f4ae1dfec77526a1db04bc0ac8cb",
-      "browser_download_url": "https://github.com/PQMarine/UnderworldRevisited/releases/download/v0.33.0/UnderworldRevisited-0.33.0-TranslationKit-win64.zip",
+      "name": "UnderworldRevisited-0.34.0-TranslationKit-win64.zip",
+      "size": 30943509,
+      "digest": "sha256:d1ea30c6584b509bd92d421d314cbafada8434858d0192efac281d9251fddf1d",
+      "browser_download_url": "https://github.com/PQMarine/UnderworldRevisited/releases/download/v0.34.0/UnderworldRevisited-0.34.0-TranslationKit-win64.zip",
       "platform": "windows"
     },
     {
-      "name": "UnderworldRevisited-0.33.0-linux64.tar.gz",
-      "size": 86370620,
-      "digest": "sha256:b6ccd15dfa84b7e030c9db89e4d6797b25d3bdb4915ffc61b0c9d8a6642f553d",
-      "browser_download_url": "https://github.com/PQMarine/UnderworldRevisited/releases/download/v0.33.0/UnderworldRevisited-0.33.0-linux64.tar.gz",
+      "name": "UnderworldRevisited-0.34.0-linux64.tar.gz",
+      "size": 86408931,
+      "digest": "sha256:63e1351fb534fbb11c8b49e4261b3a0f5ba64e0de40d8cb27a78bc22b8ad5642",
+      "browser_download_url": "https://github.com/PQMarine/UnderworldRevisited/releases/download/v0.34.0/UnderworldRevisited-0.34.0-linux64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "UnderworldRevisited-0.33.0-TranslationKit-linux64.tar.gz",
-      "size": 30615981,
-      "digest": "sha256:289c23c5d2a7e36c68953be38da413c027b55aad88006bb2530aa0cb6d3ecbe8",
-      "browser_download_url": "https://github.com/PQMarine/UnderworldRevisited/releases/download/v0.33.0/UnderworldRevisited-0.33.0-TranslationKit-linux64.tar.gz",
+      "name": "UnderworldRevisited-0.34.0-TranslationKit-linux64.tar.gz",
+      "size": 30645622,
+      "digest": "sha256:3b3e84212a8b485172ea6257e1cea35ef389b2e762ff0189eaf6a9ccc424a749",
+      "browser_download_url": "https://github.com/PQMarine/UnderworldRevisited/releases/download/v0.34.0/UnderworldRevisited-0.34.0-TranslationKit-linux64.tar.gz",
       "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"870dc5c59d0e7e86eaacc42a9ca0734a7691b1e45d8afefc09b49253b5d855cc\"",
-    "fetched_at": "2026-12-26T06:51:19.216Z",
+    "etag": "W/\"29cac0652f45e07e69ea644045bbc22e5f05b248bab21516eefcc590fe4e114d\"",
+    "fetched_at": "2027-01-02T06:52:15.233Z",
     "description": "An open-source reimplementation of Ultima Underworld I and II (UW1 and UW2) in Unity, faithful to the originals' rules. The first game is complete, the second in beta. Needs the GOG, Steam or EA version; no game data included.",
     "homepage": "https://pqmarine.github.io/",
     "license": "MIT",
@@ -45,7 +45,7 @@
       "underworld",
       "unity"
     ],
-    "pushed_at": "2026-12-21T13:12:30.000Z",
+    "pushed_at": "2027-01-01T23:27:07.000Z",
     "archived": false
   }
 }

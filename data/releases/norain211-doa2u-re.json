@@ -1,51 +1,55 @@
 {
   "repository": "NoRain211/doa2u-re",
-  "etag": "W/\"f83909b088cd4c40b3b0aaad8acaa383d055618d25da75766913f00e9dc1605b\"",
-  "fetched_at": "2027-01-01T07:02:17.908Z",
-  "tag_name": "v0.8.3",
-  "name": "0.8.3",
-  "published_at": "2026-12-28T13:10:47.000Z",
+  "etag": "W/\"83b05772b9c076e3ce4c595846274a76af04acea52c655f367329fa81d466f52\"",
+  "fetched_at": "2027-01-02T06:50:32.633Z",
+  "tag_name": "v0.9.0",
+  "name": "0.9.0",
+  "published_at": "2027-01-02T05:59:06.000Z",
   "assets": [
     {
-      "name": "DOA2U-0.8.3-Linux.zip",
-      "size": 17267241,
-      "digest": "sha256:ba170cd3216be8eb82216644e73c7831daa94dc60ccce2bb4ee7e9e6ebfff9c1",
-      "browser_download_url": "https://github.com/NoRain211/Shizzo2U/releases/download/v0.8.3/DOA2U-0.8.3-Linux.zip",
+      "name": "DOA2U-0.9.0-Linux.zip",
+      "size": 18061933,
+      "digest": "sha256:f2a359a8b8df3c02c19656ef20e2681727f1827b1d8826c65864708a5c3ec65d",
+      "browser_download_url": "https://github.com/NoRain211/Shizzo2U/releases/download/v0.9.0/DOA2U-0.9.0-Linux.zip",
       "platform": "windows"
     },
     {
-      "name": "DOA2U-0.8.3-macOS.zip",
-      "size": 15050413,
-      "digest": "sha256:69eb8ef6fbdc03dd13e1a2e66d9d1ee803b236a7c5ef680112910303d1b41322",
-      "browser_download_url": "https://github.com/NoRain211/Shizzo2U/releases/download/v0.8.3/DOA2U-0.8.3-macOS.zip",
+      "name": "DOA2U-0.9.0-macOS.zip",
+      "size": 15821612,
+      "digest": "sha256:c3f0ac41ae7a20b9e20a0f99d4079e3d240ef6a79f992c387a148438add9f693",
+      "browser_download_url": "https://github.com/NoRain211/Shizzo2U/releases/download/v0.9.0/DOA2U-0.9.0-macOS.zip",
       "platform": "windows"
     },
     {
-      "name": "DOA2U-0.8.3.zip",
-      "size": 220158679,
-      "digest": "sha256:fea46fbc6e1d6ca44b8f53c3666869b8cea4fbd6298e932ede538a741b9650f9",
-      "browser_download_url": "https://github.com/NoRain211/Shizzo2U/releases/download/v0.8.3/DOA2U-0.8.3.zip",
+      "name": "DOA2U-0.9.0.zip",
+      "size": 220952345,
+      "digest": "sha256:2b075e047bf5839974a828a882f65f9449a9b7933cdd8488cbff911d159a903a",
+      "browser_download_url": "https://github.com/NoRain211/Shizzo2U/releases/download/v0.9.0/DOA2U-0.9.0.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"28eb0c8190f770740437414a9a0660de739bcda951c4a00e9460c277294aa48b\"",
-    "fetched_at": "2026-12-26T06:49:38.298Z",
-    "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
+    "etag": "W/\"93dc70b6921d8015b6f60293d12906454de2f0caf7373ec657ce47b9a584e640\"",
+    "fetched_at": "2027-01-02T06:50:32.633Z",
+    "description": "Native Windows, macOS, Linux and Steam Deck port of an Xbox fighting game, built by static recompilation with a hand-written runtime and rollback netcode. Requires your own copy of the game.",
     "homepage": "https://github.com/NoRain211/Shizzo2U/releases/latest",
     "license": "GPL-3.0",
     "topics": [
       "direct3d11",
       "game-port",
+      "linux",
+      "macos",
       "pc-port",
       "recompilation",
       "reverse-engineering",
+      "rollback-netcode",
       "static-recompilation",
+      "steam-deck",
       "windows",
       "xbox"
     ],
-    "pushed_at": "2026-12-26T06:44:48.000Z",
+    "pushed_at": "2027-01-02T05:59:05.000Z",
     "archived": false
   }
 }

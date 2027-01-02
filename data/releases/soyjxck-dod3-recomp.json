@@ -1,7 +1,7 @@
 {
   "repository": "soyjxck/dod3-recomp",
   "etag": null,
-  "fetched_at": "2027-01-01T07:04:07.496Z",
+  "fetched_at": "2027-01-02T06:54:31.215Z",
   "tag_name": "v0.8.12-alpha",
   "name": "Drakengard 3 Recompiled 0.8.12 alpha",
   "published_at": "2026-12-23T19:24:51.000Z",
@@ -37,13 +37,22 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"b0e4e22ffc59a63aed7736cc03f20e29b5ebe8e511597def475f91d12c00b2b8\"",
-    "fetched_at": "2026-12-26T06:53:31.922Z",
+    "etag": "W/\"eb344d39f9f772e7a50303676fa36b2cbdddbd576d430d8b2fe7f55e4613425e\"",
+    "fetched_at": "2027-01-02T06:54:31.215Z",
     "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
     "homepage": null,
     "license": null,
-    "topics": [],
-    "pushed_at": "2026-12-23T19:23:02.000Z",
+    "topics": [
+      "drakengard",
+      "drakengard-3",
+      "game-port",
+      "powerpc",
+      "ps3",
+      "ps3recomp",
+      "reverse-engineering",
+      "static-recompilation"
+    ],
+    "pushed_at": "2027-01-01T09:15:04.000Z",
     "archived": false
   }
 }

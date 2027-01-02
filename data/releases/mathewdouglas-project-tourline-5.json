@@ -1,28 +1,40 @@
 {
   "repository": "mathewdouglas/Project-Tourline-5",
-  "etag": "W/\"eeab4850f55e51397b14d5d26b236c066abb281780453f96709211df10291099\"",
-  "fetched_at": "2027-01-01T07:01:30.420Z",
-  "tag_name": "v0.9.1",
-  "name": "Project Tourline 5 v0.9.1",
-  "published_at": "2027-01-01T05:59:51.000Z",
+  "etag": "W/\"1a29583f67d4b13724169c83f1e55ab6e342c5d8848460bf80bea64d28307969\"",
+  "fetched_at": "2027-01-02T06:48:42.749Z",
+  "tag_name": "v0.9.2",
+  "name": "Project Tourline 5 v0.9.2",
+  "published_at": "2027-01-02T03:45:35.000Z",
   "assets": [
     {
-      "name": "project-tourline-5-v0.9.1-windows-x64.zip",
-      "size": 244433095,
-      "digest": "sha256:a61e3ecf1c899fab210ed5f9460db47091dfff70e268e86ed8e92768ba4a72ec",
-      "browser_download_url": "https://github.com/mathewdouglas/Project-Tourline-5/releases/download/v0.9.1/project-tourline-5-v0.9.1-windows-x64.zip",
+      "name": "project-tourline-5-v0.9.2-windows-x64.zip",
+      "size": 244629402,
+      "digest": "sha256:b31fce03f9651eeec4f1c4150730794fe0faef7d6035f4a1c860e1afe1a18ad5",
+      "browser_download_url": "https://github.com/mathewdouglas/Project-Tourline-5/releases/download/v0.9.2/project-tourline-5-v0.9.2-windows-x64.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"c594e4e453f2e1640df6c54ea5ffe83a25383fd91750801bc0f85ff734e78076\"",
-    "fetched_at": "2026-12-26T06:47:50.205Z",
-    "description": "Gran Turismo 5: unofficial PC port (static recompilation), split from the GT5P repo gt5 branch",
+    "etag": "W/\"0c9870279dea4e32789824cfecd17807c917f36e92cd1ddcabc3843cd712c3f7\"",
+    "fetched_at": "2027-01-02T06:48:42.749Z",
+    "description": "Gran Turismo 5: unofficial playable PC port (static recompilation), with 60 FPS, DLSS/FSR 3.1, and hardware DXR ray tracing",
     "homepage": null,
     "license": "MIT",
-    "topics": [],
-    "pushed_at": "2026-12-26T06:31:53.000Z",
+    "topics": [
+      "gran-turismo-5",
+      "pc-port",
+      "pc-ports",
+      "ps3",
+      "ps3recomp",
+      "ray-tracing",
+      "raytracing",
+      "recomp",
+      "recompilation",
+      "static-recomp",
+      "static-recompilation"
+    ],
+    "pushed_at": "2027-01-02T06:25:05.000Z",
     "archived": false
   }
 }

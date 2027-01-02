@@ -1,38 +1,38 @@
 {
   "repository": "Lucas-blip-png/dkb-pc-recomp",
-  "etag": "W/\"b3a167fc57a36335d7381fa108be2256e38b17a53740708a4b042ebaeb66f781\"",
-  "fetched_at": "2027-01-01T07:01:18.478Z",
-  "tag_name": "v0.7.3",
-  "name": "DKB Recomp v0.7.3",
-  "published_at": "2026-12-23T06:30:41.000Z",
+  "etag": "W/\"d66833b1eac18750c523baf13e58d4154e3c3cf5b07d5c046a21d4f140d137f6\"",
+  "fetched_at": "2027-01-02T06:48:15.017Z",
+  "tag_name": "v0.7.4",
+  "name": "DKB Recomp v0.7.4",
+  "published_at": "2027-01-01T17:20:42.000Z",
   "assets": [
     {
-      "name": "DKB-Setup-0.7.3+2a9f4ff0-windows.zip",
-      "size": 133667604,
-      "digest": "sha256:5c2f85146b8985876fb4e8887fb455356d4016a7e7e87ea0853bc5b95514136b",
-      "browser_download_url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/download/v0.7.3/DKB-Setup-0.7.3%2B2a9f4ff0-windows.zip",
+      "name": "DKB-Setup-0.7.4+3852242d-windows.zip",
+      "size": 134009402,
+      "digest": "sha256:7a69ec1b642fc9e84eb21fcefe967c2db4d54619cf487ed1d86f243f241feab9",
+      "browser_download_url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/download/v0.7.4/DKB-Setup-0.7.4%2B3852242d-windows.zip",
       "platform": "windows"
     },
     {
-      "name": "DKB-Setup-0.7.3+2a9f4ff0-linux-x86_64.tar.gz",
-      "size": 5462057,
-      "digest": "sha256:715ca5784e0067c915ef414d2d502f8e3abb9e30423f669194954e897264c78d",
-      "browser_download_url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/download/v0.7.3/DKB-Setup-0.7.3%2B2a9f4ff0-linux-x86_64.tar.gz",
+      "name": "DKB-Setup-0.7.4+3852242d-linux-x86_64.tar.gz",
+      "size": 5788721,
+      "digest": "sha256:243a5c760ef3a157a37d70d44ac88865b7bb3f29242540ce991463e28687f7fd",
+      "browser_download_url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/download/v0.7.4/DKB-Setup-0.7.4%2B3852242d-linux-x86_64.tar.gz",
       "platform": "linux"
     },
     {
-      "name": "DKB-Setup-0.7.3+2a9f4ff0-macos-arm64.zip",
-      "size": 6169822,
-      "digest": "sha256:17ee623ee2a4871f5cf83d0cefdfb922ddc797154fa029b3b7a92384d68f04f8",
-      "browser_download_url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/download/v0.7.3/DKB-Setup-0.7.3%2B2a9f4ff0-macos-arm64.zip",
+      "name": "DKB-Setup-0.7.4+3852242d-macos-arm64.zip",
+      "size": 6503956,
+      "digest": "sha256:0961a7297146f1c4ab5f65dd3f89534ea4c8a96bf3dd5b7773c1c4095265148f",
+      "browser_download_url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/download/v0.7.4/DKB-Setup-0.7.4%2B3852242d-macos-arm64.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"e893f9ba25a154d4e2bb84ef5d34693282bbb87d882c7b9f68e3191239443b5b\"",
-    "fetched_at": "2026-12-26T06:47:23.011Z",
-    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
+    "etag": "W/\"07d23ae21b80ae75f10abac30236046e9fd6d8dabeda5bf8da420cc4c74f01d4\"",
+    "fetched_at": "2027-01-02T06:48:15.017Z",
+    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.4 out: no more locks to 30 fps, crash and sound fixes, RenHDrum 0.9.1, HUD options, stereoscopic 3D, mods with code, a launcher with updates. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
     "homepage": "https://ko-fi.com/lucasblippng",
     "license": "GPL-3.0",
     "topics": [
@@ -47,7 +47,7 @@
       "static-recompilation",
       "vulkan"
     ],
-    "pushed_at": "2026-12-25T08:12:18.000Z",
+    "pushed_at": "2027-01-01T18:53:15.000Z",
     "archived": false
   }
 }

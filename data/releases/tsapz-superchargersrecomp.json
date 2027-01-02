@@ -1,37 +1,23 @@
 {
   "repository": "tsapZ/SuperChargersRecomp",
   "etag": null,
-  "fetched_at": "2027-01-01T07:05:05.407Z",
-  "tag_name": "v0.12.0-beta.5",
-  "name": "SuperChargers Recompiled 0.12.0-beta.5",
-  "published_at": "2026-12-30T12:41:15.000Z",
+  "fetched_at": "2027-01-02T06:56:46.998Z",
+  "tag_name": "v0.12.0-beta.6",
+  "name": "SuperChargers Recompiled 0.12.0-beta.6",
+  "published_at": "2027-01-01T09:09:05.000Z",
   "assets": [
     {
-      "name": "SuperChargersRecompSetup-0.12.0-beta.5.exe",
-      "size": 82790595,
-      "digest": "sha256:4889c7f85246a4b714e395e540edc7cfbe746aa940189b9a4ebc6732fc5dea54",
-      "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.12.0-beta.5/SuperChargersRecompSetup-0.12.0-beta.5.exe",
+      "name": "SuperChargersRecompSetup-test-0.12.0-beta.6.exe",
+      "size": 82782687,
+      "digest": "sha256:3f02d69b7dc9fd4afc3a501b677c93d89b8652a295c800b02104eacc662e334d",
+      "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.12.0-beta.6/SuperChargersRecompSetup-test-0.12.0-beta.6.exe",
       "platform": "windows"
-    },
-    {
-      "name": "SuperChargersRecompSetup-test-0.12.0-beta.5.exe",
-      "size": 82790595,
-      "digest": "sha256:4889c7f85246a4b714e395e540edc7cfbe746aa940189b9a4ebc6732fc5dea54",
-      "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.12.0-beta.5/SuperChargersRecompSetup-test-0.12.0-beta.5.exe",
-      "platform": "windows"
-    },
-    {
-      "name": "SuperChargersRecomp-linux-amd64.tar.gz",
-      "size": 208578600,
-      "digest": "sha256:2cb969caf0ecf041c8be74fedd425e69655cf51c06649d9e0e6acc185bfb95a2",
-      "browser_download_url": "https://github.com/tsapZ/SuperChargersRecomp/releases/download/v0.12.0-beta.5/SuperChargersRecomp-linux-amd64.tar.gz",
-      "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"63fceddb3c6c0ab33f32f6929ddbc031bf3840d0435cedb74cb91208a3894a7b\"",
-    "fetched_at": "2026-12-26T06:55:43.328Z",
+    "etag": "W/\"67a5518098ae4dc5290db6b5e9913be946cbf03dc50939a254bdc832b2a1fa34\"",
+    "fetched_at": "2027-01-02T06:56:46.998Z",
     "description": "Unofficial native Windows port of Skylanders: SuperChargers (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
     "homepage": null,
     "license": "MIT",
@@ -45,7 +31,7 @@
       "windows",
       "xbox-360"
     ],
-    "pushed_at": "2026-12-25T08:15:16.000Z",
+    "pushed_at": "2027-01-01T09:09:05.000Z",
     "archived": false
   }
 }

@@ -1,42 +1,42 @@
 {
   "repository": "noahbaxter/GHClassic",
-  "etag": "W/\"e5ffd46ad451b41bb543c82e97d356b4d3893b14cdc33d6800655c6cd9971c46\"",
-  "fetched_at": "2027-01-01T07:02:16.639Z",
-  "tag_name": "v0.10",
-  "name": "GH Classic 0.10",
-  "published_at": "2026-12-31T12:14:40.000Z",
+  "etag": "W/\"80cb8fee7eac6b7ab68a6d5a557a426c8f24c242ee6db0acd4f86698fb93e179\"",
+  "fetched_at": "2027-01-02T06:50:30.163Z",
+  "tag_name": "v0.10.1",
+  "name": "GH Classic 0.10.1",
+  "published_at": "2027-01-02T03:14:00.000Z",
   "assets": [
     {
-      "name": "GHClassic-windows-x64-v0.10.zip",
-      "size": 39434980,
-      "digest": "sha256:4a21aa70d4cb9fe15ef7c02c8499ca2d8a843cb27c57e0bc4119179852820fdf",
-      "browser_download_url": "https://github.com/noahbaxter/GHClassic/releases/download/v0.10/GHClassic-windows-x64-v0.10.zip",
+      "name": "GHClassic-windows-x64-v0.10.1.zip",
+      "size": 39450494,
+      "digest": "sha256:1d11fdca72418a9df297ac46e676466d9adae991dc6f326ab8d21df2e8d398eb",
+      "browser_download_url": "https://github.com/noahbaxter/GHClassic/releases/download/v0.10.1/GHClassic-windows-x64-v0.10.1.zip",
       "platform": "windows"
     },
     {
-      "name": "GHClassic-linux-x64-v0.10.zip",
-      "size": 40805757,
-      "digest": "sha256:53a37078678d47e32562f99ba954dc9bdfde314b8ded85f2fb868c4eb8be05fd",
-      "browser_download_url": "https://github.com/noahbaxter/GHClassic/releases/download/v0.10/GHClassic-linux-x64-v0.10.zip",
+      "name": "GHClassic-linux-x64-v0.10.1.zip",
+      "size": 40820985,
+      "digest": "sha256:0eb1ad017042c462a01292d1a1fa7b12cf0fc3e0df25a0c5a365c69d22b17c88",
+      "browser_download_url": "https://github.com/noahbaxter/GHClassic/releases/download/v0.10.1/GHClassic-linux-x64-v0.10.1.zip",
       "platform": "linux"
     },
     {
-      "name": "GHClassic-macos-arm64-v0.10.dmg",
-      "size": 48955375,
-      "digest": "sha256:df3fc9a178ae332dd1e63b83932b07892b3ddc022296ef8c087c83904f6c183d",
-      "browser_download_url": "https://github.com/noahbaxter/GHClassic/releases/download/v0.10/GHClassic-macos-arm64-v0.10.dmg",
+      "name": "GHClassic-macos-arm64-v0.10.1.dmg",
+      "size": 48972583,
+      "digest": "sha256:d81514c4f39af83ae0b1c6348d541147e0cec719923b949af87c2bac586deaff",
+      "browser_download_url": "https://github.com/noahbaxter/GHClassic/releases/download/v0.10.1/GHClassic-macos-arm64-v0.10.1.dmg",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"a5188c5b34579f9944c5656ce464f905be4b811f78a0079c7765f537fa4a63c1\"",
-    "fetched_at": "2026-12-26T06:49:35.745Z",
+    "etag": "W/\"0fe7a93a595ffd4d831b177d10d70a9dd9ecdc870f0629a3d108006fd204a13f\"",
+    "fetched_at": "2027-01-02T06:50:30.163Z",
     "description": "A recomp of Guitar Hero II (PS2) that runs natively on PC and Mac, and loads content from GH1, GH80s and the 360 port of GH2.",
     "homepage": null,
     "license": "GPL-3.0",
     "topics": [],
-    "pushed_at": "2026-12-12T07:58:25.000Z",
+    "pushed_at": "2027-01-02T01:31:05.000Z",
     "archived": false
   }
 }

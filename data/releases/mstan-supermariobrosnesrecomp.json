@@ -1,28 +1,35 @@
 {
   "repository": "mstan/SuperMarioBrosNESRecomp",
-  "etag": "W/\"a879c29bdc35032323f11bfd996055095b08ee48723b95663f8cbaf504fda084\"",
-  "fetched_at": "2027-01-01T07:01:59.235Z",
-  "tag_name": "v1.12.17",
-  "name": "Super Mario Bros. Recomp v1.12.17",
-  "published_at": "2026-12-31T04:12:24.000Z",
+  "etag": "W/\"776e22cd4700189080bc91516d0cb5c8a6f26ac2e09a26e48d52face75fbfc42\"",
+  "fetched_at": "2027-01-02T06:49:47.409Z",
+  "tag_name": "v1.12.18",
+  "name": "Super Mario Bros. Recomp v1.12.18",
+  "published_at": "2027-01-02T04:31:52.000Z",
   "assets": [
     {
       "name": "SuperMarioBrosRecomp-windows-x64.zip",
-      "size": 34932682,
-      "digest": "sha256:88f0139c8892b78e62c2d1f9cdd815a7ce109d657c52d044841943a43871bfc7",
-      "browser_download_url": "https://github.com/mstan/SuperMarioBrosNESRecomp/releases/download/v1.12.17/SuperMarioBrosRecomp-windows-x64.zip",
+      "size": 33013329,
+      "digest": "sha256:15a8af7a8676c82012f03b7827f21a305ad4b870040e9c600306ab93bcaa1240",
+      "browser_download_url": "https://github.com/mstan/SuperMarioBrosNESRecomp/releases/download/v1.12.18/SuperMarioBrosRecomp-windows-x64.zip",
       "platform": "windows"
+    },
+    {
+      "name": "SuperMarioBrosRecomp-linux-1.12.18-x86_64.AppImage",
+      "size": 38463992,
+      "digest": "sha256:7208970b84ee98d7efafb987987c38d6329a5a90b68856af69562b5945d138d5",
+      "browser_download_url": "https://github.com/mstan/SuperMarioBrosNESRecomp/releases/download/v1.12.18/SuperMarioBrosRecomp-linux-1.12.18-x86_64.AppImage",
+      "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"6bce17281cd0af9c2c99fa06f2b47b2fab6c171d587e886ef52dbc3215da207f\"",
-    "fetched_at": "2026-12-26T06:48:54.408Z",
+    "etag": "W/\"0a42aa09d574b2f4729c36371d8d0e192051dfcf21cf50a98a5021fd24689188\"",
+    "fetched_at": "2027-01-02T06:49:47.409Z",
     "description": "Super Mario Bros. recompiled for the NES using nesrecomp · Part of the R.A.I.D. community",
     "homepage": "https://discord.gg/Ad9BwSzctP",
     "license": null,
     "topics": [],
-    "pushed_at": "2026-12-25T17:45:57.000Z",
+    "pushed_at": "2027-01-02T04:31:52.000Z",
     "archived": false
   }
 }

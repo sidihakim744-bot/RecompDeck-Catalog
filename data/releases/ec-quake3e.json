@@ -1,37 +1,37 @@
 {
   "repository": "ec-/Quake3e",
-  "etag": "W/\"b1c497c07f4052dc4ab77b2bdb7194067ce19a91ef5c2c06d42135311bdec56d\"",
-  "fetched_at": "2027-01-01T06:59:09.876Z",
+  "etag": "W/\"e2e5e416598855c12fbafd906c7d3c1badbebfc1352948b8b2e3a5bfe98e5c27\"",
+  "fetched_at": "2027-01-02T06:43:19.967Z",
   "tag_name": "latest",
   "name": "Latest Build",
-  "published_at": "2026-12-28T07:13:52.000Z",
+  "published_at": "2027-01-02T04:00:18.000Z",
   "assets": [
     {
       "name": "quake3e-windows-mingw-x86.zip",
-      "size": 2371506,
-      "digest": "sha256:0bdedb4f5ce789cf3d22aff722d4e44bea9a45b82001c52796a85408ef805173",
+      "size": 2373893,
+      "digest": "sha256:13147c77837f3d4ffa9b9c9c5db593d229631598e92c0a496a861a543d803010",
       "browser_download_url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-windows-mingw-x86.zip",
       "platform": "windows"
     },
     {
       "name": "quake3e-linux-arm64.zip",
-      "size": 2141815,
-      "digest": "sha256:7fa66bd9dc3c0b2314514365367a0f22e79625f4fda4c8be4d66fd15f941451b",
+      "size": 2144396,
+      "digest": "sha256:684065ee6737b88b0e31795292359108b9d00e0d92b035e75eef5fc4bf07ff6a",
       "browser_download_url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-linux-arm64.zip",
       "platform": "linux"
     },
     {
       "name": "quake3e-macos-aarch64.zip",
-      "size": 3230813,
-      "digest": "sha256:c83b16ed2efa4770cb8b9ff1e58ea8efc3250b8c1644cc4b354ec981c80fe1bd",
+      "size": 4455266,
+      "digest": "sha256:c1279467b96d339c6dcbab7d5656f5010cea544d59db8ad6dac01cda3048e04b",
       "browser_download_url": "https://github.com/ec-/Quake3e/releases/download/latest/quake3e-macos-aarch64.zip",
       "platform": "macos"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"def4d6dc66a2c3f884aaae488ebdc690f6a4df8b3babb14a98e34c744296a257\"",
-    "fetched_at": "2026-12-26T06:42:36.802Z",
+    "etag": "W/\"b13a5ff760e729dd60dbd88debdb372b12b42a28d55f2c31a67faefdb57a94df\"",
+    "fetched_at": "2027-01-02T06:43:19.967Z",
     "description": "Improved Quake III Arena engine",
     "homepage": null,
     "license": "GPL-2.0",
@@ -41,7 +41,7 @@
       "qvm",
       "vulkan"
     ],
-    "pushed_at": "2026-12-26T02:51:10.000Z",
+    "pushed_at": "2027-01-02T04:00:17.000Z",
     "archived": false
   }
 }

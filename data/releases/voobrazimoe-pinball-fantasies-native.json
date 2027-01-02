@@ -1,49 +1,49 @@
 {
   "repository": "voobrazimoe/pinball-fantasies-native",
-  "etag": "W/\"e1c9e13c4c88056585949b8a283662f080728db527d0edb2d9f91ea180d46ad0\"",
-  "fetched_at": "2027-01-01T07:05:23.677Z",
-  "tag_name": "v0.2.2",
-  "name": "Pinball Fantasies v0.2.2",
-  "published_at": "2026-12-30T17:42:19.000Z",
+  "etag": "W/\"2faac52158402c445eb7f0ef17d868779d6c7ec385d5bb9da6607a5d80c5b784\"",
+  "fetched_at": "2027-01-02T06:57:30.209Z",
+  "tag_name": "v0.2.3",
+  "name": "Pinball Fantasies v0.2.3",
+  "published_at": "2027-01-01T23:56:35.000Z",
   "assets": [
     {
       "name": "PinballFantasies-Windows-x64.zip",
-      "size": 5515846,
-      "digest": "sha256:d3dd597f342b1dc90b1e197e2df062bbccdf1d29a3d751e82e2fe5e352f505ac",
-      "browser_download_url": "https://github.com/voobrazimoe/pinball-fantasies-native/releases/download/v0.2.2/PinballFantasies-Windows-x64.zip",
+      "size": 5524159,
+      "digest": "sha256:01a5b8335ae1278aa1aeee8abef57dd044d0fd6d9aedd00be72267791c4e126f",
+      "browser_download_url": "https://github.com/voobrazimoe/pinball-fantasies-native/releases/download/v0.2.3/PinballFantasies-Windows-x64.zip",
       "platform": "windows"
     },
     {
       "name": "PinballFantasies-Linux-x64.tar.xz",
-      "size": 11527028,
-      "digest": "sha256:74aa550d93e030b6a631304b6962aa303084e8a36df258141a5764df4051e4c7",
-      "browser_download_url": "https://github.com/voobrazimoe/pinball-fantasies-native/releases/download/v0.2.2/PinballFantasies-Linux-x64.tar.xz",
+      "size": 11528556,
+      "digest": "sha256:c605de9a5b2ba4bdc7b75235ae7ff7687eb5db6fa3bb67b8f2cfbb94444762fa",
+      "browser_download_url": "https://github.com/voobrazimoe/pinball-fantasies-native/releases/download/v0.2.3/PinballFantasies-Linux-x64.tar.xz",
       "platform": "linux"
     },
     {
       "name": "PinballFantasies-macOS-arm64.zip",
-      "size": 4169008,
-      "digest": "sha256:20f5bfcf8829b0e255d511e9319c0fc34df19b2d0752b88f1f10cbe6a5415d10",
-      "browser_download_url": "https://github.com/voobrazimoe/pinball-fantasies-native/releases/download/v0.2.2/PinballFantasies-macOS-arm64.zip",
+      "size": 4171257,
+      "digest": "sha256:134370b13e0d532445694782b5137cb91728d8d9e30c01ecd38248dc32098bef",
+      "browser_download_url": "https://github.com/voobrazimoe/pinball-fantasies-native/releases/download/v0.2.3/PinballFantasies-macOS-arm64.zip",
       "platform": "macos"
     },
     {
       "name": "PinballFantasies-android.apk",
-      "size": 20704818,
-      "digest": "sha256:5a15081f6c2d05a2d1cd7d90c3431ed42bf9c558ca3272fb8575fd40b2c30bc8",
-      "browser_download_url": "https://github.com/voobrazimoe/pinball-fantasies-native/releases/download/v0.2.2/PinballFantasies-android.apk",
+      "size": 20721202,
+      "digest": "sha256:b9bc5b8e1069b8834d7fccb97b1307dbc4ec1e88706fde1315c593b722e73edc",
+      "browser_download_url": "https://github.com/voobrazimoe/pinball-fantasies-native/releases/download/v0.2.3/PinballFantasies-android.apk",
       "platform": "android"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"de39449041821cc4c9a37b4d08041094185cf0abe8ae6b3aa84845ad3a66520a\"",
-    "fetched_at": "2026-12-26T06:56:24.085Z",
+    "etag": "W/\"1b8d489d942c710f9bafc9e04e4b1dc6236f533515493b04c00a9ca10a1944bf\"",
+    "fetched_at": "2027-01-02T06:57:30.209Z",
     "description": "Native Go reimplementation of Pinball Fantasies — beta, original game data required",
     "homepage": null,
     "license": "MIT",
     "topics": [],
-    "pushed_at": "2026-12-25T23:18:28.000Z",
+    "pushed_at": "2027-01-02T00:04:58.000Z",
     "archived": false
   }
 }

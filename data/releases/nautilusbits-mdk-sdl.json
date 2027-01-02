@@ -1,7 +1,7 @@
 {
   "repository": "nautilusbits/mdk-sdl",
-  "etag": "W/\"1470e5fffe3f66d7577ac77049023d7c2cda262d58c1e05a1ddff5ae3e210c1b\"",
-  "fetched_at": "2027-01-01T07:02:07.871Z",
+  "etag": "W/\"c8392d2593da818404bd8ec925b25933cf4ebf1e8d0aae4ee32323e7e8925753\"",
+  "fetched_at": "2027-01-02T06:50:08.362Z",
   "tag_name": "v2.1.0",
   "name": "MDK 2.1.0",
   "published_at": "2026-12-27T01:33:34.000Z",
@@ -30,15 +30,14 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"0b0560ce93a5efd9d560dbd14f73eff5a0ac28a6d12035479273a302523ed7fc\"",
-    "fetched_at": "2026-12-26T06:49:14.737Z",
-    "description": "Port of MDK (Shiny Entertainment, 1997) to C# and SDL3, based on reverse engineering: stereo 3D, VR viewer (Cardboard) on Android and desktop, gamepads - work in progress",
+    "etag": "W/\"ed3999cc51fb49b9b53f2c42587d61ee3470aff821abc5edbdb8b2a7d7892fac\"",
+    "fetched_at": "2027-01-02T06:50:08.362Z",
+    "description": "Port of MDK (Shiny Entertainment, 1997) to C++ for Windows, Linux and Android: original or enhanced look, HD mods, stereo 3D, VR viewer (Cardboard), gamepads and touch",
     "homepage": null,
     "license": "MIT",
     "topics": [
       "android",
-      "csharp",
-      "dotnet",
+      "cpp",
       "game-port",
       "mdk",
       "reverse-engineering",
@@ -46,7 +45,7 @@
       "stereoscopic-3d",
       "vr"
     ],
-    "pushed_at": "2026-12-26T05:00:36.000Z",
+    "pushed_at": "2026-12-27T01:33:34.000Z",
     "archived": false
   }
 }

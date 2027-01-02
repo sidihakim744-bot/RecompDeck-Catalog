@@ -1,37 +1,23 @@
 {
   "repository": "tsapZ/SSARecomp",
   "etag": null,
-  "fetched_at": "2027-01-01T07:05:04.710Z",
-  "tag_name": "v0.13.0-beta.1",
-  "name": "Spyro's Adventure Recompiled 0.13.0-beta.1",
-  "published_at": "2026-12-30T12:38:44.000Z",
+  "fetched_at": "2027-01-02T06:56:46.167Z",
+  "tag_name": "v0.13.0-beta.2",
+  "name": "Spyro's Adventure Recompiled 0.13.0-beta.2",
+  "published_at": "2027-01-01T09:06:37.000Z",
   "assets": [
     {
-      "name": "SSARecompSetup-0.13.0-beta.1.exe",
-      "size": 22608815,
-      "digest": "sha256:950a08eba6e587510a96ed4f6ec0ea2dd283465b587c2fd21f63c4f852379f18",
-      "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.13.0-beta.1/SSARecompSetup-0.13.0-beta.1.exe",
+      "name": "SSARecompSetup-test-0.13.0-beta.2.exe",
+      "size": 22616254,
+      "digest": "sha256:faca2cbcc7445be9f126f24e9f9a24109f7df1dfcd560198cd0238231b88182d",
+      "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.13.0-beta.2/SSARecompSetup-test-0.13.0-beta.2.exe",
       "platform": "windows"
-    },
-    {
-      "name": "SSARecompSetup-test-0.13.0-beta.1.exe",
-      "size": 22608815,
-      "digest": "sha256:950a08eba6e587510a96ed4f6ec0ea2dd283465b587c2fd21f63c4f852379f18",
-      "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.13.0-beta.1/SSARecompSetup-test-0.13.0-beta.1.exe",
-      "platform": "windows"
-    },
-    {
-      "name": "SSARecomp-linux-amd64.tar.gz",
-      "size": 44341351,
-      "digest": "sha256:9698c4658d8e6b01331cc778807cde7af9b479b7708ca5713f7ee466136cf801",
-      "browser_download_url": "https://github.com/tsapZ/SSARecomp/releases/download/v0.13.0-beta.1/SSARecomp-linux-amd64.tar.gz",
-      "platform": "linux"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"b9e7c26a0639afb555951eac89ed26add022ccff9f7ad7087e6125f397ebe64d\"",
-    "fetched_at": "2026-12-26T06:55:42.474Z",
+    "etag": "W/\"5c243a880393bc96087e8edd42adbccf4c4204f99b8eaf67b299266f0ec60e15\"",
+    "fetched_at": "2027-01-02T06:56:46.167Z",
     "description": "Unofficial native Windows port of Skylanders: Spyro's Adventure (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
     "homepage": null,
     "license": "MIT",
@@ -45,7 +31,7 @@
       "windows",
       "xbox-360"
     ],
-    "pushed_at": "2026-12-25T08:14:06.000Z",
+    "pushed_at": "2027-01-01T09:06:36.000Z",
     "archived": false
   }
 }

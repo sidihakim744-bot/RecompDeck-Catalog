@@ -1,23 +1,23 @@
 {
   "repository": "kanapitsas/source-recomp",
-  "etag": "W/\"0cfdc56d1213235a8541681fc933b2c1ff11f1ce18d587e8e9685c78a1590ff6\"",
-  "fetched_at": "2027-01-01T07:00:48.736Z",
-  "tag_name": "v0.5.2",
-  "name": "v0.5.2: Portal 2 builds from a clean Linux depot again",
-  "published_at": "2026-12-17T22:19:14.000Z",
+  "etag": "W/\"6a96a1352b0e3e31855e201117ab14a7aafcc220bc4a9d7690cc8b5287fe30ad\"",
+  "fetched_at": "2027-01-02T06:47:11.057Z",
+  "tag_name": "v0.6.0",
+  "name": "v0.6.0: LAN co-op panel, a new installer, and a startup crash fixed",
+  "published_at": "2027-01-01T16:33:20.000Z",
   "assets": [
     {
-      "name": "Natif-Installer-v0.5.2.zip",
-      "size": 1552049,
-      "digest": "sha256:df83220528b51b9a2d91d014e67afc6c1f7fe9126fa44edf026a73789426fd0b",
-      "browser_download_url": "https://github.com/kanapitsas/source-recomp/releases/download/v0.5.2/Natif-Installer-v0.5.2.zip",
+      "name": "Natif-Installer-v0.6.0.zip",
+      "size": 1885274,
+      "digest": "sha256:8b008a76eb57ec0fc06c4f4f96404476a35abb2c18b6bdd74dae69e87110980d",
+      "browser_download_url": "https://github.com/kanapitsas/source-recomp/releases/download/v0.6.0/Natif-Installer-v0.6.0.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"66f289cf672d010a1cb08e2824ab2b0c9e616cc8ef6547873e1ffd2187f7b205\"",
-    "fetched_at": "2026-12-26T06:46:21.176Z",
+    "etag": "W/\"3431fff2729eac271180d58e2fe14dff9df19d21f068070966705fa7b367b2e0\"",
+    "fetched_at": "2027-01-02T06:47:11.057Z",
     "description": "Portal 1 & 2 and Half-Life 2 statically recompiled from their Linux x86 binaries to native ARM64: playable on macOS and iPhone. Bring your own copy of the games.",
     "homepage": null,
     "license": "GPL-3.0",
@@ -29,7 +29,7 @@
       "portal-2",
       "static-recompilation"
     ],
-    "pushed_at": "2026-12-25T14:49:41.000Z",
+    "pushed_at": "2027-01-01T18:41:11.000Z",
     "archived": false
   }
 }

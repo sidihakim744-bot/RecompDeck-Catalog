@@ -1,7 +1,7 @@
 {
   "repository": "MormonFTP-hub/gt5-recomp",
-  "etag": "W/\"c71bc3a940fb34ed0abafdb1c5a4f38243288356054709fb108dbc479ddc9275\"",
-  "fetched_at": "2027-01-01T07:01:46.341Z",
+  "etag": "W/\"798a22ba60ad207bbabfd86d108d99db2730ffe1ea42fc41d3725f3d89228326\"",
+  "fetched_at": "2027-01-02T06:49:19.335Z",
   "tag_name": "v1.6.4",
   "name": "v1.6.4: Clear windscreens on Linux, vibration on every game version",
   "published_at": "2026-12-31T18:15:39.000Z",
@@ -16,24 +16,33 @@
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"27e65ff0d50168fc230f1f04bc0d5c33d176d14a4d14eba14d62aa01a74b6d81\"",
-    "fetched_at": "2026-12-26T06:48:26.749Z",
-    "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
-    "homepage": null,
+    "etag": "W/\"ef46fb2d5f1fd1ba762b5183ffd80db0b890a0b983a0fd039cb99ac9fb49f666\"",
+    "fetched_at": "2027-01-02T06:49:19.335Z",
+    "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Supports the GT5 Master Mod. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware.",
+    "homepage": "https://discord.gg/xvhGcuD7Kk",
     "license": "MIT",
     "topics": [
       "directx12",
+      "game-preservation",
       "gran-turismo",
       "gran-turismo-5",
+      "linux",
       "modding",
+      "native-port",
+      "pc-port",
+      "playstation-3",
       "ps3",
       "ps3recomp",
       "racing-game",
+      "recomp",
       "recompilation",
       "reverse-engineering",
-      "static-recompilation"
+      "sim-racing",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan"
     ],
-    "pushed_at": "2026-12-26T03:46:10.000Z",
+    "pushed_at": "2027-01-01T15:10:55.000Z",
     "archived": false
   }
 }

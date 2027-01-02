@@ -1,24 +1,24 @@
 {
   "repository": "Tzeentchnet/BruteForce",
-  "etag": "W/\"e80ad20f5ce1689b94aaa9ea50628ccb04208eaa80bb3a30387fdfff38158de0\"",
-  "fetched_at": "2027-01-01T07:05:08.928Z",
-  "tag_name": "v0.1.7",
-  "name": "Brute Force v0.1.7",
-  "published_at": "2026-12-28T01:41:38.000Z",
+  "etag": "W/\"c3db64d1fc9009609ad4f07b4a676fdcad5b539e113be149bef8fc680ea0657c\"",
+  "fetched_at": "2027-01-02T06:56:53.341Z",
+  "tag_name": "v0.1.8",
+  "name": "Brute Force v0.1.8",
+  "published_at": "2027-01-01T07:47:17.000Z",
   "assets": [
     {
-      "name": "BruteForce-v0.1.7-Windows-x64.zip",
-      "size": 1563361,
-      "digest": "sha256:065a864934a4c9b95f7c3132ffc4796e6420f9d943a8e0d39de88f02c53bb296",
-      "browser_download_url": "https://github.com/Tzeentchnet/BruteForce/releases/download/v0.1.7/BruteForce-v0.1.7-Windows-x64.zip",
+      "name": "BruteForce-v0.1.8-Windows-x64.zip",
+      "size": 2958666,
+      "digest": "sha256:30aebe4870543aa61d930f8aec83432a2befe5851c55ddb6dda1e3cb5152591e",
+      "browser_download_url": "https://github.com/Tzeentchnet/BruteForce/releases/download/v0.1.8/BruteForce-v0.1.8-Windows-x64.zip",
       "platform": "windows"
     }
   ],
   "source": "github-api",
   "repository_meta": {
-    "etag": "W/\"c847199b6c04f3a23fa3102737130c878671165c6f83bd4a889407c3330a67be\"",
-    "fetched_at": "2026-12-26T06:55:49.428Z",
-    "description": "Static recompilation of the original Xbox game Brute Force into a native Windows executable. Bring your own disc image; Direct3D 11 renderer, experimental Vulkan, RecompLauncher support.",
+    "etag": "W/\"375ecb1e0f07cec3f41d56892935f4eb5e430642d2a43d7fa6bfbbe217696808\"",
+    "fetched_at": "2027-01-02T06:56:53.341Z",
+    "description": "Static recompilation of the original Xbox game Brute Force into a native Windows executable. Bring your own disc image; Direct3D 11 and Vulkan renderers, RecompLauncher support.",
     "homepage": "https://github.com/Tzeentchnet/BruteForce/releases/latest",
     "license": null,
     "topics": [
@@ -36,7 +36,7 @@
       "xbox",
       "xboxrecomp"
     ],
-    "pushed_at": "2026-12-23T03:15:58.000Z",
+    "pushed_at": "2027-01-01T08:29:55.000Z",
     "archived": false
   }
 }
